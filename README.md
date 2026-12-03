@@ -18,3 +18,6 @@ No birthdates anywhere in public text. Some prospects are minors. Ages show as d
 
 ## Team pages and pick tracker
 teams_build.py writes teams/<abbr>/, teams/index.html and draft-picks/index.html with every 2027 pick rule as plain text. It does not need to run daily: the live numbers (records, lottery odds, ownership chances, needs, best fits) come from tools/teams.js in the browser. Rerun it only when a pick trade changes the rules, and update GSR.resolveOwners / resolveOwners2 in tools/tools.js to match.
+
+## Share graphic
+og/og_template.html is the 1200x630 share graphic (og-dec3w.png on main). To refresh: edit the top 5, stats and date in the template, npm i @fontsource/bebas-neue @fontsource/barlow @fontsource/ibm-plex-mono next to it, run node shot.js, save the PNG on main under a new name and swap the filename in the build scripts and pages.
