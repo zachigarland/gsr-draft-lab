@@ -21,3 +21,6 @@ teams_build.py writes teams/<abbr>/, teams/index.html and draft-picks/index.html
 
 ## Share graphic
 og/og_template.html is the 1200x630 share graphic (og-dec3w.png on main). To refresh: edit the top 5, stats and date in the template, npm i @fontsource/bebas-neue @fontsource/barlow @fontsource/ibm-plex-mono next to it, run node shot.js, save the PNG on main under a new name and swap the filename in the build scripts and pages.
+
+## Stat comps
+statcomps/build_comps.py matches each prospect's current college season against every college season since 2006 by a player who reached the NBA (ESPN box scores from sportsdataverse on GitHub, which the workspace can download directly). Features: per-40 pts, oreb, dreb, ast, stl, blk, tov, TS%, 3PA rate, FT rate, FT% and 3P% (regressed), each z-scored within its season, plus height and draft-night age. Players drafted in the last two classes are left out of the pool because their NBA outcome is unknown. daily.py runs it (it re-downloads the current season first) and players_build.py renders the "Stat comps" section from statcomps/stat_comps.json. International prospects have no college data and get no section.

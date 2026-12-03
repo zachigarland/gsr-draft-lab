@@ -59,6 +59,7 @@ PAGE_CSS = """
 .comps>div{padding:10px 12px;border-left:1px solid var(--line);background:#fff}.comps>div:first-child{border-left:0}
 .comps span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
 .comps b{font-size:16px}
+.sct{display:inline-block;color:#fff;font-family:var(--mono);font-size:10.5px;letter-spacing:.5px;text-transform:uppercase;padding:2px 7px;border-radius:4px}.sctbl td{vertical-align:top}
 .side .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
 .side .card h3{margin-bottom:6px}
 .side a.pl{display:flex;gap:8px;align-items:center;padding:6px 0;text-decoration:none;color:var(--fg);border-top:1px solid var(--line)}
@@ -125,6 +126,27 @@ def stat_table(p, e):
     return (f'<div class="scrollx"><table class="tbl"><tr><th>2026-27</th>{th}</tr>'
             f'<tr><td>{esc(lg)}</td>{td}</tr>{per36}</table></div>')
 
+
+TIERC = {'Star': '#E2500A', 'Starter': '#1F5FA8', 'Rotation': '#1E8E4F', 'Bench': '#5A6878', 'Fringe': '#9AA6B2', 'Early career': '#7A5CC0'}
+def stat_comps_html(name, SC):
+    v = SC.get(name)
+    if not v or v.get('status') != 'ok': return ''
+    rows = ''
+    for c in v['comps']:
+        pk = f"No. {c['pick']} pick · " if c.get('pick') else ''
+        best = f", best {c['best_ppg']} ppg" if c.get('best_ppg') else ''
+        rows += (f'<tr><td class="num"><b>{int(c["sim"])}</b></td><td><b>{esc(c["name"])}</b><br><span class="small">{esc(c["college"])} {c["season"]-1}-{str(c["season"])[2:]} · {esc(c["ht"])} · age {c["age"]}</span></td>'
+                 f'<td>{esc(c["line"])}</td><td><span class="sct" style="background:{TIERC.get(c["tier"], "#999")}">{esc(c["tier"])}</span><br>'
+                 f'<span class="small">{pk}{c["nba_g"]} games, {c["nba_ppg"]} ppg{best}</span></td></tr>')
+    yr = v.get('season', '')
+    note = '' if yr == '2026-27' else f' He has not played this season, so this uses his {esc(yr)} numbers.'
+    return (f'<section class="sec"><h2>Stat comps</h2><p class="small">College seasons since 2006 that look most like his {esc(yr)} season '
+            f'({esc(v["season_line"])} in {v["games"]} games). Matched on size, age and per-40 production, '
+            f'with stats scaled to each season so older eras compare fairly. Only players who reached the NBA count. '
+            f'Match is out of 100.{note}</p>'
+            f'<div class="scrollx"><table class="tbl sctbl"><tr><th class="num">Match</th><th>Player</th><th>That college season</th><th>NBA result</th></tr>{rows}</table></div>'
+            f'<p class="small">These come from the numbers only. The comps above are mine from watching him.</p></section>')
+
 def player_page(p, ctx):
     R, TEAMS, E, LG, txt = ctx['R'], ctx['TEAMS'], ctx['E'], ctx['LG'], ctx['txt']
     r = R.get(p['name'], {})
@@ -178,6 +200,7 @@ def player_page(p, ctx):
     out.append(f'''<section class="sec"><h2>NBA comps</h2><div class="comps"><div><span>Ceiling</span><b>{esc(p.get("boom", ""))}</b></div>
       <div><span>Likely</span><b>{esc(p.get("proj", ""))}</b></div><div><span>Floor</span><b>{esc(p.get("bust", ""))}</b></div></div>
       {f"<p>{esc(r.get('why_comp'))}</p>" if r.get('why_comp') else ""}</section>''')
+    out.append(stat_comps_html(p['name'], ctx.get('SC', {})))
     if mv: out.append(f'<section class="sec"><h2>Board movement</h2><p>{esc(mv)}</p><p class="small">Written for the Nov 18 to 24 board update, so numbers in this note can trail the stat table above.</p></section>')
     # outlets
     rows = ''.join(f'<tr><td>{n}</td><td class="num">{esc(p[k])}</td></tr>' for k, n in OUTLETS if isinstance(p.get(k), (int, float)))
@@ -319,7 +342,7 @@ def build(out_root, txt, iso):
     TEAMS = ringer_patch.TEAMS
     board = sorted(load(W + 'board_current.json', []), key=lambda p: p['rank'])
     ctx = dict(R=load(W + 'reports_all.json', {}), TEAMS=TEAMS, E=load(W + 'espn_current.json', {}),
-               LG={g['name']: g for g in load(W + 'last_games.json', [])}, txt=txt, iso=iso, board=board,
+               LG={g['name']: g for g in load(W + 'last_games.json', [])}, SC=load(W + 'statcomps/stat_comps.json', {}), txt=txt, iso=iso, board=board,
                by_rank={p['rank']: p for p in board})
     pdir = os.path.join(out_root, 'players'); os.makedirs(pdir, exist_ok=True)
     keep = set()

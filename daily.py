@@ -52,6 +52,10 @@ games.sort(key=lambda x: -x['pts'])
 json.dump(games, open(W + 'last_games.json', 'w'), indent=1)
 print('last-game lines (from total deltas):'); [print(' ', g) for g in games[:12]]
 
+# stat comps (college seasons of NBA players, refreshes the current season from sportsdataverse)
+import subprocess
+_r = subprocess.run([sys.executable, W + 'statcomps/build_comps.py'], capture_output=True, text=True)
+print('stat comps:', (_r.stdout or _r.stderr).strip().splitlines()[-1:] )
 # player pages, players index and sitemap (static HTML for Google)
 import players_build
 players_build.build(W + 'site', today_txt, today_iso)
