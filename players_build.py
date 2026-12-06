@@ -6,8 +6,8 @@ import json, os, re, sys, html, unicodedata
 W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
 V = '20261125d'
-TIERNAME = {'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'W': 'Watchlist'}
-TIERDESC = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation / bench', 'D': 'Another year of college / G League', 'W': 'Watchlist'}
+TIERNAME = {'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'F': 'Tier F', 'W': 'Watchlist'}
+TIERDESC = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'F': 'Another year in college', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
            ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession')]
 
@@ -79,7 +79,7 @@ PAGE_CSS = """
   .strip{grid-template-columns:1fr 1fr}.strip>div:nth-child(3){border-left:0}.strip>div:nth-child(n+3){border-top:1px solid var(--line)}
   .grid2,.comps{grid-template-columns:1fr}.comps>div{border-left:0;border-top:1px solid var(--line)}.comps>div:first-child{border-top:0}}
 """
-TIERCOL = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#6B7A8C', 'W': '#7B61C9'}
+TIERCOL = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'F': '#6B7A8C', 'W': '#7B61C9'}
 
 def head(title, desc, url, depth, extra_ld):
     up = '../' * depth
@@ -318,7 +318,7 @@ def stats_page(rows, TEAMS, txt, iso):
   <div class="seg" id="s-pos"><button data-v="" aria-pressed="true">All</button><button data-v="G">Guards</button><button data-v="W">Wings</button><button data-v="B">Bigs</button></div>
   <div class="seg" id="s-lg"><button data-v="" aria-pressed="true">All leagues</button><button data-v="ncaa">College</button><button data-v="pro">Pro / intl</button></div>
   <div class="seg" id="s-mode"><button data-v="pg" aria-pressed="true">Per game</button><button data-v="36">Per 36</button></div>
-  <div class="ctl"><label for="s-tier">Tier</label><select id="s-tier"><option value="">All tiers</option><option>A</option><option>B</option><option>C</option><option>D</option><option value="W">Watchlist</option></select></div>
+  <div class="ctl"><label for="s-tier">Tier</label><select id="s-tier"><option value="">All tiers</option><option>A</option><option>B</option><option>C</option><option>D</option><option>F</option><option value="W">Watchlist</option></select></div>
   <div class="ctl"><label for="s-min">Min games</label><select id="s-min"><option value="0">Any</option><option value="3">3+</option><option value="5" selected>5+</option><option value="8">8+</option></select></div>
 </div>""")
     head_ = '<tr><th data-k="cmp" style="cursor:default"><span class="lab">Cmp</span></th><th data-k="rank" class="num">Rank</th><th data-k="name">Player</th><th data-k="pos">Pos</th><th data-k="age" class="num">Age</th>' + \

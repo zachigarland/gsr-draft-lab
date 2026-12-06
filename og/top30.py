@@ -13,8 +13,8 @@ if not os.path.isdir(FONTS):
 b = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])[:30]
 try: last = json.load(open(W + 'og/last_top30.json'))
 except Exception: last = {}
-TC = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#6B7A8C', 'W': '#7B61C9'}
-TD = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation / bench', 'D': 'Another year of college / G League'}
+TC = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'F': '#6B7A8C', 'W': '#7B61C9'}
+TD = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'F': 'Another year in college', 'W': 'Watchlist'}
 e = html.escape
 def team(t):
     c = TEAMS.get(t)
@@ -31,7 +31,7 @@ def row(p):
     return (f'<div class="r"><div class="bar" style="background:{TC[p["tier"]]}"></div><div class="n">{p["rank"]}</div>'
             f'<div class="t"><div class="nm">{e(p["name"])}{mv(p)}</div><div class="sb">{chip}{e(short)} · {e(p["pos"])}</div></div></div>')
 col1 = ''.join(row(p) for p in b[:15]); col2 = ''.join(row(p) for p in b[15:30])
-tiers = [t for t in 'ABCD' if any(p['tier'] == t for p in b)]
+tiers = [t for t in 'ABCDF' if any(p['tier'] == t for p in b)]
 legend = ''.join(f'<span><i style="background:{TC[t]}"></i>Tier {t}: {TD[t]}</span>' for t in tiers)
 F = FONTS
 page = f'''<!doctype html><html><head><meta charset="utf-8"><style>

@@ -122,10 +122,12 @@ import ringer_patch; ringer_patch.apply(h, json.load(open('/home/claude/work/rep
 import theme_patch; h = theme_patch.apply(h)
 import seo_patch; h = seo_patch.apply(h, json.load(open("/home/claude/work/board_current.json")), ISO, TXT)
 import tools_patch; h = tools_patch.apply(h)
-# tier labels (Dec 6)
+# tier labels and colors (Dec 6)
+h = h.replace('const TCOL = {A:"var(--tA)",B:"var(--tB)",C:"var(--tC)",D:"var(--tD)",W:"var(--tW)"};','const TCOL = {A:"var(--tA)",B:"var(--tB)",C:"var(--tC)",D:"var(--tD)",F:"var(--tF)",W:"var(--tW)"};')
+h = h.replace('--tD:#6B7A8C; --tW:#7B61C9;','--tD:#B07D2B; --tF:#6B7A8C; --tW:#7B61C9;')
 if 'const TIERS = {A:"All-Star upside"' in h:
     sub('const TIERS = {A:"All-Star upside",B:"Starters / key rotation",C:"Rotation / bench",D:"End of bench / stash",W:"Watchlist"};',
-        'const TIERS = {A:"All-Star / starter",B:"Starter / rotational piece",C:"Rotation / bench",D:"Another year of college / G League",W:"Watchlist"};')
+        'const TIERS = {A:"All-Star / starter",B:"Starter / rotational piece",C:"Rotation player",D:"Bench / end of roster",F:"Another year in college",W:"Watchlist"};')
 
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('ok', len(h), 'DB27', len(DB27))
