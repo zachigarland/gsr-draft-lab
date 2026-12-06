@@ -7,6 +7,7 @@ W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
 V = '20261125d'
 TIERNAME = {'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'W': 'Watchlist'}
+TIERDESC = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation / bench', 'D': 'Another year of college / G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
            ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession')]
 
@@ -175,7 +176,7 @@ def player_page(p, ctx):
     mv = p.get('move') or ''
     mvhead = re.match(r'^(Up \d+ since Nov 18|Down \d+ since Nov 18|Holds|New)', mv)
     out.append(f'''<div class="strip">
-      <div><span class="lab">Gar rank</span><b>No. {p["rank"]}</b><span class="s">{TIERNAME.get(tier, tier)}</span></div>
+      <div><span class="lab">Gar rank</span><b>No. {p["rank"]}</b><span class="s">{TIERNAME.get(tier, tier)}: {TIERDESC.get(tier, "")}</span></div>
       <div><span class="lab">Outlet consensus</span><b>{f"{cons:.1f}" if isinstance(cons, (int, float)) else "-"}</b><span class="s">{p.get("outlets") or 0} outlets ranked him</span></div>
       <div><span class="lab">Gar vs outlets</span><b class="{"up" if (delta or 0) > 0 else "down" if (delta or 0) < 0 else ""}">{f"{delta:+.1f}" if isinstance(delta, (int, float)) else "-"}</b><span class="s">+ means I have him higher</span></div>
       <div><span class="lab">Movement</span><b style="font-size:22px">{esc(mvhead.group(1) if mvhead else "-")}</b><span class="s">board update {esc(txt)}</span></div></div>''')

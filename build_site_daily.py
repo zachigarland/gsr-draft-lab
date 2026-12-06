@@ -122,6 +122,11 @@ import ringer_patch; ringer_patch.apply(h, json.load(open('/home/claude/work/rep
 import theme_patch; h = theme_patch.apply(h)
 import seo_patch; h = seo_patch.apply(h, json.load(open("/home/claude/work/board_current.json")), ISO, TXT)
 import tools_patch; h = tools_patch.apply(h)
+# tier labels (Dec 6)
+if 'const TIERS = {A:"All-Star upside"' in h:
+    sub('const TIERS = {A:"All-Star upside",B:"Starters / key rotation",C:"Rotation / bench",D:"End of bench / stash",W:"Watchlist"};',
+        'const TIERS = {A:"All-Star / starter",B:"Starter / rotational piece",C:"Rotation / bench",D:"Another year of college / G League",W:"Watchlist"};')
+
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('ok', len(h), 'DB27', len(DB27))
 h = open('/home/claude/work/site/index.html').read()
