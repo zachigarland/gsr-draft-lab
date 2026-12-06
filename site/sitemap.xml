@@ -241,17 +241,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/amari-allen/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/braylon-mullins/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/stefan-joksimovic/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/amari-allen/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -326,27 +326,22 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/dylan-mingo/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/davis-fogle/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/malachi-moreno/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/daniel-jacobsen/</loc>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/dylan-mingo/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/tyler-tanner/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/davis-fogle/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -357,6 +352,11 @@
   </url>
   <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/matas-vokietaitis/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/daniel-jacobsen/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -411,7 +411,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/jj-andrews/</loc>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/paul-mcneil/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -421,12 +421,12 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/klark-reithauser/</loc>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/jj-andrews/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/paul-mcneil/</loc>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/klark-reithauser/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -456,6 +456,11 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/milan-momcilovic/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/flory-bidunga/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -472,11 +477,6 @@
   </url>
   <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/shelton-henderson/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/milan-momcilovic/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -516,6 +516,16 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/stefan-vaaks/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/moustapha-thiam/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/cheickh-niang/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -531,16 +541,6 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/stefan-vaaks/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/moustapha-thiam/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/arafan-diane/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -551,17 +551,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/deron-rippey-jr/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/john-blackwell/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/juke-harris/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/deron-rippey-jr/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -596,7 +596,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/miles-byrd/</loc>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/nigel-james/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -611,7 +611,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/nigel-james/</loc>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/miles-byrd/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
   </url>
