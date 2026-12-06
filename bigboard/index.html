@@ -93,7 +93,7 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 let BOARD=[], BY={};
 let S = {title:"My 2027 Big Board", items:[], customs:[]}; // items: {k:"p",id} | {k:"t",label}
 let VIEW = false;
-const TIERNAME = {A:"Tier A",B:"Tier B",C:"Tier C",D:"Tier D",W:"Watchlist"};
+const TIERNAME = {A:"Tier A",B:"Tier B",C:"Tier C",D:"Tier D",F:"Tier F",W:"Watchlist"};
 const P = id => BY[id] || S.customs.find(c=>c.id===id);
 const onBoard = () => new Set(S.items.filter(i=>i.k==="p").map(i=>i.id));
 const save = () => { if(!VIEW) GSR.store.set("gsrBoard", S); };

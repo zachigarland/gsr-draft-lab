@@ -1,7 +1,7 @@
 :root{
   --ink:#FFFFFF; --panel:#F6F8FB; --panel-2:#EDF1F6; --line:#DCE3EB; --navy:#0B2239; --blue:#1F5FA8;
   --fg:#0E1A26; --muted:#5A6878; --accent:#E2500A; --accent-soft:rgba(226,80,10,.09);
-  --tA:#E2500A; --tB:#1F5FA8; --tC:#2E8B57; --tD:#6B7A8C; --tW:#7B61C9;
+  --tA:#E2500A; --tB:#1F5FA8; --tC:#2E8B57; --tD:#B07D2B; --tF:#6B7A8C; --tW:#7B61C9;
   --up:#1E8E4F; --down:#C8382E;
   --display:"Bebas Neue","Oswald",Impact,"Arial Narrow",sans-serif;
   --body:"Barlow","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -55,7 +55,7 @@ h3{font-family:var(--display);font-weight:400;font-size:22px;color:var(--navy);m
 .nba{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:26px;padding:0 6px;border-radius:5px;font-family:var(--display);font-size:16px;letter-spacing:.5px;color:#fff;flex:0 0 auto}
 .tm{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:20px;padding:0 5px;border-radius:4px;font-family:var(--mono);font-size:10.5px;font-weight:500;flex:0 0 auto}
 .tier{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:4px;color:#fff;font-family:var(--display);font-size:14px;flex:0 0 auto}
-.tier.A{background:var(--tA)}.tier.B{background:var(--tB)}.tier.C{background:var(--tC)}.tier.D{background:var(--tD)}.tier.W{background:var(--tW)}.tier.X{background:#999}
+.tier.A{background:var(--tA)}.tier.B{background:var(--tB)}.tier.C{background:var(--tC)}.tier.D{background:var(--tD)}.tier.F{background:var(--tF)}.tier.W{background:var(--tW)}.tier.X{background:#999}
 .pname{font-weight:700}
 .pmeta{font-size:12.5px;color:var(--muted)}
 .sline{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
