@@ -476,57 +476,55 @@
 {
 "rank": 9,
 "tier": "B",
-"name": "Braylon Mullins",
-"team": "UConn",
-"cls": "So",
-"pos": "SG",
-"ht": "6'6\"",
-"wt": "196",
-"age": 21.2,
-"espn": 8,
-"br": 12,
-"cbs": 8,
-"ndr": 17,
-"note": "One of the best shooters in the class. Great off-ball mover. NCAA tournament shotmaking gave him momentum.",
-"swing": "Freshman line was 12.0 PPG, 42% FG, 33% 3PT. Has to show he is more than a shooting specialist.",
-"boom": "Danny Green",
-"proj": "Gary Trent Jr.",
-"bust": "Sam Merrill",
-"stats": "2025-26 (Fr.): 12.0 PPG, 3.5 RPG, 1.4 APG, 2.2 3PM per game, 42 FG%, 33 3P%, 28+ mpg. Starter on the national runner-up.",
+"name": "Motiejus Krivas",
+"team": "Arizona",
+"cls": "Sr",
+"pos": "C",
+"ht": "7'2\"",
+"wt": "260",
+"age": 22.6,
+"espn": 7,
+"br": 19,
+"cbs": 16,
+"ndr": 12,
+"note": "Rock solid center. Rebounds, anchors the paint, efficient finisher, 77% career FT shooter. Very safe.",
+"swing": "Not a run-and-jump athlete. Ceiling is a starting-caliber backup big.",
+"boom": "Zydrunas Ilgauskas",
+"proj": "Jusuf Nurkic",
+"bust": "Aron Baynes",
+"stats": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
 "outlets": 7,
 "consensus": 15.0,
-"delta": 6.0,
-"depth": "Starting SG next to PG Silas Demary Jr. UConn five (RotoWire): Demary, Mullins, Jayden Ross, Nikolas Khamenia, Najai Hines. Can slide to the 3.",
-"prev": "2025-26 (Fr.): 12.0 PPG, 3.5 RPG, 1.4 APG, 2.2 3PM per game, 42 FG%, 33 3P%, 28+ mpg. Starter on the national runner-up.",
-"outlook": "CT Insider: Big East preseason Player of the Year contender. Yahoo/Hartford Courant: Demary and Mullins will eat most of the minutes at the one and two.",
+"delta": 2.0,
+"depth": "Starting C, senior. Only returning big with Awaka and Peat gone.",
+"prev": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
+"outlook": "Arizona Desert Swarm: anchor of the No. 2 KenPom defense on a Final Four team.",
 "src": [
-"https://www.rotowire.com/cbasketball/article/college-basketball-team-preview-no-3-uconn-huskies-135858",
-"https://www.ctinsider.com/sports/uconn-mens-basketball/article/uconn-huskies-basketball-roster-transfer-portal-22217757.php",
-"https://sports.yahoo.com/articles/where-uconn-men-basketball-roster-212500991.html",
-"https://uconnhuskies.com/sports/mens-basketball/roster/colben-landrew/15799",
+"https://www.azdesertswarm.com/basketball/79000/arizona-wildcats-mens-basketball-motiejus-krivas-return-2027-final-four-ncaa-tournament-big12-tommy-lloyd",
+"https://espn.com/mens-college-basketball/story/_/id/48610808/motiejus-krivas-returning-arizona-final-four-run",
 "tankathon.com/2027/mock_draft",
 "hoopobsession.com/2027NBADraft.html"
 ],
-"tk": 10,
-"ts": 0.544,
-"usg": 22.4,
-"bpm": 6.8,
-"ho": 17,
-"ws": "6'7\"",
-"prev_rank": 10,
-"fs": 33,
-"early": "ESPN through Dec 5: 17.6 pts, 2.8 reb, 1.5 ast, 0.2 blk, 39.4 FG%, 36.5% from three (27-74), 58.0 TS% (8 GP, 27.6 min).",
-"move": "Up 1 since Nov 18. 29 points on 6-15 from three in his latest game, now 20.8 a game and 38% from three on 50 attempts.",
+"tk": 23,
+"ts": 0.638,
+"usg": 17.9,
+"bpm": 10.9,
+"ho": 19,
+"ws": "",
+"prev_rank": 7,
+"fs": 9,
+"early": "ESPN through Dec 5: 18.8 pts, 9.9 reb, 2.3 ast, 2.6 blk, 68.8 FG%, 44.4% from three (4-9), 74.4 TS% (10 GP, 28.4 min). Career-high 30 on 10-13 vs Cal Poly. 16, 12 and 3 blocks at Auburn.",
+"move": "Down 2 since Nov 18. Back up two after 31 points and 17 rebounds in his latest game. 19.5 points and 9.9 rebounds on 72.4 FG%. Age still caps how high a senior goes. Up 9 in the Dec 6 update.",
 "sl": {
-"g": 8,
-"pts": 17.6,
-"reb": 2.8,
-"ast": 1.5,
-"blk": 0.2,
+"g": 10,
+"pts": 18.8,
+"reb": 9.9,
+"ast": 2.3,
+"blk": 2.6,
 "stl": 0.6,
-"fg": 39.4,
-"ft": 80.0,
-"tp": 36.5,
+"fg": 68.8,
+"ft": 75.4,
+"tp": 44.4,
 "lg": "NCAA"
 }
 },
@@ -577,7 +575,7 @@
 "prev_rank": 12,
 "fs": 2,
 "early": "RealGM through Nov 22: 5.6 pts, 1.7 reb, 1.6 ast, 39.8 FG%, 26.7% from three in 13.7 min (21 GP, all competitions). EuroLeague alone: 4.9 pts on 31.6 FG% and 25% from three (11 GP). ACB: 7.0 pts on 50 FG% (9 GP).",
-"move": "Up 2 since Nov 18. 21 games across EuroLeague and ACB now: 5.6 points on 39.8 FG% and 26.7% from three. The ACB line (7 points on 50%) is better than the EuroLeague one. Still 2nd on ESPN and NDR, still the biggest gap on the board.",
+"move": "Up 2 since Nov 18. 21 games across EuroLeague and ACB now: 5.6 points on 39.8 FG% and 26.7% from three. The ACB line (7 points on 50%) is better than the EuroLeague one. Still 2nd on ESPN and NDR, still the biggest gap on the board. Up 1 in the Dec 6 update.",
 "sl": {
 "g": 21,
 "pts": 5.6,
@@ -593,6 +591,63 @@
 },
 {
 "rank": 11,
+"tier": "B",
+"name": "Braylon Mullins",
+"team": "UConn",
+"cls": "So",
+"pos": "SG",
+"ht": "6'6\"",
+"wt": "196",
+"age": 21.2,
+"espn": 8,
+"br": 12,
+"cbs": 8,
+"ndr": 17,
+"note": "One of the best shooters in the class. Great off-ball mover. NCAA tournament shotmaking gave him momentum.",
+"swing": "Freshman line was 12.0 PPG, 42% FG, 33% 3PT. Has to show he is more than a shooting specialist.",
+"boom": "Danny Green",
+"proj": "Gary Trent Jr.",
+"bust": "Sam Merrill",
+"stats": "2025-26 (Fr.): 12.0 PPG, 3.5 RPG, 1.4 APG, 2.2 3PM per game, 42 FG%, 33 3P%, 28+ mpg. Starter on the national runner-up.",
+"outlets": 7,
+"consensus": 15.0,
+"delta": 6.0,
+"depth": "Starting SG next to PG Silas Demary Jr. UConn five (RotoWire): Demary, Mullins, Jayden Ross, Nikolas Khamenia, Najai Hines. Can slide to the 3.",
+"prev": "2025-26 (Fr.): 12.0 PPG, 3.5 RPG, 1.4 APG, 2.2 3PM per game, 42 FG%, 33 3P%, 28+ mpg. Starter on the national runner-up.",
+"outlook": "CT Insider: Big East preseason Player of the Year contender. Yahoo/Hartford Courant: Demary and Mullins will eat most of the minutes at the one and two.",
+"src": [
+"https://www.rotowire.com/cbasketball/article/college-basketball-team-preview-no-3-uconn-huskies-135858",
+"https://www.ctinsider.com/sports/uconn-mens-basketball/article/uconn-huskies-basketball-roster-transfer-portal-22217757.php",
+"https://sports.yahoo.com/articles/where-uconn-men-basketball-roster-212500991.html",
+"https://uconnhuskies.com/sports/mens-basketball/roster/colben-landrew/15799",
+"tankathon.com/2027/mock_draft",
+"hoopobsession.com/2027NBADraft.html"
+],
+"tk": 10,
+"ts": 0.544,
+"usg": 22.4,
+"bpm": 6.8,
+"ho": 17,
+"ws": "6'7\"",
+"prev_rank": 10,
+"fs": 33,
+"early": "ESPN through Dec 5: 17.6 pts, 2.8 reb, 1.5 ast, 0.2 blk, 39.4 FG%, 36.5% from three (27-74), 58.0 TS% (8 GP, 27.6 min).",
+"move": "Down 1 since Nov 18. 29 points on 6-15 from three in his latest game, now 20.8 a game and 38% from three on 50 attempts. Down 1 in the Dec 6 update.",
+"sl": {
+"g": 8,
+"pts": 17.6,
+"reb": 2.8,
+"ast": 1.5,
+"blk": 0.2,
+"stl": 0.6,
+"fg": 39.4,
+"ft": 80.0,
+"tp": 36.5,
+"lg": "NCAA"
+}
+},
+{
+"rank": 12,
 "tier": "B",
 "name": "Amari Allen",
 "team": "Alabama",
@@ -632,7 +687,7 @@
 "prev_rank": 9,
 "fs": 24,
 "early": "ESPN through Dec 5: 14.1 pts, 5.8 reb, 5.6 ast, 0.6 blk, 42.7 FG%, 38.9% from three (14-36), 62.4 TS% (9 GP, 27.8 min). Triple-double (16-13-11) vs Arkansas State.",
-"move": "Down 2 since Nov 18. Alabama has not played since the last update. Still 16.2 points and 6 assists on 74 TS%. Down 2 in the Dec 6 update.",
+"move": "Down 3 since Nov 18. Alabama has not played since the last update. Still 16.2 points and 6 assists on 74 TS%. Down 3 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 14.1,
@@ -643,62 +698,6 @@
 "fg": 42.7,
 "ft": 80.3,
 "tp": 38.9,
-"lg": "NCAA"
-}
-},
-{
-"rank": 12,
-"tier": "B",
-"name": "Obinna Ekezie Jr.",
-"team": "Louisville",
-"cls": "Fr",
-"pos": "C",
-"ht": "7'2\"",
-"wt": "240",
-"age": 19.1,
-"espn": 12,
-"br": 15,
-"cbs": null,
-"ndr": 6,
-"note": "7'2\" freshman who reclassified into 2026 and joined Louisville a year early. Weak-side rim protector who has already made 4 of 7 threes. Had shoulder surgery earlier in 2026 (ESPN).",
-"swing": "Minutes. He is behind Bidunga, and the offense beyond lobs, putbacks and spot threes is unproven.",
-"boom": "Myles Turner",
-"proj": "Mo Bamba",
-"bust": "Kai Jones",
-"stats": "HS junior (reclassified to 2026): 12.4 PPG, 7.8 RPG, 1.8 BPG, 60% FG. Basketball Without Borders Defensive MVP.",
-"outlets": 4,
-"consensus": 13.8,
-"delta": 1.8,
-"depth": "Top reserve at C behind the starters (CBS, Sept 2026).",
-"prev": "HS junior (reclassified to 2026): 12.4 PPG, 7.8 RPG, 1.8 BPG, 60% FG. Basketball Without Borders Defensive MVP.",
-"outlook": "CBS (Isaac Trotter): elite weak-side rim protector with excellent shot-block timing, can be one of the ACC's top backup centers. Little offense beyond lobs and putbacks.",
-"src": [
-"https://www.rotowire.com/cbasketball/article/college-basketball-team-preview-no-8-louisville-cardinals-136235",
-"https://www.cbssports.com/college-basketball/news/louisville-basketball-2026-27-roster-starting-lineup",
-"gocards.com/roster/obinna-ekezie-jr",
-"espn.com (Ekezie commit)",
-"cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
-],
-"tk": null,
-"ts": null,
-"usg": null,
-"bpm": null,
-"ho": null,
-"ws": "",
-"prev_rank": 15,
-"fs": 22,
-"early": "ESPN through Dec 5: 5.0 pts, 3.1 reb, 0.1 ast, 1.0 blk, 46.2 FG%, 26.3% from three (5-19), 53.3 TS% (10 GP, 13.6 min). 20 and 13 vs Morehead State.",
-"move": "Up 3 since Nov 18. Passes Ngongba. A 7-2 freshman with rim protection and a 36.4% three (4-11) is the safer NBA skill set than Ngongba's, which looked a lot thinner live.",
-"sl": {
-"g": 10,
-"pts": 5.0,
-"reb": 3.1,
-"ast": 0.1,
-"blk": 1.0,
-"stl": 0.0,
-"fg": 46.2,
-"ft": 50.0,
-"tp": 26.3,
 "lg": "NCAA"
 }
 },
@@ -762,61 +761,6 @@
 {
 "rank": 14,
 "tier": "B",
-"name": "Motiejus Krivas",
-"team": "Arizona",
-"cls": "Sr",
-"pos": "C",
-"ht": "7'2\"",
-"wt": "260",
-"age": 22.6,
-"espn": 7,
-"br": 19,
-"cbs": 16,
-"ndr": 12,
-"note": "Rock solid center. Rebounds, anchors the paint, efficient finisher, 77% career FT shooter. Very safe.",
-"swing": "Not a run-and-jump athlete. Ceiling is a starting-caliber backup big.",
-"boom": "Zydrunas Ilgauskas",
-"proj": "Jusuf Nurkic",
-"bust": "Aron Baynes",
-"stats": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
-"outlets": 7,
-"consensus": 15.0,
-"delta": 2.0,
-"depth": "Starting C, senior. Only returning big with Awaka and Peat gone.",
-"prev": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
-"outlook": "Arizona Desert Swarm: anchor of the No. 2 KenPom defense on a Final Four team.",
-"src": [
-"https://www.azdesertswarm.com/basketball/79000/arizona-wildcats-mens-basketball-motiejus-krivas-return-2027-final-four-ncaa-tournament-big12-tommy-lloyd",
-"https://espn.com/mens-college-basketball/story/_/id/48610808/motiejus-krivas-returning-arizona-final-four-run",
-"tankathon.com/2027/mock_draft",
-"hoopobsession.com/2027NBADraft.html"
-],
-"tk": 23,
-"ts": 0.638,
-"usg": 17.9,
-"bpm": 10.9,
-"ho": 19,
-"ws": "",
-"prev_rank": 7,
-"fs": 9,
-"early": "ESPN through Dec 5: 18.8 pts, 9.9 reb, 2.3 ast, 2.6 blk, 68.8 FG%, 44.4% from three (4-9), 74.4 TS% (10 GP, 28.4 min). Career-high 30 on 10-13 vs Cal Poly. 16, 12 and 3 blocks at Auburn.",
-"move": "Down 7 since Nov 18. Back up two after 31 points and 17 rebounds in his latest game. 19.5 points and 9.9 rebounds on 72.4 FG%. Age still caps how high a senior goes. Up 4 in the Dec 6 update.",
-"sl": {
-"g": 10,
-"pts": 18.8,
-"reb": 9.9,
-"ast": 2.3,
-"blk": 2.6,
-"stl": 0.6,
-"fg": 68.8,
-"ft": 75.4,
-"tp": 44.4,
-"lg": "NCAA"
-}
-},
-{
-"rank": 15,
-"tier": "B",
 "name": "Colben Landrew",
 "team": "UConn",
 "cls": "Fr",
@@ -858,7 +802,7 @@
 "prev_rank": 21,
 "fs": 7,
 "early": "ESPN through Dec 5: 10.2 pts, 7.0 reb, 2.0 ast, 0.4 blk, 39.7 FG%, 19.2% from three (5-26), 51.3 TS% (8 GP, 29.1 min).",
-"move": "Up 6 since Nov 18. 10.2 points, 7.0 rebounds and 2.0 assists on 51.3 TS% through 8 games. Up 4 in the Dec 6 update.",
+"move": "Up 7 since Nov 18. 10.2 points, 7.0 rebounds and 2.0 assists on 51.3 TS% through 8 games. Up 5 in the Dec 6 update.",
 "sl": {
 "g": 8,
 "pts": 10.2,
@@ -873,7 +817,7 @@
 }
 },
 {
-"rank": 16,
+"rank": 15,
 "tier": "B",
 "name": "Tounde Yessoufou",
 "team": "St. John's",
@@ -912,7 +856,7 @@
 "prev_rank": 20,
 "fs": 57,
 "early": "ESPN through Dec 5: 14.2 pts, 6.5 reb, 1.3 ast, 1.2 blk, 48.1 FG%, 36.7% from three (18-49), 60.1 TS% (10 GP, 24.8 min).",
-"move": "Up 4 since Nov 18. Passes Tanner. 16.2 points, 7.4 rebounds and 44% from three. A 6-5 wing with that strength translates more easily than a 6-0 guard.",
+"move": "Up 5 since Nov 18. Passes Tanner. 16.2 points, 7.4 rebounds and 44% from three. A 6-5 wing with that strength translates more easily than a 6-0 guard.",
 "sl": {
 "g": 10,
 "pts": 14.2,
@@ -950,7 +894,7 @@
 "tankathon.com/2027/mock_draft",
 "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
 ],
-"rank": 17,
+"rank": 16,
 "tier": "B",
 "tk": 37,
 "ts": 0.578,
@@ -965,7 +909,7 @@
 "prev_rank": 23,
 "fs": null,
 "early": "ESPN through Dec 5: 23.0 pts, 5.1 reb, 3.3 ast, 0.7 blk, 53.6 FG%, 29.6% from three (8-27), 64.6 TS% (9 GP, 27.2 min). Career-high 46 on 14-21 shooting and 16-20 at the line in the 99-78 win at No. 5 Duke on Nov 17, the most ever by a visiting player at Cameron Indoor.",
-"move": "Up 6 since Nov 18. Passes Tanner. 23.5 a game including the 46 at Duke. Age still caps him, but he is a 6-7 shot maker and Tanner is a 6-0 guard shooting 20% from three.",
+"move": "Up 7 since Nov 18. Passes Tanner. 23.5 a game including the 46 at Duke. Age still caps him, but he is a 6-7 shot maker and Tanner is a 6-0 guard shooting 20% from three.",
 "sl": {
 "g": 9,
 "pts": 23.0,
@@ -980,7 +924,7 @@
 }
 },
 {
-"rank": 18,
+"rank": 17,
 "tier": "B",
 "name": "Ethan Brown",
 "team": "Illinois",
@@ -1020,7 +964,7 @@
 "prev_rank": 27,
 "fs": null,
 "early": "ESPN through Dec 5: 13.0 pts, 5.6 reb, 4.2 ast, 0.0 blk, 63.2 FG%, 53.1% from three (26-49), 83.3 TS% (9 GP, 26.1 min).",
-"move": "Up 9 since Nov 18. New. A first-rounder on my board. 12.3 points, 6.3 rebounds, 4.5 assists and 1.7 steals as a 6-4 freshman starter for Illinois, on 60 FG%, 48.6% from three (17-35) and 10-10 inside the arc. About 80 TS%. Career-high 26 vs Eastern Illinois with his first seven threes. A guard who shoots, passes and rebounds translates, but he needs to hold it in Big Ten play. Up 4 in the Dec 6 update.",
+"move": "Up 10 since Nov 18. New. A first-rounder on my board. 12.3 points, 6.3 rebounds, 4.5 assists and 1.7 steals as a 6-4 freshman starter for Illinois, on 60 FG%, 48.6% from three (17-35) and 10-10 inside the arc. About 80 TS%. Career-high 26 vs Eastern Illinois with his first seven threes. A guard who shoots, passes and rebounds translates, but he needs to hold it in Big Ten play. Up 5 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 13.0,
@@ -1035,7 +979,7 @@
 }
 },
 {
-"rank": 19,
+"rank": 18,
 "tier": "B",
 "name": "Hugo Yimga-Moukouri",
 "team": "Nanterre 92 (France)",
@@ -1080,7 +1024,7 @@
 "prev_rank": 19,
 "fs": 30,
 "early": "RealGM through Nov 22: 10.9 pts, 5.5 reb, 45 FG%, 31.4% from three, 74.4 FT% in 23.3 min (14 GP, Betclic ELITE and Basketball Champions League). Pro career-high 22 at Dijon on Nov 15.",
-"move": "Holds since Nov 18. Passes Tanner. 10.9 points and 5.5 rebounds against grown men in France and the BCL at 19 counts more than college production at 20. Down 5 in the Dec 6 update.",
+"move": "Up 1 since Nov 18. Passes Tanner. 10.9 points and 5.5 rebounds against grown men in France and the BCL at 19 counts more than college production at 20. Down 4 in the Dec 6 update.",
 "sl": {
 "g": 14,
 "pts": 10.9,
@@ -1095,7 +1039,7 @@
 }
 },
 {
-"rank": 20,
+"rank": 19,
 "tier": "B",
 "name": "Caleb Gaskins",
 "team": "Miami",
@@ -1138,7 +1082,7 @@
 "prev_rank": 24,
 "fs": 31,
 "early": "ESPN through Dec 5: 11.3 pts, 5.0 reb, 1.9 ast, 0.1 blk, 46.8 FG%, 38.2% from three (13-34), 57.8 TS% (9 GP, 24.1 min).",
-"move": "Up 4 since Nov 18. 11.3 points, 5.0 rebounds and 1.9 assists on 57.8 TS% through 9 games.",
+"move": "Up 5 since Nov 18. 11.3 points, 5.0 rebounds and 1.9 assists on 57.8 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 11.3,
@@ -1153,7 +1097,7 @@
 }
 },
 {
-"rank": 21,
+"rank": 20,
 "tier": "B",
 "name": "Brandon McCoy",
 "team": "Michigan",
@@ -1199,11 +1143,11 @@
 "prev_rank": 82,
 "fs": 12,
 "early": "Torn right ACL. Out for the season per ESPN and B/R.",
-"move": "Up 61 since Nov 18. Moves into the late first round on talent, even with the lost season. Torn right ACL, out for the season. 2027 eligibility depends on whether he declares after a lost year. Flag.",
+"move": "Up 62 since Nov 18. Moves into the late first round on talent, even with the lost season. Torn right ACL, out for the season. 2027 eligibility depends on whether he declares after a lost year. Flag.",
 "sl": null
 },
 {
-"rank": 22,
+"rank": 21,
 "tier": "B",
 "name": "Thomas Haugh",
 "team": "Florida",
@@ -1243,7 +1187,7 @@
 "prev_rank": 8,
 "fs": 41,
 "early": "ESPN through Dec 5: 16.1 pts, 6.9 reb, 2.4 ast, 0.7 blk, 54.8 FG%, 51.2% from three (22-43), 70.7 TS% (9 GP, 34.0 min). 19, 10 and 0 turnovers vs Miami.",
-"move": "Down 14 since Nov 18. Slides behind Gaskins, Landrew, McCoy and Krivas. 51.4% from three is great, but he is 23. Seniors get capped no matter the production.",
+"move": "Down 13 since Nov 18. Slides behind Gaskins, Landrew, McCoy and Krivas. 51.4% from three is great, but he is 23. Seniors get capped no matter the production.",
 "sl": {
 "g": 9,
 "pts": 16.1,
@@ -1258,7 +1202,7 @@
 }
 },
 {
-"rank": 23,
+"rank": 22,
 "tier": "B",
 "name": "Patrick Ngongba II",
 "team": "Duke",
@@ -1299,7 +1243,7 @@
 "prev_rank": 14,
 "fs": 6,
 "early": "ESPN through Dec 5: 16.2 pts, 7.3 reb, 3.2 ast, 2.3 blk, 61.3 FG%, 25.0% from three (4-16), 69.0 TS% (9 GP, 27.3 min). About 7 pts, 4 reb and 3 blk in the 99-78 home loss to Illinois (worked out from his averages before and after). 11, 7, 6 ast and 4 blk vs Michigan State.",
-"move": "Down 9 since Nov 18. Back up three after 17 points, 11 rebounds and 5 assists. Passes Sadler, Richmond and Mingo. 15.7 points and 7.9 rebounds on 62.3 FG%.",
+"move": "Down 8 since Nov 18. Back up three after 17 points, 11 rebounds and 5 assists. Passes Sadler, Richmond and Mingo. 15.7 points and 7.9 rebounds on 62.3 FG%.",
 "sl": {
 "g": 9,
 "pts": 16.2,
@@ -1346,7 +1290,7 @@
 "hoopobsession.com/2027NBADraft.html",
 "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
 ],
-"rank": 24,
+"rank": 23,
 "tier": "B",
 "ho": 35,
 "ws": "",
@@ -1356,7 +1300,7 @@
 "prev_rank": 34,
 "fs": 25,
 "early": "ESPN through Dec 5: 17.7 pts, 2.2 reb, 5.1 ast, 0.0 blk, 40.6 FG%, 21.1% from three (12-57), 51.9 TS% (9 GP, 28.3 min).",
-"move": "Up 10 since Nov 18. Moves up on scoring and playmaking: 20.5 points and 5.2 assists. Data flag: 10-42 from three and 54 TS% as a 6-0 guard, which is the profile that has struggled to translate.",
+"move": "Up 11 since Nov 18. Moves up on scoring and playmaking: 20.5 points and 5.2 assists. Data flag: 10-42 from three and 54 TS% as a 6-0 guard, which is the profile that has struggled to translate.",
 "sl": {
 "g": 9,
 "pts": 17.7,
@@ -1371,7 +1315,7 @@
 }
 },
 {
-"rank": 25,
+"rank": 24,
 "tier": "B",
 "name": "Billy Richmond III",
 "team": "Arkansas",
@@ -1413,7 +1357,7 @@
 "prev_rank": 44,
 "fs": 51,
 "early": "ESPN through Dec 5: 15.0 pts, 5.8 reb, 3.7 ast, 1.1 blk, 53.1 FG%, 41.7% from three (10-24), 61.2 TS% (9 GP, 31.9 min).",
-"move": "Up 19 since Nov 18. Big jump. 15 points on 62.5 FG%, 53.8% from three and 61.2 TS% as a 6-6 wing. Efficient wings who defend get drafted.",
+"move": "Up 20 since Nov 18. Big jump. 15 points on 62.5 FG%, 53.8% from three and 61.2 TS% as a 6-6 wing. Efficient wings who defend get drafted.",
 "sl": {
 "g": 9,
 "pts": 15.0,
@@ -1428,7 +1372,7 @@
 }
 },
 {
-"rank": 26,
+"rank": 25,
 "tier": "B",
 "name": "Matas Vokietaitis",
 "team": "Texas",
@@ -1468,7 +1412,7 @@
 "prev_rank": 42,
 "fs": 36,
 "early": "ESPN through Dec 5: 19.2 pts, 9.0 reb, 0.6 ast, 0.7 blk, 67.4 FG%, 0.0% from three (0-1), 70.1 TS% (9 GP, 25.4 min). 9-9 shooting in the opener, 26 and 9 vs Grambling.",
-"move": "Up 16 since Nov 18. 19.2 points, 9.0 rebounds and 0.6 assists on 70.1 TS% through 9 games. Up 9 in the Dec 6 update.",
+"move": "Up 17 since Nov 18. 19.2 points, 9.0 rebounds and 0.6 assists on 70.1 TS% through 9 games. Up 10 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 19.2,
@@ -1479,6 +1423,62 @@
 "fg": 67.4,
 "ft": 67.9,
 "tp": 0.0,
+"lg": "NCAA"
+}
+},
+{
+"rank": 26,
+"tier": "C",
+"name": "Obinna Ekezie Jr.",
+"team": "Louisville",
+"cls": "Fr",
+"pos": "C",
+"ht": "7'2\"",
+"wt": "240",
+"age": 19.1,
+"espn": 12,
+"br": 15,
+"cbs": null,
+"ndr": 6,
+"note": "7'2\" freshman who reclassified into 2026 and joined Louisville a year early. Weak-side rim protector who has already made 4 of 7 threes. Had shoulder surgery earlier in 2026 (ESPN).",
+"swing": "Minutes. He is behind Bidunga, and the offense beyond lobs, putbacks and spot threes is unproven.",
+"boom": "Myles Turner",
+"proj": "Mo Bamba",
+"bust": "Kai Jones",
+"stats": "HS junior (reclassified to 2026): 12.4 PPG, 7.8 RPG, 1.8 BPG, 60% FG. Basketball Without Borders Defensive MVP.",
+"outlets": 4,
+"consensus": 13.8,
+"delta": 1.8,
+"depth": "Top reserve at C behind the starters (CBS, Sept 2026).",
+"prev": "HS junior (reclassified to 2026): 12.4 PPG, 7.8 RPG, 1.8 BPG, 60% FG. Basketball Without Borders Defensive MVP.",
+"outlook": "CBS (Isaac Trotter): elite weak-side rim protector with excellent shot-block timing, can be one of the ACC's top backup centers. Little offense beyond lobs and putbacks.",
+"src": [
+"https://www.rotowire.com/cbasketball/article/college-basketball-team-preview-no-8-louisville-cardinals-136235",
+"https://www.cbssports.com/college-basketball/news/louisville-basketball-2026-27-roster-starting-lineup",
+"gocards.com/roster/obinna-ekezie-jr",
+"espn.com (Ekezie commit)",
+"cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": 15,
+"fs": 22,
+"early": "ESPN through Dec 5: 5.0 pts, 3.1 reb, 0.1 ast, 1.0 blk, 46.2 FG%, 26.3% from three (5-19), 53.3 TS% (10 GP, 13.6 min). 20 and 13 vs Morehead State.",
+"move": "Down 11 since Nov 18. 5.0 points and 3.1 rebounds in 13.6 minutes through 10 games. The role has not grown. Down 14 in the Dec 6 update.",
+"sl": {
+"g": 10,
+"pts": 5.0,
+"reb": 3.1,
+"ast": 0.1,
+"blk": 1.0,
+"stl": 0.0,
+"fg": 46.2,
+"ft": 50.0,
+"tp": 26.3,
 "lg": "NCAA"
 }
 },
@@ -1710,6 +1710,59 @@
 {
 "rank": 31,
 "tier": "C",
+"name": "Tim Ibukunoluwa",
+"team": "Siena",
+"cls": "Fr",
+"pos": "SF/PF",
+"ht": "6'8\"",
+"wt": "215",
+"age": 19.4,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "6-8 freshman from Perth, Australia, putting up 25.9 points and 11.1 rebounds a game at Siena. Scores inside and out (12-28 from three) and finishes everything on the glass.",
+"swing": "Mid-major production. How much of the scoring holds up against bigger, faster frontcourts?",
+"boom": "Jalen Johnson",
+"proj": "Jabari Walker",
+"bust": "Terry Taylor",
+"stats": "Freshman. First college season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Starter (9 starts in 9 games).",
+"prev": "Freshman. First college season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5455089"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 25.9 pts, 11.1 reb, 2.2 ast, 1.1 blk, 58.8 FG%, 42.9% from three (12-28), 67.4 TS% (9 GP, 33.0 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 9,
+"pts": 25.9,
+"reb": 11.1,
+"ast": 2.2,
+"blk": 1.1,
+"stl": 0.9,
+"fg": 58.8,
+"ft": 72.6,
+"tp": 42.9,
+"lg": "NCAA"
+}
+},
+{
+"rank": 32,
+"tier": "C",
 "name": "Matt Able",
 "team": "North Carolina",
 "cls": "So",
@@ -1748,7 +1801,7 @@
 "prev_rank": 40,
 "fs": 29,
 "early": "ESPN through Dec 5: 12.4 pts, 2.2 reb, 2.4 ast, 0.1 blk, 48.6 FG%, 41.3% from three (19-46), 64.3 TS% (8 GP, 26.9 min).",
-"move": "Up 9 since Nov 18. 22 points in his latest game, 12-32 from three. Up 3 in the Dec 6 update.",
+"move": "Up 8 since Nov 18. 22 points in his latest game, 12-32 from three. Up 2 in the Dec 6 update.",
 "sl": {
 "g": 8,
 "pts": 12.4,
@@ -1786,7 +1839,7 @@
 "tankathon.com/2027/mock_draft",
 "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
 ],
-"rank": 32,
+"rank": 33,
 "tier": "C",
 "tk": 53,
 "ts": 0.658,
@@ -1801,7 +1854,7 @@
 "prev_rank": 27,
 "fs": 35,
 "early": "ESPN through Dec 5: 14.1 pts, 6.6 reb, 2.1 ast, 1.6 blk, 66.2 FG%, 16.7% from three (1-6), 72.5 TS% (10 GP, 28.3 min).",
-"move": "Down 5 since Nov 18. Into Tier B. A 7-3 center putting up 19 points and 8.8 rebounds on 69 FG% and 65.8 TS%. Size plus touch is the archetype that played right away in the 2026 class (Mara). Down 3 in the Dec 6 update.",
+"move": "Down 6 since Nov 18. Into Tier B. A 7-3 center putting up 19 points and 8.8 rebounds on 69 FG% and 65.8 TS%. Size plus touch is the archetype that played right away in the 2026 class (Mara). Down 4 in the Dec 6 update.",
 "sl": {
 "g": 10,
 "pts": 14.1,
@@ -1816,7 +1869,7 @@
 }
 },
 {
-"rank": 33,
+"rank": 34,
 "tier": "C",
 "name": "Dash Daniels",
 "team": "South East Melbourne Phoenix",
@@ -1860,7 +1913,7 @@
 "prev_rank": 36,
 "fs": 44,
 "early": "RealGM through Dec 5: 12.3 pts, 5.1 reb, 2.6 ast, 1.0 stl, 47.1 FG%, 34.1% from three, 63.2 FT% in 25.1 min (19 GP, NBL and NBL Blitz). Career-high 24 and 12 in the NBL opener.",
-"move": "Up 3 since Nov 18. 12.3 points, 5.1 rebounds and 2.6 assists on 47.1 FG% and 34.1% from three in 19 NBL games. The free throw (63.2%) is still the part to watch. Up 3 in the Dec 6 update.",
+"move": "Up 2 since Nov 18. 12.3 points, 5.1 rebounds and 2.6 assists on 47.1 FG% and 34.1% from three in 19 NBL games. The free throw (63.2%) is still the part to watch. Up 2 in the Dec 6 update.",
 "sl": {
 "g": 19,
 "pts": 12.3,
@@ -1875,7 +1928,60 @@
 }
 },
 {
-"rank": 34,
+"rank": 35,
+"tier": "C",
+"name": "Asim Djulovic",
+"team": "Butler",
+"cls": "Fr",
+"pos": "SF/PF",
+"ht": "6'8\"",
+"wt": "220",
+"age": 19.5,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "6-8 freshman from Serbia starting for Butler. 18.1 points a game and 30-51 from three (59%) on 70 TS%.",
+"swing": "Can he defend in space well enough to stay on the floor as a shooter?",
+"boom": "Bojan Bogdanovic",
+"proj": "Davis Bertans",
+"bust": "Jordan Nwora",
+"stats": "Freshman. First college season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Starter (9 starts in 9 games).",
+"prev": "Freshman. First college season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5459441"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 18.1 pts, 5.0 reb, 2.1 ast, 0.6 blk, 57.6 FG%, 58.8% from three (30-51), 74.1 TS% (9 GP, 27.1 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 9,
+"pts": 18.1,
+"reb": 5.0,
+"ast": 2.1,
+"blk": 0.6,
+"stl": 0.2,
+"fg": 57.6,
+"ft": 76.0,
+"tp": 58.8,
+"lg": "NCAA"
+}
+},
+{
+"rank": 36,
 "tier": "C",
 "name": "Pryce Sandfort",
 "team": "Nebraska",
@@ -1914,7 +2020,7 @@
 "prev_rank": 37,
 "fs": 38,
 "early": "ESPN through Dec 5: 19.8 pts, 5.2 reb, 2.7 ast, 0.6 blk, 50.4 FG%, 41.6% from three (32-77), 68.9 TS% (9 GP, 31.7 min).",
-"move": "Up 3 since Nov 18. Up three. 20 points with 6 threes in his latest game. 20.0 points on 70.2 TS% through 7 games. Up 8 in the Dec 6 update.",
+"move": "Up 1 since Nov 18. Up three. 20 points with 6 threes in his latest game. 20.0 points on 70.2 TS% through 7 games. Up 6 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 19.8,
@@ -1929,7 +2035,7 @@
 }
 },
 {
-"rank": 35,
+"rank": 37,
 "tier": "C",
 "name": "Paul McNeil",
 "team": "NC State",
@@ -1967,7 +2073,7 @@
 "prev_rank": 71,
 "fs": null,
 "early": "ESPN through Dec 5: 18.8 pts, 5.6 reb, 2.3 ast, 0.3 blk, 45.5 FG%, 42.2% from three (35-83), 66.5 TS% (9 GP, 32.7 min).",
-"move": "Up 36 since Nov 18. Up five. 20 points, 4 assists and 3 steals with 5 threes in his latest game. 16.6 points a game and 41.2% from three on volume (28-68). Up 13 in the Dec 6 update.",
+"move": "Up 34 since Nov 18. Up five. 20 points, 4 assists and 3 steals with 5 threes in his latest game. 16.6 points a game and 41.2% from three on volume (28-68). Up 11 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 18.8,
@@ -1982,7 +2088,7 @@
 }
 },
 {
-"rank": 36,
+"rank": 38,
 "tier": "C",
 "name": "Alex Condon",
 "team": "Florida",
@@ -2022,7 +2128,7 @@
 "prev_rank": 22,
 "fs": null,
 "early": "ESPN through Dec 5: 12.2 pts, 8.6 reb, 4.3 ast, 1.6 blk, 51.3 FG%, 33.3% from three (5-15), 57.4 TS% (9 GP, 30.7 min).",
-"move": "Down 14 since Nov 18. 12.2 points, 8.6 rebounds and 4.3 assists on 57.4 TS% through 9 games. Down 3 in the Dec 6 update.",
+"move": "Down 16 since Nov 18. 12.2 points, 8.6 rebounds and 4.3 assists on 57.4 TS% through 9 games. Down 5 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 12.2,
@@ -2037,7 +2143,7 @@
 }
 },
 {
-"rank": 37,
+"rank": 39,
 "tier": "C",
 "name": "Milan Momcilovic",
 "team": "Kentucky",
@@ -2078,7 +2184,7 @@
 "prev_rank": 49,
 "fs": null,
 "early": "ESPN through Dec 5: 15.1 pts, 4.1 reb, 1.9 ast, 0.2 blk, 47.4 FG%, 44.9% from three (31-69), 65.4 TS% (9 GP, 34.3 min).",
-"move": "Up 12 since Nov 18. 28 points and 5-10 from three in his latest game. 42% from three on 45 attempts. Up 17 in the Dec 6 update.",
+"move": "Up 10 since Nov 18. 28 points and 5-10 from three in his latest game. 42% from three on 45 attempts. Up 15 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 15.1,
@@ -2093,7 +2199,7 @@
 }
 },
 {
-"rank": 38,
+"rank": 40,
 "tier": "C",
 "name": "Rueben Chinyelu",
 "team": "Florida",
@@ -2133,7 +2239,7 @@
 "prev_rank": 51,
 "fs": 37,
 "early": "ESPN through Dec 5: 11.3 pts, 9.0 reb, 1.6 ast, 0.8 blk, 67.3 FG%, 100.0% from three (1-1), 71.1 TS% (9 GP, 25.7 min).",
-"move": "Up 13 since Nov 18. 11.3 points, 9.0 rebounds and 1.6 assists on 71.1 TS% through 9 games. Up 21 in the Dec 6 update.",
+"move": "Up 11 since Nov 18. 11.3 points, 9.0 rebounds and 1.6 assists on 71.1 TS% through 9 games. Up 19 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 11.3,
@@ -2148,7 +2254,7 @@
 }
 },
 {
-"rank": 39,
+"rank": 41,
 "tier": "D",
 "name": "Anthony Thompson",
 "team": "Ohio State",
@@ -2191,7 +2297,7 @@
 "prev_rank": 26,
 "fs": 13,
 "early": "ESPN through Dec 5: 6.4 pts, 3.6 reb, 0.4 ast, 0.2 blk, 34.0 FG%, 28.6% from three (10-35), 47.9 TS% (9 GP, 18.4 min).",
-"move": "Down 13 since Nov 18. 6.4 points, 3.6 rebounds and 0.4 assists on 47.9 TS% through 9 games.",
+"move": "Down 15 since Nov 18. 6.4 points, 3.6 rebounds and 0.4 assists on 47.9 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 6.4,
@@ -2206,7 +2312,60 @@
 }
 },
 {
-"rank": 40,
+"rank": 42,
+"tier": "D",
+"name": "Ivan Juric",
+"team": "Penn State",
+"cls": "So",
+"pos": "C",
+"ht": "7'0\"",
+"wt": "250",
+"age": 20.6,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "7-0 sophomore from Zagreb, Croatia. 16.2 points and 13.3 rebounds a game on 70 TS% as Penn State's starting center.",
+"swing": "Mobility in ball screens against Big Ten guards.",
+"boom": "Jusuf Nurkic",
+"proj": "Mason Plumlee",
+"bust": "Ante Zizic",
+"stats": "Sophomore. Stats above are his 2026-27 season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Starter (9 starts in 9 games).",
+"prev": "Sophomore. Stats above are his 2026-27 season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5312025"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 16.2 pts, 13.3 reb, 2.2 ast, 0.8 blk, 56.3 FG%, 50.0% from three (5-10), 67.6 TS% (9 GP, 28.2 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 9,
+"pts": 16.2,
+"reb": 13.3,
+"ast": 2.2,
+"blk": 0.8,
+"stl": 0.7,
+"fg": 56.3,
+"ft": 72.6,
+"tp": 50.0,
+"lg": "NCAA"
+}
+},
+{
+"rank": 43,
 "tier": "D",
 "name": "Christian Collins",
 "team": "USC",
@@ -2248,7 +2407,7 @@
 "prev_rank": 53,
 "fs": 46,
 "early": "ESPN through Dec 5: 7.1 pts, 3.4 reb, 1.0 ast, 0.6 blk, 47.1 FG%, 58.3% from three (7-12), 58.4 TS% (7 GP, 17.3 min). Debuted after missing the first games with a foot injury. 12 minutes so far.",
-"move": "Up 13 since Nov 18. 7 games back from the foot injury, 17.3 minutes a game. 7.1 points and 3.4 rebounds. Up 23 in the Dec 6 update.",
+"move": "Up 10 since Nov 18. 7 games back from the foot injury, 17.3 minutes a game. 7.1 points and 3.4 rebounds. Up 20 in the Dec 6 update.",
 "sl": {
 "g": 7,
 "pts": 7.1,
@@ -2263,7 +2422,7 @@
 }
 },
 {
-"rank": 41,
+"rank": 44,
 "tier": "D",
 "name": "Babatunde Oladotun",
 "team": "Maryland",
@@ -2306,7 +2465,7 @@
 "prev_rank": 45,
 "fs": null,
 "early": "ESPN through Dec 5: 5.2 pts, 2.1 reb, 1.2 ast, 0.6 blk, 47.5 FG%, 16.7% from three (2-12), 50.0 TS% (9 GP, 15.7 min).",
-"move": "Up 4 since Nov 18. 5.2 points, 2.1 rebounds and 1.2 assists on 50.0 TS% through 9 games. Up 10 in the Dec 6 update.",
+"move": "Up 1 since Nov 18. 5.2 points, 2.1 rebounds and 1.2 assists on 50.0 TS% through 9 games. Up 7 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 5.2,
@@ -2321,7 +2480,7 @@
 }
 },
 {
-"rank": 42,
+"rank": 45,
 "tier": "D",
 "name": "Miikka Muurinen",
 "team": "Arkansas",
@@ -2364,7 +2523,7 @@
 "prev_rank": 30,
 "fs": null,
 "early": "ESPN through Dec 5: 7.4 pts, 3.6 reb, 1.1 ast, 0.7 blk, 35.8 FG%, 25.0% from three (6-24), 49.3 TS% (9 GP, 18.1 min).",
-"move": "Down 12 since Nov 18. 7.4 points, 3.6 rebounds and 1.1 assists on 49.3 TS% through 9 games.",
+"move": "Down 15 since Nov 18. 7.4 points, 3.6 rebounds and 1.1 assists on 49.3 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 7.4,
@@ -2379,7 +2538,60 @@
 }
 },
 {
-"rank": 43,
+"rank": 46,
+"tier": "D",
+"name": "Michael Ruzic",
+"team": "LSU",
+"cls": "Fr",
+"pos": "C",
+"ht": "7'0\"",
+"wt": "235",
+"age": 19.5,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "7-0 freshman from Zadar, Croatia. 12.1 points, 7.3 rebounds and 1.7 blocks in 23 minutes off LSU's bench, on 77 TS%.",
+"swing": "Can he hold up for starter minutes against SEC size?",
+"boom": "Ivica Zubac",
+"proj": "Daniel Theis",
+"bust": "Moses Brown",
+"stats": "Freshman. First college season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Comes off the bench (0 starts in 10 games, 23.2 minutes a game).",
+"prev": "Freshman. First college season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5458830"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 12.1 pts, 7.3 reb, 1.4 ast, 1.7 blk, 69.4 FG%, 31.2% from three (5-16), 77.3 TS% (10 GP, 23.2 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 10,
+"pts": 12.1,
+"reb": 7.3,
+"ast": 1.4,
+"blk": 1.7,
+"stl": 0.3,
+"fg": 69.4,
+"ft": 81.1,
+"tp": 31.2,
+"lg": "NCAA"
+}
+},
+{
+"rank": 47,
 "tier": "D",
 "name": "David Mirkovic",
 "team": "Illinois",
@@ -2421,7 +2633,7 @@
 "prev_rank": 67,
 "fs": 21,
 "early": "ESPN through Dec 5: 13.0 pts, 2.0 reb, 4.0 ast, 0.0 blk, 66.7 FG%, 25.0% from three (1-4), 68.9 TS% (1 GP, 19.0 min).",
-"move": "Up 24 since Nov 18. Back after foot surgery in August and an emergency appendectomy Nov 1. Season debut Dec 4: 13 points and 4 assists in 19 minutes. Down 3 in the Dec 6 update.",
+"move": "Up 20 since Nov 18. Back after foot surgery in August and an emergency appendectomy Nov 1. Season debut Dec 4: 13 points and 4 assists in 19 minutes. Down 7 in the Dec 6 update.",
 "sl": {
 "g": 1,
 "pts": 13.0,
@@ -2436,7 +2648,7 @@
 }
 },
 {
-"rank": 44,
+"rank": 48,
 "tier": "D",
 "name": "Abdou Toure",
 "team": "Arkansas",
@@ -2481,7 +2693,7 @@
 "prev_rank": 29,
 "fs": 16,
 "early": "ESPN through Dec 5: 5.1 pts, 2.1 reb, 0.7 ast, 0.1 blk, 50.0 FG%, 25.0% from three (3-12), 56.3 TS% (9 GP, 10.9 min).",
-"move": "Down 15 since Nov 18. 5.1 points, 2.1 rebounds and 0.7 assists on 56.3 TS% through 9 games.",
+"move": "Down 19 since Nov 18. 5.1 points, 2.1 rebounds and 0.7 assists on 56.3 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 5.1,
@@ -2496,7 +2708,7 @@
 }
 },
 {
-"rank": 45,
+"rank": 49,
 "tier": "D",
 "name": "Sayon Keita",
 "team": "North Carolina",
@@ -2538,7 +2750,7 @@
 "prev_rank": 31,
 "fs": null,
 "early": "ESPN through Dec 5: 5.8 pts, 5.2 reb, 0.6 ast, 1.8 blk, 53.8 FG%, no threes attempted, 56.4 TS% (8 GP, 20.2 min).",
-"move": "Down 14 since Nov 18. 5.8 points, 5.2 rebounds and 0.6 assists on 56.4 TS% through 8 games.",
+"move": "Down 18 since Nov 18. 5.8 points, 5.2 rebounds and 0.6 assists on 56.4 TS% through 8 games.",
 "sl": {
 "g": 8,
 "pts": 5.8,
@@ -2553,7 +2765,60 @@
 }
 },
 {
-"rank": 46,
+"rank": 50,
+"tier": "D",
+"name": "Brady Koehler",
+"team": "Notre Dame",
+"cls": "So",
+"pos": "PF/C",
+"ht": "6'10\"",
+"wt": "220",
+"age": 20.4,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "6-10 sophomore at Notre Dame. 16.3 points, 7.2 rebounds and 1.9 blocks a game, and 26-48 from three.",
+"swing": "Strength inside. Can he guard bigger centers?",
+"boom": "Brook Lopez",
+"proj": "Mike Muscala",
+"bust": "Jon Leuer",
+"stats": "Sophomore. Stats above are his 2026-27 season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Starter (11 starts in 11 games).",
+"prev": "Sophomore. Stats above are his 2026-27 season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5312256"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 16.3 pts, 7.2 reb, 2.3 ast, 1.9 blk, 50.5 FG%, 54.2% from three (26-48), 68.5 TS% (11 GP, 30.1 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 11,
+"pts": 16.3,
+"reb": 7.2,
+"ast": 2.3,
+"blk": 1.9,
+"stl": 0.7,
+"fg": 50.5,
+"ft": 77.8,
+"tp": 54.2,
+"lg": "NCAA"
+}
+},
+{
+"rank": 51,
 "tier": "D",
 "name": "Najai Hines",
 "team": "UConn",
@@ -2593,7 +2858,7 @@
 "prev_rank": 28,
 "fs": 14,
 "early": "ESPN through Dec 5: 12.1 pts, 6.5 reb, 1.2 ast, 1.8 blk, 67.3 FG%, no threes attempted, 72.0 TS% (8 GP, 24.0 min).",
-"move": "Down 18 since Nov 18. Slips three. 2 points in 30 minutes in his latest game. 10.2 points and 6.3 rebounds through 6 games.",
+"move": "Down 23 since Nov 18. Slips three. 2 points in 30 minutes in his latest game. 10.2 points and 6.3 rebounds through 6 games.",
 "sl": {
 "g": 8,
 "pts": 12.1,
@@ -2608,7 +2873,7 @@
 }
 },
 {
-"rank": 47,
+"rank": 52,
 "tier": "D",
 "name": "Maximo Adams",
 "team": "North Carolina",
@@ -2652,7 +2917,7 @@
 "prev_rank": 39,
 "fs": 23,
 "early": "ESPN through Dec 5: 10.0 pts, 7.2 reb, 1.1 ast, 1.0 blk, 40.6 FG%, 38.9% from three (14-36), 52.6 TS% (8 GP, 24.9 min).",
-"move": "Down 8 since Nov 18. 10.0 points, 7.2 rebounds and 1.1 assists on 52.6 TS% through 8 games. Down 1 in the Dec 6 update.",
+"move": "Down 13 since Nov 18. 10.0 points, 7.2 rebounds and 1.1 assists on 52.6 TS% through 8 games. Down 6 in the Dec 6 update.",
 "sl": {
 "g": 8,
 "pts": 10.0,
@@ -2667,7 +2932,7 @@
 }
 },
 {
-"rank": 48,
+"rank": 53,
 "tier": "D",
 "name": "JJ Andrews",
 "team": "Arkansas",
@@ -2711,7 +2976,7 @@
 "prev_rank": 32,
 "fs": 17,
 "early": "ESPN through Dec 5: 5.3 pts, 4.2 reb, 0.8 ast, 0.3 blk, 43.2 FG%, 38.5% from three (5-13), 55.0 TS% (9 GP, 19.6 min).",
-"move": "Down 16 since Nov 18. 5.3 points, 4.2 rebounds and 0.8 assists on 55.0 TS% through 9 games.",
+"move": "Down 21 since Nov 18. 5.3 points, 4.2 rebounds and 0.8 assists on 55.0 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 5.3,
@@ -2726,7 +2991,60 @@
 }
 },
 {
-"rank": 49,
+"rank": 54,
+"tier": "D",
+"name": "Gavin Placide",
+"team": "Wake Forest",
+"cls": "Fr",
+"pos": "PF/C",
+"ht": "6'11\"",
+"wt": "225",
+"age": 19.4,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "6-11 freshman starter at Wake Forest. 14.7 points and 8.2 rebounds with 1.8 steals and 1.4 blocks a game.",
+"swing": "The jumper (5-11 from three) and his frame at 225 pounds.",
+"boom": "Jaden McDaniels",
+"proj": "Usman Garuba",
+"bust": "Kai Jones",
+"stats": "Freshman. First college season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Starter (9 starts in 9 games).",
+"prev": "Freshman. First college season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5144551"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 14.7 pts, 8.2 reb, 1.2 ast, 1.4 blk, 53.1 FG%, 45.5% from three (5-11), 56.7 TS% (9 GP, 29.7 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 9,
+"pts": 14.7,
+"reb": 8.2,
+"ast": 1.2,
+"blk": 1.4,
+"stl": 1.8,
+"fg": 53.1,
+"ft": 54.8,
+"tp": 45.5,
+"lg": "NCAA"
+}
+},
+{
+"rank": 55,
 "tier": "D",
 "name": "Klark Reithauser",
 "team": "Chalon (France)",
@@ -2769,11 +3087,11 @@
 "prev_rank": 85,
 "fs": null,
 "early": "No 2026-27 games. Hurt his thigh in a preseason game at Ludwigsburg in September and has not played since. Chalon signed Jacob Grandison as his medical replacement through Dec 30, so January is the earliest realistic return.",
-"move": "Up 36 since Nov 18. Moves off the watchlist on last season's tape. A 6-8 wing who hit 37.4% from three on 7 attempts a game in the French U21 league, made the NextGen EuroLeague All-Star Five, and went to Basketball Without Borders in LA. B/R has him 38th. He stays in Tier D because he has zero 2026-27 games: a thigh hematoma has kept him out since September, and Chalon signed a medical replacement through Dec 30.",
+"move": "Up 30 since Nov 18. Moves off the watchlist on last season's tape. A 6-8 wing who hit 37.4% from three on 7 attempts a game in the French U21 league, made the NextGen EuroLeague All-Star Five, and went to Basketball Without Borders in LA. B/R has him 38th. He stays in Tier D because he has zero 2026-27 games: a thigh hematoma has kept him out since September, and Chalon signed a medical replacement through Dec 30.",
 "sl": null
 },
 {
-"rank": 50,
+"rank": 56,
 "tier": "D",
 "name": "Cameron Williams",
 "team": "Duke",
@@ -2817,7 +3135,7 @@
 "prev_rank": 43,
 "fs": 45,
 "early": "ESPN through Dec 5: 3.9 pts, 2.6 reb, 0.6 ast, 1.6 blk, 44.0 FG%, 25.0% from three (3-12), 49.6 TS% (7 GP, 10.1 min).",
-"move": "Down 7 since Nov 18. 3.9 points, 2.6 rebounds and 0.6 assists on 49.6 TS% through 7 games. Down 1 in the Dec 6 update.",
+"move": "Down 13 since Nov 18. 3.9 points, 2.6 rebounds and 0.6 assists on 49.6 TS% through 7 games. Down 7 in the Dec 6 update.",
 "sl": {
 "g": 7,
 "pts": 3.9,
@@ -2832,7 +3150,7 @@
 }
 },
 {
-"rank": 51,
+"rank": 57,
 "tier": "D",
 "name": "Pavle Backo",
 "team": "KK Mega Basket",
@@ -2875,7 +3193,7 @@
 "prev_rank": 60,
 "fs": null,
 "early": "RealGM through Nov 22: 13.4 pts, 4.2 reb, 51.9 FG%, 45.5% from three in 20.6 min (8 GP, ABA League for Mega).",
-"move": "Up 9 since Nov 18. Moves up. 13.4 points on 51.9 FG% and 45.5% from three in 8 ABA games as a 6-11 forward. Down 1 in the Dec 6 update.",
+"move": "Up 3 since Nov 18. Moves up. 13.4 points on 51.9 FG% and 45.5% from three in 8 ABA games as a 6-11 forward. Down 7 in the Dec 6 update.",
 "sl": {
 "g": 8,
 "pts": 13.4,
@@ -2890,7 +3208,7 @@
 }
 },
 {
-"rank": 52,
+"rank": 58,
 "tier": "D",
 "name": "Trey McKenney",
 "team": "Michigan",
@@ -2931,7 +3249,7 @@
 "prev_rank": 41,
 "fs": 59,
 "early": "ESPN through Dec 5: 15.9 pts, 3.3 reb, 2.8 ast, 0.0 blk, 40.3 FG%, 37.5% from three (30-80), 54.7 TS% (10 GP, 30.8 min).",
-"move": "Down 11 since Nov 18. 15.9 points, 3.3 rebounds and 2.8 assists on 54.7 TS% through 10 games.",
+"move": "Down 17 since Nov 18. 15.9 points, 3.3 rebounds and 2.8 assists on 54.7 TS% through 10 games.",
 "sl": {
 "g": 10,
 "pts": 15.9,
@@ -2946,7 +3264,60 @@
 }
 },
 {
-"rank": 53,
+"rank": 59,
+"tier": "D",
+"name": "Toni Bryant",
+"team": "Missouri",
+"cls": "Fr",
+"pos": "PF/C",
+"ht": "6'10\"",
+"wt": "215",
+"age": 19.4,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "6-10 freshman starter at Missouri. 10.9 points and 2.4 blocks a game on 80 TS%.",
+"swing": "Rebounding. 4.9 a game is low for his size.",
+"boom": "Nic Claxton",
+"proj": "Jaxson Hayes",
+"bust": "Isaiah Jackson",
+"stats": "Freshman. First college season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Starter (9 starts in 9 games).",
+"prev": "Freshman. First college season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5144572"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 10.9 pts, 4.9 reb, 1.4 ast, 2.4 blk, 68.5 FG%, 40.9% from three (9-22), 78.0 TS% (9 GP, 27.2 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 9,
+"pts": 10.9,
+"reb": 4.9,
+"ast": 1.4,
+"blk": 2.4,
+"stl": 0.8,
+"fg": 68.5,
+"ft": 75.0,
+"tp": 40.9,
+"lg": "NCAA"
+}
+},
+{
+"rank": 60,
 "tier": "D",
 "name": "Austin Goosby",
 "team": "Texas",
@@ -2988,7 +3359,7 @@
 "prev_rank": 38,
 "fs": 32,
 "early": "ESPN through Dec 5: 6.0 pts, 5.3 reb, 4.3 ast, 0.2 blk, 37.5 FG%, 35.7% from three (5-14), 48.7 TS% (9 GP, 26.1 min).",
-"move": "Down 15 since Nov 18. 6.0 points, 5.3 rebounds and 4.3 assists on 48.7 TS% through 9 games.",
+"move": "Down 22 since Nov 18. 6.0 points, 5.3 rebounds and 4.3 assists on 48.7 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 6.0,
@@ -3003,7 +3374,7 @@
 }
 },
 {
-"rank": 54,
+"rank": 61,
 "tier": "D",
 "name": "Flory Bidunga",
 "team": "Louisville",
@@ -3042,7 +3413,7 @@
 "prev_rank": 54,
 "fs": 42,
 "early": "ESPN through Dec 5: 12.9 pts, 8.1 reb, 1.8 ast, 1.3 blk, 65.8 FG%, 0.0% from three (0-2), 68.6 TS% (10 GP, 28.2 min).",
-"move": "Holds since Nov 18. Moves up. 14.5 points and 9.2 rebounds on 64.7 FG%, and he outplayed Ekezie this week.",
+"move": "Down 7 since Nov 18. Moves up. 14.5 points and 9.2 rebounds on 64.7 FG%, and he outplayed Ekezie this week.",
 "sl": {
 "g": 10,
 "pts": 12.9,
@@ -3057,7 +3428,60 @@
 }
 },
 {
-"rank": 55,
+"rank": 62,
+"tier": "D",
+"name": "Thijs De Ridder",
+"team": "Virginia",
+"cls": "So",
+"pos": "PF",
+"ht": "6'9\"",
+"wt": "238",
+"age": 20.6,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "6-9 sophomore from Antwerp, Belgium, starting at Virginia. 16.0 points, 7.7 rebounds and 1.9 steals a game, 20-48 from three.",
+"swing": "Speed. Can he guard wings?",
+"boom": "Dario Saric",
+"proj": "Dean Wade",
+"bust": "Isaiah Mobley",
+"stats": "Sophomore. Stats above are his 2026-27 season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Starter (10 starts in 10 games).",
+"prev": "Sophomore. Stats above are his 2026-27 season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5311846"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 16.0 pts, 7.7 reb, 2.2 ast, 0.6 blk, 51.3 FG%, 41.7% from three (20-48), 62.1 TS% (10 GP, 28.5 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 10,
+"pts": 16.0,
+"reb": 7.7,
+"ast": 2.2,
+"blk": 0.6,
+"stl": 1.9,
+"fg": 51.3,
+"ft": 66.7,
+"tp": 41.7,
+"lg": "NCAA"
+}
+},
+{
+"rank": 63,
 "tier": "D",
 "name": "Dame Sarr",
 "team": "Duke",
@@ -3098,7 +3522,7 @@
 "prev_rank": 35,
 "fs": null,
 "early": "ESPN through Dec 5: 10.1 pts, 3.4 reb, 2.3 ast, 0.7 blk, 50.9 FG%, 34.6% from three (9-26), 64.0 TS% (9 GP, 26.2 min).",
-"move": "Down 20 since Nov 18. Slips three. 6 points on 0-3 from three in 33 minutes in his latest game. 10.0 points on 65.8 TS% through 7 games.",
+"move": "Down 28 since Nov 18. Slips three. 6 points on 0-3 from three in 33 minutes in his latest game. 10.0 points on 65.8 TS% through 7 games.",
 "sl": {
 "g": 9,
 "pts": 10.1,
@@ -3113,7 +3537,7 @@
 }
 },
 {
-"rank": 56,
+"rank": 64,
 "tier": "D",
 "name": "Cameron Houindo",
 "team": "Cedevita",
@@ -3157,7 +3581,7 @@
 "prev_rank": 47,
 "fs": null,
 "early": "RealGM through Nov 22: 4.5 pts, 2.7 reb, 0.8 blk, 57.1 FG% in 12.6 min (6 GP, EuroCup and ABA). 7 pts a game in EuroCup, 2 in the ABA.",
-"move": "Down 9 since Nov 18. 4.5 points in 12.6 minutes across 6 games. NDR mocks him 23rd, far ahead of what the minutes show.",
+"move": "Down 17 since Nov 18. 4.5 points in 12.6 minutes across 6 games. NDR mocks him 23rd, far ahead of what the minutes show.",
 "sl": {
 "g": 6,
 "pts": 4.5,
@@ -3172,7 +3596,7 @@
 }
 },
 {
-"rank": 57,
+"rank": 65,
 "tier": "D",
 "name": "Shelton Henderson",
 "team": "Miami",
@@ -3213,7 +3637,7 @@
 "prev_rank": 57,
 "fs": 34,
 "early": "ESPN through Dec 5: 15.5 pts, 7.2 reb, 3.5 ast, 0.3 blk, 51.9 FG%, 23.1% from three (3-13), 57.0 TS% (11 GP, 27.9 min).",
-"move": "Holds since Nov 18. Moves up. 14.5 points and 8.2 rebounds as a 6-6 wing. 1-10 from three is the swing.",
+"move": "Down 8 since Nov 18. Moves up. 14.5 points and 8.2 rebounds as a 6-6 wing. 1-10 from three is the swing.",
 "sl": {
 "g": 11,
 "pts": 15.5,
@@ -3253,7 +3677,7 @@
 "swing": "Shot creation. Right now he is a play-finisher on offense, so the jumper has to hold up for a role-player projection to stick.",
 "depth": "Starter at the 3/4 for Tom Izzo. Fears runs the offense, Scott is the defensive playmaker.",
 "outlook": "Michigan State on SI graded his Duke game A+ for shot-blocking.",
-"rank": 58,
+"rank": 66,
 "tier": "D",
 "prev_rank": 46,
 "espn": null,
@@ -3263,7 +3687,7 @@
 "consensus": 44.0,
 "delta": -10.0,
 "early": "ESPN through Dec 5: 9.8 pts, 5.6 reb, 2.2 ast, 1.8 blk, 45.2 FG%, 38.2% from three (13-34), 57.2 TS% (8 GP, 26.8 min). 6 blocks vs No. 2 Duke.",
-"move": "Down 12 since Nov 18. 9.8 points, 5.6 rebounds and 2.2 assists on 57.2 TS% through 8 games.",
+"move": "Down 20 since Nov 18. 9.8 points, 5.6 rebounds and 2.2 assists on 57.2 TS% through 8 games.",
 "sl": {
 "g": 8,
 "pts": 9.8,
@@ -3274,6 +3698,59 @@
 "fg": 45.2,
 "ft": 64.3,
 "tp": 38.2,
+"lg": "NCAA"
+}
+},
+{
+"rank": 67,
+"tier": "D",
+"name": "Adonis Ratliff",
+"team": "USC",
+"cls": "Fr",
+"pos": "PF/C",
+"ht": "6'11\"",
+"wt": "",
+"age": 19.4,
+"age_est": true,
+"espn": null,
+"br": null,
+"cbs": null,
+"ndr": null,
+"note": "6-11 freshman starter at USC. 9.2 points, 4.7 rebounds and 1.3 blocks in 19 minutes, and 14-30 from three.",
+"swing": "Minutes and rebounding. He plays 19 minutes a game.",
+"boom": "Myles Turner",
+"proj": "Mo Bamba",
+"bust": "Chris Boucher",
+"stats": "Freshman. First college season.",
+"outlets": null,
+"consensus": null,
+"delta": null,
+"depth": "Starter (10 starts in 10 games).",
+"prev": "Freshman. First college season.",
+"outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+"src": [
+"https://www.espn.com/mens-college-basketball/player/_/id/5210968"
+],
+"tk": null,
+"ts": null,
+"usg": null,
+"bpm": null,
+"ho": null,
+"ws": "",
+"prev_rank": null,
+"fs": null,
+"early": "ESPN through Dec 5: 9.2 pts, 4.7 reb, 1.3 ast, 1.3 blk, 49.1 FG%, 46.7% from three (14-30), 66.6 TS% (10 GP, 18.8 min).",
+"move": "New. Added in the Dec 6 update.",
+"sl": {
+"g": 10,
+"pts": 9.2,
+"reb": 4.7,
+"ast": 1.3,
+"blk": 1.3,
+"stl": 0.9,
+"fg": 49.1,
+"ft": 75.0,
+"tp": 46.7,
 "lg": "NCAA"
 }
 },
@@ -3303,7 +3780,7 @@
 "swing": "Whether his production holds up in Big Ten play against size.",
 "depth": "Starting PF for Jake Diebler.",
 "outlook": "ESPN ranks him 49, B/R mocks him 35.",
-"rank": 59,
+"rank": 68,
 "tier": "D",
 "prev_rank": 48,
 "espn": 49,
@@ -3313,7 +3790,7 @@
 "consensus": 42.0,
 "delta": -14.0,
 "early": "ESPN through Dec 5: 15.0 pts, 6.1 reb, 1.3 ast, 0.8 blk, 52.7 FG%, 31.0% from three (9-29), 62.2 TS% (9 GP, 31.1 min).",
-"move": "Down 11 since Nov 18. 15.0 points, 6.1 rebounds and 1.3 assists on 62.2 TS% through 9 games.",
+"move": "Down 20 since Nov 18. 15.0 points, 6.1 rebounds and 1.3 assists on 62.2 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 15.0,
@@ -3328,7 +3805,7 @@
 }
 },
 {
-"rank": 60,
+"rank": 69,
 "tier": "D",
 "name": "Massamba Diop",
 "team": "Gonzaga",
@@ -3366,7 +3843,7 @@
 "prev_rank": 50,
 "fs": 39,
 "early": "ESPN through Dec 5: 8.2 pts, 6.2 reb, 0.6 ast, 0.9 blk, 57.4 FG%, 50.0% from three (5-10), 62.0 TS% (9 GP, 23.7 min).",
-"move": "Down 10 since Nov 18. 8.2 points, 6.2 rebounds and 0.6 assists on 62.0 TS% through 9 games.",
+"move": "Down 19 since Nov 18. 8.2 points, 6.2 rebounds and 0.6 assists on 62.0 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 8.2,
@@ -3406,7 +3883,7 @@
 "swing": "Age and athleticism. A senior stretch four needs to shoot it at a high clip to stick.",
 "depth": "Projected starting PF at Louisville alongside Bidunga, with Ekezie behind them.",
 "outlook": "B/R mocks him 40, FanSided ranks him 48.",
-"rank": 61,
+"rank": 70,
 "tier": "D",
 "prev_rank": 61,
 "espn": null,
@@ -3416,7 +3893,7 @@
 "consensus": 44.0,
 "delta": -15.0,
 "early": "ESPN through Dec 5: 6.3 pts, 4.3 reb, 2.9 ast, 0.2 blk, 43.5 FG%, 37.1% from three (13-35), 59.4 TS% (10 GP, 25.3 min).",
-"move": "Holds since Nov 18. Moves up. 10.2 points, 5.5 rebounds and 3.5 assists, 47.4% from three as a 6-10 senior. Stretch bigs who pass have a role.",
+"move": "Down 9 since Nov 18. Moves up. 10.2 points, 5.5 rebounds and 3.5 assists, 47.4% from three as a 6-10 senior. Stretch bigs who pass have a role.",
 "sl": {
 "g": 10,
 "pts": 6.3,
@@ -3454,7 +3931,7 @@
 "tankathon.com/2027/mock_draft",
 "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
 ],
-"rank": 62,
+"rank": 71,
 "tier": "D",
 "tk": 61,
 "ts": 0.575,
@@ -3469,7 +3946,7 @@
 "prev_rank": 58,
 "fs": null,
 "early": "ESPN through Dec 5: 14.6 pts, 6.6 reb, 1.6 ast, 0.4 blk, 51.5 FG%, 33.3% from three (14-42), 62.6 TS% (10 GP, 25.8 min).",
-"move": "Down 4 since Nov 18. 14.6 points, 6.6 rebounds and 1.6 assists on 62.6 TS% through 10 games.",
+"move": "Down 13 since Nov 18. 14.6 points, 6.6 rebounds and 1.6 assists on 62.6 TS% through 10 games.",
 "sl": {
 "g": 10,
 "pts": 14.6,
@@ -3484,7 +3961,7 @@
 }
 },
 {
-"rank": 63,
+"rank": 72,
 "tier": "D",
 "name": "Jeremy Fears Jr.",
 "team": "Michigan State",
@@ -3523,7 +4000,7 @@
 "prev_rank": 56,
 "fs": 43,
 "early": "ESPN through Dec 5: 16.9 pts, 2.9 reb, 9.6 ast, 0.3 blk, 50.0 FG%, 39.1% from three (9-23), 68.8 TS% (9 GP, 29.2 min). 18, 11 ast, 7 reb in the win over No. 2 Duke.",
-"move": "Down 7 since Nov 18. 9.3 assists and 71 TS%. The assist rule still applies. Up 3 in the Dec 6 update.",
+"move": "Down 16 since Nov 18. 9.3 assists and 71 TS%. The assist rule still applies. Down 6 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 16.9,
@@ -3539,7 +4016,7 @@
 "age_est": true
 },
 {
-"rank": 64,
+"rank": 73,
 "tier": "D",
 "name": "Stefan Vaaks",
 "team": "Illinois",
@@ -3577,7 +4054,7 @@
 "prev_rank": 59,
 "fs": 60,
 "early": "ESPN through Dec 5: 15.8 pts, 4.9 reb, 2.4 ast, 0.2 blk, 48.6 FG%, 39.4% from three (26-66), 61.3 TS% (9 GP, 23.0 min).",
-"move": "Down 5 since Nov 18. 15.8 points, 4.9 rebounds and 2.4 assists on 61.3 TS% through 9 games. Up 3 in the Dec 6 update.",
+"move": "Down 14 since Nov 18. 15.8 points, 4.9 rebounds and 2.4 assists on 61.3 TS% through 9 games. Down 6 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 15.8,
@@ -3592,7 +4069,7 @@
 }
 },
 {
-"rank": 65,
+"rank": 74,
 "tier": "D",
 "name": "Moustapha Thiam",
 "team": "Michigan",
@@ -3632,7 +4109,7 @@
 "prev_rank": 62,
 "fs": null,
 "early": "ESPN through Dec 5: 11.1 pts, 8.6 reb, 1.7 ast, 2.3 blk, 52.2 FG%, 35.3% from three (6-17), 60.8 TS% (9 GP, 24.2 min).",
-"move": "Down 3 since Nov 18. 11.1 points, 8.6 rebounds and 1.7 assists on 60.8 TS% through 9 games. Up 3 in the Dec 6 update.",
+"move": "Down 12 since Nov 18. 11.1 points, 8.6 rebounds and 1.7 assists on 60.8 TS% through 9 games. Down 6 in the Dec 6 update.",
 "sl": {
 "g": 9,
 "pts": 11.1,
@@ -3647,7 +4124,7 @@
 }
 },
 {
-"rank": 66,
+"rank": 75,
 "tier": "D",
 "name": "Cheickh Niang",
 "team": "Trento (Italy)",
@@ -3687,7 +4164,7 @@
 "prev_rank": 52,
 "fs": null,
 "early": "RealGM through Nov 22: 7.8 pts, 2.6 reb, 45.4 FG%, 35.6% from three in 18.2 min (17 GP, Serie A and EuroCup). A big jump from 4.8 points and 22.6% from three last season.",
-"move": "Down 14 since Nov 18. 7.8 points on 35.6% from three in 17 games, up from 22.6% last season. Should move up if it holds.",
+"move": "Down 23 since Nov 18. 7.8 points on 35.6% from three in 17 games, up from 22.6% last season. Should move up if it holds.",
 "sl": {
 "g": 17,
 "pts": 7.8,
@@ -3718,7 +4195,7 @@
 "boom": "Brandin Podziemski",
 "proj": "Christian Braun",
 "bust": "Jordan Miller",
-"rank": 67,
+"rank": 76,
 "tier": "D",
 "depth": "Top reserve (CBS, Sept 2026). Duke's wing rotation is deep.",
 "prev": "HS senior (Frisco Heritage): 22.9 PPG, 8.6 RPG, 3.3 APG, 3.2 SPG. Texas Gatorade POY. Son of Josh Howard.",
@@ -3745,7 +4222,7 @@
 "prev_rank": 55,
 "fs": 20,
 "early": "ESPN through Dec 5: 5.0 pts, 1.4 reb, 0.0 ast, 0.2 blk, 36.0 FG%, 15.4% from three (2-13), 44.5 TS% (5 GP, 10.6 min).",
-"move": "Down 12 since Nov 18. 5.0 points, 1.4 rebounds and 0.0 assists on 44.5 TS% through 5 games.",
+"move": "Down 21 since Nov 18. 5.0 points, 1.4 rebounds and 0.0 assists on 44.5 TS% through 5 games.",
 "sl": {
 "g": 5,
 "pts": 5.0,
@@ -3761,9 +4238,9 @@
 "age_est": true
 },
 {
-"rank": 68,
+"rank": 77,
 "tier": "D",
-"name": "Johann Gr\u00fcnloh",
+"name": "Johann Grünloh",
 "team": "Virginia",
 "cls": "So",
 "pos": "C",
@@ -3799,7 +4276,7 @@
 "prev_rank": 65,
 "fs": null,
 "early": "ESPN through Dec 5: 11.5 pts, 6.5 reb, 1.9 ast, 2.8 blk, 51.1 FG%, 15.4% from three (4-26), 55.1 TS% (10 GP, 30.2 min).",
-"move": "Down 3 since Nov 18. Up four. 14 points, 7 rebounds and 4 blocks in 39 minutes. 3.1 blocks a game, but 3-20 from three is still the problem for a big billed as a shooter.",
+"move": "Down 12 since Nov 18. Up four. 14 points, 7 rebounds and 4 blocks in 39 minutes. 3.1 blocks a game, but 3-20 from three is still the problem for a big billed as a shooter.",
 "sl": {
 "g": 10,
 "pts": 11.5,
@@ -3814,7 +4291,7 @@
 }
 },
 {
-"rank": 69,
+"rank": 78,
 "tier": "D",
 "name": "Arafan Diane",
 "team": "Houston",
@@ -3853,7 +4330,7 @@
 "prev_rank": 63,
 "fs": 15,
 "early": "ESPN through Dec 5: 5.1 pts, 2.8 reb, 0.8 ast, 0.7 blk, 68.8 FG%, no threes attempted, 68.4 TS% (10 GP, 14.7 min).",
-"move": "Down 6 since Nov 18. 5.1 points, 2.8 rebounds and 0.8 assists on 68.4 TS% through 10 games.",
+"move": "Down 15 since Nov 18. 5.1 points, 2.8 rebounds and 0.8 assists on 68.4 TS% through 10 games.",
 "sl": {
 "g": 10,
 "pts": 5.1,
@@ -3868,7 +4345,7 @@
 }
 },
 {
-"rank": 70,
+"rank": 79,
 "tier": "D",
 "name": "Jaxon Richardson",
 "team": "Alabama",
@@ -3910,7 +4387,7 @@
 "prev_rank": 64,
 "fs": 47,
 "early": "ESPN through Dec 5: 4.5 pts, 2.9 reb, 0.8 ast, 0.8 blk, 65.4 FG%, 20.0% from three (2-10), 64.8 TS% (8 GP, 15.0 min).",
-"move": "Down 6 since Nov 18. 4.5 points, 2.9 rebounds and 0.8 assists on 64.8 TS% through 8 games.",
+"move": "Down 15 since Nov 18. 4.5 points, 2.9 rebounds and 0.8 assists on 64.8 TS% through 8 games.",
 "sl": {
 "g": 8,
 "pts": 4.5,
@@ -3925,7 +4402,7 @@
 }
 },
 {
-"rank": 71,
+"rank": 80,
 "tier": "D",
 "name": "John Blackwell",
 "team": "Duke",
@@ -3964,7 +4441,7 @@
 "prev_rank": 69,
 "fs": null,
 "early": "ESPN through Dec 5: 10.8 pts, 3.2 reb, 0.9 ast, 0.1 blk, 35.7 FG%, 33.9% from three (19-56), 50.8 TS% (9 GP, 28.3 min).",
-"move": "Down 2 since Nov 18. Up seven. 25 points on 5-6 from three in 39 minutes in his latest game. 11.6 points a game through 7 games.",
+"move": "Down 11 since Nov 18. Up seven. 25 points on 5-6 from three in 39 minutes in his latest game. 11.6 points a game through 7 games.",
 "sl": {
 "g": 9,
 "pts": 10.8,
@@ -3979,7 +4456,7 @@
 }
 },
 {
-"rank": 72,
+"rank": 81,
 "tier": "D",
 "name": "Juke Harris",
 "team": "Tennessee",
@@ -4019,7 +4496,7 @@
 "prev_rank": 65,
 "fs": 56,
 "early": "ESPN through Dec 5: 9.4 pts, 5.9 reb, 1.6 ast, 0.2 blk, 34.2 FG%, 26.2% from three (11-42), 45.9 TS% (9 GP, 25.6 min).",
-"move": "Down 7 since Nov 18. 9.4 points, 5.9 rebounds and 1.6 assists on 45.9 TS% through 9 games.",
+"move": "Down 16 since Nov 18. 9.4 points, 5.9 rebounds and 1.6 assists on 45.9 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 9.4,
@@ -4064,7 +4541,7 @@
 "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
 "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
 ],
-"rank": 73,
+"rank": 82,
 "tier": "D",
 "ho": null,
 "ws": "",
@@ -4074,7 +4551,7 @@
 "prev_rank": 66,
 "fs": 27,
 "early": "ESPN through Dec 5: 1.9 pts, 0.8 reb, 1.7 ast, 0.1 blk, 27.3 FG%, 16.7% from three (2-12), 35.1 TS% (9 GP, 11.6 min).",
-"move": "Down 7 since Nov 18. 1.9 points, 0.8 rebounds and 1.7 assists on 35.1 TS% through 9 games.",
+"move": "Down 16 since Nov 18. 1.9 points, 0.8 rebounds and 1.7 assists on 35.1 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 1.9,
@@ -4112,7 +4589,7 @@
 "tankathon.com/2027/mock_draft",
 "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
 ],
-"rank": 74,
+"rank": 83,
 "tier": "D",
 "tk": 52,
 "ts": 0.592,
@@ -4127,7 +4604,7 @@
 "prev_rank": 68,
 "fs": null,
 "early": "ESPN through Dec 5: 8.4 pts, 4.1 reb, 4.4 ast, 0.0 blk, 51.9 FG%, 33.3% from three (3-9), 60.5 TS% (9 GP, 22.1 min).",
-"move": "Down 6 since Nov 18. 8.4 points, 4.1 rebounds and 4.4 assists on 60.5 TS% through 9 games.",
+"move": "Down 15 since Nov 18. 8.4 points, 4.1 rebounds and 4.4 assists on 60.5 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 8.4,
@@ -4167,7 +4644,7 @@
 "swing": "Health. No timeline yet on the foot.",
 "depth": "Starting forward before the injury. Colben Landrew took his spot.",
 "outlook": "ESPN ranks him 50.",
-"rank": 75,
+"rank": 84,
 "tier": "W",
 "prev_rank": 76,
 "espn": 50,
@@ -4177,7 +4654,7 @@
 "consensus": 50.0,
 "delta": -26.0,
 "early": "ESPN through Dec 5: 10.7 pts, 3.0 reb, 1.3 ast, 0.3 blk, 61.9 FG%, 54.5% from three (6-11), 76.2 TS% (3 GP, 18.7 min). Has not played since the Nov 9 foot injury.",
-"move": "Up 1 since Nov 18. Still out with the foot injury. Stats are from his first three games.",
+"move": "Down 8 since Nov 18. Still out with the foot injury. Stats are from his first three games.",
 "sl": {
 "g": 3,
 "pts": 10.7,
@@ -4192,7 +4669,7 @@
 }
 },
 {
-"rank": 76,
+"rank": 85,
 "tier": "W",
 "name": "Neoklis Avdalas",
 "team": "North Carolina",
@@ -4231,7 +4708,7 @@
 "prev_rank": 70,
 "fs": null,
 "early": "ESPN through Dec 5: 9.0 pts, 3.5 reb, 3.8 ast, 0.2 blk, 40.6 FG%, 20.0% from three (2-10), 46.6 TS% (4 GP, 23.8 min).",
-"move": "Down 6 since Nov 18. 9.0 points, 3.5 rebounds and 3.8 assists on 46.6 TS% through 4 games.",
+"move": "Down 15 since Nov 18. 9.0 points, 3.5 rebounds and 3.8 assists on 46.6 TS% through 4 games.",
 "sl": {
 "g": 4,
 "pts": 9.0,
@@ -4271,7 +4748,7 @@
 "swing": "Strength and role. He needs minutes on an Alabama roster built around Amari Allen.",
 "depth": "Rotation wing for Nate Oats.",
 "outlook": "B/R's tip-off mock has him 26th. No other outlet has him in a top 60 yet.",
-"rank": 77,
+"rank": 86,
 "tier": "W",
 "prev_rank": 77,
 "espn": null,
@@ -4281,7 +4758,7 @@
 "consensus": 26.0,
 "delta": -52.0,
 "early": "ESPN through Dec 5: 7.0 pts, 2.9 reb, 0.7 ast, 0.4 blk, 31.0 FG%, 27.9% from three (12-43), 47.5 TS% (9 GP, 19.3 min).",
-"move": "Holds since Nov 18. 7.0 points, 2.9 rebounds and 0.7 assists on 47.5 TS% through 9 games.",
+"move": "Down 9 since Nov 18. 7.0 points, 2.9 rebounds and 0.7 assists on 47.5 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 7.0,
@@ -4296,7 +4773,7 @@
 }
 },
 {
-"rank": 78,
+"rank": 87,
 "tier": "W",
 "name": "Joseph Tugler",
 "team": "Houston",
@@ -4335,7 +4812,7 @@
 "prev_rank": 72,
 "fs": 49,
 "early": "ESPN through Dec 5: 8.5 pts, 7.1 reb, 1.9 ast, 1.8 blk, 44.4 FG%, 25.0% from three (1-4), 51.5 TS% (10 GP, 26.5 min).",
-"move": "Down 6 since Nov 18. 8.5 points, 7.1 rebounds and 1.9 assists on 51.5 TS% through 10 games.",
+"move": "Down 15 since Nov 18. 8.5 points, 7.1 rebounds and 1.9 assists on 51.5 TS% through 10 games.",
 "sl": {
 "g": 10,
 "pts": 8.5,
@@ -4350,7 +4827,7 @@
 }
 },
 {
-"rank": 79,
+"rank": 88,
 "tier": "W",
 "name": "Roman Domon",
 "team": "Murray State",
@@ -4388,7 +4865,7 @@
 "prev_rank": 73,
 "fs": null,
 "early": "ESPN through Dec 5: 21.6 pts, 6.0 reb, 3.7 ast, 0.3 blk, 34.9 FG%, 18.2% from three (10-55), 51.4 TS% (9 GP, 31.9 min).",
-"move": "Down 6 since Nov 18. 21.6 points, 6.0 rebounds and 3.7 assists on 51.4 TS% through 9 games.",
+"move": "Down 15 since Nov 18. 21.6 points, 6.0 rebounds and 3.7 assists on 51.4 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 21.6,
@@ -4403,7 +4880,7 @@
 }
 },
 {
-"rank": 80,
+"rank": 89,
 "tier": "W",
 "name": "Nigel James",
 "team": "Marquette",
@@ -4441,7 +4918,7 @@
 "prev_rank": 80,
 "fs": null,
 "early": "ESPN through Dec 5: 9.6 pts, 2.9 reb, 5.8 ast, 0.1 blk, 37.0 FG%, 28.6% from three (10-35), 44.3 TS% (10 GP, 25.3 min).",
-"move": "Holds since Nov 18. 9.6 points, 2.9 rebounds and 5.8 assists on 44.3 TS% through 10 games. Up 3 in the Dec 6 update.",
+"move": "Down 9 since Nov 18. 9.6 points, 2.9 rebounds and 5.8 assists on 44.3 TS% through 10 games. Down 6 in the Dec 6 update.",
 "sl": {
 "g": 10,
 "pts": 9.6,
@@ -4456,7 +4933,7 @@
 }
 },
 {
-"rank": 81,
+"rank": 90,
 "tier": "W",
 "name": "Jacob Cofie",
 "team": "USC",
@@ -4494,7 +4971,7 @@
 "prev_rank": 75,
 "fs": null,
 "early": "ESPN through Dec 5: 6.1 pts, 4.7 reb, 1.9 ast, 1.3 blk, 48.1 FG%, 7.1% from three (1-14), 51.3 TS% (10 GP, 21.5 min).",
-"move": "Down 6 since Nov 18. 6.1 points, 4.7 rebounds and 1.9 assists on 51.3 TS% through 10 games.",
+"move": "Down 15 since Nov 18. 6.1 points, 4.7 rebounds and 1.9 assists on 51.3 TS% through 10 games.",
 "sl": {
 "g": 10,
 "pts": 6.1,
@@ -4539,7 +5016,7 @@
 "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
 "hoopobsession.com/2027NBADraft.html"
 ],
-"rank": 82,
+"rank": 91,
 "tier": "W",
 "ho": null,
 "ws": "",
@@ -4549,7 +5026,7 @@
 "prev_rank": 78,
 "fs": null,
 "early": "ESPN through Dec 5: 8.9 pts, 7.0 reb, 1.4 ast, 1.1 blk, 42.9 FG%, 19.0% from three (4-21), 49.1 TS% (9 GP, 24.9 min).",
-"move": "Down 4 since Nov 18. 8.9 points, 7.0 rebounds and 1.4 assists on 49.1 TS% through 9 games.",
+"move": "Down 13 since Nov 18. 8.9 points, 7.0 rebounds and 1.4 assists on 49.1 TS% through 9 games.",
 "sl": {
 "g": 9,
 "pts": 8.9,
@@ -4564,7 +5041,7 @@
 }
 },
 {
-"rank": 83,
+"rank": 92,
 "tier": "W",
 "name": "Miles Byrd",
 "team": "Providence",
@@ -4602,7 +5079,7 @@
 "prev_rank": 74,
 "fs": 55,
 "early": "ESPN through Dec 5: 8.8 pts, 4.8 reb, 2.4 ast, 1.3 blk, 31.2 FG%, 23.1% from three (15-65), 43.8 TS% (10 GP, 31.0 min). 4.8 steals a game.",
-"move": "Down 9 since Nov 18. 8.8 points, 4.8 rebounds and 2.4 assists on 43.8 TS% through 10 games. Down 3 in the Dec 6 update.",
+"move": "Down 18 since Nov 18. 8.8 points, 4.8 rebounds and 2.4 assists on 43.8 TS% through 10 games. Down 12 in the Dec 6 update.",
 "sl": {
 "g": 10,
 "pts": 8.8,
@@ -4641,7 +5118,7 @@
 "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
 "hoopobsession.com/2027NBADraft.html"
 ],
-"rank": 84,
+"rank": 93,
 "tier": "W",
 "tk": 57,
 "ts": 0.571,
@@ -4656,11 +5133,11 @@
 "prev_rank": 81,
 "fs": null,
 "early": "Has not played. Targeted a late-December return at Big 12 media day (Oct 20), but McCasland said on Nov 14 he is not practicing yet and is not close.",
-"move": "Down 3 since Nov 18. Still rehabbing the ACL.",
+"move": "Down 12 since Nov 18. Still rehabbing the ACL.",
 "sl": null
 },
 {
-"rank": 85,
+"rank": 94,
 "tier": "W",
 "name": "Adam Atamna",
 "team": "Ratiopharm Ulm",
@@ -4701,7 +5178,7 @@
 "prev_rank": 83,
 "fs": null,
 "early": "RealGM through Nov 22: 7.7 pts, 2.3 reb, 2.9 ast, 1.1 stl, 37.6 FG%, 29.9% from three in 19.3 min (19 GP, BBL, EuroCup and German Cup). Starting point guard for Ulm.",
-"move": "Down 2 since Nov 18. Starting point guard for Ulm, 2.9 assists and 1.1 steals, but 37.6 FG% and 29.9% from three.",
+"move": "Down 11 since Nov 18. Starting point guard for Ulm, 2.9 assists and 1.1 steals, but 37.6 FG% and 29.9% from three.",
 "sl": {
 "g": 19,
 "pts": 7.7,
@@ -4716,7 +5193,7 @@
 }
 },
 {
-"rank": 86,
+"rank": 95,
 "tier": "W",
 "name": "Killyan Toure",
 "team": "Iowa State",
@@ -4756,11 +5233,11 @@
 "prev_rank": 84,
 "fs": null,
 "early": "Out until January with a shoulder injury.",
-"move": "Down 2 since Nov 18. Out until January with a shoulder injury.",
+"move": "Down 11 since Nov 18. Out until January with a shoulder injury.",
 "sl": null
 },
 {
-"rank": 87,
+"rank": 96,
 "tier": "W",
 "name": "Tomislav Ivisic",
 "team": "Illinois",
@@ -4800,7 +5277,7 @@
 "prev_rank": 88,
 "fs": null,
 "early": "ESPN through Dec 5: 11.6 pts, 4.3 reb, 3.0 ast, 1.2 blk, 48.1 FG%, 34.0% from three (16-47), 60.3 TS% (9 GP, 21.1 min).",
-"move": "Up 1 since Nov 18. New. Added at the bottom of the board on purpose. A skilled 7-1 shooter and passer (12.4 points, 34% from three on 5.4 attempts a game) but he is 23.75 on draft night, heavy-footed on defense and rebounds poorly for his size (4.4 a game). The senior cap applies.",
+"move": "Down 8 since Nov 18. New. Added at the bottom of the board on purpose. A skilled 7-1 shooter and passer (12.4 points, 34% from three on 5.4 attempts a game) but he is 23.75 on draft night, heavy-footed on defense and rebounds poorly for his size (4.4 a game). The senior cap applies.",
 "sl": {
 "g": 9,
 "pts": 11.6,
