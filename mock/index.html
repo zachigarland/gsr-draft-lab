@@ -15,7 +15,12 @@
 <link rel="stylesheet" href="../tools/tools.css?v=20261125d">
 <style>
 .setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:end}
-.layout{display:grid;grid-template-columns:400px minmax(0,1fr);gap:18px;align-items:start;margin-top:16px}
+.layout{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:16px;align-items:start;margin-top:16px}
+.wrap{max-width:1440px}
+@media (min-width:1040px){.layout.three{grid-template-columns:minmax(220px,270px) minmax(0,1fr) minmax(290px,340px)}}
+.team-col{position:sticky;top:calc(var(--gsr-hd,0px) + 8px);max-height:calc(100vh - var(--gsr-hd,0px) - 16px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px 12px 12px}
+.team-col[hidden]{display:none}
+#pane-team.inline{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px 12px 12px;margin-top:10px}
 @media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.layout .board-col{order:2}}
 .picks{display:flex;flex-direction:column;gap:5px}
 .pi{display:grid;grid-template-columns:30px 46px 1fr auto;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-height:50px}
@@ -87,6 +92,14 @@ details.needs summary{cursor:pointer;color:var(--accent);font-weight:600}
 .mp .n{font-family:var(--display);font-size:20px;color:var(--navy);text-align:center}
 .mp.next{border:2px dashed var(--accent)}
 .rtbl td,.rtbl th{white-space:nowrap}
+.team-col .rtbl,.inline .rtbl{font-size:12.5px;width:100%}.team-col .rtbl td,.team-col .rtbl th,.inline .rtbl td,.inline .rtbl th{padding:5px 4px}.team-col .rtbl td:first-child{white-space:normal}
+.tvhead{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:8px}
+.tvhead select{min-height:36px}
+.bio{padding:6px 10px;min-height:36px;margin-right:6px}
+.allt{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.allt .at{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.allt .at ol{margin:4px 0 0;padding-left:0;list-style:none;font-size:13.5px}
+.allt .at li{display:flex;gap:6px;padding:2px 0}.allt .at li b{font-family:var(--mono);font-size:12px;color:var(--muted);min-width:28px}
 .rtbl tr.rook td{background:#FFF7F2}
 .rk-tag{font-family:var(--mono);font-size:10px;background:var(--accent);color:#fff;padding:1px 5px;border-radius:4px;margin-left:6px;vertical-align:2px}
 dialog.pm{border:0;border-radius:12px;padding:0;max-width:640px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(11,34,57,.35)}
@@ -141,7 +154,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
     <details class="needs" id="needsbox"><summary>Team needs for all 30 teams</summary><div id="needsnote" class="small" style="margin:8px 0"></div><div class="scrollx"><table class="tbl" id="needstbl"></table></div></details>
   </section>
 
-  <div class="layout" id="draft" hidden>
+  <div class="layout three" id="draft" hidden>
     <div class="board-col">
       <h2 style="margin-top:4px">Draft order</h2>
       <div id="tradelog"></div>
@@ -151,8 +164,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
       <div class="clockbar" id="clock"></div>
       <section class="panel tradebox" id="tradebox" hidden></section>
       <div class="savebar" id="savebar" hidden></div>
-      <div class="seg rtabs" id="r-tab"><button data-v="avail" aria-pressed="true">Prospects</button><button data-v="team">Team view</button></div>
-      <div class="teamv" id="pane-team" hidden></div>
+      <div id="team-inline-slot"></div>
       <div id="pane-avail">
       <div class="filters">
         <input type="search" id="q" placeholder="Search players or schools" aria-label="Search players">
@@ -165,6 +177,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
       </details>
       </div>
     </div>
+    <aside class="team-col" id="team-col" aria-label="Team on the clock"><div class="teamv" id="pane-team"></div></aside>
   </div>
 
   <section class="done" id="done" hidden>
@@ -292,9 +305,10 @@ function renderAvail(){
   const onTeam = cur()<total() ? M.order[cur()].owner : null;
   $("#avail").innerHTML = list.slice(0,120).map(p=>`<div class="pr"><div class="rk">${p.custom?"+":p.rank}</div><span class="tier ${p.tier||"X"}">${p.tier||"?"}</span>${GSR.schoolTag(p.team)}
     <div><div class="pname">${p.custom?GSR.esc(p.name):`<button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>`}${!M.view && onTeam && GSR.needFit(NEEDS,onTeam,p.grp)===2?`<span class="fits">fills top need</span>`:""}</div><div class="pmeta">${GSR.esc(p.pos||"")}${p.ht?" · "+GSR.esc(p.ht):""}${p.age!=null?" · age "+GSR.ageTxt(p):""}${p.team?" · "+GSR.esc(p.team):""}</div>${GSR.statLine(p)?`<div class="sline">${GSR.statLine(p)}</div>`:""}</div>
-    <div style="text-align:right">${p.custom?"":`<div class="cons">cons ${Math.round(p.cons)}</div>`}<button class="btn primary draft" data-id="${p.id}" ${can?"":"disabled"}>Draft</button></div></div>`).join("") || `<div class="small">No players match.</div>`;
+    <div style="text-align:right">${p.custom?"":`<div class="cons">cons ${Math.round(p.cons)}</div>`}${p.custom?"":`<button class="btn bio" data-bio="${p.id}" aria-label="${GSR.esc(p.name)} bio">Bio</button>`}<button class="btn primary draft" data-id="${p.id}" ${can?"":"disabled"}>Draft</button></div></div>`).join("") || `<div class="small">No players match.</div>`;
   $$("#avail .draft").forEach(b=>b.onclick=()=>draft(b.dataset.id));
   wireLinks("#avail");
+  $$("#avail .bio").forEach(b=>b.onclick=()=>openProspect(b.dataset.bio));
 }
 function renderDone(){
   const fin = cur()>=total();
@@ -333,7 +347,7 @@ function start(fromSaved){
     const r2 = GSR.resolveOwners2(GSR.round2Order(ST.teams), full);
     M = {full: full.map(x=>x.orig), full2: r2.map(x=>x.orig), order: len===60 ? full.concat(r2) : full.slice(0,len), picks:[], team:$("#o-team").value, cpu:segVal("o-cpu"), customs:[], src:segVal("o-src")};
   }
-  $("#setup").hidden = !!M.view; $("#draft").hidden = false; $("#resume").hidden = true; $("#savebar").hidden = true; TV.follow = true; TV.team = null;
+  $("#setup").hidden = !!M.view; $("#draft").hidden = false; $("#resume").hidden = true; $("#savebar").hidden = true; TV.follow = true; TV.team = null; TV.roster = false; placeTeam();
   save(); render();
   $("#draft").scrollIntoView({behavior:"smooth", block:"start"});
   if(!M.view && M.team!=="ALL" && !isMine(cur())) runCpu(false);
@@ -370,15 +384,38 @@ function openProspect(id){
   if(d.showModal) d.showModal(); else d.setAttribute("open","");
 }
 let ROST = null;
-const TV = {team:null, follow:true};
+const TV = {team:null, follow:true, roster:false};
+const WIDE = window.matchMedia("(min-width:1040px)");
+function placeTeam(){
+  const pane = $("#pane-team");
+  if(WIDE.matches){ $("#team-col").appendChild(pane); $("#team-col").hidden=false; pane.classList.remove("inline"); }
+  else { $("#team-inline-slot").appendChild(pane); $("#team-col").hidden=true; pane.classList.add("inline"); }
+  renderTeam();
+}
+WIDE.addEventListener ? WIDE.addEventListener("change", placeTeam) : WIDE.addListener(placeTeam);
 function showTeam(t){
-  TV.team = t; TV.follow = false;
-  $$("#r-tab button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.v==="team"));
-  $("#pane-avail").hidden = true; $("#pane-team").hidden = false;
-  renderTeam(); $("#r-tab").scrollIntoView({behavior:"smooth", block:"start"});
+  TV.team = t; TV.follow = false; TV.roster = true;
+  renderTeam();
+  if(!WIDE.matches) $("#pane-team").scrollIntoView({behavior:"smooth", block:"start"});
+  else $("#team-col").scrollTop = 0;
+}
+function openAllTeams(){
+  const d = $("#pmodal"), e = GSR.esc, by = {};
+  M.order.forEach((o,k)=>{ (by[o.owner] ||= []).push({o,k}); });
+  const teams = Object.keys(by).sort((a,b)=>by[a][0].k-by[b][0].k);
+  d.innerHTML = `<div class="ph"><div><div class="big">Every team's picks</div><div class="sub">${cur()} of ${total()} picks made</div></div><button class="x" aria-label="Close">×</button></div>
+    <div class="pb"><div class="allt">${teams.map(t=>`<div class="at"><div class="row" style="gap:6px"><button class="tbtn" data-team="${t}">${GSR.nbaChip(t)}</button><b>${GSR.teamName(t)}</b></div><ol>${by[t].map(({o,k})=>{ const p=M.picks[k]?P(M.picks[k]):null;
+      return `<li><b>${o.pick}</b>${p?`<button class="plink" data-pid="${p.id}">${e(p.name)}</button> <span class="small">${e(p.pos||"")}</span>`:`<span class="small">${k===cur()?"On the clock":"Still to come"}</span>`}</li>`; }).join("")}</ol></div>`).join("")}</div></div>
+    <div class="pf"><button class="btn" data-close>Close</button></div>`;
+  d.querySelectorAll("[data-close],.x").forEach(b=>b.onclick=()=>d.close());
+  d.querySelectorAll(".plink").forEach(b=>b.onclick=()=>{ d.close(); openProspect(b.dataset.pid); });
+  d.querySelectorAll("[data-team]").forEach(b=>b.onclick=()=>{ d.close(); showTeam(b.dataset.team); });
+  d.onclick = ev=>{ if(ev.target===d) d.close(); };
+  d.showModal ? d.showModal() : d.setAttribute("open","");
 }
 function renderTeam(){
-  const box = $("#pane-team"); if(!M || box.hidden) return;
+  const box = $("#pane-team"); if(!M) return;
+  const showRoster = WIDE.matches || TV.roster;
   const onClock = cur()<total() ? M.order[cur()].owner : null;
   if(TV.follow || !TV.team) TV.team = onClock || TV.team || M.order[0].owner;
   const t = TV.team, e = GSR.esc;
@@ -387,8 +424,9 @@ function renderTeam(){
   const nd = NEEDS && NEEDS[t];
   const roster = (ROST && ROST.teams[t]) || [];
   const rookies = mine.filter(x=>M.picks[x.k]).map(x=>({x, p:P(M.picks[x.k])}));
-  box.innerHTML = `<div class="row" style="justify-content:space-between;margin-top:10px"><label class="small"><input type="checkbox" id="tvfollow" ${TV.follow?"checked":""}> Follow the team on the clock</label></div>
-    <div class="tchips">${Object.keys(GSR.NBA).sort().map(x=>`<button data-tv="${x}" aria-pressed="${x===t}" title="${GSR.teamName(x)}">${GSR.nbaChip(x)}</button>`).join("")}</div>
+  box.innerHTML = `<div class="tvhead"><select id="tvsel" aria-label="Pick a team">${Object.keys(GSR.NBA).sort().map(x=>`<option value="${x}" ${x===t?"selected":""}>${GSR.teamName(x)}</option>`).join("")}</select>
+      <button class="btn" id="tvall">All teams</button></div>
+    <label class="small" style="display:block;margin-top:6px"><input type="checkbox" id="tvfollow" ${TV.follow?"checked":""}> Follow the team on the clock</label>
     <div class="th">${GSR.nbaChip(t)}<b>${GSR.teamName(t)}</b>${t===onClock?`<span class="need n1">On the clock</span>`:""}</div>
     ${nd?`<div class="needline">Needs: ${nd.order.slice(0,2).map((g,i)=>`<span class="need n${i+1}">${GSR.GRP[g]}</span>`).join(" ")}</div>`:""}
     <h4>Picks in this mock</h4>
@@ -396,14 +434,18 @@ function renderTeam(){
       return `<div class="mp ${k===cur()?"next":""}"><div class="n">${o.pick}</div><div>${p?`<div class="pname"><button class="plink" data-pid="${p.id}">${e(p.name)}</button>${valueTag(k,p)}</div><div class="pmeta">${GSR.schoolTag(p.team)} ${e(p.pos||"")}${p.custom?"":" · my No. "+p.rank}</div>`
         : `<div class="empty small">${k===cur()?"On the clock now":"Still to come"}</div>`}</div><div class="small">${o.owner!==o.orig?"via "+o.orig:""}</div></div>`; }).join("")
       : `<div class="small">${inDraft.includes(t)?"":"No picks in this draft."}</div>`}
-    <h4>Current roster${ROST?` <span style="text-transform:none;letter-spacing:0">· ESPN, games through ${new Date(ROST.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:""}</h4>
-    ${ROST ? `<div class="scrollx"><table class="tbl rtbl"><tr><th>Player</th><th>Pos</th><th>Ht</th><th class="num">Age</th><th class="num">GP</th><th class="num">MIN</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th></tr>
-      ${rookies.map(({x,p})=>`<tr class="rook"><td><button class="plink" data-pid="${p.id}">${e(p.name)}</button><span class="rk-tag">No. ${x.o.pick}</span></td><td>${e(p.pos||"")}</td><td>${e(p.ht||"")}</td><td class="num">${p.age!=null?(+p.age).toFixed(1):""}</td><td class="num" colspan="5"><span class="small">2027 pick in this mock</span></td></tr>`).join("")}
-      ${roster.map(r=>`<tr><td>${e(r.n)}</td><td>${e(r.p)}</td><td>${e(r.h)}</td><td class="num">${r.a??""}</td><td class="num">${r.g}</td><td class="num">${r.m}</td><td class="num">${r.pts}</td><td class="num">${r.reb}</td><td class="num">${r.ast}</td></tr>`).join("")}</table></div>
-      <div class="small" style="margin-top:6px">Everyone who has played for them this season, on the team he last played for. Players who have not played yet do not show up.</div>`
-      : `<div class="small">Rosters did not load. Try a refresh.</div>`}`;
+    ${showRoster?"":`<button class="btn" id="tvroster" style="margin-top:10px">Show ${GSR.esc(GSR.NBA[t]?GSR.NBA[t][1]:t)} roster</button>`}
+    ${showRoster?`<h4>Current roster${ROST?` <span style="text-transform:none;letter-spacing:0">· ESPN, games through ${new Date(ROST.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:""}</h4>
+    ${ROST ? `<div class="scrollx"><table class="tbl rtbl"><tr><th>Player</th><th>Pos</th><th class="num">Age</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th></tr>
+      ${rookies.map(({x,p})=>`<tr class="rook"><td><button class="plink" data-pid="${p.id}">${e(p.name)}</button><span class="rk-tag">No. ${x.o.pick}</span></td><td>${e(p.pos||"")}</td><td class="num">${p.age!=null?(+p.age).toFixed(1):""}</td><td class="num" colspan="3"><span class="small">2027 pick</span></td></tr>`).join("")}
+      ${roster.map(r=>`<tr><td title="${e(r.h)}, ${r.g} games, ${r.m} min a game">${e(r.n)}</td><td>${e(r.p)}</td><td class="num">${r.a!=null?Math.floor(r.a):""}</td><td class="num">${r.pts}</td><td class="num">${r.reb}</td><td class="num">${r.ast}</td></tr>`).join("")}</table></div>
+      <div class="small" style="margin-top:6px">Everyone who has played for them this season, sorted by minutes. Per-game points, rebounds and assists. Players who have not played yet do not show up.</div>`
+      : `<div class="small">Rosters did not load. Try a refresh.</div>`}${!WIDE.matches?`<button class="btn" id="tvhide" style="margin-top:8px">Hide roster</button>`:""}`:""}`;
   $("#tvfollow").onchange = ev=>{ TV.follow = ev.target.checked; renderTeam(); };
-  $$("#pane-team [data-tv]").forEach(b=>b.onclick=()=>{ TV.team=b.dataset.tv; TV.follow=false; renderTeam(); });
+  $("#tvsel").onchange = ev=>{ TV.team=ev.target.value; TV.follow=false; renderTeam(); };
+  $("#tvall").onclick = openAllTeams;
+  $("#tvroster") && ($("#tvroster").onclick=()=>{ TV.roster=true; renderTeam(); });
+  $("#tvhide") && ($("#tvhide").onclick=()=>{ TV.roster=false; renderTeam(); });
   wireLinks("#pane-team");
 }
 
@@ -611,7 +653,6 @@ seg("f-pos", v=>{ filt.pos=v; renderAvail(); });
 seg("f-sort", v=>{ filt.sort=v; renderAvail(); });
 seg("o-src", refreshTeams); seg("o-len", refreshTeams); seg("o-cpu");
 $("#start").onclick = ()=>start();
-seg("r-tab", v=>{ $("#pane-avail").hidden = v!=="avail"; $("#pane-team").hidden = v!=="team"; if(v==="team"){ TV.follow = true; renderTeam(); } });
 $("#savedone").onclick = ()=>{ openSave(); $("#savebar").scrollIntoView({behavior:"smooth",block:"center"}); };
 fetch(GSR.BASE+"tools/rosters.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{ ROST=j; if(M) renderTeam(); }).catch(()=>{});
 $("#ownasof").textContent = GSR.OWN_ASOF;
