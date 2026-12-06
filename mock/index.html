@@ -118,6 +118,13 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
 .pm .x{margin-left:auto;border:0;background:transparent;color:#fff;font-size:22px;cursor:pointer;line-height:1;padding:2px 6px}
 @media (max-width:520px){.pm .cmp3{grid-template-columns:1fr}}
 .saved{margin-top:14px}
+.mchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;max-width:420px}
+.mchips button{border:2px solid transparent;background:none;padding:1px;border-radius:6px;cursor:pointer;opacity:.45}
+.mchips button[aria-pressed="true"]{opacity:1;border-color:var(--accent)}
+.pn{font-size:12.5px;color:var(--muted);margin-top:4px}
+.pnote{font-size:12.5px;color:#33414F;font-style:italic;margin-top:2px}
+.share{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sharebar{background:#FFF7F2;border-color:#F3D3BF}
 .sv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:6px}
 .sv .nm{font-weight:700}
 .savebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}
@@ -142,9 +149,11 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
         <div class="seg" id="o-src"><button data-v="last">My last lottery sim</button><button data-v="fresh" aria-pressed="true">New lottery sim</button><button data-v="record">By record</button></div></div>
       <div class="ctl"><span class="lab">Picks</span>
         <div class="seg" id="o-len"><button data-v="16">Lottery (16)</button><button data-v="30" aria-pressed="true">First round (30)</button><button data-v="60">Two rounds (60)</button></div></div>
-      <div class="ctl"><label for="o-team">You pick for</label><select id="o-team"><option value="ALL">Every team</option></select></div>
+      <div class="ctl"><label for="o-team">You pick for</label><select id="o-team"><option value="ALL">Every team</option></select><div class="mchips" id="o-multi" hidden></div></div>
       <div class="ctl"><span class="lab">CPU drafts off</span>
-        <div class="seg" id="o-cpu"><button data-v="board" aria-pressed="true">My board</button><button data-v="cons">Consensus</button><button data-v="need">Team need</button><button data-v="chaos">Chaos</button></div></div>
+        <div class="seg" id="o-cpu"><button data-v="board" aria-pressed="true">My board</button><button data-v="mine" id="o-mineb" title="The board you built in Board Builder">Your board</button><button data-v="cons">Consensus</button><button data-v="need">Team need</button><button data-v="chaos">Chaos</button></div></div>
+      <div class="ctl"><span class="lab">CPU speed</span>
+        <div class="seg" id="o-speed"><button data-v="700">Slow</button><button data-v="250" aria-pressed="true">Normal</button><button data-v="70">Fast</button><button data-v="0">Instant</button></div></div>
     </div>
     <div class="row" style="margin-top:14px;justify-content:space-between">
       <div class="small" id="ordernote">Loading standings and the board…</div>
@@ -228,7 +237,7 @@ function refreshTeams(){
   const sel = $("#o-team"), cur = sel.value;
   const pv = preview ? (len===60 ? preview.concat(GSR.resolveOwners2(GSR.round2Order(ST.teams), preview)) : preview.slice(0,len)) : null;
   const owners = pv ? [...new Set(pv.map(p=>p.owner))] : Object.keys(GSR.NBA);
-  sel.innerHTML = `<option value="ALL">Every team</option>` + owners.sort().map(t=>`<option value="${t}">${GSR.teamName(t)}</option>`).join("");
+  sel.innerHTML = `<option value="ALL">Every team</option><option value="MULTI">Several teams…</option>` + owners.sort().map(t=>`<option value="${t}">${GSR.teamName(t)}</option>`).join("");
   if([...sel.options].some(o=>o.value===cur)) sel.value = cur;
   const L = GSR.store.get("gsrLottery",null);
   $("#ordernote").innerHTML = src==="last" ? (L ? `Using the lottery you simmed on the <a href="../lottery/">lottery page</a>.` : `No saved lottery sim yet, so this will run a new one. <a href="../lottery/">Sim one here</a>.`)
@@ -236,7 +245,8 @@ function refreshTeams(){
     : `Picks 1 to 16 by record, worst first, with no lottery. Under the 3-2-1 rules this is not the expected order.`;
 }
 
-const isMine = k => M.team==="ALL" || M.order[k].owner===M.team;
+const isMine = k => k<M.order.length && (M.team==="ALL" || (M.teams && M.teams.length ? M.teams.includes(M.order[k].owner) : M.order[k].owner===M.team));
+const myTeams = () => M.team==="ALL" ? [] : (M.teams && M.teams.length ? M.teams : [M.team]);
 const cur = () => M.picks.length;
 const total = () => M.order.length;
 const taken = () => new Set(M.picks);
@@ -248,7 +258,7 @@ function cpuPick(){
   let best=null, bs=1e9;
   for(const p of BOARD){ if(t.has(p.id)) continue;
     const g = Math.sqrt(-2*Math.log(Math.random()||1e-9))*Math.cos(2*Math.PI*Math.random());
-    let s = (M.cpu==="cons"?p.cons:p.rank) + g*sd;
+    let s = (M.cpu==="cons"?p.cons : M.cpu==="mine"?((M.myrank||{})[p.id] ?? 100+p.rank) : p.rank) + g*sd;
     if(M.cpu==="need" && NEEDS){ const fit = GSR.needFit(NEEDS, team, p.grp); s -= (fit===2?1:fit===1?0.5:0) * (1.5 + 0.08*(k+1)); }
     if(s<bs){bs=s;best=p;} }
   return best && best.id;
@@ -266,7 +276,7 @@ function renderPicks(){
   $("#picks").innerHTML = M.order.map((o,k)=>{
     const p = M.picks[k] ? P(M.picks[k]) : null, clock = k===cur() && !M.view;
     return (k===30?`<div class="r2">Round 2 <span class="small">· all 30 teams, worst record first</span></div>`:"") + `<div class="pi ${clock?"clock":""} ${isMine(k)&&M.team!=="ALL"?"mine":""}"><div class="n">${o.pick}</div><div><button class="tbtn" data-team="${o.owner}" title="See ${GSR.teamName(o.owner)}" aria-label="See ${GSR.teamName(o.owner)} roster and picks">${GSR.nbaChip(o.owner)}</button></div>
-      <div>${p ? `<div class="pname"><button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>${valueTag(k,p)}</div><div class="pmeta">${GSR.schoolTag(p.team)} ${GSR.esc(p.pos||"")}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`
+      <div>${p ? `<div class="pname"><button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>${valueTag(k,p)}</div>${(M.notes||{})[k]?`<div class="pnote">“${GSR.esc(M.notes[k])}”</div>`:""}<div class="pmeta">${GSR.schoolTag(p.team)} ${GSR.esc(p.pos||"")}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`
         : `<div class="empty">${clock?"On the clock":GSR.teamName(o.owner)}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`}</div>
       <div>${p && !M.view ? `<button class="redo" data-k="${k}" title="Redo from pick ${o.pick}" aria-label="Redo from pick ${o.pick}">↺</button>`:""}</div></div>`;
   }).join("");
@@ -279,7 +289,7 @@ function renderClock(){
   const o = M.order[cur()], mine = isMine(cur());
   const nd = NEEDS && NEEDS[o.owner];
   const needTxt = nd ? `<div class="needline">Needs: ${nd.order.slice(0,2).map((g,i)=>`<span class="need n${i+1}">${GSR.GRP[g]}</span>`).join(" ")} <span class="small">· top ${GSR.GRP[nd.order[0]].toLowerCase()}s now: ${nd.core[nd.order[0]].join(", ")||"none"}</span></div>` : "";
-  $("#clock").innerHTML = `<div class="who">${GSR.nbaChip(o.owner)}<div><b>Pick ${o.pick}: ${GSR.teamName(o.owner)}</b>${o.owner!==o.orig?` <span class="small">via ${o.orig}</span>`:""}<div class="small">${mine?"Your pick. Hit Draft on a player.":"CPU team"}</div>${needTxt}</div></div>
+  $("#clock").innerHTML = `<div class="who">${GSR.nbaChip(o.owner)}<div><b>Pick ${o.pick}: ${GSR.teamName(o.owner)}</b>${o.owner!==o.orig?` <span class="small">via ${o.orig}</span>`:""}<div class="small">${mine?"Your pick. Hit Draft on a player.":"CPU team"}</div>${needTxt}${pnLine()}</div></div>
     <div class="row"><button class="btn" id="saveopen">Save</button><button class="btn" id="trade">Trade</button>${cur()?`<button class="btn" id="undo">Undo</button>`:""}${mine?`<button class="btn" id="auto">Auto pick</button>${M.team==="ALL"?`<button class="btn primary" id="tomine">Sim rest</button>`:""}`:`<button class="btn" id="next">Sim pick</button><button class="btn primary" id="tomine">${M.team==="ALL"?"Sim rest":"Sim to my pick"}</button>`}</div>`;
   $("#undo") && ($("#undo").onclick=undo);
   $("#trade") && ($("#trade").onclick=openTrade);
@@ -288,6 +298,13 @@ function renderClock(){
   $("#auto") && ($("#auto").onclick=()=>draft(cpuPick()));
   $("#next") && ($("#next").onclick=()=>{ draft(cpuPick(), true); });
   $("#tomine") && ($("#tomine").onclick=()=>runCpu(true));
+}
+function pnLine(){
+  const k = cur(), prev = k ? P(M.picks[k-1]) : null, nx = M.order[k+1];
+  const bits = [];
+  if(prev) bits.push(`Previous: <button class="plink" data-pid="${prev.id}" style="font-weight:600">${GSR.esc(prev.name)}</button> to ${M.order[k-1].owner}`);
+  if(nx) bits.push(`Next up: pick ${nx.pick}, ${GSR.teamName(nx.owner)}${isMine(k+1)?" (you)":""}`);
+  return bits.length ? `<div class="pn">${bits.join(" · ")}</div>` : "";
 }
 function undo(){
   if(!M.picks.length) return;
@@ -334,7 +351,7 @@ async function runCpu(toMine){
   if(running) return; running = true;
   while(cur()<total() && (M.team==="ALL" ? toMine : !isMine(cur()))){
     M.picks.push(cpuPick()); save(); render();
-    await new Promise(r=>setTimeout(r, 140));
+    const ms = M.speed!=null ? M.speed : 250; if(ms) await new Promise(r=>setTimeout(r, ms)); else if(cur()%6===0) await new Promise(r=>setTimeout(r, 0));
   }
   running = false;
 }
@@ -345,9 +362,9 @@ function start(fromSaved){
     const len = +segVal("o-len");
     const full = buildOrder(segVal("o-src"));
     const r2 = GSR.resolveOwners2(GSR.round2Order(ST.teams), full);
-    M = {full: full.map(x=>x.orig), full2: r2.map(x=>x.orig), order: len===60 ? full.concat(r2) : full.slice(0,len), picks:[], team:$("#o-team").value, cpu:segVal("o-cpu"), customs:[], src:segVal("o-src")};
+    M = {full: full.map(x=>x.orig), full2: r2.map(x=>x.orig), order: len===60 ? full.concat(r2) : full.slice(0,len), picks:[], team:$("#o-team").value==="MULTI" ? (MULTI[0]||"ALL") : $("#o-team").value, teams:$("#o-team").value==="MULTI" ? [...MULTI] : null, speed:+segVal("o-speed"), myrank:segVal("o-cpu")==="mine"?myBoardRanks():null, notes:{}, cpu:segVal("o-cpu"), customs:[], src:segVal("o-src")};
   }
-  $("#setup").hidden = !!M.view; $("#draft").hidden = false; $("#resume").hidden = true; $("#savebar").hidden = true; TV.follow = true; TV.team = null; TV.roster = false; placeTeam();
+  $("#setup").hidden = !!M.view; $("#draft").hidden = false; $("#resume").hidden = true; $("#savebar").hidden = true; $("#savebar").classList.remove("sharebar"); TV.follow = true; TV.team = null; TV.roster = false; placeTeam();
   save(); render();
   $("#draft").scrollIntoView({behavior:"smooth", block:"start"});
   if(!M.view && M.team!=="ALL" && !isMine(cur())) runCpu(false);
@@ -371,6 +388,7 @@ function openProspect(id){
   `<div class="ph"><div class="rkn">${p.rank}</div><div><div class="big">${e(p.name)}</div><div class="sub">${e(p.team)} · ${bits}</div><div class="sub">Tier ${e(p.tier)} on my board${isFinite(p.cons)?` · outlet consensus ${Math.round(p.cons)}`:""}</div></div><button class="x" aria-label="Close">×</button></div>
    <div class="pb">
     ${by?`<p><b>${e(by)}</b></p>`:""}
+    ${k>=0 && !M.view && isMine(k) ? `<h4>Your note on this pick</h4><textarea id="pnote" rows="2" maxlength="140" style="width:100%" placeholder="Why you made this pick (shows on your mock and in the X text)">${e((M.notes||{})[k]||"")}</textarea>`:""}
     ${GSR.statLine(p)?`<h4>2026-27</h4><p>${GSR.statLine(p)}${p.sl&&p.sl.g?` <span class="small">(${p.sl.g} games)</span>`:""}</p>`:""}
     ${p.boom?`<h4>NBA comps</h4><div class="cmp3"><div><span>Ceiling</span>${e(p.boom)}</div><div><span>Likely</span>${e(p.proj)}</div><div><span>Floor</span>${e(p.bust)}</div></div>`:""}
     ${p.note?`<h4>Scouting note</h4><p>${e(p.note)}</p>`:""}
@@ -379,6 +397,7 @@ function openProspect(id){
    </div>
    <div class="pf"><a class="btn" href="../players/${GSR.slug(p.name)}/" target="_blank" rel="noopener">Full scouting page</a>${can?`<button class="btn primary" data-draft="${id}">Draft to ${M.order[cur()].owner}</button>`:""}<button class="btn" data-close>Close</button></div>`;
   d.querySelectorAll("[data-close],.x").forEach(b=>b.onclick=()=>d.close());
+  const nt = d.querySelector("#pnote"); if(nt){ nt.oninput = ()=>{ (M.notes ||= {})[k] = nt.value.trim(); if(!M.notes[k]) delete M.notes[k]; save(); }; d.addEventListener("close", ()=>render(), {once:true}); }
   const dr = d.querySelector("[data-draft]"); if(dr) dr.onclick=()=>{ d.close(); draft(id); };
   d.onclick = ev=>{ if(ev.target===d) d.close(); };
   if(d.showModal) d.showModal(); else d.setAttribute("open","");
@@ -454,7 +473,7 @@ const SKEY = "gsrMocks";
 const savedList = () => GSR.store.get(SKEY, []) || [];
 function defaultName(){
   const d = new Date().toLocaleDateString("en-US",{month:"short",day:"numeric"});
-  return (M.team==="ALL" ? "Full mock" : GSR.teamName(M.team)+" mock") + ", " + d;
+  return (M.team==="ALL" ? "Full mock" : myTeams().length>1 ? myTeams().join("/")+" mock" : GSR.teamName(M.team)+" mock") + ", " + d;
 }
 function openSave(){
   const bar = $("#savebar"); const ex = M.sid && savedList().find(x=>x.id===M.sid);
@@ -477,15 +496,26 @@ function saveMock(asNew){
   L = [entry, ...L.filter(x=>x.id!==M.sid)].slice(0,40);
   GSR.store.set(SKEY, L);
   if(GSR.store.get(SKEY, []).length !== L.length){ GSR.toast("Could not save. Browser storage is full or blocked."); return; }
-  $("#savebar").hidden = true; save(); renderSaved(); GSR.toast("Saved: " + name);
+  M.name = name; save(); renderSaved(); GSR.toast("Saved: " + name); openShare(true);
+}
+function openShare(justSaved){
+  const bar = $("#savebar"); bar.hidden = false; bar.classList.add("sharebar");
+  bar.innerHTML = `<div style="flex-basis:100%"><b>${justSaved?"Saved. ":""}Share ${GSR.esc(M.name||"this mock")}</b> <span class="small">${cur()} of ${total()} picks made</span></div>
+    <div class="share"><button class="btn primary" id="shimg">Download graphic</button><button class="btn" id="shlink">Copy share link</button><button class="btn" id="shx">Copy for X</button><button class="btn" id="shx2">Close</button></div>`;
+  $("#shimg").onclick = ()=>$("#img").onclick();
+  $("#shlink").onclick = ()=>$("#share").onclick();
+  $("#shx").onclick = ()=>$("#txt").onclick();
+  $("#shx2").onclick = ()=>{ bar.hidden = true; bar.classList.remove("sharebar"); };
+  bar.scrollIntoView({behavior:"smooth", block:"nearest"});
 }
 function renderSaved(){
   const box = $("#savedbox"), L = savedList();
   box.hidden = !L.length; if(!L.length){ box.innerHTML=""; return; }
   box.innerHTML = `<h3 style="margin:0 0 8px">My saved mocks</h3>` + L.map(x=>`<div class="sv"><div><div class="nm">${GSR.esc(x.name)}</div>
-      <div class="small">${new Date(x.when).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})} · ${x.team==="ALL"?"every team":GSR.teamName(x.team)} · ${x.made} of ${x.n} picks${x.top.filter(Boolean).length?" · "+x.top.filter(Boolean).map(GSR.esc).join(", "):""}</div></div>
-      <div class="row"><button class="btn primary" data-open="${x.id}">Open</button><button class="btn" data-del="${x.id}" aria-label="Delete ${GSR.esc(x.name)}">Delete</button></div></div>`).join("");
-  $$("#savedbox [data-open]").forEach(b=>b.onclick=()=>{ const x = savedList().find(y=>y.id===b.dataset.open); if(!x) return; const m = JSON.parse(JSON.stringify(x.m)); m.sid = x.id; history.replaceState(null,"",location.pathname); start(m); });
+      <div class="small">${new Date(x.when).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})} · ${x.team==="ALL"?"every team":(x.m&&x.m.teams&&x.m.teams.length>1?x.m.teams.join(", "):GSR.teamName(x.team))} · ${x.made} of ${x.n} picks${x.top.filter(Boolean).length?" · "+x.top.filter(Boolean).map(GSR.esc).join(", "):""}</div></div>
+      <div class="row"><button class="btn primary" data-open="${x.id}">Open</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-del="${x.id}" aria-label="Delete ${GSR.esc(x.name)}">Delete</button></div></div>`).join("");
+  $$("#savedbox [data-open]").forEach(b=>b.onclick=()=>{ const x = savedList().find(y=>y.id===b.dataset.open); if(!x) return; const m = JSON.parse(JSON.stringify(x.m)); m.sid = x.id; m.name = x.name; history.replaceState(null,"",location.pathname); start(m); });
+  $$("#savedbox [data-share]").forEach(b=>b.onclick=()=>{ const x = savedList().find(y=>y.id===b.dataset.share); if(!x) return; const m = JSON.parse(JSON.stringify(x.m)); m.sid = x.id; m.name = x.name; history.replaceState(null,"",location.pathname); start(m); openShare(false); });
   $$("#savedbox [data-del]").forEach(b=>b.onclick=()=>{
     if(b.dataset.sure!=="1"){ b.dataset.sure="1"; b.textContent="Tap again to delete"; setTimeout(()=>{ if(b.isConnected){ b.dataset.sure=""; b.textContent="Delete"; } },3000); return; }
     GSR.store.set(SKEY, savedList().filter(y=>y.id!==b.dataset.del)); renderSaved(); GSR.toast("Deleted"); });
@@ -501,7 +531,7 @@ function openTrade(){
   if(M.view) return;
   const onClock = cur()<total() ? M.order[cur()].owner : null;
   const owners = [...new Set(M.order.slice(cur()).map(o=>o.owner))].sort();
-  const a = M.team!=="ALL" ? M.team : (onClock||owners[0]);
+  const a = M.team!=="ALL" ? (onClock && myTeams().includes(onClock) ? onClock : myTeams()[0]) : (onClock||owners[0]);
   const b = owners.find(t=>t!==a) || owners[0];
   T = {a, b, ga:new Set(), gb:new Set(), fa:new Set(), fb:new Set(), msg:""};
   $("#tradebox").hidden = false; renderTrade(); $("#tradebox").scrollIntoView({behavior:"smooth",block:"nearest"});
@@ -597,7 +627,7 @@ function renderGrades(){
   const fin = cur()>=total() && total()>0;
   $("#gradesec").hidden = !fin; if(!fin) return;
   const G = gradeTeams();
-  if(M.team!=="ALL") G.sort((a,b)=>(b.t===M.team)-(a.t===M.team));
+  if(M.team!=="ALL") G.sort((a,b)=>(myTeams().includes(b.t))-(myTeams().includes(a.t)));
   $("#gradenote").textContent = `Grades compare each pick to my board, adjusted for where it was made (a 5-spot reach at No. 3 hurts more than at No. 40). Landing a Tier A or B player helps, filling a team need adds a little${NEEDS?"":" when needs load"}, and trades count by pick value.`;
   $("#grades").innerHTML = G.map(x=>`<div class="gc ${x.t===M.team?"mine":""}"><div class="gh">${GSR.nbaChip(x.t)}<b>${GSR.teamName(x.t)}</b><span class="gl ${x.g[0]}">${x.g}</span></div>
     <ul>${x.rows.map(r=>`<li>${r.k+1}. ${GSR.esc(r.p.name)} <span class="small">${GSR.esc(r.p.pos||"")}${r.p.custom?"":" · my No. "+r.p.rank}</span></li>`).join("")}</ul>
@@ -612,31 +642,48 @@ function renderGrades(){
 
 /* exports */
 function shareURL(){
-  const data = {o:M.full||M.order.slice(0,30).map(x=>x.orig), o2: total()>30 ? M.full2 : undefined, n:total(), p:M.picks, w:M.order.map(x=>x.owner), tr:M.trades||[], c:(M.customs||[]).filter(c=>M.picks.includes(c.id)).map(c=>[c.id,c.name,c.team,c.pos])};
+  const data = {o:M.full||M.order.slice(0,30).map(x=>x.orig), o2: total()>30 ? M.full2 : undefined, n:total(), p:M.picks, w:M.order.map(x=>x.owner), tr:M.trades||[], c:(M.customs||[]).filter(c=>M.picks.includes(c.id)).map(c=>[c.id,c.name,c.team,c.pos]), nt:M.notes&&Object.keys(M.notes).length?M.notes:undefined, tm:M.team!=="ALL"?myTeams():undefined, nm:M.name||undefined};
   return location.origin + location.pathname + "#m=" + enc(data);
 }
 $("#share").onclick = ()=>GSR.copy(shareURL(), "Share link copied");
 $("#txt").onclick = ()=>{
   const n = Math.min(10,total());
-  const t = `My 2027 NBA mock draft:\n` + M.order.slice(0,n).map((o,k)=>`${o.pick}. ${o.owner}: ${P(M.picks[k]).name}`).join("\n") + `\n\nFull mock: ${shareURL()}`;
+  const t = `${M.name||"My 2027 NBA mock draft"}:\n` + M.order.slice(0,n).map((o,k)=>`${o.pick}. ${o.owner}: ${P(M.picks[k]).name}${(M.notes||{})[k]?` (${M.notes[k]})`:""}`).join("\n") + `\n\nFull mock: ${shareURL()}`;
   GSR.copy(t, `Copied the top ${n}`);
 };
 $("#again").onclick = ()=>{ GSR.store.set("gsrMock", null); location.href = location.pathname; };
 $("#img").onclick = async ()=>{
   await document.fonts.ready;
-  const n = total(), cols = n>30?3:2, per = Math.ceil(n/cols), rowH = n>30?50:64, W = 1200, H = 126+30+per*rowH+20+54, colW = (W-80-(cols-1)*20)/cols;
-  const c=document.createElement("canvas"); c.width=W; c.height=H; const g=c.getContext("2d");
+  const n = total(), cols = n>30?3:2, per = Math.ceil(n/cols), tileH = n>30?66:78, gap = 10;
+  const W = n>30?1500:1200, top = 150, H = top + per*(tileH+gap) + 30 + 54;
+  const colW = (W-80-(cols-1)*16)/cols;
+  const c=document.createElement("canvas"); c.width=W*2; c.height=H*2; const g=c.getContext("2d"); g.scale(2,2);
   g.fillStyle="#fff"; g.fillRect(0,0,W,H);
-  GSR.drawHeader(g,W,"MY 2027 MOCK DRAFT", (n===16?"Lottery":n===30?"First round":"Two rounds")+" · board as of "+(GSR.boardDate||""));
+  const mineSet = new Set(myTeams());
+  const kind = n===16?"Lottery":n===30?"First round":"Two rounds";
+  GSR.drawHeader(g,W,(M.name||"My 2027 Mock Draft").toUpperCase().slice(0,28), kind+" · "+(M.team==="ALL"?"every pick mine":mineSet.size?"picking for "+[...mineSet].join(", "):"")+" · board as of "+(GSR.boardDate||""));
+  const hex = h => { const m = (h||"#333").replace("#",""); const v = m.length===3 ? m.split("").map(x=>x+x).join("") : m; return [parseInt(v.slice(0,2),16),parseInt(v.slice(2,4),16),parseInt(v.slice(4,6),16)]; };
+  const fit = (txt, maxW) => { if(g.measureText(txt).width<=maxW) return txt; while(txt.length>3 && g.measureText(txt+"…").width>maxW) txt=txt.slice(0,-1); return txt+"…"; };
   M.order.forEach((o,k)=>{
-    const p=P(M.picks[k]); const col=Math.floor(k/per), r=k%per, x=40+col*(colW+20), y=156+r*rowH, sm=cols===3;
-    g.fillStyle=r%2?"#F6F8FB":"#fff"; g.fillRect(x,y,colW,rowH-6);
-    g.fillStyle="#0B2239"; g.font=(sm?"28px":"34px")+" 'Bebas Neue', Impact"; g.textAlign="center"; g.fillText(String(o.pick),x+22,y+(sm?31:40));
-    g.fillStyle=(GSR.NBA[o.owner]||[])[2]||"#333"; GSR.roundRect(g,x+44,y+(sm?9:13),sm?48:60,sm?26:32,5); g.fill();
-    g.fillStyle="#fff"; g.font=(sm?"20px":"24px")+" 'Bebas Neue', Impact"; g.fillText(o.owner,x+(sm?68:74),y+(sm?29:38)); g.textAlign="left";
-    const tx = x+(sm?102:120);
-    g.fillStyle="#0E1A26"; g.font=(sm?"700 17px":"700 22px")+" Barlow, Arial"; g.fillText(p.name.slice(0,sm?22:30),tx,y+(sm?21:28));
-    g.fillStyle="#5A6878"; g.font=(sm?"500 12px":"500 15px")+" 'IBM Plex Mono'"; g.fillText(`${p.pos||""} · ${p.team||""}${o.owner!==o.orig?" · via "+o.orig:""}`.slice(0,sm?36:52),tx,y+(sm?37:50));
+    const p = M.picks[k] ? P(M.picks[k]) : null, col = Math.floor(k/per), r = k%per;
+    const x = 40+col*(colW+16), y = top + r*(tileH+gap), tc = (GSR.NBA[o.owner]||[])[2]||"#333", [cr,cg,cb] = hex(tc);
+    g.fillStyle = `rgba(${cr},${cg},${cb},0.10)`; GSR.roundRect(g,x,y,colW,tileH,8); g.fill();
+    g.fillStyle = tc; GSR.roundRect(g,x,y,84,tileH,8); g.fill(); g.fillRect(x+76,y,8,tileH);
+    g.fillStyle="#fff"; g.textAlign="center"; g.font=(n>30?"34px":"40px")+" 'Bebas Neue', Impact"; g.fillText(String(o.pick).padStart(2,"0"), x+42, y+tileH/2+(n>30?4:6));
+    g.font="600 12px 'IBM Plex Mono'"; g.fillText(o.owner, x+42, y+tileH-9); g.textAlign="left";
+    const tx = x+98, tw = colW-110;
+    if(p){
+      const you = M.team!=="ALL" && mineSet.has(o.owner);
+      g.fillStyle="#0E1A26"; g.font=(n>30?"700 19px":"700 22px")+" Barlow, Arial"; g.fillText(fit(p.name, tw-(you?60:0)), tx, y+(n>30?28:33));
+      g.fillStyle="#5A6878"; g.font=(n>30?"500 12.5px":"500 14px")+" 'IBM Plex Mono'";
+      const sub = `${p.pos||""} · ${p.team||""}${p.custom?"":" · my No. "+p.rank}${o.owner!==o.orig?" · via "+o.orig:""}`;
+      g.fillText(fit(sub, tw), tx, y+(n>30?48:56));
+      const note = (M.notes||{})[k];
+      if(note && n<=30){ g.fillStyle="#33414F"; g.font="italic 500 12.5px Barlow, Arial"; g.fillText(fit("“"+note+"”", tw), tx, y+72); }
+      if(you){ g.font="600 11px 'IBM Plex Mono'"; const lbl="YOUR PICK", w=g.measureText(lbl).width+12; g.fillStyle="#E2500A"; GSR.roundRect(g,x+colW-w-8,y+8,w,20,4); g.fill(); g.fillStyle="#fff"; g.fillText(lbl,x+colW-w-2,y+22); }
+    } else {
+      g.fillStyle="#9AA6B2"; g.font="500 16px Barlow, Arial"; g.fillText(GSR.teamName(o.owner)+" · still to pick", tx, y+tileH/2+5);
+    }
   });
   GSR.drawFooter(g,W,H);
   GSR.download(c,"gsr-2027-mock-draft.png");
@@ -651,7 +698,17 @@ $("#c-add").onclick = ()=>{
 $("#q").oninput = e=>{ filt.q=e.target.value; renderAvail(); };
 seg("f-pos", v=>{ filt.pos=v; renderAvail(); });
 seg("f-sort", v=>{ filt.sort=v; renderAvail(); });
-seg("o-src", refreshTeams); seg("o-len", refreshTeams); seg("o-cpu");
+seg("o-src", refreshTeams); seg("o-len", refreshTeams); seg("o-cpu"); seg("o-speed");
+let MULTI = [];
+function myBoardRanks(){ const B = GSR.store.get("gsrBoard", null); if(!B||!B.items) return null; const r = {}; let i = 0; B.items.forEach(it=>{ if(it.k==="p") r[it.id] = ++i; }); return i ? r : null; }
+if(!myBoardRanks()){ const b = $("#o-mineb"); b.disabled = true; b.title = "Build and save a board in Board Builder first"; }
+function renderMulti(){
+  const box = $("#o-multi"); box.hidden = $("#o-team").value!=="MULTI"; if(box.hidden) return;
+  box.innerHTML = Object.keys(GSR.NBA).sort().map(t=>`<button type="button" data-mt="${t}" aria-pressed="${MULTI.includes(t)}" title="${GSR.teamName(t)}">${GSR.nbaChip(t)}</button>`).join("") + `<div class="small" style="flex-basis:100%">${MULTI.length?MULTI.length+" teams picked":"Tap the teams you want to pick for"}</div>`;
+  $$("#o-multi [data-mt]").forEach(b=>b.onclick=()=>{ const t=b.dataset.mt; MULTI = MULTI.includes(t) ? MULTI.filter(x=>x!==t) : [...MULTI, t]; renderMulti(); $("#start").disabled = !MULTI.length; });
+  $("#start").disabled = !MULTI.length;
+}
+$("#o-team").addEventListener("change", ()=>{ renderMulti(); if($("#o-team").value!=="MULTI") $("#start").disabled = false; });
 $("#start").onclick = ()=>start();
 $("#savedone").onclick = ()=>{ openSave(); $("#savebar").scrollIntoView({behavior:"smooth",block:"center"}); };
 fetch(GSR.BASE+"tools/rosters.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{ ROST=j; if(M) renderTeam(); }).catch(()=>{});
@@ -685,7 +742,7 @@ if(h){
     const customs = (d.c||[]).map(([id,name,team,pos])=>({id,name,team,pos,custom:true,rank:99,cons:99}));
     const r1 = GSR.resolveOwners(d.o), ord = d.o2 ? r1.concat(GSR.resolveOwners2(d.o2, r1)) : r1;
     const ordN = ord.slice(0, d.n||ord.length); if(d.w) ordN.forEach((x,i)=>{ if(d.w[i]) x.owner=d.w[i]; });
-    start({full:d.o, full2:d.o2, trades:d.tr||[], order: ordN, picks: d.p.filter(id=>BY[id]||customs.find(c=>c.id===id)), team:"ALL", cpu:"board", customs, view:true});
+    start({full:d.o, full2:d.o2, trades:d.tr||[], notes:d.nt||{}, name:d.nm, sharedTeams:d.tm, order: ordN, picks: d.p.filter(id=>BY[id]||customs.find(c=>c.id===id)), team:"ALL", cpu:"board", customs, view:true});
     $("#viewbanner").hidden = false;
     $("#viewbanner").innerHTML = `<div class="flag">You are viewing a shared mock. <a href="./">Build your own</a>.</div>`;
   }catch(e){ GSR.toast("That share link could not be read"); }
