@@ -7,7 +7,7 @@
 <meta name="description" content="Free 2027 NBA mock draft simulator. 3-2-1 lottery, traded picks, two rounds, team needs, pick trades and draft grades for every team. Share your mock in one click.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/mock/">
 <meta property="og:title" content="2027 NBA Mock Draft Simulator | Gar's Scouting Report">
-<meta property="og:description" content="Pick for your team, sim the rest, share the mock. 88 prospects with stats and tiers.">
+<meta property="og:description" content="Pick for your team, sim the rest, share the mock. 87 prospects with stats and tiers.">
 <meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/og-dec6w.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +16,7 @@
 <style>
 .setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:end}
 .layout{display:grid;grid-template-columns:400px minmax(0,1fr);gap:18px;align-items:start;margin-top:16px}
-@media (max-width:900px){.layout{grid-template-columns:1fr}.layout .board-col{order:2}}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.layout .board-col{order:2}}
 .picks{display:flex;flex-direction:column;gap:5px}
 .pi{display:grid;grid-template-columns:30px 46px 1fr auto;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-height:50px}
 .pi .n{font-family:var(--display);font-size:22px;color:var(--navy);text-align:center}
@@ -73,6 +73,42 @@ details.needs summary{cursor:pointer;color:var(--accent);font-weight:600}
 .need.n1{background:#FDE7E4;color:#9B2B21}.need.n2{background:#FFF0E6;color:#A2420A}.need.n3{background:#EEF0F3;color:#4A5867}
 .fits{font-family:var(--mono);font-size:10px;background:#E5F4EC;color:#1E6E41;padding:1px 5px;border-radius:4px;margin-left:6px;vertical-align:2px}
 .needline{font-size:12.5px;color:var(--muted);margin-top:2px}
+.plink{border:0;background:none;padding:0;font:inherit;font-weight:700;color:inherit;cursor:pointer;text-align:left}
+.plink:hover,.plink:focus-visible{color:var(--accent);text-decoration:underline}
+.tbtn{border:0;background:none;padding:0;cursor:pointer;line-height:0}
+.rtabs{margin:10px 0 0}
+.teamv .th{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 4px}
+.teamv .th b{font-family:var(--display);font-size:26px;font-weight:400;color:var(--navy)}
+.teamv h4{margin:14px 0 6px;font-size:13px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-family:var(--mono);font-weight:500}
+.tchips{display:flex;gap:4px;flex-wrap:wrap;margin-top:8px}
+.tchips button{border:2px solid transparent;background:none;padding:1px;border-radius:6px;cursor:pointer}
+.tchips button[aria-pressed="true"]{border-color:var(--accent)}
+.mp{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 9px;margin-bottom:5px}
+.mp .n{font-family:var(--display);font-size:20px;color:var(--navy);text-align:center}
+.mp.next{border:2px dashed var(--accent)}
+.rtbl td,.rtbl th{white-space:nowrap}
+.rtbl tr.rook td{background:#FFF7F2}
+.rk-tag{font-family:var(--mono);font-size:10px;background:var(--accent);color:#fff;padding:1px 5px;border-radius:4px;margin-left:6px;vertical-align:2px}
+dialog.pm{border:0;border-radius:12px;padding:0;max-width:640px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(11,34,57,.35)}
+dialog.pm::backdrop{background:rgba(11,34,57,.45)}
+.pm .ph{background:var(--navy);color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.pm .ph .big{font-family:var(--display);font-size:34px;line-height:1}
+.pm .ph .rkn{font-family:var(--display);font-size:44px;line-height:1;color:var(--accent)}
+.pm .ph .sub{font-size:13.5px;color:#C9D6E3;margin-top:4px}
+.pm .pb{padding:14px 18px;max-height:60vh;overflow:auto}
+.pm .pb p{margin:6px 0 10px;font-size:14.5px}
+.pm .pb h4{margin:12px 0 4px;font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-family:var(--mono);font-weight:500}
+.pm .cmp3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.pm .cmp3 div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:13.5px}
+.pm .cmp3 span{display:block;font-family:var(--mono);font-size:10px;color:var(--muted);text-transform:uppercase}
+.pm .pf{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;padding:12px 18px;border-top:1px solid var(--line)}
+.pm .x{margin-left:auto;border:0;background:transparent;color:#fff;font-size:22px;cursor:pointer;line-height:1;padding:2px 6px}
+@media (max-width:520px){.pm .cmp3{grid-template-columns:1fr}}
+.saved{margin-top:14px}
+.sv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:6px}
+.sv .nm{font-weight:700}
+.savebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}
+.savebar input{flex:1 1 220px}
 .r2{font-family:var(--display);font-size:24px;color:var(--navy);margin:14px 0 4px;border-top:3px solid var(--navy);padding-top:8px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2027 NBA Mock Draft Simulator", "description": "Build a 2027 NBA mock draft with the 3-2-1 lottery, traded picks, team needs, pick trades and draft grades.", "url": "https://zachigarland.github.io/gsr-draft-lab/mock/", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/NBATOPSCOUT"}, "isPartOf": {"@type": "WebSite", "name": "Gar's Scouting Report", "url": "https://zachigarland.github.io/gsr-draft-lab/"}}</script>
@@ -82,7 +118,7 @@ details.needs summary{cursor:pointer;color:var(--accent);font-weight:600}
   <div class="hero">
     <div class="kicker">2027 NBA Draft</div>
     <h1>Mock Draft Simulator</h1>
-    <p>Pick for one team and let the CPU handle the rest, or make every pick yourself. The player pool is my 88-player board with stats through <span id="bdate">the latest update</span>. Traded picks resolve to the right owner for whatever order you use.</p>
+    <p>Pick for one team and let the CPU handle the rest, or make every pick yourself. The player pool is my 87-player board with stats through <span id="bdate">the latest update</span>. Traded picks resolve to the right owner for whatever order you use.</p>
   </div>
 
   <div class="viewbanner" id="viewbanner" hidden></div>
@@ -101,6 +137,7 @@ details.needs summary{cursor:pointer;color:var(--accent);font-weight:600}
       <div class="small" id="ordernote">Loading standings and the board…</div>
       <div class="row"><button class="btn" id="resume" hidden>Resume saved mock</button><button class="btn primary" id="start" disabled>Start draft</button></div>
     </div>
+    <div class="saved" id="savedbox" hidden></div>
     <details class="needs" id="needsbox"><summary>Team needs for all 30 teams</summary><div id="needsnote" class="small" style="margin:8px 0"></div><div class="scrollx"><table class="tbl" id="needstbl"></table></div></details>
   </section>
 
@@ -113,6 +150,10 @@ details.needs summary{cursor:pointer;color:var(--accent);font-weight:600}
     <div>
       <div class="clockbar" id="clock"></div>
       <section class="panel tradebox" id="tradebox" hidden></section>
+      <div class="savebar" id="savebar" hidden></div>
+      <div class="seg rtabs" id="r-tab"><button data-v="avail" aria-pressed="true">Prospects</button><button data-v="team">Team view</button></div>
+      <div class="teamv" id="pane-team" hidden></div>
+      <div id="pane-avail">
       <div class="filters">
         <input type="search" id="q" placeholder="Search players or schools" aria-label="Search players">
         <div class="seg" id="f-pos"><button data-v="" aria-pressed="true">All</button><button data-v="G">Guards</button><button data-v="W">Wings</button><button data-v="B">Bigs</button></div>
@@ -122,6 +163,7 @@ details.needs summary{cursor:pointer;color:var(--accent);font-weight:600}
       <details class="add"><summary>Add a player who is not on the board</summary>
         <div class="addf"><input type="text" id="c-name" placeholder="Name"><input type="text" id="c-team" placeholder="School or club"><input type="text" id="c-pos" placeholder="Pos" style="width:80px"><button class="btn" id="c-add">Add to pool</button></div>
       </details>
+      </div>
     </div>
   </div>
 
@@ -132,6 +174,7 @@ details.needs summary{cursor:pointer;color:var(--accent);font-weight:600}
       <button class="btn primary" id="share">Copy share link</button>
       <button class="btn" id="img">Download image</button>
       <button class="btn" id="txt">Copy for X</button>
+      <button class="btn" id="savedone">Save this mock</button>
       <button class="btn" id="again">Start a new mock</button>
     </div>
   </section>
@@ -144,6 +187,7 @@ details.needs summary{cursor:pointer;color:var(--accent);font-weight:600}
   <div class="pagenote">Gar's Scouting Report · Draft order uses the 3-2-1 lottery rules and ESPN standings. Traded-pick rules as of <span id="ownasof"></span>. "Value" and "reach" compare the pick number to my board rank. Team needs come from ESPN player stats.</div>
 </div>
 
+<dialog class="pm" id="pmodal" aria-label="Prospect"></dialog>
 <script src="../tools/shell.js?v=20261125d" defer></script>
 <script src="../tools/tools.js?v=20261125d"></script>
 <script>
@@ -208,23 +252,26 @@ function valueTag(k,p){
 function renderPicks(){
   $("#picks").innerHTML = M.order.map((o,k)=>{
     const p = M.picks[k] ? P(M.picks[k]) : null, clock = k===cur() && !M.view;
-    return (k===30?`<div class="r2">Round 2 <span class="small">· all 30 teams, worst record first</span></div>`:"") + `<div class="pi ${clock?"clock":""} ${isMine(k)&&M.team!=="ALL"?"mine":""}"><div class="n">${o.pick}</div><div>${GSR.nbaChip(o.owner)}</div>
-      <div>${p ? `<div class="pname">${GSR.esc(p.name)}${valueTag(k,p)}</div><div class="pmeta">${GSR.schoolTag(p.team)} ${GSR.esc(p.pos||"")}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`
+    return (k===30?`<div class="r2">Round 2 <span class="small">· all 30 teams, worst record first</span></div>`:"") + `<div class="pi ${clock?"clock":""} ${isMine(k)&&M.team!=="ALL"?"mine":""}"><div class="n">${o.pick}</div><div><button class="tbtn" data-team="${o.owner}" title="See ${GSR.teamName(o.owner)}" aria-label="See ${GSR.teamName(o.owner)} roster and picks">${GSR.nbaChip(o.owner)}</button></div>
+      <div>${p ? `<div class="pname"><button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>${valueTag(k,p)}</div><div class="pmeta">${GSR.schoolTag(p.team)} ${GSR.esc(p.pos||"")}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`
         : `<div class="empty">${clock?"On the clock":GSR.teamName(o.owner)}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`}</div>
       <div>${p && !M.view ? `<button class="redo" data-k="${k}" title="Redo from pick ${o.pick}" aria-label="Redo from pick ${o.pick}">↺</button>`:""}</div></div>`;
   }).join("");
+  wireLinks("#picks");
   $$("#picks .redo").forEach(b=>b.onclick=()=>{ M.picks = M.picks.slice(0,+b.dataset.k); save(); render(); });
 }
 function renderClock(){
   if(M.view){ $("#clock").innerHTML = `<div class="who"><b>Shared mock</b></div><button class="btn primary" id="mine">Make your own</button>`; $("#mine").onclick=()=>{location.href="./";}; return; }
-  if(cur()>=total()){ $("#clock").innerHTML = `<div class="who"><b>Draft complete</b></div><button class="btn" id="undo">Undo last pick</button>`; $("#undo").onclick=undo; return; }
+  if(cur()>=total()){ $("#clock").innerHTML = `<div class="who"><b>Draft complete</b></div><div class="row"><button class="btn primary" id="saveopen">Save</button><button class="btn" id="undo">Undo last pick</button></div>`; $("#undo").onclick=undo; $("#saveopen").onclick=openSave; return; }
   const o = M.order[cur()], mine = isMine(cur());
   const nd = NEEDS && NEEDS[o.owner];
   const needTxt = nd ? `<div class="needline">Needs: ${nd.order.slice(0,2).map((g,i)=>`<span class="need n${i+1}">${GSR.GRP[g]}</span>`).join(" ")} <span class="small">· top ${GSR.GRP[nd.order[0]].toLowerCase()}s now: ${nd.core[nd.order[0]].join(", ")||"none"}</span></div>` : "";
   $("#clock").innerHTML = `<div class="who">${GSR.nbaChip(o.owner)}<div><b>Pick ${o.pick}: ${GSR.teamName(o.owner)}</b>${o.owner!==o.orig?` <span class="small">via ${o.orig}</span>`:""}<div class="small">${mine?"Your pick. Hit Draft on a player.":"CPU team"}</div>${needTxt}</div></div>
-    <div class="row"><button class="btn" id="trade">Trade</button>${cur()?`<button class="btn" id="undo">Undo</button>`:""}${mine?`<button class="btn" id="auto">Auto pick</button>${M.team==="ALL"?`<button class="btn primary" id="tomine">Sim rest</button>`:""}`:`<button class="btn" id="next">Sim pick</button><button class="btn primary" id="tomine">${M.team==="ALL"?"Sim rest":"Sim to my pick"}</button>`}</div>`;
+    <div class="row"><button class="btn" id="saveopen">Save</button><button class="btn" id="trade">Trade</button>${cur()?`<button class="btn" id="undo">Undo</button>`:""}${mine?`<button class="btn" id="auto">Auto pick</button>${M.team==="ALL"?`<button class="btn primary" id="tomine">Sim rest</button>`:""}`:`<button class="btn" id="next">Sim pick</button><button class="btn primary" id="tomine">${M.team==="ALL"?"Sim rest":"Sim to my pick"}</button>`}</div>`;
   $("#undo") && ($("#undo").onclick=undo);
   $("#trade") && ($("#trade").onclick=openTrade);
+  $("#saveopen") && ($("#saveopen").onclick=openSave);
+  wireLinks("#clock");
   $("#auto") && ($("#auto").onclick=()=>draft(cpuPick()));
   $("#next") && ($("#next").onclick=()=>{ draft(cpuPick(), true); });
   $("#tomine") && ($("#tomine").onclick=()=>runCpu(true));
@@ -244,9 +291,10 @@ function renderAvail(){
   const can = !M.view && cur()<total() && isMine(cur());
   const onTeam = cur()<total() ? M.order[cur()].owner : null;
   $("#avail").innerHTML = list.slice(0,120).map(p=>`<div class="pr"><div class="rk">${p.custom?"+":p.rank}</div><span class="tier ${p.tier||"X"}">${p.tier||"?"}</span>${GSR.schoolTag(p.team)}
-    <div><div class="pname">${GSR.esc(p.name)}${!M.view && onTeam && GSR.needFit(NEEDS,onTeam,p.grp)===2?`<span class="fits">fills top need</span>`:""}</div><div class="pmeta">${GSR.esc(p.pos||"")}${p.ht?" · "+GSR.esc(p.ht):""}${p.age!=null?" · age "+GSR.ageTxt(p):""}${p.team?" · "+GSR.esc(p.team):""}</div>${GSR.statLine(p)?`<div class="sline">${GSR.statLine(p)}</div>`:""}</div>
+    <div><div class="pname">${p.custom?GSR.esc(p.name):`<button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>`}${!M.view && onTeam && GSR.needFit(NEEDS,onTeam,p.grp)===2?`<span class="fits">fills top need</span>`:""}</div><div class="pmeta">${GSR.esc(p.pos||"")}${p.ht?" · "+GSR.esc(p.ht):""}${p.age!=null?" · age "+GSR.ageTxt(p):""}${p.team?" · "+GSR.esc(p.team):""}</div>${GSR.statLine(p)?`<div class="sline">${GSR.statLine(p)}</div>`:""}</div>
     <div style="text-align:right">${p.custom?"":`<div class="cons">cons ${Math.round(p.cons)}</div>`}<button class="btn primary draft" data-id="${p.id}" ${can?"":"disabled"}>Draft</button></div></div>`).join("") || `<div class="small">No players match.</div>`;
   $$("#avail .draft").forEach(b=>b.onclick=()=>draft(b.dataset.id));
+  wireLinks("#avail");
 }
 function renderDone(){
   const fin = cur()>=total();
@@ -260,7 +308,7 @@ function renderDone(){
   bits.push(vals[worst]<=-5 ? `Biggest reach: ${nm(worst)} (my No. ${P(M.picks[worst]).rank}).` : `No big reaches.`);
   $("#donesum").textContent = bits.join(" ");
 }
-function render(){ renderPicks(); renderClock(); renderAvail(); renderDone(); renderTradeLog(); renderGrades(); }
+function render(){ renderPicks(); renderClock(); renderAvail(); renderTeam(); renderDone(); renderTradeLog(); renderGrades(); }
 
 function draft(id, single){
   if(!id || cur()>=total()) return;
@@ -285,12 +333,121 @@ function start(fromSaved){
     const r2 = GSR.resolveOwners2(GSR.round2Order(ST.teams), full);
     M = {full: full.map(x=>x.orig), full2: r2.map(x=>x.orig), order: len===60 ? full.concat(r2) : full.slice(0,len), picks:[], team:$("#o-team").value, cpu:segVal("o-cpu"), customs:[], src:segVal("o-src")};
   }
-  $("#setup").hidden = !!M.view; $("#draft").hidden = false; $("#resume").hidden = true;
+  $("#setup").hidden = !!M.view; $("#draft").hidden = false; $("#resume").hidden = true; $("#savebar").hidden = true; TV.follow = true; TV.team = null;
   save(); render();
   $("#draft").scrollIntoView({behavior:"smooth", block:"start"});
   if(!M.view && M.team!=="ALL" && !isMine(cur())) runCpu(false);
 }
 
+
+
+/* ---------- links: prospect cards and team view ---------- */
+function wireLinks(root){
+  $$(root+" .plink").forEach(b=>b.onclick=e=>{ e.preventDefault(); openProspect(b.dataset.pid); });
+  $$(root+" [data-team]").forEach(b=>b.onclick=e=>{ e.preventDefault(); showTeam(b.dataset.team); });
+}
+function openProspect(id){
+  const p = P(id); if(!p) return;
+  const d = $("#pmodal"), e = GSR.esc;
+  const can = M && !M.view && cur()<total() && isMine(cur()) && !taken().has(id);
+  const k = M ? M.picks.indexOf(id) : -1;
+  const by = k>=0 ? `Taken No. ${k+1} by ${GSR.teamName(M.order[k].owner)} in this mock.` : "";
+  const bits = [p.pos, p.ht, p.wt?p.wt+" lbs":"", p.age!=null?"age "+GSR.ageTxt(p)+" on draft night":"", p.cls].filter(Boolean).map(e).join(" · ");
+  d.innerHTML = p.custom ? `<div class="ph"><div><div class="big">${e(p.name)}</div><div class="sub">${e(p.team||"")} · added by you</div></div><button class="x" aria-label="Close">×</button></div><div class="pb"><p>Not on my board, so there is no report.</p></div><div class="pf"><button class="btn" data-close>Close</button></div>` :
+  `<div class="ph"><div class="rkn">${p.rank}</div><div><div class="big">${e(p.name)}</div><div class="sub">${e(p.team)} · ${bits}</div><div class="sub">Tier ${e(p.tier)} on my board${isFinite(p.cons)?` · outlet consensus ${Math.round(p.cons)}`:""}</div></div><button class="x" aria-label="Close">×</button></div>
+   <div class="pb">
+    ${by?`<p><b>${e(by)}</b></p>`:""}
+    ${GSR.statLine(p)?`<h4>2026-27</h4><p>${GSR.statLine(p)}${p.sl&&p.sl.g?` <span class="small">(${p.sl.g} games)</span>`:""}</p>`:""}
+    ${p.boom?`<h4>NBA comps</h4><div class="cmp3"><div><span>Ceiling</span>${e(p.boom)}</div><div><span>Likely</span>${e(p.proj)}</div><div><span>Floor</span>${e(p.bust)}</div></div>`:""}
+    ${p.note?`<h4>Scouting note</h4><p>${e(p.note)}</p>`:""}
+    ${p.swing?`<h4>Swing skill</h4><p>${e(p.swing)}</p>`:""}
+    ${p.move?`<h4>Latest</h4><p>${e(p.move)}</p>`:""}
+   </div>
+   <div class="pf"><a class="btn" href="../players/${GSR.slug(p.name)}/" target="_blank" rel="noopener">Full scouting page</a>${can?`<button class="btn primary" data-draft="${id}">Draft to ${M.order[cur()].owner}</button>`:""}<button class="btn" data-close>Close</button></div>`;
+  d.querySelectorAll("[data-close],.x").forEach(b=>b.onclick=()=>d.close());
+  const dr = d.querySelector("[data-draft]"); if(dr) dr.onclick=()=>{ d.close(); draft(id); };
+  d.onclick = ev=>{ if(ev.target===d) d.close(); };
+  if(d.showModal) d.showModal(); else d.setAttribute("open","");
+}
+let ROST = null;
+const TV = {team:null, follow:true};
+function showTeam(t){
+  TV.team = t; TV.follow = false;
+  $$("#r-tab button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.v==="team"));
+  $("#pane-avail").hidden = true; $("#pane-team").hidden = false;
+  renderTeam(); $("#r-tab").scrollIntoView({behavior:"smooth", block:"start"});
+}
+function renderTeam(){
+  const box = $("#pane-team"); if(!M || box.hidden) return;
+  const onClock = cur()<total() ? M.order[cur()].owner : null;
+  if(TV.follow || !TV.team) TV.team = onClock || TV.team || M.order[0].owner;
+  const t = TV.team, e = GSR.esc;
+  const inDraft = [...new Set(M.order.map(o=>o.owner))];
+  const mine = M.order.map((o,k)=>({o,k})).filter(x=>x.o.owner===t);
+  const nd = NEEDS && NEEDS[t];
+  const roster = (ROST && ROST.teams[t]) || [];
+  const rookies = mine.filter(x=>M.picks[x.k]).map(x=>({x, p:P(M.picks[x.k])}));
+  box.innerHTML = `<div class="row" style="justify-content:space-between;margin-top:10px"><label class="small"><input type="checkbox" id="tvfollow" ${TV.follow?"checked":""}> Follow the team on the clock</label></div>
+    <div class="tchips">${Object.keys(GSR.NBA).sort().map(x=>`<button data-tv="${x}" aria-pressed="${x===t}" title="${GSR.teamName(x)}">${GSR.nbaChip(x)}</button>`).join("")}</div>
+    <div class="th">${GSR.nbaChip(t)}<b>${GSR.teamName(t)}</b>${t===onClock?`<span class="need n1">On the clock</span>`:""}</div>
+    ${nd?`<div class="needline">Needs: ${nd.order.slice(0,2).map((g,i)=>`<span class="need n${i+1}">${GSR.GRP[g]}</span>`).join(" ")}</div>`:""}
+    <h4>Picks in this mock</h4>
+    ${mine.length ? mine.map(({o,k})=>{ const p = M.picks[k] ? P(M.picks[k]) : null;
+      return `<div class="mp ${k===cur()?"next":""}"><div class="n">${o.pick}</div><div>${p?`<div class="pname"><button class="plink" data-pid="${p.id}">${e(p.name)}</button>${valueTag(k,p)}</div><div class="pmeta">${GSR.schoolTag(p.team)} ${e(p.pos||"")}${p.custom?"":" · my No. "+p.rank}</div>`
+        : `<div class="empty small">${k===cur()?"On the clock now":"Still to come"}</div>`}</div><div class="small">${o.owner!==o.orig?"via "+o.orig:""}</div></div>`; }).join("")
+      : `<div class="small">${inDraft.includes(t)?"":"No picks in this draft."}</div>`}
+    <h4>Current roster${ROST?` <span style="text-transform:none;letter-spacing:0">· ESPN, games through ${new Date(ROST.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:""}</h4>
+    ${ROST ? `<div class="scrollx"><table class="tbl rtbl"><tr><th>Player</th><th>Pos</th><th>Ht</th><th class="num">Age</th><th class="num">GP</th><th class="num">MIN</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th></tr>
+      ${rookies.map(({x,p})=>`<tr class="rook"><td><button class="plink" data-pid="${p.id}">${e(p.name)}</button><span class="rk-tag">No. ${x.o.pick}</span></td><td>${e(p.pos||"")}</td><td>${e(p.ht||"")}</td><td class="num">${p.age!=null?(+p.age).toFixed(1):""}</td><td class="num" colspan="5"><span class="small">2027 pick in this mock</span></td></tr>`).join("")}
+      ${roster.map(r=>`<tr><td>${e(r.n)}</td><td>${e(r.p)}</td><td>${e(r.h)}</td><td class="num">${r.a??""}</td><td class="num">${r.g}</td><td class="num">${r.m}</td><td class="num">${r.pts}</td><td class="num">${r.reb}</td><td class="num">${r.ast}</td></tr>`).join("")}</table></div>
+      <div class="small" style="margin-top:6px">Everyone who has played for them this season, on the team he last played for. Players who have not played yet do not show up.</div>`
+      : `<div class="small">Rosters did not load. Try a refresh.</div>`}`;
+  $("#tvfollow").onchange = ev=>{ TV.follow = ev.target.checked; renderTeam(); };
+  $$("#pane-team [data-tv]").forEach(b=>b.onclick=()=>{ TV.team=b.dataset.tv; TV.follow=false; renderTeam(); });
+  wireLinks("#pane-team");
+}
+
+/* ---------- saved mocks ---------- */
+const SKEY = "gsrMocks";
+const savedList = () => GSR.store.get(SKEY, []) || [];
+function defaultName(){
+  const d = new Date().toLocaleDateString("en-US",{month:"short",day:"numeric"});
+  return (M.team==="ALL" ? "Full mock" : GSR.teamName(M.team)+" mock") + ", " + d;
+}
+function openSave(){
+  const bar = $("#savebar"); const ex = M.sid && savedList().find(x=>x.id===M.sid);
+  bar.hidden = false;
+  bar.innerHTML = `<input type="text" id="svname" maxlength="60" value="${GSR.esc(ex?ex.name:defaultName())}" aria-label="Mock name">
+    <button class="btn primary" id="svgo">${ex?"Save changes":"Save mock"}</button>${ex?`<button class="btn" id="svnew">Save as new</button>`:""}<button class="btn" id="svx">Cancel</button>
+    <div class="small" style="flex-basis:100%">Saved on this device and browser. Use Copy share link to move a finished mock somewhere else.</div>`;
+  $("#svgo").onclick = ()=>saveMock(false);
+  $("#svnew") && ($("#svnew").onclick = ()=>saveMock(true));
+  $("#svx").onclick = ()=>{ bar.hidden = true; };
+  $("#svname").focus(); $("#svname").select();
+  $("#svname").onkeydown = ev=>{ if(ev.key==="Enter") saveMock(false); };
+}
+function saveMock(asNew){
+  const name = ($("#svname") ? $("#svname").value.trim() : "") || defaultName();
+  let L = savedList();
+  if(asNew || !M.sid || !L.find(x=>x.id===M.sid)) M.sid = "m" + Date.now().toString(36);
+  const snap = JSON.parse(JSON.stringify(M)); delete snap.view;
+  const entry = {id:M.sid, name, when:Date.now(), team:M.team, n:M.order.length, made:M.picks.length, top:M.picks.slice(0,3).map(id=>(P(id)||{}).name||""), m:snap};
+  L = [entry, ...L.filter(x=>x.id!==M.sid)].slice(0,40);
+  GSR.store.set(SKEY, L);
+  if(GSR.store.get(SKEY, []).length !== L.length){ GSR.toast("Could not save. Browser storage is full or blocked."); return; }
+  $("#savebar").hidden = true; save(); renderSaved(); GSR.toast("Saved: " + name);
+}
+function renderSaved(){
+  const box = $("#savedbox"), L = savedList();
+  box.hidden = !L.length; if(!L.length){ box.innerHTML=""; return; }
+  box.innerHTML = `<h3 style="margin:0 0 8px">My saved mocks</h3>` + L.map(x=>`<div class="sv"><div><div class="nm">${GSR.esc(x.name)}</div>
+      <div class="small">${new Date(x.when).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})} · ${x.team==="ALL"?"every team":GSR.teamName(x.team)} · ${x.made} of ${x.n} picks${x.top.filter(Boolean).length?" · "+x.top.filter(Boolean).map(GSR.esc).join(", "):""}</div></div>
+      <div class="row"><button class="btn primary" data-open="${x.id}">Open</button><button class="btn" data-del="${x.id}" aria-label="Delete ${GSR.esc(x.name)}">Delete</button></div></div>`).join("");
+  $$("#savedbox [data-open]").forEach(b=>b.onclick=()=>{ const x = savedList().find(y=>y.id===b.dataset.open); if(!x) return; const m = JSON.parse(JSON.stringify(x.m)); m.sid = x.id; history.replaceState(null,"",location.pathname); start(m); });
+  $$("#savedbox [data-del]").forEach(b=>b.onclick=()=>{
+    if(b.dataset.sure!=="1"){ b.dataset.sure="1"; b.textContent="Tap again to delete"; setTimeout(()=>{ if(b.isConnected){ b.dataset.sure=""; b.textContent="Delete"; } },3000); return; }
+    GSR.store.set(SKEY, savedList().filter(y=>y.id!==b.dataset.del)); renderSaved(); GSR.toast("Deleted"); });
+}
 
 /* ---------- trades ---------- */
 const PV = p => 1000/Math.sqrt(p) * (p>30 ? 0.55 : 1);
@@ -454,6 +611,9 @@ seg("f-pos", v=>{ filt.pos=v; renderAvail(); });
 seg("f-sort", v=>{ filt.sort=v; renderAvail(); });
 seg("o-src", refreshTeams); seg("o-len", refreshTeams); seg("o-cpu");
 $("#start").onclick = ()=>start();
+seg("r-tab", v=>{ $("#pane-avail").hidden = v!=="avail"; $("#pane-team").hidden = v!=="team"; if(v==="team"){ TV.follow = true; renderTeam(); } });
+$("#savedone").onclick = ()=>{ openSave(); $("#savebar").scrollIntoView({behavior:"smooth",block:"center"}); };
+fetch(GSR.BASE+"tools/rosters.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{ ROST=j; if(M) renderTeam(); }).catch(()=>{});
 $("#ownasof").textContent = GSR.OWN_ASOF;
 
 /* boot */
@@ -468,6 +628,7 @@ if(NEEDS){
   $("#needsnote").textContent = "Team needs did not load from ESPN, so Team need mode is off for now. Try a refresh.";
 }
 BOARD.forEach(p=>BY[p.id]=p);
+renderSaved();
 $("#bdate").textContent = GSR.boardDate || "the latest update";
 CL = GSR.classify(ST.teams);
 const L = GSR.store.get("gsrLottery",null);
