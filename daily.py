@@ -56,6 +56,9 @@ print('last-game lines (from total deltas):'); [print(' ', g) for g in games[:12
 import subprocess
 _r = subprocess.run([sys.executable, W + 'statcomps/build_comps.py'], capture_output=True, text=True)
 print('stat comps:', (_r.stdout or _r.stderr).strip().splitlines()[-1:] )
+# NBA rosters for the mock draft team view (tools/rosters.json on main)
+_r = subprocess.run([sys.executable, W + 'statcomps/build_rosters.py'], capture_output=True, text=True)
+print((_r.stdout or _r.stderr).strip().splitlines()[-1:] )
 # player pages, players index and sitemap (static HTML for Google)
 import players_build
 players_build.build(W + 'site', today_txt, today_iso)
