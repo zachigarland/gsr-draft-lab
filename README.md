@@ -24,3 +24,6 @@ og/og_template.html is the 1200x630 share graphic (og-dec6w.png on main). To ref
 
 ## Stat comps
 statcomps/build_comps.py matches each prospect's current college season against every college season since 2006 by a player who reached the NBA (ESPN box scores from sportsdataverse on GitHub, which the workspace can download directly). Features: per-40 pts, oreb, dreb, ast, stl, blk, tov, TS%, 3PA rate, FT rate, FT% and 3P% (regressed), each z-scored within its season, plus height and draft-night age. Players drafted in the last two classes are left out of the pool because their NBA outcome is unknown. daily.py runs it (it re-downloads the current season first) and players_build.py renders the "Stat comps" section from statcomps/stat_comps.json. International prospects have no college data and get no section.
+
+## Top 30 graphic for X
+og/top30.py "<Mon D, YYYY>" <out.png> [--commit] renders the same top-30 layout every time (1080x1350 at 2x). Arrows compare to og/last_top30.json, the board in the last posted graphic; pass --commit when the graphic goes into a post so the next one compares to it. Attach it to every Typefully draft.
