@@ -2,7 +2,7 @@
 import json
 
 TEAMS = {  # initials, background, text
- 'Siena': ('SIE', '#006B54', '#FFC72C'), 'LSU': ('LSU', '#461D7C', '#FDD023'), 'Butler': ('BUT', '#13294B', '#fff'), 'Wake Forest': ('WAKE', '#000000', '#9E7E38'), 'Penn State': ('PSU', '#041E42', '#fff'), 'Notre Dame': ('ND', '#0C2340', '#C99700'),
+ 'Siena': ('SIE', '#006B54', '#FFC72C'), 'New Mexico': ('UNM', '#BA0C2F', '#fff'), 'Rutgers': ('RUTG', '#CC0033', '#fff'), 'Dayton': ('DAY', '#CE1141', '#fff'), 'LSU': ('LSU', '#461D7C', '#FDD023'), 'Butler': ('BUT', '#13294B', '#fff'), 'Wake Forest': ('WAKE', '#000000', '#9E7E38'), 'Penn State': ('PSU', '#041E42', '#fff'), 'Notre Dame': ('ND', '#0C2340', '#C99700'),
  'Alabama': ('BAMA', '#9E1B32', '#fff'), 'Arizona': ('ARIZ', '#CC0033', '#fff'), 'Arkansas': ('ARK', '#9D2235', '#fff'),
  'BYU': ('BYU', '#002E5D', '#fff'), 'Baskonia (Spain)': ('BKN', '#0B2D6B', '#fff'), 'Baylor': ('BAY', '#154734', '#FFB81C'),
  'Cedevita': ('CED', '#00A651', '#fff'), 'Chalon (France)': ('CHA', '#E30613', '#fff'), 'Duke': ('DUKE', '#003087', '#fff'),
