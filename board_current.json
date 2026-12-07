@@ -574,19 +574,19 @@
 "ws": "",
 "prev_rank": 12,
 "fs": 2,
-"early": "RealGM through Nov 22: 5.6 pts, 1.7 reb, 1.6 ast, 39.8 FG%, 26.7% from three in 13.7 min (21 GP, all competitions). EuroLeague alone: 4.9 pts on 31.6 FG% and 25% from three (11 GP). ACB: 7.0 pts on 50 FG% (9 GP).",
-"move": "Up 2 since Nov 18. 21 games across EuroLeague and ACB now: 5.6 points on 39.8 FG% and 26.7% from three. The ACB line (7 points on 50%) is better than the EuroLeague one. Still 2nd on ESPN and NDR, still the biggest gap on the board. Up 1 in the Dec 6 update.",
+"early": "Through Dec 5: 6.5 pts, 1.9 reb, 1.9 ast in about 15 minutes across 22 games. EuroLeague (Basketball-Reference): 6.2 pts, 2.1 ast, 32.0 FG%, 26.3% from three (10-38), 73.3 FT% in 13 games, 5 starts. ACB: 7.0 pts on 50 FG% in 9 games. 14 points as a starter in Baskonia's 89-64 EuroLeague win over Maccabi on Dec 3.",
+"move": "Up 2 since Nov 18. 21 games across EuroLeague and ACB now: 5.6 points on 39.8 FG% and 26.7% from three. The ACB line (7 points on 50%) is better than the EuroLeague one. Still 2nd on ESPN and NDR, still the biggest gap on the board. Up 1 in the Dec 6 update. 14 points in 24 minutes as a starter against Maccabi on Dec 3.",
 "sl": {
-"g": 21,
-"pts": 5.6,
-"reb": 1.7,
-"ast": 1.6,
+"g": 13,
+"pts": 6.2,
+"reb": 1.8,
+"ast": 2.1,
 "blk": 0.2,
 "stl": 0.6,
-"fg": 39.8,
-"ft": 63.9,
-"tp": 26.7,
-"lg": "EuroLeague + ACB"
+"fg": 32.0,
+"ft": 73.3,
+"tp": 26.3,
+"lg": "EuroLeague"
 }
 },
 {
@@ -1076,19 +1076,19 @@
 "ws": "6'11\"",
 "prev_rank": 19,
 "fs": 30,
-"early": "RealGM through Nov 22: 10.9 pts, 5.5 reb, 45 FG%, 31.4% from three, 74.4 FT% in 23.3 min (14 GP, Betclic ELITE and Basketball Champions League). Pro career-high 22 at Dijon on Nov 15.",
-"move": "Holds since Nov 18. Passes Tanner. 10.9 points and 5.5 rebounds against grown men in France and the BCL at 19 counts more than college production at 20. Down 5 in the Dec 6 update.",
+"early": "Through Dec 5: 12.1 pts, 5.8 reb, 48.1 FG%, 38.9% from three, 75 FT% in 22.7 min over 10 Betclic ELITE games (Basketball-Reference), plus Basketball Champions League. Pro career-high 22 at Dijon. France senior team debut in the late-November World Cup qualifiers: started both games, 4 points vs Estonia, then 17 points and 5 rebounds on 6-13 in a team-high 55 minutes in the triple-overtime win over Sweden on Nov 30.",
+"move": "Holds since Nov 18. Passes Tanner. 10.9 points and 5.5 rebounds against grown men in France and the BCL at 19 counts more than college production at 20. Down 5 in the Dec 6 update. Started for France's senior team at 18 in the November window and scored 17 against Sweden.",
 "sl": {
-"g": 14,
-"pts": 10.9,
-"reb": 5.5,
+"g": 10,
+"pts": 12.1,
+"reb": 5.8,
 "ast": 0.6,
 "blk": 0.4,
 "stl": 0.6,
-"fg": 45.0,
-"ft": 74.4,
-"tp": 31.4,
-"lg": "Betclic ELITE + BCL"
+"fg": 48.1,
+"ft": 75.0,
+"tp": 38.9,
+"lg": "Betclic ELITE"
 }
 },
 {
@@ -3086,8 +3086,8 @@
 "ws": "",
 "prev_rank": 85,
 "fs": null,
-"early": "No 2026-27 games. Hurt his thigh in a preseason game at Ludwigsburg in September and has not played since. Chalon signed Jacob Grandison as his medical replacement through Dec 30, so January is the earliest realistic return.",
-"move": "Up 30 since Nov 18. Moves off the watchlist on last season's tape. A 6-8 wing who hit 37.4% from three on 7 attempts a game in the French U21 league, made the NextGen EuroLeague All-Star Five, and went to Basketball Without Borders in LA. B/R has him 38th. He stays in Tier D because he has zero 2026-27 games: a thigh hematoma has kept him out since September, and Chalon signed a medical replacement through Dec 30.",
+"early": "No 2026-27 games. Hurt his thigh in a preseason game at Ludwigsburg in September and has not played since. On Nov 24 Chalon kept his medical replacement, Jacob Grandison, through the end of the season. Swiss outlet Watson had pointed to a return around the end of 2026. No return date announced.",
+"move": "Up 30 since Nov 18. Moves off the watchlist on last season's tape. A 6-8 wing who hit 37.4% from three on 7 attempts a game in the French U21 league, made the NextGen EuroLeague All-Star Five, and went to Basketball Without Borders in LA. B/R has him 38th. He stays in Tier F because he has zero 2026-27 games: a thigh hematoma has kept him out since September, and Chalon has now kept his medical replacement through the end of the season, and there is no return date.",
 "sl": null
 },
 {
@@ -3192,7 +3192,7 @@
 "ws": "",
 "prev_rank": 60,
 "fs": null,
-"early": "RealGM through Nov 22: 13.4 pts, 4.2 reb, 51.9 FG%, 45.5% from three in 20.6 min (8 GP, ABA League for Mega).",
+"early": "RealGM through Nov 22: 13.4 pts, 4.2 reb, 51.9 FG%, 45.5% from three in 20.6 min (8 GP, ABA League for Mega). European leagues paused for the late-November FIBA window, so these were still his latest numbers as of Dec 5.",
 "move": "Up 3 since Nov 18. Moves up. 13.4 points on 51.9 FG% and 45.5% from three in 8 ABA games as a 6-11 forward. Down 7 in the Dec 6 update.",
 "sl": {
 "g": 8,
@@ -3580,7 +3580,7 @@
 "ws": "",
 "prev_rank": 47,
 "fs": null,
-"early": "RealGM through Nov 22: 4.5 pts, 2.7 reb, 0.8 blk, 57.1 FG% in 12.6 min (6 GP, EuroCup and ABA). 7 pts a game in EuroCup, 2 in the ABA.",
+"early": "RealGM through Nov 22: 4.5 pts, 2.7 reb, 0.8 blk, 57.1 FG% in 12.6 min (6 GP, EuroCup and ABA). 7 pts a game in EuroCup, 2 in the ABA. European leagues paused for the late-November FIBA window, so these were still his latest numbers as of Dec 5.",
 "move": "Down 17 since Nov 18. 4.5 points in 12.6 minutes across 6 games. NDR mocks him 23rd, far ahead of what the minutes show.",
 "sl": {
 "g": 6,
@@ -4163,7 +4163,7 @@
 "ws": "",
 "prev_rank": 52,
 "fs": null,
-"early": "RealGM through Nov 22: 7.8 pts, 2.6 reb, 45.4 FG%, 35.6% from three in 18.2 min (17 GP, Serie A and EuroCup). A big jump from 4.8 points and 22.6% from three last season.",
+"early": "RealGM through Nov 22: 7.8 pts, 2.6 reb, 45.4 FG%, 35.6% from three in 18.2 min (17 GP, Serie A and EuroCup). A big jump from 4.8 points and 22.6% from three last season. European leagues paused for the late-November FIBA window, so these were still his latest numbers as of Dec 5.",
 "move": "Down 23 since Nov 18. 7.8 points on 35.6% from three in 17 games, up from 22.6% last season. Should move up if it holds.",
 "sl": {
 "g": 17,
@@ -5177,7 +5177,7 @@
 "ws": "6'8\"",
 "prev_rank": 83,
 "fs": null,
-"early": "RealGM through Nov 22: 7.7 pts, 2.3 reb, 2.9 ast, 1.1 stl, 37.6 FG%, 29.9% from three in 19.3 min (19 GP, BBL, EuroCup and German Cup). Starting point guard for Ulm.",
+"early": "RealGM through Nov 22: 7.7 pts, 2.3 reb, 2.9 ast, 1.1 stl, 37.6 FG%, 29.9% from three in 19.3 min (19 GP, BBL, EuroCup and German Cup). Starting point guard for Ulm. European leagues paused for the late-November FIBA window, so these were still his latest numbers as of Dec 5.",
 "move": "Down 11 since Nov 18. Starting point guard for Ulm, 2.9 assists and 1.1 steals, but 37.6 FG% and 29.9% from three.",
 "sl": {
 "g": 19,
