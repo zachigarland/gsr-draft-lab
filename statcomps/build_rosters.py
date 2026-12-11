@@ -31,5 +31,13 @@ for i, r in g.iterrows():
     R.setdefault(r.team, []).append(dict(n=r['name'], p=r.pos or '', a=age(i), h=ht(i), g=int(r.gp), m=round(r.mins / r.gp, 1),
         pts=round(r.pts / r.gp, 1), reb=round(r.reb / r.gp, 1), ast=round(r.ast / r.gp, 1)))
 for t in R: R[t].sort(key=lambda x: -x['m'] * min(1, x['g'] / 5))
+# Trades newer than the box score data: move players to their new team (name -> new team)
+MOVES = {'Michael Porter Jr.': 'NOP', 'Terance Mann': 'NOP', 'Trey Murphy III': 'BKN', 'Jordan Poole': 'BKN'}  # Dec 10, 2026 Nets-Pelicans
+for _n, _t in MOVES.items():
+    for _k in list(R):
+        hit = [x for x in R[_k] if x['n'] == _n]
+        if hit and _k != _t:
+            R[_k] = [x for x in R[_k] if x['n'] != _n]; R.setdefault(_t, []).extend(hit)
+for _k in R: R[_k].sort(key=lambda x: -x.get('m', 0))
 json.dump({'asof': str(asof), 'teams': R}, open(OUT, 'w'), separators=(',', ':'))
 print('rosters:', len(R), 'teams,', sum(map(len, R.values())), 'players, games through', asof)

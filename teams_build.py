@@ -42,7 +42,7 @@ R1 = {
  'MIL': (['NOP', 'ATL'], 'New Orleans gets the better of its own pick and Milwaukee\'s, and Atlanta gets the worse one. If both land top four, New Orleans gets both.'),
  'MIN': (['MEM', 'UTA', 'PHX'], 'Part of the three-pick setup with Cleveland and Utah. Memphis gets the best, Utah the second best and Phoenix the worst.'),
  'NOP': (['NOP', 'ATL'], 'New Orleans keeps the better of its own pick and Milwaukee\'s. The worse one goes to Atlanta.'),
- 'NYK': (['BKN'], 'Goes to Brooklyn, unprotected.'),
+ 'NYK': (['NOP', 'BKN'], 'Goes to New Orleans unless it lands in the top 16 (Dec 10 Nets-Pelicans trade). Brooklyn keeps it if it is top 16.'),
  'OKC': (['OKC', 'LAC', 'TOR'], 'OKC keeps the two best of the OKC, LAC and DEN picks. The worst of the three goes into the Clippers and Raptors swap.'),
  'ORL': (['ORL'], 'Orlando keeps it.'),
  'PHI': (['PHI'], 'Philadelphia keeps it.'),
@@ -68,7 +68,7 @@ R2 = {
  'HOU': (['PHI', 'NOP', 'NYK', 'SAS', 'MIA'], 'Part of the OKC, HOU, IND and MIA group: the best goes to Philadelphia, second best to New Orleans, third to New York, and the worst goes up against San Antonio\'s second (San Antonio takes the better one, Miami the other).'),
  'IND': (['PHI', 'NOP', 'NYK', 'SAS', 'MIA'], 'Part of the OKC, HOU, IND and MIA group (see Houston).'),
  'LAC': (['UTA'], 'Goes to Utah.'),
- 'LAL': (['BKN', 'MEM'], 'Goes to Brooklyn if the Lakers\' first conveys to Memphis. If that first is protected, this second goes to Memphis.'),
+ 'LAL': (['NOP', 'MEM'], 'Goes to New Orleans (from Brooklyn in the Dec 10 trade) if the Lakers\' first conveys to Memphis. If that first is protected, this second goes to Memphis.'),
  'MEM': (['CHA'], 'Goes to Charlotte.'),
  'MIA': (['PHI', 'NOP', 'NYK', 'SAS', 'MIA'], 'Part of the OKC, HOU, IND and MIA group (see Houston).'),
  'MIL': (['MIL'], 'Milwaukee keeps it.'),
@@ -175,7 +175,7 @@ def team_page(t):
     out.append('<section class="sec"><h2>2027 first-round picks</h2>' + ''.join(rule_block(*x, t, '../') for x in own1 + in1) + '</section>')
     out.append('<section class="sec"><h2>2027 second-round picks</h2>' + ''.join(rule_block(*x, t, '../') for x in own2 + in2) + '</section>')
     out.append(f'''<section class="sec"><h2>Lottery outlook</h2><div id="lot" class="small">Loading live standings…</div></section>
-      <div class="pagenote">Pick terms from Hoops Rumors (first round, Sept 2026) and RealGM (second round, Nov 24, 2026). Trades after those dates are not reflected. Live numbers use ESPN standings and the 3-2-1 lottery rules. See every pick on the <a href="../../draft-picks/">2027 pick tracker</a>.</div>''')
+      <div class="pagenote">Pick terms from Hoops Rumors (first round, Sept 2026) and RealGM (second round, Nov 24, 2026). The Dec 10 Nets-Pelicans trade is included. Later trades are not reflected. Live numbers use ESPN standings and the 3-2-1 lottery rules. See every pick on the <a href="../../draft-picks/">2027 pick tracker</a>.</div>''')
     out.append('</main><aside class="side">')
     out.append('<div class="card"><h3>Team needs</h3><div id="needs" class="small">Loading…</div></div>')
     out.append('<div class="card"><h3>Best fits on my board</h3><div id="fits" class="small">Loading…</div></div>')
@@ -214,7 +214,7 @@ def tracker():
         out.append(f'<h3 style="margin-top:14px">{"First" if rnd == 1 else "Second"} round</h3>')
         for o in sorted(R, key=name):
             out.append(f'<div class="rule"><div class="h">{chip(o)} <a class="tlink" href="../teams/{o.lower()}/">{esc(name(o))}</a></div>{esc(R[o][1])}</div>')
-    out.append('<div class="pagenote">First-round terms from Hoops Rumors (Sept 2026). Second-round terms from RealGM (Nov 24, 2026). Trades after those dates are not reflected.</div>')
+    out.append('<div class="pagenote">First-round terms from Hoops Rumors (Sept 2026). Second-round terms from RealGM (Nov 24, 2026). The Dec 10 Nets-Pelicans trade is included. Later trades are not reflected.</div>')
     out.append(f'</div>\n<script src="../tools/tools.js?v={V}"></script>\n<script src="../tools/teams.js?v={V}"></script>\n<script>GSRTeams.trackerPage()</script>\n</body>\n</html>\n')
     return ''.join(out)
 
