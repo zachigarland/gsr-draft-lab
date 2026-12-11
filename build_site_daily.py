@@ -157,29 +157,5 @@ h = h.replace('["HO Sep",p.ho]]', '["HO Sep",p.ho],["SV Dec",p.sv]]')
 h = h.replace('["H",d.p.ho]]', '["H",d.p.ho],["V",d.p.sv]]')
 h = h.replace('Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b>', 'Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie (Dec)</b>')
 h = h.replace("FanSided from Christopher Kline's early-December top 100.", "FanSided from Christopher Kline's early-December top 100, and Vecenie from Sam Vecenie's Dec 11 top 100 on the Game Theory podcast.")
-# Risers and fallers since the last posted board (Dec 11), Fanspo / No Ceilings style movers strip
-try:
-    import players_build as _pb
-    _h = json.load(open('/home/claude/work/history.json'))
-    _bk = max(k for k in _h if k < ISO)
-    _last = {n: v['rank'] for n, v in _h[_bk].items()}
-    import datetime as _dt
-    _bl = _dt.date.fromisoformat(_bk).strftime('%b %-d')
-    _b = json.load(open('/home/claude/work/board_current.json'))
-    _mv = [(p, _last[p['name']] - p['rank']) for p in _b if p['name'] in _last]
-    _up = sorted([x for x in _mv if x[1] > 0], key=lambda x: -x[1])[:6]
-    _dn = sorted([x for x in _mv if x[1] < 0], key=lambda x: x[1])[:6]
-    _new = [p for p in _b if p['name'] not in _last][:40]
-    _li = lambda p, d: f'<li><a href="players/{_pb.slug(p["name"])}/"><b>{p["rank"]}</b> {_pb.esc(p["name"])}</a><span class="{"u" if d>0 else "d"}">{"▲" if d>0 else "▼"}{abs(d)}</span></li>'
-    _html = ('<div class="movers"><div><h4>Risers</h4><ol>' + ''.join(_li(p, d) for p, d in _up) + '</ol></div>'
-             '<div><h4>Fallers</h4><ol>' + ''.join(_li(p, d) for p, d in _dn) + '</ol></div>'
-             f'<div class="mnew"><h4>New since {_bl} ({len([p for p in _b if p["name"] not in _last])})</h4><p>' + ', '.join(f'<a href="players/{_pb.slug(p["name"])}/">{_pb.esc(p["name"])}</a>' for p in _new) + '</p></div>'
-             f'<p class="mnote">Moves since the {_bl} board.</p></div>')
-    _a = '<section id="p-board" role="tabpanel" aria-labelledby="t-board">'
-    assert h.count(_a) == 1
-    h = h.replace(_a, _a + '\n    ' + _html, 1)
-    h = h.replace('</style>', '.movers{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:14px;background:var(--panel,#F6F8FB);border:1px solid var(--line,#DCE3EB);border-radius:10px;padding:12px 14px;margin:10px 0 14px}.movers h4{margin:0 0 6px;font-family:var(--display);font-weight:400;font-size:20px;color:var(--navy,#0B2239)}.movers ol{list-style:none;margin:0;padding:0}.movers li{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:2px 0}.movers li a{color:inherit;text-decoration:none}.movers li a:hover{color:var(--accent,#E2500A)}.movers li b{display:inline-block;width:28px;color:var(--muted,#5A6878)}.movers .u{color:#1E8E4F;font-family:var(--mono);font-size:12px}.movers .d{color:#C8382E;font-family:var(--mono);font-size:12px}.mnew p{margin:0;font-size:13.5px;line-height:1.5}.mnew a{color:var(--navy,#0B2239)}.mnote{grid-column:1/-1;margin:0;font-size:12px;color:var(--muted,#5A6878)}@media (max-width:760px){.movers{grid-template-columns:1fr 1fr}.mnew{grid-column:1/-1}}\n</style>', 1)
-except Exception as _ex:
-    print('movers skipped:', _ex)
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('v9 post ok', 'Nov 22' in h)
