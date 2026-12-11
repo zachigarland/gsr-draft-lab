@@ -2032,5 +2032,116 @@
   "why_comp": "Capela is the high end. Mouhamed Gueye is the likely role. Moses Brown is the floor.",
   "outlets": "B/R 57th, ESPN 93rd.",
   "why": "Athletic bigs who start in the EuroLeague get second-round looks."
+ },
+ "Baye Ndongo": {
+  "badges": [
+   "Rebounder",
+   "Interior"
+  ],
+  "off": "Efficient interior scorer, 60% from the field, leads 10-0 Pitt in scoring.",
+  "def": "Active defender: 1.8 steals and 1.2 blocks.",
+  "str": "17.9 points and 10.3 rebounds for an undefeated team.",
+  "weak": "Little range, older.",
+  "swing": "Range and free throws (68%).",
+  "why_comp": "Kevon Looney is the high end. Jericho Sims is the likely role. Trevion Williams is the floor.",
+  "outlets": "B/R has him 54th. Jamie Shaw calls him one of the most impactful transfers in the country.",
+  "why": "B/R has him 54th. Jamie Shaw calls him one of the most impactful transfers in the country."
+ },
+ "Larry Johnson": {
+  "badges": [
+   "Scorer",
+   "Athlete"
+  ],
+  "off": "Downhill scorer who lives at the rim: 31 points with 20 rim attempts against Southern Miss.",
+  "def": "Average size, 1.9 steals.",
+  "str": "24.6 points a game, one of the top marks in the country.",
+  "weak": "Southland schedule and a shaky jumper.",
+  "swing": "Shooting. 11-34 from three.",
+  "why_comp": "Malik Monk is the high end. Jordan Clarkson is the likely role. Markus Howard is the floor.",
+  "outlets": "NBA Draft Room has him as a 2028 prospect. Draft Twitter keeps pushing him.",
+  "why": "NBA Draft Room has him as a 2028 prospect. Draft Twitter keeps pushing him."
+ },
+ "Julius Price": {
+  "badges": [
+   "Scorer",
+   "Shooter"
+  ],
+  "off": "Freshman scorer: 16.4 points with 35% from three and 83% at the line.",
+  "def": "Has to prove he can guard.",
+  "str": "Scoring as a freshman in the ACC.",
+  "weak": "Turnovers and defense.",
+  "swing": "Defense and size.",
+  "why_comp": "Anfernee Simons is the high end. Malik Beasley is the likely role. Jaden Hardy is the floor.",
+  "outlets": "KJ Scouting calls him one of the most underrated prospects in the class.",
+  "why": "KJ Scouting calls him one of the most underrated prospects in the class."
+ },
+ "Trent Egbiremolen": {
+  "badges": [
+   "Scorer",
+   "Rebounder"
+  ],
+  "off": "Strong guard who gets to the line, 6.5 attempts a game.",
+  "def": "Rebounds well for a guard, 6.4 a game.",
+  "str": "16.7 points and 6.4 rebounds as a freshman next to Ibukunoluwa.",
+  "weak": "10-44 from three.",
+  "swing": "Three-point shooting (23%).",
+  "why_comp": "Gary Trent Jr. is the high end. Josh Okogie is the likely role. Jahmi'us Ramsey is the floor.",
+  "outlets": "Sam Vecenie singled out Siena's guards this week.",
+  "why": "Sam Vecenie singled out Siena's guards this week."
+ },
+ "Pace Prosser": {
+  "badges": [
+   "Playmaker",
+   "Shooter"
+  ],
+  "off": "Lead guard who runs Siena: 7.6 assists and 39% from three.",
+  "def": "Small.",
+  "str": "Playmaking and shooting.",
+  "weak": "6-2, MAAC schedule.",
+  "swing": "Size and athleticism.",
+  "why_comp": "Tyus Jones is the high end. Collin Gillespie is the likely role. Tyler Kolek is the floor.",
+  "outlets": "Sam Vecenie calls him the guy who stirs the drink at Siena.",
+  "why": "Sam Vecenie calls him the guy who stirs the drink at Siena."
+ },
+ "Zayden High": {
+  "badges": [
+   "Interior"
+  ],
+  "off": "Efficient big, 65% from the field and 82% at the line.",
+  "def": "Active, 1.2 steals.",
+  "str": "15.0 points and 7.7 rebounds after transferring from UNC.",
+  "weak": "Turnovers.",
+  "swing": "Turnovers (2.7 a game) and range.",
+  "why_comp": "Trayce Jackson-Davis is the high end. Jalen Smith is the likely role. Trevion Williams is the floor.",
+  "outlets": "Jamie Shaw flagged his hot start at USF (24 and 13 this week).",
+  "why": "Jamie Shaw flagged his hot start at USF (24 and 13 this week)."
+ },
+ "Jalen Shelley": {
+  "badges": [
+   "Wing",
+   "Stretch big"
+  ],
+  "off": "Powerful forward who can space it: 15-31 from three.",
+  "def": "Versatile, 1.1 steals and 0.8 blocks.",
+  "str": "Efficient production in 22 minutes.",
+  "weak": "Free throws, modest role.",
+  "swing": "Free throws (56%).",
+  "why_comp": "Kenrich Williams is the high end. Jalen Wilson is the likely role. Pete Nance is the floor.",
+  "outlets": "No Ceilings' ojury_007 likes his development curve.",
+  "why": "No Ceilings' ojury_007 likes his development curve."
+ },
+ "Kam Taylor": {
+  "badges": [
+   "Athlete",
+   "Wing"
+  ],
+  "off": "Big guard who gets to the line, 90% from the stripe.",
+  "def": "Nuclear athlete per No Ceilings.",
+  "str": "Size and athleticism.",
+  "weak": "43% from the field, 6-26 from three.",
+  "swing": "Shooting (23% from three).",
+  "why_comp": "Josh Okogie is the high end. Jaylen Martin is the likely role. Kendall Brown is the floor.",
+  "outlets": "No Ceilings flagged him after 17 against Dayton.",
+  "why": "No Ceilings flagged him after 17 against Dayton."
  }
 }
