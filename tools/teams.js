@@ -120,7 +120,7 @@ async function needsPage(){
   let B = []; try{ B = await G.loadBoard(); }catch(e){}
   $("#nsrc").textContent = `Standings ${M.ST.live?"live from ESPN, "+M.ST.asof:"ESPN snapshot "+M.ST.asof}. Needs from ${src}.`;
   const firsts = t => Object.entries(M.r1).map(([o,d])=>d.by[t]?{o,p:d.by[t].n/d.n,s:d.by[t].slot/d.by[t].n}:null).filter(z=>z&&z.p>=0.25).sort((a,b)=>a.s-b.s);
-  const info = Object.keys(G.NBA).map(t=>{ const f=firsts(t); return {t, f, best: f.length?f[0].s:99}; }).sort((a,b)=>a.best-b.best);
+  const info = Object.keys(G.NBA).map(t=>{ const f=firsts(t); const sure=f.filter(z=>z.p>=0.5); return {t, f, best: sure.length?sure[0].s:(f.length?f[0].s+8:99)}; }).sort((a,b)=>a.best-b.best);
   const grid = $("#ngrid"); const cards = {}; grid.querySelectorAll(".ncard").forEach(c=>cards[c.dataset.t]=c);
   for(const {t,f} of info){
     const x = M.rec[t], nd = needs && needs[t], c = cards[t]; if(!c) continue;

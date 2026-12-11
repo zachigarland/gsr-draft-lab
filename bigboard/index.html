@@ -62,6 +62,7 @@
         <div class="ctl"><label for="imgn">Image size</label><select id="imgn"><option value="30">Top 30</option><option value="60">Top 60</option><option value="999">Full board</option></select></div>
         <button class="btn" id="img">Download image</button>
         <button class="btn" id="txt">Copy for X</button>
+        <button class="btn" id="postx">Post to X</button>
         <button class="btn primary" id="share">Copy share link</button>
       </div>
     </div>
@@ -197,6 +198,11 @@ function shareURL(){
   return location.origin+location.pathname+"#b="+enc({t:S.title, i:S.items.map(i=>i.k==="t"?"|"+i.label:i.id), c:S.customs.filter(c=>used.has(c.id)).map(c=>[c.id,c.name,c.team,c.pos])});
 }
 $("#share").onclick = ()=>GSR.copy(shareURL(),"Share link copied");
+$("#postx").onclick = ()=>{
+  const ps = S.items.filter(i=>i.k==="p").slice(0,5).map((i,k)=>`${k+1}. ${P(i.id).name}`);
+  const text = `${S.title}\n\n${ps.join("\n")}\n\nBuilt with the @NBATOPSCOUT board builder:`;
+  window.open("https://x.com/intent/post?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(shareURL()), "_blank", "noopener");
+};
 $("#txt").onclick = ()=>{
   const ps = S.items.filter(i=>i.k==="p").slice(0,10).map((i,k)=>`${k+1}. ${P(i.id).name}`);
   GSR.copy(`${S.title}:\n${ps.join("\n")}\n\nFull board: ${shareURL()}`, "Copied your top 10");
