@@ -192,6 +192,11 @@ h = h.replace('NBA Draft Room ranks come from its Nov 11 first-round mock. Playe
 h = h.replace('Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room</a> (Nov 11), <a href="https://www.cbssports.com/nba/news/2027-nba-mock-draft-tyran-stokes-jordan-smith" target="_blank" rel="noopener">CBS Sports</a> and ', '<a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room mock (Dec 3)</a> · <a href="https://www.cbssports.com/nba/draft/mock-draft/expert/kyle-boone/" target="_blank" rel="noopener">CBS Sports mock (Finkelstein, Nov 22)</a>. Older: ')
 h = h.replace('Report written Nov 22 to 24. The row above has the live stat line.', 'Reports update as the board changes. The row above has the live stat line.')
 h = h.replace('How my 2026 board is holding up four weeks into the NBA season.', 'How my 2026 board was holding up as of Nov 23, four weeks into the NBA season.')
+# remove the summary strip (Dec 11, Zach)
+import re as _re2
+h = _re2.sub(r'\s*<section class="strip" aria-label="Board summary">[\s\S]*?</section>', '', h, count=1)
+for _id in ('s-hi', 's-hi-sub', 's-split', 's-split-sub', 's-count', 's-top', 's-top-sub'):
+    h = h.replace(f'$("#{_id}")', '({})')
 import stat_shade_patch; h = stat_shade_patch.apply(h)
 # Sam Vecenie (Game Theory, Dec 11 top 100) as an outlet column
 h = h.replace('p.ho].filter(Boolean)', 'p.ho,p.sv].filter(Boolean)')

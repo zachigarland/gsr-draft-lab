@@ -206,13 +206,6 @@ a{color:var(--blue)}
     <div class="stamp">Board date <b>Dec 11, 2026</b><br>Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie · NBA Draft Room (Dec)</b>, <b>CBS (Nov)</b> and <b>HoopObsession (Sept)</b></div>
   </header>
 
-  <section class="strip" aria-label="Board summary">
-    <div><div class="lab">Prospects</div><div class="val" id="s-count">159</div><div class="sub">Tiers A, B, C, D and F plus the Watchlist. 59 added since the Dec 6 board.</div></div>
-    <div><div class="lab">No. 1</div><div class="val" id="s-top">Quentin Coleman</div><div class="sub" id="s-top-sub">Illinois · SG</div></div>
-    <div><div class="lab">Highest vs outlets</div><div class="val" id="s-hi">-</div><div class="sub" id="s-hi-sub"></div></div>
-    <div><div class="lab">Biggest outlet split</div><div class="val" id="s-split">-</div><div class="sub" id="s-split-sub"></div></div>
-  </section>
-
   <nav class="tabs" role="tablist">
     <button class="tab" role="tab" id="t-board" aria-selected="true" aria-controls="p-board">2027 Board</button>
     <button class="tab" role="tab" id="t-splits" aria-selected="false" aria-controls="p-splits">Outlet Splits</button>
@@ -342,12 +335,12 @@ function toast(msg){ const t=$("#toast"); t.textContent=msg; t.hidden=false; cle
 (function summary(){
   const rated = BOARD.filter(p=>p.delta!==null && p.outlets>=2);
   const hi = rated.slice().sort((a,b)=>b.delta-a.delta)[0];
-  $("#s-hi").textContent = hi.name;
-  $("#s-hi-sub").textContent = `GSR #${hi.rank} · outlets avg ${hi.consensus}`;
+  ({}).textContent = hi.name;
+  ({}).textContent = `GSR #${hi.rank} · outlets avg ${hi.consensus}`;
   let best=null, spread=-1;
   BOARD.forEach(p=>{ const r=[p.espn,p.br,p.fs,p.cbs,p.ndr,p.tk,p.ho,p.sv].filter(Boolean); if(r.length>=2){ const s=Math.max(...r)-Math.min(...r); if(s>spread){spread=s;best=p;} }});
-  $("#s-split").textContent = best.name;
-  $("#s-split-sub").textContent = `${spread}-spot gap between outlets`;
+  ({}).textContent = best.name;
+  ({}).textContent = `${spread}-spot gap between outlets`;
 })();
 
 /* ---------- tabs ---------- */
