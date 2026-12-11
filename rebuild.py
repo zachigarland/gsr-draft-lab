@@ -6,6 +6,7 @@ W = '/home/claude/work/'; MAIN = '/home/claude/gsr-draft-lab/'
 thru, iso, txt = sys.argv[1:4]
 env = dict(os.environ, GSR_THRU=thru, GSR_ISO=iso, GSR_TXT=txt)
 shutil.copy(W + 'site_v63_backup.html', W + 'site/index.html')
+import enrich_adv; enrich_adv.run()
 outlets_text.run()
 subprocess.run(['python3', W + 'build_site_daily.py'], check=True, env=env)
 sys.path.insert(0, W); import players_build

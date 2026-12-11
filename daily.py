@@ -38,6 +38,9 @@ json.dump(merged, open(W + 'espn_current.json', 'w'))
 json.dump(board, open(W + 'board_current.json', 'w'), indent=0)
 env = dict(os.environ, GSR_THRU=thru, GSR_ISO=today_iso, GSR_TXT=today_txt)
 shutil.copy(W + 'site_v63_backup.html', W + 'site/index.html')
+_g = subprocess.run([sys.executable, W + 'statcomps/build_gamelogs.py'], capture_output=True, text=True)
+print((_g.stdout or _g.stderr).strip().splitlines()[-1:])
+import enrich_adv; print('advanced stats for', enrich_adv.run(), 'players')
 outlets_text.run()
 subprocess.run(['python3', W + 'build_site_daily.py'], check=True, env=env)
 print('updated', len(E), 'players; new games for', len(changed), ':', ', '.join(changed))
@@ -56,8 +59,6 @@ print('last-game lines (from total deltas):'); [print(' ', g) for g in games[:12
 
 # stat comps (college seasons of NBA players, refreshes the current season from sportsdataverse)
 import subprocess
-_g = subprocess.run([sys.executable, W + 'statcomps/build_gamelogs.py'], capture_output=True, text=True)
-print((_g.stdout or _g.stderr).strip().splitlines()[-1:])
 _r = subprocess.run([sys.executable, W + 'statcomps/build_comps.py'], capture_output=True, text=True)
 print('stat comps:', (_r.stdout or _r.stderr).strip().splitlines()[-1:] )
 # NBA rosters for the mock draft team view (tools/rosters.json on main)

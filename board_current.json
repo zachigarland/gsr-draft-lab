@@ -11,17 +11,17 @@
   "age": 18.9,
   "espn": 2,
   "br": 2,
-  "cbs": null,
-  "ndr": 3,
+  "cbs": 15,
+  "ndr": 1,
   "note": "Starting-caliber off-ball SG. Knockdown shooter (50.6% from three as a senior), relentless offensive rebounder, and a plus athlete who finishes above the rim. Led Team USA U18 in rebounding. CBS (Sept 2026): 'Coleman has no off switch.' An excellent offensive rebounder who adds takeaways to a defense that usually lacks them.",
   "swing": "Can he keep the high-volume three-point shooting against Big Ten length? With Mirkovic out early, Coleman, Stojakovic and Vaaks share the scoring load.",
   "boom": "Donovan Mitchell",
   "proj": "Jalen Suggs",
   "bust": "Quentin Grimes",
   "stats": "HS senior (Principia): 23.1 PPG, 6.1 RPG, 3.9 APG, 2.7 SPG, 64.9 FG%, 50.6 3P%, 89.7 FT%. Summer 2026 U18 AmeriCup: 11.2 PPG, 11.4 RPG (tournament best), +114 in 5 games. 2025 EYBL (Bradley Beal Elite): 11.9/5.2/2.4, off-ball role. Iverson Classic MVP (31 pts, 12 reb).",
-  "outlets": 7,
-  "consensus": 2.6,
-  "delta": 1.6,
+  "outlets": 8,
+  "consensus": 3.9,
+  "delta": 2.9,
   "depth": "Projected starter (CBS lineups) but not an on-ball player: CBS puts him behind Mirkovic, Vaaks and Stojakovic in the pecking order. Role is cutter, slasher, spot-up shooter and offensive rebounder with defensive disruption. Spent the summer adding strength (WCIA).",
   "prev": "HS senior (Principia): 23.1 PPG, 6.1 RPG, 3.9 APG, 2.7 SPG, 64.9 FG%, 50.6 3P%, 89.7 FT%. Summer 2026 U18 AmeriCup: 11.2 PPG, 11.4 RPG (tournament best), +114 in 5 games. 2025 EYBL (Bradley Beal Elite): 11.9/5.2/2.4, off-ball role. Iverson Classic MVP (31 pts, 12 reb).",
   "outlook": "247 Illini: true combo guard, efficient spot-up threat off the ball. Illini Now (SI): could become the No. 1 option but a balanced attack is more likely. Locked On Illini: motor and rebounding earn minutes under Underwood.",
@@ -60,7 +60,60 @@
    "tp": 36.2,
    "lg": "NCAA"
   },
-  "sv": 2
+  "sv": 2,
+  "adv": {
+   "g": 9,
+   "mp": 27.4,
+   "gsc": 17.9,
+   "tov": 1.9,
+   "ts": 68.4,
+   "efg": 65.2,
+   "tpar": 46.1,
+   "ftr": 43.1,
+   "ato": 2.29,
+   "tpa": 47,
+   "tpm": 17,
+   "fta": 44,
+   "p36pts": 24.2,
+   "p36reb": 8.6,
+   "p36ast": 5.7,
+   "p36stl": 3.4,
+   "p36blk": 0.0,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     98
+    ],
+    [
+     "Steals (per 36)",
+     96
+    ],
+    [
+     "True shooting %",
+     87
+    ],
+    [
+     "Scoring (pts per 36)",
+     85
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Free throw %",
+     16
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 2,
@@ -75,7 +128,7 @@
   "espn": 1,
   "br": 1,
   "cbs": 1,
-  "ndr": 1,
+  "ndr": 3,
   "note": "Point forward with a strong frame. Gets to the paint on his own, elite in transition, real vision on the move. CBS (Sept 2026): Bill Self believes he has the best player in the country. A 6-8, 230 jumbo guard who can pass, dribble, shoot, rebound and defend. Dealing with a bone bruise from Nov 17. Missed two games, and Bill Self has raised some doubt about the UConn game.",
   "swing": "Maturity and efficiency. CBS says he has to prove he is ready to be a face-of-the-franchise player. B/R flags decision-making and scoring efficiency.",
   "boom": "Jalen Johnson",
@@ -83,8 +136,8 @@
   "bust": "Jae'Sean Tate",
   "stats": "HS senior (Rainier Beach, WA 3A state champs): 31 PPG, 13 RPG, 6 APG, 4 SPG. Junior (Notre Dame, CA): 21.0 PPG, 9.3 RPG. Hoop Summit: 15 pts in USA win. Team went 29-1.",
   "outlets": 8,
-  "consensus": 1.1,
-  "delta": -0.9,
+  "consensus": 1.4,
+  "delta": -0.6,
   "depth": "Day 1 starter at SF. Fan-projected Kansas five: Leroy Blyden Jr., Taylen Kinney, Stokes, Keanu Dawes, Christian Reeves. Offense runs through him.",
   "prev": "HS senior (Rainier Beach, WA 3A state champs): 31 PPG, 13 RPG, 6 APG, 4 SPG. Junior (Notre Dame, CA): 21.0 PPG, 9.3 RPG. Hoop Summit: 15 pts in USA win. Team went 29-1.",
   "outlook": "Kansas on SI: the clear star and the most likely starting five features two ball-handlers around him. Shooting across the lineup is the concern, Blyden is the only proven 3-point shooter. Hoops HQ: National Player of the Year contender. Bill Self: 'maybe what he does best is pass the basketball.'",
@@ -121,7 +174,68 @@
    "tp": 37.0,
    "lg": "NCAA"
   },
-  "sv": 1
+  "sv": 1,
+  "adv": {
+   "g": 8,
+   "mp": 26.1,
+   "gsc": 11.9,
+   "tov": 2.5,
+   "ts": 56.3,
+   "efg": 52.2,
+   "tpar": 30.0,
+   "ftr": 57.8,
+   "ato": 0.8,
+   "tpa": 27,
+   "tpm": 10,
+   "fta": 52,
+   "p36pts": 21.9,
+   "p36reb": 10.9,
+   "p36ast": 2.8,
+   "p36stl": 1.7,
+   "p36blk": 0.7,
+   "p36to": 3.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     98
+    ],
+    [
+     "Scoring (pts per 36)",
+     86
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     84
+    ],
+    [
+     "Steals (per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     14
+    ],
+    [
+     "Assist to turnover",
+     14
+    ],
+    [
+     "Free throw %",
+     22
+    ],
+    [
+     "3-point volume (3PA rate)",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 3,
@@ -135,8 +249,8 @@
   "age": 19.6,
   "espn": 3,
   "br": 3,
-  "cbs": 3,
-  "ndr": 11,
+  "cbs": 4,
+  "ndr": 2,
   "note": "Physical two-way combo guard. Rebounds, defends multiple spots, fills the box score. Highest floor among freshmen. CBS compares his mature approach to Brayden Burries. Will take tough defensive assignments and rebound hard.",
   "swing": "Jumper. CBS and B/R both say the shot is the question. He can still go top five as a secondary option because of the defense, rebounding and athleticism.",
   "boom": "Jrue Holiday",
@@ -144,8 +258,8 @@
   "bust": "Bruce Brown",
   "stats": "HS senior (Prolific Prep, 34-4): 16.0 PPG, 8.5 RPG against older competition. 2025 Adidas 3SSB: 19.4 PPG, 7.4 RPG, 2.5 SPG. 2025 FIBA U19 gold: 10.0 PPG, 3.4 RPG, 2.7 SPG. 24 pts at the Nike Hoop Summit, McDonald's co-MVP.",
   "outlets": 8,
-  "consensus": 4.0,
-  "delta": 1.0,
+  "consensus": 3.0,
+  "delta": 0.0,
   "depth": "Starter. Tommy Lloyd says he 'does not take days off' and will contribute in all facets (Arizona Daily Star, Sept 2026).",
   "prev": "HS senior (Prolific Prep, 34-4): 16.0 PPG, 8.5 RPG against older competition. 2025 Adidas 3SSB: 19.4 PPG, 7.4 RPG, 2.5 SPG. 2025 FIBA U19 gold: 10.0 PPG, 3.4 RPG, 2.7 SPG. 24 pts at the Nike Hoop Summit, McDonald's co-MVP.",
   "outlook": "Zona Zealots: projected starter replacing Brayden Burries, anchor of another elite Arizona defense. Finkelstein (247): physically imposing on the perimeter, imposes his will on both ends. Hoops HQ: should take over as Arizona's go-to option right away.",
@@ -187,7 +301,64 @@
    "tp": 42.1,
    "lg": "NCAA"
   },
-  "sv": 3
+  "sv": 3,
+  "adv": {
+   "g": 10,
+   "mp": 30.7,
+   "gsc": 17.0,
+   "tov": 1.6,
+   "ts": 63.8,
+   "efg": 58.5,
+   "tpar": 29.2,
+   "ftr": 43.8,
+   "ato": 0.88,
+   "tpa": 38,
+   "tpm": 16,
+   "fta": 57,
+   "p36pts": 23.2,
+   "p36reb": 8.3,
+   "p36ast": 1.6,
+   "p36stl": 3.2,
+   "p36blk": 0.4,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     96
+    ],
+    [
+     "Steals (per 36)",
+     91
+    ],
+    [
+     "3-point %",
+     82
+    ],
+    [
+     "Scoring (pts per 36)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     2
+    ],
+    [
+     "Passing (ast per 36)",
+     2
+    ],
+    [
+     "3-point volume (3PA rate)",
+     24
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 4,
@@ -201,15 +372,15 @@
   "age": 18.9,
   "espn": 26,
   "br": 27,
-  "cbs": 17,
-  "ndr": null,
+  "cbs": 20,
+  "ndr": 21,
   "note": "The sharpest freshman scorer. Creates off the bounce, deep range, gets hot fast. Missouri runs its offense through him. Vecenie has him 31st: 46.1 TS% and a 22% turnover rate in four games against top competition.",
   "swing": "Playmaking. CBS expects one of the highest usage rates in the SEC on a forward-heavy roster. His growth as a passer decides top-five or not.",
   "boom": "Anfernee Simons",
   "proj": "Malik Monk",
   "bust": "Jaden Hardy",
   "stats": "Led the 2025 Nike EYBL in scoring (23.6 PPG). California state-record 4,718 career points. McDonald's All-American co-MVP.",
-  "outlets": 7,
+  "outlets": 8,
   "consensus": 24.4,
   "delta": 20.4,
   "depth": "Starting PG and offensive engine. Missouri five includes Crowe, Toni Bryant, and Mark Mitchell (graduate forward).",
@@ -246,7 +417,64 @@
    "tp": 39.7,
    "lg": "NCAA"
   },
-  "sv": 31
+  "sv": 31,
+  "adv": {
+   "g": 10,
+   "mp": 31.0,
+   "gsc": 14.1,
+   "tov": 3.1,
+   "ts": 61.6,
+   "efg": 54.1,
+   "tpar": 40.0,
+   "ftr": 37.2,
+   "ato": 0.97,
+   "tpa": 58,
+   "tpm": 23,
+   "fta": 54,
+   "p36pts": 24.2,
+   "p36reb": 3.5,
+   "p36ast": 3.5,
+   "p36stl": 1.4,
+   "p36blk": 0.3,
+   "p36to": 3.6
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Free throw %",
+     100
+    ],
+    [
+     "Scoring (pts per 36)",
+     85
+    ],
+    [
+     "3-point %",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     4
+    ],
+    [
+     "Turnovers (per 36)",
+     7
+    ],
+    [
+     "Rebounding (per 36)",
+     13
+    ],
+    [
+     "Steals (per 36)",
+     26
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 5,
@@ -260,8 +488,8 @@
   "age": 18.7,
   "espn": 6,
   "br": 9,
-  "cbs": 4,
-  "ndr": 5,
+  "cbs": 5,
+  "ndr": 4,
   "note": "Prototype wing tools with a 7'1\" wingspan. Shoots it with range and can lock up when engaged. Very young for the class. 7-1 wingspan on a 6-7 frame (CBS). Profiles as a 3-and-D wing next to paint-touch PG Rob Wright.",
   "swing": "Floats through games. Needs to assert himself as a top option in the BYU role Dybantsa left behind.",
   "boom": "Trey Murphy III",
@@ -304,7 +532,64 @@
    "tp": 23.4,
    "lg": "NCAA"
   },
-  "sv": 9
+  "sv": 9,
+  "adv": {
+   "g": 10,
+   "mp": 27.6,
+   "gsc": 8.3,
+   "tov": 2.3,
+   "ts": 49.4,
+   "efg": 47.7,
+   "tpar": 43.5,
+   "ftr": 45.4,
+   "ato": 1.22,
+   "tpa": 47,
+   "tpm": 11,
+   "fta": 49,
+   "p36pts": 16.7,
+   "p36reb": 7.2,
+   "p36ast": 3.7,
+   "p36stl": 1.3,
+   "p36blk": 1.2,
+   "p36to": 3.0
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     77
+    ],
+    [
+     "Blocks (per 36)",
+     77
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Free throw %",
+     2
+    ],
+    [
+     "3-point %",
+     6
+    ],
+    [
+     "True shooting %",
+     16
+    ],
+    [
+     "Turnovers (per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 6,
@@ -318,7 +603,7 @@
   "age": 20.8,
   "espn": 8,
   "br": 8,
-  "cbs": 25,
+  "cbs": 11,
   "ndr": 8,
   "note": "Versatile, tough defender. Breakout candidate with more usage.",
   "swing": "Lack of creation and low three-point volume cap the upside.",
@@ -327,8 +612,8 @@
   "bust": "Pelle Larsson",
   "stats": "2025-26 (Fr.): 10.4 PPG, 4.3 RPG, 2.3 APG, 49.2 FG%, 31.7 3P% (33 of 104), 72.3 FT%. Guarded the opponent's best scorer.",
   "outlets": 8,
-  "consensus": 12.6,
-  "delta": 6.6,
+  "consensus": 10.9,
+  "delta": 4.9,
   "depth": "Starting forward, likely the full-time PF with Peat gone.",
   "prev": "2025-26 (Fr.): 10.4 PPG, 4.3 RPG, 2.3 APG, 49.2 FG%, 31.7 3P% (33 of 104), 72.3 FT%. Guarded the opponent's best scorer.",
   "outlook": "ESPN: one of the Big 12's best defenders. Zona Zealots: part of another elite Arizona defense with Holt and Krivas.",
@@ -361,7 +646,64 @@
    "tp": 40.0,
    "lg": "NCAA"
   },
-  "sv": 8
+  "sv": 8,
+  "adv": {
+   "g": 9,
+   "mp": 34.7,
+   "gsc": 17.1,
+   "tov": 3.4,
+   "ts": 59.9,
+   "efg": 55.8,
+   "tpar": 23.3,
+   "ftr": 45.0,
+   "ato": 1.48,
+   "tpa": 30,
+   "tpm": 12,
+   "fta": 58,
+   "p36pts": 21.3,
+   "p36reb": 8.1,
+   "p36ast": 5.3,
+   "p36stl": 2.2,
+   "p36blk": 0.2,
+   "p36to": 3.6
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     93
+    ],
+    [
+     "Steals (per 36)",
+     86
+    ],
+    [
+     "Scoring (pts per 36)",
+     82
+    ],
+    [
+     "3-point %",
+     79
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     2
+    ],
+    [
+     "Turnovers (per 36)",
+     7
+    ],
+    [
+     "3-point volume (3PA rate)",
+     16
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 7,
@@ -376,7 +718,7 @@
   "espn": 7,
   "br": 4,
   "cbs": 2,
-  "ndr": 4,
+  "ndr": 6,
   "note": "Explosive downhill guard and a disruptive on-ball defender. Naismith HS Player of the Year. Plays way bigger than 6-2 with a 6-8.25 wingspan (CBS). Projects as a takeaway machine on defense.",
   "swing": "Offensive translation. Is he a true point guard, and are the pull-up strides real? With Acuff and Meleek Thomas gone, Arkansas hands him the offense. CBS: that is the path to a no-doubt top-three pick.",
   "boom": "Eric Bledsoe",
@@ -384,8 +726,8 @@
   "bust": "Dennis Smith Jr.",
   "stats": "Bahamas tour (4-0): 22 pts and 6 ast vs Bahamas. Triple-double vs Carleton (21 pts, 11 reb, 11 ast per SW Times, 20 pts per Whole Hog). 13 pts, 4 ast, 3 stl vs Toros. 13 first-half pts vs Calgary. HS senior (Paul VI, 33-3): 26.6 PPG, 6.3 RPG, 5.6 APG, 3.2 SPG, 56.0 FG%.",
   "outlets": 8,
-  "consensus": 4.4,
-  "delta": -2.6,
+  "consensus": 4.6,
+  "delta": -2.4,
   "depth": "Starting PG. Started all four Bahamas games next to Georgia transfer Jeremiah Wilkinson.",
   "prev": "Bahamas tour (4-0): 22 pts and 6 ast vs Bahamas. Triple-double vs Carleton (21 pts, 11 reb, 11 ast per SW Times, 20 pts per Whole Hog). 13 pts, 4 ast, 3 stl vs Toros. 13 first-half pts vs Calgary. HS senior (Paul VI, 33-3): 26.6 PPG, 6.3 RPG, 5.6 APG, 3.2 SPG, 56.0 FG%.",
   "outlook": "Hogs on SI: prolific scorer and lockdown defender who made a big jump as a shooter in one offseason. CBS: in contention for No. 1 overall.",
@@ -424,7 +766,60 @@
    "tp": 26.3,
    "lg": "NCAA"
   },
-  "sv": 4
+  "sv": 4,
+  "adv": {
+   "g": 9,
+   "mp": 31.3,
+   "gsc": 15.6,
+   "tov": 1.8,
+   "ts": 59.6,
+   "efg": 55.1,
+   "tpar": 17.6,
+   "ftr": 50.0,
+   "ato": 2.0,
+   "tpa": 19,
+   "tpm": 5,
+   "fta": 54,
+   "p36pts": 20.0,
+   "p36reb": 5.1,
+   "p36ast": 4.1,
+   "p36stl": 2.9,
+   "p36blk": 0.8,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Blocks (per 36)",
+     100
+    ],
+    [
+     "Steals (per 36)",
+     83
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     2
+    ],
+    [
+     "Free throw %",
+     9
+    ],
+    [
+     "3-point %",
+     16
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 8,
@@ -438,7 +833,7 @@
   "age": 20.3,
   "espn": 12,
   "br": 5,
-  "cbs": 14,
+  "cbs": 12,
   "ndr": 7,
   "note": "Size, handle, and shot creation pass the NBA eye test.",
   "swing": "Translation audit: poor three-point shooting as a guard and bad shot selection in 14 games. Downgraded until the efficiency shows up.",
@@ -447,8 +842,8 @@
   "bust": "Malik Beasley",
   "stats": "2025-26 (Fr.): 14.1 PPG, 2.9 RPG, 2.1 APG in 14 games after returning from a car accident and torn meniscus. Played through an ankle sprain late.",
   "outlets": 7,
-  "consensus": 9.7,
-  "delta": 1.7,
+  "consensus": 9.4,
+  "delta": 1.4,
   "depth": "Starting SG next to Rodney Rice in what USC fans expect to be a top Big Ten backcourt.",
   "prev": "2025-26 (Fr.): 14.1 PPG, 2.9 RPG, 2.1 APG in 14 games after returning from a car accident and torn meniscus. Played through an ankle sprain late.",
   "outlook": "All Trojans (SI): expect a major step forward and a pivotal role in USC's tournament push.",
@@ -479,7 +874,68 @@
    "tp": 41.3,
    "lg": "NCAA"
   },
-  "sv": 10
+  "sv": 10,
+  "adv": {
+   "g": 11,
+   "mp": 32.7,
+   "gsc": 16.3,
+   "tov": 1.8,
+   "ts": 61.2,
+   "efg": 55.0,
+   "tpar": 28.9,
+   "ftr": 57.9,
+   "ato": 1.2,
+   "tpa": 46,
+   "tpm": 19,
+   "fta": 92,
+   "p36pts": 24.4,
+   "p36reb": 4.3,
+   "p36ast": 2.4,
+   "p36stl": 1.3,
+   "p36blk": 0.5,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     91
+    ],
+    [
+     "Scoring (pts per 36)",
+     89
+    ],
+    [
+     "Blocks (per 36)",
+     78
+    ],
+    [
+     "3-point %",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     7
+    ],
+    [
+     "Assist to turnover",
+     11
+    ],
+    [
+     "Free throw %",
+     16
+    ],
+    [
+     "3-point volume (3PA rate)",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 9,
@@ -493,8 +949,8 @@
   "age": 22.6,
   "espn": 5,
   "br": 6,
-  "cbs": 16,
-  "ndr": 12,
+  "cbs": 7,
+  "ndr": 9,
   "note": "Rock solid center. Rebounds, anchors the paint, efficient finisher, 77% career FT shooter. Very safe.",
   "swing": "Not a run-and-jump athlete. Ceiling is a starting-caliber backup big.",
   "boom": "Zydrunas Ilgauskas",
@@ -502,8 +958,8 @@
   "bust": "Aron Baynes",
   "stats": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
   "outlets": 8,
-  "consensus": 9.4,
-  "delta": 0.4,
+  "consensus": 7.9,
+  "delta": -1.1,
   "depth": "Starting C, senior. Only returning big with Awaka and Peat gone.",
   "prev": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
   "outlook": "Arizona Desert Swarm: anchor of the No. 2 KenPom defense on a Final Four team.",
@@ -535,7 +991,60 @@
    "tp": 44.4,
    "lg": "NCAA"
   },
-  "sv": 5
+  "sv": 5,
+  "adv": {
+   "g": 10,
+   "mp": 28.4,
+   "gsc": 18.7,
+   "tov": 2.4,
+   "ts": 74.4,
+   "efg": 70.8,
+   "tpar": 9.4,
+   "ftr": 71.9,
+   "ato": 0.96,
+   "tpa": 9,
+   "tpm": 4,
+   "fta": 69,
+   "p36pts": 23.8,
+   "p36reb": 12.5,
+   "p36ast": 2.9,
+   "p36stl": 0.8,
+   "p36blk": 3.3,
+   "p36to": 3.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "True shooting %",
+     94
+    ],
+    [
+     "Scoring (pts per 36)",
+     92
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     90
+    ],
+    [
+     "Rebounding (per 36)",
+     87
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     23
+    ],
+    [
+     "3-point volume (3PA rate)",
+     29
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 10,
@@ -549,8 +1058,8 @@
   "age": 18.6,
   "espn": 4,
   "br": 7,
-  "cbs": 5,
-  "ndr": 2,
+  "cbs": 3,
+  "ndr": 5,
   "note": "Big playmaker with pace and vision. Eurocamp MVP and U18 Euro MVP. Changes speeds well for his size.",
   "swing": "Efficiency. The minutes came: 13.7 a game across EuroLeague and ACB, up from under two in the ACB opener. Now he has to make shots. 26.7% from three and 39.8 FG% at 17 is normal for a EuroLeague teenager, but he needs ACB nights like his 7 points on 50% to become the norm before scouts buy a top-10 grade. The U18 MVP says the talent is real.",
   "boom": "Josh Giddey",
@@ -558,8 +1067,8 @@
   "bust": "Killian Hayes",
   "stats": "2026 U18 EuroBasket MVP: tournament-best 23.1 PPG, 6.7 RPG, 3.7 APG over 7 games, Slovenia's first title. Also Eurocamp MVP. 2026-27 so far: youngest Baskonia player ever in the Supercopa (Sept 19). ACB opener at Burgos (Sept 26): 1:46, 0 pts, 0-1 3P. 2025-26 Baskonia (age 16-17): 21 games across ACB/EuroLeague, about 7 mpg.",
   "outlets": 8,
-  "consensus": 5.5,
-  "delta": -4.5,
+  "consensus": 5.6,
+  "delta": -4.4,
   "depth": "Deep end of the Baskonia rotation. Guards and wings ahead of him: Howard, Lawson, Simmons, Stewart, Duarte, Baugh, Spagnolo. Blogdebasket lists him with Kurucs, Sedekerskis and Frisch in the forward group.",
   "prev": "2026 U18 EuroBasket MVP: tournament-best 23.1 PPG, 6.7 RPG, 3.7 APG over 7 games, Slovenia's first title. Also Eurocamp MVP. 2026-27 so far: youngest Baskonia player ever in the Supercopa (Sept 19). ACB opener at Burgos (Sept 26): 1:46, 0 pts, 0-1 3P. 2025-26 Baskonia (age 16-17): 21 games across ACB/EuroLeague, about 7 mpg.",
   "outlook": "Scouting coverage (They Got Next, ESPN): big guard with creativity and pace, early comparisons to Doncic are premature. Pro minutes are the swing. Data flag: no dedicated Baskonia fan-site projection found.",
@@ -612,7 +1121,7 @@
   "espn": 11,
   "br": 12,
   "cbs": 8,
-  "ndr": 17,
+  "ndr": 20,
   "note": "One of the best shooters in the class. Great off-ball mover. NCAA tournament shotmaking gave him momentum.",
   "swing": "Freshman line was 12.0 PPG, 42% FG, 33% 3PT. Has to show he is more than a shooting specialist.",
   "boom": "Danny Green",
@@ -620,8 +1129,8 @@
   "bust": "Sam Merrill",
   "stats": "2025-26 (Fr.): 12.0 PPG, 3.5 RPG, 1.4 APG, 2.2 3PM per game, 42 FG%, 33 3P%, 28+ mpg. Starter on the national runner-up.",
   "outlets": 8,
-  "consensus": 17.1,
-  "delta": 6.1,
+  "consensus": 17.5,
+  "delta": 6.5,
   "depth": "Starting SG next to PG Silas Demary Jr. UConn five (RotoWire): Demary, Mullins, Jayden Ross, Nikolas Khamenia, Najai Hines. Can slide to the 3.",
   "prev": "2025-26 (Fr.): 12.0 PPG, 3.5 RPG, 1.4 APG, 2.2 3PM per game, 42 FG%, 33 3P%, 28+ mpg. Starter on the national runner-up.",
   "outlook": "CT Insider: Big East preseason Player of the Year contender. Yahoo/Hartford Courant: Demary and Mullins will eat most of the minutes at the one and two.",
@@ -655,7 +1164,60 @@
    "tp": 37.8,
    "lg": "NCAA"
   },
-  "sv": 13
+  "sv": 13,
+  "adv": {
+   "g": 9,
+   "mp": 27.7,
+   "gsc": 11.7,
+   "tov": 1.6,
+   "ts": 60.2,
+   "efg": 54.8,
+   "tpar": 71.9,
+   "ftr": 37.7,
+   "ato": 1.21,
+   "tpa": 82,
+   "tpm": 31,
+   "fta": 43,
+   "p36pts": 23.1,
+   "p36reb": 4.0,
+   "p36ast": 2.5,
+   "p36stl": 1.2,
+   "p36blk": 0.4,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     93
+    ],
+    [
+     "Scoring (pts per 36)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     11
+    ],
+    [
+     "Assist to turnover",
+     13
+    ],
+    [
+     "Steals (per 36)",
+     15
+    ],
+    [
+     "Rebounding (per 36)",
+     28
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 12,
@@ -669,8 +1231,8 @@
   "age": 21.4,
   "espn": 13,
   "br": 14,
-  "cbs": 9,
-  "ndr": 9,
+  "cbs": 6,
+  "ndr": 14,
   "note": "High-IQ big wing with a clean stroke. One of the smartest players in college hoops.",
   "swing": "Has to grow as an on-ball weapon. The athleticism is there (42.5-inch max vertical at the 2026 combine), so the question is creation, not tools.",
   "boom": "Khris Middleton",
@@ -678,8 +1240,8 @@
   "bust": "Royce O'Neale",
   "stats": "2025-26 (Fr.): 11.4 PPG, 6.9 RPG, 3.1 APG on a Sweet 16 team.",
   "outlets": 8,
-  "consensus": 11.0,
-  "delta": -1.0,
+  "consensus": 11.2,
+  "delta": -0.8,
   "depth": "Starting backcourt next to Aden Holloway (if cleared). Likely Alabama's primary ball handler, a big selling point for his return.",
   "prev": "2025-26 (Fr.): 11.4 PPG, 6.9 RPG, 3.1 APG on a Sweet 16 team.",
   "outlook": "Bama Hammer: he and Holloway are the two best players on the team, and Allen will spend a lot more time on the ball.",
@@ -711,7 +1273,51 @@
    "tp": 34.9,
    "lg": "NCAA"
   },
-  "sv": 11
+  "sv": 11,
+  "adv": {
+   "g": 10,
+   "mp": 28.7,
+   "gsc": 14.2,
+   "tov": 1.6,
+   "ts": 61.0,
+   "efg": 49.4,
+   "tpar": 50.0,
+   "ftr": 80.2,
+   "ato": 3.44,
+   "tpa": 43,
+   "tpm": 15,
+   "fta": 69,
+   "p36pts": 17.8,
+   "p36reb": 7.8,
+   "p36ast": 6.9,
+   "p36stl": 1.1,
+   "p36blk": 0.6,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Assist to turnover",
+     100
+    ],
+    [
+     "Free throw %",
+     82
+    ]
+   ],
+   "weak": [],
+   "small": false
+  }
  },
  {
   "rank": 13,
@@ -725,17 +1331,17 @@
   "age": 20.4,
   "espn": 24,
   "br": 25,
-  "cbs": 7,
-  "ndr": 14,
+  "cbs": 16,
+  "ndr": null,
   "note": "Measured 7'3\" barefoot at 289. 15.0 OREB% and 73% at the rim in Europe. Hit 18 threes last season. Vecenie (52nd) flags his efficiency against Villanova's four best opponents.",
   "swing": "Mobility in space against modern offenses. The shot is the path to the lottery.",
   "boom": "Rik Smits",
   "proj": "Ryan Kalkbrenner",
   "bust": "Boban Marjanovic",
   "stats": "2025-26 (Mega Superbet, Serbia/ABA League): 7.9 PPG, 5.1 RPG, 0.7 APG in 26 games. Measured 7'3\" barefoot, 289 lbs. 18 made threes. 3 games with Italy's senior national team.",
-  "outlets": 8,
-  "consensus": 22.6,
-  "delta": 9.6,
+  "outlets": 7,
+  "consensus": 25.1,
+  "delta": 12.1,
   "depth": "Projected starting C. CBS leaves him out of Villanova's reserves.",
   "prev": "2025-26 (Mega Superbet, Serbia/ABA League): 7.9 PPG, 5.1 RPG, 0.7 APG in 26 games. Measured 7'3\" barefoot, 289 lbs. 18 made threes. 3 games with Italy's senior national team.",
   "outlook": "The Villanovan / Willard: 'exceptional skill, length, and feel for the game.' Philadelphia Inquirer: signing is significant for Villanova's top-25 outlook.",
@@ -769,7 +1375,60 @@
    "tp": 33.3,
    "lg": "NCAA"
   },
-  "sv": 52
+  "sv": 52,
+  "adv": {
+   "g": 9,
+   "mp": 25.8,
+   "gsc": 13.6,
+   "tov": 2.1,
+   "ts": 66.4,
+   "efg": 66.1,
+   "tpar": 17.9,
+   "ftr": 27.4,
+   "ato": 1.11,
+   "tpa": 15,
+   "tpm": 5,
+   "fta": 23,
+   "p36pts": 19.4,
+   "p36reb": 12.3,
+   "p36ast": 3.3,
+   "p36stl": 0.8,
+   "p36blk": 3.4,
+   "p36to": 2.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Blocks (per 36)",
+     87
+    ],
+    [
+     "Passing (ast per 36)",
+     85
+    ],
+    [
+     "Rebounding (per 36)",
+     83
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     12
+    ],
+    [
+     "Free throw %",
+     20
+    ],
+    [
+     "Turnovers (per 36)",
+     29
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 14,
@@ -784,7 +1443,7 @@
   "espn": 9,
   "br": null,
   "cbs": null,
-  "ndr": 15,
+  "ndr": 12,
   "note": "Pro-level footwork, finishing craft, and shotmaking. Eye test says surefire pro wing.",
   "swing": "Underwhelmed at U18 AmeriCup. Minutes at UConn depend on his jumper and defense.",
   "boom": "Dillon Brooks",
@@ -792,8 +1451,8 @@
   "bust": "Justin Champagnie",
   "stats": "HS senior (Wheeler, GA state champs): 23.9 PPG, 6.5 RPG, 3.2 APG, 1.8 SPG. Georgia Gatorade POY, Mr. Georgia Basketball. 29 pts in state final. U18 AmeriCup: 11.3 PPG, 4.6 RPG. 2025 3SSB (Game Elite, champs): 15.4 PPG, 5.8 RPG, 2.6 APG.",
   "outlets": 6,
-  "consensus": 14.7,
-  "delta": 0.7,
+  "consensus": 14.2,
+  "delta": 0.2,
   "depth": "Sixth man for now. CBS: Jayden Ross's job to lose at the 3, so Landrew has to make his mark as a do-everything reserve.",
   "prev": "HS senior (Wheeler, GA state champs): 23.9 PPG, 6.5 RPG, 3.2 APG, 1.8 SPG. Georgia Gatorade POY, Mr. Georgia Basketball. 29 pts in state final. U18 AmeriCup: 11.3 PPG, 4.6 RPG. 2025 3SSB (Game Elite, champs): 15.4 PPG, 5.8 RPG, 2.6 APG.",
   "outlook": "CT Insider: will vie for starter minutes right away, like Mullins and Liam McNeeley did. RotoWire: freshmen development decides UConn's ceiling.",
@@ -828,7 +1487,64 @@
    "tp": 18.2,
    "lg": "NCAA"
   },
-  "sv": 25
+  "sv": 25,
+  "adv": {
+   "g": 9,
+   "mp": 29.3,
+   "gsc": 10.6,
+   "tov": 1.6,
+   "ts": 51.7,
+   "efg": 44.4,
+   "tpar": 40.7,
+   "ftr": 35.8,
+   "ato": 1.21,
+   "tpa": 33,
+   "tpm": 6,
+   "fta": 29,
+   "p36pts": 13.2,
+   "p36reb": 9.3,
+   "p36ast": 2.3,
+   "p36stl": 2.3,
+   "p36blk": 0.4,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Free throw %",
+     92
+    ],
+    [
+     "Steals (per 36)",
+     91
+    ],
+    [
+     "Rebounding (per 36)",
+     84
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     3
+    ],
+    [
+     "Blocks (per 36)",
+     18
+    ],
+    [
+     "Scoring (pts per 36)",
+     18
+    ],
+    [
+     "True shooting %",
+     25
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 15,
@@ -884,7 +1600,64 @@
    "tp": 50.0,
    "lg": "NCAA"
   },
-  "sv": 21
+  "sv": 21,
+  "adv": {
+   "g": 10,
+   "mp": 26.2,
+   "gsc": 13.9,
+   "tov": 0.9,
+   "ts": 77.7,
+   "efg": 76.6,
+   "tpar": 72.7,
+   "ftr": 6.5,
+   "ato": 4.56,
+   "tpa": 56,
+   "tpm": 28,
+   "fta": 5,
+   "p36pts": 16.9,
+   "p36reb": 7.4,
+   "p36ast": 5.6,
+   "p36stl": 2.2,
+   "p36blk": 0.0,
+   "p36to": 1.2
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "True shooting %",
+     100
+    ],
+    [
+     "3-point %",
+     100
+    ],
+    [
+     "3-point volume (3PA rate)",
+     96
+    ],
+    [
+     "Assist to turnover",
+     96
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     0
+    ],
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Scoring (pts per 36)",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 16,
@@ -899,7 +1672,7 @@
   "espn": null,
   "br": 28,
   "cbs": null,
-  "ndr": 20,
+  "ndr": 11,
   "note": "Big-time athlete with strength and agility. Scores inside and out and has improved his jumper.",
   "swing": "Already shot 40.5% from three in the French top league at 17. Needs a bigger role and more creation to push into the top five.",
   "boom": "OG Anunoby",
@@ -907,8 +1680,8 @@
   "bust": "Sidy Cissoko",
   "stats": "2026-27 Betclic Elite J1 (Sept 26) vs Pau: 13 pts, 4 reb in a 78-64 win, 13 of them in the first half. 2026 U18 EuroBasket: led France with 17.3 PPG, 5.6 RPG. 2025-26 Betclic Elite (age 17): 8.9 PPG, 3.8 RPG in 18.4 mpg, 53.4 FG%, 40.5 3P%.",
   "outlets": 6,
-  "consensus": 23.3,
-  "delta": 7.3,
+  "consensus": 21.8,
+  "delta": 5.8,
   "depth": "Rotation forward with an expanded role expected at Nanterre (B/R). Played a key part in the opener next to Xavier Castaneda.",
   "prev": "2026-27 Betclic Elite J1 (Sept 26) vs Pau: 13 pts, 4 reb in a 78-64 win, 13 of them in the first half. 2026 U18 EuroBasket: led France with 17.3 PPG, 5.6 RPG. 2025-26 Betclic Elite (age 17): 8.9 PPG, 3.8 RPG in 18.4 mpg, 53.4 FG%, 40.5 3P%.",
   "outlook": "Nanterre92.com: 'Hugo Yimga-Moukouri, auteur de 13 points, se distingue dans ce premier acte.' L'Equipe singled him out behind Castaneda in the opener.",
@@ -959,17 +1732,17 @@
   "age": 21.1,
   "espn": 25,
   "br": 26,
-  "cbs": 13,
-  "ndr": null,
+  "cbs": 30,
+  "ndr": 33,
   "note": "Powerhouse athlete with a 6'10\" wingspan. Ball skills have improved.",
   "swing": "Court vision and feel. Not a creative on-ball player yet.",
   "boom": "Victor Oladipo",
   "proj": "Lu Dort",
   "bust": "Hamidou Diallo",
   "stats": "2025-26 (Fr., Baylor): 17.8 PPG, 5.9 RPG, 1.6 APG, 2.0 SPG, 46.5 FG%, 29.3 3P%, 74.6 FT%. All-Big 12 honorable mention.",
-  "outlets": 7,
-  "consensus": 22.3,
-  "delta": 5.3,
+  "outlets": 8,
+  "consensus": 25.8,
+  "delta": 8.8,
   "depth": "Expected starter at St. John's with Ian Jackson, Ruben Prey, Quinn Ellis, and Donnie Freeman (Rumble In The Garden).",
   "prev": "2025-26 (Fr., Baylor): 17.8 PPG, 5.9 RPG, 1.6 APG, 2.0 SPG, 46.5 FG%, 29.3 3P%, 74.6 FT%. All-Big 12 honorable mention.",
   "outlook": "Rumble In The Garden: 'athletic scoring dynamo' who was projected as an early second-rounder. The jumper decides his range.",
@@ -1000,7 +1773,56 @@
    "tp": 37.3,
    "lg": "NCAA"
   },
-  "sv": 17
+  "sv": 17,
+  "adv": {
+   "g": 11,
+   "mp": 24.5,
+   "gsc": 13.9,
+   "tov": 1.0,
+   "ts": 60.7,
+   "efg": 57.1,
+   "tpar": 45.1,
+   "ftr": 31.0,
+   "ato": 1.45,
+   "tpa": 51,
+   "tpm": 19,
+   "fta": 35,
+   "p36pts": 20.8,
+   "p36reb": 9.7,
+   "p36ast": 2.1,
+   "p36stl": 3.5,
+   "p36blk": 1.6,
+   "p36to": 1.5
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Steals (per 36)",
+     98
+    ],
+    [
+     "Rebounding (per 36)",
+     91
+    ],
+    [
+     "Blocks (per 36)",
+     91
+    ],
+    [
+     "Turnovers (per 36)",
+     82
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 18,
@@ -1016,16 +1838,16 @@
   "espn": null,
   "br": 20,
   "cbs": null,
-  "ndr": null,
+  "ndr": 17,
   "note": "6-8 freshman from Perth, Australia, putting up 25.9 points and 11.1 rebounds a game at Siena. Scores inside and out (12-28 from three) and finishes everything on the glass. Sam Vecenie (The Athletic) watched him this week and is more skeptical of him as an NBA prospect than Draft Twitter. Not in Sam Vecenie's Dec 11 top 100. Vecenie thinks Pace Prosser matters more to Siena.",
   "swing": "Mid-major production. How much of the scoring holds up against bigger, faster frontcourts?",
   "boom": "Jalen Johnson",
   "proj": "Jabari Walker",
   "bust": "Terry Taylor",
   "stats": "Freshman. First college season.",
-  "outlets": 2,
-  "consensus": 40.0,
-  "delta": 22.0,
+  "outlets": 3,
+  "consensus": 32.3,
+  "delta": 14.3,
   "depth": "Starter (9 starts in 9 games).",
   "prev": "Freshman. First college season.",
   "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
@@ -1054,7 +1876,68 @@
    "tp": 39.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 33.4,
+   "gsc": 19.4,
+   "tov": 2.8,
+   "ts": 63.8,
+   "efg": 59.5,
+   "tpar": 20.1,
+   "ftr": 53.0,
+   "ato": 0.9,
+   "tpa": 33,
+   "tpm": 13,
+   "fta": 87,
+   "p36pts": 25.3,
+   "p36reb": 11.6,
+   "p36ast": 2.7,
+   "p36stl": 0.9,
+   "p36blk": 1.3,
+   "p36to": 3.0
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     100
+    ],
+    [
+     "Scoring (pts per 36)",
+     93
+    ],
+    [
+     "Blocks (per 36)",
+     80
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     9
+    ],
+    [
+     "Steals (per 36)",
+     16
+    ],
+    [
+     "Turnovers (per 36)",
+     23
+    ],
+    [
+     "Assist to turnover",
+     25
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Andrej Stojakovic",
@@ -1067,7 +1950,7 @@
   "espn": 30,
   "br": 37,
   "cbs": null,
-  "ndr": null,
+  "ndr": 15,
   "note": "Tough shot-maker wing on his third school. Tankathon has him 37th. Draws fouls and scores at all three levels.",
   "swing": "Age and a 25% usage history. Needs efficient volume as a lead option while Mirkovic heals.",
   "boom": "Caris LeVert",
@@ -1087,9 +1970,9 @@
   "usg": 25.0,
   "bpm": 6.4,
   "stats": "2025-26 (Illinois): 13.5 PPG, 4.5 RPG, 1.0 APG, 57.8 TS%, 25.0 USG%, 6.4 BPM (Tankathon).",
-  "outlets": 5,
-  "consensus": 29.6,
-  "delta": 10.6,
+  "outlets": 6,
+  "consensus": 27.2,
+  "delta": 8.2,
   "ho": null,
   "ws": "",
   "prev_rank": 17,
@@ -1108,7 +1991,64 @@
    "tp": 26.7,
    "lg": "NCAA"
   },
-  "sv": 16
+  "sv": 16,
+  "adv": {
+   "g": 10,
+   "mp": 27.4,
+   "gsc": 18.7,
+   "tov": 1.6,
+   "ts": 64.2,
+   "efg": 55.9,
+   "tpar": 22.1,
+   "ftr": 68.4,
+   "ato": 2.19,
+   "tpa": 30,
+   "tpm": 8,
+   "fta": 93,
+   "p36pts": 29.8,
+   "p36reb": 7.1,
+   "p36ast": 4.6,
+   "p36stl": 0.5,
+   "p36blk": 0.8,
+   "p36to": 2.1
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     93
+    ],
+    [
+     "Passing (ast per 36)",
+     89
+    ],
+    [
+     "Assist to turnover",
+     86
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     2
+    ],
+    [
+     "3-point volume (3PA rate)",
+     14
+    ],
+    [
+     "3-point %",
+     24
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 20,
@@ -1167,7 +2107,52 @@
    "tp": 38.2,
    "lg": "NCAA"
   },
-  "sv": 40
+  "sv": 40,
+  "adv": {
+   "g": 9,
+   "mp": 24.2,
+   "gsc": 8.4,
+   "tov": 1.3,
+   "ts": 57.8,
+   "efg": 55.1,
+   "tpar": 43.0,
+   "ftr": 26.6,
+   "ato": 1.42,
+   "tpa": 34,
+   "tpm": 13,
+   "fta": 21,
+   "p36pts": 16.8,
+   "p36reb": 7.4,
+   "p36ast": 2.8,
+   "p36stl": 1.0,
+   "p36blk": 0.2,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "3-point %",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     2
+    ],
+    [
+     "Steals (per 36)",
+     20
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 21,
@@ -1181,7 +2166,7 @@
   "age": 24.0,
   "espn": 10,
   "br": 13,
-  "cbs": 6,
+  "cbs": 10,
   "ndr": 10,
   "note": "Ready-made rotation forward. Motor, size, versatility. 58 threes and 41 dunks last year with a low turnover rate.",
   "swing": "Age (24 on draft night) and 32.6% from three. Floor is high, ceiling is capped.",
@@ -1190,8 +2175,8 @@
   "bust": "Dean Wade",
   "stats": "2025-26 (Jr.): 17.1 PPG, 6.1 RPG, 2.1 APG, 46.0 FG%, 32.6 3P%. Third-team AP All-American.",
   "outlets": 8,
-  "consensus": 15.9,
-  "delta": -5.1,
+  "consensus": 16.4,
+  "delta": -4.6,
   "depth": "Starting SF in Florida's returning frontcourt with Condon and Chinyelu. Boogie Fland at guard. Florida is a preseason title favorite.",
   "prev": "2025-26 (Jr.): 17.1 PPG, 6.1 RPG, 2.1 APG, 46.0 FG%, 32.6 3P%. Third-team AP All-American.",
   "outlook": "Gators Wire / Salerno: No. 1 retention in the country, 'the ultimate Swiss Army knife', would have been a top-20 pick.",
@@ -1223,7 +2208,56 @@
    "tp": 50.0,
    "lg": "NCAA"
   },
-  "sv": 12
+  "sv": 12,
+  "adv": {
+   "g": 10,
+   "mp": 33.7,
+   "gsc": 14.3,
+   "tov": 1.6,
+   "ts": 69.6,
+   "efg": 66.7,
+   "tpar": 48.9,
+   "ftr": 52.2,
+   "ato": 1.56,
+   "tpa": 44,
+   "tpm": 22,
+   "fta": 47,
+   "p36pts": 16.5,
+   "p36reb": 7.3,
+   "p36ast": 2.7,
+   "p36stl": 0.6,
+   "p36blk": 0.6,
+   "p36to": 1.7
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "3-point %",
+     94
+    ],
+    [
+     "True shooting %",
+     91
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     77
+    ],
+    [
+     "Assist to turnover",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     5
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 22,
@@ -1237,8 +2271,8 @@
   "age": 21.4,
   "espn": 15,
   "br": 10,
-  "cbs": 10,
-  "ndr": 29,
+  "cbs": 9,
+  "ndr": 24,
   "note": "Rim-protecting length, passing touch, and first signs of range (8 of 31 from three).",
   "swing": "Health. Has to stay on the floor for a full season.",
   "boom": "Isaiah Hartenstein",
@@ -1246,8 +2280,8 @@
   "bust": "Charles Bassey",
   "stats": "2025-26 (So.): 10.1 PPG, 5.8 RPG, 2.0 APG, 1.1 BPG in 21.9 mpg over 32 games. Missed late-season time with injury.",
   "outlets": 8,
-  "consensus": 12.9,
-  "delta": -9.1,
+  "consensus": 12.1,
+  "delta": -9.9,
   "depth": "Starting C. Belmont transfer Drew Scharnowski is the backup.",
   "prev": "2025-26 (So.): 10.1 PPG, 5.8 RPG, 2.0 APG, 1.1 BPG in 21.9 mpg over 32 games. Missed late-season time with injury.",
   "outlook": "CBS: would have been a late first-rounder, lottery candidate in a weaker 2027 class. Ball Durham: one of the most impactful centers in the country.",
@@ -1280,7 +2314,60 @@
    "tp": 25.0,
    "lg": "NCAA"
   },
-  "sv": 6
+  "sv": 6,
+  "adv": {
+   "g": 10,
+   "mp": 27.3,
+   "gsc": 14.5,
+   "tov": 2.4,
+   "ts": 68.5,
+   "efg": 63.6,
+   "tpar": 20.8,
+   "ftr": 93.5,
+   "ato": 1.42,
+   "tpa": 16,
+   "tpm": 4,
+   "fta": 72,
+   "p36pts": 19.6,
+   "p36reb": 9.5,
+   "p36ast": 4.5,
+   "p36stl": 0.8,
+   "p36blk": 2.8,
+   "p36to": 3.2
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     94
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     92
+    ],
+    [
+     "Assist to turnover",
+     75
+    ],
+    [
+     "Scoring (pts per 36)",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     15
+    ],
+    [
+     "3-point %",
+     15
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 23,
@@ -1294,17 +2381,17 @@
   "age": 20.7,
   "espn": 20,
   "br": 29,
-  "cbs": 18,
-  "ndr": null,
+  "cbs": 22,
+  "ndr": 22,
   "note": "Rising fast. Size, mobility, good hands, and improving ball skills. Defensive instincts and passing.",
   "swing": "Needs a bigger role to prove the production.",
   "boom": "Jarrett Allen",
   "proj": "Zach Collins",
   "bust": "Moses Brown",
   "stats": "2025-26 (Fr.): 7.8 PPG, 6.3 RPG, 1.8 APG, 1.5 BPG, 58.2 FG%. Team leader in rebounds and blocks.",
-  "outlets": 7,
-  "consensus": 21.6,
-  "delta": -1.4,
+  "outlets": 8,
+  "consensus": 22.1,
+  "delta": -0.9,
   "depth": "Starting C for Kentucky in every fan projection (A Sea of Blue, Kentucky On SI). Five: Zoom Diallo, Alex Wilkins, Milan Momcilovic, Ousmane N'Diaye/Mark Mitchell, Moreno.",
   "prev": "2025-26 (Fr.): 7.8 PPG, 6.3 RPG, 1.8 APG, 1.5 BPG, 58.2 FG%. Team leader in rebounds and blocks.",
   "outlook": "NBA Draft Room: rising fast with size, mobility, and quickly developing ball skills. A Sea of Blue: locked in at center.",
@@ -1338,7 +2425,60 @@
    "tp": 0.0,
    "lg": "NCAA"
   },
-  "sv": 19
+  "sv": 19,
+  "adv": {
+   "g": 9,
+   "mp": 29.3,
+   "gsc": 15.8,
+   "tov": 2.3,
+   "ts": 67.1,
+   "efg": 65.0,
+   "tpar": 1.2,
+   "ftr": 50.0,
+   "ato": 1.48,
+   "tpa": 1,
+   "tpm": 0,
+   "fta": 40,
+   "p36pts": 17.9,
+   "p36reb": 11.2,
+   "p36ast": 4.2,
+   "p36stl": 1.6,
+   "p36blk": 2.0,
+   "p36to": 2.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     92
+    ],
+    [
+     "Assist to turnover",
+     85
+    ],
+    [
+     "Rebounding (per 36)",
+     77
+    ],
+    [
+     "Steals (per 36)",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     15
+    ],
+    [
+     "Turnovers (per 36)",
+     29
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 24,
@@ -1353,16 +2493,16 @@
   "espn": 22,
   "br": 15,
   "cbs": 21,
-  "ndr": null,
+  "ndr": 35,
   "note": "Athleticism, defensive motor, and mid-range flashes.",
   "swing": "Stock is tied to the three-point shot.",
   "boom": "Herb Jones",
   "proj": "Josh Okogie",
   "bust": "Javonte Green",
   "stats": "Bahamas: 16 pts and 6 ast in the opener, 13 pts vs Toros. 2025-26 (So.): 11.2 PPG, 4.3 RPG, 2.0 APG, 56.3 FG%, 25.9 3P%.",
-  "outlets": 7,
-  "consensus": 25.0,
-  "delta": 1.0,
+  "outlets": 8,
+  "consensus": 26.2,
+  "delta": 2.2,
   "depth": "Starting SF, about 30 mpg. Most experienced returner. Plays 1 through 4.",
   "prev": "Bahamas: 16 pts and 6 ast in the opener, 13 pts vs Toros. 2025-26 (So.): 11.2 PPG, 4.3 RPG, 2.0 APG, 56.3 FG%, 25.9 3P%.",
   "outlook": "CBS: one of the best defenders and athletes in the sport. The jumper is his swing skill and could make him a first-rounder.",
@@ -1396,7 +2536,60 @@
    "tp": 43.3,
    "lg": "NCAA"
   },
-  "sv": 14
+  "sv": 14,
+  "adv": {
+   "g": 10,
+   "mp": 31.5,
+   "gsc": 15.1,
+   "tov": 1.7,
+   "ts": 63.2,
+   "efg": 60.5,
+   "tpar": 27.3,
+   "ftr": 30.9,
+   "ato": 2.24,
+   "tpa": 30,
+   "tpm": 13,
+   "fta": 34,
+   "p36pts": 18.1,
+   "p36reb": 6.4,
+   "p36ast": 4.3,
+   "p36stl": 1.6,
+   "p36blk": 1.3,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Assist to turnover",
+     89
+    ],
+    [
+     "3-point %",
+     88
+    ],
+    [
+     "Passing (ast per 36)",
+     86
+    ],
+    [
+     "Blocks (per 36)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     25
+    ],
+    [
+     "Rebounding (per 36)",
+     25
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Miles Sadler",
@@ -1454,7 +2647,68 @@
    "tp": 23.1,
    "lg": "NCAA"
   },
-  "sv": 30
+  "sv": 30,
+  "adv": {
+   "g": 10,
+   "mp": 28.7,
+   "gsc": 12.6,
+   "tov": 3.3,
+   "ts": 52.4,
+   "efg": 46.0,
+   "tpar": 43.0,
+   "ftr": 32.5,
+   "ato": 1.67,
+   "tpa": 65,
+   "tpm": 15,
+   "fta": 49,
+   "p36pts": 22.7,
+   "p36reb": 2.8,
+   "p36ast": 6.9,
+   "p36stl": 3.1,
+   "p36blk": 0.0,
+   "p36to": 4.1
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Steals (per 36)",
+     89
+    ],
+    [
+     "Passing (ast per 36)",
+     85
+    ],
+    [
+     "Scoring (pts per 36)",
+     76
+    ],
+    [
+     "Free throw %",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Turnovers (per 36)",
+     2
+    ],
+    [
+     "3-point %",
+     7
+    ],
+    [
+     "Rebounding (per 36)",
+     7
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 26,
@@ -1468,7 +2722,7 @@
   "age": 22.6,
   "espn": null,
   "br": 40,
-  "cbs": 22,
+  "cbs": 28,
   "ndr": 28,
   "note": "CBS late-first center.",
   "swing": "Mobility. Big outlet split between CBS (22) and B/R (68).",
@@ -1477,8 +2731,8 @@
   "bust": "Tony Bradley",
   "stats": "2025-26 (So., Texas): 15.6 PPG, 7.1 RPG.",
   "outlets": 7,
-  "consensus": 33.6,
-  "delta": 7.6,
+  "consensus": 34.4,
+  "delta": 8.4,
   "depth": "Starting C for Texas, the one key returner. Five-star Marcus Spears Jr. backs up the bigs.",
   "prev": "2025-26 (So., Texas): 15.6 PPG, 7.1 RPG.",
   "outlook": "RotoWire: terrific sophomore season, forms a 1-2 frontcourt punch with TCU transfer David Punch.",
@@ -1510,7 +2764,68 @@
    "tp": 0.0,
    "lg": "NCAA"
   },
-  "sv": 22
+  "sv": 22,
+  "adv": {
+   "g": 10,
+   "mp": 25.5,
+   "gsc": 16.6,
+   "tov": 2.0,
+   "ts": 70.7,
+   "efg": 67.7,
+   "tpar": 1.1,
+   "ftr": 101.1,
+   "ato": 0.25,
+   "tpa": 1,
+   "tpm": 0,
+   "fta": 94,
+   "p36pts": 26.8,
+   "p36reb": 13.1,
+   "p36ast": 0.7,
+   "p36stl": 0.7,
+   "p36blk": 1.1,
+   "p36to": 2.8
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     96
+    ],
+    [
+     "Rebounding (per 36)",
+     92
+    ],
+    [
+     "True shooting %",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     4
+    ],
+    [
+     "Passing (ast per 36)",
+     4
+    ],
+    [
+     "3-point volume (3PA rate)",
+     12
+    ],
+    [
+     "Blocks (per 36)",
+     21
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 27,
@@ -1564,7 +2879,60 @@
    "tp": 58.5,
    "lg": "NCAA"
   },
-  "sv": 89
+  "sv": 89,
+  "adv": {
+   "g": 10,
+   "mp": 27.6,
+   "gsc": 13.8,
+   "tov": 1.1,
+   "ts": 70.3,
+   "efg": 68.3,
+   "tpar": 48.6,
+   "ftr": 24.8,
+   "ato": 1.82,
+   "tpa": 53,
+   "tpm": 31,
+   "fta": 27,
+   "p36pts": 22.2,
+   "p36reb": 6.5,
+   "p36ast": 2.6,
+   "p36stl": 0.3,
+   "p36blk": 0.9,
+   "p36to": 1.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "3-point %",
+     100
+    ],
+    [
+     "True shooting %",
+     93
+    ],
+    [
+     "Scoring (pts per 36)",
+     91
+    ],
+    [
+     "Turnovers (per 36)",
+     91
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     0
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     18
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 28,
@@ -1578,7 +2946,7 @@
   "age": 21.4,
   "espn": null,
   "br": null,
-  "cbs": 19,
+  "cbs": null,
   "ndr": null,
   "note": "Quickness and handle create advantages every trip. One of the faces of college hoops.",
   "swing": "Production is All-American level (19.5/5.1/2.4). Size (6-0, 181) is the only thing holding him down.",
@@ -1586,7 +2954,7 @@
   "proj": "Ty Lawson",
   "bust": "Kennedy Chandler",
   "stats": "2025-26 (So.): 19.5 PPG, 5.1 APG, 3.6 RPG, 2.4 SPG, 48.5 FG%, 36.8 3P%, 85.3 FT% in 33.5 mpg. Vanderbilt single-season records for assists (184) and steals (86). AP honorable mention All-American, All-SEC first team, SEC All-Defensive.",
-  "outlets": 5,
+  "outlets": 4,
   "consensus": 19.0,
   "delta": -9.0,
   "depth": "Returning starting PG and the face of Vanderbilt.",
@@ -1620,7 +2988,64 @@
    "tp": 33.3,
    "lg": "NCAA"
   },
-  "sv": 33
+  "sv": 33,
+  "adv": {
+   "g": 10,
+   "mp": 31.8,
+   "gsc": 17.7,
+   "tov": 0.7,
+   "ts": 63.0,
+   "efg": 58.5,
+   "tpar": 30.5,
+   "ftr": 43.2,
+   "ato": 5.14,
+   "tpa": 36,
+   "tpm": 12,
+   "fta": 51,
+   "p36pts": 20.0,
+   "p36reb": 6.0,
+   "p36ast": 4.1,
+   "p36stl": 3.3,
+   "p36blk": 0.1,
+   "p36to": 0.8
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Assist to turnover",
+     100
+    ],
+    [
+     "Turnovers (per 36)",
+     100
+    ],
+    [
+     "Steals (per 36)",
+     93
+    ],
+    [
+     "Rebounding (per 36)",
+     72
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     22
+    ],
+    [
+     "3-point volume (3PA rate)",
+     26
+    ],
+    [
+     "Free throw %",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 29,
@@ -1674,7 +3099,56 @@
    "tp": 45.5,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 27.7,
+   "gsc": 15.6,
+   "tov": 2.3,
+   "ts": 67.6,
+   "efg": 60.4,
+   "tpar": 14.3,
+   "ftr": 115.6,
+   "ato": 0.87,
+   "tpa": 11,
+   "tpm": 5,
+   "fta": 89,
+   "p36pts": 20.4,
+   "p36reb": 16.1,
+   "p36ast": 2.6,
+   "p36stl": 0.8,
+   "p36blk": 0.9,
+   "p36to": 3.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Rebounding (per 36)",
+     98
+    ],
+    [
+     "Scoring (pts per 36)",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     12
+    ],
+    [
+     "Turnovers (per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 30,
@@ -1688,17 +3162,17 @@
   "age": 20.0,
   "espn": null,
   "br": null,
-  "cbs": 23,
-  "ndr": null,
+  "cbs": 24,
+  "ndr": 54,
   "note": "Shooter with guard size. ESPN had him 16th in September and 38th in November.",
   "swing": "Needs a bigger on-ball role to show more than spot-up value.",
   "boom": "Aaron Nesmith",
   "proj": "Max Christie",
   "bust": "Isaiah Joe",
   "stats": "2025-26 (Fr., NC State): 8.8 PPG, 3.4 RPG in about 21 mpg, 34 games off the bench.",
-  "outlets": 5,
-  "consensus": 44.4,
-  "delta": 14.4,
+  "outlets": 6,
+  "consensus": 46.2,
+  "delta": 16.2,
   "depth": "Starting SG for UNC under new coach Michael Malone. Five: Terrence Brown, Able, Neoklis Avdalas, Jarin Stevenson, Cameron Fens.",
   "prev": "2025-26 (Fr., NC State): 8.8 PPG, 3.4 RPG in about 21 mpg, 34 games off the bench.",
   "outlook": "CBS: might be UNC's best NBA prospect and could crack the first round with a breakout. Tar Heel fan sites have him starting.",
@@ -1730,7 +3204,64 @@
    "tp": 41.7,
    "lg": "NCAA"
   },
-  "sv": 64
+  "sv": 64,
+  "adv": {
+   "g": 9,
+   "mp": 27.6,
+   "gsc": 8.9,
+   "tov": 0.9,
+   "ts": 60.9,
+   "efg": 58.2,
+   "tpar": 60.8,
+   "ftr": 25.3,
+   "ato": 2.5,
+   "tpa": 48,
+   "tpm": 20,
+   "fta": 20,
+   "p36pts": 15.5,
+   "p36reb": 2.9,
+   "p36ast": 2.9,
+   "p36stl": 1.2,
+   "p36blk": 0.1,
+   "p36to": 1.2
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     96
+    ],
+    [
+     "3-point volume (3PA rate)",
+     87
+    ],
+    [
+     "3-point %",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     9
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     11
+    ],
+    [
+     "Steals (per 36)",
+     15
+    ],
+    [
+     "Scoring (pts per 36)",
+     15
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 31,
@@ -1784,7 +3315,51 @@
    "tp": 46.9,
    "lg": "NCAA"
   },
-  "sv": 27
+  "sv": 27,
+  "adv": {
+   "g": 11,
+   "mp": 29.1,
+   "gsc": 15.9,
+   "tov": 1.5,
+   "ts": 69.0,
+   "efg": 63.8,
+   "tpar": 43.8,
+   "ftr": 44.6,
+   "ato": 2.12,
+   "tpa": 49,
+   "tpm": 23,
+   "fta": 50,
+   "p36pts": 20.8,
+   "p36reb": 6.1,
+   "p36ast": 3.8,
+   "p36stl": 2.6,
+   "p36blk": 0.3,
+   "p36to": 1.8
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "3-point %",
+     93
+    ],
+    [
+     "True shooting %",
+     89
+    ],
+    [
+     "Turnovers (per 36)",
+     80
+    ],
+    [
+     "Steals (per 36)",
+     78
+    ]
+   ],
+   "weak": [],
+   "small": false
+  }
  },
  {
   "rank": 32,
@@ -1798,8 +3373,8 @@
   "age": 23.7,
   "espn": null,
   "br": 50,
-  "cbs": 20,
-  "ndr": 24,
+  "cbs": 29,
+  "ndr": 36,
   "note": "Rim-protecting enforcer with a 7'7\" wingspan and switch agility.",
   "swing": "Translation audit: capped as a rotational big by every outlet. No offensive creation.",
   "boom": "Onyeka Okongwu",
@@ -1807,8 +3382,8 @@
   "bust": "Bismack Biyombo",
   "stats": "2025-26 (Jr.): 10.9 PPG, 11.2 RPG, school records for double-doubles (19) and offensive rebounds (137). Largest wingspan at the 2026 Combine (7'7.5\").",
   "outlets": 7,
-  "consensus": 39.4,
-  "delta": 7.4,
+  "consensus": 42.4,
+  "delta": 10.4,
   "depth": "Starting C for Florida. Senior season.",
   "prev": "2025-26 (Jr.): 10.9 PPG, 11.2 RPG, school records for double-doubles (19) and offensive rebounds (137). Largest wingspan at the 2026 Combine (7'7.5\").",
   "outlook": "Gators Online (On3): shot well in Combine drills and scrimmages, returning to a loaded frontline.",
@@ -1840,7 +3415,64 @@
    "tp": 100.0,
    "lg": "NCAA"
   },
-  "sv": 53
+  "sv": 53,
+  "adv": {
+   "g": 10,
+   "mp": 25.7,
+   "gsc": 11.1,
+   "tov": 2.1,
+   "ts": 73.7,
+   "efg": 71.8,
+   "tpar": 1.6,
+   "ftr": 61.3,
+   "ato": 0.76,
+   "tpa": 1,
+   "tpm": 1,
+   "fta": 38,
+   "p36pts": 16.2,
+   "p36reb": 13.2,
+   "p36ast": 2.2,
+   "p36stl": 0.4,
+   "p36blk": 1.0,
+   "p36to": 2.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     96
+    ],
+    [
+     "True shooting %",
+     92
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     79
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     2
+    ],
+    [
+     "3-point volume (3PA rate)",
+     17
+    ],
+    [
+     "Blocks (per 36)",
+     17
+    ],
+    [
+     "Turnovers (per 36)",
+     29
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 33,
@@ -1855,16 +3487,16 @@
   "espn": 23,
   "br": 39,
   "cbs": null,
-  "ndr": null,
+  "ndr": 44,
   "note": "Skilled, high-feel big who passes and handles.",
   "swing": "Age and athleticism. Role player ceiling.",
   "boom": "Jakob Poeltl",
   "proj": "Mason Plumlee",
   "bust": "Daniel Theis",
   "stats": "2025-26 (Jr.): 15.1 PPG, 7.5 RPG, 3.6 APG. Improved in almost every category.",
-  "outlets": 6,
-  "consensus": 42.7,
-  "delta": 9.7,
+  "outlets": 7,
+  "consensus": 42.9,
+  "delta": 9.9,
   "depth": "Starting PF/C for Florida. Senior season.",
   "prev": "2025-26 (Jr.): 15.1 PPG, 7.5 RPG, 3.6 APG. Improved in almost every category.",
   "outlook": "Gators Wire / Salerno: mobile, high-motor playmaking big. 'With Condon, Florida will be the preseason favorite to win the title.'",
@@ -1896,7 +3528,60 @@
    "tp": 37.5,
    "lg": "NCAA"
   },
-  "sv": 48
+  "sv": 48,
+  "adv": {
+   "g": 10,
+   "mp": 30.4,
+   "gsc": 12.9,
+   "tov": 2.8,
+   "ts": 58.7,
+   "efg": 56.5,
+   "tpar": 18.8,
+   "ftr": 57.6,
+   "ato": 1.61,
+   "tpa": 16,
+   "tpm": 6,
+   "fta": 49,
+   "p36pts": 14.8,
+   "p36reb": 9.9,
+   "p36ast": 5.3,
+   "p36stl": 1.2,
+   "p36blk": 1.8,
+   "p36to": 3.3
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     98
+    ],
+    [
+     "Assist to turnover",
+     87
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     12
+    ],
+    [
+     "Free throw %",
+     16
+    ],
+    [
+     "True shooting %",
+     23
+    ],
+    [
+     "Scoring (pts per 36)",
+     29
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 34,
@@ -1910,8 +3595,8 @@
   "age": 22.8,
   "espn": null,
   "br": 41,
-  "cbs": 27,
-  "ndr": null,
+  "cbs": null,
+  "ndr": 39,
   "note": "Shooting specialist forward.",
   "swing": "Elite shooter (48.7% on 136 threes). Defense and athleticism decide whether he is a first-round specialist or a second-rounder.",
   "boom": "Doug McDermott",
@@ -1919,8 +3604,8 @@
   "bust": "Svi Mykhailiuk",
   "stats": "2025-26 (Jr., Iowa State): 16.9 PPG, 3.1 RPG, 50.6 FG%, 48.7 3P%, 87.8 FT%, started all 37. Iowa State single-season record 136 made threes. 20 pts vs Kentucky in the NCAA Tournament.",
   "outlets": 4,
-  "consensus": 42.8,
-  "delta": 8.8,
+  "consensus": 45.8,
+  "delta": 11.8,
   "depth": "Starting SF for Kentucky after transferring from Iowa State.",
   "prev": "2025-26 (Jr., Iowa State): 16.9 PPG, 3.1 RPG, 50.6 FG%, 48.7 3P%, 87.8 FT%, started all 37. Iowa State single-season record 136 made threes. 20 pts vs Kentucky in the NCAA Tournament.",
   "outlook": "Kentucky On SI: 'the best shooter in all of college basketball', made in a lab for the Pope offense. CBS: the coup of Kentucky's offseason, but defense limits lineups.",
@@ -1953,7 +3638,68 @@
    "tp": 44.0,
    "lg": "NCAA"
   },
-  "sv": 58
+  "sv": 58,
+  "adv": {
+   "g": 10,
+   "mp": 33.7,
+   "gsc": 11.2,
+   "tov": 0.9,
+   "ts": 64.1,
+   "efg": 62.1,
+   "tpar": 70.1,
+   "ftr": 17.8,
+   "ato": 2.11,
+   "tpa": 75,
+   "tpm": 33,
+   "fta": 19,
+   "p36pts": 15.8,
+   "p36reb": 4.5,
+   "p36ast": 2.0,
+   "p36stl": 0.5,
+   "p36blk": 0.2,
+   "p36to": 1.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     98
+    ],
+    [
+     "Assist to turnover",
+     96
+    ],
+    [
+     "3-point %",
+     81
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Rebounding (per 36)",
+     0
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     4
+    ],
+    [
+     "Steals (per 36)",
+     12
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 35,
@@ -1968,16 +3714,16 @@
   "espn": null,
   "br": 42,
   "cbs": null,
-  "ndr": null,
+  "ndr": 47,
   "note": "One of the best shooters in college with NBA wing size.",
   "swing": "Age and defense.",
   "boom": "Kyle Korver",
   "proj": "Sam Hauser",
   "bust": "Corey Kispert",
   "stats": "2025-26 (Jr.): 18.1 PPG, 4.9 RPG, 2.0 APG, 47.7 FG%, 41.6 3P%, started all 35. 129 threes (3rd nationally, 2nd most in Big Ten history). All-Big Ten first team (coaches). Three 30-point games.",
-  "outlets": 5,
-  "consensus": 36.8,
-  "delta": 1.8,
+  "outlets": 6,
+  "consensus": 38.5,
+  "delta": 3.5,
   "depth": "Returning starting wing for Nebraska.",
   "prev": "2025-26 (Jr.): 18.1 PPG, 4.9 RPG, 2.0 APG, 47.7 FG%, 41.6 3P%, started all 35. 129 threes (3rd nationally, 2nd most in Big Ten history). All-Big Ten first team (coaches). Three 30-point games.",
   "outlook": "Huskers athletics: one of the most prolific shooting seasons in school history. B/R: one of the nation's top shooters with NBA wing size.",
@@ -2008,7 +3754,60 @@
    "tp": 42.0,
    "lg": "NCAA"
   },
-  "sv": 32
+  "sv": 32,
+  "adv": {
+   "g": 10,
+   "mp": 31.8,
+   "gsc": 17.0,
+   "tov": 1.1,
+   "ts": 68.8,
+   "efg": 64.5,
+   "tpar": 65.3,
+   "ftr": 25.8,
+   "ato": 2.45,
+   "tpa": 81,
+   "tpm": 34,
+   "fta": 32,
+   "p36pts": 21.5,
+   "p36reb": 6.0,
+   "p36ast": 3.1,
+   "p36stl": 1.8,
+   "p36blk": 0.6,
+   "p36to": 1.2
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Free throw %",
+     100
+    ],
+    [
+     "Turnovers (per 36)",
+     100
+    ],
+    [
+     "3-point volume (3PA rate)",
+     93
+    ],
+    [
+     "Assist to turnover",
+     91
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     20
+    ],
+    [
+     "Rebounding (per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 36,
@@ -2062,7 +3861,68 @@
    "tp": 50.0,
    "lg": "NCAA"
   },
-  "sv": 82
+  "sv": 82,
+  "adv": {
+   "g": 9,
+   "mp": 28.2,
+   "gsc": 19.0,
+   "tov": 2.3,
+   "ts": 71.8,
+   "efg": 66.3,
+   "tpar": 12.2,
+   "ftr": 52.0,
+   "ato": 0.38,
+   "tpa": 12,
+   "tpm": 6,
+   "fta": 51,
+   "p36pts": 24.5,
+   "p36reb": 16.4,
+   "p36ast": 1.1,
+   "p36stl": 0.7,
+   "p36blk": 2.3,
+   "p36to": 3.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     100
+    ],
+    [
+     "Scoring (pts per 36)",
+     96
+    ],
+    [
+     "Free throw %",
+     96
+    ],
+    [
+     "True shooting %",
+     85
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     8
+    ],
+    [
+     "Passing (ast per 36)",
+     13
+    ],
+    [
+     "Turnovers (per 36)",
+     23
+    ],
+    [
+     "Steals (per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 37,
@@ -2116,7 +3976,60 @@
    "tp": 42.1,
    "lg": "NCAA"
   },
-  "sv": 69
+  "sv": 69,
+  "adv": {
+   "g": 11,
+   "mp": 26.8,
+   "gsc": 15.5,
+   "tov": 1.0,
+   "ts": 77.2,
+   "efg": 76.0,
+   "tpar": 19.0,
+   "ftr": 42.0,
+   "ato": 1.45,
+   "tpa": 19,
+   "tpm": 8,
+   "fta": 42,
+   "p36pts": 22.3,
+   "p36reb": 9.5,
+   "p36ast": 2.0,
+   "p36stl": 0.6,
+   "p36blk": 0.9,
+   "p36to": 1.3
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "True shooting %",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     90
+    ],
+    [
+     "Scoring (pts per 36)",
+     88
+    ],
+    [
+     "Assist to turnover",
+     81
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     12
+    ],
+    [
+     "Steals (per 36)",
+     19
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 38,
@@ -2170,7 +4083,60 @@
    "tp": 24.5,
    "lg": "NCAA"
   },
-  "sv": 87
+  "sv": 87,
+  "adv": {
+   "g": 10,
+   "mp": 37.8,
+   "gsc": 21.2,
+   "tov": 2.6,
+   "ts": 62.0,
+   "efg": 52.1,
+   "tpar": 29.7,
+   "ftr": 66.1,
+   "ato": 1.08,
+   "tpa": 49,
+   "tpm": 12,
+   "fta": 109,
+   "p36pts": 25.1,
+   "p36reb": 9.1,
+   "p36ast": 2.7,
+   "p36stl": 0.7,
+   "p36blk": 0.7,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     98
+    ],
+    [
+     "Free throw %",
+     98
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     87
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     6
+    ],
+    [
+     "3-point %",
+     11
+    ],
+    [
+     "Steals (per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 39,
@@ -2224,7 +4190,56 @@
    "tp": 23.1,
    "lg": "NCAA"
   },
-  "sv": 75
+  "sv": 75,
+  "adv": {
+   "g": 11,
+   "mp": 29.6,
+   "gsc": 16.9,
+   "tov": 1.6,
+   "ts": 64.3,
+   "efg": 61.5,
+   "tpar": 10.3,
+   "ftr": 49.2,
+   "ato": 0.72,
+   "tpa": 13,
+   "tpm": 3,
+   "fta": 62,
+   "p36pts": 21.8,
+   "p36reb": 12.5,
+   "p36ast": 1.4,
+   "p36stl": 2.2,
+   "p36blk": 1.4,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Steals (per 36)",
+     98
+    ],
+    [
+     "Scoring (pts per 36)",
+     87
+    ],
+    [
+     "Rebounding (per 36)",
+     87
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     19
+    ],
+    [
+     "Assist to turnover",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 40,
@@ -2278,7 +4293,60 @@
    "tp": 0.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 28.0,
+   "gsc": 13.8,
+   "tov": 1.9,
+   "ts": 69.0,
+   "efg": 64.0,
+   "tpar": 1.1,
+   "ftr": 107.9,
+   "ato": 0.33,
+   "tpa": 1,
+   "tpm": 0,
+   "fta": 96,
+   "p36pts": 21.2,
+   "p36reb": 9.2,
+   "p36ast": 0.8,
+   "p36stl": 0.4,
+   "p36blk": 1.3,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     98
+    ],
+    [
+     "Scoring (pts per 36)",
+     83
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     2
+    ],
+    [
+     "Assist to turnover",
+     6
+    ],
+    [
+     "Passing (ast per 36)",
+     6
+    ],
+    [
+     "3-point volume (3PA rate)",
+     12
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 41,
@@ -2332,7 +4400,60 @@
    "tp": 37.9,
    "lg": "NCAA"
   },
-  "sv": 76
+  "sv": 76,
+  "adv": {
+   "g": 11,
+   "mp": 27.5,
+   "gsc": 10.0,
+   "tov": 2.9,
+   "ts": 60.1,
+   "efg": 55.4,
+   "tpar": 47.9,
+   "ftr": 27.3,
+   "ato": 0.66,
+   "tpa": 58,
+   "tpm": 22,
+   "fta": 33,
+   "p36pts": 19.4,
+   "p36reb": 5.6,
+   "p36ast": 2.5,
+   "p36stl": 1.5,
+   "p36blk": 0.6,
+   "p36to": 3.8
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Free throw %",
+     95
+    ],
+    [
+     "3-point %",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     5
+    ],
+    [
+     "Assist to turnover",
+     5
+    ],
+    [
+     "Rebounding (per 36)",
+     14
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     25
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 42,
@@ -2347,16 +4468,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 60,
   "note": "Croatian 7-footer in his fifth college season, twin brother of Zvonimir. Shoots on volume and passes well for his size. NBA Draft Room calls him very skilled for a 7-1 center but heavy-footed.",
   "swing": "Defending in space. If he cannot guard pick-and-rolls at the NBA level he is a two-way contract at best.",
   "boom": "Kelly Olynyk",
   "proj": "Jock Landale",
   "bust": "Filip Petrusev",
   "stats": "2025-26 (Illinois, 34 GP): 10.4 PPG, 5.6 RPG, 1.6 APG, 48.3 FG%, 31.3 3P%, 77.8 FT% (RealGM). 2024-25: 13.0 PPG, 7.7 RPG.",
-  "outlets": 2,
-  "consensus": 63.5,
-  "delta": 21.5,
+  "outlets": 3,
+  "consensus": 62.3,
+  "delta": 20.3,
   "depth": "Starting center for Illinois. Led the team with 8 rebounds in the 133-83 win over Winthrop on Nov 23.",
   "prev": "2025-26 (Illinois, 34 GP): 10.4 PPG, 5.6 RPG, 1.6 APG, 48.3 FG%, 31.3 3P%, 77.8 FT% (RealGM). 2024-25: 13.0 PPG, 7.7 RPG.75 on draft night.",
   "outlook": "Tankathon Big Board No. 56. NBA Draft Room projects mid first to mid second round. Yahoo (spring 2026): a second-round pick at best.",
@@ -2388,7 +4509,68 @@
    "tp": 34.0,
    "lg": "NCAA"
   },
-  "sv": 55
+  "sv": 55,
+  "adv": {
+   "g": 10,
+   "mp": 21.7,
+   "gsc": 9.7,
+   "tov": 1.7,
+   "ts": 59.8,
+   "efg": 57.8,
+   "tpar": 58.9,
+   "ftr": 13.3,
+   "ato": 1.82,
+   "tpa": 53,
+   "tpm": 18,
+   "fta": 12,
+   "p36pts": 18.9,
+   "p36reb": 7.5,
+   "p36ast": 5.1,
+   "p36stl": 0.7,
+   "p36blk": 2.0,
+   "p36to": 2.8
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     96
+    ],
+    [
+     "3-point volume (3PA rate)",
+     96
+    ],
+    [
+     "Free throw %",
+     92
+    ],
+    [
+     "Assist to turnover",
+     90
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     0
+    ],
+    [
+     "Rebounding (per 36)",
+     17
+    ],
+    [
+     "Steals (per 36)",
+     23
+    ],
+    [
+     "True shooting %",
+     29
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 43,
@@ -2442,7 +4624,68 @@
    "tp": 29.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 23.6,
+   "gsc": 12.0,
+   "tov": 2.2,
+   "ts": 57.3,
+   "efg": 53.7,
+   "tpar": 18.1,
+   "ftr": 66.0,
+   "ato": 0.86,
+   "tpa": 17,
+   "tpm": 5,
+   "fta": 62,
+   "p36pts": 21.2,
+   "p36reb": 12.4,
+   "p36ast": 2.9,
+   "p36stl": 1.8,
+   "p36blk": 2.4,
+   "p36to": 3.4
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     85
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     85
+    ],
+    [
+     "Scoring (pts per 36)",
+     83
+    ],
+    [
+     "Steals (per 36)",
+     83
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     8
+    ],
+    [
+     "True shooting %",
+     17
+    ],
+    [
+     "Free throw %",
+     22
+    ],
+    [
+     "3-point %",
+     26
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 44,
@@ -2497,7 +4740,64 @@
    "tp": 25.0,
    "lg": "NCAA"
   },
-  "sv": 41
+  "sv": 41,
+  "adv": {
+   "g": 11,
+   "mp": 27.1,
+   "gsc": 10.1,
+   "tov": 1.6,
+   "ts": 53.4,
+   "efg": 48.2,
+   "tpar": 4.8,
+   "ftr": 31.0,
+   "ato": 1.33,
+   "tpa": 4,
+   "tpm": 1,
+   "fta": 26,
+   "p36pts": 12.3,
+   "p36reb": 9.1,
+   "p36ast": 2.9,
+   "p36stl": 2.1,
+   "p36blk": 2.2,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Steals (per 36)",
+     96
+    ],
+    [
+     "Free throw %",
+     80
+    ],
+    [
+     "Passing (ast per 36)",
+     71
+    ]
+   ],
+   "weak": [
+    [
+     "Scoring (pts per 36)",
+     8
+    ],
+    [
+     "True shooting %",
+     10
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     19
+    ],
+    [
+     "3-point volume (3PA rate)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 45,
@@ -2551,7 +4851,60 @@
    "tp": 33.3,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 18.7,
+   "gsc": 10.5,
+   "tov": 1.0,
+   "ts": 66.4,
+   "efg": 61.7,
+   "tpar": 32.8,
+   "ftr": 56.2,
+   "ato": 0.6,
+   "tpa": 21,
+   "tpm": 7,
+   "fta": 36,
+   "p36pts": 20.4,
+   "p36reb": 10.6,
+   "p36ast": 1.2,
+   "p36stl": 1.5,
+   "p36blk": 4.4,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Blocks (per 36)",
+     96
+    ],
+    [
+     "Scoring (pts per 36)",
+     77
+    ],
+    [
+     "Turnovers (per 36)",
+     77
+    ],
+    [
+     "Rebounding (per 36)",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     15
+    ],
+    [
+     "Assist to turnover",
+     21
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 46,
@@ -2605,7 +4958,64 @@
    "tp": null,
    "lg": "NCAA"
   },
-  "sv": 86
+  "sv": 86,
+  "adv": {
+   "g": 10,
+   "mp": 23.2,
+   "gsc": 8.4,
+   "tov": 1.1,
+   "ts": 71.7,
+   "efg": 73.3,
+   "tpar": 0.0,
+   "ftr": 33.3,
+   "ato": 0.73,
+   "tpa": 0,
+   "tpm": 0,
+   "fta": 15,
+   "p36pts": 11.5,
+   "p36reb": 7.4,
+   "p36ast": 1.2,
+   "p36stl": 0.8,
+   "p36blk": 4.7,
+   "p36to": 1.7
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Blocks (per 36)",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     87
+    ],
+    [
+     "True shooting %",
+     83
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     0
+    ],
+    [
+     "Scoring (pts per 36)",
+     6
+    ],
+    [
+     "Free throw %",
+     8
+    ],
+    [
+     "Rebounding (per 36)",
+     13
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 47,
@@ -2659,7 +5069,56 @@
    "tp": 39.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 26.2,
+   "gsc": 13.8,
+   "tov": 1.4,
+   "ts": 58.9,
+   "efg": 52.2,
+   "tpar": 37.1,
+   "ftr": 37.1,
+   "ato": 2.0,
+   "tpa": 33,
+   "tpm": 13,
+   "fta": 33,
+   "p36pts": 16.8,
+   "p36reb": 9.9,
+   "p36ast": 3.8,
+   "p36stl": 4.7,
+   "p36blk": 0.5,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     100
+    ],
+    [
+     "Steals (per 36)",
+     100
+    ],
+    [
+     "Free throw %",
+     84
+    ],
+    [
+     "Blocks (per 36)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "Scoring (pts per 36)",
+     28
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 48,
@@ -2713,7 +5172,51 @@
    "tp": 45.5,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 29.5,
+   "gsc": 14.4,
+   "tov": 1.7,
+   "ts": 70.8,
+   "efg": 64.8,
+   "tpar": 40.7,
+   "ftr": 64.2,
+   "ato": 2.94,
+   "tpa": 33,
+   "tpm": 15,
+   "fta": 52,
+   "p36pts": 17.9,
+   "p36reb": 4.5,
+   "p36ast": 6.1,
+   "p36stl": 2.0,
+   "p36blk": 0.2,
+   "p36to": 2.1
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "True shooting %",
+     96
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     96
+    ],
+    [
+     "3-point %",
+     91
+    ],
+    [
+     "Passing (ast per 36)",
+     76
+    ]
+   ],
+   "weak": [],
+   "small": false
+  }
  },
  {
   "rank": 49,
@@ -2767,7 +5270,60 @@
    "tp": 28.1,
    "lg": "NCAA"
   },
-  "sv": 65
+  "sv": 65,
+  "adv": {
+   "g": 10,
+   "mp": 31.0,
+   "gsc": 17.5,
+   "tov": 2.6,
+   "ts": 62.8,
+   "efg": 58.7,
+   "tpar": 21.5,
+   "ftr": 30.2,
+   "ato": 1.85,
+   "tpa": 32,
+   "tpm": 9,
+   "fta": 45,
+   "p36pts": 24.6,
+   "p36reb": 8.0,
+   "p36ast": 5.6,
+   "p36stl": 1.9,
+   "p36blk": 0.1,
+   "p36to": 3.0
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     91
+    ],
+    [
+     "Rebounding (per 36)",
+     91
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     9
+    ],
+    [
+     "Turnovers (per 36)",
+     11
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     22
+    ],
+    [
+     "Blocks (per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Alvaro Folgueiras",
@@ -2818,7 +5374,60 @@
    "tp": 37.1,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 25.4,
+   "gsc": 4.5,
+   "tov": 2.2,
+   "ts": 59.4,
+   "efg": 57.6,
+   "tpar": 76.1,
+   "ftr": 34.8,
+   "ato": 1.32,
+   "tpa": 35,
+   "tpm": 13,
+   "fta": 16,
+   "p36pts": 8.9,
+   "p36reb": 6.1,
+   "p36ast": 4.1,
+   "p36stl": 0.4,
+   "p36blk": 0.3,
+   "p36to": 3.1
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     100
+    ],
+    [
+     "Passing (ast per 36)",
+     90
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     2
+    ],
+    [
+     "Steals (per 36)",
+     2
+    ],
+    [
+     "Scoring (pts per 36)",
+     2
+    ],
+    [
+     "Rebounding (per 36)",
+     4
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 51,
@@ -2872,7 +5481,60 @@
    "tp": 30.0,
    "lg": "NCAA"
   },
-  "sv": 50
+  "sv": 50,
+  "adv": {
+   "g": 9,
+   "mp": 30.8,
+   "gsc": 13.5,
+   "tov": 1.8,
+   "ts": 54.2,
+   "efg": 48.5,
+   "tpar": 40.4,
+   "ftr": 39.4,
+   "ato": 3.56,
+   "tpa": 40,
+   "tpm": 12,
+   "fta": 39,
+   "p36pts": 16.4,
+   "p36reb": 4.3,
+   "p36ast": 7.4,
+   "p36stl": 2.9,
+   "p36blk": 0.5,
+   "p36to": 2.1
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     89
+    ],
+    [
+     "Assist to turnover",
+     85
+    ],
+    [
+     "Steals (per 36)",
+     83
+    ],
+    [
+     "Blocks (per 36)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "True shooting %",
+     20
+    ],
+    [
+     "Scoring (pts per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 52,
@@ -2926,7 +5588,56 @@
    "tp": 37.3,
    "lg": "NCAA"
   },
-  "sv": 97
+  "sv": 97,
+  "adv": {
+   "g": 10,
+   "mp": 31.0,
+   "gsc": 10.8,
+   "tov": 2.3,
+   "ts": 58.3,
+   "efg": 55.8,
+   "tpar": 42.1,
+   "ftr": 19.0,
+   "ato": 1.26,
+   "tpa": 51,
+   "tpm": 19,
+   "fta": 23,
+   "p36pts": 17.8,
+   "p36reb": 6.4,
+   "p36ast": 3.4,
+   "p36stl": 1.0,
+   "p36blk": 0.0,
+   "p36to": 2.7
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     76
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     4
+    ],
+    [
+     "Steals (per 36)",
+     9
+    ],
+    [
+     "Assist to turnover",
+     15
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 53,
@@ -2980,7 +5691,64 @@
    "tp": 9.1,
    "lg": "NCAA"
   },
-  "sv": 99
+  "sv": 99,
+  "adv": {
+   "g": 10,
+   "mp": 29.0,
+   "gsc": 12.5,
+   "tov": 0.8,
+   "ts": 55.8,
+   "efg": 53.4,
+   "tpar": 9.2,
+   "ftr": 29.4,
+   "ato": 3.25,
+   "tpa": 11,
+   "tpm": 1,
+   "fta": 35,
+   "p36pts": 18.6,
+   "p36reb": 6.7,
+   "p36ast": 3.2,
+   "p36stl": 0.9,
+   "p36blk": 0.6,
+   "p36to": 1.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Assist to turnover",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     98
+    ],
+    [
+     "Passing (ast per 36)",
+     83
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     4
+    ],
+    [
+     "Rebounding (per 36)",
+     8
+    ],
+    [
+     "True shooting %",
+     12
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     13
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 54,
@@ -3034,7 +5802,68 @@
    "tp": 47.4,
    "lg": "NCAA"
   },
-  "sv": 63
+  "sv": 63,
+  "adv": {
+   "g": 11,
+   "mp": 31.7,
+   "gsc": 13.9,
+   "tov": 1.6,
+   "ts": 58.8,
+   "efg": 50.4,
+   "tpar": 15.6,
+   "ftr": 51.6,
+   "ato": 3.61,
+   "tpa": 19,
+   "tpm": 9,
+   "fta": 63,
+   "p36pts": 18.2,
+   "p36reb": 2.6,
+   "p36ast": 6.7,
+   "p36stl": 1.4,
+   "p36blk": 0.1,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "3-point %",
+     95
+    ],
+    [
+     "Assist to turnover",
+     89
+    ],
+    [
+     "Passing (ast per 36)",
+     83
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     83
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     0
+    ],
+    [
+     "Rebounding (per 36)",
+     4
+    ],
+    [
+     "Blocks (per 36)",
+     22
+    ],
+    [
+     "Steals (per 36)",
+     26
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 55,
@@ -3088,7 +5917,68 @@
    "tp": 15.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 32.3,
+   "gsc": 14.0,
+   "tov": 1.5,
+   "ts": 63.4,
+   "efg": 59.9,
+   "tpar": 26.3,
+   "ftr": 36.8,
+   "ato": 4.88,
+   "tpa": 20,
+   "tpm": 3,
+   "fta": 28,
+   "p36pts": 11.4,
+   "p36reb": 5.4,
+   "p36ast": 8.4,
+   "p36stl": 2.5,
+   "p36blk": 0.5,
+   "p36to": 1.7
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     98
+    ],
+    [
+     "Assist to turnover",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     83
+    ],
+    [
+     "Blocks (per 36)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     0
+    ],
+    [
+     "Scoring (pts per 36)",
+     4
+    ],
+    [
+     "3-point volume (3PA rate)",
+     13
+    ],
+    [
+     "Free throw %",
+     16
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 56,
@@ -3142,7 +6032,68 @@
    "tp": 46.7,
    "lg": "NCAA"
   },
-  "sv": 96
+  "sv": 96,
+  "adv": {
+   "g": 9,
+   "mp": 25.2,
+   "gsc": 8.3,
+   "tov": 0.4,
+   "ts": 56.3,
+   "efg": 56.2,
+   "tpar": 37.5,
+   "ftr": 30.0,
+   "ato": 3.75,
+   "tpa": 15,
+   "tpm": 7,
+   "fta": 12,
+   "p36pts": 8.1,
+   "p36reb": 11.3,
+   "p36ast": 2.4,
+   "p36stl": 1.4,
+   "p36blk": 1.6,
+   "p36to": 0.6
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Assist to turnover",
+     100
+    ],
+    [
+     "Turnovers (per 36)",
+     100
+    ],
+    [
+     "3-point %",
+     89
+    ],
+    [
+     "Rebounding (per 36)",
+     79
+    ]
+   ],
+   "weak": [
+    [
+     "Scoring (pts per 36)",
+     0
+    ],
+    [
+     "Free throw %",
+     2
+    ],
+    [
+     "True shooting %",
+     15
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     17
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 57,
@@ -3158,16 +6109,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 57,
   "note": "6-6 SF at Michigan State. 8.7 points a game, 41.7% from three.",
   "swing": "Any kind of jump shot.",
   "boom": "Derrick Jones Jr.",
   "proj": "Javonte Green",
   "bust": "Kendall Brown",
   "stats": "Senior. Stats above are his 2026-27 season.",
-  "outlets": 2,
-  "consensus": 71.5,
-  "delta": 14.5,
+  "outlets": 3,
+  "consensus": 66.7,
+  "delta": 9.7,
   "depth": "Starter (9 games).",
   "prev": "",
   "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
@@ -3196,7 +6147,60 @@
    "tp": 41.7,
    "lg": "NCAA"
   },
-  "sv": 88
+  "sv": 88,
+  "adv": {
+   "g": 9,
+   "mp": 24.1,
+   "gsc": 8.1,
+   "tov": 1.1,
+   "ts": 58.6,
+   "efg": 54.5,
+   "tpar": 21.4,
+   "ftr": 42.9,
+   "ato": 0.8,
+   "tpa": 12,
+   "tpm": 5,
+   "fta": 24,
+   "p36pts": 12.9,
+   "p36reb": 7.3,
+   "p36ast": 1.3,
+   "p36stl": 1.3,
+   "p36blk": 2.5,
+   "p36to": 1.7
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Blocks (per 36)",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     7
+    ],
+    [
+     "3-point volume (3PA rate)",
+     11
+    ],
+    [
+     "Assist to turnover",
+     14
+    ],
+    [
+     "Scoring (pts per 36)",
+     14
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Nolan Winter",
@@ -3252,7 +6256,52 @@
    "tp": 18.5,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 25.7,
+   "gsc": 9.3,
+   "tov": 1.2,
+   "ts": 51.5,
+   "efg": 47.5,
+   "tpar": 33.3,
+   "ftr": 37.0,
+   "ato": 1.08,
+   "tpa": 27,
+   "tpm": 5,
+   "fta": 30,
+   "p36pts": 13.6,
+   "p36reb": 10.5,
+   "p36ast": 1.8,
+   "p36stl": 1.0,
+   "p36blk": 1.4,
+   "p36to": 1.7
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     87
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     4
+    ],
+    [
+     "True shooting %",
+     4
+    ],
+    [
+     "Scoring (pts per 36)",
+     19
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 59,
@@ -3306,7 +6355,52 @@
    "tp": 26.2,
    "lg": "NCAA"
   },
-  "sv": 74
+  "sv": 74,
+  "adv": {
+   "g": 8,
+   "mp": 36.6,
+   "gsc": 14.1,
+   "tov": 2.1,
+   "ts": 56.9,
+   "efg": 46.0,
+   "tpar": 41.6,
+   "ftr": 57.4,
+   "ato": 2.0,
+   "tpa": 42,
+   "tpm": 11,
+   "fta": 58,
+   "p36pts": 17.7,
+   "p36reb": 5.0,
+   "p36ast": 4.2,
+   "p36stl": 1.5,
+   "p36blk": 0.5,
+   "p36to": 2.1
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     89
+    ],
+    [
+     "Free throw %",
+     84
+    ],
+    [
+     "Blocks (per 36)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     14
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 60,
@@ -3360,7 +6454,60 @@
    "tp": 31.1,
    "lg": "NCAA"
   },
-  "sv": 92
+  "sv": 92,
+  "adv": {
+   "g": 9,
+   "mp": 34.3,
+   "gsc": 12.5,
+   "tov": 2.1,
+   "ts": 56.7,
+   "efg": 52.7,
+   "tpar": 48.4,
+   "ftr": 44.1,
+   "ato": 2.05,
+   "tpa": 45,
+   "tpm": 14,
+   "fta": 41,
+   "p36pts": 14.7,
+   "p36reb": 4.8,
+   "p36ast": 4.5,
+   "p36stl": 2.9,
+   "p36blk": 0.1,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Steals (per 36)",
+     83
+    ],
+    [
+     "3-point volume (3PA rate)",
+     72
+    ]
+   ],
+   "weak": [
+    [
+     "Free throw %",
+     7
+    ],
+    [
+     "Scoring (pts per 36)",
+     11
+    ],
+    [
+     "Blocks (per 36)",
+     22
+    ],
+    [
+     "True shooting %",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 61,
@@ -3414,7 +6561,56 @@
    "tp": 26.9,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 9,
+   "mp": 25.2,
+   "gsc": 10.6,
+   "tov": 2.0,
+   "ts": 59.2,
+   "efg": 49.3,
+   "tpar": 35.1,
+   "ftr": 60.8,
+   "ato": 1.78,
+   "tpa": 26,
+   "tpm": 7,
+   "fta": 45,
+   "p36pts": 17.6,
+   "p36reb": 5.9,
+   "p36ast": 5.1,
+   "p36stl": 2.4,
+   "p36blk": 0.3,
+   "p36to": 2.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     93
+    ],
+    [
+     "Steals (per 36)",
+     74
+    ],
+    [
+     "Rebounding (per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     18
+    ],
+    [
+     "Turnovers (per 36)",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "JT Toppin",
@@ -3474,16 +6670,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 56,
   "note": "Duke's top scoring option after transferring from Wisconsin. 19.1 PPG and 38.9% from three.",
   "swing": "Age and size.",
   "boom": "Jordan Clarkson",
   "proj": "Max Strus",
   "bust": "Carsen Edwards",
   "stats": "2025-26 (Jr., Wisconsin): 19.1 PPG, 5.1 RPG, 2.3 APG, 43.0 FG%, 38.9 3P% on 7.3 attempts. 15 games of 20+.",
-  "outlets": 1,
-  "consensus": 90.0,
-  "delta": 27.0,
+  "outlets": 2,
+  "consensus": 73.0,
+  "delta": 10.0,
   "depth": "Starting SG and Duke's top scoring option.",
   "prev": "2025-26 (Jr., Wisconsin): 19.1 PPG, 5.1 RPG, 2.3 APG, 43.0 FG%, 38.9 3P% on 7.3 attempts. 15 games of 20+.",
   "outlook": "SI Blue Devil Country: has the keys to the offense, set up for an All-American senior year.",
@@ -3514,7 +6710,56 @@
    "tp": 35.5,
    "lg": "NCAA"
   },
-  "sv": 90
+  "sv": 90,
+  "adv": {
+   "g": 10,
+   "mp": 28.0,
+   "gsc": 5.3,
+   "tov": 1.9,
+   "ts": 53.7,
+   "efg": 48.9,
+   "tpar": 67.4,
+   "ftr": 34.8,
+   "ato": 0.53,
+   "tpa": 62,
+   "tpm": 22,
+   "fta": 32,
+   "p36pts": 14.7,
+   "p36reb": 4.0,
+   "p36ast": 1.3,
+   "p36stl": 0.6,
+   "p36blk": 0.1,
+   "p36to": 2.4
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     91
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     0
+    ],
+    [
+     "Passing (ast per 36)",
+     0
+    ],
+    [
+     "Steals (per 36)",
+     4
+    ],
+    [
+     "Scoring (pts per 36)",
+     11
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 64,
@@ -3568,7 +6813,68 @@
    "tp": 26.5,
    "lg": "NCAA"
   },
-  "sv": 77
+  "sv": 77,
+  "adv": {
+   "g": 11,
+   "mp": 29.6,
+   "gsc": 8.8,
+   "tov": 2.0,
+   "ts": 46.1,
+   "efg": 42.0,
+   "tpar": 68.0,
+   "ftr": 17.0,
+   "ato": 1.18,
+   "tpa": 68,
+   "tpm": 18,
+   "fta": 17,
+   "p36pts": 10.9,
+   "p36reb": 5.9,
+   "p36ast": 2.9,
+   "p36stl": 4.4,
+   "p36blk": 1.5,
+   "p36to": 2.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Steals (per 36)",
+     100
+    ],
+    [
+     "Free throw %",
+     98
+    ],
+    [
+     "3-point volume (3PA rate)",
+     98
+    ],
+    [
+     "Blocks (per 36)",
+     89
+    ]
+   ],
+   "weak": [
+    [
+     "True shooting %",
+     5
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     7
+    ],
+    [
+     "Scoring (pts per 36)",
+     7
+    ],
+    [
+     "Rebounding (per 36)",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 65,
@@ -3622,7 +6928,60 @@
    "tp": 27.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 29.8,
+   "gsc": 8.4,
+   "tov": 4.1,
+   "ts": 48.0,
+   "efg": 42.0,
+   "tpar": 49.6,
+   "ftr": 40.0,
+   "ato": 1.69,
+   "tpa": 62,
+   "tpm": 17,
+   "fta": 50,
+   "p36pts": 15.5,
+   "p36reb": 4.6,
+   "p36ast": 8.3,
+   "p36stl": 1.4,
+   "p36blk": 0.3,
+   "p36to": 4.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     93
+    ],
+    [
+     "3-point volume (3PA rate)",
+     74
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     0
+    ],
+    [
+     "True shooting %",
+     7
+    ],
+    [
+     "Free throw %",
+     14
+    ],
+    [
+     "Scoring (pts per 36)",
+     15
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 66,
@@ -3689,7 +7048,7 @@
   "espn": null,
   "br": 11,
   "cbs": null,
-  "ndr": 19,
+  "ndr": 34,
   "note": "Wiry forward with a motor, defensive versatility, and three-level flashes. Coming on lately: 15 points a game over his last three (No Ceilings).",
   "swing": "Raw skill level. Not a lock to be one-and-done.",
   "boom": "Toumani Camara",
@@ -3697,8 +7056,8 @@
   "bust": "Leonard Miller",
   "stats": "HS senior (St. John Bosco): 26.1 PPG, 9.6 RPG, 3.5 APG. 7'1\" wingspan.",
   "outlets": 3,
-  "consensus": 20.7,
-  "delta": -46.3,
+  "consensus": 25.7,
+  "delta": -41.3,
   "depth": "Reserve forward. Jacob Cofie's return and minutes for Arenas and KJ Lewis squeeze him, but Eric Reibe's foot injury could open small-ball minutes with Collins at the 4 (CBS).",
   "prev": "HS senior (St. John Bosco): 26.1 PPG, 9.6 RPG, 3.5 APG. 7'1\" wingspan.",
   "outlook": "Hoops HQ / Musselman: 'a true positionless basketball fit', relentless defender who played a lot of four in high school.",
@@ -3732,7 +7091,64 @@
    "tp": 56.2,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 8,
+   "mp": 19.1,
+   "gsc": 6.2,
+   "tov": 1.2,
+   "ts": 59.3,
+   "efg": 57.0,
+   "tpar": 37.2,
+   "ftr": 53.5,
+   "ato": 0.8,
+   "tpa": 16,
+   "tpm": 9,
+   "fta": 23,
+   "p36pts": 14.8,
+   "p36reb": 8.2,
+   "p36ast": 1.9,
+   "p36stl": 1.2,
+   "p36blk": 1.4,
+   "p36to": 2.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "3-point %",
+     97
+    ],
+    [
+     "Blocks (per 36)",
+     86
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     82
+    ],
+    [
+     "Rebounding (per 36)",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "Free throw %",
+     12
+    ],
+    [
+     "Assist to turnover",
+     14
+    ],
+    [
+     "Passing (ast per 36)",
+     16
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 68,
@@ -3786,7 +7202,51 @@
    "tp": 52.7,
    "lg": "NCAA"
   },
-  "sv": 29
+  "sv": 29,
+  "adv": {
+   "g": 12,
+   "mp": 29.6,
+   "gsc": 14.8,
+   "tov": 1.6,
+   "ts": 68.3,
+   "efg": 62.6,
+   "tpar": 49.5,
+   "ftr": 62.2,
+   "ato": 1.42,
+   "tpa": 55,
+   "tpm": 29,
+   "fta": 69,
+   "p36pts": 19.6,
+   "p36reb": 8.6,
+   "p36ast": 2.7,
+   "p36stl": 1.0,
+   "p36blk": 2.1,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "3-point %",
+     96
+    ],
+    [
+     "3-point volume (3PA rate)",
+     90
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     81
+    ],
+    [
+     "Turnovers (per 36)",
+     77
+    ]
+   ],
+   "weak": [],
+   "small": false
+  }
  },
  {
   "rank": 69,
@@ -3802,16 +7262,16 @@
   "espn": null,
   "br": 33,
   "cbs": null,
-  "ndr": null,
+  "ndr": 55,
   "note": "6-9 PF at Florida State. 20.3 points a game, 34.9% from three.",
   "swing": "Defense and foot speed against NBA forwards.",
   "boom": "Dario Saric",
   "proj": "Jake LaRavia",
   "bust": "Matthew Mayer",
   "stats": "Junior. Stats above are his 2026-27 season.",
-  "outlets": 3,
-  "consensus": 62.0,
-  "delta": -7.0,
+  "outlets": 4,
+  "consensus": 60.2,
+  "delta": -8.8,
   "depth": "Starter (10 games).",
   "prev": "",
   "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
@@ -3840,7 +7300,64 @@
    "tp": 34.9,
    "lg": "NCAA"
   },
-  "sv": 66
+  "sv": 66,
+  "adv": {
+   "g": 10,
+   "mp": 30.2,
+   "gsc": 16.4,
+   "tov": 2.3,
+   "ts": 69.3,
+   "efg": 61.5,
+   "tpar": 38.1,
+   "ftr": 67.3,
+   "ato": 1.04,
+   "tpa": 43,
+   "tpm": 15,
+   "fta": 76,
+   "p36pts": 24.2,
+   "p36reb": 6.7,
+   "p36ast": 2.9,
+   "p36stl": 0.7,
+   "p36blk": 0.7,
+   "p36to": 2.7
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     94
+    ],
+    [
+     "Free throw %",
+     94
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     88
+    ],
+    [
+     "3-point volume (3PA rate)",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     6
+    ],
+    [
+     "Rebounding (per 36)",
+     8
+    ],
+    [
+     "Steals (per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 70,
@@ -3894,7 +7411,56 @@
    "tp": 41.7,
    "lg": "NCAA"
   },
-  "sv": 39
+  "sv": 39,
+  "adv": {
+   "g": 11,
+   "mp": 29.6,
+   "gsc": 12.7,
+   "tov": 1.7,
+   "ts": 57.6,
+   "efg": 57.3,
+   "tpar": 10.3,
+   "ftr": 41.4,
+   "ato": 0.74,
+   "tpa": 12,
+   "tpm": 5,
+   "fta": 48,
+   "p36pts": 17.4,
+   "p36reb": 10.2,
+   "p36ast": 1.5,
+   "p36stl": 1.9,
+   "p36blk": 1.7,
+   "p36to": 2.1
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Steals (per 36)",
+     88
+    ]
+   ],
+   "weak": [
+    [
+     "Free throw %",
+     6
+    ],
+    [
+     "True shooting %",
+     19
+    ],
+    [
+     "Passing (ast per 36)",
+     25
+    ],
+    [
+     "Assist to turnover",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 71,
@@ -3948,7 +7514,64 @@
    "tp": 50.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 24.4,
+   "gsc": 10.5,
+   "tov": 2.3,
+   "ts": 74.7,
+   "efg": 73.7,
+   "tpar": 3.4,
+   "ftr": 79.7,
+   "ato": 0.74,
+   "tpa": 2,
+   "tpm": 1,
+   "fta": 47,
+   "p36pts": 17.6,
+   "p36reb": 9.6,
+   "p36ast": 2.5,
+   "p36stl": 1.2,
+   "p36blk": 0.4,
+   "p36to": 3.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "True shooting %",
+     98
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     98
+    ],
+    [
+     "Rebounding (per 36)",
+     89
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     2
+    ],
+    [
+     "Assist to turnover",
+     9
+    ],
+    [
+     "Turnovers (per 36)",
+     14
+    ],
+    [
+     "Blocks (per 36)",
+     18
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 72,
@@ -3963,16 +7586,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 45,
   "note": "Skilled lefty big with touch and a three-ball. Was #25 on the 2026 GSR board.",
   "swing": "Slow on defense. NDR has him 15th, no other outlet in range.",
   "boom": "Nikola Vucevic",
   "proj": "Moritz Wagner",
   "bust": "Luka Garza",
   "stats": "2026 preseason (Mega Superbet): 22 pts vs Auburn, 18 pts vs FMP (led Mega both games). U19 ABA League Final Tournament MVP for the second straight year (19 PPG, 5 RPG, 2 APG). 2025-26: 12.7 PPG, 4.7 RPG, 1.2 APG, 1.2 BPG, 60.3 TS% over 32 games (Tankathon).",
-  "outlets": 1,
-  "consensus": 34.0,
-  "delta": -38.0,
+  "outlets": 2,
+  "consensus": 39.5,
+  "delta": -32.5,
   "depth": "Rotation big for Mega Superbet. Mega's ABA opener vs Cluj on Sept 27 was postponed with the rest of Round 1.",
   "prev": "2026 preseason (Mega Superbet): 22 pts vs Auburn, 18 pts vs FMP (led Mega both games). U19 ABA League Final Tournament MVP for the second straight year (19 PPG, 5 RPG, 2 APG). 2025-26: 12.7 PPG, 4.7 RPG, 1.2 APG, 1.2 BPG, 60.3 TS% over 32 games (Tankathon).",
   "outlook": "Tankathon big board: No. 66. Data flag: little top-level minutes, so the production is against youth and domestic competition.",
@@ -4023,16 +7646,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 43,
   "note": "7-0 freshman from Zadar, Croatia. 12.1 points, 7.3 rebounds and 1.7 blocks in 23 minutes off LSU's bench, on 77 TS%.",
   "swing": "Can he hold up for starter minutes against SEC size?",
   "boom": "Ivica Zubac",
   "proj": "Daniel Theis",
   "bust": "Moses Brown",
   "stats": "Freshman. First college season.",
-  "outlets": 3,
-  "consensus": 28.0,
-  "delta": -45.0,
+  "outlets": 4,
+  "consensus": 31.8,
+  "delta": -41.2,
   "depth": "Comes off the bench (0 starts in 10 games, 23.2 minutes a game).",
   "prev": "Freshman. First college season.",
   "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
@@ -4061,7 +7684,60 @@
    "tp": 31.2,
    "lg": "NCAA"
   },
-  "sv": 47
+  "sv": 47,
+  "adv": {
+   "g": 10,
+   "mp": 23.2,
+   "gsc": 12.6,
+   "tov": 1.2,
+   "ts": 77.3,
+   "efg": 73.4,
+   "tpar": 25.8,
+   "ftr": 59.7,
+   "ato": 1.17,
+   "tpa": 16,
+   "tpm": 5,
+   "fta": 37,
+   "p36pts": 18.8,
+   "p36reb": 11.3,
+   "p36ast": 2.2,
+   "p36stl": 0.5,
+   "p36blk": 2.6,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "True shooting %",
+     100
+    ],
+    [
+     "Free throw %",
+     84
+    ],
+    [
+     "Rebounding (per 36)",
+     79
+    ],
+    [
+     "Turnovers (per 36)",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     12
+    ],
+    [
+     "3-point %",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Daniel Jacobsen",
@@ -4115,7 +7791,64 @@
    "tp": 14.3,
    "lg": "NCAA"
   },
-  "sv": 81
+  "sv": 81,
+  "adv": {
+   "g": 11,
+   "mp": 28.7,
+   "gsc": 13.1,
+   "tov": 1.5,
+   "ts": 71.0,
+   "efg": 65.7,
+   "tpar": 8.4,
+   "ftr": 60.2,
+   "ato": 1.38,
+   "tpa": 7,
+   "tpm": 1,
+   "fta": 50,
+   "p36pts": 17.0,
+   "p36reb": 8.1,
+   "p36ast": 2.5,
+   "p36stl": 0.5,
+   "p36blk": 2.3,
+   "p36to": 1.8
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     81
+    ],
+    [
+     "True shooting %",
+     79
+    ],
+    [
+     "Free throw %",
+     78
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     12
+    ],
+    [
+     "Rebounding (per 36)",
+     23
+    ],
+    [
+     "3-point volume (3PA rate)",
+     25
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 75,
@@ -4131,16 +7864,16 @@
   "espn": null,
   "br": 34,
   "cbs": null,
-  "ndr": null,
+  "ndr": 29,
   "note": "6-5 SG at BYU. 19.9 points a game, 48.2% from three.",
   "swing": "Can he do more than shoot against NBA athletes?",
   "boom": "Duncan Robinson",
   "proj": "Cam Spencer",
   "bust": "Max Abmas",
   "stats": "Junior. Stats above are his 2026-27 season.",
-  "outlets": 3,
-  "consensus": 54.0,
-  "delta": -21.0,
+  "outlets": 4,
+  "consensus": 47.8,
+  "delta": -27.2,
   "depth": "Starter (9 games).",
   "prev": "",
   "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
@@ -4169,7 +7902,60 @@
    "tp": 48.2,
    "lg": "NCAA"
   },
-  "sv": 60
+  "sv": 60,
+  "adv": {
+   "g": 9,
+   "mp": 28.2,
+   "gsc": 16.9,
+   "tov": 1.8,
+   "ts": 71.9,
+   "efg": 65.2,
+   "tpar": 54.9,
+   "ftr": 50.0,
+   "ato": 1.56,
+   "tpa": 56,
+   "tpm": 27,
+   "fta": 51,
+   "p36pts": 25.4,
+   "p36reb": 5.1,
+   "p36ast": 3.5,
+   "p36stl": 2.3,
+   "p36blk": 0.6,
+   "p36to": 2.3
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "True shooting %",
+     98
+    ],
+    [
+     "3-point %",
+     98
+    ],
+    [
+     "Scoring (pts per 36)",
+     96
+    ],
+    [
+     "Blocks (per 36)",
+     93
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     22
+    ],
+    [
+     "Passing (ast per 36)",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 76,
@@ -4223,7 +8009,68 @@
    "tp": 41.6,
    "lg": "NCAA"
   },
-  "sv": 49
+  "sv": 49,
+  "adv": {
+   "g": 10,
+   "mp": 23.3,
+   "gsc": 12.3,
+   "tov": 1.7,
+   "ts": 62.5,
+   "efg": 62.1,
+   "tpar": 62.1,
+   "ftr": 16.1,
+   "ato": 1.47,
+   "tpa": 77,
+   "tpm": 32,
+   "fta": 20,
+   "p36pts": 25.6,
+   "p36reb": 7.4,
+   "p36ast": 3.9,
+   "p36stl": 0.9,
+   "p36blk": 0.3,
+   "p36to": 2.6
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     95
+    ],
+    [
+     "3-point volume (3PA rate)",
+     91
+    ],
+    [
+     "3-point %",
+     82
+    ],
+    [
+     "Passing (ast per 36)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     5
+    ],
+    [
+     "Blocks (per 36)",
+     7
+    ],
+    [
+     "Free throw %",
+     10
+    ],
+    [
+     "Steals (per 36)",
+     16
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 77,
@@ -4277,7 +8124,56 @@
    "tp": 35.2,
    "lg": "NCAA"
   },
-  "sv": 67
+  "sv": 67,
+  "adv": {
+   "g": 8,
+   "mp": 31.0,
+   "gsc": 20.4,
+   "tov": 1.1,
+   "ts": 64.1,
+   "efg": 57.5,
+   "tpar": 50.7,
+   "ftr": 46.4,
+   "ato": 2.0,
+   "tpa": 71,
+   "tpm": 25,
+   "fta": 65,
+   "p36pts": 31.4,
+   "p36reb": 4.4,
+   "p36ast": 2.6,
+   "p36stl": 1.5,
+   "p36blk": 0.3,
+   "p36to": 1.3
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     100
+    ],
+    [
+     "Turnovers (per 36)",
+     87
+    ],
+    [
+     "True shooting %",
+     76
+    ],
+    [
+     "3-point volume (3PA rate)",
+     76
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     13
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 78,
@@ -4291,17 +8187,17 @@
   "age": 20.8,
   "espn": null,
   "br": null,
-  "cbs": 24,
-  "ndr": 22,
+  "cbs": null,
+  "ndr": 31,
   "note": "Power guard who scores in bunches.",
   "swing": "Streaky from three. Needs more than scoring bursts.",
   "boom": "Norman Powell",
   "proj": "Tim Hardaway Jr.",
   "bust": "Ja'Kobe Walter",
   "stats": "2025-26 (Fr.): 9.9 PPG on the national title team. 24% of his pick-and-roll possessions ended in turnovers.",
-  "outlets": 5,
-  "consensus": 32.8,
-  "delta": -45.2,
+  "outlets": 4,
+  "consensus": 37.2,
+  "delta": -40.8,
   "depth": "Starting SG next to Elliot Cadeau. Minutes and usage about to spike after sitting behind three lottery picks.",
   "prev": "2025-26 (Fr.): 9.9 PPG on the national title team. 24% of his pick-and-roll possessions ended in turnovers.",
   "outlook": "CBS: one of the most obvious breakout picks on the board, can be one of the Big Ten's best scorers if he cleans up decisions.",
@@ -4334,7 +8230,60 @@
    "tp": 38.2,
    "lg": "NCAA"
   },
-  "sv": 43
+  "sv": 43,
+  "adv": {
+   "g": 11,
+   "mp": 31.6,
+   "gsc": 10.7,
+   "tov": 1.5,
+   "ts": 57.0,
+   "efg": 53.3,
+   "tpar": 59.3,
+   "ftr": 24.0,
+   "ato": 1.65,
+   "tpa": 89,
+   "tpm": 34,
+   "fta": 36,
+   "p36pts": 19.6,
+   "p36reb": 4.0,
+   "p36ast": 2.9,
+   "p36stl": 0.7,
+   "p36blk": 0.0,
+   "p36to": 1.8
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     83
+    ],
+    [
+     "Turnovers (per 36)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Steals (per 36)",
+     7
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     9
+    ],
+    [
+     "Passing (ast per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 79,
@@ -4348,17 +8297,17 @@
   "age": 21.5,
   "espn": null,
   "br": 31,
-  "cbs": 11,
-  "ndr": null,
+  "cbs": 19,
+  "ndr": 19,
   "note": "Shoot-dribble-pass rebounding forward. CBS is highest at 11.",
   "swing": "Late start. Stojakovic and Vaaks get first crack at the offense while he is out.",
   "boom": "Julius Randle",
   "proj": "Kyle Anderson",
   "bust": "Mario Hezonja",
   "stats": "2025-26 (Fr.): 13.3 PPG, 8.0 RPG, 2.6 APG, 48.4 FG%, 37.5 3P%, 75.7 FT% in 29.4 mpg, 37 games on a Final Four team.",
-  "outlets": 5,
-  "consensus": 24.0,
-  "delta": -55.0,
+  "outlets": 6,
+  "consensus": 24.5,
+  "delta": -54.5,
   "depth": "Recovering from left-foot surgery and a Nov 1 appendectomy. No timeline. Illinois is 3rd in the AP poll without him, so there is no reason to rush him. Last season: 13.3 pts and 8.0 reb in 37 games, 36 starts, on a Final Four team.",
   "prev": "2025-26 (Fr.): 13.3 PPG, 8.0 RPG, 2.6 APG, 48.4 FG%, 37.5 3P%, 75.7 FT% in 29.4 mpg, 37 games on a Final Four team.",
   "outlook": "CBS: on their preseason All-American ballot, 16/9/3-4 in the range of outcomes, offense built around him like Duke with Boozer.",
@@ -4392,7 +8341,27 @@
    "tp": 50.0,
    "lg": "NCAA"
   },
-  "sv": 15
+  "sv": 15,
+  "adv": {
+   "g": 2,
+   "mp": 17.5,
+   "gsc": 10.8,
+   "tov": 1.0,
+   "ts": 76.6,
+   "efg": 76.7,
+   "tpar": 40.0,
+   "ftr": 20.0,
+   "ato": 4.0,
+   "tpa": 6,
+   "tpm": 3,
+   "fta": 3,
+   "p36pts": 25.7,
+   "p36reb": 4.1,
+   "p36ast": 8.2,
+   "p36stl": 1.0,
+   "p36blk": 0.0,
+   "p36to": 2.1
+  }
  },
  {
   "rank": 80,
@@ -4448,7 +8417,56 @@
    "tp": null,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 9,
+   "mp": 24.4,
+   "gsc": 13.2,
+   "tov": 1.3,
+   "ts": 73.4,
+   "efg": 69.0,
+   "tpar": 0.0,
+   "ftr": 63.8,
+   "ato": 1.0,
+   "tpa": 0,
+   "tpm": 0,
+   "fta": 37,
+   "p36pts": 17.8,
+   "p36reb": 10.1,
+   "p36ast": 2.0,
+   "p36stl": 1.3,
+   "p36blk": 3.1,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "True shooting %",
+     90
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     83
+    ],
+    [
+     "Blocks (per 36)",
+     79
+    ],
+    [
+     "Free throw %",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     0
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 81,
@@ -4502,7 +8520,68 @@
    "tp": 38.5,
    "lg": "NCAA"
   },
-  "sv": 23
+  "sv": 23,
+  "adv": {
+   "g": 10,
+   "mp": 26.8,
+   "gsc": 11.5,
+   "tov": 0.9,
+   "ts": 76.8,
+   "efg": 75.0,
+   "tpar": 43.3,
+   "ftr": 36.7,
+   "ato": 1.44,
+   "tpa": 26,
+   "tpm": 10,
+   "fta": 22,
+   "p36pts": 14.4,
+   "p36reb": 6.6,
+   "p36ast": 1.7,
+   "p36stl": 0.9,
+   "p36blk": 3.4,
+   "p36to": 1.2
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "True shooting %",
+     96
+    ],
+    [
+     "Turnovers (per 36)",
+     92
+    ],
+    [
+     "Blocks (per 36)",
+     87
+    ],
+    [
+     "3-point volume (3PA rate)",
+     83
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     6
+    ],
+    [
+     "Scoring (pts per 36)",
+     25
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     29
+    ],
+    [
+     "Passing (ast per 36)",
+     29
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 82,
@@ -4556,7 +8635,64 @@
    "tp": 41.4,
    "lg": "NCAA"
   },
-  "sv": 46
+  "sv": 46,
+  "adv": {
+   "g": 10,
+   "mp": 20.6,
+   "gsc": 9.2,
+   "tov": 1.9,
+   "ts": 70.1,
+   "efg": 64.8,
+   "tpar": 53.7,
+   "ftr": 61.1,
+   "ato": 1.89,
+   "tpa": 29,
+   "tpm": 12,
+   "fta": 33,
+   "p36pts": 16.8,
+   "p36reb": 5.9,
+   "p36ast": 6.3,
+   "p36stl": 1.4,
+   "p36blk": 1.0,
+   "p36to": 3.3
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     100
+    ],
+    [
+     "3-point volume (3PA rate)",
+     92
+    ],
+    [
+     "Assist to turnover",
+     92
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     2
+    ],
+    [
+     "Turnovers (per 36)",
+     12
+    ],
+    [
+     "Blocks (per 36)",
+     17
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 83,
@@ -4572,16 +8708,16 @@
   "espn": 21,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 27,
   "note": "6-11 freshman starter at USC. 9.2 points, 4.7 rebounds and 1.3 blocks in 19 minutes, and 14-30 from three. Vecenie wants to see him against good teams: 8 points in 23 minutes vs Oregon, quiet vs Utah State, South Carolina and Cal.",
   "swing": "Minutes and rebounding. He plays 19 minutes a game.",
   "boom": "Myles Turner",
   "proj": "Mo Bamba",
   "bust": "Chris Boucher",
   "stats": "Freshman. First college season.",
-  "outlets": 2,
-  "consensus": 27.5,
-  "delta": -55.5,
+  "outlets": 3,
+  "consensus": 27.3,
+  "delta": -55.7,
   "depth": "Starter (10 starts in 10 games).",
   "prev": "Freshman. First college season.",
   "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
@@ -4610,7 +8746,51 @@
    "tp": 45.2,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 17.6,
+   "gsc": 8.4,
+   "tov": 1.0,
+   "ts": 64.7,
+   "efg": 59.6,
+   "tpar": 54.4,
+   "ftr": 56.1,
+   "ato": 1.27,
+   "tpa": 31,
+   "tpm": 14,
+   "fta": 32,
+   "p36pts": 17.1,
+   "p36reb": 8.7,
+   "p36ast": 2.6,
+   "p36stl": 1.7,
+   "p36blk": 3.0,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     94
+    ],
+    [
+     "3-point %",
+     85
+    ],
+    [
+     "Steals (per 36)",
+     77
+    ],
+    [
+     "Blocks (per 36)",
+     77
+    ]
+   ],
+   "weak": [],
+   "small": false
+  }
  },
  {
   "rank": 84,
@@ -4664,7 +8844,68 @@
    "tp": 53.3,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 19.5,
+   "gsc": 7.2,
+   "tov": 1.1,
+   "ts": 64.7,
+   "efg": 61.1,
+   "tpar": 27.8,
+   "ftr": 29.6,
+   "ato": 0.83,
+   "tpa": 15,
+   "tpm": 8,
+   "fta": 16,
+   "p36pts": 13.2,
+   "p36reb": 8.0,
+   "p36ast": 1.7,
+   "p36stl": 1.8,
+   "p36blk": 3.3,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "3-point %",
+     100
+    ],
+    [
+     "Free throw %",
+     86
+    ],
+    [
+     "Steals (per 36)",
+     83
+    ],
+    [
+     "Blocks (per 36)",
+     81
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     15
+    ],
+    [
+     "Scoring (pts per 36)",
+     15
+    ],
+    [
+     "Rebounding (per 36)",
+     21
+    ],
+    [
+     "Passing (ast per 36)",
+     29
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 85,
@@ -4679,7 +8920,7 @@
   "espn": 18,
   "br": 21,
   "cbs": null,
-  "ndr": 6,
+  "ndr": 13,
   "note": "7'2\" freshman who reclassified into 2026 and joined Louisville a year early. Weak-side rim protector who has already made 4 of 7 threes. Had shoulder surgery earlier in 2026 (ESPN). Vecenie (44th) notes a negative BPM so far and sees him as a multi-year player.",
   "swing": "Minutes. He is behind Bidunga, and the offense beyond lobs, putbacks and spot threes is unproven.",
   "boom": "Myles Turner",
@@ -4687,8 +8928,8 @@
   "bust": "Kai Jones",
   "stats": "HS junior (reclassified to 2026): 12.4 PPG, 7.8 RPG, 1.8 BPG, 60% FG. Basketball Without Borders Defensive MVP.",
   "outlets": 6,
-  "consensus": 29.2,
-  "delta": -55.8,
+  "consensus": 30.3,
+  "delta": -54.7,
   "depth": "Top reserve at C behind the starters (CBS, Sept 2026).",
   "prev": "HS junior (reclassified to 2026): 12.4 PPG, 7.8 RPG, 1.8 BPG, 60% FG. Basketball Without Borders Defensive MVP.",
   "outlook": "CBS (Isaac Trotter): elite weak-side rim protector with excellent shot-block timing, can be one of the ACC's top backup centers. Little offense beyond lobs and putbacks.",
@@ -4721,7 +8962,64 @@
    "tp": 26.3,
    "lg": "NCAA"
   },
-  "sv": 44
+  "sv": 44,
+  "adv": {
+   "g": 10,
+   "mp": 13.5,
+   "gsc": 3.0,
+   "tov": 0.7,
+   "ts": 53.3,
+   "efg": 52.6,
+   "tpar": 48.7,
+   "ftr": 46.2,
+   "ato": 0.14,
+   "tpa": 19,
+   "tpm": 5,
+   "fta": 18,
+   "p36pts": 13.3,
+   "p36reb": 8.3,
+   "p36ast": 0.3,
+   "p36stl": 0.0,
+   "p36blk": 2.7,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     88
+    ],
+    [
+     "Turnovers (per 36)",
+     77
+    ],
+    [
+     "Blocks (per 36)",
+     71
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     0
+    ],
+    [
+     "Steals (per 36)",
+     0
+    ],
+    [
+     "Passing (ast per 36)",
+     0
+    ],
+    [
+     "Free throw %",
+     2
+    ]
+   ],
+   "small": true
+  }
  },
  {
   "rank": 86,
@@ -4775,7 +9073,60 @@
    "tp": 43.5,
    "lg": "NCAA"
   },
-  "sv": 68
+  "sv": 68,
+  "adv": {
+   "g": 10,
+   "mp": 33.1,
+   "gsc": 15.6,
+   "tov": 0.8,
+   "ts": 66.2,
+   "efg": 61.0,
+   "tpar": 74.8,
+   "ftr": 35.0,
+   "ato": 3.0,
+   "tpa": 92,
+   "tpm": 40,
+   "fta": 43,
+   "p36pts": 20.4,
+   "p36reb": 5.5,
+   "p36ast": 2.6,
+   "p36stl": 1.3,
+   "p36blk": 0.3,
+   "p36to": 0.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     98
+    ],
+    [
+     "Free throw %",
+     89
+    ],
+    [
+     "3-point %",
+     86
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     13
+    ],
+    [
+     "Steals (per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 87,
@@ -4789,17 +9140,17 @@
   "age": 21.0,
   "espn": null,
   "br": 17,
-  "cbs": null,
-  "ndr": 13,
+  "cbs": 18,
+  "ndr": 16,
   "note": "Athleticism, shotmaking, and passing IQ should pop in a larger role.",
   "swing": "Unproven as a primary option.",
   "boom": "Gordon Hayward",
   "proj": "Naji Marshall",
   "bust": "Kenyon Martin Jr.",
   "stats": "2025-26 (Fr.): 8.8 PPG.",
-  "outlets": 6,
-  "consensus": 22.2,
-  "delta": -64.8,
+  "outlets": 7,
+  "consensus": 22.0,
+  "delta": -65.0,
   "depth": "Starting wing in Rothstein's Gonzaga five (Saint-Supery has since left for Spain, Xaivian Lee now runs the point).",
   "prev": "2025-26 (Fr.): 8.8 PPG.",
   "outlook": "B/R: breakout candidate whose athleticism, shotmaking and passing should pop in a bigger role. Data flag: limited Gonzaga fan-site coverage of his role found.",
@@ -4831,7 +9182,64 @@
    "tp": 23.9,
    "lg": "NCAA"
   },
-  "sv": 34
+  "sv": 34,
+  "adv": {
+   "g": 10,
+   "mp": 31.2,
+   "gsc": 11.4,
+   "tov": 1.2,
+   "ts": 49.0,
+   "efg": 44.8,
+   "tpar": 37.1,
+   "ftr": 41.9,
+   "ato": 2.92,
+   "tpa": 46,
+   "tpm": 11,
+   "fta": 52,
+   "p36pts": 16.6,
+   "p36reb": 7.0,
+   "p36ast": 4.0,
+   "p36stl": 1.3,
+   "p36blk": 0.3,
+   "p36to": 1.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Assist to turnover",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     91
+    ],
+    [
+     "Passing (ast per 36)",
+     82
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     7
+    ],
+    [
+     "3-point %",
+     9
+    ],
+    [
+     "True shooting %",
+     11
+    ],
+    [
+     "Free throw %",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 88,
@@ -4845,7 +9253,7 @@
   "age": 19.5,
   "espn": 28,
   "br": 32,
-  "cbs": null,
+  "cbs": 25,
   "ndr": 26,
   "note": "Backcourt versatility and defense. Started last year in first-round projections.",
   "swing": "Consistency. A monster opener, then a 1-7 night against his old team. A full NBL season will tell whether the jump is real.",
@@ -4853,9 +9261,9 @@
   "proj": "Ayo Dosunmu",
   "bust": "Josh Green",
   "stats": "NBL27 through 3 games (SE Melbourne Phoenix): 14.7 PPG, 6.0 RPG. Game log: 24 pts, 12 reb on 9-13 FG vs Perth. 11 pts, 3 reb, 4 ast vs Tasmania. 9 pts on 1-7 FG, 3 reb, 2 stl in an 86-61 loss to Melbourne United. Only Andrew Gaze and LaMelo Ball also had 24 and 12 in an NBL game at 18 or younger. 2025-26 (Melbourne United): 35 games, 36% from three on 1.5 attempts.",
-  "outlets": 6,
-  "consensus": 39.7,
-  "delta": -48.3,
+  "outlets": 7,
+  "consensus": 37.6,
+  "delta": -50.4,
   "depth": "Rotation guard for the Phoenix after a mutual release from Melbourne United in July. Josh King's system has him defending full court. Nathan Sobey missed the opener.",
   "prev": "NBL27 through 3 games (SE Melbourne Phoenix): 14.7 PPG, 6.0 RPG. Game log: 24 pts, 12 reb on 9-13 FG vs Perth. 11 pts, 3 reb, 4 ast vs Tasmania. 9 pts on 1-7 FG, 3 reb, 2 stl in an 86-61 loss to Melbourne United. Only Andrew Gaze and LaMelo Ball also had 24 and 12 in an NBL game at 18 or younger. 2025-26 (Melbourne United): 35 games, 36% from three on 1.5 attempts.",
   "outlook": "B/R: looking to bounce back with a new NBL team, needs to improve creation or shooting. The Phoenix debut is a strong start.",
@@ -4945,7 +9353,60 @@
    "tp": 42.6,
    "lg": "NCAA"
   },
-  "sv": 51
+  "sv": 51,
+  "adv": {
+   "g": 12,
+   "mp": 35.0,
+   "gsc": 13.9,
+   "tov": 2.0,
+   "ts": 61.3,
+   "efg": 56.2,
+   "tpar": 61.4,
+   "ftr": 34.6,
+   "ato": 1.33,
+   "tpa": 94,
+   "tpm": 40,
+   "fta": 53,
+   "p36pts": 18.5,
+   "p36reb": 7.5,
+   "p36ast": 2.7,
+   "p36stl": 1.0,
+   "p36blk": 0.4,
+   "p36to": 2.1
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     89
+    ],
+    [
+     "3-point volume (3PA rate)",
+     89
+    ],
+    [
+     "3-point %",
+     84
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     9
+    ],
+    [
+     "Assist to turnover",
+     17
+    ],
+    [
+     "Passing (ast per 36)",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 90,
@@ -4999,7 +9460,64 @@
    "tp": 45.3,
    "lg": "NCAA"
   },
-  "sv": 73
+  "sv": 73,
+  "adv": {
+   "g": 10,
+   "mp": 32.6,
+   "gsc": 16.6,
+   "tov": 1.6,
+   "ts": 69.8,
+   "efg": 64.0,
+   "tpar": 60.0,
+   "ftr": 36.0,
+   "ato": 3.12,
+   "tpa": 75,
+   "tpm": 34,
+   "fta": 45,
+   "p36pts": 22.3,
+   "p36reb": 2.5,
+   "p36ast": 5.5,
+   "p36stl": 1.1,
+   "p36blk": 0.0,
+   "p36to": 1.8
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Free throw %",
+     98
+    ],
+    [
+     "True shooting %",
+     91
+    ],
+    [
+     "3-point %",
+     89
+    ],
+    [
+     "3-point volume (3PA rate)",
+     85
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Rebounding (per 36)",
+     2
+    ],
+    [
+     "Steals (per 36)",
+     13
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 91,
@@ -5053,7 +9571,60 @@
    "tp": 33.3,
    "lg": "NCAA"
   },
-  "sv": 61
+  "sv": 61,
+  "adv": {
+   "g": 10,
+   "mp": 29.8,
+   "gsc": 15.8,
+   "tov": 2.7,
+   "ts": 62.4,
+   "efg": 59.1,
+   "tpar": 23.6,
+   "ftr": 32.3,
+   "ato": 1.67,
+   "tpa": 30,
+   "tpm": 10,
+   "fta": 41,
+   "p36pts": 21.9,
+   "p36reb": 8.6,
+   "p36ast": 5.4,
+   "p36stl": 1.3,
+   "p36blk": 0.6,
+   "p36to": 3.3
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     95
+    ],
+    [
+     "Scoring (pts per 36)",
+     86
+    ],
+    [
+     "Rebounding (per 36)",
+     77
+    ],
+    [
+     "Assist to turnover",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     16
+    ],
+    [
+     "3-point volume (3PA rate)",
+     18
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 92,
@@ -5068,16 +9639,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 23,
   "note": "Quick, wiry combo guard with scoring and playmaking instincts.",
   "swing": "Healthy and on the roster at Baylor, so the redshirt worry from v2 is off. Now the question is shooting: CBS and the Star-Telegram both call the Mingo brothers slashers first.",
   "boom": "Dejounte Murray",
   "proj": "Delon Wright",
   "bust": "Elfrid Payton",
   "stats": "Missed most of his senior season at Long Island Lutheran with injury. 2025 Nike EYBL (PSA Cardinals): 19.3 PPG, 7.8 RPG, 2.6 APG, 2.3 SPG in 12 games.",
-  "outlets": 4,
-  "consensus": 33.2,
-  "delta": -58.8,
+  "outlets": 5,
+  "consensus": 31.2,
+  "delta": -60.8,
   "depth": "Projected starter. CBS (Sept 2026) leaves him out of Baylor's reserves. Plays with older brother Kayden (Penn State transfer, 13.7 PPG).",
   "prev": "Missed most of his senior season at Long Island Lutheran with injury. 2025 Nike EYBL (PSA Cardinals): 19.3 PPG, 7.8 RPG, 2.6 APG, 2.3 SPG in 12 games.",
   "outlook": "Baylor Lariat: health status 'up in the air.' Data flag: a redshirt would push him out of the 2027 draft picture.",
@@ -5112,7 +9683,68 @@
    "tp": 22.2,
    "lg": "NCAA"
   },
-  "sv": 56
+  "sv": 56,
+  "adv": {
+   "g": 10,
+   "mp": 24.1,
+   "gsc": 10.1,
+   "tov": 2.0,
+   "ts": 52.8,
+   "efg": 47.8,
+   "tpar": 20.0,
+   "ftr": 47.8,
+   "ato": 1.45,
+   "tpa": 18,
+   "tpm": 4,
+   "fta": 43,
+   "p36pts": 17.2,
+   "p36reb": 8.2,
+   "p36ast": 4.3,
+   "p36stl": 2.7,
+   "p36blk": 0.7,
+   "p36to": 3.0
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Blocks (per 36)",
+     98
+    ],
+    [
+     "Rebounding (per 36)",
+     93
+    ],
+    [
+     "Steals (per 36)",
+     80
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     76
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     2
+    ],
+    [
+     "Free throw %",
+     5
+    ],
+    [
+     "3-point volume (3PA rate)",
+     7
+    ],
+    [
+     "Turnovers (per 36)",
+     11
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 93,
@@ -5166,7 +9798,68 @@
    "tp": 40.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 27.5,
+   "gsc": 13.2,
+   "tov": 1.5,
+   "ts": 59.8,
+   "efg": 57.6,
+   "tpar": 42.4,
+   "ftr": 32.2,
+   "ato": 1.47,
+   "tpa": 50,
+   "tpm": 20,
+   "fta": 38,
+   "p36pts": 19.2,
+   "p36reb": 10.5,
+   "p36ast": 3.0,
+   "p36stl": 2.3,
+   "p36blk": 0.8,
+   "p36to": 2.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Steals (per 36)",
+     100
+    ],
+    [
+     "Assist to turnover",
+     83
+    ],
+    [
+     "Passing (ast per 36)",
+     81
+    ],
+    [
+     "3-point volume (3PA rate)",
+     81
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     10
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     21
+    ],
+    [
+     "True shooting %",
+     29
+    ],
+    [
+     "Free throw %",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 94,
@@ -5181,16 +9874,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 53,
   "note": "Size, shot-blocking, and floor-spacing flashes.",
   "swing": "Consistency and strength.",
   "boom": "Mitchell Robinson",
   "proj": "Bol Bol",
   "bust": "Isaiah Jackson",
   "stats": "2025-26 (Jr., Cincinnati): 12.8 PPG, 7.1 RPG, 1.6 BPG in 28.7 mpg.",
-  "outlets": 1,
-  "consensus": 56.0,
-  "delta": -38.0,
+  "outlets": 2,
+  "consensus": 54.5,
+  "delta": -39.5,
   "depth": "Starting C for the defending national champions under interim coach Mike Boynton Jr. (Dusty May left for the Mavericks).",
   "prev": "2025-26 (Jr., Cincinnati): 12.8 PPG, 7.1 RPG, 1.6 BPG in 28.7 mpg.",
   "outlook": "UM Hoops: one of the top bigs in the portal, crucial for anchoring the Wolverine defense.",
@@ -5222,7 +9915,48 @@
    "tp": 35.3,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 9,
+   "mp": 24.1,
+   "gsc": 11.0,
+   "tov": 2.1,
+   "ts": 60.8,
+   "efg": 56.5,
+   "tpar": 24.6,
+   "ftr": 43.5,
+   "ato": 0.79,
+   "tpa": 17,
+   "tpm": 6,
+   "fta": 30,
+   "p36pts": 16.6,
+   "p36reb": 12.8,
+   "p36ast": 2.5,
+   "p36stl": 1.0,
+   "p36blk": 3.5,
+   "p36to": 3.2
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     90
+    ],
+    [
+     "Blocks (per 36)",
+     90
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     15
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 95,
@@ -5237,16 +9971,16 @@
   "espn": null,
   "br": 53,
   "cbs": null,
-  "ndr": null,
+  "ndr": 58,
   "note": "NPOY candidate and likely national assists leader.",
   "swing": "Led the nation with 9.4 APG and made AP second-team All-American. Translation audit still applies: 32% from three and below-average finishing for a 6-2 guard.",
   "boom": "Andre Miller",
   "proj": "T.J. McConnell",
   "bust": "Jared Butler",
   "stats": "2025-26 (R-So.): 15.2 PPG, 9.4 APG (No. 1 in the country), 2.4 RPG, 43.1 FG%, 32.1 3P%, 88.5 FT% in 32.4 mpg. AP second-team All-American, All-Big Ten first team, Wooden All-America team.",
-  "outlets": 4,
-  "consensus": 37.5,
-  "delta": -57.5,
+  "outlets": 5,
+  "consensus": 41.6,
+  "delta": -53.4,
   "depth": "Returning starting PG and captain at Michigan State.",
   "prev": "2025-26 (R-So.): 15.2 PPG, 9.4 APG (No. 1 in the country), 2.4 RPG, 43.1 FG%, 32.1 3P%, 88.5 FT% in 32.4 mpg. AP second-team All-American, All-Big Ten first team, Wooden All-America team.",
   "outlook": "Fox Sports: could average a double-double if healthy. Your translation audit still applies: assist volume for a 6-2 below-average finisher is system-driven, and he made only 32% from three.",
@@ -5278,7 +10012,60 @@
    "lg": "NCAA"
   },
   "age_est": true,
-  "sv": 26
+  "sv": 26,
+  "adv": {
+   "g": 10,
+   "mp": 29.8,
+   "gsc": 18.9,
+   "tov": 2.4,
+   "ts": 70.7,
+   "efg": 59.0,
+   "tpar": 33.3,
+   "ftr": 133.3,
+   "ato": 3.88,
+   "tpa": 26,
+   "tpm": 10,
+   "fta": 104,
+   "p36pts": 21.1,
+   "p36reb": 3.6,
+   "p36ast": 11.2,
+   "p36stl": 1.6,
+   "p36blk": 0.4,
+   "p36to": 2.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "True shooting %",
+     93
+    ],
+    [
+     "Assist to turnover",
+     93
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     15
+    ],
+    [
+     "Turnovers (per 36)",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 96,
@@ -5332,7 +10119,60 @@
    "tp": 48.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 22.4,
+   "gsc": 11.4,
+   "tov": 1.4,
+   "ts": 67.3,
+   "efg": 68.2,
+   "tpar": 41.9,
+   "ftr": 48.6,
+   "ato": 1.79,
+   "tpa": 31,
+   "tpm": 15,
+   "fta": 36,
+   "p36pts": 19.4,
+   "p36reb": 8.8,
+   "p36ast": 4.0,
+   "p36stl": 1.8,
+   "p36blk": 1.3,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "3-point %",
+     93
+    ],
+    [
+     "Assist to turnover",
+     88
+    ],
+    [
+     "Passing (ast per 36)",
+     87
+    ],
+    [
+     "Steals (per 36)",
+     83
+    ]
+   ],
+   "weak": [
+    [
+     "Free throw %",
+     12
+    ],
+    [
+     "Blocks (per 36)",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 97,
@@ -5386,7 +10226,68 @@
    "tp": 50.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 29.5,
+   "gsc": 15.0,
+   "tov": 2.1,
+   "ts": 66.6,
+   "efg": 65.8,
+   "tpar": 10.8,
+   "ftr": 38.7,
+   "ato": 0.9,
+   "tpa": 12,
+   "tpm": 6,
+   "fta": 43,
+   "p36pts": 21.1,
+   "p36reb": 7.6,
+   "p36ast": 2.3,
+   "p36stl": 1.8,
+   "p36blk": 1.1,
+   "p36to": 2.6
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "True shooting %",
+     84
+    ],
+    [
+     "Scoring (pts per 36)",
+     80
+    ],
+    [
+     "Steals (per 36)",
+     75
+    ],
+    [
+     "Blocks (per 36)",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     7
+    ],
+    [
+     "Free throw %",
+     18
+    ],
+    [
+     "Assist to turnover",
+     25
+    ],
+    [
+     "Turnovers (per 36)",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 98,
@@ -5440,7 +10341,60 @@
    "tp": 25.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 25.8,
+   "gsc": 13.5,
+   "tov": 2.7,
+   "ts": 72.1,
+   "efg": 66.5,
+   "tpar": 14.6,
+   "ftr": 61.0,
+   "ato": 0.78,
+   "tpa": 12,
+   "tpm": 3,
+   "fta": 50,
+   "p36pts": 20.9,
+   "p36reb": 10.7,
+   "p36ast": 2.9,
+   "p36stl": 1.7,
+   "p36blk": 1.3,
+   "p36to": 3.8
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "True shooting %",
+     88
+    ],
+    [
+     "Free throw %",
+     88
+    ],
+    [
+     "Scoring (pts per 36)",
+     81
+    ],
+    [
+     "Steals (per 36)",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     0
+    ],
+    [
+     "Blocks (per 36)",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 99,
@@ -5494,7 +10448,60 @@
    "tp": 32.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 27.0,
+   "gsc": 11.1,
+   "tov": 2.1,
+   "ts": 58.9,
+   "efg": 53.0,
+   "tpar": 34.3,
+   "ftr": 43.4,
+   "ato": 0.52,
+   "tpa": 34,
+   "tpm": 11,
+   "fta": 43,
+   "p36pts": 18.5,
+   "p36reb": 9.5,
+   "p36ast": 1.5,
+   "p36stl": 1.2,
+   "p36blk": 2.8,
+   "p36to": 2.8
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Free throw %",
+     76
+    ],
+    [
+     "Blocks (per 36)",
+     73
+    ],
+    [
+     "3-point volume (3PA rate)",
+     71
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     15
+    ],
+    [
+     "True shooting %",
+     25
+    ],
+    [
+     "Passing (ast per 36)",
+     25
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Nik Khamenia",
@@ -5546,7 +10553,64 @@
    "lg": "NCAA"
   },
   "inj": "Foot surgery, out 6-8 weeks",
-  "sv": 83
+  "sv": 83,
+  "adv": {
+   "g": 3,
+   "mp": 18.7,
+   "gsc": 7.0,
+   "tov": 2.0,
+   "ts": 76.2,
+   "efg": 76.2,
+   "tpar": 52.4,
+   "ftr": 0.0,
+   "ato": 0.67,
+   "tpa": 11,
+   "tpm": 6,
+   "fta": 0,
+   "p36pts": 20.6,
+   "p36reb": 5.8,
+   "p36ast": 2.6,
+   "p36stl": 0.6,
+   "p36blk": 0.6,
+   "p36to": 3.9
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "True shooting %",
+     100
+    ],
+    [
+     "3-point volume (3PA rate)",
+     82
+    ],
+    [
+     "Scoring (pts per 36)",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     0
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     0
+    ],
+    [
+     "Steals (per 36)",
+     5
+    ],
+    [
+     "Assist to turnover",
+     7
+    ]
+   ],
+   "small": true
+  }
  },
  {
   "rank": 101,
@@ -5600,7 +10664,60 @@
    "tp": null,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 19.3,
+   "gsc": 8.7,
+   "tov": 1.2,
+   "ts": 71.1,
+   "efg": 68.1,
+   "tpar": 0.0,
+   "ftr": 95.7,
+   "ato": 0.46,
+   "tpa": 0,
+   "tpm": 0,
+   "fta": 45,
+   "p36pts": 16.1,
+   "p36reb": 8.7,
+   "p36ast": 1.0,
+   "p36stl": 1.4,
+   "p36blk": 3.6,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     94
+    ],
+    [
+     "Blocks (per 36)",
+     92
+    ],
+    [
+     "True shooting %",
+     81
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     0
+    ],
+    [
+     "Passing (ast per 36)",
+     10
+    ],
+    [
+     "Assist to turnover",
+     12
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 102,
@@ -5614,7 +10731,7 @@
   "age": 22.1,
   "espn": null,
   "br": null,
-  "cbs": 30,
+  "cbs": null,
   "ndr": null,
   "note": "Rim-runner and shot-blocker. Worked out for Atlanta and Milwaukee in the 2026 cycle.",
   "swing": "Undersized for a non-shooting center.",
@@ -5622,9 +10739,9 @@
   "proj": "Daniel Gafford",
   "bust": "Adem Bona",
   "stats": "2025-26 (So., Kansas): 13.3 PPG, 9.0 RPG, 2.6 BPG.",
-  "outlets": 4,
-  "consensus": 50.0,
-  "delta": -52.0,
+  "outlets": 3,
+  "consensus": 56.7,
+  "delta": -45.3,
   "depth": "Starting C at Louisville after transferring from Kansas. Five: Jackson Shelstad, Seth Trimble, Karter Knox, Alvaro Folgueiras, Bidunga.",
   "prev": "2025-26 (So., Kansas): 13.3 PPG, 9.0 RPG, 2.6 BPG.",
   "outlook": "RotoWire: arguably the best interior defender in the country, with Shelstad forms the best PG-C duo in the nation.",
@@ -5655,7 +10772,44 @@
    "tp": 0.0,
    "lg": "NCAA"
   },
-  "sv": 59
+  "sv": 59,
+  "adv": {
+   "g": 10,
+   "mp": 28.3,
+   "gsc": 13.4,
+   "tov": 2.0,
+   "ts": 68.6,
+   "efg": 65.8,
+   "tpar": 2.6,
+   "ftr": 53.9,
+   "ato": 0.9,
+   "tpa": 2,
+   "tpm": 0,
+   "fta": 41,
+   "p36pts": 16.4,
+   "p36reb": 10.3,
+   "p36ast": 2.3,
+   "p36stl": 1.9,
+   "p36blk": 1.7,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Steals (per 36)",
+     88
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     19
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 103,
@@ -5709,7 +10863,56 @@
    "tp": 23.1,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 23.7,
+   "gsc": 11.3,
+   "tov": 2.4,
+   "ts": 64.7,
+   "efg": 65.0,
+   "tpar": 14.4,
+   "ftr": 24.4,
+   "ato": 1.12,
+   "tpa": 13,
+   "tpm": 3,
+   "fta": 22,
+   "p36pts": 17.8,
+   "p36reb": 9.9,
+   "p36ast": 4.0,
+   "p36stl": 1.9,
+   "p36blk": 1.8,
+   "p36to": 3.6
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Steals (per 36)",
+     88
+    ],
+    [
+     "Passing (ast per 36)",
+     87
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     6
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     8
+    ],
+    [
+     "Free throw %",
+     10
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 104,
@@ -5763,7 +10966,64 @@
    "tp": 0.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 8,
+   "mp": 25.1,
+   "gsc": 14.4,
+   "tov": 1.2,
+   "ts": 67.7,
+   "efg": 62.5,
+   "tpar": 3.8,
+   "ftr": 41.2,
+   "ato": 0.8,
+   "tpa": 3,
+   "tpm": 0,
+   "fta": 33,
+   "p36pts": 22.9,
+   "p36reb": 10.0,
+   "p36ast": 1.4,
+   "p36stl": 0.7,
+   "p36blk": 1.1,
+   "p36to": 1.8
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Free throw %",
+     100
+    ],
+    [
+     "Scoring (pts per 36)",
+     90
+    ],
+    [
+     "Turnovers (per 36)",
+     81
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     19
+    ],
+    [
+     "3-point volume (3PA rate)",
+     21
+    ],
+    [
+     "Blocks (per 36)",
+     21
+    ],
+    [
+     "Steals (per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 105,
@@ -5778,16 +11038,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 59,
   "note": "Moves like an NBA big with upside to grow into.",
   "swing": "Older for the class. Still raw offensively.",
   "boom": "Nic Claxton",
   "proj": "Neemias Queta",
   "bust": "Jaxson Hayes",
   "stats": "2025-26 (Fr., Arizona State): 13.6 PPG, 5.8 RPG, 1.1 APG, 2.1 BPG, 56.9 FG% in 33 starts. 7-1 with a 7-4 wingspan.",
-  "outlets": 0,
-  "consensus": null,
-  "delta": null,
+  "outlets": 1,
+  "consensus": 59.0,
+  "delta": -46.0,
   "depth": "Starting C at Gonzaga next to Braden Huff after transferring from Arizona State.",
   "prev": "2025-26 (Fr., Arizona State): 13.6 PPG, 5.8 RPG, 1.1 APG, 2.1 BPG, 56.9 FG% in 33 starts. 7-1 with a 7-4 wingspan.",
   "outlook": "Gonzaga On SI: the rim protector the Zags haven't had since Chet Holmgren, possible All-conference and 2027 draft consideration.",
@@ -5817,7 +11077,51 @@
    "tp": 50.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 24.2,
+   "gsc": 7.1,
+   "tov": 1.4,
+   "ts": 62.4,
+   "efg": 64.3,
+   "tpar": 15.9,
+   "ftr": 27.0,
+   "ato": 0.43,
+   "tpa": 10,
+   "tpm": 5,
+   "fta": 17,
+   "p36pts": 13.1,
+   "p36reb": 9.4,
+   "p36ast": 0.9,
+   "p36stl": 0.6,
+   "p36blk": 1.3,
+   "p36to": 2.1
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [],
+   "weak": [
+    [
+     "Free throw %",
+     0
+    ],
+    [
+     "Passing (ast per 36)",
+     8
+    ],
+    [
+     "Assist to turnover",
+     10
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     10
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 106,
@@ -5871,7 +11175,64 @@
    "tp": 36.1,
    "lg": "NCAA"
   },
-  "sv": 100
+  "sv": 100,
+  "adv": {
+   "g": 10,
+   "mp": 29.1,
+   "gsc": 12.3,
+   "tov": 1.5,
+   "ts": 64.2,
+   "efg": 59.1,
+   "tpar": 55.5,
+   "ftr": 38.2,
+   "ato": 0.93,
+   "tpa": 61,
+   "tpm": 22,
+   "fta": 42,
+   "p36pts": 20.4,
+   "p36reb": 4.8,
+   "p36ast": 1.7,
+   "p36stl": 1.6,
+   "p36blk": 0.1,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     89
+    ],
+    [
+     "Free throw %",
+     85
+    ],
+    [
+     "True shooting %",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Rebounding (per 36)",
+     0
+    ],
+    [
+     "Passing (ast per 36)",
+     14
+    ],
+    [
+     "Assist to turnover",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 107,
@@ -5925,7 +11286,68 @@
    "tp": 37.9,
    "lg": "NCAA"
   },
-  "sv": 91
+  "sv": 91,
+  "adv": {
+   "g": 11,
+   "mp": 27.6,
+   "gsc": 9.8,
+   "tov": 0.9,
+   "ts": 64.8,
+   "efg": 54.6,
+   "tpar": 75.9,
+   "ftr": 71.3,
+   "ato": 1.7,
+   "tpa": 66,
+   "tpm": 25,
+   "fta": 62,
+   "p36pts": 17.5,
+   "p36reb": 3.9,
+   "p36ast": 2.0,
+   "p36stl": 0.4,
+   "p36blk": 0.0,
+   "p36to": 1.2
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     98
+    ],
+    [
+     "Turnovers (per 36)",
+     96
+    ],
+    [
+     "True shooting %",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Steals (per 36)",
+     0
+    ],
+    [
+     "Passing (ast per 36)",
+     4
+    ],
+    [
+     "Rebounding (per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 108,
@@ -5979,7 +11401,64 @@
    "tp": 25.0,
    "lg": "NCAA"
   },
-  "sv": 95
+  "sv": 95,
+  "adv": {
+   "g": 11,
+   "mp": 31.6,
+   "gsc": 17.2,
+   "tov": 2.8,
+   "ts": 56.6,
+   "efg": 45.0,
+   "tpar": 38.0,
+   "ftr": 65.4,
+   "ato": 1.29,
+   "tpa": 68,
+   "tpm": 17,
+   "fta": 117,
+   "p36pts": 27.0,
+   "p36reb": 6.5,
+   "p36ast": 4.1,
+   "p36stl": 1.4,
+   "p36blk": 0.3,
+   "p36to": 3.2
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     98
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     91
+    ],
+    [
+     "Free throw %",
+     90
+    ],
+    [
+     "Passing (ast per 36)",
+     84
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     7
+    ],
+    [
+     "3-point %",
+     15
+    ],
+    [
+     "Turnovers (per 36)",
+     18
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 109,
@@ -6033,7 +11512,56 @@
    "tp": 32.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 8,
+   "mp": 29.1,
+   "gsc": 17.3,
+   "tov": 1.9,
+   "ts": 55.6,
+   "efg": 50.6,
+   "tpar": 21.9,
+   "ftr": 32.3,
+   "ato": 1.87,
+   "tpa": 34,
+   "tpm": 11,
+   "fta": 50,
+   "p36pts": 30.4,
+   "p36reb": 4.3,
+   "p36ast": 4.3,
+   "p36stl": 2.3,
+   "p36blk": 0.0,
+   "p36to": 2.3
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     98
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "3-point volume (3PA rate)",
+     11
+    ],
+    [
+     "True shooting %",
+     24
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     26
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 110,
@@ -6047,8 +11575,8 @@
   "age": 20.6,
   "espn": 29,
   "br": null,
-  "cbs": 29,
-  "ndr": null,
+  "cbs": null,
+  "ndr": 32,
   "note": "Big, strong wing with special tools.",
   "swing": "Skill refinement. Just starting to figure it out.",
   "boom": "Stephon Castle",
@@ -6056,8 +11584,8 @@
   "bust": "Dalen Terry",
   "stats": "2025-26 (Fr.): 13.8 PPG, 4.9 RPG as a starter.",
   "outlets": 5,
-  "consensus": 35.0,
-  "delta": -75.0,
+  "consensus": 35.6,
+  "delta": -74.4,
   "depth": "Starting SF for a second straight year.",
   "prev": "2025-26 (Fr.): 13.8 PPG, 4.9 RPG as a starter.",
   "outlook": "Busting Brackets: wing with great size and potential, you'll be hearing a lot more from him.",
@@ -6090,7 +11618,60 @@
    "tp": 23.1,
    "lg": "NCAA"
   },
-  "sv": 35
+  "sv": 35,
+  "adv": {
+   "g": 11,
+   "mp": 27.9,
+   "gsc": 14.8,
+   "tov": 1.3,
+   "ts": 57.0,
+   "efg": 53.1,
+   "tpar": 10.1,
+   "ftr": 35.7,
+   "ato": 2.79,
+   "tpa": 13,
+   "tpm": 3,
+   "fta": 46,
+   "p36pts": 19.9,
+   "p36reb": 9.3,
+   "p36ast": 4.6,
+   "p36stl": 2.2,
+   "p36blk": 0.4,
+   "p36to": 1.6
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Assist to turnover",
+     95
+    ],
+    [
+     "Passing (ast per 36)",
+     89
+    ],
+    [
+     "Steals (per 36)",
+     86
+    ],
+    [
+     "Rebounding (per 36)",
+     84
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     5
+    ],
+    [
+     "Blocks (per 36)",
+     18
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Amare Bynum",
@@ -6141,7 +11722,51 @@
    "tp": 29.0,
    "lg": "NCAA"
   },
-  "sv": 78
+  "sv": 78,
+  "adv": {
+   "g": 10,
+   "mp": 31.6,
+   "gsc": 11.0,
+   "tov": 2.2,
+   "ts": 62.5,
+   "efg": 58.9,
+   "tpar": 30.7,
+   "ftr": 42.6,
+   "ato": 0.55,
+   "tpa": 31,
+   "tpm": 9,
+   "fta": 43,
+   "p36pts": 17.1,
+   "p36reb": 6.8,
+   "p36ast": 1.4,
+   "p36stl": 0.5,
+   "p36blk": 0.9,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     12
+    ],
+    [
+     "Steals (per 36)",
+     12
+    ],
+    [
+     "Rebounding (per 36)",
+     12
+    ],
+    [
+     "Assist to turnover",
+     19
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 112,
@@ -6199,7 +11824,60 @@
    "tp": null,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 9,
+   "mp": 20.8,
+   "gsc": 6.5,
+   "tov": 1.1,
+   "ts": 52.7,
+   "efg": 51.0,
+   "tpar": 0.0,
+   "ftr": 13.7,
+   "ato": 0.5,
+   "tpa": 0,
+   "tpm": 0,
+   "fta": 7,
+   "p36pts": 11.0,
+   "p36reb": 10.0,
+   "p36ast": 1.0,
+   "p36stl": 1.3,
+   "p36blk": 3.3,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Blocks (per 36)",
+     81
+    ],
+    [
+     "Turnovers (per 36)",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     0
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     2
+    ],
+    [
+     "Scoring (pts per 36)",
+     4
+    ],
+    [
+     "True shooting %",
+     6
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 113,
@@ -6258,7 +11936,56 @@
    "tp": 24.1,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 18.7,
+   "gsc": 4.3,
+   "tov": 1.9,
+   "ts": 49.5,
+   "efg": 42.1,
+   "tpar": 46.0,
+   "ftr": 57.1,
+   "ato": 0.53,
+   "tpa": 29,
+   "tpm": 7,
+   "fta": 36,
+   "p36pts": 15.0,
+   "p36reb": 7.9,
+   "p36ast": 1.9,
+   "p36stl": 1.2,
+   "p36blk": 1.5,
+   "p36to": 3.7
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     85
+    ]
+   ],
+   "weak": [
+    [
+     "True shooting %",
+     0
+    ],
+    [
+     "Turnovers (per 36)",
+     2
+    ],
+    [
+     "3-point %",
+     7
+    ],
+    [
+     "Assist to turnover",
+     17
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Jordan Scott",
@@ -6309,7 +12036,64 @@
    "tp": 35.1,
    "lg": "NCAA"
   },
-  "sv": 18
+  "sv": 18,
+  "adv": {
+   "g": 9,
+   "mp": 27.1,
+   "gsc": 10.2,
+   "tov": 1.0,
+   "ts": 56.1,
+   "efg": 54.2,
+   "tpar": 52.1,
+   "ftr": 23.9,
+   "ato": 2.11,
+   "tpa": 37,
+   "tpm": 13,
+   "fta": 17,
+   "p36pts": 13.0,
+   "p36reb": 7.8,
+   "p36ast": 2.8,
+   "p36stl": 1.9,
+   "p36blk": 2.2,
+   "p36to": 1.3
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     98
+    ],
+    [
+     "Blocks (per 36)",
+     95
+    ],
+    [
+     "Assist to turnover",
+     84
+    ],
+    [
+     "Steals (per 36)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     16
+    ],
+    [
+     "Scoring (pts per 36)",
+     16
+    ],
+    [
+     "Free throw %",
+     28
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 115,
@@ -6323,8 +12107,8 @@
   "age": 21.1,
   "espn": 31,
   "br": null,
-  "cbs": 26,
-  "ndr": 21,
+  "cbs": 13,
+  "ndr": 49,
   "note": "Long, versatile defender who guards up and down. Hit 34.9% from three after Feb. 4.",
   "swing": "Not creative with the ball. Needs to threaten off the dribble.",
   "boom": "Jaden McDaniels",
@@ -6332,8 +12116,8 @@
   "bust": "Matisse Thybulle",
   "stats": "2025-26 (Fr.): 6.4 PPG, 3.8 RPG, 1.1 APG, 32.3 3P% on 3.5 attempts, 30 starts. Shot 40%+ at FC Barcelona on low volume.",
   "outlets": 6,
-  "consensus": 34.2,
-  "delta": -80.8,
+  "consensus": 36.7,
+  "delta": -78.3,
   "depth": "Starting wing (Ball Durham, CBS, SI). Duke five: Caleb Foster, John Blackwell, Sarr, Boumtje-Boumtje, Ngongba.",
   "prev": "2025-26 (Fr.): 6.4 PPG, 3.8 RPG, 1.1 APG, 32.3 3P% on 3.5 attempts, 30 starts. Shot 40%+ at FC Barcelona on low volume.",
   "outlook": "Ball Durham: could be a breakout star, reshaped his body and his shot. SI: if the three gets near 40% he is in lottery talks.",
@@ -6366,7 +12150,52 @@
    "tp": 29.0,
    "lg": "NCAA"
   },
-  "sv": 42
+  "sv": 42,
+  "adv": {
+   "g": 10,
+   "mp": 27.0,
+   "gsc": 9.0,
+   "tov": 1.8,
+   "ts": 61.1,
+   "efg": 56.2,
+   "tpar": 47.7,
+   "ftr": 61.5,
+   "ato": 1.28,
+   "tpa": 31,
+   "tpm": 9,
+   "fta": 40,
+   "p36pts": 13.5,
+   "p36reb": 5.5,
+   "p36ast": 3.1,
+   "p36stl": 2.0,
+   "p36blk": 0.9,
+   "p36to": 2.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     86
+    ],
+    [
+     "Steals (per 36)",
+     82
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     11
+    ],
+    [
+     "Scoring (pts per 36)",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 116,
@@ -6420,7 +12249,68 @@
    "tp": 33.3,
    "lg": "NCAA"
   },
-  "sv": 54
+  "sv": 54,
+  "adv": {
+   "g": 11,
+   "mp": 28.8,
+   "gsc": 10.1,
+   "tov": 1.4,
+   "ts": 57.9,
+   "efg": 51.0,
+   "tpar": 41.2,
+   "ftr": 44.1,
+   "ato": 0.2,
+   "tpa": 42,
+   "tpm": 14,
+   "fta": 45,
+   "p36pts": 16.0,
+   "p36reb": 8.1,
+   "p36ast": 0.3,
+   "p36stl": 1.7,
+   "p36blk": 1.1,
+   "p36to": 1.7
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Free throw %",
+     90
+    ],
+    [
+     "Turnovers (per 36)",
+     87
+    ],
+    [
+     "Steals (per 36)",
+     77
+    ],
+    [
+     "3-point volume (3PA rate)",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     0
+    ],
+    [
+     "Assist to turnover",
+     2
+    ],
+    [
+     "True shooting %",
+     21
+    ],
+    [
+     "Blocks (per 36)",
+     21
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 117,
@@ -6474,7 +12364,64 @@
    "tp": 14.3,
    "lg": "NCAA"
   },
-  "sv": 80
+  "sv": 80,
+  "adv": {
+   "g": 11,
+   "mp": 30.0,
+   "gsc": 12.0,
+   "tov": 1.4,
+   "ts": 56.1,
+   "efg": 53.1,
+   "tpar": 29.2,
+   "ftr": 44.8,
+   "ato": 1.4,
+   "tpa": 28,
+   "tpm": 4,
+   "fta": 43,
+   "p36pts": 14.1,
+   "p36reb": 8.4,
+   "p36ast": 2.3,
+   "p36stl": 0.4,
+   "p36blk": 3.9,
+   "p36to": 1.6
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Blocks (per 36)",
+     94
+    ],
+    [
+     "Turnovers (per 36)",
+     88
+    ],
+    [
+     "Assist to turnover",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     0
+    ],
+    [
+     "Steals (per 36)",
+     2
+    ],
+    [
+     "True shooting %",
+     13
+    ],
+    [
+     "Scoring (pts per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 118,
@@ -6489,16 +12436,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 40,
   "note": "Wing prospect at UNC. FanSided ranks him 23rd. He dropped out of B/R's November mock.",
   "swing": "Minutes on a new-look UNC roster. ESPN does not rank him in its top 100.",
   "boom": "Tobias Harris",
   "proj": "Harrison Ingram",
   "bust": "Julian Phillips",
   "stats": "HS senior (Sierra Canyon, 30-1, CIF Open Division state champs): 16.0 PPG, 7.2 RPG. 2026 CIF Open Division Player of the Year and McDonald's All-American. 26 pts in the regional final vs Harvard-Westlake. 2025 Nike EYBL (Vegas Elite): 20.5 PPG, 11.4 RPG, 52% FG, 42% from three (247Sports).",
-  "outlets": 2,
-  "consensus": 36.5,
-  "delta": -81.5,
+  "outlets": 3,
+  "consensus": 37.7,
+  "delta": -80.3,
   "depth": "Top reserve at F (CBS, Sept 2026).",
   "prev": "HS senior (Sierra Canyon, 30-1, CIF Open Division state champs): 16.0 PPG, 7.2 RPG. 2026 CIF Open Division Player of the Year and McDonald's All-American. 26 pts in the regional final vs Harvard-Westlake. 2025 Nike EYBL (Vegas Elite): 20.5 PPG, 11.4 RPG, 52% FG, 42% from three (247Sports).",
   "outlook": "Yahoo: one of three UNC bench players to watch.",
@@ -6534,7 +12481,68 @@
    "tp": 37.8,
    "lg": "NCAA"
   },
-  "sv": 45
+  "sv": 45,
+  "adv": {
+   "g": 9,
+   "mp": 24.0,
+   "gsc": 7.7,
+   "tov": 1.0,
+   "ts": 51.9,
+   "efg": 50.0,
+   "tpar": 52.9,
+   "ftr": 22.9,
+   "ato": 1.0,
+   "tpa": 37,
+   "tpm": 14,
+   "fta": 16,
+   "p36pts": 13.3,
+   "p36reb": 10.2,
+   "p36ast": 1.5,
+   "p36stl": 0.7,
+   "p36blk": 1.3,
+   "p36to": 1.5
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     95
+    ],
+    [
+     "3-point volume (3PA rate)",
+     84
+    ],
+    [
+     "Turnovers (per 36)",
+     82
+    ],
+    [
+     "Blocks (per 36)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     9
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     11
+    ],
+    [
+     "Steals (per 36)",
+     11
+    ],
+    [
+     "Free throw %",
+     15
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 119,
@@ -6548,7 +12556,7 @@
   "age": 18.5,
   "espn": null,
   "br": null,
-  "cbs": 28,
+  "cbs": null,
   "ndr": null,
   "note": "Smooth big wing with deep range and the size to shoot over defenders. Makes the game look easy. Playing his best ball in Big Ten play: 12.3 points in 22 minutes over three league games.",
   "swing": "Frame and spacing. CBS: needs muscle on a 6-10, 195 frame and a knockdown jumper. Maryland's double-big lineup (Buljan 8-26 from three, Payne zero career threes) means a tough shot diet. Could be a multi-year college player.",
@@ -6556,9 +12564,9 @@
   "proj": "Nikola Jovic",
   "bust": "Kevin Knox",
   "stats": "HS senior (Blake): ankle injury limited him to a few games, returned for the state title run (school's first). Sophomore year: 22.5 PPG, 7.3 RPG, 3.0 APG, 2.8 SPG.",
-  "outlets": 3,
-  "consensus": 30.7,
-  "delta": -88.3,
+  "outlets": 2,
+  "consensus": 32.0,
+  "delta": -87.0,
   "depth": "Projected starter at the 3 in a double-big lineup, or the 4 if Buzz Williams goes three guards (CBS, Sept 2026).",
   "prev": "HS senior (Blake): ankle injury limited him to a few games, returned for the state title run (school's first). Sophomore year: 22.5 PPG, 7.3 RPG, 3.0 APG, 2.8 SPG.",
   "outlook": "Testudo Times: Maryland's second highest-rated recruit ever behind Diamond Stone. Data flag: no fan-site starting-lineup projection found yet.",
@@ -6593,7 +12601,60 @@
    "tp": 25.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 17.4,
+   "gsc": 4.4,
+   "tov": 1.1,
+   "ts": 49.2,
+   "efg": 48.4,
+   "tpar": 25.0,
+   "ftr": 32.8,
+   "ato": 1.5,
+   "tpa": 16,
+   "tpm": 4,
+   "fta": 21,
+   "p36pts": 13.6,
+   "p36reb": 5.1,
+   "p36ast": 3.4,
+   "p36stl": 0.8,
+   "p36blk": 0.9,
+   "p36to": 2.3
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     73
+    ],
+    [
+     "Assist to turnover",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Free throw %",
+     0
+    ],
+    [
+     "Rebounding (per 36)",
+     5
+    ],
+    [
+     "True shooting %",
+     14
+    ],
+    [
+     "Steals (per 36)",
+     14
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 120,
@@ -6647,7 +12708,60 @@
    "tp": 45.8,
    "lg": "NCAA"
   },
-  "sv": 93
+  "sv": 93,
+  "adv": {
+   "g": 10,
+   "mp": 25.9,
+   "gsc": 11.5,
+   "tov": 1.0,
+   "ts": 70.4,
+   "efg": 70.1,
+   "tpar": 33.3,
+   "ftr": 41.7,
+   "ato": 2.6,
+   "tpa": 24,
+   "tpm": 11,
+   "fta": 30,
+   "p36pts": 16.7,
+   "p36reb": 5.8,
+   "p36ast": 3.6,
+   "p36stl": 1.4,
+   "p36blk": 0.8,
+   "p36to": 1.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "True shooting %",
+     95
+    ],
+    [
+     "Assist to turnover",
+     93
+    ],
+    [
+     "3-point %",
+     91
+    ],
+    [
+     "Turnovers (per 36)",
+     91
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     16
+    ],
+    [
+     "Free throw %",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 121,
@@ -6701,7 +12815,68 @@
    "tp": 36.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 29.6,
+   "gsc": 11.9,
+   "tov": 2.8,
+   "ts": 69.4,
+   "efg": 64.0,
+   "tpar": 29.3,
+   "ftr": 72.0,
+   "ato": 0.89,
+   "tpa": 22,
+   "tpm": 8,
+   "fta": 54,
+   "p36pts": 16.7,
+   "p36reb": 8.6,
+   "p36ast": 3.0,
+   "p36stl": 1.7,
+   "p36blk": 0.4,
+   "p36to": 3.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     95
+    ],
+    [
+     "True shooting %",
+     89
+    ],
+    [
+     "Rebounding (per 36)",
+     77
+    ],
+    [
+     "Steals (per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     14
+    ],
+    [
+     "Blocks (per 36)",
+     18
+    ],
+    [
+     "Assist to turnover",
+     23
+    ],
+    [
+     "3-point volume (3PA rate)",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 122,
@@ -6755,7 +12930,52 @@
    "tp": 22.2,
    "lg": "NCAA"
   },
-  "sv": 62
+  "sv": 62,
+  "adv": {
+   "g": 10,
+   "mp": 26.6,
+   "gsc": 11.1,
+   "tov": 1.4,
+   "ts": 64.0,
+   "efg": 63.8,
+   "tpar": 13.0,
+   "ftr": 50.7,
+   "ato": 1.21,
+   "tpa": 9,
+   "tpm": 2,
+   "fta": 35,
+   "p36pts": 14.6,
+   "p36reb": 8.7,
+   "p36ast": 2.3,
+   "p36stl": 2.0,
+   "p36blk": 1.6,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Steals (per 36)",
+     94
+    ],
+    [
+     "Turnovers (per 36)",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Free throw %",
+     14
+    ],
+    [
+     "Scoring (pts per 36)",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 123,
@@ -6809,7 +13029,56 @@
    "tp": 34.2,
    "lg": "NCAA"
   },
-  "sv": 70
+  "sv": 70,
+  "adv": {
+   "g": 11,
+   "mp": 25.8,
+   "gsc": 12.7,
+   "tov": 1.3,
+   "ts": 64.3,
+   "efg": 59.3,
+   "tpar": 39.2,
+   "ftr": 27.8,
+   "ato": 2.86,
+   "tpa": 38,
+   "tpm": 13,
+   "fta": 27,
+   "p36pts": 17.7,
+   "p36reb": 6.8,
+   "p36ast": 5.1,
+   "p36stl": 2.0,
+   "p36blk": 0.5,
+   "p36to": 1.8
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Free throw %",
+     95
+    ],
+    [
+     "Rebounding (per 36)",
+     80
+    ],
+    [
+     "Turnovers (per 36)",
+     80
+    ],
+    [
+     "Blocks (per 36)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     17
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Karter Knox",
@@ -6863,7 +13132,60 @@
    "tp": 33.3,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 25.7,
+   "gsc": 11.7,
+   "tov": 1.6,
+   "ts": 62.6,
+   "efg": 58.3,
+   "tpar": 40.8,
+   "ftr": 30.1,
+   "ato": 1.0,
+   "tpa": 42,
+   "tpm": 14,
+   "fta": 31,
+   "p36pts": 20.5,
+   "p36reb": 9.2,
+   "p36ast": 2.2,
+   "p36stl": 1.0,
+   "p36blk": 0.6,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Free throw %",
+     88
+    ],
+    [
+     "Rebounding (per 36)",
+     82
+    ],
+    [
+     "True shooting %",
+     73
+    ],
+    [
+     "Scoring (pts per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     20
+    ],
+    [
+     "Passing (ast per 36)",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 125,
@@ -6877,7 +13199,7 @@
   "age": 19.7,
   "espn": null,
   "br": null,
-  "cbs": 15,
+  "cbs": 17,
   "ndr": null,
   "note": "Big-time tools. Runs the floor, faces up, and the shot has improved. Could defend 1 through 5.",
   "swing": "Path to minutes. CBS: in a dogfight with Boumtje-Boumtje to start at the 4 and competing with Belmont transfer Drew Scharnowski off the bench. Can he be a one-and-done lottery pick without being a focal point?",
@@ -6886,8 +13208,8 @@
   "bust": "Mouhamed Gueye",
   "stats": "2025 Adidas 3SSB: 15.4 PPG, 7.3 RPG, 2.6 BPG.",
   "outlets": 4,
-  "consensus": 24.5,
-  "delta": -100.5,
+  "consensus": 25.0,
+  "delta": -100.0,
   "depth": "Top reserve (CBS, Sept 2026). Battling Joaquim Boumtje-Boumtje at the 4. B/R: 'likely too raw to play regularly ahead of Ngongba and Boumtje-Boumtje.'",
   "prev": "2025 Adidas 3SSB: 15.4 PPG, 7.3 RPG, 2.6 BPG.",
   "outlook": "Hoops HQ / Scheyer: 7-footer who can guard 1-5, elite shooting range and handle. ESPN: role is the question behind Ngongba and Boumtje-Boumtje.",
@@ -6923,7 +13245,64 @@
    "tp": 25.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 8,
+   "mp": 9.4,
+   "gsc": 3.9,
+   "tov": 0.2,
+   "ts": 51.4,
+   "efg": 51.9,
+   "tpar": 46.2,
+   "ftr": 19.2,
+   "ato": 2.0,
+   "tpa": 12,
+   "tpm": 3,
+   "fta": 5,
+   "p36pts": 13.9,
+   "p36reb": 10.1,
+   "p36ast": 1.9,
+   "p36stl": 1.0,
+   "p36blk": 5.3,
+   "p36to": 1.0
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Blocks (per 36)",
+     100
+    ],
+    [
+     "Turnovers (per 36)",
+     98
+    ],
+    [
+     "Assist to turnover",
+     94
+    ],
+    [
+     "3-point volume (3PA rate)",
+     87
+    ]
+   ],
+   "weak": [
+    [
+     "True shooting %",
+     2
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     6
+    ],
+    [
+     "Scoring (pts per 36)",
+     21
+    ]
+   ],
+   "small": true
+  }
  },
  {
   "rank": 126,
@@ -6937,7 +13316,7 @@
   "age": 19.6,
   "espn": null,
   "br": null,
-  "cbs": null,
+  "cbs": 14,
   "ndr": null,
   "note": "Enormous frame with passing flashes.",
   "swing": "Defensive discipline has to earn him minutes with Kelvin Sampson.",
@@ -6945,9 +13324,9 @@
   "proj": "Jahlil Okafor",
   "bust": "Trey Jemison",
   "stats": "2025-26 (Iowa United Prep): season averages not published. McDonald's All-American. 13 pts, 17 reb, 2 blk in a four-overtime game vs Wasatch. No. 1 center nationally (On3, 247).",
-  "outlets": 1,
-  "consensus": 53.0,
-  "delta": -73.0,
+  "outlets": 2,
+  "consensus": 33.5,
+  "delta": -92.5,
   "depth": "Reserve C, about 15 mpg (CBS). Houston starts Delrecco Gillespie and JoJo Tugler at the 4 and 5. Slimmed down to handle Houston's coverages. Elite on the glass.",
   "prev": "2025-26 (Iowa United Prep): season averages not published. McDonald's All-American. 13 pts, 17 reb, 2 blk in a four-overtime game vs Wasatch. No. 1 center nationally (On3, 247).",
   "outlook": "B/R: enormous 7-0, 280 frame with passing flashes.",
@@ -6978,7 +13357,56 @@
    "tp": null,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 15.0,
+   "gsc": 4.9,
+   "tov": 0.9,
+   "ts": 70.9,
+   "efg": 71.4,
+   "tpar": 0.0,
+   "ftr": 42.9,
+   "ato": 0.8,
+   "tpa": 0,
+   "tpm": 0,
+   "fta": 15,
+   "p36pts": 12.9,
+   "p36reb": 7.4,
+   "p36ast": 1.7,
+   "p36stl": 0.7,
+   "p36blk": 2.0,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "True shooting %",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     0
+    ],
+    [
+     "Scoring (pts per 36)",
+     10
+    ],
+    [
+     "Rebounding (per 36)",
+     13
+    ],
+    [
+     "Free throw %",
+     18
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 127,
@@ -7032,7 +13460,68 @@
    "tp": 25.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 6,
+   "mp": 30.7,
+   "gsc": 17.2,
+   "tov": 1.5,
+   "ts": 56.2,
+   "efg": 52.6,
+   "tpar": 28.6,
+   "ftr": 34.7,
+   "ato": 3.56,
+   "tpa": 28,
+   "tpm": 7,
+   "fta": 34,
+   "p36pts": 24.8,
+   "p36reb": 2.9,
+   "p36ast": 6.3,
+   "p36stl": 2.3,
+   "p36blk": 0.0,
+   "p36to": 1.8
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     93
+    ],
+    [
+     "Assist to turnover",
+     85
+    ],
+    [
+     "Turnovers (per 36)",
+     80
+    ],
+    [
+     "Passing (ast per 36)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "Rebounding (per 36)",
+     9
+    ],
+    [
+     "Free throw %",
+     11
+    ],
+    [
+     "3-point %",
+     11
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 128,
@@ -7048,16 +13537,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 46,
   "note": "6-1 sophomore at Baylor. 16.1 points, 4.2 rebounds and 4.7 assists a game.",
   "swing": "Size and finishing.",
   "boom": "Jaden Ivey",
   "proj": "Collin Gillespie",
   "bust": "Markus Howard",
   "stats": "Sophomore. Stats above are his 2026-27 season.",
-  "outlets": 2,
-  "consensus": 52.5,
-  "delta": -75.5,
+  "outlets": 3,
+  "consensus": 50.3,
+  "delta": -77.7,
   "depth": "10 games, 28.5 minutes.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -7086,7 +13575,64 @@
    "tp": 32.3,
    "lg": "NCAA"
   },
-  "sv": 57
+  "sv": 57,
+  "adv": {
+   "g": 10,
+   "mp": 28.4,
+   "gsc": 12.7,
+   "tov": 1.3,
+   "ts": 51.8,
+   "efg": 49.3,
+   "tpar": 45.6,
+   "ftr": 32.4,
+   "ato": 3.62,
+   "tpa": 62,
+   "tpm": 20,
+   "fta": 44,
+   "p36pts": 20.4,
+   "p36reb": 5.3,
+   "p36ast": 6.0,
+   "p36stl": 1.9,
+   "p36blk": 0.1,
+   "p36to": 1.6
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Assist to turnover",
+     91
+    ],
+    [
+     "Turnovers (per 36)",
+     85
+    ],
+    [
+     "Passing (ast per 36)",
+     74
+    ]
+   ],
+   "weak": [
+    [
+     "Free throw %",
+     0
+    ],
+    [
+     "True shooting %",
+     9
+    ],
+    [
+     "Blocks (per 36)",
+     22
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     28
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 129,
@@ -7140,7 +13686,51 @@
    "tp": 35.2,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 33.8,
+   "gsc": 10.9,
+   "tov": 2.4,
+   "ts": 60.9,
+   "efg": 55.5,
+   "tpar": 42.5,
+   "ftr": 37.0,
+   "ato": 1.04,
+   "tpa": 54,
+   "tpm": 19,
+   "fta": 47,
+   "p36pts": 17.4,
+   "p36reb": 3.7,
+   "p36ast": 2.6,
+   "p36stl": 0.5,
+   "p36blk": 0.4,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [],
+   "weak": [
+    [
+     "Steals (per 36)",
+     2
+    ],
+    [
+     "Assist to turnover",
+     7
+    ],
+    [
+     "Passing (ast per 36)",
+     13
+    ],
+    [
+     "Rebounding (per 36)",
+     17
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 130,
@@ -7194,7 +13784,56 @@
    "tp": 38.7,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 34.8,
+   "gsc": 14.7,
+   "tov": 2.7,
+   "ts": 58.0,
+   "efg": 53.7,
+   "tpar": 46.3,
+   "ftr": 31.3,
+   "ato": 2.8,
+   "tpa": 62,
+   "tpm": 24,
+   "fta": 42,
+   "p36pts": 16.6,
+   "p36reb": 5.5,
+   "p36ast": 7.9,
+   "p36stl": 1.6,
+   "p36blk": 0.3,
+   "p36to": 2.8
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     91
+    ],
+    [
+     "3-point volume (3PA rate)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     22
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     24
+    ],
+    [
+     "Scoring (pts per 36)",
+     26
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 131,
@@ -7248,7 +13887,64 @@
    "tp": 41.7,
    "lg": "NCAA"
   },
-  "sv": 85
+  "sv": 85,
+  "adv": {
+   "g": 10,
+   "mp": 27.4,
+   "gsc": 12.4,
+   "tov": 1.7,
+   "ts": 56.7,
+   "efg": 50.0,
+   "tpar": 35.6,
+   "ftr": 52.5,
+   "ato": 3.18,
+   "tpa": 36,
+   "tpm": 15,
+   "fta": 53,
+   "p36pts": 18.5,
+   "p36reb": 5.3,
+   "p36ast": 7.1,
+   "p36stl": 1.2,
+   "p36blk": 0.3,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     87
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     85
+    ],
+    [
+     "Assist to turnover",
+     80
+    ],
+    [
+     "3-point %",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     15
+    ],
+    [
+     "Free throw %",
+     27
+    ],
+    [
+     "True shooting %",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 132,
@@ -7302,7 +13998,64 @@
    "tp": 28.1,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 28.6,
+   "gsc": 11.4,
+   "tov": 2.0,
+   "ts": 51.8,
+   "efg": 47.4,
+   "tpar": 47.4,
+   "ftr": 39.3,
+   "ato": 0.75,
+   "tpa": 64,
+   "tpm": 18,
+   "fta": 53,
+   "p36pts": 20.6,
+   "p36reb": 8.1,
+   "p36ast": 1.9,
+   "p36stl": 2.3,
+   "p36blk": 0.3,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Steals (per 36)",
+     91
+    ],
+    [
+     "Scoring (pts per 36)",
+     73
+    ],
+    [
+     "Rebounding (per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     7
+    ],
+    [
+     "Assist to turnover",
+     11
+    ],
+    [
+     "Passing (ast per 36)",
+     16
+    ],
+    [
+     "3-point %",
+     27
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 133,
@@ -7370,7 +14123,7 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": 23,
+  "ndr": 25,
   "note": "Wildly athletic forward with strength and elite bounce. Constant threat at the rim.",
   "swing": "Zero made threes in 2025-26 and 13 mpg in the ABA League. Athleticism alone keeps him in the first round for now.",
   "boom": "Brandon Clarke",
@@ -7378,8 +14131,8 @@
   "bust": "Chimezie Metu",
   "stats": "2025-26 (age 17, injury-hit): ABA 4.1 PPG, 2.6 RPG in 13.0 mpg over 14 games, 48.9 FG%. MVP at ANGT and Basketball Without Borders. Zero made threes.",
   "outlets": 3,
-  "consensus": 34.3,
-  "delta": -99.7,
+  "consensus": 35.0,
+  "delta": -99.0,
   "depth": "Back at Cedevita Olimpija for a second season. The ABA League's opening round (Sept 25-27) was called off over a referee dispute, so no 2026-27 league games yet. B/R expects a bigger senior-team role.",
   "prev": "2025-26 (age 17, injury-hit): ABA 4.1 PPG, 2.6 RPG in 13.0 mpg over 14 games, 48.9 FG%. MVP at ANGT and Basketball Without Borders. Zero made threes.",
   "outlook": "Taking the Charge (David Hein): 'the French star prospect hopes for a better campaign after dealing with an injury last season.'",
@@ -7430,16 +14183,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 48,
   "note": "6-8 shooting wing. Can handle and run some offense. NextGen EuroLeague All-Star Five, BWB Global in LA.",
   "swing": "Health first, then minutes. He needs a real role on a Betclic ELITE playoff team in the second half to give scouts adult tape. If he gets it, the shooting and size make him a second-round to late-first name. If not, he is a 2028 prospect.",
   "boom": "Bojan Bogdanovic",
   "proj": "Cedi Osman",
   "bust": "Jordan Nwora",
   "stats": "2025-26 (Chalon U21, France): 18.6 PPG, 7.0 RPG, 2.5 APG, 2.0 SPG, 1.5 TOV, 44.4 FG%, 37.4% from three (68-182), 74.4 FT% in 26 games (RealGM). About 57.6 TS% by my math.",
-  "outlets": 1,
-  "consensus": 47.0,
-  "delta": -88.0,
+  "outlets": 2,
+  "consensus": 47.5,
+  "delta": -87.5,
   "depth": "Out with a thigh hematoma since September. When healthy he is a young wing behind veterans on a Chalon team that is unbeaten at home. Grandison holds his roster spot until Dec 30.",
   "prev": "2025-26 French U21 (Espoirs ELITE), 26 GP: 18.6 pts, 7.0 reb, 2.5 ast, 2.0 stl, 44.4 FG%, 37.4% from three on 7.0 attempts, 74.4 FT%. Career high 37 at Boulazac (Apr 11, 2026). NextGen EuroLeague (Belgrade): 16.3 pts, 5.5 reb, 2 ast in about 20 minutes vs Efes, Zvezda, Maccabi and Partizan juniors, All-Star Five. Pro: 3 Jeep Elite games (3.1 min, 0 pts) and 1 French Cup game (6 pts, 2-4 from three). 2024-25: 4 U21 games, 3.3 pts. Played the 2025 U19 World Cup for Switzerland (1.0 steal a game) when the Swiss beat France in the Round of 16.",
   "outlook": "B/R No. 38 (Sept). Swiss outlets (watson.ch) call him the next Swiss player in line for the NBA after Sefolosha, Capela and Kyshawn George, all Chalon products. Picked Chalon's pro contract over NCAA interest that included BYU, Nebraska, Texas and South Carolina.",
@@ -7477,8 +14230,8 @@
   "age": 18.9,
   "espn": null,
   "br": null,
-  "cbs": 12,
-  "ndr": 25,
+  "cbs": 23,
+  "ndr": 42,
   "note": "Shooter with size and length (7'3\" wingspan per NDR). Covers ground and blocks shots as a help defender.",
   "swing": "CBS: can he improve his handle, become a menacing defender, and how competitive is he? The shooting at 6-8 is already the draw.",
   "boom": "Michael Porter Jr.",
@@ -7486,8 +14239,8 @@
   "bust": "Jake LaRavia",
   "stats": "HS senior (Western Reserve Academy): 24.9 PPG, 7.9 RPG, 2.3 APG, 47 FG%, 35 3P%. 20+ PPG on 2025 Adidas 3SSB (Indiana Elite). 7'3\" wingspan. Ohio State's highest-ranked recruit since Sullinger. 3SSB exact: 22.1 PPG, 5.7 RPG, 2.2 APG, 1.9 BPG, 1.6 SPG.",
   "outlets": 4,
-  "consensus": 19.0,
-  "delta": -117.0,
+  "consensus": 26.0,
+  "delta": -110.0,
   "depth": "Starting wing. Diebler (first practice): freshmen are 'jumping higher, moving faster, playing stronger. Anthony's a great example of that.' Exhibitions: Cincinnati Oct 7, Butler Oct 25.",
   "prev": "HS senior (Western Reserve Academy): 24.9 PPG, 7.9 RPG, 2.3 APG, 47 FG%, 35 3P%. 20+ PPG on 2025 Adidas 3SSB (Indiana Elite). 7'3\" wingspan. Ohio State's highest-ranked recruit since Sullinger. 3SSB exact: 22.1 PPG, 5.7 RPG, 2.2 APG, 1.9 BPG, 1.6 SPG.",
   "outlook": "Hoops HQ / Diebler: size, skill and athleticism give him unique versatility and he should be impactful right away.",
@@ -7522,7 +14275,60 @@
    "tp": 28.9,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 17.9,
+   "gsc": 4.1,
+   "tov": 0.7,
+   "ts": 46.6,
+   "efg": 42.2,
+   "tpar": 65.5,
+   "ftr": 29.3,
+   "ato": 0.57,
+   "tpa": 38,
+   "tpm": 11,
+   "fta": 17,
+   "p36pts": 12.3,
+   "p36reb": 7.2,
+   "p36ast": 0.8,
+   "p36stl": 1.4,
+   "p36blk": 0.6,
+   "p36to": 1.4
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     95
+    ],
+    [
+     "Turnovers (per 36)",
+     91
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     2
+    ],
+    [
+     "Passing (ast per 36)",
+     2
+    ],
+    [
+     "True shooting %",
+     7
+    ],
+    [
+     "Scoring (pts per 36)",
+     9
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 137,
@@ -7537,16 +14343,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": 16,
+  "ndr": null,
   "note": "High-flying wing, great cutter, 6'9.5\" wingspan. CBS: 'it's going to be hard to keep Toure off the floor.' Chiseled 6-5, 200 frame and takes defense seriously.",
   "swing": "Jumper. CBS and B/R agree: if the shot pops, he is a one-and-done prospect. Starts the year pushing Wilkinson at the 2.",
   "boom": "Kelly Oubre Jr.",
   "proj": "Derrick Jones Jr.",
   "bust": "Ziaire Williams",
   "stats": "Bahamas tour: 16 pts, 10 reb, 4 blk, 2 stl in his debut. 15 pts, 3 reb, 3 ast vs Carleton. 7 dunks, tied for team lead. HS senior (Notre Dame-West Haven): 24.6 PPG, 7.0 RPG, 3.0 APG, 2.0 SPG.",
-  "outlets": 3,
-  "consensus": 36.0,
-  "delta": -101.0,
+  "outlets": 2,
+  "consensus": 46.0,
+  "delta": -91.0,
   "depth": "Second unit per CBS, pushing Jeremiah Wilkinson at the 2 with his defense.",
   "prev": "Bahamas tour: 16 pts, 10 reb, 4 blk, 2 stl in his debut. 15 pts, 3 reb, 3 ast vs Carleton. 7 dunks, tied for team lead. HS senior (Notre Dame-West Haven): 24.6 PPG, 7.0 RPG, 3.0 APG, 2.0 SPG.",
   "outlook": "Hogs on SI: elite athleticism, odd to see him outside the starting five but minutes are tight. CBS: adds defense and rebounding off the bench.",
@@ -7583,7 +14389,52 @@
    "tp": 23.1,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 11.3,
+   "gsc": 3.9,
+   "tov": 0.7,
+   "ts": 57.0,
+   "efg": 55.1,
+   "tpar": 33.3,
+   "ftr": 28.2,
+   "ato": 1.29,
+   "tpa": 13,
+   "tpm": 3,
+   "fta": 11,
+   "p36pts": 15.9,
+   "p36reb": 6.4,
+   "p36ast": 2.9,
+   "p36stl": 1.0,
+   "p36blk": 1.0,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Blocks (per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     20
+    ],
+    [
+     "Rebounding (per 36)",
+     25
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     27
+    ]
+   ],
+   "small": true
+  }
  },
  {
   "rank": 138,
@@ -7598,16 +14449,16 @@
   "espn": 27,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 37,
   "note": "ESPN has him 13th. Not in the B/R top 100. 6-5 with a 6-9 wingspan (CBS). Plays on or off the ball and already has chemistry with high school teammate Marcus Spears Jr.",
   "swing": "Big outlet split. Needs a fast start to prove ESPN right.",
   "boom": "Coby White",
   "proj": "Tre Mann",
   "bust": "Kobe Bufkin",
   "stats": "HS senior (Dynamic Prep, TX): 16.2 PPG (MaxPreps). Midseason (Naismith list): 16.3 PPG, 4.5 RPG, 3.0 APG, 1.5 SPG on a 15-1 team.",
-  "outlets": 5,
-  "consensus": 27.6,
-  "delta": -110.4,
+  "outlets": 6,
+  "consensus": 29.2,
+  "delta": -108.8,
   "depth": "Key reserve to start. Texas five (RotoWire): Isaiah Johnson, Mikey Lewis, Elyjah Freeman, David Punch, Matas Vokietaitis. CBS: Lewis could push past Goosby at the 2.",
   "prev": "HS senior (Dynamic Prep, TX): 16.2 PPG (MaxPreps). Midseason (Naismith list): 16.3 PPG, 4.5 RPG, 3.0 APG, 1.5 SPG on a 15-1 team.",
   "outlook": "RotoWire: terrific athlete with great feel, shooting development is the key. Could push to start.",
@@ -7641,7 +14492,56 @@
    "tp": 29.4,
    "lg": "NCAA"
   },
-  "sv": 24
+  "sv": 24,
+  "adv": {
+   "g": 10,
+   "mp": 26.4,
+   "gsc": 6.3,
+   "tov": 2.1,
+   "ts": 47.9,
+   "efg": 42.5,
+   "tpar": 28.3,
+   "ftr": 30.0,
+   "ato": 2.0,
+   "tpa": 17,
+   "tpm": 5,
+   "fta": 18,
+   "p36pts": 8.9,
+   "p36reb": 7.0,
+   "p36ast": 5.7,
+   "p36stl": 2.0,
+   "p36blk": 0.3,
+   "p36to": 2.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     85
+    ]
+   ],
+   "weak": [
+    [
+     "Scoring (pts per 36)",
+     2
+    ],
+    [
+     "True shooting %",
+     4
+    ],
+    [
+     "3-point volume (3PA rate)",
+     15
+    ],
+    [
+     "Turnovers (per 36)",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 139,
@@ -7655,7 +14555,7 @@
   "age": 19.3,
   "espn": null,
   "br": null,
-  "cbs": null,
+  "cbs": 27,
   "ndr": null,
   "note": "2025 Nike EYBL MVP and back-to-back Peach Jam champ. Physical inside-out scorer with an improving perimeter game.",
   "swing": "Summer production says starter. CBS says sixth man. Minutes decide whether B/R (5th) or ESPN (outside 60) is right.",
@@ -7663,9 +14563,9 @@
   "proj": "Jae Crowder",
   "bust": "Cody Martin",
   "stats": "Bahamas tour (4-0, started all four): 16 pts and 3 stl, 17 pts and 6 reb, 15 pts and 13 reb, then 24 pts on 10-13 FG with 6 reb and 6 ast. About 18 PPG. 2025 Nike EYBL MVP: 21.9 PPG, 7.2 RPG, 3.1 APG.",
-  "outlets": 2,
-  "consensus": 30.0,
-  "delta": -109.0,
+  "outlets": 3,
+  "consensus": 29.0,
+  "delta": -110.0,
   "depth": "Started all four Bahamas games, but CBS (Sept 2026) projects him as a second-unit wing. Muurinen's clearance takes away the extra frontcourt minutes CBS mentioned.",
   "prev": "Bahamas tour (4-0, started all four): 16 pts and 3 stl, 17 pts and 6 reb, 15 pts and 13 reb, then 24 pts on 10-13 FG with 6 reb and 6 ast. About 18 PPG. 2025 Nike EYBL MVP: 21.9 PPG, 7.2 RPG, 3.1 APG.",
   "outlook": "Hogs on SI: most physically gifted player on the roster at 6-6, 230, a mismatch driving the paint. CBS: should add scoring off the bench.",
@@ -7701,7 +14601,52 @@
    "tp": 38.5,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 19.7,
+   "gsc": 5.0,
+   "tov": 0.7,
+   "ts": 53.8,
+   "efg": 47.4,
+   "tpar": 33.3,
+   "ftr": 43.6,
+   "ato": 1.14,
+   "tpa": 13,
+   "tpm": 5,
+   "fta": 17,
+   "p36pts": 9.1,
+   "p36reb": 7.9,
+   "p36ast": 1.5,
+   "p36stl": 1.6,
+   "p36blk": 0.7,
+   "p36to": 1.3
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     98
+    ],
+    [
+     "Free throw %",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Scoring (pts per 36)",
+     2
+    ],
+    [
+     "Passing (ast per 36)",
+     9
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 140,
@@ -7755,7 +14700,68 @@
    "tp": 22.7,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 33.1,
+   "gsc": 13.0,
+   "tov": 2.0,
+   "ts": 55.2,
+   "efg": 45.2,
+   "tpar": 32.6,
+   "ftr": 53.3,
+   "ato": 1.09,
+   "tpa": 44,
+   "tpm": 10,
+   "fta": 72,
+   "p36pts": 18.2,
+   "p36reb": 6.9,
+   "p36ast": 2.4,
+   "p36stl": 1.5,
+   "p36blk": 0.6,
+   "p36to": 2.2
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Blocks (per 36)",
+     93
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     87
+    ],
+    [
+     "Rebounding (per 36)",
+     83
+    ],
+    [
+     "Free throw %",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     5
+    ],
+    [
+     "Passing (ast per 36)",
+     7
+    ],
+    [
+     "Assist to turnover",
+     9
+    ],
+    [
+     "True shooting %",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 141,
@@ -7809,7 +14815,68 @@
    "tp": 31.0,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 35.9,
+   "gsc": 11.2,
+   "tov": 1.5,
+   "ts": 50.1,
+   "efg": 47.4,
+   "tpar": 50.0,
+   "ftr": 19.0,
+   "ato": 1.4,
+   "tpa": 58,
+   "tpm": 18,
+   "fta": 22,
+   "p36pts": 12.6,
+   "p36reb": 9.7,
+   "p36ast": 2.1,
+   "p36stl": 1.3,
+   "p36blk": 1.0,
+   "p36to": 1.5
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     91
+    ],
+    [
+     "Turnovers (per 36)",
+     82
+    ],
+    [
+     "3-point volume (3PA rate)",
+     73
+    ],
+    [
+     "Blocks (per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     9
+    ],
+    [
+     "Scoring (pts per 36)",
+     11
+    ],
+    [
+     "True shooting %",
+     20
+    ],
+    [
+     "Passing (ast per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 142,
@@ -7863,7 +14930,64 @@
    "tp": null,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 28.0,
+   "gsc": 10.3,
+   "tov": 2.8,
+   "ts": 71.9,
+   "efg": 68.9,
+   "tpar": 0.0,
+   "ftr": 34.4,
+   "ato": 0.75,
+   "tpa": 0,
+   "tpm": 0,
+   "fta": 21,
+   "p36pts": 13.0,
+   "p36reb": 13.1,
+   "p36ast": 2.7,
+   "p36stl": 0.4,
+   "p36blk": 1.5,
+   "p36to": 3.6
+  },
+  "sw": {
+   "grp": "bigs",
+   "n": 53,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     92
+    ],
+    [
+     "True shooting %",
+     87
+    ],
+    [
+     "Free throw %",
+     82
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     0
+    ],
+    [
+     "Steals (per 36)",
+     2
+    ],
+    [
+     "Turnovers (per 36)",
+     6
+    ],
+    [
+     "Scoring (pts per 36)",
+     12
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 143,
@@ -7917,7 +15041,64 @@
    "tp": 41.2,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 12,
+   "mp": 27.3,
+   "gsc": 12.7,
+   "tov": 1.4,
+   "ts": 65.6,
+   "efg": 61.8,
+   "tpar": 33.3,
+   "ftr": 27.5,
+   "ato": 3.18,
+   "tpa": 34,
+   "tpm": 14,
+   "fta": 28,
+   "p36pts": 16.5,
+   "p36reb": 3.8,
+   "p36ast": 5.9,
+   "p36stl": 3.4,
+   "p36blk": 0.3,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Steals (per 36)",
+     96
+    ],
+    [
+     "True shooting %",
+     83
+    ],
+    [
+     "Assist to turnover",
+     80
+    ],
+    [
+     "Free throw %",
+     75
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     15
+    ],
+    [
+     "Rebounding (per 36)",
+     20
+    ],
+    [
+     "Scoring (pts per 36)",
+     24
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Cayden Boozer",
@@ -7971,7 +15152,60 @@
    "tp": 36.4,
    "lg": "NCAA"
   },
-  "sv": 71
+  "sv": 71,
+  "adv": {
+   "g": 10,
+   "mp": 23.2,
+   "gsc": 9.1,
+   "tov": 1.6,
+   "ts": 60.2,
+   "efg": 53.3,
+   "tpar": 18.3,
+   "ftr": 40.0,
+   "ato": 2.62,
+   "tpa": 11,
+   "tpm": 4,
+   "fta": 24,
+   "p36pts": 13.2,
+   "p36reb": 6.4,
+   "p36ast": 6.5,
+   "p36stl": 2.0,
+   "p36blk": 0.0,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Free throw %",
+     82
+    ],
+    [
+     "Passing (ast per 36)",
+     80
+    ],
+    [
+     "Rebounding (per 36)",
+     76
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "3-point volume (3PA rate)",
+     4
+    ],
+    [
+     "Scoring (pts per 36)",
+     7
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 145,
@@ -8031,17 +15265,17 @@
   "age": 21.4,
   "espn": null,
   "br": null,
-  "cbs": null,
-  "ndr": null,
+  "cbs": 26,
+  "ndr": 38,
   "note": "Big playmaking wing. UNC offense will run through him. Broke his wrist in mid-November and has missed five games. Expected out about two months, though UNC hopes for an early return.",
   "swing": "Separation, finishing, and very low steal/block rates flag athletic limits.",
   "boom": "Hedo Turkoglu",
   "proj": "Dalano Banton",
   "bust": "Deividas Sirvydis",
   "stats": "2025-26 (Fr., Virginia Tech): 12.1 PPG, 4.6 APG, 3.1 RPG in 31 games.",
-  "outlets": 1,
-  "consensus": 52.0,
-  "delta": -94.0,
+  "outlets": 3,
+  "consensus": 38.7,
+  "delta": -107.3,
   "depth": "Starting guard/point-forward for UNC.",
   "prev": "2025-26 (Fr., Virginia Tech): 12.1 PPG, 4.6 APG, 3.1 RPG in 31 games.",
   "outlook": "CBS: valuable point-forward archetype. UNC's ceiling depends on Able and Avdalas making a Year 2 jump.",
@@ -8073,7 +15307,64 @@
    "lg": "NCAA"
   },
   "inj": "Broken wrist, out since mid-November",
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 4,
+   "mp": 23.8,
+   "gsc": 5.6,
+   "tov": 2.5,
+   "ts": 46.6,
+   "efg": 43.8,
+   "tpar": 31.2,
+   "ftr": 46.9,
+   "ato": 1.5,
+   "tpa": 10,
+   "tpm": 2,
+   "fta": 15,
+   "p36pts": 13.6,
+   "p36reb": 5.3,
+   "p36ast": 5.7,
+   "p36stl": 1.1,
+   "p36blk": 0.4,
+   "p36to": 3.8
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     98
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     75
+    ],
+    [
+     "Assist to turnover",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     5
+    ],
+    [
+     "Free throw %",
+     5
+    ],
+    [
+     "True shooting %",
+     7
+    ],
+    [
+     "Rebounding (per 36)",
+     7
+    ]
+   ],
+   "small": true
+  }
  },
  {
   "rank": 147,
@@ -8127,7 +15418,48 @@
    "tp": null,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 8,
+   "mp": 22.0,
+   "gsc": 8.1,
+   "tov": 1.5,
+   "ts": 57.7,
+   "efg": 50.9,
+   "tpar": 0.0,
+   "ftr": 63.2,
+   "ato": 1.25,
+   "tpa": 0,
+   "tpm": 0,
+   "fta": 36,
+   "p36pts": 17.2,
+   "p36reb": 7.4,
+   "p36ast": 3.1,
+   "p36stl": 1.0,
+   "p36blk": 0.6,
+   "p36to": 2.5
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     89
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     0
+    ],
+    [
+     "Steals (per 36)",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 148,
@@ -8181,7 +15513,68 @@
    "tp": 23.1,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 27.9,
+   "gsc": 9.5,
+   "tov": 0.9,
+   "ts": 55.8,
+   "efg": 46.7,
+   "tpar": 28.9,
+   "ftr": 44.4,
+   "ato": 2.89,
+   "tpa": 26,
+   "tpm": 6,
+   "fta": 40,
+   "p36pts": 15.5,
+   "p36reb": 3.9,
+   "p36ast": 3.4,
+   "p36stl": 1.4,
+   "p36blk": 0.1,
+   "p36to": 1.2
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     96
+    ],
+    [
+     "Free throw %",
+     91
+    ],
+    [
+     "Assist to turnover",
+     72
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     7
+    ],
+    [
+     "Scoring (pts per 36)",
+     15
+    ],
+    [
+     "3-point volume (3PA rate)",
+     20
+    ],
+    [
+     "Blocks (per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 149,
@@ -8293,7 +15686,60 @@
    "tp": 24.4,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 25.1,
+   "gsc": 6.1,
+   "tov": 1.2,
+   "ts": 45.8,
+   "efg": 40.8,
+   "tpar": 51.7,
+   "ftr": 37.9,
+   "ato": 1.33,
+   "tpa": 45,
+   "tpm": 11,
+   "fta": 33,
+   "p36pts": 13.3,
+   "p36reb": 7.7,
+   "p36ast": 2.3,
+   "p36stl": 1.0,
+   "p36blk": 0.3,
+   "p36to": 1.7
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     77
+    ],
+    [
+     "Turnovers (per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "True shooting %",
+     2
+    ],
+    [
+     "Blocks (per 36)",
+     7
+    ],
+    [
+     "3-point %",
+     12
+    ],
+    [
+     "Steals (per 36)",
+     20
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 151,
@@ -8347,7 +15793,64 @@
    "tp": 27.5,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 9,
+   "mp": 23.7,
+   "gsc": 10.5,
+   "tov": 1.9,
+   "ts": 52.0,
+   "efg": 47.9,
+   "tpar": 33.3,
+   "ftr": 25.8,
+   "ato": 2.06,
+   "tpa": 40,
+   "tpm": 11,
+   "fta": 31,
+   "p36pts": 23.5,
+   "p36reb": 3.9,
+   "p36ast": 5.9,
+   "p36stl": 1.9,
+   "p36blk": 0.5,
+   "p36to": 2.9
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     83
+    ],
+    [
+     "Blocks (per 36)",
+     78
+    ],
+    [
+     "Passing (ast per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "True shooting %",
+     11
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     13
+    ],
+    [
+     "Turnovers (per 36)",
+     20
+    ],
+    [
+     "Rebounding (per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "name": "Cole Cloer",
@@ -8398,7 +15901,64 @@
    "tp": 30.6,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 10,
+   "mp": 19.3,
+   "gsc": 4.3,
+   "tov": 0.7,
+   "ts": 49.8,
+   "efg": 44.5,
+   "tpar": 76.6,
+   "ftr": 29.7,
+   "ato": 0.86,
+   "tpa": 49,
+   "tpm": 15,
+   "fta": 19,
+   "p36pts": 13.4,
+   "p36reb": 5.0,
+   "p36ast": 1.1,
+   "p36stl": 0.6,
+   "p36blk": 0.7,
+   "p36to": 1.3
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     100
+    ],
+    [
+     "Turnovers (per 36)",
+     98
+    ],
+    [
+     "Free throw %",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     2
+    ],
+    [
+     "Steals (per 36)",
+     5
+    ],
+    [
+     "Passing (ast per 36)",
+     5
+    ],
+    [
+     "True shooting %",
+     18
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 153,
@@ -8452,7 +16012,64 @@
    "tp": 7.1,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 22.7,
+   "gsc": 6.1,
+   "tov": 1.2,
+   "ts": 50.4,
+   "efg": 48.1,
+   "tpar": 26.4,
+   "ftr": 32.1,
+   "ato": 1.69,
+   "tpa": 14,
+   "tpm": 1,
+   "fta": 17,
+   "p36pts": 8.8,
+   "p36reb": 7.9,
+   "p36ast": 3.2,
+   "p36stl": 1.3,
+   "p36blk": 2.7,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Blocks (per 36)",
+     100
+    ],
+    [
+     "Assist to turnover",
+     80
+    ],
+    [
+     "Passing (ast per 36)",
+     70
+    ]
+   ],
+   "weak": [
+    [
+     "Scoring (pts per 36)",
+     0
+    ],
+    [
+     "Free throw %",
+     8
+    ],
+    [
+     "3-point volume (3PA rate)",
+     23
+    ],
+    [
+     "True shooting %",
+     23
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 154,
@@ -8510,7 +16127,60 @@
    "tp": 18.2,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 9,
+   "mp": 14.9,
+   "gsc": 3.4,
+   "tov": 0.8,
+   "ts": 60.5,
+   "efg": 64.3,
+   "tpar": 39.3,
+   "ftr": 14.3,
+   "ato": 1.0,
+   "tpa": 11,
+   "tpm": 2,
+   "fta": 4,
+   "p36pts": 9.7,
+   "p36reb": 6.4,
+   "p36ast": 1.9,
+   "p36stl": 2.1,
+   "p36blk": 1.6,
+   "p36to": 1.9
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Blocks (per 36)",
+     91
+    ],
+    [
+     "Steals (per 36)",
+     84
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     2
+    ],
+    [
+     "Scoring (pts per 36)",
+     5
+    ],
+    [
+     "Passing (ast per 36)",
+     16
+    ],
+    [
+     "Rebounding (per 36)",
+     25
+    ]
+   ],
+   "small": true
+  }
  },
  {
   "rank": 155,
@@ -8525,16 +16195,16 @@
   "espn": null,
   "br": null,
   "cbs": null,
-  "ndr": null,
+  "ndr": 51,
   "note": "B/R #49 international guard (Sept).",
   "swing": "Stat pull needed.",
   "boom": "Jordan Poole",
   "proj": "Ty Jerome",
   "bust": "Frank Ntilikina",
   "stats": "2026-27 BBL (Ulm, 3 games): 4 pts in 10 min vs Ludwigsburg, 10 pts, 5 reb, 3 ast in 22 min at Hagen, 3 pts in 21 min vs Wurzburg. About 5.7 PPG in 17.6 mpg. 2025-26 ASVEL: 6.9 PPG, 2.0 APG in the French top league, 17 EuroLeague games.",
-  "outlets": 0,
-  "consensus": null,
-  "delta": null,
+  "outlets": 1,
+  "consensus": 51.0,
+  "delta": -104.0,
   "depth": "Rotation PG at ratiopharm Ulm (listed 6-5 / 1.95 m). Ulm signed Marvin Heckel after injuries at the point. Also plays EuroCup.",
   "prev": "2026-27 BBL (Ulm, 3 games): 4 pts in 10 min vs Ludwigsburg, 10 pts, 5 reb, 3 ast in 22 min at Hagen, 3 pts in 21 min vs Wurzburg. About 5.7 PPG in 17.6 mpg. 2025-26 ASVEL: 6.9 PPG, 2.0 APG in the French top league, 17 EuroLeague games.",
   "outlook": "B/R No. 49. Data flag: no coverage found.",
@@ -8621,7 +16291,56 @@
    "tp": 27.8,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 11,
+   "mp": 25.2,
+   "gsc": 7.8,
+   "tov": 2.6,
+   "ts": 46.5,
+   "efg": 44.5,
+   "tpar": 32.7,
+   "ftr": 17.3,
+   "ato": 2.21,
+   "tpa": 36,
+   "tpm": 10,
+   "fta": 19,
+   "p36pts": 14.3,
+   "p36reb": 4.3,
+   "p36ast": 8.3,
+   "p36stl": 2.3,
+   "p36blk": 0.3,
+   "p36to": 3.8
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     93
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     2
+    ],
+    [
+     "Free throw %",
+     2
+    ],
+    [
+     "True shooting %",
+     2
+    ],
+    [
+     "Turnovers (per 36)",
+     4
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 157,
@@ -8629,7 +16348,7 @@
   "espn": 95,
   "br": 52,
   "cbs": null,
-  "ndr": null,
+  "ndr": 50,
   "tk": null,
   "fs": 70,
   "ho": null,
@@ -8638,9 +16357,9 @@
   "bpm": null,
   "ws": "",
   "prev_rank": null,
-  "outlets": 3,
-  "consensus": 72.3,
-  "delta": -84.7,
+  "outlets": 4,
+  "consensus": 66.8,
+  "delta": -90.2,
   "prev": "",
   "move": "New on the board in the Dec 11 update.",
   "name": "Marc-Owen Fodzo Dada",
@@ -8734,7 +16453,64 @@
    "lg": "NCAA"
   },
   "age_est": true,
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 6,
+   "mp": 12.2,
+   "gsc": 3.6,
+   "tov": 0.5,
+   "ts": 45.3,
+   "efg": 41.2,
+   "tpar": 52.9,
+   "ftr": 23.5,
+   "ato": 0.33,
+   "tpa": 18,
+   "tpm": 2,
+   "fta": 8,
+   "p36pts": 16.8,
+   "p36reb": 5.4,
+   "p36ast": 0.5,
+   "p36stl": 2.5,
+   "p36blk": 0.5,
+   "p36to": 1.5
+  },
+  "sw": {
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Steals (per 36)",
+     95
+    ],
+    [
+     "3-point volume (3PA rate)",
+     84
+    ],
+    [
+     "Turnovers (per 36)",
+     82
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     0
+    ],
+    [
+     "3-point %",
+     0
+    ],
+    [
+     "True shooting %",
+     0
+    ],
+    [
+     "Passing (ast per 36)",
+     0
+    ]
+   ],
+   "small": true
+  }
  },
  {
   "name": "Deron Rippey Jr.",
@@ -8790,6 +16566,55 @@
    "tp": 16.7,
    "lg": "NCAA"
   },
-  "sv": null
+  "sv": null,
+  "adv": {
+   "g": 9,
+   "mp": 11.8,
+   "gsc": 1.3,
+   "tov": 0.9,
+   "ts": 35.1,
+   "efg": 31.8,
+   "tpar": 54.5,
+   "ftr": 22.7,
+   "ato": 1.88,
+   "tpa": 12,
+   "tpm": 2,
+   "fta": 5,
+   "p36pts": 5.8,
+   "p36reb": 2.4,
+   "p36ast": 5.1,
+   "p36stl": 2.0,
+   "p36blk": 0.3,
+   "p36to": 2.7
+  },
+  "sw": {
+   "grp": "guards",
+   "n": 47,
+   "str": [
+    [
+     "3-point volume (3PA rate)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "True shooting %",
+     0
+    ],
+    [
+     "Rebounding (per 36)",
+     0
+    ],
+    [
+     "Scoring (pts per 36)",
+     0
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     7
+    ]
+   ],
+   "small": true
+  }
  }
 ]

@@ -34,6 +34,17 @@ def age_txt(p):
     return ('about ' if p.get('age_est') else '') + f"{float(p['age']):.1f}"
 
 PAGE_CSS = """
+.swl{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.swc{border-radius:999px;padding:4px 10px;font-size:13px;border:1px solid var(--line)}
+.swc b{font-family:var(--mono);font-size:12px;margin-left:4px}
+.swc.g{background:rgba(30,142,79,.10);border-color:rgba(30,142,79,.35)} .swc.g b{color:var(--up)}
+.swc.r{background:rgba(200,56,46,.08);border-color:rgba(200,56,46,.3)} .swc.r b{color:var(--down)}
+.advrow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.advrow div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.advrow span{display:block;font-family:var(--mono);font-size:10.5px;color:var(--muted)} .advrow b{font-size:17px;color:var(--navy)}
+@media (max-width:640px){.advrow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.smallwarn{background:#FFF6E5;border:1px solid #F0D9A8;border-radius:8px;padding:6px 10px;font-size:13px;color:#7A5300}
+
 .glog{width:100%;border-collapse:collapse;font-size:13px;min-width:720px}
 .glog th,.glog td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
 .glog th{font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:500;background:var(--panel)}
@@ -137,6 +148,23 @@ def stat_table(p, e):
 
 
 TIERC = {'Star': '#E2500A', 'Starter': '#1F5FA8', 'Rotation': '#1E8E4F', 'Bench': '#5A6878', 'Fringe': '#9AA6B2', 'Early career': '#7A5CC0'}
+def ordn(n):
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+def statprofile_html(p):
+    sw, a = p.get('sw'), p.get('adv')
+    if not sw or not a: return ''
+    chip = lambda lab, pc, cls: f'<span class="swc {cls}">{esc(lab)} <b>{ordn(pc)}</b></span>'
+    st = ''.join(chip(l, v, 'g') for l, v in sw['str']) or '<span class="small">Nothing in the top 30% yet.</span>'
+    wk = ''.join(chip(l, v, 'r') for l, v in sw['weak']) or '<span class="small">Nothing in the bottom 30%.</span>'
+    adv = (f'<div class="advrow"><div title="True shooting: scoring efficiency counting threes and free throws"><span>TS%</span><b>{a["ts"] if a["ts"] is not None else "-"}</b></div><div title="Effective field goal %: a three counts as 1.5 makes"><span>eFG%</span><b>{a["efg"] if a["efg"] is not None else "-"}</b></div>'
+           f'<div title="Share of his shots taken from three"><span>3PA rate</span><b>{a["tpar"] if a["tpar"] is not None else "-"}</b></div><div title="Free throw attempts per shot attempt"><span>FTA rate</span><b>{a["ftr"] if a["ftr"] is not None else "-"}</b></div>'
+           f'<div title="Assists per turnover"><span>AST/TO</span><b>{a["ato"] if a["ato"] is not None else "-"}</b></div><div title="Average game score: about 10 is an average game, 20+ is a big one"><span>Game score</span><b>{a["gsc"]}</b></div></div>')
+    warn = ('<p class="smallwarn">Small sample: under 6 games or under 15 minutes a game, so these percentiles can swing a lot.</p>' if sw.get('small') else '')
+    return ('<section class="sec"><h2>Stat profile</h2>'
+            f'<p class="small">Percentiles against the {sw["n"]} {esc(sw["grp"])} on my board with 3 or more games. Three-point % needs 15 attempts and free throw % needs 12.</p>'
+            + warn + f'<h4>Stat strengths</h4><div class="swl">{st}</div><h4>Stat weaknesses</h4><div class="swl">{wk}</div>'
+            + '<h4>Advanced</h4>' + adv + '</section>')
+
 def gamelog_html(gl):
     if not gl or not gl.get('games'): return ''
     G = gl['games']; best = max(G, key=lambda x: x['sc'])
@@ -216,6 +244,7 @@ def player_page(p, ctx):
         tp = f", {lg['tpm']}-{lg['tpa']} from three" if lg.get('tpa') else ''
         out.append(f'<div class="lastg"><b>Last game:</b> {lg["pts"]} points, {lg["reb"]} rebounds, {lg["ast"]} assists, {lg["stl"]} steals, {lg["blk"]} blocks in {lg["min"]} minutes{tp}.</div>')
     out.append('</section>')
+    out.append(statprofile_html(p))
     out.append(gamelog_html(ctx.get('GL', {}).get(p['name'])))
     # report
     if r:
@@ -281,7 +310,7 @@ def players_index(board, TEAMS, txt, iso):
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "dateModified": iso}
     out = [head(title, desc, url, 1, ld).replace('../tools/', '../tools/')]
     out.append(f'''<div class="hero"><div class="kicker">2027 NBA Draft</div><h1>Prospects</h1>
-      <p>Every player on my board with a full page: scouting report, stats, comps, outlet ranks and sources. Updated {esc(txt)}.</p></div>
+      <p>Every player on my board with a full page: scouting report, stats, game log, comps, outlet ranks and sources. Updated {esc(txt)}.</p><nav class="yrsw" aria-label="Draft year" style="display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:10px"><a href="../players/" style="padding:8px 14px;text-decoration:none;font-weight:600;background:#111;color:#fff">2027 class</a><a href="../2028/" style="padding:8px 14px;text-decoration:none;font-weight:600;color:var(--navy)">2028 class</a></nav></div>
       <div class="filters" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0"><input type="search" id="pq" placeholder="Filter by name, school or position" style="flex:1 1 240px" aria-label="Filter prospects"></div>''')
     rows = ''.join(f'<tr data-q="{esc((p["name"]+" "+p["team"]+" "+p["pos"]).lower())}"><td class="num">{p["rank"]}</td><td><span class="tier {p["tier"]}">{p["tier"]}</span></td>'
                    f'<td><a href="{slug(p["name"])}/"><b>{esc(p["name"])}</b></a></td><td>{team_tag(p["team"], TEAMS)} {esc(p["team"])}</td><td>{esc(p["pos"])}</td>'
