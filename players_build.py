@@ -11,6 +11,7 @@ TIERDESC = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': '
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
            ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession'), ('sv', 'Sam Vecenie')]
 
+import charts_build as CB
 def esc(s): return html.escape(str(s if s is not None else ''), quote=True)
 def slug(s):
     s = unicodedata.normalize('NFD', s); s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
@@ -34,6 +35,17 @@ def age_txt(p):
     return ('about ' if p.get('age_est') else '') + f"{float(p['age']):.1f}"
 
 PAGE_CSS = """
+.pctb .r{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:13.5px;margin:4px 0}
+.pctb .t{height:12px;background:var(--panel-2);border-radius:4px;overflow:hidden}.pctb .t i{display:block;height:100%;border-radius:4px}
+.pctb b{font-family:var(--mono);font-size:12px;text-align:right;color:var(--navy)}
+.pctb .t0{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10.5px;color:var(--muted)}.pctb .t0 em{font-style:normal}
+@media (max-width:520px){.pctb .r{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 28px;font-size:12.5px}}
+
+.nmrow{display:flex;gap:14px;align-items:center;min-width:0}.nmrow>div{min-width:0}.av{flex:0 0 auto;border-radius:14px}
+@media (max-width:640px){.av{width:48px;height:48px}}
+.phot{margin:0 0 12px}.phot img{max-width:100%;border-radius:10px;display:block}.phot figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+.yt{margin:0 0 12px}.yt iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}
+
 .swl{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
 .swc{border-radius:999px;padding:4px 10px;font-size:13px;border:1px solid var(--line)}
 .swc b{font-family:var(--mono);font-size:12px;margin-left:4px}
@@ -100,7 +112,7 @@ PAGE_CSS = """
 """
 TIERCOL = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#0F8B8D', 'W': '#7B61C9'}
 
-def head(title, desc, url, depth, extra_ld):
+def head(title, desc, url, depth, extra_ld, og=None):
     up = '../' * depth
     return f"""<!doctype html>
 <html lang="en">
@@ -113,7 +125,7 @@ def head(title, desc, url, depth, extra_ld):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}og-dec11.png">
+<meta property="og:image" content="{og or (SITE + 'og-dec11.png')}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -163,7 +175,7 @@ def statprofile_html(p):
     return ('<section class="sec"><h2>Stat profile</h2>'
             f'<p class="small">Percentiles against the {sw["n"]} {esc(sw["grp"])} on my board with 3 or more games. Three-point % needs 15 attempts and free throw % needs 12.</p>'
             + warn + f'<h4>Stat strengths</h4><div class="swl">{st}</div><h4>Stat weaknesses</h4><div class="swl">{wk}</div>'
-            + '<h4>Advanced</h4>' + adv + '</section>')
+            + '<h4>Every stat, percentile at his position</h4>' + CB.pct_svg(sw) + '<h4>Advanced</h4>' + adv + '</section>')
 
 def gamelog_html(gl):
     if not gl or not gl.get('games'): return ''
@@ -178,7 +190,7 @@ def gamelog_html(gl):
     return ('<section class="sec"><h2>2026-27 game log</h2>'
             f'<p class="small">Every game this season, newest first, from ESPN box scores through {esc(gl.get("thru", ""))}. '
             f'Game score (GmSc) rolls a box score into one number: about 10 is an average game, 20 or more is a big one. His average is {avg:.1f}. '
-            'His best game is highlighted.</p>'
+            'His best game is highlighted.</p>' + CB.gamescore_svg(gl) + '<p class="small" style="margin-top:2px">Game score by game, oldest to newest. Orange is his best game, the dashed line is his average. Hover a bar for the box score.</p>'
             '<div class="scrollx"><table class="glog"><thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th class="num">MIN</th>'
             '<th class="num">FG</th><th class="num">3PT</th><th class="num">FT</th><th class="num">REB</th><th class="num">AST</th>'
             '<th class="num">STL</th><th class="num">BLK</th><th class="num">TO</th><th class="num">PTS</th><th class="num">GmSc</th></tr></thead>'
@@ -220,12 +232,13 @@ def player_page(p, ctx):
             {"@type": "ListItem", "position": 1, "name": "2027 Big Board", "item": SITE},
             {"@type": "ListItem", "position": 2, "name": "Players", "item": SITE + 'players/'},
             {"@type": "ListItem", "position": 3, "name": p['name'], "item": url}]}]}
-    out = [head(title, desc, url, 2, ld)]
+    _card = os.path.exists(f'/home/claude/gsr-draft-lab/players/{s}/card.jpg')
+    out = [head(title, desc, url, 2, ld, og=(f'{SITE}players/{s}/card.jpg' if _card else None))]
     out.append(f'<div class="crumb"><a href="../../">2027 Big Board</a> › <a href="../">Players</a> › {esc(p["name"])}</div>')
     meta = ' · '.join(x for x in [esc(p['pos']), esc(p.get('ht', '')), (esc(p['wt']) + ' lbs') if p.get('wt') else '', esc(p.get('cls', '')),
                                   ('draft-night age ' + age_txt(p)) if age_txt(p) else ''] if x)
     out.append(f'''<div class="ph"><div class="rk"><small>GSR RANK</small>{p["rank"]}</div>
-      <div><h1>{esc(p["name"])}</h1>{('<div class="injb">Injured: '+esc(p["inj"])+'</div>') if p.get("inj") else ""}<div class="meta">{team_tag(p["team"], TEAMS)} <b style="color:var(--fg)">{esc(p["team"])}</b> · {meta}</div></div>
+      <div class="nmrow">{CB.avatar(p, TEAMS)}<div><h1>{esc(p["name"])}</h1>{('<div class="injb">Injured: '+esc(p["inj"])+'</div>') if p.get("inj") else ""}<div class="meta">{team_tag(p["team"], TEAMS)} <b style="color:var(--fg)">{esc(p["team"])}</b> · {meta}</div></div></div>
       <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span></div></div>''')
     cons = p.get('consensus'); delta = p.get('delta')
     mv = p.get('move') or ''
@@ -255,11 +268,12 @@ def player_page(p, ctx):
         out.append(f'<div class="grid2"><div><h4>Strengths</h4><p>{esc(r.get("str", ""))}</p></div><div><h4>Weaknesses</h4><p>{esc(r.get("weak", ""))}</p></div></div>')
         out.append(f'<h4>Swing skill</h4><p>{esc(r.get("swing", ""))}</p>')
         out.append('</section>')
+    out.append(f'<section class="sec" id="media" data-slug="{s}" hidden></section>')
     out.append(f'''<section class="sec"><h2>NBA comps</h2><div class="comps"><div><span>Ceiling</span><b>{esc(p.get("boom", ""))}</b></div>
       <div><span>Likely</span><b>{esc(p.get("proj", ""))}</b></div><div><span>Floor</span><b>{esc(p.get("bust", ""))}</b></div></div>
       {f"<p>{esc(r.get('why_comp'))}</p>" if r.get('why_comp') else ""}</section>''')
     out.append(stat_comps_html(p['name'], ctx.get('SC', {})))
-    if mv: out.append(f'<section class="sec"><h2>Board movement</h2><p>{esc(mv)}</p><p class="small">How his rank has changed across recent board updates.</p></section>')
+    if mv: out.append(f'<section class="sec"><h2>Board movement</h2><p>{esc(mv)}</p>' + CB.rank_svg(p['name'], ctx.get('HIST', {})) + '<p class="small">How his rank has changed across recent board updates.</p></section>')
     # outlets
     rows = ''.join(f'<tr><td>{n}</td><td class="num">{esc(p[k])}</td></tr>' for k, n in OUTLETS if isinstance(p.get(k), (int, float)))
     out.append('<section class="sec"><h2>Where the outlets have him</h2>' + (
@@ -288,7 +302,7 @@ def player_page(p, ctx):
                (f'<a href="../{slug(nxt["name"])}/">No. {nxt["rank"]} {esc(nxt["name"])} ›</a>' if nxt else '') + '</div>')
     out.append('</main><aside class="side">')
     out.append(f'''<div class="card"><h3>Use him in the tools</h3><div class="cta">
-      <a class="btn primary" href="../../mock/">Mock draft</a><a class="btn" href="../../bigboard/">Board builder</a><a class="btn" href="../../?p={s}">See him on the board</a><a class="btn" href="../../compare/?p={s}">Compare him</a></div></div>''')
+      <a class="btn primary" href="../../mock/">Mock draft</a><a class="btn" href="../../bigboard/">Board builder</a><a class="btn" href="../../?p={s}">See him on the board</a><a class="btn" href="../../compare/?p={s}">Compare him</a>{('<a class="btn" href="card.jpg" download="'+s+'-gsr-card.jpg">Share card</a>') if _card else ""}</div></div>''')
     def plist(title, ps):
         if not ps: return ''
         return f'<div class="card"><h3>{title}</h3>' + ''.join(
@@ -300,7 +314,7 @@ def player_page(p, ctx):
     out.append(plist(f'Also on the board from {esc(p["team"])}', mates))
     out.append('</aside></div>')
     out.append(f'<div class="pagenote">Report and rank by Gar\'s Scouting Report. Board updated {esc(txt)}. Stats from ESPN and RealGM.</div>')
-    out.append('</div>\n</body>\n</html>\n')
+    out.append(f'</div>\n<script src="../../tools/media.js?v={V}" defer></script>\n</body>\n</html>\n')
     return s, ''.join(out)
 
 def players_index(board, TEAMS, txt, iso):
@@ -401,7 +415,7 @@ def build(out_root, txt, iso):
     TEAMS = ringer_patch.TEAMS
     board = sorted(load(W + 'board_current.json', []), key=lambda p: p['rank'])
     ctx = dict(R=load(W + 'reports_all.json', {}), TEAMS=TEAMS, E=load(W + 'espn_current.json', {}),
-               LG={g['name']: g for g in load(W + 'last_games.json', [])}, SC=load(W + 'statcomps/stat_comps.json', {}), GL=load(W + 'gamelogs.json', {}), txt=txt, iso=iso, board=board,
+               LG={g['name']: g for g in load(W + 'last_games.json', [])}, SC=load(W + 'statcomps/stat_comps.json', {}), GL=load(W + 'gamelogs.json', {}), HIST=load(W + 'history.json', {}), MEDIA=load(W + 'media.json', {}), txt=txt, iso=iso, board=board,
                by_rank={p['rank']: p for p in board})
     pdir = os.path.join(out_root, 'players'); os.makedirs(pdir, exist_ok=True)
     keep = set()

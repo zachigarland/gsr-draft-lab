@@ -58,7 +58,7 @@ def run():
             if d < 0: pct = 1 - pct
             out.append((lab, round(min(max(pct, 0), 1) * 100)))
         out.sort(key=lambda x: -x[1])
-        p['sw'] = dict(grp=GN[gp], n=len(peers), str=[x for x in out if x[1] >= 70][:4], weak=[x for x in reversed(out) if x[1] <= 30][:4],
+        p['sw'] = dict(all=out, grp=GN[gp], n=len(peers), str=[x for x in out if x[1] >= 70][:4], weak=[x for x in reversed(out) if x[1] <= 30][:4],
                        small=p['adv']['g'] < 6 or p['adv']['mp'] < 15)
     json.dump(b, open(W + 'board_current.json', 'w'), indent=1, ensure_ascii=False)
     return sum(1 for p in b if p.get('adv'))

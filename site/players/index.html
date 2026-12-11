@@ -16,6 +16,17 @@
 <link rel="stylesheet" href="../tools/tools.css?v=20261211a">
 <script src="../tools/shell.js?v=20261211a" defer></script>
 <style>
+.pctb .r{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:13.5px;margin:4px 0}
+.pctb .t{height:12px;background:var(--panel-2);border-radius:4px;overflow:hidden}.pctb .t i{display:block;height:100%;border-radius:4px}
+.pctb b{font-family:var(--mono);font-size:12px;text-align:right;color:var(--navy)}
+.pctb .t0{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10.5px;color:var(--muted)}.pctb .t0 em{font-style:normal}
+@media (max-width:520px){.pctb .r{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 28px;font-size:12.5px}}
+
+.nmrow{display:flex;gap:14px;align-items:center;min-width:0}.nmrow>div{min-width:0}.av{flex:0 0 auto;border-radius:14px}
+@media (max-width:640px){.av{width:48px;height:48px}}
+.phot{margin:0 0 12px}.phot img{max-width:100%;border-radius:10px;display:block}.phot figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+.yt{margin:0 0 12px}.yt iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}
+
 .swl{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
 .swc{border-radius:999px;padding:4px 10px;font-size:13px;border:1px solid var(--line)}
 .swc b{font-family:var(--mono);font-size:12px;margin-left:4px}
