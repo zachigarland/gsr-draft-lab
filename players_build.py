@@ -7,7 +7,7 @@ W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
 V = '20261211a'
 TIERNAME = {'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
-TIERDESC = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'E': 'Drafted / G League', 'F': 'Another year in college', 'W': 'Watchlist'}
+TIERDESC = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
            ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession'), ('sv', 'Sam Vecenie')]
 
@@ -79,7 +79,7 @@ PAGE_CSS = """
   .strip{grid-template-columns:1fr 1fr}.strip>div:nth-child(3){border-left:0}.strip>div:nth-child(n+3){border-top:1px solid var(--line)}
   .grid2,.comps{grid-template-columns:1fr}.comps>div{border-left:0;border-top:1px solid var(--line)}.comps>div:first-child{border-top:0}}
 """
-TIERCOL = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#6B7A8C', 'W': '#7B61C9'}
+TIERCOL = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#0F8B8D', 'W': '#7B61C9'}
 
 def head(title, desc, url, depth, extra_ld):
     up = '../' * depth

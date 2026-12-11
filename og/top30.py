@@ -13,8 +13,8 @@ if not os.path.isdir(FONTS):
 b = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])[:30]
 try: last = json.load(open(W + 'og/last_top30.json'))
 except Exception: last = {}
-TC = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#6B7A8C', 'W': '#7B61C9'}
-TD = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'E': 'Drafted / G League', 'F': 'Another year in college', 'W': 'Watchlist'}
+TC = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#0F8B8D', 'W': '#7B61C9'}
+TD = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 e = html.escape
 def team(t):
     c = TEAMS.get(t)
