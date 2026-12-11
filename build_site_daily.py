@@ -88,10 +88,13 @@ h = h.replace(m.group(0), '<p class="note">Pick a 2027 prospect and the engine f
 # ---- header and notes ----
 sub('@NBATOPSCOUT · Draft Lab v6 · up to date Nov 13, 2026', '@NBATOPSCOUT · Draft Lab · up to date '+TXT)
 sub('Board date <b>Nov 13, 2026</b><br>Cross-checked vs <b>ESPN · B/R · FanSided (Nov)</b> and <b>CBS · NDR · Tankathon · HoopObsession (Sept)</b>',
-    'Board date <b>'+TXT+'</b><br>Cross-checked vs <b>ESPN · B/R · FanSided · NDR (Nov)</b> and <b>CBS · Tankathon · HoopObsession (Sept)</b>')
+    'Board date <b>'+TXT+'</b><br>Cross-checked vs <b>ESPN · B/R · Tankathon (Dec)</b>, <b>FanSided · NDR (Nov)</b> and <b>CBS · HoopObsession (Sept)</b>')
 sub('2026-27 college lines are ESPN team stats pages through Nov 13 (2 to 4 games), so treat them as flags, not samples.',
-    '2026-27 college lines are ESPN team stats pages through '+THRU+'. TS% is computed from ESPN shooting totals. Treat them as flags, not samples. NBA Draft Room ranks come from its Nov 11 first-round mock. Players it had inside 30 in September who fell out of that mock are left blank, and its September ranks past 30 are kept.')
+    '2026-27 college lines are ESPN team stats pages through '+THRU+'. TS% is computed from ESPN shooting totals. Treat them as flags, not samples. NBA Draft Room ranks come from its Nov 11 first-round mock. Players it had inside 30 in September who fell out of that mock are left blank, and its September ranks past 30 are kept. ESPN ranks come from Jeremy Woo\'s early-December mock, B/R from Jonathan Wasserman\'s Dec 8 two-round mock, and Tankathon from its current 60-pick mock.')
 sub('["NDR Sep",p.ndr]', '["NDR Nov",p.ndr]')
+sub('["ESPN Nov",p.espn]', '["ESPN Dec",p.espn]')
+sub('["B/R Nov",p.br]', '["B/R Dec",p.br]')
+sub('["TK Sep",p.tk]', '["TK Dec",p.tk]')
 sub('<h4>November move</h4>', '<h4>Move since Nov 18</h4>')
 
 sub('<div class="sub">5 new adds, watchlist included</div>', '<div class="sub">Watchlist included. New adds: Ethan Brown and Johann Grünloh</div>')
