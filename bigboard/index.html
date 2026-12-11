@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../tools/tools.css?v=20261125d">
+<link rel="stylesheet" href="../tools/tools.css?v=20261211a">
 <style>
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:18px;align-items:start;margin-top:16px}
 @media (max-width:900px){.layout{grid-template-columns:1fr}}
@@ -85,8 +85,8 @@
   <div class="pagenote">Gar's Scouting Report · "Gar" shows where the player sits on my board, and the arrow shows how far you moved him. Consensus averages ESPN, B/R, CBS and NBADraftRoom.</div>
 </div>
 
-<script src="../tools/shell.js?v=20261125d" defer></script>
-<script src="../tools/tools.js?v=20261125d"></script>
+<script src="../tools/shell.js?v=20261211a" defer></script>
+<script src="../tools/tools.js?v=20261211a"></script>
 <script>
 (async function(){
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -111,7 +111,7 @@ function rowHTML(it, idx, rank){
   let diff = "";
   if(!p.custom){ const d = p.rank - rank; diff = `<span class="diff ${d>0?"up":d<0?"down":"small"}">Gar ${p.rank}${d? (d>0?" ▲"+d:" ▼"+(-d)) :""}</span>`; }
   return `<div class="it" data-i="${idx}"><div class="rk" data-i="${idx}" title="Tap to type a new rank">${rank}</div><div class="handle" aria-label="Drag ${GSR.esc(p.name)}">⠿</div>${GSR.schoolTag(p.team)}
-    <div><div class="pname">${GSR.esc(p.name)}</div><div class="pmeta">${GSR.esc(p.pos||"")}${p.ht?" · "+GSR.esc(p.ht):""}${p.age!=null?" · age "+GSR.ageTxt(p):""}${p.team?" · "+GSR.esc(p.team):""}</div>${GSR.statLine(p)?`<div class="sline">${GSR.statLine(p)}</div>`:""}</div>
+    <div><div class="pname">${GSR.esc(p.name)}${GSR.injTag(p)}</div><div class="pmeta">${GSR.esc(p.pos||"")}${p.ht?" · "+GSR.esc(p.ht):""}${p.age!=null?" · age "+GSR.ageTxt(p):""}${p.team?" · "+GSR.esc(p.team):""}</div>${GSR.statLine(p)?`<div class="sline">${GSR.statLine(p)}</div>`:""}</div>
     <div class="acts">${diff}${VIEW?"":`<button class="ib" data-a="up" data-i="${idx}" aria-label="Move up">▲</button><button class="ib" data-a="dn" data-i="${idx}" aria-label="Move down">▼</button><button class="ib" data-a="del" data-i="${idx}" aria-label="Remove from board">✕</button>`}</div></div>`;
 }
 function renderList(){
@@ -126,7 +126,7 @@ function renderList(){
 function renderPool(){
   const on = onBoard(), q = $("#q").value.toLowerCase();
   const list = [...BOARD, ...S.customs].filter(p=>!on.has(p.id)).filter(p=>!q||p.name.toLowerCase().includes(q)||(p.team||"").toLowerCase().includes(q));
-  $("#pool").innerHTML = list.map(p=>`<div class="pr">${GSR.schoolTag(p.team)}<div><div class="pname">${GSR.esc(p.name)}</div><div class="pmeta">${p.custom?"Your add":"Gar "+p.rank} · ${GSR.esc(p.pos||"")}${p.team?" · "+GSR.esc(p.team):""}</div></div><button class="btn" data-id="${p.id}" ${VIEW?"disabled":""}>Add</button></div>`).join("")
+  $("#pool").innerHTML = list.map(p=>`<div class="pr">${GSR.schoolTag(p.team)}<div><div class="pname">${GSR.esc(p.name)}${GSR.injTag(p)}</div><div class="pmeta">${p.custom?"Your add":"Gar "+p.rank} · ${GSR.esc(p.pos||"")}${p.team?" · "+GSR.esc(p.team):""}</div></div><button class="btn" data-id="${p.id}" ${VIEW?"disabled":""}>Add</button></div>`).join("")
     || `<div class="small">${q?"No matches.":"Every player is on your board."}</div>`;
   $$("#pool button").forEach(b=>b.onclick=()=>{ S.items.push({k:"p",id:b.dataset.id}); save(); render(); GSR.toast("Added to the bottom of your board"); });
 }

@@ -236,6 +236,7 @@ GSR.loadBoard = async function(){
   board.sort((a,b)=>a.rank-b.rank);
   return board;
 };
+GSR.injTag = p => p && p.inj ? `<span class="injt" title="${String(p.inj).replace(/"/g,"&quot;")}">INJ</span>` : "";
 GSR.schoolTag = function(team){
   const c = (GSR.TEAMCOL||{})[team];
   if(!c) return `<span class="tm" style="background:#E6EBF1;color:#33414F">${(team||"").slice(0,4).toUpperCase()}</span>`;

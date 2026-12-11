@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../tools/tools.css?v=20261125d">
+<link rel="stylesheet" href="../tools/tools.css?v=20261211a">
 <style>
 .setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:end}
 .layout{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:16px;align-items:start;margin-top:16px}
@@ -211,8 +211,8 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
 </div>
 
 <dialog class="pm" id="pmodal" aria-label="Prospect"></dialog>
-<script src="../tools/shell.js?v=20261125d" defer></script>
-<script src="../tools/tools.js?v=20261125d"></script>
+<script src="../tools/shell.js?v=20261211a" defer></script>
+<script src="../tools/tools.js?v=20261211a"></script>
 <script>
 (async function(){
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -277,7 +277,7 @@ function renderPicks(){
   $("#picks").innerHTML = M.order.map((o,k)=>{
     const p = M.picks[k] ? P(M.picks[k]) : null, clock = k===cur() && !M.view;
     return (k===30?`<div class="r2">Round 2 <span class="small">· all 30 teams, worst record first</span></div>`:"") + `<div class="pi ${clock?"clock":""} ${isMine(k)&&M.team!=="ALL"?"mine":""}"><div class="n">${o.pick}</div><div><button class="tbtn" data-team="${o.owner}" title="See ${GSR.teamName(o.owner)}" aria-label="See ${GSR.teamName(o.owner)} roster and picks">${GSR.nbaChip(o.owner)}</button></div>
-      <div>${p ? `<div class="pname"><button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>${valueTag(k,p)}</div>${(M.notes||{})[k]?`<div class="pnote">“${GSR.esc(M.notes[k])}”</div>`:""}<div class="pmeta">${GSR.schoolTag(p.team)} ${GSR.esc(p.pos||"")}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`
+      <div>${p ? `<div class="pname"><button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>${GSR.injTag(p)}${valueTag(k,p)}</div>${(M.notes||{})[k]?`<div class="pnote">“${GSR.esc(M.notes[k])}”</div>`:""}<div class="pmeta">${GSR.schoolTag(p.team)} ${GSR.esc(p.pos||"")}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`
         : `<div class="empty">${clock?"On the clock":GSR.teamName(o.owner)}${o.owner!==o.orig?` · via ${o.orig}`:""}</div>`}</div>
       <div>${p && !M.view ? `<button class="redo" data-k="${k}" title="Redo from pick ${o.pick}" aria-label="Redo from pick ${o.pick}">↺</button>`:""}</div></div>`;
   }).join("");
@@ -322,7 +322,7 @@ function renderAvail(){
   const can = !M.view && cur()<total() && isMine(cur());
   const onTeam = cur()<total() ? M.order[cur()].owner : null;
   $("#avail").innerHTML = list.slice(0,120).map(p=>`<div class="pr"><div class="rk">${p.custom?"+":p.rank}</div><span class="tier ${p.tier||"X"}">${p.tier||"?"}</span>${GSR.schoolTag(p.team)}
-    <div><div class="pname">${p.custom?GSR.esc(p.name):`<button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>`}${!M.view && onTeam && GSR.needFit(NEEDS,onTeam,p.grp)===2?`<span class="fits">fills top need</span>`:""}</div><div class="pmeta">${GSR.esc(p.pos||"")}${p.ht?" · "+GSR.esc(p.ht):""}${p.age!=null?" · age "+GSR.ageTxt(p):""}${p.team?" · "+GSR.esc(p.team):""}</div>${GSR.statLine(p)?`<div class="sline">${GSR.statLine(p)}</div>`:""}</div>
+    <div><div class="pname">${p.custom?GSR.esc(p.name):`<button class="plink" data-pid="${p.id}">${GSR.esc(p.name)}</button>${GSR.injTag(p)}`}${!M.view && onTeam && GSR.needFit(NEEDS,onTeam,p.grp)===2?`<span class="fits">fills top need</span>`:""}</div><div class="pmeta">${GSR.esc(p.pos||"")}${p.ht?" · "+GSR.esc(p.ht):""}${p.age!=null?" · age "+GSR.ageTxt(p):""}${p.team?" · "+GSR.esc(p.team):""}</div>${GSR.statLine(p)?`<div class="sline">${GSR.statLine(p)}</div>`:""}</div>
     <div style="text-align:right">${p.custom?"":`<div class="cons">cons ${Math.round(p.cons)}</div>`}${p.custom?"":`<button class="btn bio" data-bio="${p.id}" aria-label="${GSR.esc(p.name)} bio">Bio</button>`}<button class="btn primary draft" data-id="${p.id}" ${can?"":"disabled"}>Draft</button></div></div>`).join("") || `<div class="small">No players match.</div>`;
   $$("#avail .draft").forEach(b=>b.onclick=()=>draft(b.dataset.id));
   wireLinks("#avail");
@@ -425,7 +425,7 @@ function openAllTeams(){
   const teams = Object.keys(by).sort((a,b)=>by[a][0].k-by[b][0].k);
   d.innerHTML = `<div class="ph"><div><div class="big">Every team's picks</div><div class="sub">${cur()} of ${total()} picks made</div></div><button class="x" aria-label="Close">×</button></div>
     <div class="pb"><div class="allt">${teams.map(t=>`<div class="at"><div class="row" style="gap:6px"><button class="tbtn" data-team="${t}">${GSR.nbaChip(t)}</button><b>${GSR.teamName(t)}</b></div><ol>${by[t].map(({o,k})=>{ const p=M.picks[k]?P(M.picks[k]):null;
-      return `<li><b>${o.pick}</b>${p?`<button class="plink" data-pid="${p.id}">${e(p.name)}</button> <span class="small">${e(p.pos||"")}</span>`:`<span class="small">${k===cur()?"On the clock":"Still to come"}</span>`}</li>`; }).join("")}</ol></div>`).join("")}</div></div>
+      return `<li><b>${o.pick}</b>${p?`<button class="plink" data-pid="${p.id}">${e(p.name)}</button>${GSR.injTag(p)} <span class="small">${e(p.pos||"")}</span>`:`<span class="small">${k===cur()?"On the clock":"Still to come"}</span>`}</li>`; }).join("")}</ol></div>`).join("")}</div></div>
     <div class="pf"><button class="btn" data-close>Close</button></div>`;
   d.querySelectorAll("[data-close],.x").forEach(b=>b.onclick=()=>d.close());
   d.querySelectorAll(".plink").forEach(b=>b.onclick=()=>{ d.close(); openProspect(b.dataset.pid); });
@@ -451,13 +451,13 @@ function renderTeam(){
     ${nd?`<div class="needline">Needs: ${nd.order.slice(0,2).map((g,i)=>`<span class="need n${i+1}">${GSR.GRP[g]}</span>`).join(" ")}</div>`:""}
     <h4>Picks in this mock</h4>
     ${mine.length ? mine.map(({o,k})=>{ const p = M.picks[k] ? P(M.picks[k]) : null;
-      return `<div class="mp ${k===cur()?"next":""}"><div class="n">${o.pick}</div><div>${p?`<div class="pname"><button class="plink" data-pid="${p.id}">${e(p.name)}</button>${valueTag(k,p)}</div><div class="pmeta">${GSR.schoolTag(p.team)} ${e(p.pos||"")}${p.custom?"":" · my No. "+p.rank}</div>`
+      return `<div class="mp ${k===cur()?"next":""}"><div class="n">${o.pick}</div><div>${p?`<div class="pname"><button class="plink" data-pid="${p.id}">${e(p.name)}</button>${GSR.injTag(p)}${valueTag(k,p)}</div><div class="pmeta">${GSR.schoolTag(p.team)} ${e(p.pos||"")}${p.custom?"":" · my No. "+p.rank}</div>`
         : `<div class="empty small">${k===cur()?"On the clock now":"Still to come"}</div>`}</div><div class="small">${o.owner!==o.orig?"via "+o.orig:""}</div></div>`; }).join("")
       : `<div class="small">${inDraft.includes(t)?"":"No picks in this draft."}</div>`}
     ${showRoster?"":`<button class="btn" id="tvroster" style="margin-top:10px">Show ${GSR.esc(GSR.NBA[t]?GSR.NBA[t][1]:t)} roster</button>`}
     ${showRoster?`<h4>Current roster${ROST?` <span style="text-transform:none;letter-spacing:0">· ESPN, games through ${new Date(ROST.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:""}</h4>
     ${ROST ? `<div class="scrollx"><table class="tbl rtbl"><tr><th>Player</th><th>Pos</th><th class="num">Age</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th></tr>
-      ${rookies.map(({x,p})=>`<tr class="rook"><td><button class="plink" data-pid="${p.id}">${e(p.name)}</button><span class="rk-tag">No. ${x.o.pick}</span></td><td>${e(p.pos||"")}</td><td class="num">${p.age!=null?(+p.age).toFixed(1):""}</td><td class="num" colspan="3"><span class="small">2027 pick</span></td></tr>`).join("")}
+      ${rookies.map(({x,p})=>`<tr class="rook"><td><button class="plink" data-pid="${p.id}">${e(p.name)}</button>${GSR.injTag(p)}<span class="rk-tag">No. ${x.o.pick}</span></td><td>${e(p.pos||"")}</td><td class="num">${p.age!=null?(+p.age).toFixed(1):""}</td><td class="num" colspan="3"><span class="small">2027 pick</span></td></tr>`).join("")}
       ${roster.map(r=>`<tr><td title="${e(r.h)}, ${r.g} games, ${r.m} min a game">${e(r.n)}</td><td>${e(r.p)}</td><td class="num">${r.a!=null?Math.floor(r.a):""}</td><td class="num">${r.pts}</td><td class="num">${r.reb}</td><td class="num">${r.ast}</td></tr>`).join("")}</table></div>
       <div class="small" style="margin-top:6px">Everyone who has played for them this season, sorted by minutes. Per-game points, rebounds and assists. Players who have not played yet do not show up.</div>`
       : `<div class="small">Rosters did not load. Try a refresh.</div>`}${!WIDE.matches?`<button class="btn" id="tvhide" style="margin-top:8px">Hide roster</button>`:""}`:""}`;
