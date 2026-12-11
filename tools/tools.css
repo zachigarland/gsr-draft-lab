@@ -1,7 +1,7 @@
 :root{
   --ink:#FFFFFF; --panel:#F6F8FB; --panel-2:#EDF1F6; --line:#DCE3EB; --navy:#0B2239; --blue:#1F5FA8;
   --fg:#0E1A26; --muted:#5A6878; --accent:#E2500A; --accent-soft:rgba(226,80,10,.09);
-  --tA:#E2500A; --tB:#1F5FA8; --tC:#2E8B57; --tD:#B07D2B; --tE:#0F8B8D; --tF:#6B7A8C; --tW:#7B61C9;
+  --tA:#E2500A; --tB:#1F5FA8; --tC:#2E8B57; --tD:#B07D2B; --tE:#0F8B8D; --tF:#0F8B8D; --tW:#7B61C9;
   --up:#1E8E4F; --down:#C8382E;
   --display:"Bebas Neue","Oswald",Impact,"Arial Narrow",sans-serif;
   --body:"Barlow","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
