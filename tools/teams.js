@@ -98,5 +98,47 @@ async function trackerPage(){
       return `<tr><td>${G.nbaChip(t)} <a class="tlink" href="../teams/${t.toLowerCase()}/">${G.teamName(t)}</a></td><td class="num">${(M.cnt1[t]/N).toFixed(1)}</td><td class="num">${(M.cnt2[t]/N).toFixed(1)}</td>
         <td class="small">${firsts.map(z=>`No. ${z.s.toFixed(0)}${z.o!==t?" via "+z.o:""}${z.p<0.95?` (${pct(z.p)})`:""}`).join(", ")||"None"}</td></tr>`; }).join("");
 }
-window.GSRTeams = {teamPage, indexPage, trackerPage};
+
+function needsFromRosters(R){
+  const ageW = a => a==null?0.7 : a<=24?1 : a<=27?0.85 : a<=30?0.6 : 0.35;
+  const S={}, players={};
+  for(const [t,list] of Object.entries(R.teams||{})){ if(!G.NBA[t]) continue;
+    for(const x of list){ if((x.m||0)*(x.g||0)<20*1) continue;
+      const g = x.p==="G" ? "G" : x.p==="C" ? "B" : ((x.reb||0)/Math.max(x.m||1,1)*36>=8 ? "B" : "W");
+      const val = Math.max(0,(x.pts||0)+(x.reb||0)+1.5*(x.ast||0))*(x.g||0)*ageW(x.a);
+      (S[t] ||= {G:0,W:0,B:0})[g]+=val; ((players[t] ||= {G:[],W:[],B:[]})[g]).push([x.n,val]); } }
+  const L={G:0,W:0,B:0}, teams=Object.keys(S); teams.forEach(t=>["G","W","B"].forEach(g=>L[g]+=S[t][g]/teams.length));
+  const out={}; for(const t of teams){ const rel=Object.fromEntries(["G","W","B"].map(g=>[g, L[g]?S[t][g]/L[g]:1])); out[t]={rel, order:["G","W","B"].sort((a,b)=>rel[a]-rel[b])}; }
+  return out;
+}
+async function needsPage(){
+  const M = await model();
+  let NR = await G.loadNeeds(); let R = {teams:{}};
+  try{ R = await fetch(G.BASE+"tools/rosters.json",{cache:"no-cache"}).then(r=>r.json()); }catch(e){}
+  let needs = NR && NR.needs, src = NR && NR.live ? "ESPN live stats" : "ESPN stats";
+  if(!needs){ needs = needsFromRosters(R); src = "ESPN box scores through "+(R.asof?new Date(R.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"}):"the last update"); }
+  let B = []; try{ B = await G.loadBoard(); }catch(e){}
+  $("#nsrc").textContent = `Standings ${M.ST.live?"live from ESPN, "+M.ST.asof:"ESPN snapshot "+M.ST.asof}. Needs from ${src}.`;
+  const firsts = t => Object.entries(M.r1).map(([o,d])=>d.by[t]?{o,p:d.by[t].n/d.n,s:d.by[t].slot/d.by[t].n}:null).filter(z=>z&&z.p>=0.25).sort((a,b)=>a.s-b.s);
+  const info = Object.keys(G.NBA).map(t=>{ const f=firsts(t); return {t, f, best: f.length?f[0].s:99}; }).sort((a,b)=>a.best-b.best);
+  const grid = $("#ngrid"); const cards = {}; grid.querySelectorAll(".ncard").forEach(c=>cards[c.dataset.t]=c);
+  for(const {t,f} of info){
+    const x = M.rec[t], nd = needs && needs[t], c = cards[t]; if(!c) continue;
+    const roster = ((R.teams||{})[t]||[]).slice().sort((a,b)=>(b.m||0)-(a.m||0)).slice(0,5);
+    const s = f.length ? f[0].s : 31, top = nd ? nd.order[0] : null;
+    let fits = B.filter(p=>(!top||p.grp===top) && p.rank>=s-4).slice(0,3); if(fits.length<3) fits = B.filter(p=>p.rank>=s-4).slice(0,3);
+    const sec = Math.round(M.cnt2[t]/N*10)/10;
+    c.dataset.conf = x ? x.conf : ""; c.dataset.first = f.length ? "1" : "";
+    c.innerHTML = `<div class="top"><h3>${G.nbaChip(t)} <a href="../teams/${t.toLowerCase()}/">${G.teamName(t)}</a></h3><span class="rec">${x?`${x.w}-${x.l} · ${ordinal(x.seed)} ${x.conf}`:""}</span></div>
+      <h4>2027 picks</h4><div class="picks">${f.length?f.map(z=>`<b>No. ${z.s.toFixed(0)}</b>${z.o!==t?` via ${z.o}`:""}${z.p<0.95?` <span class="small">(${pct(z.p)})</span>`:""}`).join(" · "):"No first-round pick projected"}${sec?` <span class="small">· ${sec} second${sec===1?"":"s"} expected</span>`:""}</div>
+      <h4>Needs</h4>${nd?nd.order.map((g,i)=>`<div class="nbar ${i===0?"top1":""}"><span>${G.GRP[g]}</span><span class="tr"><i style="width:${Math.min(100,Math.round(nd.rel[g]*60))}%"></i></span><span class="v">${Math.round(nd.rel[g]*100)}%</span></div>`).join(""):'<p class="small">Needs did not load.</p>'}
+      <h4>Core</h4><div class="core">${roster.map(r=>`${G.esc(r.n)} <span class="small">${G.esc(r.p||"")}${r.a?", "+Math.floor(r.a):""}${r.pts!=null?", "+(+r.pts).toFixed(1)+" ppg":""}</span>`).join("<br>")||"<span class='small'>Roster did not load.</span>"}</div>
+      <h4>Best fits on my board${f.length?` near No. ${Math.round(s)}`:""}</h4><div class="fits">${fits.map(p=>`<a href="../players/${p.id}/"><b>${p.rank}</b>${G.schoolTag(p.team)}<span>${G.esc(p.name)} <span class="small">${G.esc(p.pos||"")}</span></span></a>`).join("")||"<span class='small'>Board did not load.</span>"}</div>`;
+    grid.appendChild(c);
+  }
+  const st = {conf:"", own:""};
+  const apply = () => grid.querySelectorAll(".ncard").forEach(c=>{ c.hidden = (st.conf && c.dataset.conf!==st.conf) || (st.own && !c.dataset.first); });
+  for(const [id,k] of [["nconf","conf"],["nown","own"]]) document.getElementById(id).addEventListener("click",e=>{ const b=e.target.closest("button"); if(!b) return; st[k]=b.dataset.v; [...e.currentTarget.children].forEach(x=>x.setAttribute("aria-pressed", x===b)); apply(); });
+}
+window.GSRTeams = {teamPage, indexPage, trackerPage, needsPage};
 })();
