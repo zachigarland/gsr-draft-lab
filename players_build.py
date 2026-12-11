@@ -34,6 +34,14 @@ def age_txt(p):
     return ('about ' if p.get('age_est') else '') + f"{float(p['age']):.1f}"
 
 PAGE_CSS = """
+.glog{width:100%;border-collapse:collapse;font-size:13px;min-width:720px}
+.glog th,.glog td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.glog th{font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:500;background:var(--panel)}
+.glog .num{text-align:right;font-family:var(--mono)}
+.glog td.w{color:var(--up)} .glog td.l{color:var(--down)}
+.glog tr.best td{background:var(--accent-soft)}
+.glog .gsc{color:var(--navy);font-weight:600}
+
 .crumb{font-size:13px;color:var(--muted);margin:14px 0 0}
 .crumb a{color:var(--muted)}
 .ph{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:16px 0 18px;border-bottom:1px solid var(--line)}
@@ -129,6 +137,25 @@ def stat_table(p, e):
 
 
 TIERC = {'Star': '#E2500A', 'Starter': '#1F5FA8', 'Rotation': '#1E8E4F', 'Bench': '#5A6878', 'Fringe': '#9AA6B2', 'Early career': '#7A5CC0'}
+def gamelog_html(gl):
+    if not gl or not gl.get('games'): return ''
+    G = gl['games']; best = max(G, key=lambda x: x['sc'])
+    rows = ''.join(
+        f'<tr{" class=\"best\"" if x is best else ""}><td>{esc(x["d"])}</td><td>{esc(x["ha"])} {esc(x["o"])}</td><td class="{"w" if x["res"][0]=="W" else "l"}">{esc(x["res"])}</td>'
+        f'<td class="num">{x["mn"]}</td><td class="num">{x["fg"]}</td><td class="num">{x["tp"]}</td><td class="num">{x["ft"]}</td>'
+        f'<td class="num">{x["reb"]}</td><td class="num">{x["ast"]}</td><td class="num">{x["stl"]}</td><td class="num">{x["blk"]}</td>'
+        f'<td class="num">{x["to"]}</td><td class="num"><b>{x["pts"]}</b></td><td class="num gsc">{x["sc"]:.1f}</td></tr>'
+        for x in reversed(G))
+    avg = sum(x['sc'] for x in G) / len(G)
+    return ('<section class="sec"><h2>2026-27 game log</h2>'
+            f'<p class="small">Every game this season, newest first, from ESPN box scores through {esc(gl.get("thru", ""))}. '
+            f'Game score (GmSc) rolls a box score into one number: about 10 is an average game, 20 or more is a big one. His average is {avg:.1f}. '
+            'His best game is highlighted.</p>'
+            '<div class="scrollx"><table class="glog"><thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th class="num">MIN</th>'
+            '<th class="num">FG</th><th class="num">3PT</th><th class="num">FT</th><th class="num">REB</th><th class="num">AST</th>'
+            '<th class="num">STL</th><th class="num">BLK</th><th class="num">TO</th><th class="num">PTS</th><th class="num">GmSc</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div></section>')
+
 def stat_comps_html(name, SC):
     v = SC.get(name)
     if not v or v.get('status') != 'ok': return ''
@@ -174,12 +201,12 @@ def player_page(p, ctx):
       <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span></div></div>''')
     cons = p.get('consensus'); delta = p.get('delta')
     mv = p.get('move') or ''
-    mvhead = re.match(r'^(Up \d+ since Nov 18|Down \d+ since Nov 18|Holds|New)', mv)
+    mvhead = re.match(r'^(Up \d+|Down \d+|Same spot|New)', mv)
     out.append(f'''<div class="strip">
       <div><span class="lab">Gar rank</span><b>No. {p["rank"]}</b><span class="s">{TIERNAME.get(tier, tier)}: {TIERDESC.get(tier, "")}</span></div>
       <div><span class="lab">Outlet consensus</span><b>{f"{cons:.1f}" if isinstance(cons, (int, float)) else "-"}</b><span class="s">{p.get("outlets") or 0} outlets ranked him</span></div>
       <div><span class="lab">Gar vs outlets</span><b class="{"up" if (delta or 0) > 0 else "down" if (delta or 0) < 0 else ""}">{f"{delta:+.1f}" if isinstance(delta, (int, float)) else "-"}</b><span class="s">+ means I have him higher</span></div>
-      <div><span class="lab">Movement</span><b style="font-size:22px">{esc(mvhead.group(1) if mvhead else "-")}</b><span class="s">board update {esc(txt)}</span></div></div>''')
+      <div><span class="lab">Movement</span><b style="font-size:22px">{esc(mvhead.group(1) if mvhead else "-")}</b><span class="s">since the Dec 6 board</span></div></div>''')
     out.append('<div class="lay"><main>')
     # stats
     out.append('<section class="sec"><h2>2026-27 stats</h2>' + (stat_table(p, e) or '<p class="small">No 2026-27 games yet.</p>'))
@@ -189,6 +216,7 @@ def player_page(p, ctx):
         tp = f", {lg['tpm']}-{lg['tpa']} from three" if lg.get('tpa') else ''
         out.append(f'<div class="lastg"><b>Last game:</b> {lg["pts"]} points, {lg["reb"]} rebounds, {lg["ast"]} assists, {lg["stl"]} steals, {lg["blk"]} blocks in {lg["min"]} minutes{tp}.</div>')
     out.append('</section>')
+    out.append(gamelog_html(ctx.get('GL', {}).get(p['name'])))
     # report
     if r:
         out.append('<section class="sec"><h2>Scouting report</h2>')
@@ -202,7 +230,7 @@ def player_page(p, ctx):
       <div><span>Likely</span><b>{esc(p.get("proj", ""))}</b></div><div><span>Floor</span><b>{esc(p.get("bust", ""))}</b></div></div>
       {f"<p>{esc(r.get('why_comp'))}</p>" if r.get('why_comp') else ""}</section>''')
     out.append(stat_comps_html(p['name'], ctx.get('SC', {})))
-    if mv: out.append(f'<section class="sec"><h2>Board movement</h2><p>{esc(mv)}</p><p class="small">Written for the Nov 18 to 24 board update, so numbers in this note can trail the stat table above.</p></section>')
+    if mv: out.append(f'<section class="sec"><h2>Board movement</h2><p>{esc(mv)}</p><p class="small">How his rank has changed across recent board updates.</p></section>')
     # outlets
     rows = ''.join(f'<tr><td>{n}</td><td class="num">{esc(p[k])}</td></tr>' for k, n in OUTLETS if isinstance(p.get(k), (int, float)))
     out.append('<section class="sec"><h2>Where the outlets have him</h2>' + (
@@ -264,7 +292,7 @@ def players_index(board, TEAMS, txt, iso):
     return ''.join(out)
 
 def sitemap(board, iso):
-    urls = [('', 'daily'), ('2028/', 'weekly'), ('players/', 'daily'), ('stats/', 'daily'), ('compare/', 'weekly'), ('teams/', 'daily'), ('draft-picks/', 'daily'), ('mock/', 'weekly'), ('bigboard/', 'weekly'), ('lottery/', 'weekly'), ('about/', 'monthly')]
+    urls = [('', 'daily'), ('2028/', 'weekly'), ('players/', 'daily'), ('stats/', 'daily'), ('compare/', 'weekly'), ('teams/', 'daily'), ('needs/', 'daily'), ('draft-picks/', 'daily'), ('mock/', 'weekly'), ('bigboard/', 'weekly'), ('lottery/', 'weekly'), ('about/', 'monthly')]
     urls += [(f'teams/{t}/', 'daily') for t in ['atl','bos','bkn','cha','chi','cle','dal','den','det','gsw','hou','ind','lac','lal','mem','mia','mil','min','nop','nyk','okc','orl','phi','phx','por','sac','sas','tor','uta','was']]
     urls += [(f'players/{slug(p["name"])}/', 'daily') for p in board]
     body = ''.join(f'  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{iso}</lastmod>\n    <changefreq>{c}</changefreq>\n  </url>\n' for u, c in urls)
@@ -312,13 +340,14 @@ def stats_page(rows, TEAMS, txt, iso):
 .cmpbar .btn{{background:var(--accent);border-color:var(--accent);color:#fff}}
 </style>
 <div class="hero"><div class="kicker">2027 NBA Draft</div><h1>Prospect Stats</h1>
-<p>2026-27 numbers for every player on my board. Click any column to sort, filter by position, tier or league, and check up to four players to compare them. Updated {esc(txt)}.</p></div>
+<p>2026-27 numbers for every player on my board. Click any column to sort, filter by position, class, tier or league, and check up to four players to compare them. Updated {esc(txt)}.</p></div>
 <div class="sb">
   <input type="search" id="sq" placeholder="Filter by name or school" aria-label="Filter players">
   <div class="seg" id="s-pos"><button data-v="" aria-pressed="true">All</button><button data-v="G">Guards</button><button data-v="W">Wings</button><button data-v="B">Bigs</button></div>
   <div class="seg" id="s-lg"><button data-v="" aria-pressed="true">All leagues</button><button data-v="ncaa">College</button><button data-v="pro">Pro / intl</button></div>
   <div class="seg" id="s-mode"><button data-v="pg" aria-pressed="true">Per game</button><button data-v="36">Per 36</button></div>
   <div class="ctl"><label for="s-tier">Tier</label><select id="s-tier"><option value="">All tiers</option><option>A</option><option>B</option><option>C</option><option>D</option><option>F</option><option value="W">Watchlist</option></select></div>
+  <div class="ctl"><label for="s-cls">Class</label><select id="s-cls"><option value="">All classes</option><option value="Fr">Freshmen</option><option value="So">Sophomores</option><option value="Jr">Juniors</option><option value="Sr">Seniors</option><option value="Intl">International</option></select></div>
   <div class="ctl"><label for="s-min">Min games</label><select id="s-min"><option value="0">Any</option><option value="3">3+</option><option value="5" selected>5+</option><option value="8">8+</option></select></div>
 </div>""")
     head_ = '<tr><th data-k="cmp" style="cursor:default"><span class="lab">Cmp</span></th><th data-k="rank" class="num">Rank</th><th data-k="name">Player</th><th data-k="pos">Pos</th><th data-k="age" class="num">Age</th>' + \
@@ -343,7 +372,7 @@ def build(out_root, txt, iso):
     TEAMS = ringer_patch.TEAMS
     board = sorted(load(W + 'board_current.json', []), key=lambda p: p['rank'])
     ctx = dict(R=load(W + 'reports_all.json', {}), TEAMS=TEAMS, E=load(W + 'espn_current.json', {}),
-               LG={g['name']: g for g in load(W + 'last_games.json', [])}, SC=load(W + 'statcomps/stat_comps.json', {}), txt=txt, iso=iso, board=board,
+               LG={g['name']: g for g in load(W + 'last_games.json', [])}, SC=load(W + 'statcomps/stat_comps.json', {}), GL=load(W + 'gamelogs.json', {}), txt=txt, iso=iso, board=board,
                by_rank={p['rank']: p for p in board})
     pdir = os.path.join(out_root, 'players'); os.makedirs(pdir, exist_ok=True)
     keep = set()

@@ -189,7 +189,7 @@ def teams_index():
     title = "NBA Teams: 2027 Draft Picks, Lottery Odds and Needs | Gar's Scouting Report"
     desc = "All 30 NBA teams with every 2027 draft pick they own or owe, live lottery odds and team needs."
     out = [head(title, desc, url, 1, {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url})]
-    out.append('<div class="hero"><div class="kicker">2027 NBA Draft</div><h1>Teams</h1><p>Every team\'s 2027 picks, with protections and swaps spelled out, plus live lottery odds and team needs. Want every pick in one place? Use the <a href="../draft-picks/">pick tracker</a>.</p></div>')
+    out.append('<div class="hero"><div class="kicker">2027 NBA Draft</div><h1>Teams</h1><p>Every team\'s 2027 picks, with protections and swaps spelled out, plus live lottery odds and team needs. Want every pick in one place? Use the <a href="../draft-picks/">pick tracker</a>. Want every team\'s needs side by side? See <a href="../needs/">Team Needs</a>.</p></div>')
     for conf in ('East', 'West'):
         out.append(f'<h2>{conf}ern Conference</h2><div class="tgrid">')
         for t in sorted([a for a in NBA if NBA[a][3] == conf], key=name):
@@ -218,6 +218,42 @@ def tracker():
     out.append(f'</div>\n<script src="../tools/tools.js?v={V}"></script>\n<script src="../tools/teams.js?v={V}"></script>\n<script>GSRTeams.trackerPage()</script>\n</body>\n</html>\n')
     return ''.join(out)
 
+def needs_page():
+    url = SITE + 'needs/'
+    title = "2027 NBA Draft Team Needs for All 30 Teams | Gar's Scouting Report"
+    desc = "Every NBA team's 2027 draft needs in one place: projected picks, positional needs, the core of each roster and the best fits on Gar's big board."
+    out = [head(title, desc, url, 1, {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": url})]
+    out.append("""<style>
+.nctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}
+@media (max-width:420px){.ngrid{grid-template-columns:minmax(0,1fr)}}
+.ncard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+.ncard .top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.ncard h3{margin:0;font-size:17px}.ncard h3 a{color:var(--navy);text-decoration:none}
+.ncard .rec{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.ncard h4{margin:10px 0 4px;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.5px;text-transform:uppercase;color:var(--muted)}
+.picks{font-size:13.5px}.picks b{color:var(--navy)}
+.nbar{display:grid;grid-template-columns:52px minmax(0,1fr) 44px;gap:8px;align-items:center;font-size:13px;margin:3px 0}
+.nbar .tr{height:8px;background:var(--panel-2);border-radius:4px;overflow:hidden}.nbar .tr i{display:block;height:100%;background:var(--tB)}
+.nbar.top1 .tr i{background:var(--accent)}.nbar.top1{font-weight:700}
+.nbar .v{font-family:var(--mono);font-size:11.5px;text-align:right}
+.core{font-size:13px;color:#2B3946;line-height:1.5}
+.fits a{display:flex;gap:6px;align-items:center;font-size:13.5px;color:var(--fg);text-decoration:none;padding:2px 0}
+.fits a:hover{color:var(--accent)}.fits b{font-family:var(--mono);font-size:12px;width:26px;color:var(--muted)}
+</style>
+<div class="hero"><div class="kicker">2027 NBA Draft</div><h1>Team Needs</h1>
+<p>All 30 teams in one place: the 2027 picks each team is projected to own, where its roster is thin, the core it already has and the players on my board who fit. Teams are sorted by their best projected first-round pick.</p></div>
+<section class="panel nctl"><div class="ctl"><span class="lab">Conference</span><div class="seg" id="nconf"><button data-v="" aria-pressed="true">All</button><button data-v="East">East</button><button data-v="West">West</button></div></div>
+<div class="ctl"><span class="lab">Show</span><div class="seg" id="nown"><button data-v="" aria-pressed="true">All teams</button><button data-v="1">Teams with a first</button></div></div></section>
+<div class="note" id="nsrc">Loading live standings and stats…</div>
+<div class="ngrid" id="ngrid">""")
+    for t in sorted(NBA, key=name):
+        out.append(f'<div class="ncard" data-t="{t}"><div class="top"><h3>{chip(t)} <a href="../teams/{t.lower()}/">{esc(name(t))}</a></h3></div><p class="small">{esc(R1.get(t, ("", ""))[1])}</p></div>')
+    out.append("""</div>
+<div class="pagenote">Needs compare each team's production at guard, wing and big (points, rebounds, assists, steals and blocks, weighted toward younger players) with the league average, from ESPN's 2026-27 NBA stats. The lowest group is the top need. Picks come from 5,000 simulated 3-2-1 lotteries with every protection and swap in the <a href="../draft-picks/">pick tracker</a>. Best fits are players on my board in the top-need group around each team's first pick.</div></div>""")
+    out.append(f'\n<script src="../tools/tools.js?v={V}"></script>\n<script src="../tools/teams.js?v={V}"></script>\n<script>GSRTeams.needsPage()</script>\n</body>\n</html>\n')
+    return ''.join(out)
+
 def build(root):
     for t in NBA:
         d = os.path.join(root, 'teams', t.lower()); os.makedirs(d, exist_ok=True)
@@ -225,6 +261,8 @@ def build(root):
     open(os.path.join(root, 'teams', 'index.html'), 'w').write(teams_index())
     os.makedirs(os.path.join(root, 'draft-picks'), exist_ok=True)
     open(os.path.join(root, 'draft-picks', 'index.html'), 'w').write(tracker())
+    os.makedirs(os.path.join(root, 'needs'), exist_ok=True)
+    open(os.path.join(root, 'needs', 'index.html'), 'w').write(needs_page())
     json.dump({'r1': {k: v[0] for k, v in R1.items()}, 'r2': {k: v[0] for k, v in R2.items()}}, open(os.path.join(root, 'tools', 'pickrules.json'), 'w'))
 
 if __name__ == '__main__':

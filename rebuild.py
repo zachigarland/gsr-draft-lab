@@ -1,10 +1,12 @@
 # Rebuild every page from board_current.json without pulling new stats (use after rerank.py or note edits).
 # Usage: python3 rebuild.py "Dec 5" 2026-12-06 "Dec 6, 2026"
-import json, sys, subprocess, shutil, os
+import json
+import sys as _s; _s.path.insert(0, "/home/claude/work"); import outlets_text, sys, subprocess, shutil, os
 W = '/home/claude/work/'; MAIN = '/home/claude/gsr-draft-lab/'
 thru, iso, txt = sys.argv[1:4]
 env = dict(os.environ, GSR_THRU=thru, GSR_ISO=iso, GSR_TXT=txt)
 shutil.copy(W + 'site_v63_backup.html', W + 'site/index.html')
+outlets_text.run()
 subprocess.run(['python3', W + 'build_site_daily.py'], check=True, env=env)
 sys.path.insert(0, W); import players_build
 players_build.build(W + 'site', txt, iso)

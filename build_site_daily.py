@@ -151,6 +151,44 @@ _a = '${esc(p.name)}</b><small>'
 assert h.count(_a) == 1, h.count(_a)
 h = h.replace(_a, '${esc(p.name)}${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}</b><small>')
 h = h.replace('</style>', '.injt{display:inline-block;margin-left:6px;padding:1px 5px;border-radius:4px;background:#C8382E;color:#fff;font:600 10px/1.3 var(--mono,monospace);letter-spacing:.5px;vertical-align:2px}\n</style>', 1)
+# ---- Dec 11 cleanup: class filter, summary strip, sources, stale text ----
+_B = json.load(open('/home/claude/work/board_current.json'))
+_a = '</select>\n      <input id="q"'
+if _a in h:
+    h = h.replace(_a, '</select>\n      <select id="clsSel" aria-label="Class filter"><option value="">All classes</option><option value="Fr">Freshmen</option><option value="So">Sophomores</option><option value="Jr">Juniors</option><option value="Sr">Seniors</option><option value="Intl">International</option></select>\n      <input id="q"', 1)
+else:
+    import re as _re
+    h = _re.sub(r'(<select id="posSel"[\s\S]*?</select>)', r'\1\n      <select id="clsSel" aria-label="Class filter"><option value="">All classes</option><option value="Fr">Freshmen</option><option value="So">Sophomores</option><option value="Jr">Juniors</option><option value="Sr">Seniors</option><option value="Intl">International</option></select>', h, count=1)
+h = h.replace('(!state.pos || posGroup(p.pos)===state.pos)', '(!state.pos || posGroup(p.pos)===state.pos) && (!state.cls || p.cls===state.cls)')
+h = h.replace('$("#posSel").addEventListener("change", e=>{ state.pos=e.target.value; renderBoard(); });',
+              '$("#posSel").addEventListener("change", e=>{ state.pos=e.target.value; renderBoard(); });\n$("#clsSel").addEventListener("change", e=>{ state.cls=e.target.value; renderBoard(); });')
+h = h.replace('const state = {tiers:new Set(Object.keys(TIERS)), pos:"", q:""', 'const state = {tiers:new Set(Object.keys(TIERS)), pos:"", cls:"", q:""')
+# headline and share titles
+h = h.replace('2027 Big Board <span>November Update</span>', '2027 Big Board <span>December Update</span>')
+h = h.replace("Gar's Scouting Report: 2027 Big Board, November Update", "Gar's Scouting Report: 2027 Big Board, December Update")
+h = h.replace('2027 Big Board (Nov update)', '2027 Big Board (Dec update)')
+# summary strip
+import re as _re
+_top = _B[0]; _new = sum(1 for p in _B if p.get('prev_rank') is None)
+h = _re.sub(r'<div class="sub">Watchlist included\.[^<]*</div>', f'<div class="sub">Tiers A, B, C, D and F plus the Watchlist. {_new} added since the Dec 6 board.</div>', h, count=1)
+h = _re.sub(r'(<div class="val" id="s-top">)[^<]*(</div><div class="sub" id="s-top-sub">)[^<]*', lambda m: m.group(1) + _top['name'] + m.group(2) + f"{_top['team']} · {_top['pos']}", h, count=1)
+h = h.replace('Where the seven outlets disagree most', 'Where the outlets disagree most')
+h = h.replace('No. 1 on all seven outlets.', 'No. 1 or 2 on every outlet.')
+# sources footer
+_i = h.find('Sources (Nov):'); _j = h.find('Depth charts checked against', _i)
+if _i > 0 and _j > 0:
+    h = h[:_i] + ('Outlet sources (Dec): <a href="https://www.espn.com/nba/story/_/id/50596923" target="_blank" rel="noopener">ESPN mock (Woo, early Dec)</a> · '
+        '<a href="https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions" target="_blank" rel="noopener">Bleacher Report mock (Wasserman, Dec 8)</a> · '
+        '<a href="https://sports.yahoo.com/nba/articles/2027-nba-draft-big-board-171513904.html" target="_blank" rel="noopener">FanSided top 100 (Kline, early Dec)</a> · '
+        '<a href="https://www.tankathon.com/mock_draft" target="_blank" rel="noopener">Tankathon mock</a> · '
+        '<a href="https://www.youtube.com/watch?v=ND4B6wvOf68" target="_blank" rel="noopener">Sam Vecenie top 100 (Game Theory, Dec 11)</a>. '
+        'Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room</a> (Nov 11), '
+        '<a href="https://www.cbssports.com/nba/news/2027-nba-mock-draft-tyran-stokes-jordan-smith" target="_blank" rel="noopener">CBS Sports</a> and '
+        '<a href="https://hoopobsession.com/2027NBADraft.html" target="_blank" rel="noopener">HoopObsession</a> (Sept). '
+        'Stats: <a href="https://www.espn.com/mens-college-basketball/team/stats/_/id/12" target="_blank" rel="noopener">ESPN team stats</a> and box scores, '
+        '<a href="https://basketball.realgm.com/" target="_blank" rel="noopener">RealGM</a> for international players. ') + h[_j:]
+h = h.replace('Report written Nov 22 to 24. The row above has the live stat line.', 'Reports update as the board changes. The row above has the live stat line.')
+import stat_shade_patch; h = stat_shade_patch.apply(h)
 # Sam Vecenie (Game Theory, Dec 11 top 100) as an outlet column
 h = h.replace('p.ho].filter(Boolean)', 'p.ho,p.sv].filter(Boolean)')
 h = h.replace('["HO",p.ho]]', '["HO",p.ho],["Vecenie",p.sv]]')
