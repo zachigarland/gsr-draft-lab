@@ -36,8 +36,17 @@ P = [
 ("Abdramane Siby","Syracuse","College","C","7-0","Fr","9 127 14 14 6 13 0 0 34 5 12 17 2 6 5 5","Long rim runner. 14-14 from the field so far."),
 ]
 WATCH = [
-("Ilija Radovic","SC Derby (Montenegro)","International","SG","6-5","2010",
- "Earliest draft: 2029 (born 2010). 22.5 points a game in the Montenegrin league with 9-25 from three and 84% at the line, including 37 against Primorje on Dec 8. Also playing in the ABA League. Averaged 27.6 points and 8.7 rebounds at the 2026 U16 EuroBasket (Division B)."),
+("Yann Kamagate","Class of 2028 (New York)","High school","C","7-1","HS","Burkina Faso native with rare mobility for a 7-footer. Early favorite at the top of the 2029 class, still raw offensively."),
+("Colton Hiller","Class of 2028 (Pennsylvania)","High school","SG","6-6","HS","Best high school shooter in his class, with size and strength. Not a top athlete."),
+("Josiah Rose","Class of 2028 (Dallas)","High school","SG","6-4","HS","Powerful, explosive combo guard who is rising fast."),
+("Isaiah Hamilton","Class of 2028 (Toronto)","High school","SF","6-7","HS","Pro-level tools on the wing. Perimeter skills still need to come."),
+("Benjamin Berrouet","Class of 2028 (Texas)","High school","PF","6-8","HS","Strong, high-IQ big. MVP of the 2026 U16 EuroBasket for Latvia."),
+("Jan Cerdan","FC Barcelona (Spain)","International","SF","6-9","2010","Long wing who handles, passes and shoots."),
+("Ilija Radovic","SC Derby (Montenegro)","International","SG","6-5","2010","22.5 points a game in the Montenegrin league with 9-25 from three and 84% at the line, including 37 against Primorje on Dec 8. Also in the ABA League. 27.6 points and 8.7 rebounds at the 2026 U16 EuroBasket (Division B)."),
+("Bamba Touray","Class of 2028 (Florida)","High school","C","7-0","HS","Seven-footer who moves like a guard in the open floor. Needs weight."),
+("Rhys Robinson","Spain","International","PG","6-7","2010","Tall ball handler who scores and passes."),
+("Jeremy Gohier","Class of 2028 (Canada)","High school","C","7-6","HS","Huge and dominant at the high school level. The question is how his athleticism translates."),
+("Evan Willis","Class of 2028 (California)","High school","SF","6-8","HS","Lanky, high-flying forward with a lot of upside."),
 ]
 def line(s):
     if not s: return None

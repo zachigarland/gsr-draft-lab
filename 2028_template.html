@@ -46,7 +46,7 @@
   </section>
   <div id="list"></div>
   <div class="watch">
-    <div class="th">Further out: 2029 watch</div>
+    <div class="th">Further out: 2029 watch</div><p class="note" style="margin-top:0">High school class of 2028 and internationals born in 2010, the first group eligible for the 2029 draft.</p>
     <div id="watch"></div>
   </div>
   <p class="note">Sources: ESPN team stats pages (2026-27), ESPN's early 2027 and 2028 watch list (Aug 2026), NBA Draft Room's 2028 mock (Dec 2), No Ceilings, EuroBasket and FIBA. Heights are listed heights.</p>
@@ -72,7 +72,7 @@ function render(){
     if(ok(r)) h+=card(r,r.r);
   });
   document.getElementById("list").innerHTML=h||'<div class="empty">No players match.</div>';
-  document.getElementById("watch").innerHTML=D.watch.map(r=>card(r,"–")).join("");
+  document.getElementById("watch").innerHTML=D.watch.map((r,i)=>card(r,i+1)).join("");
 }
 for(const [id,set] of [["fw",v=>W=v],["fp",v=>PO=v]]){
   document.getElementById(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;set(b.dataset.v);
