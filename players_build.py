@@ -264,7 +264,7 @@ def players_index(board, TEAMS, txt, iso):
     return ''.join(out)
 
 def sitemap(board, iso):
-    urls = [('', 'daily'), ('players/', 'daily'), ('stats/', 'daily'), ('compare/', 'weekly'), ('teams/', 'daily'), ('draft-picks/', 'daily'), ('mock/', 'weekly'), ('bigboard/', 'weekly'), ('lottery/', 'weekly'), ('about/', 'monthly')]
+    urls = [('', 'daily'), ('2028/', 'weekly'), ('players/', 'daily'), ('stats/', 'daily'), ('compare/', 'weekly'), ('teams/', 'daily'), ('draft-picks/', 'daily'), ('mock/', 'weekly'), ('bigboard/', 'weekly'), ('lottery/', 'weekly'), ('about/', 'monthly')]
     urls += [(f'teams/{t}/', 'daily') for t in ['atl','bos','bkn','cha','chi','cle','dal','den','det','gsw','hou','ind','lac','lal','mem','mia','mil','min','nop','nyk','okc','orl','phi','phx','por','sac','sas','tor','uta','was']]
     urls += [(f'players/{slug(p["name"])}/', 'daily') for p in board]
     body = ''.join(f'  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{iso}</lastmod>\n    <changefreq>{c}</changefreq>\n  </url>\n' for u, c in urls)
