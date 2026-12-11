@@ -5222,6 +5222,90 @@
    }
   ]
  },
+ "Nasir Meyer": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "18.1 pts, 7.1 reb, 4.5 ast, 62 TS%",
+  "games": 10,
+  "mpg": 29.8,
+  "comps": [
+   {
+    "name": "Jarrett Culver",
+    "college": "Texas Tech",
+    "season": 2019,
+    "ht": "6'6\"",
+    "age": 20.3,
+    "line": "18.5 pts, 6.4 reb, 3.7 ast, 55 TS%",
+    "pick": 6,
+    "nba_g": 147,
+    "nba_ppg": 6.4,
+    "nba_mpg": 17.1,
+    "best_ppg": 9.2,
+    "tier": "Bench",
+    "sim": 82.0
+   },
+   {
+    "name": "Maxwell Lewis",
+    "college": "Pepperdine",
+    "season": 2023,
+    "ht": "6'7\"",
+    "age": 20.9,
+    "line": "17.1 pts, 5.7 reb, 2.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 62,
+    "nba_ppg": 2.0,
+    "nba_mpg": 6.9,
+    "best_ppg": null,
+    "tier": "Bench",
+    "sim": 81.0
+   },
+   {
+    "name": "Jaylon Tyson",
+    "college": "California",
+    "season": 2024,
+    "ht": "6'6\"",
+    "age": 21.6,
+    "line": "19.6 pts, 6.8 reb, 3.5 ast, 56 TS%",
+    "pick": null,
+    "nba_g": 146,
+    "nba_ppg": 8.4,
+    "nba_mpg": 18.9,
+    "best_ppg": 11.3,
+    "tier": "Early career",
+    "sim": 80.0
+   },
+   {
+    "name": "Justin James",
+    "college": "Wyoming",
+    "season": 2017,
+    "ht": "6'7\"",
+    "age": 20.4,
+    "line": "15.9 pts, 5.0 reb, 2.2 ast, 57 TS%",
+    "pick": 40,
+    "nba_g": 66,
+    "nba_ppg": 3.5,
+    "nba_mpg": 8.3,
+    "best_ppg": null,
+    "tier": "Bench",
+    "sim": 80.0
+   },
+   {
+    "name": "Dillon Brooks",
+    "college": "Oregon",
+    "season": 2016,
+    "ht": "6'7\"",
+    "age": 20.4,
+    "line": "16.9 pts, 5.5 reb, 3.1 ast, 57 TS%",
+    "pick": 45,
+    "nba_g": 605,
+    "nba_ppg": 14.9,
+    "nba_mpg": 29.7,
+    "best_ppg": 20.5,
+    "tier": "Starter",
+    "sim": 79.0
+   }
+  ]
+ },
  "Robert Wright III": {
   "status": "ok",
   "season": "2026-27",
@@ -7409,6 +7493,90 @@
    }
   ]
  },
+ "Somto Cyril": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "8.6 pts, 4.6 reb, 0.5 ast, 71 TS%",
+  "games": 11,
+  "mpg": 19.3,
+  "comps": [
+   {
+    "name": "Nick Richards",
+    "college": "Kentucky",
+    "season": 2019,
+    "ht": "6'11\"",
+    "age": 21.6,
+    "line": "4.0 pts, 3.3 reb, 0.2 ast, 65 TS%",
+    "pick": 42,
+    "nba_g": 310,
+    "nba_ppg": 7.0,
+    "nba_mpg": 17.3,
+    "best_ppg": 9.7,
+    "tier": "Bench",
+    "sim": 81.0
+   },
+   {
+    "name": "Jesse Edwards",
+    "college": "Syracuse",
+    "season": 2022,
+    "ht": "7'0\"",
+    "age": 22.3,
+    "line": "12.0 pts, 6.5 reb, 1.0 ast, 69 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 2.5,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 79.0
+   },
+   {
+    "name": "Colin Castleton",
+    "college": "Florida",
+    "season": 2021,
+    "ht": "6'10\"",
+    "age": 21.1,
+    "line": "12.4 pts, 6.4 reb, 1.1 ast, 65 TS%",
+    "pick": null,
+    "nba_g": 49,
+    "nba_ppg": 3.3,
+    "nba_mpg": 10.7,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 78.0
+   },
+   {
+    "name": "Marques Bolden",
+    "college": "Duke",
+    "season": 2019,
+    "ht": "6'10\"",
+    "age": 21.2,
+    "line": "5.3 pts, 4.5 reb, 0.5 ast, 63 TS%",
+    "pick": null,
+    "nba_g": 16,
+    "nba_ppg": 2.8,
+    "nba_mpg": 9.7,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 76.0
+   },
+   {
+    "name": "Christian Koloko",
+    "college": "Arizona",
+    "season": 2022,
+    "ht": "6'11\"",
+    "age": 22.0,
+    "line": "12.6 pts, 7.3 reb, 1.4 ast, 67 TS%",
+    "pick": null,
+    "nba_g": 121,
+    "nba_ppg": 2.9,
+    "nba_mpg": 12.4,
+    "best_ppg": 3.1,
+    "tier": "Bench",
+    "sim": 74.0
+   }
+  ]
+ },
  "Shelton Henderson": {
   "status": "ok",
   "season": "2026-27",
@@ -8504,6 +8672,9 @@
  "Cameron Houindo": {
   "status": "no college stats"
  },
+ "Mouhamed Faye": {
+  "status": "no college stats"
+ },
  "Jordan Scott": {
   "status": "ok",
   "season": "2026-27",
@@ -9261,6 +9432,9 @@
   ]
  },
  "Cheickh Niang": {
+  "status": "no college stats"
+ },
+ "Marc-Owen Fodzo Dada": {
   "status": "no college stats"
  },
  "Johann Gr\u00fcnloh": {

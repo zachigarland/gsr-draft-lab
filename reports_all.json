@@ -1977,5 +1977,60 @@
   "why_comp": "Josh Okogie is the high end. Jaylen Martin is the likely role. Kendall Brown is the floor.",
   "outlets": "ESPN had him 84th in November.",
   "why": "ESPN had him 84th in November."
+ },
+ "Nasir Meyer": {
+  "badges": [
+   "Wing",
+   "Playmaker"
+  ],
+  "off": "Big wing who scores efficiently (55% from the field) and creates for others.",
+  "def": "Good size and rebounds, 7.1 a game.",
+  "str": "All-around production at 6-7: 18.1 points, 7.1 rebounds, 4.5 assists.",
+  "weak": "10-30 from three. Mountain West schedule.",
+  "swing": "Three-point shooting.",
+  "why_comp": "Josh Hart is the high end. Jalen Wilson is the likely role. Ochai Agbaji is the floor.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Sophomore wings with this stat line get first-round buzz."
+ },
+ "Somto Cyril": {
+  "badges": [
+   "Rim protector",
+   "Interior"
+  ],
+  "off": "Lob finisher and offensive rebounder, 68% from the field.",
+  "def": "Shot blocker, 1.9 blocks in 19 minutes.",
+  "str": "Rim protection, offensive rebounding and efficient finishing.",
+  "weak": "3.2 fouls a game, 69% free throws and no shooting range.",
+  "swing": "Staying out of foul trouble.",
+  "why_comp": "Capela is the high end. Jericho Sims is the likely role. Charles Bassey is the floor.",
+  "outlets": "B/R has him 59th, FanSided 95th.",
+  "why": "Athletic rim protectors with this block rate get drafted."
+ },
+ "Marc-Owen Fodzo Dada": {
+  "badges": [
+   "Playmaker"
+  ],
+  "off": "Quick guard who gets into the paint, 50.7% from the field.",
+  "def": "Pressure defender, small.",
+  "str": "Playing real EuroLeague minutes at 20.",
+  "weak": "Size, 3-point shot (0.3 makes a game) and free throws.",
+  "swing": "Size. RealGM lists him at 5-10.",
+  "why_comp": "Maledon is the high end. Ish Smith is the likely role. Killian Hayes is the floor.",
+  "outlets": "B/R 52nd, FanSided 70th, ESPN 95th.",
+  "why": "Young guards starting in the EuroLeague get drafted."
+ },
+ "Mouhamed Faye": {
+  "badges": [
+   "Rim protector",
+   "Interior"
+  ],
+  "off": "Rim runner who finishes everything, 78% from the field.",
+  "def": "Shot blocker, 1.5 blocks in 17 minutes, 12 in his last three games.",
+  "str": "Starting EuroLeague center who protects the rim.",
+  "weak": "46% free throws, no range, older.",
+  "swing": "Free throws (46%) and any range.",
+  "why_comp": "Capela is the high end. Mouhamed Gueye is the likely role. Moses Brown is the floor.",
+  "outlets": "B/R 57th, ESPN 93rd.",
+  "why": "Athletic bigs who start in the EuroLeague get second-round looks."
  }
 }

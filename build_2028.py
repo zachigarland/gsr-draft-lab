@@ -27,7 +27,6 @@ P = [
 ("Jordan Page","Class of 2027 (UConn)","High school","SG","6-5","HS","","Big-time athlete with rangy length."),
 ("Jasper Johnson","Oregon","College","PG","6-5","So","7 160 34 63 4 5 11 27 83 0 10 10 15 13 5 0","Scoring guard, 11.9 points a game in 22.9 minutes."),
 ("Sebastian Williams-Adams","Vanderbilt","College","PF","6-9","So","10 242 34 54 9 20 10 21 87 18 25 43 13 5 3 6","Efficient forward, 63% from the field and 10-21 from three."),
-("Somto Cyril","Miami","College","C","6-11","Jr","11 213 32 47 31 45 0 0 95 27 24 51 6 13 8 21","Shot blocker and lob finisher. 1.9 blocks in 19 minutes a game."),
 ("Paul Osaruyi","Class of 2027","High school","PF","6-10","HS","","Powerful post player who runs, rebounds and finishes."),
 ("Kager Knueppel","Class of 2027 (Duke)","High school","PF","6-9","HS","","Size, feel and shooting. Kon Knueppel's younger brother."),
 ("Sebastian Wilkins","Duke","College","SF","6-8","So","10 172 16 41 26 33 3 12 61 12 23 35 6 6 10 4","Sophomore bench forward for Duke. 3.5 rebounds and 1.0 steals in 17 minutes."),
