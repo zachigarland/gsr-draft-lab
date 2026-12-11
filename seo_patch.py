@@ -17,7 +17,7 @@ def apply(h, board, date_iso="2026-11-23", date_txt="Nov 23, 2026"):
           "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/NBATOPSCOUT"},
           "publisher": {"@type": "Organization", "name": "Gar's Scouting Report"},
           "datePublished": "2026-09-10", "dateModified": date_iso,
-          "image": "https://zachigarland.github.io/gsr-draft-lab/og-dec6b.png",
+          "image": "https://zachigarland.github.io/gsr-draft-lab/og-dec11.png",
           "mainEntityOfPage": "https://zachigarland.github.io/gsr-draft-lab/"}
     head_add = ('<link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/">\n'
                 '<meta name="robots" content="index, follow">\n'

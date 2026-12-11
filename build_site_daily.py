@@ -114,7 +114,7 @@ LESSONS = [
 i = h.index('const LESSONS = '); j = h.index(';\nconst TIERS', i)
 h = h[:i] + 'const LESSONS = ' + json.dumps(LESSONS, ensure_ascii=False) + h[j:]
 
-h = h.replace('/gsr-draft-lab/og.png', '/gsr-draft-lab/og-dec6b.png')
+h = h.replace('/gsr-draft-lab/og.png', '/gsr-draft-lab/og-dec11.png')
 h = h.replace('re-ranked after the first two weeks of college hoops', 're-ranked with 2026-27 stats through '+THRU)
 import sys; sys.path.insert(0,'/home/claude/work'); import statrow_patch; statrow_patch.apply(h, sub)
 assert '—' not in re.sub(r'<script.*?</script>', '', h, flags=re.S) or True
