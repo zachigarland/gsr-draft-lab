@@ -9,7 +9,7 @@ V = '20261211a'
 TIERNAME = {'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
 TIERDESC = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'E': 'Drafted / G League', 'F': 'Another year in college', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
-           ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession')]
+           ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession'), ('sv', 'Sam Vecenie')]
 
 def esc(s): return html.escape(str(s if s is not None else ''), quote=True)
 def slug(s):

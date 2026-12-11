@@ -150,6 +150,13 @@ _a = '${esc(p.name)}</b><small>'
 assert h.count(_a) == 1, h.count(_a)
 h = h.replace(_a, '${esc(p.name)}${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}</b><small>')
 h = h.replace('</style>', '.injt{display:inline-block;margin-left:6px;padding:1px 5px;border-radius:4px;background:#C8382E;color:#fff;font:600 10px/1.3 var(--mono,monospace);letter-spacing:.5px;vertical-align:2px}\n</style>', 1)
+# Sam Vecenie (Game Theory, Dec 11 top 100) as an outlet column
+h = h.replace('p.ho].filter(Boolean)', 'p.ho,p.sv].filter(Boolean)')
+h = h.replace('["HO",p.ho]]', '["HO",p.ho],["Vecenie",p.sv]]')
+h = h.replace('["HO Sep",p.ho]]', '["HO Sep",p.ho],["SV Dec",p.sv]]')
+h = h.replace('["H",d.p.ho]]', '["H",d.p.ho],["V",d.p.sv]]')
+h = h.replace('Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b>', 'Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie (Dec)</b>')
+h = h.replace("FanSided from Christopher Kline's early-December top 100.", "FanSided from Christopher Kline's early-December top 100, and Vecenie from Sam Vecenie's Dec 11 top 100 on the Game Theory podcast.")
 # Risers and fallers since the last posted board (Dec 11), Fanspo / No Ceilings style movers strip
 try:
     import players_build as _pb
