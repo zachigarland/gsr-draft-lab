@@ -9,7 +9,7 @@
   const BASE = me ? me.src.replace(/tools\/shell\.js.*$/,"") : "/";
   const path = location.href.split(/[?#]/)[0];
   const NAV = [
-    ["", "Big Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["compare/", "Compare"], ["teams/", "Teams"], ["draft-picks/", "Pick Tracker"], ["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["about/", "About"]
+    ["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["compare/", "Compare"], ["teams/", "Teams"], ["draft-picks/", "Pick Tracker"], ["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["about/", "About"]
   ];
   if(CONFIG.substack) NAV.push([CONFIG.substack, "Newsletter"]);
   const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));

@@ -35,6 +35,7 @@
 .badges{display:flex;gap:4px;flex-wrap:wrap}
 .badge{border:1px solid var(--line);border-radius:999px;padding:2px 8px;font-size:12px;font-weight:600;background:#fff}
 @media (max-width:640px){.ct th{width:92px}.ct .nm{font-size:22px}}
+.mups{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 14px}.mup{border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px;font-weight:600;color:var(--navy);text-decoration:none;background:#fff}.mup:hover{border-color:var(--accent);color:var(--accent)}
 </style>
 </head>
 <body>
@@ -44,6 +45,7 @@
     <h1>Compare Prospects</h1>
     <p>Pick two to four players. The best number in each row is highlighted. Share the link to send the comparison to someone.</p>
   </div>
+  <div class="mups"><span class="small">Matchups people argue about:</span> <a class="mup" href="?p=tyran-stokes,quentin-coleman">Stokes vs Coleman</a> <a class="mup" href="?p=caleb-holt,jason-crowe-jr">Holt vs Crowe</a> <a class="mup" href="?p=bruce-branch-iii,stefan-joksimovic">Branch vs Joksimovic</a> <a class="mup" href="?p=motiejus-krivas,patrick-ngongba-ii">Krivas vs Ngongba</a> <a class="mup" href="?p=braylon-mullins,colben-landrew">Mullins vs Landrew</a> <a class="mup" href="?p=ivan-kharchenkov,thomas-haugh">Kharchenkov vs Haugh</a> <a class="mup" href="?p=luigi-suigo,malachi-moreno">Suigo vs Moreno</a> <a class="mup" href="?p=mercy-miller,jake-hall">Miller vs Hall</a></div>
   <div class="pickers" id="pickers"></div>
   <div class="row" style="margin-bottom:10px"><button class="btn" id="share">Copy link</button><span class="small" id="hint"></span></div>
   <div class="scrollx"><table class="ct" id="ct"></table></div>

@@ -7,7 +7,7 @@
 <meta name="description" content="Free 2027 NBA mock draft simulator. 3-2-1 lottery, traded picks, two rounds, team needs, pick trades and draft grades for every team. Share your mock in one click.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/mock/">
 <meta property="og:title" content="2027 NBA Mock Draft Simulator | Gar's Scouting Report">
-<meta property="og:description" content="Pick for your team, sim the rest, share the mock. 100 prospects with stats and tiers.">
+<meta property="og:description" content="Pick for your team, sim the rest, share the mock. 109 prospects with stats and tiers.">
 <meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/og-dec11.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -138,7 +138,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
   <div class="hero">
     <div class="kicker">2027 NBA Draft</div>
     <h1>Mock Draft Simulator</h1>
-    <p>Pick for one team and let the CPU handle the rest, or make every pick yourself. The player pool is my 100-player board with stats through <span id="bdate">the latest update</span>. Traded picks resolve to the right owner for whatever order you use.</p>
+    <p>Pick for one team and let the CPU handle the rest, or make every pick yourself. The player pool is my 109-player board with stats through <span id="bdate">the latest update</span>. Traded picks resolve to the right owner for whatever order you use.</p>
   </div>
 
   <div class="viewbanner" id="viewbanner" hidden></div>
@@ -178,6 +178,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
       <div class="filters">
         <input type="search" id="q" placeholder="Search players or schools" aria-label="Search players">
         <div class="seg" id="f-pos"><button data-v="" aria-pressed="true">All</button><button data-v="G">Guards</button><button data-v="W">Wings</button><button data-v="B">Bigs</button></div>
+        <div class="seg" id="f-pos5"><button data-v="PG">PG</button><button data-v="SG">SG</button><button data-v="SF">SF</button><button data-v="PF">PF</button><button data-v="C">C</button></div>
         <div class="seg" id="f-sort"><button data-v="rank" aria-pressed="true">Gar rank</button><button data-v="cons">Consensus</button></div>
       </div>
       <div class="avail" id="avail"></div>
@@ -315,7 +316,7 @@ function undo(){
 function renderAvail(){
   const t = taken(), q = filt.q.toLowerCase();
   let list = [...BOARD, ...(M.customs||[])].filter(p=>!t.has(p.id))
-    .filter(p=>!filt.pos || p.grp===filt.pos)
+    .filter(p=>!filt.pos || p.grp===filt.pos || String(p.pos||"").toUpperCase().split(/[\/ ,-]+/).includes(filt.pos))
     .filter(p=>!q || p.name.toLowerCase().includes(q) || (p.team||"").toLowerCase().includes(q));
   list.sort((a,b)=> filt.sort==="cons" ? (a.cons-b.cons) : (a.rank-b.rank));
   const can = !M.view && cur()<total() && isMine(cur());
@@ -696,7 +697,8 @@ $("#c-add").onclick = ()=>{
 };
 
 $("#q").oninput = e=>{ filt.q=e.target.value; renderAvail(); };
-seg("f-pos", v=>{ filt.pos=v; renderAvail(); });
+seg("f-pos", v=>{ filt.pos=v; document.querySelectorAll("#f-pos5 button").forEach(b=>b.setAttribute("aria-pressed","false")); renderAvail(); });
+seg("f-pos5", v=>{ filt.pos=v; document.querySelectorAll("#f-pos button").forEach(b=>b.setAttribute("aria-pressed","false")); renderAvail(); });
 seg("f-sort", v=>{ filt.sort=v; renderAvail(); });
 seg("o-src", refreshTeams); seg("o-len", refreshTeams); seg("o-cpu"); seg("o-speed");
 let MULTI = [];
