@@ -141,5 +141,13 @@ h = h.replace(a, ' · draft-night age ${p.age!=null?(p.age_est?"about ":"")+(+p.
 h = h.replace('ESPN team stats through Nov 22 for college players', 'ESPN team stats through '+THRU+' for college players')
 h = h.replace(" · age \"+(me.age??\"n/a\")", " · draft-night age \"+(me.age??\"n/a\")")
 h = h.replace('@@THRU@@', THRU)
+# Tier E and injury tag (Dec 11)
+h = h.replace('D:"var(--tD)",F:"var(--tF)"','D:"var(--tD)",E:"var(--tE)",F:"var(--tF)"')
+h = h.replace('--tD:#B07D2B; --tF:','--tD:#B07D2B; --tE:#0F8B8D; --tF:')
+h = h.replace('D:"Bench / end of roster",F:"Another year in college"','D:"Bench / end of roster",E:"Drafted / G League",F:"Another year in college"')
+_a = '${esc(p.name)}</b><small>'
+assert h.count(_a) == 1, h.count(_a)
+h = h.replace(_a, '${esc(p.name)}${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}</b><small>')
+h = h.replace('</style>', '.injt{display:inline-block;margin-left:6px;padding:1px 5px;border-radius:4px;background:#C8382E;color:#fff;font:600 10px/1.3 var(--mono,monospace);letter-spacing:.5px;vertical-align:2px}\n</style>', 1)
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('v9 post ok', 'Nov 22' in h)

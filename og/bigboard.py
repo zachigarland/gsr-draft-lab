@@ -14,8 +14,8 @@ if not os.path.isdir(FONTS):
 b = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])[:N]
 try: last = json.load(open(W + 'og/last_bigboard.json'))
 except Exception: last = {}
-TC = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'F': '#6B7A8C', 'W': '#7B61C9'}
-TD = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'F': 'Another year in college', 'W': 'Watchlist'}
+TC = {'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#6B7A8C', 'W': '#7B61C9'}
+TD = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'E': 'Drafted / G League', 'F': 'Another year in college', 'W': 'Watchlist'}
 e = html.escape
 def short(t): return t.replace(' (Spain)', '').replace(' (France)', '').replace(' (Italy)', '').replace('South East Melbourne Phoenix', 'SE Melbourne')
 def mv(p):
@@ -42,7 +42,7 @@ def cell(it):
         return f'<div class="th" style="--c:{TC[p["tier"]]}"><b>{"Watchlist" if p["tier"]=="W" else "Tier "+p["tier"]}</b><span>{e(TD[p["tier"]])}</span></div>'
     t = TEAMS.get(p['team'])
     chip = f'<span class="chip" style="background:{t[1]};color:{t[2]}">{e(t[0])}</span>' if t else ''
-    return (f'<div class="r"><div class="n" style="color:{TC[p["tier"]]}">{p["rank"]}</div><div class="t"><div class="nm">{e(p["name"])}{mv(p)}</div>'
+    return (f'<div class="r"><div class="n" style="color:{TC[p["tier"]]}">{p["rank"]}</div><div class="t"><div class="nm">{e(p["name"])}{'<span class="inj">INJ</span>' if p.get("inj") else ""}{mv(p)}</div>'
             f'<div class="sb">{chip}<span>{e(short(p["team"]))} · {e(p["pos"])}</span></div></div></div>')
 colhtml = ''.join('<div class="col">' + ''.join(cell(i) for i in col) + '</div>' for col in cols)
 F = FONTS
@@ -72,6 +72,7 @@ h1 span{{color:#E2500A}}
 .sb span{{overflow:hidden;text-overflow:ellipsis}}
 .chip{{font-family:Plex;font-weight:500;font-size:11px;padding:1px 5px;border-radius:4px;letter-spacing:.3px;flex:0 0 auto}}
 .mv{{font-family:Plex;font-weight:500;font-size:13px;margin-left:7px;vertical-align:2px}}
+.inj{{font-family:Plex;font-weight:500;font-size:12px;background:#C8382E;color:#fff;padding:1px 5px;border-radius:4px;margin-left:7px;vertical-align:3px}}
 .mv.up{{color:#1E8E4F}}.mv.dn{{color:#C8382E}}.mv.new{{color:#E2500A}}
 .ft{{position:absolute;left:0;right:0;bottom:0;height:66px;background:#0B2239;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 48px;font-family:Plex;font-weight:500;font-size:20px;letter-spacing:1.5px}}
 .ft span:last-child{{color:#C9D6E3;font-size:17px;letter-spacing:.5px}}
