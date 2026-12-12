@@ -1,7 +1,7 @@
 [
  {
   "rank": 1,
-  "tier": "A",
+  "tier": "S",
   "name": "Quentin Coleman",
   "team": "Illinois",
   "cls": "Fr",
@@ -47,7 +47,7 @@
   "prev_rank": 1,
   "fs": 1,
   "early": "ESPN through Dec 10: 18.4 pts, 6.6 reb, 4.3 ast, 0.0 blk, 56.9 FG%, 36.2% from three (17-47), 68.4 TS% (9 GP, 27.6 min). 5-6 from three at Texas Tech. Now Illinois' lead guard.",
-  "move": "Same spot as the Dec 6 board (No. 1).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 9,
    "pts": 18.4,
@@ -168,7 +168,7 @@
  },
  {
   "rank": 2,
-  "tier": "A",
+  "tier": "S",
   "name": "Tyran Stokes",
   "team": "Kansas",
   "cls": "Fr",
@@ -212,7 +212,7 @@
   "prev_rank": 2,
   "fs": 2,
   "early": "ESPN through Dec 10: 15.9 pts, 7.9 reb, 2.0 ast, 0.5 blk, 46.7 FG%, 37.0% from three (10-27), 56.3 TS% (8 GP, 26.2 min). 23 pts, 10 reb, 4-8 from three in the 89-69 win over No. 24 Kentucky.",
-  "move": "Same spot as the Dec 6 board (No. 2).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 8,
    "pts": 15.9,
@@ -341,7 +341,7 @@
  },
  {
   "rank": 3,
-  "tier": "A",
+  "tier": "S",
   "name": "Caleb Holt",
   "team": "Arizona",
   "cls": "Fr",
@@ -390,7 +390,7 @@
   "prev_rank": 3,
   "fs": 4,
   "early": "ESPN through Dec 10: 19.8 pts, 7.1 reb, 1.4 ast, 0.3 blk, 52.3 FG%, 42.1% from three (16-38), 63.8 TS% (10 GP, 30.8 min). 24 pts, 9 reb, 5 stl and 4-6 from three in the 80-69 win at Auburn.",
-  "move": "Same spot as the Dec 6 board (No. 3).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 10,
    "pts": 19.8,
@@ -515,7 +515,7 @@
  },
  {
   "rank": 4,
-  "tier": "B",
+  "tier": "A",
   "name": "Jason Crowe Jr.",
   "team": "Missouri",
   "cls": "Fr",
@@ -557,7 +557,7 @@
   "prev_rank": 4,
   "fs": 47,
   "early": "ESPN through Dec 10: 20.8 pts, 3.0 reb, 3.0 ast, 0.3 blk, 46.2 FG%, 39.7% from three (23-58), 61.6 TS% (10 GP, 31.0 min).",
-  "move": "Same spot as the Dec 6 board (No. 4).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 10,
    "pts": 20.8,
@@ -682,7 +682,7 @@
  },
  {
   "rank": 5,
-  "tier": "B",
+  "tier": "A",
   "name": "Bruce Branch III",
   "team": "BYU",
   "cls": "Fr",
@@ -723,7 +723,7 @@
   "prev_rank": 5,
   "fs": 20,
   "early": "ESPN through Dec 10: 12.8 pts, 5.5 reb, 2.8 ast, 0.9 blk, 42.6 FG%, 23.4% from three (11-47), 49.4 TS% (10 GP, 27.5 min).",
-  "move": "Same spot as the Dec 6 board (No. 5).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 10,
    "pts": 12.8,
@@ -848,7 +848,7 @@
  },
  {
   "rank": 6,
-  "tier": "B",
+  "tier": "A",
   "name": "Ivan Kharchenkov",
   "team": "Arizona",
   "cls": "So",
@@ -888,7 +888,7 @@
   "prev_rank": 6,
   "fs": 9,
   "early": "ESPN through Dec 10: 20.6 pts, 7.8 reb, 5.1 ast, 0.2 blk, 51.2 FG%, 40.0% from three (12-30), 59.9 TS% (9 GP, 34.6 min). 38 and 10 vs UCLA, 19 and 8 in the win at Auburn.",
-  "move": "Same spot as the Dec 6 board (No. 6).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 9,
    "pts": 20.6,
@@ -1013,7 +1013,7 @@
  },
  {
   "rank": 7,
-  "tier": "B",
+  "tier": "A",
   "name": "Jordan Smith Jr.",
   "team": "Arkansas",
   "cls": "Fr",
@@ -1059,7 +1059,7 @@
   "prev_rank": 7,
   "fs": 7,
   "early": "ESPN through Dec 10: 17.4 pts, 4.4 reb, 3.6 ast, 0.7 blk, 52.8 FG%, 26.3% from three (5-19), 59.6 TS% (9 GP, 31.3 min).",
-  "move": "Same spot as the Dec 6 board (No. 7).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 9,
    "pts": 17.4,
@@ -1180,7 +1180,7 @@
  },
  {
   "rank": 8,
-  "tier": "B",
+  "tier": "A",
   "name": "Alijah Arenas",
   "team": "USC",
   "cls": "So",
@@ -1218,7 +1218,7 @@
   "prev_rank": 8,
   "fs": 10,
   "early": "ESPN through Dec 10: 22.2 pts, 3.9 reb, 2.2 ast, 0.5 blk, 49.1 FG%, 41.3% from three (19-46), 61.2 TS% (11 GP, 32.6 min). Career-high 30 vs Wichita State.",
-  "move": "Same spot as the Dec 6 board (No. 8).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 11,
    "pts": 22.2,
@@ -1347,7 +1347,7 @@
  },
  {
   "rank": 9,
-  "tier": "B",
+  "tier": "A",
   "name": "Motiejus Krivas",
   "team": "Arizona",
   "cls": "Sr",
@@ -1386,7 +1386,7 @@
   "prev_rank": 9,
   "fs": 3,
   "early": "ESPN through Dec 10: 18.8 pts, 9.9 reb, 2.3 ast, 2.6 blk, 68.8 FG%, 44.4% from three (4-9), 74.4 TS% (10 GP, 28.4 min). Career-high 30 on 10-13 vs Cal Poly. 16, 12 and 3 blocks at Auburn.",
-  "move": "Same spot as the Dec 6 board (No. 9).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 10,
    "pts": 18.8,
@@ -1548,7 +1548,7 @@
   "prev_rank": 10,
   "fs": 8,
   "early": "Through Dec 10 (Basketball-Reference): 6.4 pts, 1.9 reb, 1.7 ast in 14.6 min across 25 games, 39.6 FG%, 30.0% from three (18-60), 69.8 FT%. EuroLeague: 6.6 pts in 14 games. ACB: 6.2 pts in 11 games. 14 points as a starter in Baskonia's 89-64 EuroLeague win over Maccabi on Dec 3.",
-  "move": "Same spot as the Dec 6 board (No. 10).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 25,
    "pts": 6.4,
@@ -1607,7 +1607,7 @@
   "prev_rank": 11,
   "fs": 42,
   "early": "ESPN through Dec 10: 17.8 pts, 3.1 reb, 1.9 ast, 0.3 blk, 41.2 FG%, 37.8% from three (31-82), 60.2 TS% (9 GP, 27.7 min).",
-  "move": "Same spot as the Dec 6 board (No. 11).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 9,
    "pts": 17.8,
@@ -2083,7 +2083,7 @@
   "prev_rank": 14,
   "fs": 16,
   "early": "ESPN through Dec 10: 10.8 pts, 7.6 reb, 1.9 ast, 0.3 blk, 40.7 FG%, 18.2% from three (6-33), 51.7 TS% (9 GP, 29.4 min).",
-  "move": "Same spot as the Dec 6 board (No. 14).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 9,
    "pts": 10.8,
@@ -2207,7 +2207,165 @@
   }
  },
  {
+  "name": "Daniel Jacobsen",
+  "team": "Purdue",
+  "cls": "Jr",
+  "pos": "C",
+  "ht": "7'3\"",
+  "wt": "",
+  "age": 21.2,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": 18,
+  "note": "Seven-foot-three rim protector returning from an injury-shortened freshman year. Tankathon has him 53rd.",
+  "swing": "Needs a healthy full season and a real role to show he is more than size.",
+  "boom": "Donovan Clingan",
+  "proj": "Kel'el Ware",
+  "bust": "Christian Koloko",
+  "depth": "Possible starting C. CBS says Painter may start him in a bigger lineup to be serviceable on the glass.",
+  "prev": "2025-26 (Purdue): 5.5 PPG, 3.0 RPG, 1.2 BPG. Per 36: 15.3 PTS, 8.4 REB, 3.4 BLK. 65.8 TS% (Tankathon).",
+  "outlook": "Moved to the end of Tier B on Dec 12. Size, touch and passing at seven-foot-three are rare. Health is the question.",
+  "src": [
+   "tankathon.com/2027/mock_draft",
+   "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
+  ],
   "rank": 15,
+  "tier": "B",
+  "tk": 57,
+  "ts": 0.658,
+  "usg": 19.2,
+  "bpm": 6.5,
+  "stats": "2025-26 (Purdue): 5.5 PPG, 3.0 RPG, 1.2 BPG. Per 36: 15.3 PTS, 8.4 REB, 3.4 BLK. 65.8 TS% (Tankathon).",
+  "outlets": 5,
+  "consensus": 47.0,
+  "delta": -28.0,
+  "ho": null,
+  "ws": "",
+  "prev_rank": 33,
+  "fs": 30,
+  "early": "ESPN through Dec 10: 13.5 pts, 6.5 reb, 2.0 ast, 1.8 blk, 65.1 FG%, 14.3% from three (1-7), 71.0 TS% (11 GP, 28.7 min).",
+  "move": "Up 18 since the Dec 6 board (was No. 33).",
+  "sl": {
+   "g": 11,
+   "pts": 13.5,
+   "reb": 6.5,
+   "ast": 2.0,
+   "blk": 1.8,
+   "stl": 0.4,
+   "fg": 65.1,
+   "ft": 80.0,
+   "tp": 14.3,
+   "lg": "NCAA"
+  },
+  "sv": 81,
+  "tpm": 49,
+  "adv": {
+   "g": 12,
+   "mp": 28.9,
+   "gsc": 13.3,
+   "tov": 1.5,
+   "ts": 71.5,
+   "efg": 65.4,
+   "tpar": 8.8,
+   "ftr": 62.6,
+   "ato": 1.5,
+   "tpa": 8,
+   "tpm": 1,
+   "fta": 57,
+   "p36pts": 17.2,
+   "p36reb": 7.7,
+   "p36ast": 2.8,
+   "p36stl": 0.4,
+   "p36blk": 2.1,
+   "p36to": 1.9
+  },
+  "sw": {
+   "all": [
+    [
+     "True shooting %",
+     85
+    ],
+    [
+     "Assist to turnover",
+     83
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     80
+    ],
+    [
+     "Turnovers (per 36)",
+     80
+    ],
+    [
+     "Free throw %",
+     79
+    ],
+    [
+     "Passing (ast per 36)",
+     67
+    ],
+    [
+     "Blocks (per 36)",
+     61
+    ],
+    [
+     "Scoring (pts per 36)",
+     50
+    ],
+    [
+     "3-point volume (3PA rate)",
+     24
+    ],
+    [
+     "Rebounding (per 36)",
+     20
+    ],
+    [
+     "Steals (per 36)",
+     4
+    ]
+   ],
+   "grp": "bigs",
+   "n": 55,
+   "str": [
+    [
+     "True shooting %",
+     85
+    ],
+    [
+     "Assist to turnover",
+     83
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     80
+    ],
+    [
+     "Turnovers (per 36)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     4
+    ],
+    [
+     "Rebounding (per 36)",
+     20
+    ],
+    [
+     "3-point volume (3PA rate)",
+     24
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 16,
   "tier": "C",
   "name": "Hugo Yimga-Moukouri",
   "team": "Nanterre 92 (France)",
@@ -2252,7 +2410,7 @@
   "prev_rank": 19,
   "fs": 39,
   "early": "RealGM through Dec 9: 10.9 pts, 5.0 reb, 44.7 FG%, 33.3% from three, 76.0 FT% in 22.4 min (17 GP, Betclic ELITE, Basketball Champions League and cups). Betclic ELITE alone: 12.1 pts and 5.8 reb with 38.9% from three in 10 games. France senior team debut in the late-November World Cup qualifiers: started both games, 4 points vs Estonia, then 17 points and 5 rebounds on 6-13 in a team-high 55 minutes in the triple-overtime win over Sweden on Nov 30.",
-  "move": "Up 4 since the Dec 6 board (was No. 19).",
+  "move": "Up 3 since the Dec 6 board (was No. 19).",
   "sl": {
    "g": 17,
    "pts": 10.9,
@@ -2269,7 +2427,7 @@
   "tpm": 28
  },
  {
-  "rank": 16,
+  "rank": 17,
   "tier": "C",
   "name": "Tounde Yessoufou",
   "team": "St. John's",
@@ -2308,7 +2466,7 @@
   "prev_rank": 16,
   "fs": 19,
   "early": "ESPN through Dec 10: 14.2 pts, 6.6 reb, 1.5 ast, 1.1 blk, 48.7 FG%, 37.3% from three (19-51), 60.7 TS% (11 GP, 24.7 min).",
-  "move": "Same spot as the Dec 6 board (No. 16).",
+  "move": "Down 1 since the Dec 6 board (was No. 16).",
   "sl": {
    "g": 11,
    "pts": 14.2,
@@ -2424,7 +2582,7 @@
   }
  },
  {
-  "rank": 17,
+  "rank": 18,
   "tier": "C",
   "name": "Tim Ibukunoluwa",
   "team": "Siena",
@@ -2462,7 +2620,7 @@
   "prev_rank": 15,
   "fs": 60,
   "early": "ESPN through Dec 10: 23.5 pts, 10.7 reb, 2.5 ast, 1.2 blk, 55.5 FG%, 39.4% from three (13-33), 63.8 TS% (11 GP, 33.5 min).",
-  "move": "Down 2 since the Dec 6 board (was No. 15).",
+  "move": "Down 3 since the Dec 6 board (was No. 15).",
   "sl": {
    "g": 11,
    "pts": 23.5,
@@ -2613,7 +2771,7 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "rank": 18,
+  "rank": 19,
   "tier": "C",
   "tk": 22,
   "ts": 0.578,
@@ -2628,7 +2786,7 @@
   "prev_rank": 17,
   "fs": 43,
   "early": "ESPN through Dec 10: 22.7 pts, 5.4 reb, 3.5 ast, 0.6 blk, 52.9 FG%, 26.7% from three (8-30), 64.2 TS% (10 GP, 27.5 min). Career-high 46 on 14-21 shooting and 16-20 at the line in the 99-78 win at No. 5 Duke on Nov 17, the most ever by a visiting player at Cameron Indoor.",
-  "move": "Down 1 since the Dec 6 board (was No. 17).",
+  "move": "Down 2 since the Dec 6 board (was No. 17).",
   "sl": {
    "g": 10,
    "pts": 22.7,
@@ -2752,7 +2910,7 @@
   }
  },
  {
-  "rank": 19,
+  "rank": 20,
   "tier": "C",
   "name": "Caleb Gaskins",
   "team": "Miami",
@@ -2795,7 +2953,7 @@
   "prev_rank": 20,
   "fs": 55,
   "early": "ESPN through Dec 10: 11.3 pts, 5.0 reb, 1.9 ast, 0.1 blk, 46.8 FG%, 38.2% from three (13-34), 57.8 TS% (9 GP, 24.1 min).",
-  "move": "Up 1 since the Dec 6 board (was No. 20).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 9,
    "pts": 11.3,
@@ -2907,7 +3065,7 @@
   }
  },
  {
-  "rank": 20,
+  "rank": 21,
   "tier": "C",
   "name": "Thomas Haugh",
   "team": "Florida",
@@ -2947,7 +3105,7 @@
   "prev_rank": 22,
   "fs": 40,
   "early": "ESPN through Dec 10: 15.4 pts, 6.8 reb, 2.5 ast, 0.6 blk, 54.4 FG%, 50.0% from three (22-44), 69.6 TS% (10 GP, 33.6 min). 19, 10 and 0 turnovers vs Miami.",
-  "move": "Up 2 since the Dec 6 board (was No. 22).",
+  "move": "Up 1 since the Dec 6 board (was No. 22).",
   "sl": {
    "g": 10,
    "pts": 15.4,
@@ -3063,7 +3221,7 @@
   }
  },
  {
-  "rank": 21,
+  "rank": 22,
   "tier": "C",
   "name": "Malachi Moreno",
   "team": "Kentucky",
@@ -3105,7 +3263,7 @@
   "prev_rank": 28,
   "fs": 12,
   "early": "ESPN through Dec 10: 14.6 pts, 9.1 reb, 3.4 ast, 1.7 blk, 65.0 FG%, 0.0% from three (0-1), 67.1 TS% (9 GP, 29.1 min).",
-  "move": "Up 7 since the Dec 6 board (was No. 28).",
+  "move": "Up 6 since the Dec 6 board (was No. 28).",
   "sl": {
    "g": 9,
    "pts": 14.6,
@@ -3221,7 +3379,7 @@
   }
  },
  {
-  "rank": 22,
+  "rank": 23,
   "tier": "C",
   "name": "Billy Richmond III",
   "team": "Arkansas",
@@ -3263,7 +3421,7 @@
   "prev_rank": 25,
   "fs": 18,
   "early": "ESPN through Dec 10: 15.8 pts, 5.6 reb, 3.8 ast, 1.1 blk, 54.5 FG%, 43.3% from three (13-30), 63.2 TS% (10 GP, 31.5 min).",
-  "move": "Up 3 since the Dec 6 board (was No. 25).",
+  "move": "Up 2 since the Dec 6 board (was No. 25).",
   "sl": {
    "g": 10,
    "pts": 15.8,
@@ -3383,7 +3541,7 @@
   }
  },
  {
-  "rank": 23,
+  "rank": 24,
   "tier": "C",
   "name": "Matas Vokietaitis",
   "team": "Texas",
@@ -3423,7 +3581,7 @@
   "prev_rank": 26,
   "fs": 24,
   "early": "ESPN through Dec 10: 19.0 pts, 9.3 reb, 0.5 ast, 0.8 blk, 67.7 FG%, 0.0% from three (0-1), 70.7 TS% (10 GP, 25.5 min). 9-9 shooting in the opener, 26 and 9 vs Grambling.",
-  "move": "Up 3 since the Dec 6 board (was No. 26).",
+  "move": "Up 2 since the Dec 6 board (was No. 26).",
   "sl": {
    "g": 10,
    "pts": 19.0,
@@ -3547,7 +3705,171 @@
   }
  },
  {
-  "rank": 24,
+  "rank": 25,
+  "tier": "C",
+  "name": "Matt Able",
+  "team": "North Carolina",
+  "cls": "So",
+  "pos": "SG",
+  "ht": "6'5\"",
+  "wt": "",
+  "age": 20.0,
+  "espn": null,
+  "br": null,
+  "cbs": 24,
+  "ndr": 54,
+  "note": "Shooter with guard size. ESPN had him 16th in September and 38th in November.",
+  "swing": "Needs a bigger on-ball role to show more than spot-up value.",
+  "boom": "Aaron Nesmith",
+  "proj": "Max Christie",
+  "bust": "Isaiah Joe",
+  "stats": "2025-26 (Fr., NC State): 8.8 PPG, 3.4 RPG in about 21 mpg, 34 games off the bench.",
+  "outlets": 7,
+  "consensus": 46.9,
+  "delta": 17.9,
+  "depth": "Starting SG for UNC under new coach Michael Malone. Five: Terrence Brown, Able, Neoklis Avdalas, Jarin Stevenson, Cameron Fens.",
+  "prev": "2025-26 (Fr., NC State): 8.8 PPG, 3.4 RPG in about 21 mpg, 34 games off the bench.",
+  "outlook": "CBS: might be UNC's best NBA prospect and could crack the first round with a breakout. Tar Heel fan sites have him starting.",
+  "src": [
+   "https://www.cbssports.com/college-basketball/news/north-carolina-2026-27-roster-starting-lineup-michael-malone-unc",
+   "https://sports.yahoo.com/articles/3-unc-basketball-bench-players-103001311.html",
+   "tankathon.com/2027/mock_draft",
+   "hoopobsession.com/2027NBADraft.html"
+  ],
+  "tk": 42,
+  "ts": 0.544,
+  "usg": 21.0,
+  "bpm": 4.5,
+  "ho": 31,
+  "ws": "6'8\"",
+  "prev_rank": 32,
+  "fs": 62,
+  "early": "ESPN through Dec 10: 11.9 pts, 2.2 reb, 2.2 ast, 0.1 blk, 45.6 FG%, 41.7% from three (20-48), 60.9 TS% (9 GP, 27.4 min).",
+  "move": "Up 7 since the Dec 6 board (was No. 32).",
+  "sl": {
+   "g": 9,
+   "pts": 11.9,
+   "reb": 2.2,
+   "ast": 2.2,
+   "blk": 0.1,
+   "stl": 0.9,
+   "fg": 45.6,
+   "ft": 75.0,
+   "tp": 41.7,
+   "lg": "NCAA"
+  },
+  "sv": 64,
+  "tpm": 51,
+  "adv": {
+   "g": 9,
+   "mp": 27.6,
+   "gsc": 8.9,
+   "tov": 0.9,
+   "ts": 60.9,
+   "efg": 58.2,
+   "tpar": 60.8,
+   "ftr": 25.3,
+   "ato": 2.5,
+   "tpa": 48,
+   "tpm": 20,
+   "fta": 20,
+   "p36pts": 15.5,
+   "p36reb": 2.9,
+   "p36ast": 2.9,
+   "p36stl": 1.2,
+   "p36blk": 0.1,
+   "p36to": 1.2
+  },
+  "sw": {
+   "all": [
+    [
+     "Turnovers (per 36)",
+     96
+    ],
+    [
+     "3-point volume (3PA rate)",
+     86
+    ],
+    [
+     "3-point %",
+     77
+    ],
+    [
+     "Assist to turnover",
+     66
+    ],
+    [
+     "True shooting %",
+     56
+    ],
+    [
+     "Passing (ast per 36)",
+     24
+    ],
+    [
+     "Blocks (per 36)",
+     22
+    ],
+    [
+     "Scoring (pts per 36)",
+     20
+    ],
+    [
+     "Steals (per 36)",
+     18
+    ],
+    [
+     "Free throw %",
+     15
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     12
+    ],
+    [
+     "Rebounding (per 36)",
+     8
+    ]
+   ],
+   "grp": "guards",
+   "n": 51,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     96
+    ],
+    [
+     "3-point volume (3PA rate)",
+     86
+    ],
+    [
+     "3-point %",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     8
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     12
+    ],
+    [
+     "Free throw %",
+     15
+    ],
+    [
+     "Steals (per 36)",
+     18
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 26,
   "tier": "D",
   "name": "Patrick Ngongba II",
   "team": "Duke",
@@ -3588,7 +3910,7 @@
   "prev_rank": 23,
   "fs": 6,
   "early": "ESPN through Dec 10: 14.9 pts, 7.2 reb, 3.4 ast, 2.1 blk, 61.0 FG%, 25.0% from three (4-16), 68.5 TS% (10 GP, 27.3 min). About 7 pts, 4 reb and 3 blk in the 99-78 home loss to Illinois (worked out from his averages before and after). 11, 7, 6 ast and 4 blk vs Michigan State.",
-  "move": "Down 1 since the Dec 6 board (was No. 23).",
+  "move": "Down 3 since the Dec 6 board (was No. 23).",
   "sl": {
    "g": 10,
    "pts": 14.9,
@@ -3740,7 +4062,7 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "rank": 25,
+  "rank": 27,
   "tier": "D",
   "ho": 35,
   "ws": "",
@@ -3750,7 +4072,7 @@
   "prev_rank": 24,
   "fs": 15,
   "early": "ESPN through Dec 10: 18.1 pts, 2.2 reb, 5.5 ast, 0.0 blk, 41.1 FG%, 23.1% from three (15-65), 52.4 TS% (10 GP, 28.7 min).",
-  "move": "Down 1 since the Dec 6 board (was No. 24).",
+  "move": "Down 3 since the Dec 6 board (was No. 24).",
   "sl": {
    "g": 10,
    "pts": 18.1,
@@ -3878,7 +4200,7 @@
   }
  },
  {
-  "rank": 26,
+  "rank": 28,
   "tier": "D",
   "name": "Asim Djulovic",
   "team": "Butler",
@@ -3916,7 +4238,7 @@
   "prev_rank": 35,
   "fs": null,
   "early": "ESPN through Dec 10: 17.0 pts, 5.0 reb, 2.0 ast, 0.7 blk, 54.1 FG%, 58.5% from three (31-53), 70.3 TS% (10 GP, 27.7 min).",
-  "move": "Up 9 since the Dec 6 board (was No. 35).",
+  "move": "Up 7 since the Dec 6 board (was No. 35).",
   "sl": {
    "g": 10,
    "pts": 17.0,
@@ -4036,7 +4358,7 @@
   }
  },
  {
-  "rank": 27,
+  "rank": 29,
   "tier": "D",
   "name": "Tyler Tanner",
   "team": "Vanderbilt",
@@ -4076,7 +4398,7 @@
   "prev_rank": 30,
   "fs": 5,
   "early": "ESPN through Dec 10: 17.7 pts, 5.3 reb, 3.6 ast, 0.1 blk, 53.4 FG%, 33.3% from three (12-36), 63.0 TS% (10 GP, 31.8 min).",
-  "move": "Up 3 since the Dec 6 board (was No. 30).",
+  "move": "Up 1 since the Dec 6 board (was No. 30).",
   "sl": {
    "g": 10,
    "pts": 17.7,
@@ -4194,320 +4516,6 @@
     [
      "Free throw %",
      27
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 28,
-  "tier": "D",
-  "name": "Ivan Juric",
-  "team": "Penn State",
-  "cls": "So",
-  "pos": "C",
-  "ht": "7'0\"",
-  "wt": "250",
-  "age": 20.6,
-  "age_est": true,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "7-0 sophomore from Zagreb, Croatia. 16.2 points and 13.3 rebounds a game on 70 TS% as Penn State's starting center.",
-  "swing": "Mobility in ball screens against Big Ten guards.",
-  "boom": "Jusuf Nurkic",
-  "proj": "Mason Plumlee",
-  "bust": "Ante Zizic",
-  "stats": "Sophomore. Stats above are his 2026-27 season.",
-  "outlets": 0,
-  "consensus": null,
-  "delta": null,
-  "depth": "Starter (9 starts in 9 games).",
-  "prev": "Sophomore. Stats above are his 2026-27 season.",
-  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/player/_/id/5312025"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": 43,
-  "fs": null,
-  "early": "ESPN through Dec 10: 15.7 pts, 12.4 reb, 2.0 ast, 0.7 blk, 57.1 FG%, 45.5% from three (5-11), 67.6 TS% (10 GP, 27.6 min).",
-  "move": "Up 15 since the Dec 6 board (was No. 43).",
-  "sl": {
-   "g": 10,
-   "pts": 15.7,
-   "reb": 12.4,
-   "ast": 2.0,
-   "blk": 0.7,
-   "stl": 0.6,
-   "fg": 57.1,
-   "ft": 71.9,
-   "tp": 45.5,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": null,
-  "adv": {
-   "g": 10,
-   "mp": 27.7,
-   "gsc": 15.6,
-   "tov": 2.3,
-   "ts": 67.6,
-   "efg": 60.4,
-   "tpar": 14.3,
-   "ftr": 115.6,
-   "ato": 0.87,
-   "tpa": 11,
-   "tpm": 5,
-   "fta": 89,
-   "p36pts": 20.4,
-   "p36reb": 16.1,
-   "p36ast": 2.6,
-   "p36stl": 0.8,
-   "p36blk": 0.9,
-   "p36to": 3.0
-  },
-  "sw": {
-   "all": [
-    [
-     "Getting to the line (FTA rate)",
-     100
-    ],
-    [
-     "Rebounding (per 36)",
-     98
-    ],
-    [
-     "Scoring (pts per 36)",
-     76
-    ],
-    [
-     "True shooting %",
-     61
-    ],
-    [
-     "Passing (ast per 36)",
-     59
-    ],
-    [
-     "Free throw %",
-     52
-    ],
-    [
-     "Assist to turnover",
-     43
-    ],
-    [
-     "3-point volume (3PA rate)",
-     37
-    ],
-    [
-     "Steals (per 36)",
-     35
-    ],
-    [
-     "Turnovers (per 36)",
-     20
-    ],
-    [
-     "Blocks (per 36)",
-     13
-    ]
-   ],
-   "grp": "bigs",
-   "n": 55,
-   "str": [
-    [
-     "Getting to the line (FTA rate)",
-     100
-    ],
-    [
-     "Rebounding (per 36)",
-     98
-    ],
-    [
-     "Scoring (pts per 36)",
-     76
-    ]
-   ],
-   "weak": [
-    [
-     "Blocks (per 36)",
-     13
-    ],
-    [
-     "Turnovers (per 36)",
-     20
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 29,
-  "tier": "D",
-  "name": "Matt Able",
-  "team": "North Carolina",
-  "cls": "So",
-  "pos": "SG",
-  "ht": "6'5\"",
-  "wt": "",
-  "age": 20.0,
-  "espn": null,
-  "br": null,
-  "cbs": 24,
-  "ndr": 54,
-  "note": "Shooter with guard size. ESPN had him 16th in September and 38th in November.",
-  "swing": "Needs a bigger on-ball role to show more than spot-up value.",
-  "boom": "Aaron Nesmith",
-  "proj": "Max Christie",
-  "bust": "Isaiah Joe",
-  "stats": "2025-26 (Fr., NC State): 8.8 PPG, 3.4 RPG in about 21 mpg, 34 games off the bench.",
-  "outlets": 7,
-  "consensus": 46.9,
-  "delta": 17.9,
-  "depth": "Starting SG for UNC under new coach Michael Malone. Five: Terrence Brown, Able, Neoklis Avdalas, Jarin Stevenson, Cameron Fens.",
-  "prev": "2025-26 (Fr., NC State): 8.8 PPG, 3.4 RPG in about 21 mpg, 34 games off the bench.",
-  "outlook": "CBS: might be UNC's best NBA prospect and could crack the first round with a breakout. Tar Heel fan sites have him starting.",
-  "src": [
-   "https://www.cbssports.com/college-basketball/news/north-carolina-2026-27-roster-starting-lineup-michael-malone-unc",
-   "https://sports.yahoo.com/articles/3-unc-basketball-bench-players-103001311.html",
-   "tankathon.com/2027/mock_draft",
-   "hoopobsession.com/2027NBADraft.html"
-  ],
-  "tk": 42,
-  "ts": 0.544,
-  "usg": 21.0,
-  "bpm": 4.5,
-  "ho": 31,
-  "ws": "6'8\"",
-  "prev_rank": 32,
-  "fs": 62,
-  "early": "ESPN through Dec 10: 11.9 pts, 2.2 reb, 2.2 ast, 0.1 blk, 45.6 FG%, 41.7% from three (20-48), 60.9 TS% (9 GP, 27.4 min).",
-  "move": "Up 3 since the Dec 6 board (was No. 32).",
-  "sl": {
-   "g": 9,
-   "pts": 11.9,
-   "reb": 2.2,
-   "ast": 2.2,
-   "blk": 0.1,
-   "stl": 0.9,
-   "fg": 45.6,
-   "ft": 75.0,
-   "tp": 41.7,
-   "lg": "NCAA"
-  },
-  "sv": 64,
-  "tpm": 51,
-  "adv": {
-   "g": 9,
-   "mp": 27.6,
-   "gsc": 8.9,
-   "tov": 0.9,
-   "ts": 60.9,
-   "efg": 58.2,
-   "tpar": 60.8,
-   "ftr": 25.3,
-   "ato": 2.5,
-   "tpa": 48,
-   "tpm": 20,
-   "fta": 20,
-   "p36pts": 15.5,
-   "p36reb": 2.9,
-   "p36ast": 2.9,
-   "p36stl": 1.2,
-   "p36blk": 0.1,
-   "p36to": 1.2
-  },
-  "sw": {
-   "all": [
-    [
-     "Turnovers (per 36)",
-     96
-    ],
-    [
-     "3-point volume (3PA rate)",
-     86
-    ],
-    [
-     "3-point %",
-     77
-    ],
-    [
-     "Assist to turnover",
-     66
-    ],
-    [
-     "True shooting %",
-     56
-    ],
-    [
-     "Passing (ast per 36)",
-     24
-    ],
-    [
-     "Blocks (per 36)",
-     22
-    ],
-    [
-     "Scoring (pts per 36)",
-     20
-    ],
-    [
-     "Steals (per 36)",
-     18
-    ],
-    [
-     "Free throw %",
-     15
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     12
-    ],
-    [
-     "Rebounding (per 36)",
-     8
-    ]
-   ],
-   "grp": "guards",
-   "n": 51,
-   "str": [
-    [
-     "Turnovers (per 36)",
-     96
-    ],
-    [
-     "3-point volume (3PA rate)",
-     86
-    ],
-    [
-     "3-point %",
-     77
-    ]
-   ],
-   "weak": [
-    [
-     "Rebounding (per 36)",
-     8
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     12
-    ],
-    [
-     "Free throw %",
-     15
-    ],
-    [
-     "Steals (per 36)",
-     18
     ]
    ],
    "small": false
@@ -5941,6 +5949,172 @@
  {
   "rank": 39,
   "tier": "F",
+  "name": "Xavier Edmonds",
+  "team": "TCU",
+  "cls": "Sr",
+  "pos": "PF",
+  "ht": "6'8\"",
+  "wt": "252",
+  "age": 22.7,
+  "age_est": true,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "note": "6-8, 252-pound senior forward at TCU. Came from Salt Lake CC as the top-ranked JUCO player. 13.9 points, 8.1 rebounds and 1.6 blocks a game.",
+  "swing": "Shooting volume. He made 43.6% from three as a junior on low volume and is 5-17 so far this year.",
+  "boom": "Jaylin Williams",
+  "proj": "Kenrich Williams",
+  "bust": "Pete Nance",
+  "stats": "Senior. Stats above are his 2026-27 season.",
+  "outlets": 1,
+  "consensus": 130.0,
+  "delta": 87.0,
+  "depth": "10 games, 23.5 minutes.",
+  "prev": "",
+  "outlook": "All-Big 12 third team as a junior. Size, rebounding and a real three give him a second-round path. Moved up on Dec 12.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/"
+  ],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 10: 13.9 pts, 8.1 reb, 1.9 ast, 1.6 blk, 51.1 FG%, 29.4% from three (5-17), 57.3 TS% (10 GP, 23.5 min).",
+  "move": "New on the board since the Dec 6 board.",
+  "sl": {
+   "g": 10,
+   "pts": 13.9,
+   "reb": 8.1,
+   "ast": 1.9,
+   "blk": 1.6,
+   "stl": 1.2,
+   "fg": 51.1,
+   "ft": 61.3,
+   "tp": 29.4,
+   "lg": "NCAA"
+  },
+  "sv": null,
+  "tpm": 130,
+  "adv": {
+   "g": 10,
+   "mp": 23.6,
+   "gsc": 12.0,
+   "tov": 2.2,
+   "ts": 57.3,
+   "efg": 53.7,
+   "tpar": 18.1,
+   "ftr": 66.0,
+   "ato": 0.86,
+   "tpa": 17,
+   "tpm": 5,
+   "fta": 62,
+   "p36pts": 21.2,
+   "p36reb": 12.4,
+   "p36ast": 2.9,
+   "p36stl": 1.8,
+   "p36blk": 2.4,
+   "p36to": 3.4
+  },
+  "sw": {
+   "all": [
+    [
+     "Rebounding (per 36)",
+     87
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     83
+    ],
+    [
+     "Scoring (pts per 36)",
+     81
+    ],
+    [
+     "Steals (per 36)",
+     81
+    ],
+    [
+     "Passing (ast per 36)",
+     69
+    ],
+    [
+     "Blocks (per 36)",
+     69
+    ],
+    [
+     "3-point volume (3PA rate)",
+     46
+    ],
+    [
+     "Assist to turnover",
+     41
+    ],
+    [
+     "3-point %",
+     24
+    ],
+    [
+     "Free throw %",
+     23
+    ],
+    [
+     "True shooting %",
+     19
+    ],
+    [
+     "Turnovers (per 36)",
+     7
+    ]
+   ],
+   "grp": "bigs",
+   "n": 55,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     87
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     83
+    ],
+    [
+     "Scoring (pts per 36)",
+     81
+    ],
+    [
+     "Steals (per 36)",
+     81
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     7
+    ],
+    [
+     "True shooting %",
+     19
+    ],
+    [
+     "Free throw %",
+     23
+    ],
+    [
+     "3-point %",
+     24
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 40,
+  "tier": "F",
   "name": "Amani Hansberry",
   "team": "Virginia Tech",
   "cls": "Sr",
@@ -6100,7 +6274,7 @@
   }
  },
  {
-  "rank": 40,
+  "rank": 41,
   "tier": "F",
   "name": "Pharrel Payne",
   "team": "Maryland",
@@ -6258,7 +6432,7 @@
   }
  },
  {
-  "rank": 41,
+  "rank": 42,
   "tier": "F",
   "name": "Sam Lewis",
   "team": "Virginia",
@@ -6416,7 +6590,7 @@
   }
  },
  {
-  "rank": 42,
+  "rank": 43,
   "tier": "F",
   "name": "Tomislav Ivisic",
   "team": "Illinois",
@@ -6456,7 +6630,7 @@
   "prev_rank": 100,
   "fs": 72,
   "early": "ESPN through Dec 10: 11.4 pts, 4.5 reb, 3.1 ast, 1.2 blk, 47.8 FG%, 34.0% from three (18-53), 59.8 TS% (10 GP, 21.9 min).",
-  "move": "Up 58 since the Dec 6 board (was No. 100).",
+  "move": "Up 57 since the Dec 6 board (was No. 100).",
   "sl": {
    "g": 10,
    "pts": 11.4,
@@ -6578,172 +6752,6 @@
     [
      "True shooting %",
      30
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 43,
-  "tier": "F",
-  "name": "Xavier Edmonds",
-  "team": "TCU",
-  "cls": "Sr",
-  "pos": "PF",
-  "ht": "6'8\"",
-  "wt": "",
-  "age": 22.7,
-  "age_est": true,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "6-8 senior at TCU. 13.9 points, 8.1 rebounds and 1.9 assists a game.",
-  "swing": "Shooting. 5-17 from three.",
-  "boom": "Jaylin Williams",
-  "proj": "Kenrich Williams",
-  "bust": "Pete Nance",
-  "stats": "Senior. Stats above are his 2026-27 season.",
-  "outlets": 1,
-  "consensus": 130.0,
-  "delta": 87.0,
-  "depth": "10 games, 23.5 minutes.",
-  "prev": "",
-  "outlook": "Added in the Dec 11 update from outlet boards.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 10: 13.9 pts, 8.1 reb, 1.9 ast, 1.6 blk, 51.1 FG%, 29.4% from three (5-17), 57.3 TS% (10 GP, 23.5 min).",
-  "move": "New on the board since the Dec 6 board.",
-  "sl": {
-   "g": 10,
-   "pts": 13.9,
-   "reb": 8.1,
-   "ast": 1.9,
-   "blk": 1.6,
-   "stl": 1.2,
-   "fg": 51.1,
-   "ft": 61.3,
-   "tp": 29.4,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": 130,
-  "adv": {
-   "g": 10,
-   "mp": 23.6,
-   "gsc": 12.0,
-   "tov": 2.2,
-   "ts": 57.3,
-   "efg": 53.7,
-   "tpar": 18.1,
-   "ftr": 66.0,
-   "ato": 0.86,
-   "tpa": 17,
-   "tpm": 5,
-   "fta": 62,
-   "p36pts": 21.2,
-   "p36reb": 12.4,
-   "p36ast": 2.9,
-   "p36stl": 1.8,
-   "p36blk": 2.4,
-   "p36to": 3.4
-  },
-  "sw": {
-   "all": [
-    [
-     "Rebounding (per 36)",
-     87
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     83
-    ],
-    [
-     "Scoring (pts per 36)",
-     81
-    ],
-    [
-     "Steals (per 36)",
-     81
-    ],
-    [
-     "Passing (ast per 36)",
-     69
-    ],
-    [
-     "Blocks (per 36)",
-     69
-    ],
-    [
-     "3-point volume (3PA rate)",
-     46
-    ],
-    [
-     "Assist to turnover",
-     41
-    ],
-    [
-     "3-point %",
-     24
-    ],
-    [
-     "Free throw %",
-     23
-    ],
-    [
-     "True shooting %",
-     19
-    ],
-    [
-     "Turnovers (per 36)",
-     7
-    ]
-   ],
-   "grp": "bigs",
-   "n": 55,
-   "str": [
-    [
-     "Rebounding (per 36)",
-     87
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     83
-    ],
-    [
-     "Scoring (pts per 36)",
-     81
-    ],
-    [
-     "Steals (per 36)",
-     81
-    ]
-   ],
-   "weak": [
-    [
-     "Turnovers (per 36)",
-     7
-    ],
-    [
-     "True shooting %",
-     19
-    ],
-    [
-     "Free throw %",
-     23
-    ],
-    [
-     "3-point %",
-     24
     ]
    ],
    "small": false
@@ -10149,7 +10157,7 @@
   "prev_rank": 18,
   "fs": 27,
   "early": "ESPN through Dec 10: 12.3 pts, 5.4 reb, 4.1 ast, 0.0 blk, 58.4 FG%, 50.0% from three (28-56), 77.7 TS% (10 GP, 26.2 min).",
-  "move": "Down 48 since the Dec 6 board (was No. 18). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 48 since the Dec 6 board (was No. 18). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 12.3,
@@ -10311,7 +10319,7 @@
   "prev_rank": 21,
   "fs": 23,
   "early": "Torn right ACL. Out for the season per ESPN and B/R.",
-  "move": "Down 46 since the Dec 6 board (was No. 21). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 46 since the Dec 6 board (was No. 21). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": null,
   "inj": "Torn ACL, out for the season",
   "sv": 20,
@@ -10319,6 +10327,156 @@
  },
  {
   "rank": 68,
+  "tier": "W",
+  "name": "Ivan Juric",
+  "team": "Penn State",
+  "cls": "So",
+  "pos": "C",
+  "ht": "7'0\"",
+  "wt": "250",
+  "age": 20.6,
+  "age_est": true,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "note": "7-0 sophomore from Zagreb, Croatia. 16.2 points and 13.3 rebounds a game on 70 TS% as Penn State's starting center.",
+  "swing": "Mobility in ball screens against Big Ten guards.",
+  "boom": "Jusuf Nurkic",
+  "proj": "Mason Plumlee",
+  "bust": "Ante Zizic",
+  "stats": "Sophomore. Stats above are his 2026-27 season.",
+  "outlets": 0,
+  "consensus": null,
+  "delta": null,
+  "depth": "Starter (9 starts in 9 games).",
+  "prev": "Sophomore. Stats above are his 2026-27 season.",
+  "outlook": "Moved to the Watchlist on Dec 12. The production is real, and another year to add range and mobility should help his stock.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/player/_/id/5312025"
+  ],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": 43,
+  "fs": null,
+  "early": "ESPN through Dec 10: 15.7 pts, 12.4 reb, 2.0 ast, 0.7 blk, 57.1 FG%, 45.5% from three (5-11), 67.6 TS% (10 GP, 27.6 min).",
+  "move": "Down 25 since the Dec 6 board (was No. 43). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
+  "sl": {
+   "g": 10,
+   "pts": 15.7,
+   "reb": 12.4,
+   "ast": 2.0,
+   "blk": 0.7,
+   "stl": 0.6,
+   "fg": 57.1,
+   "ft": 71.9,
+   "tp": 45.5,
+   "lg": "NCAA"
+  },
+  "sv": null,
+  "tpm": null,
+  "adv": {
+   "g": 10,
+   "mp": 27.7,
+   "gsc": 15.6,
+   "tov": 2.3,
+   "ts": 67.6,
+   "efg": 60.4,
+   "tpar": 14.3,
+   "ftr": 115.6,
+   "ato": 0.87,
+   "tpa": 11,
+   "tpm": 5,
+   "fta": 89,
+   "p36pts": 20.4,
+   "p36reb": 16.1,
+   "p36ast": 2.6,
+   "p36stl": 0.8,
+   "p36blk": 0.9,
+   "p36to": 3.0
+  },
+  "sw": {
+   "all": [
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Rebounding (per 36)",
+     98
+    ],
+    [
+     "Scoring (pts per 36)",
+     76
+    ],
+    [
+     "True shooting %",
+     61
+    ],
+    [
+     "Passing (ast per 36)",
+     59
+    ],
+    [
+     "Free throw %",
+     52
+    ],
+    [
+     "Assist to turnover",
+     43
+    ],
+    [
+     "3-point volume (3PA rate)",
+     37
+    ],
+    [
+     "Steals (per 36)",
+     35
+    ],
+    [
+     "Turnovers (per 36)",
+     20
+    ],
+    [
+     "Blocks (per 36)",
+     13
+    ]
+   ],
+   "grp": "bigs",
+   "n": 55,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Rebounding (per 36)",
+     98
+    ],
+    [
+     "Scoring (pts per 36)",
+     76
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     13
+    ],
+    [
+     "Turnovers (per 36)",
+     20
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 69,
   "tier": "W",
   "name": "Christian Collins",
   "team": "USC",
@@ -10360,7 +10518,7 @@
   "prev_rank": 41,
   "fs": null,
   "early": "ESPN through Dec 10: 7.9 pts, 4.4 reb, 1.0 ast, 0.8 blk, 46.5 FG%, 56.2% from three (9-16), 59.3 TS% (8 GP, 19.1 min). Debuted after missing the first games with a foot injury. 12 minutes so far.",
-  "move": "Down 27 since the Dec 6 board (was No. 41). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 28 since the Dec 6 board (was No. 41). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 8,
    "pts": 7.9,
@@ -10484,7 +10642,7 @@
   }
  },
  {
-  "rank": 69,
+  "rank": 70,
   "tier": "W",
   "name": "Brady Koehler",
   "team": "Notre Dame",
@@ -10522,7 +10680,7 @@
   "prev_rank": 51,
   "fs": 50,
   "early": "ESPN through Dec 10: 16.1 pts, 7.1 reb, 2.2 ast, 1.8 blk, 49.5 FG%, 52.7% from three (29-55), 68.3 TS% (12 GP, 29.6 min).",
-  "move": "Down 18 since the Dec 6 board (was No. 51). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 19 since the Dec 6 board (was No. 51). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 12,
    "pts": 16.1,
@@ -10633,7 +10791,7 @@
   }
  },
  {
-  "rank": 70,
+  "rank": 71,
   "tier": "W",
   "name": "Sebastian Rancik",
   "team": "Florida State",
@@ -10795,7 +10953,7 @@
   }
  },
  {
-  "rank": 71,
+  "rank": 72,
   "tier": "W",
   "name": "Gavin Placide",
   "team": "Wake Forest",
@@ -10833,7 +10991,7 @@
   "prev_rank": 55,
   "fs": 65,
   "early": "ESPN through Dec 10: 14.4 pts, 8.4 reb, 1.3 ast, 1.4 blk, 55.2 FG%, 41.7% from three (5-12), 57.6 TS% (11 GP, 29.5 min).",
-  "move": "Down 16 since the Dec 6 board (was No. 55). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 17 since the Dec 6 board (was No. 55). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 14.4,
@@ -10945,7 +11103,7 @@
   }
  },
  {
-  "rank": 72,
+  "rank": 73,
   "tier": "W",
   "name": "Roko Prkacin",
   "team": "Penn State",
@@ -10983,7 +11141,7 @@
   "prev_rank": 49,
   "fs": null,
   "early": "ESPN through Dec 10: 11.9 pts, 6.5 reb, 1.7 ast, 0.3 blk, 72.9 FG%, 50.0% from three (1-2), 74.7 TS% (10 GP, 24.5 min).",
-  "move": "Down 23 since the Dec 6 board (was No. 49). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 24 since the Dec 6 board (was No. 49). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 11.9,
@@ -11103,7 +11261,7 @@
   }
  },
  {
-  "rank": 73,
+  "rank": 74,
   "tier": "W",
   "name": "Pavle Backo",
   "team": "KK Mega Basket",
@@ -11146,7 +11304,7 @@
   "prev_rank": 59,
   "fs": null,
   "early": "RealGM through Dec 9: 13.3 pts, 3.8 reb, 53.6 FG%, 43.5% from three, 69.0 FT% in 19.9 min (9 GP, ABA League for Mega). 13 points at Zadar on Dec 7.",
-  "move": "Down 14 since the Dec 6 board (was No. 59). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 15 since the Dec 6 board (was No. 59). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 13.3,
@@ -11163,7 +11321,7 @@
   "tpm": 101
  },
  {
-  "rank": 74,
+  "rank": 75,
   "tier": "W",
   "name": "Michael Ruzic",
   "team": "LSU",
@@ -11201,7 +11359,7 @@
   "prev_rank": 46,
   "fs": 14,
   "early": "ESPN through Dec 10: 12.1 pts, 7.3 reb, 1.4 ast, 1.7 blk, 69.4 FG%, 31.2% from three (5-16), 77.3 TS% (10 GP, 23.1 min).",
-  "move": "Down 28 since the Dec 6 board (was No. 46). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 29 since the Dec 6 board (was No. 46). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 12.1,
@@ -11315,164 +11473,6 @@
     [
      "3-point %",
      28
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "name": "Daniel Jacobsen",
-  "team": "Purdue",
-  "cls": "Jr",
-  "pos": "C",
-  "ht": "7'3\"",
-  "wt": "",
-  "age": 21.2,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": 18,
-  "note": "Seven-foot-three rim protector returning from an injury-shortened freshman year. Tankathon has him 53rd.",
-  "swing": "Needs a healthy full season and a real role to show he is more than size.",
-  "boom": "Donovan Clingan",
-  "proj": "Kel'el Ware",
-  "bust": "Christian Koloko",
-  "depth": "Possible starting C. CBS says Painter may start him in a bigger lineup to be serviceable on the glass.",
-  "prev": "2025-26 (Purdue): 5.5 PPG, 3.0 RPG, 1.2 BPG. Per 36: 15.3 PTS, 8.4 REB, 3.4 BLK. 65.8 TS% (Tankathon).",
-  "outlook": "Purdue coverage centers on whether Painter goes big or three guards.",
-  "src": [
-   "tankathon.com/2027/mock_draft",
-   "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
-  ],
-  "rank": 75,
-  "tier": "W",
-  "tk": 57,
-  "ts": 0.658,
-  "usg": 19.2,
-  "bpm": 6.5,
-  "stats": "2025-26 (Purdue): 5.5 PPG, 3.0 RPG, 1.2 BPG. Per 36: 15.3 PTS, 8.4 REB, 3.4 BLK. 65.8 TS% (Tankathon).",
-  "outlets": 5,
-  "consensus": 47.0,
-  "delta": -28.0,
-  "ho": null,
-  "ws": "",
-  "prev_rank": 33,
-  "fs": 30,
-  "early": "ESPN through Dec 10: 13.5 pts, 6.5 reb, 2.0 ast, 1.8 blk, 65.1 FG%, 14.3% from three (1-7), 71.0 TS% (11 GP, 28.7 min).",
-  "move": "Down 42 since the Dec 6 board (was No. 33). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
-  "sl": {
-   "g": 11,
-   "pts": 13.5,
-   "reb": 6.5,
-   "ast": 2.0,
-   "blk": 1.8,
-   "stl": 0.4,
-   "fg": 65.1,
-   "ft": 80.0,
-   "tp": 14.3,
-   "lg": "NCAA"
-  },
-  "sv": 81,
-  "tpm": 49,
-  "adv": {
-   "g": 12,
-   "mp": 28.9,
-   "gsc": 13.3,
-   "tov": 1.5,
-   "ts": 71.5,
-   "efg": 65.4,
-   "tpar": 8.8,
-   "ftr": 62.6,
-   "ato": 1.5,
-   "tpa": 8,
-   "tpm": 1,
-   "fta": 57,
-   "p36pts": 17.2,
-   "p36reb": 7.7,
-   "p36ast": 2.8,
-   "p36stl": 0.4,
-   "p36blk": 2.1,
-   "p36to": 1.9
-  },
-  "sw": {
-   "all": [
-    [
-     "True shooting %",
-     85
-    ],
-    [
-     "Assist to turnover",
-     83
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     80
-    ],
-    [
-     "Turnovers (per 36)",
-     80
-    ],
-    [
-     "Free throw %",
-     79
-    ],
-    [
-     "Passing (ast per 36)",
-     67
-    ],
-    [
-     "Blocks (per 36)",
-     61
-    ],
-    [
-     "Scoring (pts per 36)",
-     50
-    ],
-    [
-     "3-point volume (3PA rate)",
-     24
-    ],
-    [
-     "Rebounding (per 36)",
-     20
-    ],
-    [
-     "Steals (per 36)",
-     4
-    ]
-   ],
-   "grp": "bigs",
-   "n": 55,
-   "str": [
-    [
-     "True shooting %",
-     85
-    ],
-    [
-     "Assist to turnover",
-     83
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     80
-    ],
-    [
-     "Turnovers (per 36)",
-     80
-    ]
-   ],
-   "weak": [
-    [
-     "Steals (per 36)",
-     4
-    ],
-    [
-     "Rebounding (per 36)",
-     20
-    ],
-    [
-     "3-point volume (3PA rate)",
-     24
     ]
    ],
    "small": false
@@ -11671,7 +11671,7 @@
   "prev_rank": 77,
   "fs": null,
   "early": "ESPN through Dec 10: 16.6 pts, 4.8 reb, 2.5 ast, 0.2 blk, 49.2 FG%, 41.6% from three (32-77), 62.5 TS% (10 GP, 23.5 min).",
-  "move": "Same spot as the Dec 6 board (No. 77).",
+  "move": "Same spot as the Dec 6 board.",
   "sl": {
    "g": 10,
    "pts": 16.6,
@@ -11837,7 +11837,7 @@
   "prev_rank": 57,
   "fs": 38,
   "early": "ESPN through Dec 10: 27.0 pts, 3.8 reb, 2.2 ast, 0.2 blk, 48.6 FG%, 35.2% from three (25-71), 64.1 TS% (8 GP, 31.0 min).",
-  "move": "Down 21 since the Dec 6 board (was No. 57). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 21 since the Dec 6 board (was No. 57). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 8,
    "pts": 27.0,
@@ -11994,7 +11994,7 @@
   "prev_rank": 60,
   "fs": null,
   "early": "ESPN through Dec 10: 17.2 pts, 3.5 reb, 2.5 ast, 0.0 blk, 42.0 FG%, 38.2% from three (34-89), 57.0 TS% (11 GP, 31.5 min).",
-  "move": "Down 19 since the Dec 6 board (was No. 60). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 19 since the Dec 6 board (was No. 60). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 17.2,
@@ -12156,7 +12156,7 @@
   "prev_rank": 47,
   "fs": 33,
   "early": "ESPN through Dec 10: 12.5 pts, 2.0 reb, 4.0 ast, 0.0 blk, 66.7 FG%, 50.0% from three (3-6), 76.6 TS% (2 GP, 17.5 min).",
-  "move": "Down 33 since the Dec 6 board (was No. 47). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 33 since the Dec 6 board (was No. 47). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 2,
    "pts": 12.5,
@@ -12233,7 +12233,7 @@
   "prev_rank": 52,
   "fs": 25,
   "early": "ESPN through Dec 10: 12.1 pts, 6.9 reb, 1.3 ast, 2.1 blk, 69.0 FG%, no threes attempted, 73.4 TS% (9 GP, 24.4 min).",
-  "move": "Down 29 since the Dec 6 board (was No. 52). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 29 since the Dec 6 board (was No. 52). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 12.1,
@@ -12383,7 +12383,7 @@
   "prev_rank": 61,
   "fs": 49,
   "early": "ESPN through Dec 10: 10.7 pts, 4.9 reb, 1.3 ast, 2.5 blk, 66.7 FG%, 38.5% from three (10-26), 76.8 TS% (10 GP, 26.8 min).",
-  "move": "Down 21 since the Dec 6 board (was No. 61). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 21 since the Dec 6 board (was No. 61). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 10.7,
@@ -12711,7 +12711,7 @@
   "prev_rank": null,
   "fs": null,
   "early": "ESPN through Dec 10: 17.6 pts, 7.7 reb, 3.3 ast, 1.6 blk, 52.7 FG%, 35.3% from three (6-17), 64.2 TS% (10 GP, 29.8 min).",
-  "move": "New on the board in the Dec 12 update.",
+  "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 10,
    "pts": 17.6,
@@ -12859,7 +12859,7 @@
   "prev_rank": 70,
   "fs": 34,
   "early": "ESPN through Dec 10: 8.4 pts, 4.3 reb, 1.3 ast, 1.5 blk, 47.4 FG%, 45.2% from three (14-31), 64.7 TS% (11 GP, 17.6 min).",
-  "move": "Down 14 since the Dec 6 board (was No. 70). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 15 since the Dec 6 board (was No. 70). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 8.4,
@@ -13177,7 +13177,7 @@
   "prev_rank": 27,
   "fs": 61,
   "early": "ESPN through Dec 10: 5.0 pts, 3.1 reb, 0.1 ast, 1.0 blk, 46.2 FG%, 26.3% from three (5-19), 53.3 TS% (10 GP, 13.6 min). 20 and 13 vs Morehead State.",
-  "move": "Down 59 since the Dec 6 board (was No. 27). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 60 since the Dec 6 board (was No. 27). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 5.0,
@@ -13339,7 +13339,7 @@
   "prev_rank": 37,
   "fs": 44,
   "early": "ESPN through Dec 10: 18.8 pts, 5.1 reb, 2.4 ast, 0.3 blk, 44.7 FG%, 43.5% from three (40-92), 66.2 TS% (10 GP, 33.0 min).",
-  "move": "Down 50 since the Dec 6 board (was No. 37). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 51 since the Dec 6 board (was No. 37). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 18.8,
@@ -13499,7 +13499,7 @@
   "prev_rank": 31,
   "fs": 22,
   "early": "ESPN through Dec 10: 14.4 pts, 6.1 reb, 3.5 ast, 0.3 blk, 40.3 FG%, 23.9% from three (11-46), 49.0 TS% (10 GP, 31.2 min).",
-  "move": "Down 57 since the Dec 6 board (was No. 31). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 58 since the Dec 6 board (was No. 31). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 14.4,
@@ -13667,7 +13667,7 @@
   "prev_rank": 34,
   "fs": 78,
   "early": "RealGM through Dec 5: 12.3 pts, 5.1 reb, 2.6 ast, 1.0 stl, 47.1 FG%, 34.1% from three, 63.2 FT% in 25.1 min (19 GP, NBL and NBL Blitz). Career-high 24 and 12 in the NBL opener.",
-  "move": "Down 55 since the Dec 6 board (was No. 34). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 56 since the Dec 6 board (was No. 34). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 19,
    "pts": 12.3,
@@ -14366,7 +14366,7 @@
   "prev_rank": 29,
   "fs": 17,
   "early": "ESPN through Dec 10: 11.5 pts, 5.5 reb, 2.9 ast, 0.5 blk, 45.6 FG%, 22.2% from three (4-18), 52.8 TS% (10 GP, 24.1 min).",
-  "move": "Down 65 since the Dec 6 board (was No. 29). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 66 since the Dec 6 board (was No. 29). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 11.5,
@@ -14532,7 +14532,7 @@
   "prev_rank": 64,
   "fs": null,
   "early": "ESPN through Dec 10: 14.6 pts, 8.0 reb, 2.3 ast, 0.6 blk, 49.2 FG%, 40.0% from three (20-50), 59.8 TS% (11 GP, 27.5 min).",
-  "move": "Down 31 since the Dec 6 board (was No. 64). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 32 since the Dec 6 board (was No. 64). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 14.6,
@@ -14696,7 +14696,7 @@
   "prev_rank": 78,
   "fs": null,
   "early": "ESPN through Dec 10: 11.1 pts, 8.6 reb, 1.7 ast, 2.3 blk, 52.2 FG%, 35.3% from three (6-17), 60.8 TS% (9 GP, 24.2 min).",
-  "move": "Down 18 since the Dec 6 board (was No. 78). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 19 since the Dec 6 board (was No. 78). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 11.1,
@@ -14843,7 +14843,7 @@
   "prev_rank": 76,
   "fs": 31,
   "early": "ESPN through Dec 10: 17.5 pts, 3.0 reb, 9.3 ast, 0.3 blk, 52.6 FG%, 38.5% from three (10-26), 70.7 TS% (10 GP, 29.8 min). 18, 11 ast, 7 reb in the win over No. 2 Duke.",
-  "move": "Down 21 since the Dec 6 board (was No. 76). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 22 since the Dec 6 board (was No. 76). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 17.5,
@@ -15631,7 +15631,7 @@
   "consensus": 75.0,
   "delta": -28.0,
   "early": "ESPN through Dec 10: 10.7 pts, 3.0 reb, 1.3 ast, 0.3 blk, 61.9 FG%, 54.5% from three (6-11), 76.2 TS% (3 GP, 18.7 min). Has not played since the Nov 9 foot injury.",
-  "move": "Down 13 since the Dec 6 board (was No. 89). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 14 since the Dec 6 board (was No. 89). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 3,
    "pts": 10.7,
@@ -15941,7 +15941,7 @@
   "prev_rank": 63,
   "fs": 57,
   "early": "ESPN through Dec 10: 12.9 pts, 8.1 reb, 1.8 ast, 1.3 blk, 65.8 FG%, 0.0% from three (0-2), 68.6 TS% (10 GP, 28.2 min).",
-  "move": "Down 41 since the Dec 6 board (was No. 63). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 42 since the Dec 6 board (was No. 63). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 12.9,
@@ -16229,7 +16229,7 @@
   "prev_rank": 74,
   "fs": null,
   "early": "ESPN through Dec 10: 16.0 pts, 7.0 reb, 1.0 ast, 0.8 blk, 62.5 FG%, 0.0% from three (0-3), 67.7 TS% (8 GP, 25.2 min).",
-  "move": "Down 32 since the Dec 6 board (was No. 74). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 33 since the Dec 6 board (was No. 74). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 8,
    "pts": 16.0,
@@ -16387,7 +16387,7 @@
   "prev_rank": 72,
   "fs": null,
   "early": "ESPN through Dec 10: 8.8 pts, 6.3 reb, 0.6 ast, 0.9 blk, 60.3 FG%, 50.0% from three (5-10), 62.4 TS% (10 GP, 24.1 min).",
-  "move": "Down 35 since the Dec 6 board (was No. 72). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 36 since the Dec 6 board (was No. 72). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 8.8,
@@ -16658,6 +16658,172 @@
  {
   "rank": 110,
   "tier": "W",
+  "name": "Kam Taylor",
+  "team": "Florida State",
+  "cls": "Jr",
+  "pos": "SG",
+  "ht": "6'7\"",
+  "wt": "195",
+  "age": 21.5,
+  "age_est": true,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "note": "6-7 junior guard at Florida State. Transferred from UNC Asheville, where he led the Big South at 18.9 points a game. 12.0 points and 2.6 assists this year with under one turnover a game.",
+  "swing": "The three. 28% last season and 23% so far, but 90% at the line.",
+  "boom": "Josh Okogie",
+  "proj": "Jaylen Martin",
+  "bust": "Kendall Brown",
+  "stats": "Junior. Stats above are his 2026-27 season.",
+  "outlets": 1,
+  "consensus": 87.0,
+  "delta": -66.0,
+  "depth": "10 games, 28.0 minutes.",
+  "prev": "",
+  "outlook": "Draftstack's Owen Jury called him his top breakout candidate for the class. Size, burst and low turnovers give him a path. Another year of shooting would help. Moved up on Dec 12.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/"
+  ],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 10: 12.0 pts, 3.0 reb, 2.6 ast, 0.1 blk, 43.3 FG%, 23.1% from three (6-26), 55.8 TS% (10 GP, 28.0 min).",
+  "move": "New on the board since the Dec 6 board.",
+  "sl": {
+   "g": 10,
+   "pts": 12.0,
+   "reb": 3.0,
+   "ast": 2.6,
+   "blk": 0.1,
+   "stl": 1.1,
+   "fg": 43.3,
+   "ft": 90.0,
+   "tp": 23.1,
+   "lg": "NCAA"
+  },
+  "sv": null,
+  "tpm": 87,
+  "adv": {
+   "g": 10,
+   "mp": 27.9,
+   "gsc": 9.5,
+   "tov": 0.9,
+   "ts": 55.8,
+   "efg": 46.7,
+   "tpar": 28.9,
+   "ftr": 44.4,
+   "ato": 2.89,
+   "tpa": 26,
+   "tpm": 6,
+   "fta": 40,
+   "p36pts": 15.5,
+   "p36reb": 3.9,
+   "p36ast": 3.4,
+   "p36stl": 1.4,
+   "p36blk": 0.1,
+   "p36to": 1.2
+  },
+  "sw": {
+   "all": [
+    [
+     "Turnovers (per 36)",
+     96
+    ],
+    [
+     "Free throw %",
+     92
+    ],
+    [
+     "Assist to turnover",
+     74
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     72
+    ],
+    [
+     "Passing (ast per 36)",
+     28
+    ],
+    [
+     "Steals (per 36)",
+     28
+    ],
+    [
+     "True shooting %",
+     28
+    ],
+    [
+     "Rebounding (per 36)",
+     22
+    ],
+    [
+     "Blocks (per 36)",
+     22
+    ],
+    [
+     "Scoring (pts per 36)",
+     20
+    ],
+    [
+     "3-point volume (3PA rate)",
+     20
+    ],
+    [
+     "3-point %",
+     6
+    ]
+   ],
+   "grp": "guards",
+   "n": 51,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     96
+    ],
+    [
+     "Free throw %",
+     92
+    ],
+    [
+     "Assist to turnover",
+     74
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     72
+    ]
+   ],
+   "weak": [
+    [
+     "3-point %",
+     6
+    ],
+    [
+     "3-point volume (3PA rate)",
+     20
+    ],
+    [
+     "Scoring (pts per 36)",
+     20
+    ],
+    [
+     "Blocks (per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 111,
+  "tier": "W",
   "name": "Darren Harris",
   "team": "Indiana",
   "cls": "Jr",
@@ -16822,7 +16988,7 @@
   }
  },
  {
-  "rank": 111,
+  "rank": 112,
   "tier": "W",
   "name": "Roman Domon",
   "team": "Murray State",
@@ -16860,7 +17026,7 @@
   "prev_rank": 79,
   "fs": null,
   "early": "ESPN through Dec 10: 23.7 pts, 5.7 reb, 3.6 ast, 0.3 blk, 40.2 FG%, 25.0% from three (17-68), 56.6 TS% (11 GP, 31.6 min).",
-  "move": "Down 31 since the Dec 6 board (was No. 79). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 33 since the Dec 6 board (was No. 79). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 23.7,
@@ -16984,7 +17150,7 @@
   }
  },
  {
-  "rank": 112,
+  "rank": 113,
   "tier": "W",
   "name": "Larry Johnson",
   "team": "McNeese",
@@ -17138,7 +17304,7 @@
   }
  },
  {
-  "rank": 113,
+  "rank": 114,
   "tier": "W",
   "name": "Shelton Henderson",
   "team": "Miami",
@@ -17179,7 +17345,7 @@
   "prev_rank": 68,
   "fs": 51,
   "early": "ESPN through Dec 10: 15.5 pts, 7.2 reb, 3.5 ast, 0.3 blk, 51.9 FG%, 23.1% from three (3-13), 57.0 TS% (11 GP, 27.9 min).",
-  "move": "Down 44 since the Dec 6 board (was No. 68). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 46 since the Dec 6 board (was No. 68). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 15.5,
@@ -17320,7 +17486,7 @@
   "swing": "Whether his production holds up in Big Ten play against size.",
   "depth": "Starting PF for Jake Diebler.",
   "outlook": "ESPN ranks him 49, B/R mocks him 35.",
-  "rank": 114,
+  "rank": 115,
   "tier": "W",
   "prev_rank": 71,
   "espn": null,
@@ -17330,7 +17496,7 @@
   "consensus": 62.7,
   "delta": -51.3,
   "early": "ESPN through Dec 10: 15.0 pts, 6.0 reb, 1.2 ast, 0.8 blk, 54.5 FG%, 29.0% from three (9-31), 62.5 TS% (10 GP, 31.7 min).",
-  "move": "Down 42 since the Dec 6 board (was No. 71). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 44 since the Dec 6 board (was No. 71). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 15.0,
@@ -17441,7 +17607,7 @@
   }
  },
  {
-  "rank": 115,
+  "rank": 116,
   "tier": "W",
   "name": "Sayon Keita",
   "team": "North Carolina",
@@ -17483,7 +17649,7 @@
   "prev_rank": 50,
   "fs": 73,
   "early": "ESPN through Dec 10: 6.3 pts, 5.8 reb, 0.6 ast, 1.9 blk, 51.0 FG%, no threes attempted, 52.7 TS% (9 GP, 20.8 min).",
-  "move": "Down 64 since the Dec 6 board (was No. 50). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 66 since the Dec 6 board (was No. 50). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 6.3,
@@ -17595,7 +17761,7 @@
   }
  },
  {
-  "rank": 116,
+  "rank": 117,
   "tier": "W",
   "name": "Miikka Muurinen",
   "team": "Arkansas",
@@ -17638,7 +17804,7 @@
   "prev_rank": 45,
   "fs": null,
   "early": "ESPN through Dec 10: 7.8 pts, 4.1 reb, 1.0 ast, 0.8 blk, 36.5 FG%, 24.1% from three (7-29), 49.5 TS% (10 GP, 18.5 min).",
-  "move": "Down 70 since the Dec 6 board (was No. 45). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 72 since the Dec 6 board (was No. 45). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 7.8,
@@ -17779,7 +17945,7 @@
   "swing": "Shot creation. Right now he is a play-finisher on offense, so the jumper has to hold up for a role-player projection to stick.",
   "depth": "Starter at the 3/4 for Tom Izzo. Fears runs the offense, Scott is the defensive playmaker.",
   "outlook": "Michigan State on SI graded his Duke game A+ for shot-blocking.",
-  "rank": 117,
+  "rank": 118,
   "tier": "W",
   "prev_rank": 69,
   "espn": 19,
@@ -17789,7 +17955,7 @@
   "consensus": 26.2,
   "delta": -90.8,
   "early": "ESPN through Dec 10: 9.8 pts, 5.9 reb, 2.1 ast, 1.7 blk, 45.1 FG%, 35.1% from three (13-37), 56.1 TS% (9 GP, 27.1 min). 6 blocks vs No. 2 Duke.",
-  "move": "Down 47 since the Dec 6 board (was No. 69). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 49 since the Dec 6 board (was No. 69). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 9.8,
@@ -17913,7 +18079,7 @@
   }
  },
  {
-  "rank": 118,
+  "rank": 119,
   "tier": "W",
   "name": "Dame Sarr",
   "team": "Duke",
@@ -17954,7 +18120,7 @@
   "prev_rank": 65,
   "fs": null,
   "early": "ESPN through Dec 10: 10.1 pts, 4.1 reb, 2.3 ast, 0.7 blk, 49.2 FG%, 29.0% from three (9-31), 61.1 TS% (10 GP, 26.8 min).",
-  "move": "Down 52 since the Dec 6 board (was No. 65). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 54 since the Dec 6 board (was No. 65). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 10.1,
@@ -18066,7 +18232,7 @@
   }
  },
  {
-  "rank": 119,
+  "rank": 120,
   "tier": "W",
   "name": "Chase Foster",
   "team": "Pittsburgh",
@@ -18232,7 +18398,7 @@
   }
  },
  {
-  "rank": 120,
+  "rank": 121,
   "tier": "W",
   "name": "Johann Grünloh",
   "team": "Virginia",
@@ -18270,7 +18436,7 @@
   "prev_rank": 82,
   "fs": 66,
   "early": "ESPN through Dec 10: 11.7 pts, 7.0 reb, 1.9 ast, 3.3 blk, 51.0 FG%, 14.3% from three (4-28), 56.1 TS% (11 GP, 30.0 min).",
-  "move": "Down 37 since the Dec 6 board (was No. 82). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 39 since the Dec 6 board (was No. 82). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 11.7,
@@ -18390,7 +18556,7 @@
   }
  },
  {
-  "rank": 121,
+  "rank": 122,
   "tier": "W",
   "name": "Maximo Adams",
   "team": "North Carolina",
@@ -18434,7 +18600,7 @@
   "prev_rank": 53,
   "fs": 28,
   "early": "ESPN through Dec 10: 8.9 pts, 6.8 reb, 1.0 ast, 0.9 blk, 40.0 FG%, 37.8% from three (14-37), 51.9 TS% (9 GP, 24.0 min).",
-  "move": "Down 67 since the Dec 6 board (was No. 53). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 69 since the Dec 6 board (was No. 53). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 8.9,
@@ -18562,7 +18728,7 @@
   }
  },
  {
-  "rank": 122,
+  "rank": 123,
   "tier": "W",
   "name": "Babatunde Oladotun",
   "team": "Maryland",
@@ -18605,7 +18771,7 @@
   "prev_rank": 44,
   "fs": null,
   "early": "ESPN through Dec 10: 6.5 pts, 2.5 reb, 1.6 ast, 0.5 blk, 45.3 FG%, 25.0% from three (4-16), 49.2 TS% (11 GP, 17.5 min).",
-  "move": "Down 77 since the Dec 6 board (was No. 44). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 79 since the Dec 6 board (was No. 44). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 6.5,
@@ -18725,7 +18891,7 @@
   }
  },
  {
-  "rank": 123,
+  "rank": 124,
   "tier": "W",
   "name": "Chandler Bing",
   "team": "Vanderbilt",
@@ -18883,7 +19049,7 @@
   }
  },
  {
-  "rank": 124,
+  "rank": 125,
   "tier": "W",
   "name": "Aiden Derkack",
   "team": "Dayton",
@@ -18921,7 +19087,7 @@
   "prev_rank": 67,
   "fs": null,
   "early": "ESPN through Dec 10: 13.7 pts, 7.1 reb, 2.5 ast, 0.3 blk, 58.7 FG%, 36.4% from three (8-22), 69.4 TS% (10 GP, 29.5 min).",
-  "move": "Down 56 since the Dec 6 board (was No. 67). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 58 since the Dec 6 board (was No. 67). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 13.7,
@@ -19049,7 +19215,7 @@
   }
  },
  {
-  "rank": 125,
+  "rank": 126,
   "tier": "W",
   "name": "David Punch",
   "team": "Texas",
@@ -19195,7 +19361,7 @@
   }
  },
  {
-  "rank": 126,
+  "rank": 127,
   "tier": "W",
   "name": "Dante Allen",
   "team": "Miami",
@@ -19372,7 +19538,7 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "rank": 127,
+  "rank": 128,
   "tier": "W",
   "tk": null,
   "ts": 0.575,
@@ -19387,7 +19553,7 @@
   "prev_rank": 75,
   "fs": 100,
   "early": "ESPN through Dec 10: 14.6 pts, 6.6 reb, 1.6 ast, 0.4 blk, 51.5 FG%, 33.3% from three (14-42), 62.6 TS% (10 GP, 25.8 min).",
-  "move": "Down 51 since the Dec 6 board (was No. 75). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 53 since the Dec 6 board (was No. 75). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 14.6,
@@ -19507,7 +19673,7 @@
   }
  },
  {
-  "rank": 128,
+  "rank": 129,
   "tier": "W",
   "name": "Cameron Williams",
   "team": "Duke",
@@ -19551,7 +19717,7 @@
   "prev_rank": 58,
   "fs": 63,
   "early": "ESPN through Dec 10: 3.6 pts, 2.6 reb, 0.5 ast, 1.4 blk, 46.2 FG%, 25.0% from three (3-12), 51.4 TS% (8 GP, 9.4 min).",
-  "move": "Down 69 since the Dec 6 board (was No. 58). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 71 since the Dec 6 board (was No. 58). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 8,
    "pts": 3.6,
@@ -19667,7 +19833,7 @@
   }
  },
  {
-  "rank": 129,
+  "rank": 130,
   "tier": "W",
   "name": "Arafan Diane",
   "team": "Houston",
@@ -19706,7 +19872,7 @@
   "prev_rank": 83,
   "fs": 53,
   "early": "ESPN through Dec 10: 5.4 pts, 3.1 reb, 0.7 ast, 0.8 blk, 71.4 FG%, no threes attempted, 70.9 TS% (11 GP, 14.9 min).",
-  "move": "Down 45 since the Dec 6 board (was No. 83). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 47 since the Dec 6 board (was No. 83). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 5.4,
@@ -19818,7 +19984,7 @@
   }
  },
  {
-  "rank": 130,
+  "rank": 131,
   "tier": "W",
   "name": "Robert Wright III",
   "team": "BYU",
@@ -19984,7 +20150,7 @@
   }
  },
  {
-  "rank": 131,
+  "rank": 132,
   "tier": "W",
   "name": "Kayden Mingo",
   "team": "Baylor",
@@ -20146,7 +20312,7 @@
   }
  },
  {
-  "rank": 132,
+  "rank": 133,
   "tier": "W",
   "name": "Taylen Kinney",
   "team": "Kansas",
@@ -20294,7 +20460,7 @@
   }
  },
  {
-  "rank": 133,
+  "rank": 134,
   "tier": "W",
   "name": "Julius Price",
   "team": "Stanford",
@@ -20443,7 +20609,7 @@
   }
  },
  {
-  "rank": 134,
+  "rank": 135,
   "tier": "W",
   "name": "Pace Prosser",
   "team": "Siena",
@@ -20597,7 +20763,7 @@
   }
  },
  {
-  "rank": 135,
+  "rank": 136,
   "tier": "W",
   "name": "Trent Perry",
   "team": "UCLA",
@@ -20755,7 +20921,7 @@
   }
  },
  {
-  "rank": 136,
+  "rank": 137,
   "tier": "W",
   "name": "Kanon Catchings",
   "team": "Georgia",
@@ -20917,7 +21083,7 @@
   }
  },
  {
-  "rank": 137,
+  "rank": 138,
   "tier": "W",
   "espn": 93,
   "br": 57,
@@ -20971,7 +21137,7 @@
   "tpm": 149
  },
  {
-  "rank": 138,
+  "rank": 139,
   "tier": "W",
   "name": "Cameron Houindo",
   "team": "Cedevita",
@@ -21015,7 +21181,7 @@
   "prev_rank": 66,
   "fs": null,
   "early": "RealGM through Dec 9: 4.9 pts, 2.5 reb, 0.9 blk, 50.0 FG% in 13.5 min (8 GP, EuroCup and ABA). 10 points, 2 rebounds and a block against Hapoel Jerusalem in EuroCup on Dec 9.",
-  "move": "Down 71 since the Dec 6 board (was No. 66). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 73 since the Dec 6 board (was No. 66). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 8,
    "pts": 4.9,
@@ -21032,7 +21198,7 @@
   "tpm": 75
  },
  {
-  "rank": 139,
+  "rank": 140,
   "tier": "W",
   "name": "Klark Reithauser",
   "team": "Chalon (France)",
@@ -21075,13 +21241,13 @@
   "prev_rank": 56,
   "fs": null,
   "early": "No 2026-27 games. Hurt his thigh in a preseason game at Ludwigsburg in September and has not played since. On Nov 24 Chalon kept his medical replacement, Jacob Grandison, through the end of the season. Swiss outlet Watson had pointed to a return around the end of 2026. No return date announced.",
-  "move": "Down 82 since the Dec 6 board (was No. 56). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 84 since the Dec 6 board (was No. 56). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": null,
   "sv": null,
   "tpm": 66
  },
  {
-  "rank": 140,
+  "rank": 141,
   "tier": "W",
   "name": "Anthony Thompson",
   "team": "Ohio State",
@@ -21124,7 +21290,7 @@
   "prev_rank": 42,
   "fs": null,
   "early": "ESPN through Dec 10: 6.1 pts, 3.6 reb, 0.4 ast, 0.3 blk, 32.8 FG%, 28.9% from three (11-38), 46.6 TS% (10 GP, 17.9 min).",
-  "move": "Down 97 since the Dec 6 board (was No. 42). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 99 since the Dec 6 board (was No. 42). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 6.1,
@@ -21244,7 +21410,7 @@
   }
  },
  {
-  "rank": 141,
+  "rank": 142,
   "tier": "W",
   "name": "Abdou Toure",
   "team": "Arkansas",
@@ -21289,7 +21455,7 @@
   "prev_rank": 48,
   "fs": 69,
   "early": "ESPN through Dec 10: 5.0 pts, 2.0 reb, 0.9 ast, 0.3 blk, 51.3 FG%, 23.1% from three (3-13), 57.0 TS% (10 GP, 11.3 min).",
-  "move": "Down 92 since the Dec 6 board (was No. 48). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 94 since the Dec 6 board (was No. 48). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 5.0,
@@ -21393,7 +21559,7 @@
   }
  },
  {
-  "rank": 142,
+  "rank": 143,
   "tier": "W",
   "name": "Austin Goosby",
   "team": "Texas",
@@ -21435,7 +21601,7 @@
   "prev_rank": 62,
   "fs": 45,
   "early": "ESPN through Dec 10: 6.5 pts, 5.1 reb, 4.2 ast, 0.2 blk, 38.3 FG%, 29.4% from three (5-17), 47.9 TS% (10 GP, 26.4 min).",
-  "move": "Down 79 since the Dec 6 board (was No. 62). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 81 since the Dec 6 board (was No. 62). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 6.5,
@@ -21551,7 +21717,7 @@
   }
  },
  {
-  "rank": 143,
+  "rank": 144,
   "tier": "W",
   "name": "JJ Andrews",
   "team": "Arkansas",
@@ -21595,7 +21761,7 @@
   "prev_rank": 54,
   "fs": null,
   "early": "ESPN through Dec 10: 5.0 pts, 4.3 reb, 0.8 ast, 0.4 blk, 41.0 FG%, 38.5% from three (5-13), 53.8 TS% (10 GP, 19.7 min).",
-  "move": "Down 88 since the Dec 6 board (was No. 54). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 90 since the Dec 6 board (was No. 54). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 5.0,
@@ -21703,7 +21869,7 @@
   }
  },
  {
-  "rank": 144,
+  "rank": 145,
   "tier": "W",
   "name": "Trent Egbiremolen",
   "team": "Siena",
@@ -21869,7 +22035,7 @@
   }
  },
  {
-  "rank": 145,
+  "rank": 146,
   "tier": "W",
   "name": "Dillan Shaw",
   "team": "Arizona State",
@@ -22035,7 +22201,7 @@
   }
  },
  {
-  "rank": 146,
+  "rank": 147,
   "tier": "W",
   "name": "DeWayne Brown II",
   "team": "Tennessee",
@@ -22193,7 +22359,7 @@
   }
  },
  {
-  "rank": 147,
+  "rank": 148,
   "tier": "W",
   "name": "Darius Bivins",
   "team": "Saint Mary's",
@@ -22355,7 +22521,7 @@
   }
  },
  {
-  "rank": 148,
+  "rank": 149,
   "tier": "W",
   "name": "Anthony Felesi",
   "team": "Oklahoma State",
@@ -22535,7 +22701,7 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "rank": 149,
+  "rank": 150,
   "tier": "W",
   "tk": 58,
   "ts": 0.592,
@@ -22550,7 +22716,7 @@
   "prev_rank": 88,
   "fs": 46,
   "early": "ESPN through Dec 10: 8.5 pts, 4.1 reb, 4.2 ast, 0.0 blk, 50.0 FG%, 36.4% from three (4-11), 60.2 TS% (10 GP, 23.2 min).",
-  "move": "Down 60 since the Dec 6 board (was No. 88). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 62 since the Dec 6 board (was No. 88). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 8.5,
@@ -22666,7 +22832,7 @@
   }
  },
  {
-  "rank": 150,
+  "rank": 151,
   "tier": "W",
   "name": "Killyan Toure",
   "team": "Iowa State",
@@ -22706,14 +22872,14 @@
   "prev_rank": 99,
   "fs": 92,
   "early": "Out until January with a shoulder injury.",
-  "move": "Down 50 since the Dec 6 board (was No. 99). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 52 since the Dec 6 board (was No. 99). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": null,
   "inj": "Out until January",
   "sv": 72,
   "tpm": 129
  },
  {
-  "rank": 151,
+  "rank": 152,
   "tier": "W",
   "name": "Neoklis Avdalas",
   "team": "North Carolina",
@@ -22752,7 +22918,7 @@
   "prev_rank": 90,
   "fs": null,
   "early": "ESPN through Dec 10: 9.0 pts, 3.5 reb, 3.8 ast, 0.2 blk, 40.6 FG%, 20.0% from three (2-10), 46.6 TS% (4 GP, 23.8 min).",
-  "move": "Down 60 since the Dec 6 board (was No. 90). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 62 since the Dec 6 board (was No. 90). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 4,
    "pts": 9.0,
@@ -22873,7 +23039,7 @@
   }
  },
  {
-  "rank": 152,
+  "rank": 153,
   "tier": "W",
   "name": "Jalen Haralson",
   "team": "Tennessee",
@@ -23019,172 +23185,6 @@
   }
  },
  {
-  "rank": 153,
-  "tier": "W",
-  "name": "Kam Taylor",
-  "team": "Florida State",
-  "cls": "Jr",
-  "pos": "SG",
-  "ht": "6'7\"",
-  "wt": "",
-  "age": 21.5,
-  "age_est": true,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "6-7 junior at Florida State. 12.0 points, 3.0 rebounds and 2.6 assists a game.",
-  "swing": "Shooting (23% from three).",
-  "boom": "Josh Okogie",
-  "proj": "Jaylen Martin",
-  "bust": "Kendall Brown",
-  "stats": "Junior. Stats above are his 2026-27 season.",
-  "outlets": 1,
-  "consensus": 87.0,
-  "delta": -66.0,
-  "depth": "10 games, 28.0 minutes.",
-  "prev": "",
-  "outlook": "Added in the Dec 11 update from X scouting chatter.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 10: 12.0 pts, 3.0 reb, 2.6 ast, 0.1 blk, 43.3 FG%, 23.1% from three (6-26), 55.8 TS% (10 GP, 28.0 min).",
-  "move": "New on the board since the Dec 6 board.",
-  "sl": {
-   "g": 10,
-   "pts": 12.0,
-   "reb": 3.0,
-   "ast": 2.6,
-   "blk": 0.1,
-   "stl": 1.1,
-   "fg": 43.3,
-   "ft": 90.0,
-   "tp": 23.1,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": 87,
-  "adv": {
-   "g": 10,
-   "mp": 27.9,
-   "gsc": 9.5,
-   "tov": 0.9,
-   "ts": 55.8,
-   "efg": 46.7,
-   "tpar": 28.9,
-   "ftr": 44.4,
-   "ato": 2.89,
-   "tpa": 26,
-   "tpm": 6,
-   "fta": 40,
-   "p36pts": 15.5,
-   "p36reb": 3.9,
-   "p36ast": 3.4,
-   "p36stl": 1.4,
-   "p36blk": 0.1,
-   "p36to": 1.2
-  },
-  "sw": {
-   "all": [
-    [
-     "Turnovers (per 36)",
-     96
-    ],
-    [
-     "Free throw %",
-     92
-    ],
-    [
-     "Assist to turnover",
-     74
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     72
-    ],
-    [
-     "Passing (ast per 36)",
-     28
-    ],
-    [
-     "Steals (per 36)",
-     28
-    ],
-    [
-     "True shooting %",
-     28
-    ],
-    [
-     "Rebounding (per 36)",
-     22
-    ],
-    [
-     "Blocks (per 36)",
-     22
-    ],
-    [
-     "Scoring (pts per 36)",
-     20
-    ],
-    [
-     "3-point volume (3PA rate)",
-     20
-    ],
-    [
-     "3-point %",
-     6
-    ]
-   ],
-   "grp": "guards",
-   "n": 51,
-   "str": [
-    [
-     "Turnovers (per 36)",
-     96
-    ],
-    [
-     "Free throw %",
-     92
-    ],
-    [
-     "Assist to turnover",
-     74
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     72
-    ]
-   ],
-   "weak": [
-    [
-     "3-point %",
-     6
-    ],
-    [
-     "3-point volume (3PA rate)",
-     20
-    ],
-    [
-     "Scoring (pts per 36)",
-     20
-    ],
-    [
-     "Blocks (per 36)",
-     22
-    ]
-   ],
-   "small": false
-  }
- },
- {
   "rank": 154,
   "tier": "W",
   "name": "Cheickh Niang",
@@ -23225,7 +23225,7 @@
   "prev_rank": 80,
   "fs": 52,
   "early": "RealGM through Dec 9: 7.8 pts, 2.6 reb, 0.8 ast, 45.5 FG%, 31.4% from three in 18.3 min (19 GP, Serie A and EuroCup). 8 points, 4 rebounds, 3 assists and 2 steals against Slask Wroclaw on Dec 9.",
-  "move": "Down 73 since the Dec 6 board (was No. 80). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 74 since the Dec 6 board (was No. 80). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 19,
    "pts": 7.8,
@@ -23282,7 +23282,7 @@
   "prev_rank": 86,
   "fs": null,
   "early": "ESPN through Dec 10: 9.3 pts, 5.4 reb, 1.6 ast, 0.2 blk, 34.5 FG%, 24.4% from three (11-45), 45.8 TS% (10 GP, 25.1 min).",
-  "move": "Down 68 since the Dec 6 board (was No. 86). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 69 since the Dec 6 board (was No. 86). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 9.3,
@@ -23595,7 +23595,7 @@
   "consensus": 114.0,
   "delta": -43.0,
   "early": "ESPN through Dec 10: 7.2 pts, 2.7 reb, 0.6 ast, 0.4 blk, 32.8 FG%, 30.6% from three (15-49), 49.8 TS% (10 GP, 19.1 min).",
-  "move": "Down 65 since the Dec 6 board (was No. 91). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 66 since the Dec 6 board (was No. 91). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 7.2,
@@ -23757,7 +23757,7 @@
   "prev_rank": 94,
   "fs": null,
   "early": "ESPN through Dec 10: 5.5 pts, 5.0 reb, 2.0 ast, 1.7 blk, 47.2 FG%, 7.1% from three (1-14), 50.4 TS% (11 GP, 22.8 min).",
-  "move": "Down 63 since the Dec 6 board (was No. 94). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 64 since the Dec 6 board (was No. 94). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 5.5,
@@ -23919,7 +23919,7 @@
   "prev_rank": 84,
   "fs": 84,
   "early": "ESPN through Dec 10: 4.0 pts, 2.7 reb, 0.8 ast, 0.7 blk, 60.7 FG%, 18.2% from three (2-11), 60.5 TS% (9 GP, 15.1 min).",
-  "move": "Down 74 since the Dec 6 board (was No. 84). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 75 since the Dec 6 board (was No. 84). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 4.0,
@@ -24229,7 +24229,7 @@
   "prev_rank": 98,
   "fs": null,
   "early": "RealGM through Dec 9: 7.5 pts, 2.3 reb, 3.1 ast, 1.0 stl, 38.3 FG%, 29.1% from three in 19.5 min (21 GP, BBL, EuroCup and German Cup). Starting point guard for Ulm. 5 points and 6 assists against Manresa on Dec 9.",
-  "move": "Down 62 since the Dec 6 board (was No. 98). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 63 since the Dec 6 board (was No. 98). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 21,
    "pts": 7.5,
@@ -24284,7 +24284,7 @@
   "prev_rank": 93,
   "fs": null,
   "early": "ESPN through Dec 10: 10.0 pts, 3.0 reb, 5.8 ast, 0.2 blk, 40.0 FG%, 27.8% from three (10-36), 46.5 TS% (11 GP, 25.4 min).",
-  "move": "Down 68 since the Dec 6 board (was No. 93). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 69 since the Dec 6 board (was No. 93). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
    "pts": 10.0,
@@ -24497,7 +24497,7 @@
   "prev_rank": 81,
   "fs": null,
   "early": "ESPN through Dec 10: 5.7 pts, 1.8 reb, 0.2 ast, 0.2 blk, 38.2 FG%, 11.1% from three (2-18), 45.3 TS% (6 GP, 12.2 min).",
-  "move": "Down 82 since the Dec 6 board (was No. 81). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 83 since the Dec 6 board (was No. 81). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 6,
    "pts": 5.7,
@@ -24658,7 +24658,7 @@
   "prev_rank": 87,
   "fs": null,
   "early": "ESPN through Dec 10: 1.9 pts, 0.8 reb, 1.7 ast, 0.1 blk, 27.3 FG%, 16.7% from three (2-12), 35.1 TS% (9 GP, 11.6 min).",
-  "move": "Down 77 since the Dec 6 board (was No. 87). The board grew from 100 to 164 players since then, so many drops come from new players added above him.",
+  "move": "Down 78 since the Dec 6 board (was No. 87). The board grew from 100 to 165 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 1.9,

@@ -147,6 +147,9 @@ h = h.replace('@@THRU@@', THRU)
 h = h.replace('D:"var(--tD)",F:"var(--tF)"','D:"var(--tD)",E:"var(--tE)",F:"var(--tF)"')
 h = h.replace('--tD:#B07D2B; --tF:','--tD:#B07D2B; --tE:#0F8B8D; --tF:')
 h = h.replace('D:"Bench / end of roster",F:"Another year in college"','D:"Bench / end of roster",F:"Drafted / G League"')
+h = h.replace('const TIERS = {A:"All-Star / starter",B:"Starter / rotational piece",C:"Rotation player",D:"Bench / end of roster",F:"Drafted / G League",W:"Watchlist"};','const TIERS = {S:"All-Star / starter",A:"Starter / rotational piece",B:"Rotational piece",C:"Bench player",D:"End of the roster",F:"Drafted / G League",W:"Watchlist"};')
+h = h.replace('const TCOL = {A:"var(--tA)"','const TCOL = {S:"var(--tS)",A:"var(--tA)"')
+h = h.replace('--tA:#E2500A;','--tS:#B5172E; --tA:#E2500A;',1)
 h = h.replace('--tF:#6B7A8C;','--tF:#0F8B8D;')
 _a = '${esc(p.name)}</b><small>'
 assert h.count(_a) == 1, h.count(_a)
@@ -171,7 +174,7 @@ h = h.replace('2027 Big Board (Nov update)', '2027 Big Board (Dec update)')
 # summary strip
 import re as _re
 _top = _B[0]; _new = sum(1 for p in _B if p.get('prev_rank') is None)
-h = _re.sub(r'<div class="sub">Watchlist included\.[^<]*</div>', f'<div class="sub">Tiers A, B, C, D and F plus the Watchlist. {_new} added since the Dec 6 board.</div>', h, count=1)
+h = _re.sub(r'<div class="sub">Watchlist included\.[^<]*</div>', f'<div class="sub">Tiers S, A, B, C, D and F plus the Watchlist. {_new} added since the Dec 6 board.</div>', h, count=1)
 h = _re.sub(r'(<div class="val" id="s-top">)[^<]*(</div><div class="sub" id="s-top-sub">)[^<]*', lambda m: m.group(1) + _top['name'] + m.group(2) + f"{_top['team']} · {_top['pos']}", h, count=1)
 h = h.replace('Where the seven outlets disagree most', 'Where the outlets disagree most')
 h = h.replace('No. 1 on all seven outlets.', 'No. 1 or 2 on every outlet.')
