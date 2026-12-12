@@ -512,7 +512,7 @@
  },
  {
   "rank": 4,
-  "tier": "A",
+  "tier": "B",
   "name": "Jason Crowe Jr.",
   "team": "Missouri",
   "cls": "Fr",
@@ -678,7 +678,7 @@
  },
  {
   "rank": 5,
-  "tier": "A",
+  "tier": "B",
   "name": "Bruce Branch III",
   "team": "BYU",
   "cls": "Fr",
@@ -1718,156 +1718,6 @@
  {
   "rank": 12,
   "tier": "B",
-  "name": "Amari Allen",
-  "team": "Alabama",
-  "cls": "So",
-  "pos": "SF",
-  "ht": "6'6\"",
-  "wt": "206",
-  "age": 21.4,
-  "espn": 13,
-  "br": 14,
-  "cbs": 6,
-  "ndr": 14,
-  "note": "High-IQ big wing with a clean stroke. One of the smartest players in college hoops.",
-  "swing": "Has to grow as an on-ball weapon. The athleticism is there (42.5-inch max vertical at the 2026 combine), so the question is creation, not tools.",
-  "boom": "Khris Middleton",
-  "proj": "Kyshawn George",
-  "bust": "Royce O'Neale",
-  "stats": "2025-26 (Fr.): 11.4 PPG, 6.9 RPG, 3.1 APG on a Sweet 16 team.",
-  "outlets": 8,
-  "consensus": 11.2,
-  "delta": -0.8,
-  "depth": "Starting backcourt next to Aden Holloway (if cleared). Likely Alabama's primary ball handler, a big selling point for his return.",
-  "prev": "2025-26 (Fr.): 11.4 PPG, 6.9 RPG, 3.1 APG on a Sweet 16 team.",
-  "outlook": "Bama Hammer: he and Holloway are the two best players on the team, and Allen will spend a lot more time on the ball.",
-  "src": [
-   "https://bamahammer.com/alabama-basketball-s-projected-starting-lineup-and-rotation-ahead-of-2026-27-season",
-   "https://www.si.com/college/alabama/basketball/nate-oats-previews-alabama-freshmen-transfers-ahead-2026-27-season",
-   "tankathon.com/2027/mock_draft",
-   "hoopobsession.com/2027NBADraft.html"
-  ],
-  "tk": 8,
-  "ts": 0.57,
-  "usg": 18.6,
-  "bpm": 7.8,
-  "ho": 13,
-  "ws": "6'8\"",
-  "prev_rank": 12,
-  "fs": 11,
-  "early": "ESPN through Dec 10: 14.2 pts, 6.2 reb, 5.5 ast, 0.5 blk, 40.7 FG%, 34.9% from three (15-43), 61.0 TS% (10 GP, 28.8 min). Triple-double (16-13-11) vs Arkansas State.",
-  "move": "Same spot as the Dec 6 board (No. 12).",
-  "sl": {
-   "g": 10,
-   "pts": 14.2,
-   "reb": 6.2,
-   "ast": 5.5,
-   "blk": 0.5,
-   "stl": 0.9,
-   "fg": 40.7,
-   "ft": 82.6,
-   "tp": 34.9,
-   "lg": "NCAA"
-  },
-  "sv": 11,
-  "adv": {
-   "g": 10,
-   "mp": 28.7,
-   "gsc": 14.2,
-   "tov": 1.6,
-   "ts": 61.0,
-   "efg": 49.4,
-   "tpar": 50.0,
-   "ftr": 80.2,
-   "ato": 3.44,
-   "tpa": 43,
-   "tpm": 15,
-   "fta": 69,
-   "p36pts": 17.8,
-   "p36reb": 7.8,
-   "p36ast": 6.9,
-   "p36stl": 1.1,
-   "p36blk": 0.6,
-   "p36to": 2.0
-  },
-  "sw": {
-   "all": [
-    [
-     "Passing (ast per 36)",
-     100
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     100
-    ],
-    [
-     "Assist to turnover",
-     100
-    ],
-    [
-     "Free throw %",
-     82
-    ],
-    [
-     "3-point volume (3PA rate)",
-     73
-    ],
-    [
-     "True shooting %",
-     64
-    ],
-    [
-     "Rebounding (per 36)",
-     61
-    ],
-    [
-     "Scoring (pts per 36)",
-     59
-    ],
-    [
-     "Turnovers (per 36)",
-     52
-    ],
-    [
-     "3-point %",
-     48
-    ],
-    [
-     "Steals (per 36)",
-     32
-    ],
-    [
-     "Blocks (per 36)",
-     32
-    ]
-   ],
-   "grp": "wings",
-   "n": 45,
-   "str": [
-    [
-     "Passing (ast per 36)",
-     100
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     100
-    ],
-    [
-     "Assist to turnover",
-     100
-    ],
-    [
-     "Free throw %",
-     82
-    ]
-   ],
-   "weak": [],
-   "small": false
-  }
- },
- {
-  "rank": 13,
-  "tier": "B",
   "name": "Luigi Suigo",
   "team": "Villanova",
   "cls": "Fr",
@@ -1887,7 +1737,7 @@
   "stats": "2025-26 (Mega Superbet, Serbia/ABA League): 7.9 PPG, 5.1 RPG, 0.7 APG in 26 games. Measured 7'3\" barefoot, 289 lbs. 18 made threes. 3 games with Italy's senior national team.",
   "outlets": 7,
   "consensus": 25.1,
-  "delta": 12.1,
+  "delta": 13.1,
   "depth": "Projected starting C. CBS leaves him out of Villanova's reserves.",
   "prev": "2025-26 (Mega Superbet, Serbia/ABA League): 7.9 PPG, 5.1 RPG, 0.7 APG in 26 games. Measured 7'3\" barefoot, 289 lbs. 18 made threes. 3 games with Italy's senior national team.",
   "outlook": "The Villanovan / Willard: 'exceptional skill, length, and feel for the game.' Philadelphia Inquirer: signing is significant for Villanova's top-25 outlook.",
@@ -2023,6 +1873,156 @@
      29
     ]
    ],
+   "small": false
+  }
+ },
+ {
+  "rank": 13,
+  "tier": "B",
+  "name": "Amari Allen",
+  "team": "Alabama",
+  "cls": "So",
+  "pos": "SF",
+  "ht": "6'6\"",
+  "wt": "206",
+  "age": 21.4,
+  "espn": 13,
+  "br": 14,
+  "cbs": 6,
+  "ndr": 14,
+  "note": "High-IQ big wing with a clean stroke. One of the smartest players in college hoops.",
+  "swing": "Has to grow as an on-ball weapon. The athleticism is there (42.5-inch max vertical at the 2026 combine), so the question is creation, not tools.",
+  "boom": "Khris Middleton",
+  "proj": "Kyshawn George",
+  "bust": "Royce O'Neale",
+  "stats": "2025-26 (Fr.): 11.4 PPG, 6.9 RPG, 3.1 APG on a Sweet 16 team.",
+  "outlets": 8,
+  "consensus": 11.2,
+  "delta": -1.8,
+  "depth": "Starting backcourt next to Aden Holloway (if cleared). Likely Alabama's primary ball handler, a big selling point for his return.",
+  "prev": "2025-26 (Fr.): 11.4 PPG, 6.9 RPG, 3.1 APG on a Sweet 16 team.",
+  "outlook": "Bama Hammer: he and Holloway are the two best players on the team, and Allen will spend a lot more time on the ball.",
+  "src": [
+   "https://bamahammer.com/alabama-basketball-s-projected-starting-lineup-and-rotation-ahead-of-2026-27-season",
+   "https://www.si.com/college/alabama/basketball/nate-oats-previews-alabama-freshmen-transfers-ahead-2026-27-season",
+   "tankathon.com/2027/mock_draft",
+   "hoopobsession.com/2027NBADraft.html"
+  ],
+  "tk": 8,
+  "ts": 0.57,
+  "usg": 18.6,
+  "bpm": 7.8,
+  "ho": 13,
+  "ws": "6'8\"",
+  "prev_rank": 12,
+  "fs": 11,
+  "early": "ESPN through Dec 10: 14.2 pts, 6.2 reb, 5.5 ast, 0.5 blk, 40.7 FG%, 34.9% from three (15-43), 61.0 TS% (10 GP, 28.8 min). Triple-double (16-13-11) vs Arkansas State.",
+  "move": "Same spot as the Dec 6 board (No. 12).",
+  "sl": {
+   "g": 10,
+   "pts": 14.2,
+   "reb": 6.2,
+   "ast": 5.5,
+   "blk": 0.5,
+   "stl": 0.9,
+   "fg": 40.7,
+   "ft": 82.6,
+   "tp": 34.9,
+   "lg": "NCAA"
+  },
+  "sv": 11,
+  "adv": {
+   "g": 10,
+   "mp": 28.7,
+   "gsc": 14.2,
+   "tov": 1.6,
+   "ts": 61.0,
+   "efg": 49.4,
+   "tpar": 50.0,
+   "ftr": 80.2,
+   "ato": 3.44,
+   "tpa": 43,
+   "tpm": 15,
+   "fta": 69,
+   "p36pts": 17.8,
+   "p36reb": 7.8,
+   "p36ast": 6.9,
+   "p36stl": 1.1,
+   "p36blk": 0.6,
+   "p36to": 2.0
+  },
+  "sw": {
+   "all": [
+    [
+     "Passing (ast per 36)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Assist to turnover",
+     100
+    ],
+    [
+     "Free throw %",
+     82
+    ],
+    [
+     "3-point volume (3PA rate)",
+     73
+    ],
+    [
+     "True shooting %",
+     64
+    ],
+    [
+     "Rebounding (per 36)",
+     61
+    ],
+    [
+     "Scoring (pts per 36)",
+     59
+    ],
+    [
+     "Turnovers (per 36)",
+     52
+    ],
+    [
+     "3-point %",
+     48
+    ],
+    [
+     "Steals (per 36)",
+     32
+    ],
+    [
+     "Blocks (per 36)",
+     32
+    ]
+   ],
+   "grp": "wings",
+   "n": 45,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Assist to turnover",
+     100
+    ],
+    [
+     "Free throw %",
+     82
+    ]
+   ],
+   "weak": [],
    "small": false
   }
  },
