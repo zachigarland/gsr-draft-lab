@@ -6647,6 +6647,90 @@
    }
   ]
  },
+ "Mohammad Habhab": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "17.6 pts, 7.7 reb, 3.3 ast, 64 TS%",
+  "games": 10,
+  "mpg": 29.8,
+  "comps": [
+   {
+    "name": "Reggie Perry",
+    "college": "Mississippi State",
+    "season": 2020,
+    "ht": "6'9\"",
+    "age": 20.3,
+    "line": "17.4 pts, 10.1 reb, 2.3 ast, 60 TS%",
+    "pick": 57,
+    "nba_g": 41,
+    "nba_ppg": 4.5,
+    "nba_mpg": 10.1,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 73.0
+   },
+   {
+    "name": "Grant Williams",
+    "college": "Tennessee",
+    "season": 2019,
+    "ht": "6'7\"",
+    "age": 20.6,
+    "line": "18.8 pts, 7.5 reb, 3.2 ast, 66 TS%",
+    "pick": 22,
+    "nba_g": 485,
+    "nba_ppg": 7.0,
+    "nba_mpg": 22.1,
+    "best_ppg": 10.3,
+    "tier": "Rotation",
+    "sim": 73.0
+   },
+   {
+    "name": "Orlando Robinson",
+    "college": "Fresno State",
+    "season": 2020,
+    "ht": "6'10\"",
+    "age": 20.0,
+    "line": "12.2 pts, 6.6 reb, 1.6 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 116,
+    "nba_ppg": 4.5,
+    "nba_mpg": 13.2,
+    "best_ppg": 6.9,
+    "tier": "Bench",
+    "sim": 72.0
+   },
+   {
+    "name": "Kyle Filipowski",
+    "college": "Duke",
+    "season": 2024,
+    "ht": "6'11\"",
+    "age": 20.6,
+    "line": "16.4 pts, 8.3 reb, 2.8 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 164,
+    "nba_ppg": 10.0,
+    "nba_mpg": 21.2,
+    "best_ppg": 11.4,
+    "tier": "Early career",
+    "sim": 72.0
+   },
+   {
+    "name": "Adem Bona",
+    "college": "UCLA",
+    "season": 2024,
+    "ht": "6'10\"",
+    "age": 21.2,
+    "line": "12.4 pts, 5.9 reb, 1.2 ast, 63 TS%",
+    "pick": null,
+    "nba_g": 153,
+    "nba_ppg": 4.8,
+    "nba_mpg": 16.0,
+    "best_ppg": 5.8,
+    "tier": "Early career",
+    "sim": 71.0
+   }
+  ]
+ },
  "Adonis Ratliff": {
   "status": "ok",
   "season": "2026-27",
