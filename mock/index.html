@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../tools/tools.css?v=20261211a">
+<link rel="stylesheet" href="../tools/tools.css?v=20261212a">
 <style>
 .setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:end}
 .layout{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:16px;align-items:start;margin-top:16px}
@@ -211,8 +211,8 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
 </div>
 
 <dialog class="pm" id="pmodal" aria-label="Prospect"></dialog>
-<script src="../tools/shell.js?v=20261211a" defer></script>
-<script src="../tools/tools.js?v=20261211a"></script>
+<script src="../tools/shell.js?v=20261212a" defer></script>
+<script src="../tools/tools.js?v=20261212a"></script>
 <script>
 (async function(){
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -600,7 +600,7 @@ function gradeTeams(){
       const d = (k+1)-p.rank, ad = Math.max(0, Math.abs(d)-2);
       const val = p.custom ? 0 : Math.max(-2, Math.min(2, Math.sign(d)*ad/(3+0.12*(k+1))));
       const fit = GSR.needFit(NEEDS, t, p.grp);
-      const tierB = p.tier==="A"?0.35 : p.tier==="B"?0.15 : 0;
+      const tierB = p.tier==="S"?0.5 : p.tier==="A"?0.35 : p.tier==="B"?0.15 : 0;
       return {k, p, val, fit, s: val + 0.25 + tierB + (fit===2?0.3:fit===1?0.12:0)};
     });
     let score = rows.reduce((a,r)=>a+r.s,0)/rows.length;
@@ -629,7 +629,7 @@ function renderGrades(){
   $("#gradesec").hidden = !fin; if(!fin) return;
   const G = gradeTeams();
   if(M.team!=="ALL") G.sort((a,b)=>(myTeams().includes(b.t))-(myTeams().includes(a.t)));
-  $("#gradenote").textContent = `Grades compare each pick to my board, adjusted for where it was made (a 5-spot reach at No. 3 hurts more than at No. 40). Landing a Tier A or B player helps, filling a team need adds a little${NEEDS?"":" when needs load"}, and trades count by pick value.`;
+  $("#gradenote").textContent = `Grades compare each pick to my board, adjusted for where it was made (a 5-spot reach at No. 3 hurts more than at No. 40). Landing a Tier S, A or B player helps, filling a team need adds a little${NEEDS?"":" when needs load"}, and trades count by pick value.`;
   $("#grades").innerHTML = G.map(x=>`<div class="gc ${x.t===M.team?"mine":""}"><div class="gh">${GSR.nbaChip(x.t)}<b>${GSR.teamName(x.t)}</b><span class="gl ${x.g[0]}">${x.g}</span></div>
     <ul>${x.rows.map(r=>`<li>${r.k+1}. ${GSR.esc(r.p.name)} <span class="small">${GSR.esc(r.p.pos||"")}${r.p.custom?"":" · my No. "+r.p.rank}</span></li>`).join("")}</ul>
     ${x.why.map(w=>`<p>${GSR.esc(w)}</p>`).join("")}</div>`).join("");
