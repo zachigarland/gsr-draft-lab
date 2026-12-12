@@ -1,7 +1,7 @@
 """Rewrite each report's 'outlets' line from the current outlet fields on the board."""
 import json
 W = '/home/claude/work/'
-L = [('espn', 'ESPN'), ('br', 'B/R'), ('fs', 'FanSided'), ('tk', 'Tankathon'), ('sv', 'Vecenie'), ('ndr', 'NDR'), ('cbs', 'CBS'), ('ho', 'HoopObsession')]
+L = [('espn', 'ESPN'), ('br', 'B/R'), ('fs', 'FanSided'), ('tk', 'Tankathon'), ('sv', 'Vecenie'), ('tpm', 'TPM'), ('ndr', 'NDR'), ('cbs', 'CBS'), ('ho', 'HoopObsession')]
 def run():
     b = json.load(open(W + 'board_current.json')); R = json.load(open(W + 'reports_all.json'))
     for p in b:

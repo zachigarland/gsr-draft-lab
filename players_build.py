@@ -9,7 +9,7 @@ V = '20261211a'
 TIERNAME = {'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
 TIERDESC = {'A': 'All-Star / starter', 'B': 'Starter / rotational piece', 'C': 'Rotation player', 'D': 'Bench / end of roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
-           ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession'), ('sv', 'Sam Vecenie')]
+           ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession'), ('sv', 'Sam Vecenie'), ('tpm', 'TPM consensus (71 boards)')]
 
 import charts_build as CB
 def esc(s): return html.escape(str(s if s is not None else ''), quote=True)

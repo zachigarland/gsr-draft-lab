@@ -182,7 +182,7 @@ if _i > 0 and _j > 0:
         '<a href="https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions" target="_blank" rel="noopener">Bleacher Report mock (Wasserman, Dec 8)</a> · '
         '<a href="https://sports.yahoo.com/nba/articles/2027-nba-draft-big-board-171513904.html" target="_blank" rel="noopener">FanSided top 100 (Kline, early Dec)</a> · '
         '<a href="https://www.tankathon.com/mock_draft" target="_blank" rel="noopener">Tankathon mock</a> · '
-        '<a href="https://www.youtube.com/watch?v=ND4B6wvOf68" target="_blank" rel="noopener">Sam Vecenie top 100 (Game Theory, Dec 11)</a> · '
+        '<a href="https://www.youtube.com/watch?v=ND4B6wvOf68" target="_blank" rel="noopener">Sam Vecenie top 100 (Game Theory, Dec 11)</a> · <a href="https://tawnyparkmetrics.com" target="_blank" rel="noopener">TPM consensus of 71 boards (Dec)</a> · '
         'Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room</a> (Nov 11), '
         '<a href="https://www.cbssports.com/nba/news/2027-nba-mock-draft-tyran-stokes-jordan-smith" target="_blank" rel="noopener">CBS Sports</a> and '
         '<a href="https://hoopobsession.com/2027NBADraft.html" target="_blank" rel="noopener">HoopObsession</a> (Sept). '
@@ -199,11 +199,11 @@ for _id in ('s-hi', 's-hi-sub', 's-split', 's-split-sub', 's-count', 's-top', 's
     h = h.replace(f'$("#{_id}")', '({})')
 import stat_shade_patch; h = stat_shade_patch.apply(h)
 # Sam Vecenie (Game Theory, Dec 11 top 100) as an outlet column
-h = h.replace('p.ho].filter(Boolean)', 'p.ho,p.sv].filter(Boolean)')
-h = h.replace('["HO",p.ho]]', '["HO",p.ho],["Vecenie",p.sv]]')
-h = h.replace('["HO Sep",p.ho]]', '["HO Sep",p.ho],["SV Dec",p.sv]]')
-h = h.replace('["H",d.p.ho]]', '["H",d.p.ho],["V",d.p.sv]]')
-h = h.replace('Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b>, <b>NDR (Nov)</b> and <b>CBS · HoopObsession (Sept)</b>', 'Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie · NBA Draft Room (Dec)</b>, <b>CBS (Nov)</b> and <b>HoopObsession (Sept)</b>')
-h = h.replace("FanSided from Christopher Kline's early-December top 100.", "FanSided from Christopher Kline's early-December top 100, and Vecenie from Sam Vecenie's Dec 11 top 100 on the Game Theory podcast.")
+h = h.replace('p.ho].filter(Boolean)', 'p.ho,p.sv,p.tpm].filter(Boolean)')
+h = h.replace('["HO",p.ho]]', '["HO",p.ho],["Vecenie",p.sv],["TPM",p.tpm]]')
+h = h.replace('["HO Sep",p.ho]]', '["HO Sep",p.ho],["SV Dec",p.sv],["TPM Dec",p.tpm]]')
+h = h.replace('["H",d.p.ho]]', '["H",d.p.ho],["V",d.p.sv],["P",d.p.tpm]]')
+h = h.replace('Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b>, <b>NDR (Nov)</b> and <b>CBS · HoopObsession (Sept)</b>', 'Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie · NBA Draft Room · TPM consensus (Dec)</b>, <b>CBS (Nov)</b> and <b>HoopObsession (Sept)</b>')
+h = h.replace("FanSided from Christopher Kline's early-December top 100.", "FanSided from Christopher Kline's early-December top 100, Vecenie from Sam Vecenie's Dec 11 top 100 on the Game Theory podcast, and TPM from Tawny Park Metrics' December consensus of 71 public boards.")
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('v9 post ok', 'Nov 22' in h)
