@@ -173,6 +173,180 @@
  {
   "rank": 2,
   "tier": "S",
+  "name": "Caleb Holt",
+  "team": "Arizona",
+  "cls": "Fr",
+  "pos": "SG/PG",
+  "ht": "6'5\"",
+  "wt": "200",
+  "age": 19.6,
+  "espn": 3,
+  "br": 3,
+  "cbs": 4,
+  "ndr": 2,
+  "note": "Physical two-way combo guard. Rebounds, defends multiple spots, fills the box score. Highest floor among freshmen. CBS compares his mature approach to Brayden Burries. Will take tough defensive assignments and rebound hard.",
+  "swing": "Jumper. CBS and B/R both say the shot is the question. He can still go top five as a secondary option because of the defense, rebounding and athleticism.",
+  "boom": "Dwyane Wade",
+  "proj": "Luguentz Dort",
+  "bust": "Bruce Brown",
+  "stats": "HS senior (Prolific Prep, 34-4): 16.0 PPG, 8.5 RPG against older competition. 2025 Adidas 3SSB: 19.4 PPG, 7.4 RPG, 2.5 SPG. 2025 FIBA U19 gold: 10.0 PPG, 3.4 RPG, 2.7 SPG. 24 pts at the Nike Hoop Summit, McDonald's co-MVP.",
+  "outlets": 9,
+  "consensus": 2.9,
+  "delta": -0.1,
+  "depth": "Starter. Tommy Lloyd says he 'does not take days off' and will contribute in all facets (Arizona Daily Star, Sept 2026).",
+  "prev": "HS senior (Prolific Prep, 34-4): 16.0 PPG, 8.5 RPG against older competition. 2025 Adidas 3SSB: 19.4 PPG, 7.4 RPG, 2.5 SPG. 2025 FIBA U19 gold: 10.0 PPG, 3.4 RPG, 2.7 SPG. 24 pts at the Nike Hoop Summit, McDonald's co-MVP.",
+  "outlook": "Zona Zealots: projected starter replacing Brayden Burries, anchor of another elite Arizona defense. Finkelstein (247): physically imposing on the perimeter, imposes his will on both ends. Hoops HQ: should take over as Arizona's go-to option right away.",
+  "src": [
+   "https://zonazealots.com/arizona-signee-caleb-holt-gets-amazing-boost-in-rivals-new-rankings",
+   "https://gophnx.com/wildcats/arizona-adds-5-star-recruit-caleb-holt-for-2026-class",
+   "https://www.si.com/college/arizona/wildcats-projected-starting-lineup-after-portal-closing",
+   "https://www.hoopshq.com/rankings/top-ten-freshmen-september-2026",
+   "https://www.azdesertswarm.com/basketball/79000/arizona-wildcats-mens-basketball-motiejus-krivas-return-2027-final-four-ncaa-tournament-big12-tommy-lloyd",
+   "https://espn.com/mens-college-basketball/story/_/id/48610808/motiejus-krivas-returning-arizona-final-four-run",
+   "arizonawildcats.com/roster/caleb-holt",
+   "espn.com recruiting (Holt commit)",
+   "grindsession.com",
+   "tucson.com (Sept 2026)",
+   "tankathon.com/2027/mock_draft",
+   "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
+   "hoopobsession.com/2027NBADraft.html",
+   "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
+  ],
+  "tk": 3,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": 2,
+  "ws": "",
+  "prev_rank": 3,
+  "fs": 4,
+  "early": "ESPN through Dec 12: 21.6 pts, 6.8 reb, 1.5 ast, 0.3 blk, 54.6 FG%, 47.9% from three (23-48), 66.4 TS% (11 GP, 30.5 min). 24 pts, 9 reb, 5 stl and 4-6 from three in the 80-69 win at Auburn.",
+  "move": "Up 1 since the Dec 6 board (was No. 3).",
+  "sl": {
+   "g": 11,
+   "pts": 21.6,
+   "reb": 6.8,
+   "ast": 1.5,
+   "blk": 0.3,
+   "stl": 2.7,
+   "fg": 54.6,
+   "ft": 79.0,
+   "tp": 47.9,
+   "lg": "NCAA"
+  },
+  "sv": 3,
+  "tpm": 2,
+  "adv": {
+   "g": 11,
+   "mp": 30.5,
+   "gsc": 18.5,
+   "tov": 1.5,
+   "ts": 66.4,
+   "efg": 62.2,
+   "tpar": 31.6,
+   "ftr": 40.8,
+   "ato": 0.94,
+   "tpa": 48,
+   "tpm": 23,
+   "fta": 62,
+   "p36pts": 25.5,
+   "p36reb": 8.0,
+   "p36ast": 1.7,
+   "p36stl": 3.2,
+   "p36blk": 0.3,
+   "p36to": 1.8
+  },
+  "sw": {
+   "all": [
+    [
+     "Scoring (pts per 36)",
+     94
+    ],
+    [
+     "Rebounding (per 36)",
+     94
+    ],
+    [
+     "3-point %",
+     94
+    ],
+    [
+     "Steals (per 36)",
+     92
+    ],
+    [
+     "True shooting %",
+     84
+    ],
+    [
+     "Turnovers (per 36)",
+     82
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     64
+    ],
+    [
+     "Blocks (per 36)",
+     48
+    ],
+    [
+     "Free throw %",
+     44
+    ],
+    [
+     "3-point volume (3PA rate)",
+     24
+    ],
+    [
+     "Assist to turnover",
+     4
+    ],
+    [
+     "Passing (ast per 36)",
+     2
+    ]
+   ],
+   "grp": "guards",
+   "n": 51,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     94
+    ],
+    [
+     "Rebounding (per 36)",
+     94
+    ],
+    [
+     "3-point %",
+     94
+    ],
+    [
+     "Steals (per 36)",
+     92
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     2
+    ],
+    [
+     "Assist to turnover",
+     4
+    ],
+    [
+     "3-point volume (3PA rate)",
+     24
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 3,
+  "tier": "S",
   "name": "Tyran Stokes",
   "team": "Kansas",
   "cls": "Fr",
@@ -216,7 +390,7 @@
   "prev_rank": 2,
   "fs": 2,
   "early": "ESPN through Dec 12: 15.8 pts, 8.3 reb, 2.1 ast, 0.7 blk, 46.1 FG%, 38.7% from three (12-31), 56.1 TS% (9 GP, 26.8 min). 23 pts, 10 reb, 4-8 from three in the 89-69 win over No. 24 Kentucky.",
-  "move": "Same spot as the Dec 6 board.",
+  "move": "Down 1 since the Dec 6 board (was No. 2).",
   "sl": {
    "g": 9,
    "pts": 15.8,
@@ -344,344 +518,7 @@
   }
  },
  {
-  "rank": 3,
-  "tier": "S",
-  "name": "Caleb Holt",
-  "team": "Arizona",
-  "cls": "Fr",
-  "pos": "SG/PG",
-  "ht": "6'5\"",
-  "wt": "200",
-  "age": 19.6,
-  "espn": 3,
-  "br": 3,
-  "cbs": 4,
-  "ndr": 2,
-  "note": "Physical two-way combo guard. Rebounds, defends multiple spots, fills the box score. Highest floor among freshmen. CBS compares his mature approach to Brayden Burries. Will take tough defensive assignments and rebound hard.",
-  "swing": "Jumper. CBS and B/R both say the shot is the question. He can still go top five as a secondary option because of the defense, rebounding and athleticism.",
-  "boom": "Dwyane Wade",
-  "proj": "Luguentz Dort",
-  "bust": "Bruce Brown",
-  "stats": "HS senior (Prolific Prep, 34-4): 16.0 PPG, 8.5 RPG against older competition. 2025 Adidas 3SSB: 19.4 PPG, 7.4 RPG, 2.5 SPG. 2025 FIBA U19 gold: 10.0 PPG, 3.4 RPG, 2.7 SPG. 24 pts at the Nike Hoop Summit, McDonald's co-MVP.",
-  "outlets": 9,
-  "consensus": 2.9,
-  "delta": -0.1,
-  "depth": "Starter. Tommy Lloyd says he 'does not take days off' and will contribute in all facets (Arizona Daily Star, Sept 2026).",
-  "prev": "HS senior (Prolific Prep, 34-4): 16.0 PPG, 8.5 RPG against older competition. 2025 Adidas 3SSB: 19.4 PPG, 7.4 RPG, 2.5 SPG. 2025 FIBA U19 gold: 10.0 PPG, 3.4 RPG, 2.7 SPG. 24 pts at the Nike Hoop Summit, McDonald's co-MVP.",
-  "outlook": "Zona Zealots: projected starter replacing Brayden Burries, anchor of another elite Arizona defense. Finkelstein (247): physically imposing on the perimeter, imposes his will on both ends. Hoops HQ: should take over as Arizona's go-to option right away.",
-  "src": [
-   "https://zonazealots.com/arizona-signee-caleb-holt-gets-amazing-boost-in-rivals-new-rankings",
-   "https://gophnx.com/wildcats/arizona-adds-5-star-recruit-caleb-holt-for-2026-class",
-   "https://www.si.com/college/arizona/wildcats-projected-starting-lineup-after-portal-closing",
-   "https://www.hoopshq.com/rankings/top-ten-freshmen-september-2026",
-   "https://www.azdesertswarm.com/basketball/79000/arizona-wildcats-mens-basketball-motiejus-krivas-return-2027-final-four-ncaa-tournament-big12-tommy-lloyd",
-   "https://espn.com/mens-college-basketball/story/_/id/48610808/motiejus-krivas-returning-arizona-final-four-run",
-   "arizonawildcats.com/roster/caleb-holt",
-   "espn.com recruiting (Holt commit)",
-   "grindsession.com",
-   "tucson.com (Sept 2026)",
-   "tankathon.com/2027/mock_draft",
-   "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
-   "hoopobsession.com/2027NBADraft.html",
-   "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
-  ],
-  "tk": 3,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": 2,
-  "ws": "",
-  "prev_rank": 3,
-  "fs": 4,
-  "early": "ESPN through Dec 12: 21.6 pts, 6.8 reb, 1.5 ast, 0.3 blk, 54.6 FG%, 47.9% from three (23-48), 66.4 TS% (11 GP, 30.5 min). 24 pts, 9 reb, 5 stl and 4-6 from three in the 80-69 win at Auburn.",
-  "move": "Same spot as the Dec 6 board.",
-  "sl": {
-   "g": 11,
-   "pts": 21.6,
-   "reb": 6.8,
-   "ast": 1.5,
-   "blk": 0.3,
-   "stl": 2.7,
-   "fg": 54.6,
-   "ft": 79.0,
-   "tp": 47.9,
-   "lg": "NCAA"
-  },
-  "sv": 3,
-  "tpm": 2,
-  "adv": {
-   "g": 11,
-   "mp": 30.5,
-   "gsc": 18.5,
-   "tov": 1.5,
-   "ts": 66.4,
-   "efg": 62.2,
-   "tpar": 31.6,
-   "ftr": 40.8,
-   "ato": 0.94,
-   "tpa": 48,
-   "tpm": 23,
-   "fta": 62,
-   "p36pts": 25.5,
-   "p36reb": 8.0,
-   "p36ast": 1.7,
-   "p36stl": 3.2,
-   "p36blk": 0.3,
-   "p36to": 1.8
-  },
-  "sw": {
-   "all": [
-    [
-     "Scoring (pts per 36)",
-     94
-    ],
-    [
-     "Rebounding (per 36)",
-     94
-    ],
-    [
-     "3-point %",
-     94
-    ],
-    [
-     "Steals (per 36)",
-     92
-    ],
-    [
-     "True shooting %",
-     84
-    ],
-    [
-     "Turnovers (per 36)",
-     82
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     64
-    ],
-    [
-     "Blocks (per 36)",
-     48
-    ],
-    [
-     "Free throw %",
-     44
-    ],
-    [
-     "3-point volume (3PA rate)",
-     24
-    ],
-    [
-     "Assist to turnover",
-     4
-    ],
-    [
-     "Passing (ast per 36)",
-     2
-    ]
-   ],
-   "grp": "guards",
-   "n": 51,
-   "str": [
-    [
-     "Scoring (pts per 36)",
-     94
-    ],
-    [
-     "Rebounding (per 36)",
-     94
-    ],
-    [
-     "3-point %",
-     94
-    ],
-    [
-     "Steals (per 36)",
-     92
-    ]
-   ],
-   "weak": [
-    [
-     "Passing (ast per 36)",
-     2
-    ],
-    [
-     "Assist to turnover",
-     4
-    ],
-    [
-     "3-point volume (3PA rate)",
-     24
-    ]
-   ],
-   "small": false
-  }
- },
- {
   "rank": 4,
-  "tier": "A",
-  "name": "Jason Crowe Jr.",
-  "team": "Missouri",
-  "cls": "Fr",
-  "pos": "PG/SG",
-  "ht": "6'4\"",
-  "wt": "190",
-  "age": 18.9,
-  "espn": 26,
-  "br": 27,
-  "cbs": 20,
-  "ndr": 21,
-  "note": "The sharpest freshman scorer. Creates off the bounce, deep range, gets hot fast. Missouri runs its offense through him. Vecenie has him 31st: 46.1 TS% and a 22% turnover rate in four games against top competition.",
-  "swing": "Playmaking. CBS expects one of the highest usage rates in the SEC on a forward-heavy roster. His growth as a passer decides top-five or not.",
-  "boom": "Anfernee Simons",
-  "proj": "Malik Monk",
-  "bust": "Jaden Hardy",
-  "stats": "Led the 2025 Nike EYBL in scoring (23.6 PPG). California state-record 4,718 career points. McDonald's All-American co-MVP.",
-  "outlets": 9,
-  "consensus": 23.9,
-  "delta": 19.9,
-  "depth": "Starting PG and offensive engine. Missouri five includes Crowe, Toni Bryant, and Mark Mitchell (graduate forward).",
-  "prev": "Led the 2025 Nike EYBL in scoring (23.6 PPG). California state-record 4,718 career points. McDonald's All-American co-MVP.",
-  "outlook": "Hoops HQ / Dennis Gates: 'as smooth a player as there is', skilled scorer in any situation. Missouri also has five-star Toni Bryant and All-SEC big Mark Mitchell.",
-  "src": [
-   "https://www.hoopshq.com/rankings/top-ten-freshmen-september-2026",
-   "https://www.columbiatribune.com/story/sports/college/tiger-extra/2026/05/16/what-could-missouri-basketball-rotation-starters-look-like-in-2026-27/90102069007",
-   "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
-   "si.com/nba/draft (2027 mock, No. 30)",
-   "tankathon.com/2027/mock_draft",
-   "hoopobsession.com/2027NBADraft.html",
-   "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
-  ],
-  "tk": 15,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": 8,
-  "ws": "",
-  "prev_rank": 4,
-  "fs": 47,
-  "early": "ESPN through Dec 12: 19.7 pts, 2.9 reb, 3.1 ast, 0.3 blk, 44.2 FG%, 36.9% from three (24-65), 59.3 TS% (11 GP, 31.0 min).",
-  "move": "Same spot as the Dec 6 board.",
-  "sl": {
-   "g": 11,
-   "pts": 19.7,
-   "reb": 2.9,
-   "ast": 3.1,
-   "blk": 0.3,
-   "stl": 1.2,
-   "fg": 44.2,
-   "ft": 90.2,
-   "tp": 36.9,
-   "lg": "NCAA"
-  },
-  "sv": 31,
-  "tpm": 20,
-  "adv": {
-   "g": 11,
-   "mp": 31.0,
-   "gsc": 12.9,
-   "tov": 3.1,
-   "ts": 59.3,
-   "efg": 51.9,
-   "tpar": 41.7,
-   "ftr": 39.1,
-   "ato": 1.0,
-   "tpa": 65,
-   "tpm": 24,
-   "fta": 61,
-   "p36pts": 22.9,
-   "p36reb": 3.4,
-   "p36ast": 3.6,
-   "p36stl": 1.4,
-   "p36blk": 0.3,
-   "p36to": 3.6
-  },
-  "sw": {
-   "all": [
-    [
-     "Free throw %",
-     92
-    ],
-    [
-     "Scoring (pts per 36)",
-     82
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     56
-    ],
-    [
-     "3-point %",
-     51
-    ],
-    [
-     "True shooting %",
-     50
-    ],
-    [
-     "3-point volume (3PA rate)",
-     50
-    ],
-    [
-     "Blocks (per 36)",
-     48
-    ],
-    [
-     "Passing (ast per 36)",
-     32
-    ],
-    [
-     "Steals (per 36)",
-     30
-    ],
-    [
-     "Rebounding (per 36)",
-     14
-    ],
-    [
-     "Assist to turnover",
-     6
-    ],
-    [
-     "Turnovers (per 36)",
-     6
-    ]
-   ],
-   "grp": "guards",
-   "n": 51,
-   "str": [
-    [
-     "Free throw %",
-     92
-    ],
-    [
-     "Scoring (pts per 36)",
-     82
-    ]
-   ],
-   "weak": [
-    [
-     "Turnovers (per 36)",
-     6
-    ],
-    [
-     "Assist to turnover",
-     6
-    ],
-    [
-     "Rebounding (per 36)",
-     14
-    ],
-    [
-     "Steals (per 36)",
-     30
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 5,
   "tier": "A",
   "name": "Bruce Branch III",
   "team": "BYU",
@@ -723,7 +560,7 @@
   "prev_rank": 5,
   "fs": 20,
   "early": "ESPN through Dec 12: 12.9 pts, 5.6 reb, 2.9 ast, 1.0 blk, 41.1 FG%, 20.8% from three (11-53), 48.2 TS% (11 GP, 27.5 min).",
-  "move": "Same spot as the Dec 6 board.",
+  "move": "Up 1 since the Dec 6 board (was No. 5).",
   "sl": {
    "g": 11,
    "pts": 12.9,
@@ -843,7 +680,7 @@
   }
  },
  {
-  "rank": 6,
+  "rank": 5,
   "tier": "A",
   "name": "Ivan Kharchenkov",
   "team": "Arizona",
@@ -884,7 +721,7 @@
   "prev_rank": 6,
   "fs": 9,
   "early": "ESPN through Dec 12: 20.0 pts, 7.2 reb, 5.1 ast, 0.2 blk, 53.3 FG%, 40.6% from three (13-32), 61.5 TS% (10 GP, 33.4 min). 38 and 10 vs UCLA, 19 and 8 in the win at Auburn.",
-  "move": "Same spot as the Dec 6 board.",
+  "move": "Up 1 since the Dec 6 board (was No. 6).",
   "sl": {
    "g": 10,
    "pts": 20.0,
@@ -1008,7 +845,7 @@
   }
  },
  {
-  "rank": 7,
+  "rank": 6,
   "tier": "A",
   "name": "Jordan Smith Jr.",
   "team": "Arkansas",
@@ -1055,7 +892,7 @@
   "prev_rank": 7,
   "fs": 7,
   "early": "ESPN through Dec 12: 17.4 pts, 4.4 reb, 3.6 ast, 0.7 blk, 52.8 FG%, 26.3% from three (5-19), 59.6 TS% (9 GP, 31.3 min).",
-  "move": "Same spot as the Dec 6 board.",
+  "move": "Up 1 since the Dec 6 board (was No. 7).",
   "sl": {
    "g": 9,
    "pts": 17.4,
@@ -1175,7 +1012,7 @@
   }
  },
  {
-  "rank": 8,
+  "rank": 7,
   "tier": "A",
   "name": "Alijah Arenas",
   "team": "USC",
@@ -1214,7 +1051,7 @@
   "prev_rank": 8,
   "fs": 10,
   "early": "ESPN through Dec 12: 22.2 pts, 3.9 reb, 2.2 ast, 0.5 blk, 49.1 FG%, 41.3% from three (19-46), 61.2 TS% (11 GP, 32.7 min). Career-high 30 vs Wichita State.",
-  "move": "Same spot as the Dec 6 board.",
+  "move": "Up 1 since the Dec 6 board (was No. 8).",
   "sl": {
    "g": 11,
    "pts": 22.2,
@@ -1342,7 +1179,7 @@
   }
  },
  {
-  "rank": 9,
+  "rank": 8,
   "tier": "A",
   "name": "Motiejus Krivas",
   "team": "Arizona",
@@ -1382,7 +1219,7 @@
   "prev_rank": 9,
   "fs": 3,
   "early": "ESPN through Dec 12: 19.5 pts, 9.9 reb, 3.0 ast, 2.5 blk, 69.2 FG%, 44.4% from three (4-9), 75.5 TS% (11 GP, 28.3 min). Career-high 30 on 10-13 vs Cal Poly. 16, 12 and 3 blocks at Auburn.",
-  "move": "Same spot as the Dec 6 board.",
+  "move": "Up 1 since the Dec 6 board (was No. 9).",
   "sl": {
    "g": 11,
    "pts": 19.5,
@@ -1502,7 +1339,7 @@
   }
  },
  {
-  "rank": 10,
+  "rank": 9,
   "tier": "B",
   "name": "Stefan Joksimovic",
   "team": "Baskonia (Spain)",
@@ -1548,7 +1385,7 @@
   "prev_rank": 10,
   "fs": 8,
   "early": "Through Dec 10 (Basketball-Reference): 6.4 pts, 1.9 reb, 1.7 ast in 14.6 min across 25 games, 39.6 FG%, 30.0% from three (18-60), 69.8 FT%. EuroLeague: 6.6 pts in 14 games. ACB: 6.2 pts in 11 games. 14 points as a starter in Baskonia's 89-64 EuroLeague win over Maccabi on Dec 3.",
-  "move": "Same spot as the Dec 6 board.",
+  "move": "Up 1 since the Dec 6 board (was No. 10).",
   "sl": {
    "g": 25,
    "pts": 6.4,
@@ -1563,6 +1400,169 @@
   },
   "sv": 7,
   "tpm": 9
+ },
+ {
+  "rank": 10,
+  "tier": "B",
+  "name": "Jason Crowe Jr.",
+  "team": "Missouri",
+  "cls": "Fr",
+  "pos": "PG/SG",
+  "ht": "6'4\"",
+  "wt": "190",
+  "age": 18.9,
+  "espn": 26,
+  "br": 27,
+  "cbs": 20,
+  "ndr": 21,
+  "note": "The sharpest freshman scorer. Creates off the bounce, deep range, gets hot fast. Missouri runs its offense through him. Vecenie has him 31st: 46.1 TS% and a 22% turnover rate in four games against top competition.",
+  "swing": "Playmaking. CBS expects one of the highest usage rates in the SEC on a forward-heavy roster. His growth as a passer decides top-five or not.",
+  "boom": "Anfernee Simons",
+  "proj": "Malik Monk",
+  "bust": "Jaden Hardy",
+  "stats": "Led the 2025 Nike EYBL in scoring (23.6 PPG). California state-record 4,718 career points. McDonald's All-American co-MVP.",
+  "outlets": 9,
+  "consensus": 23.9,
+  "delta": 19.9,
+  "depth": "Starting PG and offensive engine. Missouri five includes Crowe, Toni Bryant, and Mark Mitchell (graduate forward).",
+  "prev": "Led the 2025 Nike EYBL in scoring (23.6 PPG). California state-record 4,718 career points. McDonald's All-American co-MVP.",
+  "outlook": "Moved down to Tier B on Dec 13. The shooting has been streaky (2-11 at Nebraska) and size limits his ceiling.",
+  "src": [
+   "https://www.hoopshq.com/rankings/top-ten-freshmen-september-2026",
+   "https://www.columbiatribune.com/story/sports/college/tiger-extra/2026/05/16/what-could-missouri-basketball-rotation-starters-look-like-in-2026-27/90102069007",
+   "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
+   "si.com/nba/draft (2027 mock, No. 30)",
+   "tankathon.com/2027/mock_draft",
+   "hoopobsession.com/2027NBADraft.html",
+   "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
+  ],
+  "tk": 15,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": 8,
+  "ws": "",
+  "prev_rank": 4,
+  "fs": 47,
+  "early": "ESPN through Dec 12: 19.7 pts, 2.9 reb, 3.1 ast, 0.3 blk, 44.2 FG%, 36.9% from three (24-65), 59.3 TS% (11 GP, 31.0 min).",
+  "move": "Down 6 since the Dec 6 board (was No. 4).",
+  "sl": {
+   "g": 11,
+   "pts": 19.7,
+   "reb": 2.9,
+   "ast": 3.1,
+   "blk": 0.3,
+   "stl": 1.2,
+   "fg": 44.2,
+   "ft": 90.2,
+   "tp": 36.9,
+   "lg": "NCAA"
+  },
+  "sv": 31,
+  "tpm": 20,
+  "adv": {
+   "g": 11,
+   "mp": 31.0,
+   "gsc": 12.9,
+   "tov": 3.1,
+   "ts": 59.3,
+   "efg": 51.9,
+   "tpar": 41.7,
+   "ftr": 39.1,
+   "ato": 1.0,
+   "tpa": 65,
+   "tpm": 24,
+   "fta": 61,
+   "p36pts": 22.9,
+   "p36reb": 3.4,
+   "p36ast": 3.6,
+   "p36stl": 1.4,
+   "p36blk": 0.3,
+   "p36to": 3.6
+  },
+  "sw": {
+   "all": [
+    [
+     "Free throw %",
+     92
+    ],
+    [
+     "Scoring (pts per 36)",
+     82
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     56
+    ],
+    [
+     "3-point %",
+     51
+    ],
+    [
+     "True shooting %",
+     50
+    ],
+    [
+     "3-point volume (3PA rate)",
+     50
+    ],
+    [
+     "Blocks (per 36)",
+     48
+    ],
+    [
+     "Passing (ast per 36)",
+     32
+    ],
+    [
+     "Steals (per 36)",
+     30
+    ],
+    [
+     "Rebounding (per 36)",
+     14
+    ],
+    [
+     "Assist to turnover",
+     6
+    ],
+    [
+     "Turnovers (per 36)",
+     6
+    ]
+   ],
+   "grp": "guards",
+   "n": 51,
+   "str": [
+    [
+     "Free throw %",
+     92
+    ],
+    [
+     "Scoring (pts per 36)",
+     82
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     6
+    ],
+    [
+     "Assist to turnover",
+     6
+    ],
+    [
+     "Rebounding (per 36)",
+     14
+    ],
+    [
+     "Steals (per 36)",
+     30
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "rank": 11,
