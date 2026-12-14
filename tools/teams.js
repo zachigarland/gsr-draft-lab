@@ -26,7 +26,7 @@ async function model(){
   const odds = G.simOdds(CL.lottery, 8000);
   return {ST, CL, rec, r1, r2, cnt1, cnt2, exp1, exp2, avg, lotInfo, odds};
 }
-const pct = v => v>=0.995 ? "100%" : v<0.005 ? "under 1%" : Math.round(v*100)+"%";
+const pct = v => v>=0.995 ? "100%" : v===0 ? "0%" : v<0.005 ? "under 1%" : Math.round(v*100)+"%";
 function ordinal(n){ const s=["th","st","nd","rd"], v=n%100; return n+(s[(v-20)%10]||s[v]||s[0]); }
 const owners = (d, minShare=0.005) => Object.entries(d.by).map(([t,b])=>({t, p:b.n/d.n, slot:b.slot/b.n})).filter(x=>x.p>=minShare).sort((a,b)=>b.p-a.p);
 
@@ -89,7 +89,7 @@ async function trackerPage(){
   };
   $("#r1").innerHTML = `<tr><th class="num">Proj.</th><th>Most likely owner</th><th>Original team</th><th class="num">Rec</th><th>Other possible owners</th><th class="num">No. 1 odds</th></tr>` +
     M.exp1.map((o,i)=>{ const d=M.r1[o]; const L=M.lotInfo[o]; return (i===16?`<tr class="divider"><td colspan="6" class="small" style="background:var(--panel-2)">Picks 17 to 30: non-lottery teams, worst record first</td></tr>`:"") +
-      row(`${i+1}<div class="small" style="font-size:10.5px">avg ${M.avg(d).toFixed(1)}</div>`, o, d, `<td class="num">${L?pct(M.odds[o][1]):"-"}</td>`); }).join("");
+      row(`${i+1}<div class="small" style="font-size:10.5px">avg ${M.avg(d).toFixed(1)}</div>`, o, d, `<td class="num">${L?(L.bar1?'0% <span class="small">(won 2026 lottery, barred)</span>':pct(M.odds[o][1])):"-"}</td>`); }).join("");
   $("#r2").innerHTML = `<tr><th class="num">Pick</th><th>Most likely owner</th><th>Original team</th><th class="num">Rec</th><th>Other possible owners</th></tr>` +
     M.exp2.map((o,i)=>row(String(i+31), o, M.r2[o], "")).join("");
   const teams = Object.keys(G.NBA).sort((a,b)=>(M.cnt1[b]+M.cnt2[b]*0.3)-(M.cnt1[a]+M.cnt2[a]*0.3));
