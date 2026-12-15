@@ -33,7 +33,12 @@ def apply(h):
         '$("#clsSel").addEventListener("change", e=>{ state.cls=e.target.value; renderBoard(); });\n'
         '$("#retSel").addEventListener("change", e=>{ state.ret=e.target.value; renderBoard(); });')
     # legend under the board
-    sub('<p class="slnote">Per-game stats:',
-        '<p class="slnote"><span class="rett" style="margin:0 4px 0 0">ANOTHER YEAR</span>means I rank him here on talent, but I think he should go back to school for another year. Per-game stats:')
+    sub('<section id="p-board" role="tabpanel" aria-labelledby="t-board">\n    <div class="controls">',
+        '<section id="p-board" role="tabpanel" aria-labelledby="t-board">\n'
+        '    <p class="retnote"><span class="rett" style="margin:0 6px 0 0">ANOTHER YEAR</span>I rank every player on talent. '
+        'This tag means I think he should go back to school for another year, even though I still rank him where I think his NBA value is. '
+        'Use the filter to show only players ready now or only players who need another year.</p>\n    <div class="controls">')
+    sub('.injt{display:inline-block;', '.retnote{margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-left:4px solid #7B61C9;border-radius:8px;'
+        'background:#F6F3FD;font-size:14px;line-height:1.5;color:var(--fg,#0E1A26)}\n.injt{display:inline-block;')
     h = h.replace('Tiers S, A, B, C, D and F plus the Watchlist.', 'Tiers S, A, B, C, D and F. Players I think should stay in school another year are tagged.')
     return h
