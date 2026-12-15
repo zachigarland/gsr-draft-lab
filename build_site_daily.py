@@ -202,6 +202,7 @@ for _id in ('s-hi', 's-hi-sub', 's-split', 's-split-sub', 's-count', 's-top', 's
     h = h.replace(f'$("#{_id}")', '({})')
 import stat_shade_patch; h = stat_shade_patch.apply(h)
 import ret_patch; h = ret_patch.apply(h)
+import carry_patch; h = carry_patch.apply(h)
 # Sam Vecenie (Game Theory, Dec 11 top 100) as an outlet column
 h = h.replace('p.ho].filter(Boolean)', 'p.ho,p.sv,p.tpm].filter(Boolean)')
 h = h.replace('["HO",p.ho]]', '["HO",p.ho],["Vecenie",p.sv],["TPM",p.tpm]]')
