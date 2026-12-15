@@ -218,6 +218,16 @@ a{color:var(--blue)}
 .tierhead{--tc:var(--navy);border:0;border-left:8px solid var(--tc);border-radius:8px;padding:10px 14px;margin:22px 0 8px;
   background:linear-gradient(90deg,color-mix(in srgb,var(--tc) 18%,transparent),transparent 70%)}
 .tierhead h3{color:var(--tc)}
+/* editorial masthead text instead of terminal-style labels */
+.mast .kicker{font-family:var(--body);font-weight:700;font-size:13px;letter-spacing:.18em}
+.mast .handle{font-family:var(--body);font-size:15px;color:#DCE6F0;margin-top:6px}
+.mast .handle b{color:#fff}
+.mast .intro{font-size:17px;line-height:1.5;color:#EAF0F6;max-width:520px;margin:0}
+/* reading notes moved to the bottom */
+.howto{margin:22px 0 8px;border-top:1px solid var(--line);padding-top:10px;color:var(--muted);font-size:13px}
+.howto summary{cursor:pointer;font-weight:600;color:var(--fg)}
+.howto .legend{margin:10px 0}
+.howto .stamp{font-family:var(--body);font-size:13px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -226,9 +236,9 @@ a{color:var(--blue)}
     <div class="brand">
       <div class="kicker">Gar's Scouting Report</div>
       <h1>2027 Big Board <span>December Update</span></h1>
-      <div class="handle">@NBATOPSCOUT · Draft Lab · up to date Dec 15, 2026</div>
+      <div class="handle">By <b>Gar</b> (@NBATOPSCOUT) · up to date Dec 15, 2026</div>
     </div>
-    <div class="stamp">Board date <b>Dec 15, 2026</b><br>Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie · NBA Draft Room · TPM consensus (Dec)</b>, <b>CBS (Nov)</b> and <b>HoopObsession (Sept)</b></div>
+    <p class="intro">My 2027 board, 176 prospects ranked on talent. I update it every couple days, usually on Sundays after the big Saturday slate.</p>
   </header>
 
   <nav class="tabs" role="tablist">
@@ -252,10 +262,10 @@ a{color:var(--blue)}
       <div class="viewtog" role="group" aria-label="Stat view" id="modeTog"><button data-m="pg" aria-pressed="true">Per game</button><button data-m="p36" aria-pressed="false">Per 36</button><button data-m="adv" aria-pressed="false">Advanced</button></div>
       <div class="viewtog" role="group" aria-label="Report depth"><button data-v="skim" aria-pressed="false">Skim</button><button data-v="scout" aria-pressed="true">Scout</button><button data-v="deep" aria-pressed="false">Deep Dive</button></div>
     </div>
-    <div class="legend">
-      <span><i class="lg-gsr"></i>GSR rank</span><span><i class="lg-out"></i>Outlet rank</span><span><i class="lg-span"></i>Outlet range</span><span>Right column: GSR vs outlet average (+ = I'm higher)</span><span><i style="display:inline-block;width:10px;height:10px;background:rgba(30,142,79,.25);border-radius:2px;vertical-align:-1px"></i> Stat shading: green is top 20% at his position on the board, red is bottom 20% (3+ games). Advanced numbers come from ESPN box scores. GmSc is average game score.</span>
-    </div>
     <div id="board"></div>
+    <details class="howto"><summary>How to read the board</summary><div class="legend">
+      <span><i class="lg-gsr"></i>GSR rank</span><span><i class="lg-out"></i>Outlet rank</span><span><i class="lg-span"></i>Outlet range</span><span>Right column: GSR vs outlet average (+ = I'm higher)</span><span><i style="display:inline-block;width:10px;height:10px;background:rgba(30,142,79,.25);border-radius:2px;vertical-align:-1px"></i> Stat shading: green is top 20% at his position on the board, red is bottom 20% (3+ games). Advanced numbers come from ESPN box scores. GmSc is average game score.</span>
+    </div><div class="stamp">Board date <b>Dec 15, 2026</b><br>Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie · NBA Draft Room · TPM consensus (Dec)</b>, <b>CBS (Nov)</b> and <b>HoopObsession (Sept)</b></div></details>
   </section>
 
   <section id="p-splits" role="tabpanel" aria-labelledby="t-splits" hidden>
