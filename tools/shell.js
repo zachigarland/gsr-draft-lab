@@ -18,6 +18,15 @@
 
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
+  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261215c"; document.head.appendChild(thc);
+  const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
+  const setTheme = t => { document.documentElement.style.background=""; if(t==="dark") document.documentElement.dataset.theme="dark"; else delete document.documentElement.dataset.theme;
+    try{ localStorage.setItem("gsrTheme", t); }catch(e){}
+    document.querySelectorAll(".gsr-theme").forEach(b=>{ b.innerHTML = themeLabel(t); b.setAttribute("aria-pressed", t==="dark"); }); };
+  const themeLabel = t => t==="dark"
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Light'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>Dark';
+  if(getTheme()==="dark") document.documentElement.dataset.theme="dark";
 
   function mount(){
     const hd = document.createElement("header"); hd.className = "gsr-hd";
@@ -27,9 +36,11 @@
         <input type="search" id="gsr-q" placeholder="Search prospects" aria-label="Search prospects" autocomplete="off">
         <div class="gsr-res" id="gsr-res" role="listbox" hidden></div>
       </div>
+      <button type="button" class="gsr-theme" aria-label="Dark mode" aria-pressed="false"></button>
       <nav class="gsr-nav" aria-label="Site">${NAV.map(([h,t])=>{ const ext=/^https?:/.test(h); return `<a href="${ext?h:BASE+h}"${isCurrent(h)?' aria-current="page"':''}${ext?' rel="noopener"':''}>${t}</a>`; }).join("")}</nav>
     </div>`;
     document.body.insertBefore(hd, document.body.firstChild);
+    const tb = hd.querySelector(".gsr-theme"); tb.onclick = () => setTheme(getTheme()==="dark" ? "light" : "dark"); setTheme(getTheme());
     const ft = document.createElement("footer"); ft.className = "gsr-ft";
     ft.innerHTML = `<div class="gsr-in">
       <div><b>Gar's Scouting Report</b><p>Independent NBA Draft scouting. Big boards, reports, comps and draft tools.</p><p><a href="https://x.com/NBATOPSCOUT" rel="noopener">@NBATOPSCOUT on X</a></p></div>

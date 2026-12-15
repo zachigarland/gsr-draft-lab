@@ -266,6 +266,12 @@ GSR.copy = async function(text, msg){
   try{ await navigator.clipboard.writeText(text); GSR.toast(msg||"Copied"); }
   catch(e){ prompt("Copy this:", text); }
 };
+GSR.postX = function(text, url){
+  window.open("https://x.com/intent/post?text="+encodeURIComponent(text)+(url?"&url="+encodeURIComponent(url):""), "_blank", "noopener");
+};
+GSR.fitX = function(lines, room){ // join lines until the post (plus a 23-char link) would pass 280 characters
+  let out = ""; for(const l of lines){ const next = out ? out+"\n"+l : l; if(next.length > (room||254)) break; out = next; } return out;
+};
 GSR.download = function(canvas, name){
   const a = document.createElement("a"); a.download = name; a.href = canvas.toDataURL("image/png"); a.click();
 };

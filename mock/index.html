@@ -2,17 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0D1621"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2027 NBA Mock Draft Simulator | Gar's Scouting Report</title>
 <meta name="description" content="Free 2027 NBA mock draft simulator. 3-2-1 lottery, traded picks, two rounds, team needs, pick trades and draft grades for every team. Share your mock in one click.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/mock/">
 <meta property="og:title" content="2027 NBA Mock Draft Simulator | Gar's Scouting Report">
-<meta property="og:description" content="Pick for your team, sim the rest, share the mock. 168 prospects with stats and tiers.">
+<meta property="og:description" content="Pick for your team, sim the rest, share the mock. 176 prospects with stats and tiers.">
 <meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/og-dec11.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../tools/tools.css?v=20261215b">
+<link rel="stylesheet" href="../tools/tools.css?v=20261215c">
 <style>
 .setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:end}
 .layout{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:16px;align-items:start;margin-top:16px}
@@ -138,7 +139,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
   <div class="hero">
     <div class="kicker">2027 NBA Draft</div>
     <h1>Mock Draft Simulator</h1>
-    <p>Pick for one team and let the CPU handle the rest, or make every pick yourself. The player pool is my 168-player board with stats through <span id="bdate">the latest update</span>. Traded picks resolve to the right owner for whatever order you use.</p>
+    <p>Pick for one team and let the CPU handle the rest, or make every pick yourself. The player pool is my 176-player board with stats through <span id="bdate">the latest update</span>. Traded picks resolve to the right owner for whatever order you use.</p>
   </div>
 
   <div class="viewbanner" id="viewbanner" hidden></div>
@@ -197,6 +198,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
       <button class="btn primary" id="share">Copy share link</button>
       <button class="btn" id="img">Download image</button>
       <button class="btn" id="txt">Copy for X</button>
+      <button class="btn" id="postx">Post on X</button>
       <button class="btn" id="savedone">Save this mock</button>
       <button class="btn" id="again">Start a new mock</button>
     </div>
@@ -211,8 +213,8 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
 </div>
 
 <dialog class="pm" id="pmodal" aria-label="Prospect"></dialog>
-<script src="../tools/shell.js?v=20261215b" defer></script>
-<script src="../tools/tools.js?v=20261215b"></script>
+<script src="../tools/shell.js?v=20261215c" defer></script>
+<script src="../tools/tools.js?v=20261215c"></script>
 <script>
 (async function(){
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -502,10 +504,11 @@ function saveMock(asNew){
 function openShare(justSaved){
   const bar = $("#savebar"); bar.hidden = false; bar.classList.add("sharebar");
   bar.innerHTML = `<div style="flex-basis:100%"><b>${justSaved?"Saved. ":""}Share ${GSR.esc(M.name||"this mock")}</b> <span class="small">${cur()} of ${total()} picks made</span></div>
-    <div class="share"><button class="btn primary" id="shimg">Download graphic</button><button class="btn" id="shlink">Copy share link</button><button class="btn" id="shx">Copy for X</button><button class="btn" id="shx2">Close</button></div>`;
+    <div class="share"><button class="btn primary" id="shimg">Download graphic</button><button class="btn" id="shlink">Copy share link</button><button class="btn" id="shx">Copy for X</button><button class="btn" id="shpx">Post on X</button><button class="btn" id="shx2">Close</button></div>`;
   $("#shimg").onclick = ()=>$("#img").onclick();
   $("#shlink").onclick = ()=>$("#share").onclick();
   $("#shx").onclick = ()=>$("#txt").onclick();
+  $("#shpx").onclick = ()=>$("#postx").onclick();
   $("#shx2").onclick = ()=>{ bar.hidden = true; bar.classList.remove("sharebar"); };
   bar.scrollIntoView({behavior:"smooth", block:"nearest"});
 }
@@ -651,6 +654,11 @@ $("#txt").onclick = ()=>{
   const n = Math.min(10,total());
   const t = `${M.name||"My 2027 NBA mock draft"}:\n` + M.order.slice(0,n).map((o,k)=>`${o.pick}. ${o.owner}: ${P(M.picks[k]).name}${(M.notes||{})[k]?` (${M.notes[k]})`:""}`).join("\n") + `\n\nFull mock: ${shareURL()}`;
   GSR.copy(t, `Copied the top ${n}`);
+};
+$("#postx").onclick = ()=>{
+  const n = Math.min(10,total());
+  const lines = [`${M.name||"My 2027 NBA mock draft"}, made with @NBATOPSCOUT's mock draft tool:`, ""].concat(M.order.slice(0,n).map((o,k)=>`${o.pick}. ${o.owner}: ${P(M.picks[k]).name}`));
+  GSR.postX(GSR.fitX(lines), shareURL());
 };
 $("#again").onclick = ()=>{ GSR.store.set("gsrMock", null); location.href = location.pathname; };
 $("#img").onclick = async ()=>{

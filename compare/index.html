@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0D1621"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Compare 2027 NBA Draft Prospects Side by Side | Gar's Scouting Report</title>
 <meta name="description" content="Compare up to four 2027 NBA Draft prospects side by side: rank, tier, size, age, stats, per-36 numbers, NBA comps, scouting report and outlet rankings.">
@@ -12,8 +13,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../tools/tools.css?v=20261215b">
-<script src="../tools/shell.js?v=20261215b" defer></script>
+<link rel="stylesheet" href="../tools/tools.css?v=20261215c">
+<script src="../tools/shell.js?v=20261215c" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"2027 NBA Draft Prospect Compare","url":"https://zachigarland.github.io/gsr-draft-lab/compare/","applicationCategory":"SportsApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isPartOf":{"@type":"WebSite","name":"Gar's Scouting Report","url":"https://zachigarland.github.io/gsr-draft-lab/"}}</script>
 <style>
 .pickers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
@@ -47,11 +48,11 @@
   </div>
   <div class="mups"><span class="small">Matchups people argue about:</span> <a class="mup" href="?p=tyran-stokes,quentin-coleman">Stokes vs Coleman</a> <a class="mup" href="?p=caleb-holt,jason-crowe-jr">Holt vs Crowe</a> <a class="mup" href="?p=bruce-branch-iii,stefan-joksimovic">Branch vs Joksimovic</a> <a class="mup" href="?p=motiejus-krivas,patrick-ngongba-ii">Krivas vs Ngongba</a> <a class="mup" href="?p=braylon-mullins,colben-landrew">Mullins vs Landrew</a> <a class="mup" href="?p=ivan-kharchenkov,thomas-haugh">Kharchenkov vs Haugh</a> <a class="mup" href="?p=luigi-suigo,malachi-moreno">Suigo vs Moreno</a> <a class="mup" href="?p=mercy-miller,jake-hall">Miller vs Hall</a></div>
   <div class="pickers" id="pickers"></div>
-  <div class="row" style="margin-bottom:10px"><button class="btn" id="share">Copy link</button><span class="small" id="hint"></span></div>
+  <div class="row" style="margin-bottom:10px"><button class="btn" id="share">Copy link</button><button class="btn" id="cimg">Download image</button><button class="btn" id="cpx">Post on X</button><span class="small" id="hint"></span></div>
   <div class="scrollx"><table class="ct" id="ct"></table></div>
   <div class="pagenote">Stats from ESPN (college) and RealGM and league sites (pro and international). Per-36 numbers are for college players only. Scouting reports and comps by Gar's Scouting Report.</div>
 </div>
-<script src="../tools/tools.js?v=20261215b"></script>
+<script src="../tools/tools.js?v=20261215c"></script>
 <script>
 (async function(){
 const G = window.GSR, $ = s => document.querySelector(s);
@@ -115,6 +116,55 @@ function table(){
 }
 function update(){ history.replaceState(null,"","?p="+sel.join(",")); pickers(); table(); }
 $("#share").onclick = ()=>G.copy(location.href, "Link copied");
+const TCOLS = {S:"#B5172E",A:"#E2500A",B:"#1F5FA8",C:"#2E8B57",D:"#B07D2B",F:"#0F8B8D"};
+$("#cpx").onclick = ()=>{
+  const ps = sel.map(id=>BY[id]); if(ps.length<2){ G.toast("Add at least two players"); return; }
+  const lines = [ps.map(p=>p.name).join(" vs ") + " on @NBATOPSCOUT's 2027 board", ""].concat(ps.map(p=>`${p.name}: No. ${p.rank}. ${p.pts!=null?`${f1(p.pts)} pts, ${f1(p.reb)} reb, ${f1(p.ast)} ast. `:""}Ceiling: ${p.boom}.`));
+  G.postX(G.fitX(lines), location.href);
+};
+$("#cimg").onclick = async ()=>{
+  const ps = sel.map(id=>BY[id]); if(ps.length<2){ G.toast("Add at least two players"); return; }
+  try{ await document.fonts.ready; }catch(e){}
+  const n = ps.length, colW = 300, W = Math.max(1200, 80 + n*colW + (n-1)*20), H = 900;
+  const c = document.createElement("canvas"); c.width = W*2; c.height = H*2; const g = c.getContext("2d"); g.scale(2,2);
+  g.fillStyle = "#fff"; g.fillRect(0,0,W,H);
+  let ttl = ps.map(p=>p.name.split(" ").slice(-1)[0]).join(" vs ").toUpperCase();
+  g.font = "54px 'Bebas Neue', Impact, sans-serif"; if(g.measureText(ttl).width > W-560) ttl = ps.length + " PROSPECTS COMPARED";
+  G.drawHeader(g, W, ttl, "2027 NBA Draft · prospect comparison");
+  const x0 = (W - (n*colW + (n-1)*20))/2;
+  const fit = (t, w) => { t = String(t||""); while(g.measureText(t).width > w && t.length > 3) t = t.slice(0,-2); return t; };
+  const stats = [["PTS","pts"],["REB","reb"],["AST","ast"],["STL","stl"],["BLK","blk"],["3P%","tp"],["FT%","ft"],["TS%","ts"]];
+  ps.forEach((p,i)=>{
+    const x = x0 + i*(colW+20), y = 150, tc = TCOLS[p.tier] || "#0B2239";
+    g.fillStyle = "#F6F8FB"; G.roundRect(g, x, y, colW, 690, 14); g.fill();
+    g.fillStyle = tc; G.roundRect(g, x, y, colW, 8, 4); g.fill();
+    g.fillStyle = tc; g.font = "64px 'Bebas Neue', Impact, sans-serif"; g.fillText(String(p.rank), x+20, y+78);
+    g.fillStyle = "#0E1A26"; g.font = "700 26px Barlow, Arial"; g.fillText(fit(p.name, colW-40), x+20, y+118);
+    g.fillStyle = "#5A6878"; g.font = "500 16px Barlow, Arial"; g.fillText(fit(`${p.team} · ${p.pos} · ${p.ht||""}`, colW-40), x+20, y+144);
+    g.font = "600 14px 'IBM Plex Mono', monospace"; let tx = x+20;
+    const pill = (t, bg) => { const w = g.measureText(t).width + 16; g.fillStyle = bg; G.roundRect(g, tx, y+158, w, 24, 5); g.fill(); g.fillStyle = "#fff"; g.fillText(t, tx+8, y+175); tx += w + 8; };
+    pill("TIER " + p.tier, tc); if(p.ret) pill("ANOTHER YEAR", "#7B61C9");
+    let yy = y + 222;
+    g.font = "600 13px 'IBM Plex Mono', monospace"; g.fillStyle = "#5A6878"; g.fillText("2026-27", x+20, yy); yy += 10;
+    stats.forEach(([lab,k],j)=>{
+      const v = p[k]; const cx = x+20 + (j%4)*((colW-40)/4), cy = yy + Math.floor(j/4)*62;
+      const cw = (colW-40)/4 - 8, txt = v==null?"-":(+v).toFixed(1); let fs = 32;
+      g.font = fs+"px 'Bebas Neue', Impact, sans-serif"; while(g.measureText(txt).width > cw && fs > 16){ fs -= 2; g.font = fs+"px 'Bebas Neue', Impact, sans-serif"; }
+      g.fillStyle = "#0E1A26"; g.fillText(txt, cx, cy+34);
+      g.fillStyle = "#5A6878"; g.font = "600 12px 'IBM Plex Mono', monospace"; g.fillText(lab, cx, cy+52);
+    });
+    yy += 150;
+    g.fillStyle = "#5A6878"; g.font = "600 13px 'IBM Plex Mono', monospace"; g.fillText("NBA COMPS", x+20, yy); yy += 12;
+    [["Ceiling",p.boom],["Likely",p.proj],["Floor",p.bust]].forEach(([lab,v])=>{
+      g.fillStyle = "#5A6878"; g.font = "500 14px Barlow, Arial"; g.fillText(lab, x+20, yy+22);
+      g.fillStyle = "#0E1A26"; g.font = "700 20px Barlow, Arial"; g.fillText(fit(v||"-", colW-40), x+20, yy+46); yy += 62;
+    });
+    yy += 22; g.fillStyle = "#5A6878"; g.font = "600 13px 'IBM Plex Mono', monospace"; g.fillText("OUTLET CONSENSUS", x+20, yy);
+    g.fillStyle = "#0E1A26"; g.font = "32px 'Bebas Neue', Impact, sans-serif"; g.fillText(p.cons!=null?(+p.cons).toFixed(1):"-", x+20, yy+36);
+  });
+  G.drawFooter(g, W, H);
+  G.download(c, "gsr-compare-" + ps.map(p=>p.id.split("-").slice(-1)[0]).join("-") + ".png");
+};
 update();
 })();
 </script>

@@ -1,0 +1,56 @@
+/* Dark mode for every page. Turned on by html[data-theme="dark"], set from the header toggle (tools/shell.js)
+   and remembered in localStorage("gsrTheme"). Light mode is the default and is untouched by this file. */
+
+/* toggle button (both themes) */
+.gsr-theme{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid var(--line,#DCE3EB);border-radius:999px;
+  background:transparent;color:inherit;font:600 13px/1 var(--body,system-ui);cursor:pointer;white-space:nowrap}
+.gsr-theme:hover{border-color:var(--accent,#E2500A)}
+.gsr-theme svg{width:15px;height:15px}
+
+html[data-theme="dark"]{
+  --ink:#0D1621; --panel:#142130; --panel-2:#1B2A3B; --line:#2B3C51;
+  --fg:#E6ECF3; --muted:#9DABBB; --navy:#9CC3EE; --blue:#6FA6E6;
+  --accent:#FF7A3D; --accent-soft:rgba(255,122,61,.16);
+  --up:#4CC384; --down:#FF6B5E;
+  color-scheme:dark; background:#0D1621;
+}
+html[data-theme="dark"] body{background:var(--ink)!important;color:var(--fg)}
+
+/* surfaces that were hard-coded white */
+html[data-theme="dark"] :is(select,input[type=text],input[type=search],input[type=number],textarea,.seg,.tbl,.tbl th,.slhead,.badge,.comps>div,
+  .pi,.clockbar,.pr,.tside,.gc,.mp,.allt .at,.sv,.savebar,.it,.pool .pr,.pk .res,.ct,.mup,.rule,.tcard,.ncard,.ri,.card,.done .btn,
+  .gsr-hd,.gsr-res){background:var(--panel)!important;color:var(--fg)}
+html[data-theme="dark"] .btn:not(.primary):not(.dark){background:var(--panel)!important;color:var(--fg);border-color:var(--line)}
+html[data-theme="dark"] [style*="background:#fff"],html[data-theme="dark"] [style*="background: #fff"],
+html[data-theme="dark"] [style*="background:#FFF;"],html[data-theme="dark"] [style*="background:#ffffff"]{background:var(--panel)!important}
+
+/* tinted panels */
+html[data-theme="dark"] :is(.flag,.lastg,.smallwarn,.pi.clock,#tradelog .tl,.rtbl tr.rook td,.sharebar,.ri.flash,#st td.top,.ct td.best,.tag.HS,
+  .need.n2,.s-out,.pk .res button:hover){background:rgba(255,122,61,.15)!important}
+html[data-theme="dark"] :is(.need.n1,.vt.reach,.injb,.s-releg){background:rgba(255,107,94,.18)!important}
+html[data-theme="dark"] :is(.vt.val,.fits){background:rgba(76,195,132,.18)!important}
+html[data-theme="dark"] :is(.need.n3,.s-pi78){background:var(--panel-2)!important}
+html[data-theme="dark"] .s-pi910{background:rgba(111,166,230,.2)!important}
+html[data-theme="dark"] :is(.tag.Int,.retnote){background:rgba(123,97,201,.2)!important}
+
+/* things that used navy as a fill behind white text */
+html[data-theme="dark"] :is(.sitenav a[aria-current="page"],.btn.dark,.toast,.cmpbar,.done,.pm .ph){background:#1E3D60!important;color:#fff}
+html[data-theme="dark"] :is(.seg button[aria-pressed="true"],.viewtog button[aria-pressed="true"]){background:var(--fg)!important;color:var(--ink)!important}
+
+/* hard-coded dark text */
+html[data-theme="dark"] [style*="color:#0E1A26"],html[data-theme="dark"] [style*="color:#5A6878"]{color:var(--fg)!important}
+html[data-theme="dark"] #seo-list{color:var(--muted)!important}
+html[data-theme="dark"] #seo-list h2{color:var(--fg)!important}
+
+/* charts and images keep a light card so their colors still read */
+html[data-theme="dark"] img{background:transparent}
+.gsr-hd .gsr-theme{order:2}
+@media (max-width:720px){.gsr-hd .gsr-theme{order:1;margin-left:auto;height:30px;padding:0 10px}}
+
+/* site header and footer (tools/shell.css uses fixed colors) */
+html[data-theme="dark"] .gsr-logo,html[data-theme="dark"] .gsr-nav a,html[data-theme="dark"] .gsr-rk{color:var(--fg)}
+html[data-theme="dark"] .gsr-nav a[aria-current="page"]{background:var(--accent);color:#fff}
+html[data-theme="dark"] .gsr-search input{background:var(--panel-2)!important;color:var(--fg);border-color:var(--line)}
+html[data-theme="dark"] .gsr-mt,html[data-theme="dark"] .gsr-empty{color:var(--muted)}
+html[data-theme="dark"] .gsr-res button:hover{background:var(--panel-2)}
+html[data-theme="dark"] .gsr-ft{background:#08101A!important}
