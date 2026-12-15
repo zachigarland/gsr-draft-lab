@@ -195,7 +195,7 @@ a{color:var(--blue)}
 .toast{background:var(--navy)!important;color:#fff!important}
 </style>
 <style id="gsr-shell-fix">.slhead{top:var(--gsr-hd,0px)!important}</style>
-<script src="tools/shell.js?v=20261215a" defer></script>
+<script src="tools/shell.js?v=20261215b" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -217,7 +217,7 @@ a{color:var(--blue)}
   </nav>
 
   <section id="p-board" role="tabpanel" aria-labelledby="t-board">
-    <p class="retnote"><span class="rett" style="margin:0 6px 0 0">ANOTHER YEAR</span>I rank every player on talent. This tag means I think he should go back to school for another year, even though I still rank him where I think his NBA value is. Use the filter to show only players ready now or only players who need another year.</p>
+    <p class="retnote"><span class="rett" style="margin:0 6px 0 0">ANOTHER YEAR</span>I rank every player on talent. This tag means I think he should wait another year before entering the draft: go back to school, or for international players, play another season overseas. Some of these players may be ready now, but with NIL money in college, I think another year is the better move for them. I still rank each one where I think his NBA value is. Use the filter to show only players ready now or only players who need another year.</p>
     <div class="controls">
       <div id="tierChips" style="display:flex;gap:6px;flex-wrap:wrap"></div>
       <select id="posSel" aria-label="Position filter">
@@ -479,7 +479,7 @@ function renderBoard(){
     const open=state.open.has(p.rank);
     h+=`<div class="row ${open?"open":""}" data-r="${p.rank}">
       <button aria-expanded="${open}"><span class="rk">${p.rank}</span>
-      <span class="who"><b>${teamTag(p.team)}<span class="nmx">${esc(p.name)}</span>${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}${p.ret?`<span class="rett" title="My take: he should go back to school for another year">ANOTHER YEAR</span>`:""}</b><small>${esc(p.team)} · ${esc(p.cls)}${p.ht?" · "+esc(p.ht):""}${mvBadge(p)}${(p.inj||p.ret)?`<span class="tgs">${p.inj?`<span class="injt">INJ</span>`:""}${p.ret?`<span class="rett" title="My take: he should go back to school for another year">ANOTHER YEAR</span>`:""}</span>`:""}</small></span>
+      <span class="who"><b>${teamTag(p.team)}<span class="nmx">${esc(p.name)}</span>${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}${p.ret?`<span class="rett" title="${p.cls==="Intl"?"My take: he should play another season overseas before entering the draft":"My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move"}">ANOTHER YEAR</span>`:""}</b><small>${esc(p.team)} · ${esc(p.cls)}${p.ht?" · "+esc(p.ht):""}${mvBadge(p)}${(p.inj||p.ret)?`<span class="tgs">${p.inj?`<span class="injt">INJ</span>`:""}${p.ret?`<span class="rett" title="${p.cls==="Intl"?"My take: he should play another season overseas before entering the draft":"My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move"}">ANOTHER YEAR</span>`:""}</span>`:""}</small></span>
       <span class="pos">${esc(p.pos)}</span>${statCell(p)}${rail(p)}${deltaCell(p)}<span class="caret">›</span></button>
       ${open?report(p)+(state.view==="deep"?detail(p):""):""}</div>`;
   });
