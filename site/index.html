@@ -197,6 +197,28 @@ a{color:var(--blue)}
 </style>
 <style id="gsr-shell-fix">.slhead{top:var(--gsr-hd,0px)!important}</style>
 <script src="tools/shell.js?v=20261211a" defer></script>
+<style>
+/* masthead band */
+.mast{position:relative;overflow:hidden;margin-top:14px;padding:26px 24px 22px;border:0;border-radius:14px;
+  background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.10) 1.2px,transparent 1.6px) 0 0/10px 10px,
+  linear-gradient(120deg,#0B2239 0%,#0B2239 58%,#13355A 58%,#13355A 100%);color:#fff}
+.mast::after{content:"";position:absolute;right:-60px;top:-40px;width:240px;height:260px;background:var(--accent);transform:rotate(18deg);opacity:.9;
+  clip-path:polygon(30% 0,100% 0,70% 100%,0 100%)}
+.mast>*{position:relative;z-index:1}
+.mast .kicker{color:#FFB38A}
+.mast h1{color:#fff;text-shadow:3px 3px 0 rgba(0,0,0,.25)}
+.mast h1 span{color:#FF8A4C}
+.mast .handle{color:#C9D6E3}
+.mast .stamp{color:#C9D6E3;max-width:420px;background:rgba(11,34,57,.55);padding:10px 12px;border-radius:10px}
+.mast .stamp b{color:#fff}
+@media (max-width:640px){.mast{padding:20px 16px 16px}.mast::after{width:140px;right:-70px}}
+/* tier color bands */
+.row{border-left:5px solid var(--tc,transparent)}
+.row .rk{color:var(--tc,inherit)}
+.tierhead{--tc:var(--navy);border:0;border-left:8px solid var(--tc);border-radius:8px;padding:10px 14px;margin:22px 0 8px;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--tc) 18%,transparent),transparent 70%)}
+.tierhead h3{color:var(--tc)}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -476,9 +498,9 @@ function renderBoard(){
   const list=BOARD.filter(p=>state.tiers.has(p.tier) && (!state.pos || posGroup(p.pos)===state.pos) && (!state.cls || p.cls===state.cls) && (!state.ret || (state.ret==="ret")===!!p.ret) && (!q || (p.name+" "+p.team).toLowerCase().includes(q)));
   let h="", cur=null;
   list.forEach(p=>{
-    if(p.tier!==cur){ cur=p.tier; h+=`<div class="tierhead"><span class="dot" style="background:${TCOL[cur]}"></span><h3>${cur==="W"?"Watchlist":"Tier "+cur}</h3><span>${TIERS[cur]}</span></div>`; }
+    if(p.tier!==cur){ cur=p.tier; h+=`<div class="tierhead" style="--tc:${TCOL[cur]}"><span class="dot" style="background:${TCOL[cur]}"></span><h3>${cur==="W"?"Watchlist":"Tier "+cur}</h3><span>${TIERS[cur]}</span></div>`; }
     const open=state.open.has(p.rank);
-    h+=`<div class="row ${open?"open":""}" data-r="${p.rank}">
+    h+=`<div class="row ${open?"open":""}" data-r="${p.rank}" style="--tc:${TCOL[p.tier]||"transparent"}">
       <button aria-expanded="${open}"><span class="rk">${p.rank}</span>
       <span class="who"><b>${teamTag(p.team)}<span class="nmx">${esc(p.name)}</span>${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}${p.ret?`<span class="rett" title="${p.cls==="Intl"?"My take: he should play another season overseas before entering the draft":"My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move"}">ANOTHER YEAR</span>`:""}</b><small>${esc(p.team)} · ${esc(p.cls)}${p.ht?" · "+esc(p.ht):""}${mvBadge(p)}${(p.inj||p.ret)?`<span class="tgs">${p.inj?`<span class="injt">INJ</span>`:""}${p.ret?`<span class="rett" title="${p.cls==="Intl"?"My take: he should play another season overseas before entering the draft":"My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move"}">ANOTHER YEAR</span>`:""}</span>`:""}</small></span>
       <span class="pos">${esc(p.pos)}</span>${statCell(p)}${rail(p)}${deltaCell(p)}<span class="caret">›</span></button>

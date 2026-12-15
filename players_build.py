@@ -68,7 +68,8 @@ PAGE_CSS = """
 .crumb{font-size:13px;color:var(--muted);margin:14px 0 0}
 .crumb a{color:var(--muted)}
 .ph{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:16px 0 18px;border-bottom:1px solid var(--line)}
-.ph .rk{font-family:var(--display);font-size:78px;line-height:.9;color:var(--navy);text-align:center;min-width:86px}
+.ph .rk{font-family:var(--display);font-size:78px;line-height:.9;color:var(--tierc,var(--navy));text-align:center;min-width:86px}
+.ph{position:relative;border-top:6px solid var(--team,var(--navy));border-radius:12px 12px 0 0;padding-inline:14px;background:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--team) 22%,transparent) 1.2px,transparent 1.6px) 0 0/9px 9px,linear-gradient(180deg,color-mix(in srgb,var(--team) 14%,transparent),transparent 85%)}
 .ph .rk small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.8px;color:var(--muted)}
 .ph h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,6vw,60px);line-height:.95;margin:0;color:var(--navy)}
 .ph .meta{margin-top:6px;font-size:15px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -246,7 +247,8 @@ def player_page(p, ctx):
     out.append(f'<div class="crumb"><a href="../../">2027 Big Board</a> › <a href="../">Players</a> › {esc(p["name"])}</div>')
     meta = ' · '.join(x for x in [esc(p['pos']), esc(p.get('ht', '')), (esc(p['wt']) + ' lbs') if p.get('wt') else '', esc(p.get('cls', '')),
                                   ('draft-night age ' + age_txt(p)) if age_txt(p) else ''] if x)
-    out.append(f'''<div class="ph"><div class="rk"><small>GSR RANK</small>{p["rank"]}</div>
+    _tc = (TEAMS.get(p['team']) or (None, '#0B2239'))[1]
+    out.append(f'''<div class="ph" style="--team:{_tc};--tierc:{TIERCOL.get(tier, '#0B2239')}"><div class="rk"><small>GSR RANK</small>{p["rank"]}</div>
       <div class="nmrow">{CB.avatar(p, TEAMS)}<div><h1>{esc(p["name"])}</h1>{('<div class="injb">Injured: '+esc(p["inj"])+'</div>') if p.get("inj") else ""}<div class="meta">{team_tag(p["team"], TEAMS)} <b style="color:var(--fg)">{esc(p["team"])}</b> · {meta}</div></div></div>
       <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span>{('<span class="tierpill" style="background:#7B61C9" title="' + ('My take: he should play another season overseas before entering the draft' if p.get('cls') == 'Intl' else 'My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move') + '">Needs another year</span>') if p.get("ret") else ""}</div></div>''')
     cons = p.get('consensus'); delta = p.get('delta')
