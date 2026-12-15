@@ -1,0 +1,39 @@
+"""Dec 15: Watchlist merged into the overall ranking. Players Gar thinks should return to school
+carry p.ret = true and show an ANOTHER YEAR tag next to their name, plus a filter."""
+
+TAG_CSS = ('.rett{display:inline-block;margin-left:6px;padding:1px 5px;border-radius:4px;background:#7B61C9;color:#fff;'
+           'font:600 10px/1.3 var(--mono,monospace);letter-spacing:.5px;vertical-align:2px;white-space:nowrap}')
+TAG_JS = '${p.ret?`<span class="rett" title="My take: he should go back to school for another year">ANOTHER YEAR</span>`:""}'
+
+
+def apply(h):
+    def sub(a, b, n=1):
+        nonlocal h
+        assert h.count(a) >= 1, a[:80]
+        h = h.replace(a, b, n)
+    sub(',F:"Drafted / G League",W:"Watchlist"};', ',F:"Drafted / G League"};')
+    sub('.injt{display:inline-block;', TAG_CSS + '\n.injt{display:inline-block;')
+    sub('${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}</b>',
+        '${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}' + TAG_JS + '</b>')
+    # keep tags visible when long names truncate
+    sub('.who b{display:block;font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+        '.who b{display:flex;align-items:center;font-size:16px;font-weight:700;white-space:nowrap;min-width:0}'
+        '.who b .nmx{overflow:hidden;text-overflow:ellipsis;min-width:0}.who b .rett,.who b .injt,.who b .tm{flex-shrink:0}'
+        '.who b .rett,.who b .injt{display:none}.row .who small{white-space:normal}.who small .tgs{white-space:nowrap}.who small .tgs span{margin-left:6px;vertical-align:1px}'
+        '@media(max-width:600px){.who small .tgs span{margin-left:5px;font-size:9px;padding:1px 4px}}')
+    sub('<b>${teamTag(p.team)}${esc(p.name)}${p.inj?', '<b>${teamTag(p.team)}<span class="nmx">${esc(p.name)}</span>${p.inj?')
+    sub('${mvBadge(p)}</small>', '${mvBadge(p)}${(p.inj||p.ret)?`<span class="tgs">${p.inj?`<span class="injt">INJ</span>`:""}' + TAG_JS + '</span>`:""}</small>')
+    # filter: everyone / ready now / another year
+    sub('<option value="Intl">International</option></select>',
+        '<option value="Intl">International</option></select>\n      <select id="retSel" aria-label="Ready or another year">'
+        '<option value="">Everyone</option><option value="ready">Ready now</option><option value="ret">Needs another year</option></select>')
+    sub('(!state.cls || p.cls===state.cls)',
+        '(!state.cls || p.cls===state.cls) && (!state.ret || (state.ret==="ret")===!!p.ret)')
+    sub('$("#clsSel").addEventListener("change", e=>{ state.cls=e.target.value; renderBoard(); });',
+        '$("#clsSel").addEventListener("change", e=>{ state.cls=e.target.value; renderBoard(); });\n'
+        '$("#retSel").addEventListener("change", e=>{ state.ret=e.target.value; renderBoard(); });')
+    # legend under the board
+    sub('<p class="slnote">Per-game stats:',
+        '<p class="slnote"><span class="rett" style="margin:0 4px 0 0">ANOTHER YEAR</span>means I rank him here on talent, but I think he should go back to school for another year. Per-game stats:')
+    h = h.replace('Tiers S, A, B, C, D and F plus the Watchlist.', 'Tiers S, A, B, C, D and F. Players I think should stay in school another year are tagged.')
+    return h

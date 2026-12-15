@@ -5,7 +5,7 @@ Usage: python3 players_build.py <out_root> "<Nov 25, 2026>" <2026-11-25>
 import json, os, re, sys, html, unicodedata
 W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
-V = '20261212a'
+V = '20261215a'
 TIERNAME = {'S': 'Tier S', 'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
 TIERDESC = {'S': 'All-Star / starter', 'A': 'Starter / rotational piece', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
@@ -239,7 +239,7 @@ def player_page(p, ctx):
                                   ('draft-night age ' + age_txt(p)) if age_txt(p) else ''] if x)
     out.append(f'''<div class="ph"><div class="rk"><small>GSR RANK</small>{p["rank"]}</div>
       <div class="nmrow">{CB.avatar(p, TEAMS)}<div><h1>{esc(p["name"])}</h1>{('<div class="injb">Injured: '+esc(p["inj"])+'</div>') if p.get("inj") else ""}<div class="meta">{team_tag(p["team"], TEAMS)} <b style="color:var(--fg)">{esc(p["team"])}</b> · {meta}</div></div></div>
-      <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span></div></div>''')
+      <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span>{'<span class="tierpill" style="background:#7B61C9" title="My take: he should go back to school for another year">Needs another year</span>' if p.get("ret") else ""}</div></div>''')
     cons = p.get('consensus'); delta = p.get('delta')
     mv = p.get('move') or ''
     mvhead = re.match(r'^(Up \d+|Down \d+|Same spot|New)', mv)
@@ -348,7 +348,7 @@ def player_data(board, R, E):
         sl, e, r = p.get('sl') or {}, E.get(p['name']) or {}, R.get(p['name'], {})
         def rnd(v, n=1): return round(v, n) if isinstance(v, (int, float)) else None
         rows.append({
-            'id': slug(p['name']), 'name': p['name'], 'rank': p['rank'], 'tier': p['tier'], 'team': p['team'], 'pos': p['pos'], 'grp': grp(p['pos']),
+            'id': slug(p['name']), 'name': p['name'], 'rank': p['rank'], 'tier': p['tier'], 'ret': bool(p.get('ret')), 'team': p['team'], 'pos': p['pos'], 'grp': grp(p['pos']),
             'ht': p.get('ht'), 'wt': p.get('wt'), 'cls': p.get('cls'), 'age': p.get('age'), 'age_est': bool(p.get('age_est')),
             'lg': sl.get('lg') or ('NCAA' if e else None), 'pro': bool(sl.get('lg') and sl.get('lg') != 'NCAA'),
             'g': sl.get('g'), 'mp': rnd(e.get('mp')), 'pts': sl.get('pts'), 'reb': sl.get('reb'), 'ast': sl.get('ast'), 'stl': sl.get('stl'), 'blk': sl.get('blk'),
@@ -389,7 +389,7 @@ def stats_page(rows, TEAMS, txt, iso):
   <div class="seg" id="s-pos"><button data-v="" aria-pressed="true">All</button><button data-v="G">Guards</button><button data-v="W">Wings</button><button data-v="B">Bigs</button></div>
   <div class="seg" id="s-lg"><button data-v="" aria-pressed="true">All leagues</button><button data-v="ncaa">College</button><button data-v="pro">Pro / intl</button></div>
   <div class="seg" id="s-mode"><button data-v="pg" aria-pressed="true">Per game</button><button data-v="36">Per 36</button></div>
-  <div class="ctl"><label for="s-tier">Tier</label><select id="s-tier"><option value="">All tiers</option><option>S</option><option>A</option><option>B</option><option>C</option><option>D</option><option>F</option><option value="W">Watchlist</option></select></div>
+  <div class="ctl"><label for="s-tier">Tier</label><select id="s-tier"><option value="">All tiers</option><option>S</option><option>A</option><option>B</option><option>C</option><option>D</option><option>F</option><option value="RET">Needs another year</option></select></div>
   <div class="ctl"><label for="s-cls">Class</label><select id="s-cls"><option value="">All classes</option><option value="Fr">Freshmen</option><option value="So">Sophomores</option><option value="Jr">Juniors</option><option value="Sr">Seniors</option><option value="Intl">International</option></select></div>
   <div class="ctl"><label for="s-min">Min games</label><select id="s-min"><option value="0">Any</option><option value="3">3+</option><option value="5" selected>5+</option><option value="8">8+</option></select></div>
 </div>""")

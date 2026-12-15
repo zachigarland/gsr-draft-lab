@@ -42,7 +42,7 @@ def cell(it):
         return f'<div class="th" style="--c:{TC[p["tier"]]}"><b>{"Watchlist" if p["tier"]=="W" else "Tier "+p["tier"]}</b><span>{e(TD[p["tier"]])}</span></div>'
     t = TEAMS.get(p['team'])
     chip = f'<span class="chip" style="background:{t[1]};color:{t[2]}">{e(t[0])}</span>' if t else ''
-    return (f'<div class="r"><div class="n" style="color:{TC[p["tier"]]}">{p["rank"]}</div><div class="t"><div class="nm">{e(p["name"])}{'<span class="inj">INJ</span>' if p.get("inj") else ""}{mv(p)}</div>'
+    return (f'<div class="r"><div class="n" style="color:{TC[p["tier"]]}">{p["rank"]}</div><div class="t"><div class="nm">{e(p["name"])}{'<span class="inj">INJ</span>' if p.get("inj") else ""}{'<span class="inj" style="background:#7B61C9">ANOTHER YR</span>' if p.get("ret") else ""}{mv(p)}</div>'
             f'<div class="sb">{chip}<span>{e(short(p["team"]))} · {e(p["pos"])}</span></div></div></div>')
 colhtml = ''.join('<div class="col">' + ''.join(cell(i) for i in col) + '</div>' for col in cols)
 F = FONTS
