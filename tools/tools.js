@@ -236,6 +236,7 @@ GSR.loadBoard = async function(){
   board.sort((a,b)=>a.rank-b.rank);
   return board;
 };
+GSR.retTag = p => p && p.ret ? `<span class="rett" title="My take: he should go back to school for another year">ANOTHER YEAR</span>` : "";
 GSR.injTag = p => p && p.inj ? `<span class="injt" title="${String(p.inj).replace(/"/g,"&quot;")}">INJ</span>` : "";
 GSR.schoolTag = function(team){
   const c = (GSR.TEAMCOL||{})[team];

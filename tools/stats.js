@@ -19,7 +19,7 @@ $$("#st thead th[data-k]").forEach(th=>{ const k=th.dataset.k; if(k==="cmp") ret
   th.onclick=()=>{ if(st.sort===k) st.dir*=-1; else { st.sort=k; st.dir = LOW.has(k)||k==="name"||k==="pos" ? 1 : -1; } draw(); }; });
 const nz = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 function draw(){
-  let L = P.filter(p=>(!st.pos||p.grp===st.pos) && (!st.tier||p.tier===st.tier) && (!st.cls||p.cls===st.cls) && (!st.lg||(st.lg==="pro"?p.pro:!p.pro))
+  let L = P.filter(p=>(!st.pos||p.grp===st.pos) && (!st.tier||(st.tier==="RET"?p.ret:p.tier===st.tier)) && (!st.cls||p.cls===st.cls) && (!st.lg||(st.lg==="pro"?p.pro:!p.pro))
     && (!st.q || nz(p.name+" "+p.team).includes(nz(st.q))) && ((p.g||0) >= st.min || st.min===0));
   const k = st.sort;
   L.sort((a,b)=>{ let x=k==="name"||k==="pos"?a[k]:val(a,k), y=k==="name"||k==="pos"?b[k]:val(b,k);
@@ -28,7 +28,7 @@ function draw(){
   const best = {};
   COLS.forEach(c=>{ if(c==="g"||c==="mp") return; const vs=L.map(p=>val(p,c)).filter(v=>v!=null); if(vs.length>2) best[c] = LOW.has(c)?Math.min(...vs):Math.max(...vs); });
   $("#st tbody").innerHTML = L.map(p=>`<tr data-id="${p.id}"><td><input type="checkbox" ${st.pick.has(p.id)?"checked":""} aria-label="Compare ${G.esc(p.name)}"></td><td class="num">${p.rank}</td>
-    <td class="pl"><span class="tier ${p.tier}">${p.tier}</span> <a href="../players/${p.id}/">${G.esc(p.name)}</a> <span class="small">${G.esc(p.team)}</span></td>
+    <td class="pl"><span class="tier ${p.tier}">${p.tier}</span> <a href="../players/${p.id}/">${G.esc(p.name)}</a>${G.retTag(p)} <span class="small">${G.esc(p.team)}</span></td>
     <td>${G.esc(p.pos)}</td><td class="num">${p.age!=null?(p.age_est?"~":"")+(+p.age).toFixed(1):""}</td>
     ${COLS.map(c=>{ const v=val(p,c); return `<td class="num ${v!=null&&best[c]===v?"top":""}">${v==null?"":c==="g"?v:(+v).toFixed(1)}</td>`; }).join("")}
     <td class="num">${p.cons!=null?(+p.cons).toFixed(1):""}</td></tr>`).join("");

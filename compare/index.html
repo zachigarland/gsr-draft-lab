@@ -12,8 +12,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../tools/tools.css?v=20261212a">
-<script src="../tools/shell.js?v=20261212a" defer></script>
+<link rel="stylesheet" href="../tools/tools.css?v=20261215a">
+<script src="../tools/shell.js?v=20261215a" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"2027 NBA Draft Prospect Compare","url":"https://zachigarland.github.io/gsr-draft-lab/compare/","applicationCategory":"SportsApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isPartOf":{"@type":"WebSite","name":"Gar's Scouting Report","url":"https://zachigarland.github.io/gsr-draft-lab/"}}</script>
 <style>
 .pickers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
@@ -51,7 +51,7 @@
   <div class="scrollx"><table class="ct" id="ct"></table></div>
   <div class="pagenote">Stats from ESPN (college) and RealGM and league sites (pro and international). Per-36 numbers are for college players only. Scouting reports and comps by Gar's Scouting Report.</div>
 </div>
-<script src="../tools/tools.js?v=20261212a"></script>
+<script src="../tools/tools.js?v=20261215a"></script>
 <script>
 (async function(){
 const G = window.GSR, $ = s => document.querySelector(s);
@@ -90,7 +90,7 @@ function table(){
   const sect = lab => `<tr class="sect"><th colspan="${ps.length+1}">${lab}</th></tr>`;
   $("#ct").innerHTML = `<thead><tr><th></th>${ps.map(p=>`<td><a class="nm" href="../players/${p.id}/">${G.esc(p.name)}</a><div class="small">${G.esc(p.pos)} · ${G.esc(p.team)}</div></td>`).join("")}</tr></thead><tbody>
     ${row("Gar rank", p=>p.rank, "lo")}
-    ${txt("Tier", p=>`<span class="tier ${p.tier}">${p.tier}</span>`)}
+    ${txt("Tier", p=>`<span class="tier ${p.tier}">${p.tier}</span>${GSR.retTag(p)}`)}
     ${row("Outlet consensus", p=>p.cons, "lo")}
     ${row("Draft-night age", p=>p.age, "lo")}
     ${row("Height", p=>{ const h=htIn(p.ht); return h; }, "hi").replace(/<td([^>]*)>(\d+(?:\.\d+)?)<\/td>/g,(m,a,v)=>`<td${a}>${Math.floor(v/12)}'${(v%12).toString().replace(/\.0$/,"")}"</td>`)}
