@@ -2,6 +2,7 @@
 import json
 
 TEAMS = {  # initials, background, text
+    'Northern Arizona': ('NAU', '#003466', '#FFD200'),
     'South Dakota State': ('SDST', '#0033A0', '#FFD100'),
     'Florida Gulf Coast': ('FGCU', '#002D72', '#fff'),
     'Valparaiso': ('VALP', '#613318', '#FFCC00'),
