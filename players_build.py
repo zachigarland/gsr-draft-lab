@@ -5,7 +5,7 @@ Usage: python3 players_build.py <out_root> "<Nov 25, 2026>" <2026-11-25>
 import json, os, re, sys, html, unicodedata
 W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
-V = '20261215b'
+V = '20261215c'
 TIERNAME = {'S': 'Tier S', 'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
 TIERDESC = {'S': 'All-Star / starter', 'A': 'Starter / rotational piece', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
@@ -118,6 +118,7 @@ def head(title, desc, url, depth, extra_ld, og=None):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{{if(localStorage.getItem("gsrTheme")==="dark"){{document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0D1621"}}}}catch(e){{}}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
@@ -215,6 +216,14 @@ def stat_comps_html(name, SC):
             f'<div class="scrollx"><table class="tbl sctbl"><tr><th class="num">Match</th><th>Player</th><th>That college season</th><th>NBA result</th></tr>{rows}</table></div>'
             f'<p class="small">These come from the numbers only. The comps above are mine from watching him.</p></section>')
 
+def xpost(p, url):
+    from urllib.parse import quote
+    t = f"{p['name']} ({p['team']}) is No. {p['rank']} on @NBATOPSCOUT's 2027 NBA Draft board."
+    if p.get('ret'): t += " Tagged as needing another year."
+    if p.get('boom'): t += f" Ceiling: {p['boom']}. Likely: {p.get('proj') or '-'}."
+    t += " Full report:"
+    return 'https://x.com/intent/post?text=' + quote(t[:250]) + '&url=' + quote(url)
+
 def player_page(p, ctx):
     R, TEAMS, E, LG, txt = ctx['R'], ctx['TEAMS'], ctx['E'], ctx['LG'], ctx['txt']
     r = R.get(p['name'], {})
@@ -302,7 +311,7 @@ def player_page(p, ctx):
                (f'<a href="../{slug(nxt["name"])}/">No. {nxt["rank"]} {esc(nxt["name"])} ›</a>' if nxt else '') + '</div>')
     out.append('</main><aside class="side">')
     out.append(f'''<div class="card"><h3>Use him in the tools</h3><div class="cta">
-      <a class="btn primary" href="../../mock/">Mock draft</a><a class="btn" href="../../bigboard/">Board builder</a><a class="btn" href="../../?p={s}">See him on the board</a><a class="btn" href="../../compare/?p={s}">Compare him</a>{('<a class="btn" href="card.jpg" download="'+s+'-gsr-card.jpg">Share card</a>') if _card else ""}</div></div>''')
+      <a class="btn primary" href="../../mock/">Mock draft</a><a class="btn" href="../../bigboard/">Board builder</a><a class="btn" href="../../?p={s}">See him on the board</a><a class="btn" href="../../compare/?p={s}">Compare him</a>{('<a class="btn" href="card.jpg" download="'+s+'-gsr-card.jpg">Download card</a>') if _card else ""}<a class="btn" href="{esc(xpost(p, url))}" target="_blank" rel="noopener">Post on X</a></div></div>''')
     def plist(title, ps):
         if not ps: return ''
         return f'<div class="card"><h3>{title}</h3>' + ''.join(
