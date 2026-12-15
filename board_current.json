@@ -2452,7 +2452,7 @@
   },
   "sv": 28,
   "tpm": 28,
-  "ret": false
+  "ret": true
  },
  {
   "rank": 17,
@@ -2508,7 +2508,7 @@
   },
   "sv": null,
   "tpm": null,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 12,
    "mp": 32.9,
@@ -3049,7 +3049,7 @@
   },
   "sv": 14,
   "tpm": 17,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 11,
    "mp": 31.4,
@@ -3213,7 +3213,7 @@
   },
   "sv": 17,
   "tpm": 21,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 12,
    "mp": 24.4,
@@ -3532,7 +3532,7 @@
   },
   "sv": 40,
   "tpm": 46,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 10,
    "mp": 23.4,
@@ -3680,7 +3680,7 @@
   },
   "sv": 22,
   "tpm": 48,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 11,
    "mp": 26.3,
@@ -3845,7 +3845,7 @@
   },
   "sv": 64,
   "tpm": 51,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 10,
    "mp": 27.8,
@@ -4165,7 +4165,7 @@
   },
   "sv": 19,
   "tpm": 15,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 10,
    "mp": 29.7,
@@ -4315,7 +4315,7 @@
   },
   "sv": 6,
   "tpm": 6,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 10,
    "mp": 27.3,
@@ -4639,7 +4639,7 @@
   },
   "sv": 33,
   "tpm": 11,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 11,
    "mp": 31.5,
@@ -4798,7 +4798,7 @@
   },
   "sv": 27,
   "tpm": null,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 12,
    "mp": 29.2,
@@ -5448,7 +5448,7 @@
   },
   "sv": 89,
   "tpm": null,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 11,
    "mp": 27.5,
@@ -5615,7 +5615,7 @@
   },
   "sv": 30,
   "tpm": 32,
-  "ret": false,
+  "ret": true,
   "adv": {
    "g": 11,
    "mp": 28.4,
