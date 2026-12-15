@@ -5981,6 +5981,90 @@
    }
   ]
  },
+ "Christian Gibson": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "17.6 pts, 4.7 reb, 1.7 ast, 59 TS%",
+  "games": 11,
+  "mpg": 28.8,
+  "comps": [
+   {
+    "name": "Rashad Vaughn",
+    "college": "UNLV",
+    "season": 2015,
+    "ht": "6'5\"",
+    "age": 18.9,
+    "line": "17.8 pts, 4.8 reb, 1.6 ast, 55 TS%",
+    "pick": 17,
+    "nba_g": 139,
+    "nba_ppg": 3.1,
+    "nba_mpg": 12.1,
+    "best_ppg": 3.4,
+    "tier": "Bench",
+    "sim": 83.0
+   },
+   {
+    "name": "Jamal Murray",
+    "college": "Kentucky",
+    "season": 2016,
+    "ht": "6'4\"",
+    "age": 19.3,
+    "line": "20.2 pts, 5.1 reb, 2.2 ast, 59 TS%",
+    "pick": 7,
+    "nba_g": 717,
+    "nba_ppg": 19.6,
+    "nba_mpg": 32.8,
+    "best_ppg": 24.8,
+    "tier": "Star",
+    "sim": 80.0
+   },
+   {
+    "name": "Kevin Porter Jr.",
+    "college": "USC",
+    "season": 2019,
+    "ht": "6'5\"",
+    "age": 19.1,
+    "line": "9.5 pts, 4.0 reb, 1.4 ast, 56 TS%",
+    "pick": 30,
+    "nba_g": 314,
+    "nba_ppg": 14.3,
+    "nba_mpg": 28.1,
+    "best_ppg": 19.2,
+    "tier": "Starter",
+    "sim": 78.0
+   },
+   {
+    "name": "Terquavion Smith",
+    "college": "NC State",
+    "season": 2022,
+    "ht": "6'4\"",
+    "age": 19.5,
+    "line": "16.2 pts, 4.1 reb, 2.1 ast, 53 TS%",
+    "pick": null,
+    "nba_g": 15,
+    "nba_ppg": 3.5,
+    "nba_mpg": 5.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 78.0
+   },
+   {
+    "name": "Malik Beasley",
+    "college": "Florida State",
+    "season": 2016,
+    "ht": "6'4\"",
+    "age": 19.6,
+    "line": "15.3 pts, 5.3 reb, 1.5 ast, 59 TS%",
+    "pick": 19,
+    "nba_g": 619,
+    "nba_ppg": 11.5,
+    "nba_mpg": 23.5,
+    "best_ppg": 16.1,
+    "tier": "Starter",
+    "sim": 77.0
+   }
+  ]
+ },
  "Collin Chandler": {
   "status": "ok",
   "season": "2026-27",
