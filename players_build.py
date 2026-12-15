@@ -5,7 +5,7 @@ Usage: python3 players_build.py <out_root> "<Nov 25, 2026>" <2026-11-25>
 import json, os, re, sys, html, unicodedata
 W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
-V = '20261215a'
+V = '20261215b'
 TIERNAME = {'S': 'Tier S', 'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
 TIERDESC = {'S': 'All-Star / starter', 'A': 'Starter / rotational piece', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
@@ -239,7 +239,7 @@ def player_page(p, ctx):
                                   ('draft-night age ' + age_txt(p)) if age_txt(p) else ''] if x)
     out.append(f'''<div class="ph"><div class="rk"><small>GSR RANK</small>{p["rank"]}</div>
       <div class="nmrow">{CB.avatar(p, TEAMS)}<div><h1>{esc(p["name"])}</h1>{('<div class="injb">Injured: '+esc(p["inj"])+'</div>') if p.get("inj") else ""}<div class="meta">{team_tag(p["team"], TEAMS)} <b style="color:var(--fg)">{esc(p["team"])}</b> · {meta}</div></div></div>
-      <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span>{'<span class="tierpill" style="background:#7B61C9" title="My take: he should go back to school for another year">Needs another year</span>' if p.get("ret") else ""}</div></div>''')
+      <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span>{('<span class="tierpill" style="background:#7B61C9" title="' + ('My take: he should play another season overseas before entering the draft' if p.get('cls') == 'Intl' else 'My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move') + '">Needs another year</span>') if p.get("ret") else ""}</div></div>''')
     cons = p.get('consensus'); delta = p.get('delta')
     mv = p.get('move') or ''
     mvhead = re.match(r'^(Up \d+|Down \d+|Same spot|New)', mv)

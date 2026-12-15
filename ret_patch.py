@@ -3,7 +3,8 @@ carry p.ret = true and show an ANOTHER YEAR tag next to their name, plus a filte
 
 TAG_CSS = ('.rett{display:inline-block;margin-left:6px;padding:1px 5px;border-radius:4px;background:#7B61C9;color:#fff;'
            'font:600 10px/1.3 var(--mono,monospace);letter-spacing:.5px;vertical-align:2px;white-space:nowrap}')
-TAG_JS = '${p.ret?`<span class="rett" title="My take: he should go back to school for another year">ANOTHER YEAR</span>`:""}'
+TAG_JS = ('${p.ret?`<span class="rett" title="${p.cls==="Intl"?"My take: he should play another season overseas before entering the draft":'
+          '"My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move"}">ANOTHER YEAR</span>`:""}')
 
 
 def apply(h):
@@ -36,8 +37,9 @@ def apply(h):
     sub('<section id="p-board" role="tabpanel" aria-labelledby="t-board">\n    <div class="controls">',
         '<section id="p-board" role="tabpanel" aria-labelledby="t-board">\n'
         '    <p class="retnote"><span class="rett" style="margin:0 6px 0 0">ANOTHER YEAR</span>I rank every player on talent. '
-        'This tag means I think he should go back to school for another year, even though I still rank him where I think his NBA value is. '
-        'Use the filter to show only players ready now or only players who need another year.</p>\n    <div class="controls">')
+        'This tag means I think he should wait another year before entering the draft: go back to school, or for international players, play another season overseas. '
+        'Some of these players may be ready now, but with NIL money in college, I think another year is the better move for them. '
+        'I still rank each one where I think his NBA value is. Use the filter to show only players ready now or only players who need another year.</p>\n    <div class="controls">')
     sub('.injt{display:inline-block;', '.retnote{margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-left:4px solid #7B61C9;border-radius:8px;'
         'background:#F6F3FD;font-size:14px;line-height:1.5;color:var(--fg,#0E1A26)}\n.injt{display:inline-block;')
     h = h.replace('Tiers S, A, B, C, D and F plus the Watchlist.', 'Tiers S, A, B, C, D and F. Players I think should stay in school another year are tagged.')
