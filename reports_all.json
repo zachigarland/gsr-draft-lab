@@ -2461,5 +2461,50 @@
   "why_comp": "Mathurin is the ceiling: a lefty 6-5 scorer who shoots over people. Hawkins is the likely outcome: a 6-5 shooter who scores off movement. Christopher is the floor: a scoring guard who never found a role.",
   "outlets": "Not on the outlet boards I track yet.",
   "why": "A former four-star recruit scoring efficiently as a freshman at Utah Tech. Needs another year, likely at a bigger program."
+ },
+ "Jon Mekonnen": {
+  "badges": [
+   "Shooter",
+   "Size",
+   "Efficient scorer"
+  ],
+  "off": "6-8 forward who scores inside and spaces the floor.",
+  "def": "Defensive rebounder. Not a shot blocker (0.2 a game).",
+  "str": "17.5 points and 7.1 rebounds on 54% shooting, 43.2% from three (19-44) and 85.2% at the line.",
+  "weak": "0.9 assists a game, Summit League schedule, and a 205-pound frame.",
+  "swing": "Doing it against better competition. Summit League schedule and only 0.9 assists a game.",
+  "why_comp": "Johnson is the ceiling: a 6-8 shooting forward who starts. Hauser is the likely outcome: a big shooter who sticks in a rotation. LaRavia is the floor: a skilled forward fighting for minutes.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "A 6-8 forward shooting 54/43/85 in his first year as a starter."
+ },
+ "Rakim Chaney": {
+  "badges": [
+   "Scorer",
+   "Steals",
+   "Lead guard"
+  ],
+  "off": "Lead guard who scores off the dribble and gets into the paint.",
+  "def": "Active hands. 2.2 steals a game.",
+  "str": "16.0 points, 3.8 assists and 2.2 steals a game. 35 points at Purdue on Nov 6.",
+  "weak": "34.5% from three and 69.4% at the line. 6-3 and 185 pounds.",
+  "swing": "The jumper (34.5% from three, 69% at the line) and his size as a scorer.",
+  "why_comp": "Mitchell is the ceiling: a tough guard who defends and scores enough. Butler is the likely outcome: a crafty backup guard. Nowell is the floor: a scorer who bounced around.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "A productive mid-major guard who scored 35 on a Big Ten road floor."
+ },
+ "Bryson Lucas": {
+  "badges": [
+   "Defense",
+   "Rebounder",
+   "Steals"
+  ],
+  "off": "Slasher and cutter who finishes inside.",
+  "def": "Disruptive defender: 2.2 steals and 1.3 blocks a game.",
+  "str": "13.9 points, 5.1 rebounds, 2.2 steals and 1.3 blocks on 50.4% shooting and 82.6% at the line.",
+  "weak": "31.8% from three and a Division II resume until this season.",
+  "swing": "The three (31.8%) and doing it against Division I size after five years in Division II.",
+  "why_comp": "O'Neale is the ceiling: an older wing who defends and connects. Williams is the likely outcome: a versatile role forward. Mobley is the floor: a productive college forward on two-way deals.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "A Division II star who is producing right away at the Division I level, especially on defense."
  }
 }
