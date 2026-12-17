@@ -14,7 +14,7 @@
   fetch("../../tools/media.json",{cache:"no-cache"})
   .then(r=>r.ok?r.json():{}).catch(()=>({})).then(all=>{
     const m = all[slug]; if(!m) return;
-    const hasPhoto = !!(m.photo && m.photo.url);
+    const hasPhoto = !!(m.photo && /^https:\/\/\S+$/.test(m.photo.url||""));
     if(hasPhoto){ // use the licensed photo as the picture next to his name
       const av = document.querySelector(".ph svg.av, .nmrow svg.av");
       if(av){ const im = document.createElement("img"); im.className = "av avphoto"; im.src = m.photo.url; im.alt = m.photo.alt || av.getAttribute("aria-label") || "";
@@ -24,7 +24,7 @@
     const has = hasPhoto || (m.youtube||[]).some(v=>v&&v.id) || (m.x||[]).length || (m.instagram||[]).length;
     if(!has) return;
     let h = "<h2>Film and posts</h2><p class=\"small\">Clips embedded from the accounts that posted them. The video and words belong to those accounts.</p>";
-    if(m.photo && m.photo.url) h += `<figure class="phot"><img src="${esc(m.photo.url)}" alt="${esc(m.photo.alt||"")}" loading="lazy"><figcaption>Photo: ${esc(m.photo.credit||"")}${m.photo.license_url?`, <a href="${esc(m.photo.license_url)}" target="_blank" rel="noopener">${esc(m.photo.license||"license")}</a>`:""}</figcaption></figure>`;
+    if(hasPhoto) h += `<figure class="phot"><img src="${esc(m.photo.url)}" alt="${esc(m.photo.alt||"")}" loading="lazy"><figcaption>Photo: ${esc(m.photo.credit||"")}${m.photo.license_url?`, <a href="${esc(m.photo.license_url)}" target="_blank" rel="noopener">${esc(m.photo.license||"license")}</a>`:""}</figcaption></figure>`;
     (m.youtube||[]).forEach(v=>{ if(!/^[\w-]{6,20}$/.test(v.id||"")) return; h += `<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}" title="${esc(v.title||"Highlights")}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>${v.note?`<p class="small">${esc(v.note)}</p>`:""}</div>`; });
     const xs = (m.x||[]).filter(u=>/^https:\/\/(x|twitter)\.com\/\w+\/status\/\d+/.test(u));
     xs.forEach(u=>{ h += `<blockquote class="twitter-tweet"><a href="${esc(u)}"></a></blockquote>`; });
