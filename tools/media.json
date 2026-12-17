@@ -1599,12 +1599,7 @@
  },
  "pharrel-payne": {
   "name": "Pharrel Payne",
-  "photo": {
-   "url": "",
-   "credit": "",
-   "license": "",
-   "license_url": ""
-  },
+  "photo": {"url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pharrel_Payne.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20261205042138", "credit": "AUTHOR", "license": "LICENSE", "license_url": "LICENSE_URL"},
   "instagram": [],
   "x": [
    "https://x.com/B1GMBBall/status/2109406916304592980",
