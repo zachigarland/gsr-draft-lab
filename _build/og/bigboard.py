@@ -6,7 +6,7 @@ Black header with the GARS logo, red rule, condensed italic caps, square corners
     python3 _build/og/bigboard.py --date "Dec 15, 2026"            -> graphics/big-board-top30-<date>.png
     python3 _build/og/bigboard.py --date "Dec 15, 2026" --dark
 
-Reads the board straight from index.html (const BOARD). Movement arrows compare each player's
+Reads the board from data/board.js (falls back to const BOARD in index.html). Movement arrows compare each player's
 rank with prev_rank on the board, so they match the site.
 """
 import argparse, json, re, sys
@@ -27,6 +27,11 @@ def font(name, size):
 
 
 def load_board():
+    # Board data lives in data/board.js since Dec 19, 2026 (split_data.py). Fall back to the old inline copy.
+    d = ROOT / "data" / "board.js"
+    if d.exists():
+        t = d.read_text(encoding="utf-8")
+        return json.loads(t[t.index("{"):t.rindex("}") + 1])["BOARD"]
     s = (ROOT / "index.html").read_text(encoding="utf-8")
     i = s.index("const BOARD = ") + len("const BOARD = ")
     board, _ = json.JSONDecoder().raw_decode(s[i:])
