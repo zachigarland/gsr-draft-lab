@@ -230,3 +230,60 @@ assert n0 == 4, n0
 doc = re.sub(r"(\w+)\.picks\.sort\(\(a,b\)=>pickTradeValue\(b\)-pickTradeValue\(a\)\)", r"tradeablePicks(\1).sort((a,b)=>pickTradeValue(b)-pickTradeValue(a))", doc)
 rep("  const extraPick = cpuObj.picks.filter(pk=>!giveK.some(g=>g.id===pk.id))", "  const extraPick = tradeablePicks(cpuObj).filter(pk=>!giveK.some(g=>g.id===pk.id))")
 rep("function freeAgentPool(){", "function isCondPick(pk){ return !!(pk.cond || /Conditional/.test(pk.note||'')); }\nfunction tradeablePicks(teamObj){ return (teamObj.picks||[]).filter(pk=>!isCondPick(pk)); }\nfunction freeAgentPool(){")
+
+# ---------- 2K-style trade value and trade finder (trade2k.js) ----------
+for name in ["playerTradeValue(p)", "pickTradeValue(pk)", "sideValue(players, picks)", "isTeamCornerstone(p, teamKey)", "tradeablePoolFor(teamKey)", "findTrades(offerUids, offerPickIds, needFilter)"]:
+    fn = name.split("(")[0]
+    rep("function " + name + "{", "function " + fn + "_old(" + name.split("(",1)[1] + "{")
+rep("const CPU_TRADE_ACCEPT_MIN = 0.95;", "const CPU_TRADE_ACCEPT_MIN = 1.05; // the CPU has to come out ahead by its own read, like 2K's trade AI")
+rep("""  const valueA = sideValue(giveA, picksA), valueB = sideValue(giveB, picksB);
+  const gradeA = gradeForSide(valueB, valueA); // what teamA receives vs gives
+  const gradeB = gradeForSide(valueA, valueB); // what teamB (CPU) receives vs gives""",
+    """  const valueA = sideValue(giveA, picksA, teamA), valueB = sideValue(giveB, picksB, teamA);
+  const gradeA = gradeForSide(valueB, valueA); // what you receive vs give, valued for your team
+  const cpuR = cpuDealRatio(teamB, giveA, picksA, giveB, picksB); // the CPU's own read
+  const gradeB = {ratio:cpuR, label:tradeGradeLabel(cpuR)};""")
+rep("""  const valueA = sideValue(giveA, picksA), valueB = sideValue(giveB, picksB);
+  const gap = CPU_TRADE_ACCEPT_MIN * valueB - valueA;""", """  const valueA = sideValue(giveA, picksA, teamB), valueB = sideValue(giveB, picksB, teamB);
+  const gap = CPU_TRADE_ACCEPT_MIN * valueB - valueA;""")
+rep("""      const valueA = sideValue(giveP, giveK), valueB = sideValue(getP, getK);
+      const gradeA = gradeForSide(valueB, valueA), gradeB = gradeForSide(valueA, valueB);""",
+    """      const gradeA = {ratio: cpuDealRatio(teamA, getP, getK, giveP, giveK)}, gradeB = {ratio: cpuDealRatio(teamB, giveP, giveK, getP, getK)};""")
+rep("""      const valueCpuGives = sideValue(giveP, giveK), valueCpuGets = sideValue(getP, getK);
+      const gradeCpu = gradeForSide(valueCpuGets, valueCpuGives); // strictly the CPU's own perspective""",
+    """      const cpuR = cpuDealRatio(cpuTeam, getP, getK, giveP, giveK);
+      const gradeCpu = {ratio:cpuR, label:tradeGradeLabel(cpuR)}; // strictly the CPU's own perspective""")
+rep("""  const baseValueGive = sideValue(giveP, giveK), baseValueGet = sideValue(getP, getK);
+  const baseGrade = gradeForSide(baseValueGet, baseValueGive);""", """  const baseValueGive = sideValue(giveP, giveK, record.cpuTeam), baseValueGet = sideValue(getP, getK, record.cpuTeam);
+  const baseGrade = gradeForSide(baseValueGet, baseValueGive);""")
+rep("""    const grade = gradeForSide(sideValue(newGetP, newGetK), sideValue(newGiveP, newGiveK));""",
+    """    const grade = gradeForSide(sideValue(newGetP, newGetK, record.cpuTeam), sideValue(newGiveP, newGiveK, record.cpuTeam));""")
+rep("""    const valueGive = sideValue(giveP, giveK), valueGet = sideValue(getP, getK);
+    const gradeYou = gradeForSide(valueGive, valueGet);""", """    const valueGive = sideValue(giveP, giveK, STATE.userTeam), valueGet = sideValue(getP, getK, STATE.userTeam);
+    const gradeYou = gradeForSide(valueGive, valueGet);""")
+rep("""      const locked = side==='giveB' && !p.tradeDemand && (p.tradeStatus==='untouchable' || isTeamCornerstone(p, teamKey));""",
+    """      const locked = recentlySigned(p) || (side==='giveB' && !p.tradeDemand && (p.tradeStatus==='untouchable' || isTeamCornerstone(p, teamKey)));""")
+rep("""  p.team = teamKey; p.salary = salary; p.years_remaining = years; p.yos += 0; p.faSeasons = 0;""",
+    """  p.signedFA = STATE.seasonYear + ((STATE.phase==='freeagency'||STATE.phase==='resigning') ? 1 : 0); // can't be traded until mid-December
+  p.team = teamKey; p.salary = salary; p.years_remaining = years; p.yos += 0; p.faSeasons = 0;""")
+rep("""  const resetMorale = p=>{ p.morale = 70; p.tradeDemand = false; p.lowMoraleStreak = 0; };""",
+    """  STATE.tradeVersion = (STATE.tradeVersion||0) + 1; // rosters changed: refresh cached team context
+  const resetMorale = p=>{ p.morale = 70; p.tradeDemand = false; p.lowMoraleStreak = 0; };""")
+rep("""  return clamp(chance, 0, 0.97);
+}
+""", """  return clamp(chance, 0, 0.97);
+}
+""" + (HERE / "trade2k.js").read_text() + "\n")
+rep("""      if(gradeA.ratio < CPU_TRADE_ACCEPT_MIN || gradeB.ratio < CPU_TRADE_ACCEPT_MIN) return;
+      candidates.push({giveP, giveK, getP, getK});""", """      // two CPU teams can both come out ahead because each values the deal through its own situation
+      if(gradeA.ratio < 0.93 || gradeB.ratio < 0.93) return;
+      candidates.push({giveP, giveK, getP, getK});""")
+rep("""  const tradeablePool = (teamKey)=>rosterOf(teamKey).sort((a,b)=>playerTradeValue(b)-playerTradeValue(a))
+    .filter((p,i)=> p.tradeDemand || (i>0 && p.tradeStatus!=='untouchable')).slice(0,6);""", """  const tradeablePool = (teamKey)=>tradeablePoolFor(teamKey).slice(0,6); // same protections as everywhere else""")
+rep("""  const baseChance = 0.02 + progress*0.06;
+  const attempts = isDeadlineDay ? 5 : (Math.random()<baseChance ? 1 : 0);""", """  const baseChance = 0.05 + progress*0.12;
+  const attempts = isDeadlineDay ? 18 : (Math.random()<baseChance ? 3 : 0);""")
+rep("""    <p class="muted small">Pick what you're willing to trade away (or leave everything unchecked to search your whole roster), choose what you need, and the front office scans the league for realistic trades the other side would actually accept.</p>""",
+    """    <p class="muted small">Pick what you're willing to trade away (or leave everything unchecked to search your whole roster) and what you're looking for. Every result is a deal that team would actually take: it has to come out ahead by its own read, so expect to pay a little more than even. Teams won't move their two best players or a young high-ceiling prospect (unless they're contending), nobody signed in free agency can be traded until mid-December, rebuilding teams want youth and picks, contenders want players who help now, and two average players never add up to one good one. Your grade is the deal valued for your team.</p>""")
+rep("    <p>Draft classes for 2027-2031", """    <p><b>Trades.</b> Trade value works like 2K's: talent is steeply non-linear (one 90 is worth far more than two 80s), young players are priced on their potential, value drops fast after 30, and contracts matter (cheap rookie deals add value, overpays and expiring deals cut it). Each team values a deal through its own situation and needs to win it to say yes. Extra pieces in a package count less and less. Teams protect their two best players and young high-ceiling prospects, and CPU teams won't trade conditional picks.</p>
+    <p>Draft classes for 2027-2031""") if "    <p>Draft classes for 2027-2031" in doc else None
