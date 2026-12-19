@@ -8,13 +8,13 @@ def apply(h, board, date_iso="2026-11-23", date_txt="Nov 23, 2026"):
             f"<title>2027 NBA Draft Big Board and Rankings ({date_txt}) | Gar's Scouting Report</title>")
     h = re.sub(r'<meta name="description" content="[^"]*">',
         f'<meta name="description" content="2027 NBA Draft big board: {n} prospects ranked with 2026-27 stats, heights, international players and NBA comps. Top 5: '
-        + ", ".join(p["name"] for p in board[:5]) + f'. Updated {date_txt} by Gar\'s Scouting Report (@NBATOPSCOUT).">', h, count=1)
+        + ", ".join(p["name"] for p in board[:5]) + f'. Updated {date_txt} by Gar\'s Scouting Report (@GarsFrontOffice).">', h, count=1)
     h = h.replace('85 prospects re-ranked', f'{n} prospects re-ranked')
     h = sub('<div class="val" id="s-count">85</div>', f'<div class="val" id="s-count">{n}</div>')
     ld = {"@context": "https://schema.org", "@type": "Article",
           "headline": f"2027 NBA Draft Big Board ({date_txt})",
           "description": f"{n} prospects for the 2027 NBA Draft ranked with stats, heights and comps.",
-          "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/NBATOPSCOUT"},
+          "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"},
           "publisher": {"@type": "Organization", "name": "Gar's Scouting Report"},
           "datePublished": "2026-09-10", "dateModified": date_iso,
           "image": "https://zachigarland.github.io/gsr-draft-lab/og-dec11.png",

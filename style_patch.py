@@ -50,8 +50,8 @@ def apply(h):
     m = re.search(r'\n    <div class="stamp">.*?</div>', h, re.S); assert m
     stamp = m.group(0).strip(); h = h[:m.start()] + h[m.end():]
     n = sum(1 for _ in re.finditer(r'"rank": \d+', h[h.index('const BOARD = '):h.index('\n', h.index('const BOARD = '))]))
-    m = re.search(r'<div class="handle">@NBATOPSCOUT · Draft Lab · up to date ([A-Z][a-z]{2} \d{1,2}, \d{4})</div>', h); assert m
-    h = h.replace(m.group(0), f'<div class="handle">By <b>Gar</b> (@NBATOPSCOUT) · up to date {m.group(1)}</div>', 1)
+    m = re.search(r'<div class="handle">@GarsFrontOffice · Draft Lab · up to date ([A-Z][a-z]{2} \d{1,2}, \d{4})</div>', h); assert m
+    h = h.replace(m.group(0), f'<div class="handle">By <b>Gar</b> (@GarsFrontOffice) · up to date {m.group(1)}</div>', 1)
     sub('    </div>\n  </header>', f'    </div>\n    <p class="intro">My 2027 board, {n} prospects ranked on talent. I update it every couple days, usually on Sundays after the big Saturday slate.</p>\n  </header>')
     sub('<div id="board"></div>', '<div id="board"></div>\n    <details class="howto"><summary>How to read the board</summary>' + legend + stamp + '</details>')
     return h

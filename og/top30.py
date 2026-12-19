@@ -66,7 +66,7 @@ h1 span{{color:#E2500A}}
 <div class="hd"><div><div class="k">GAR'S SCOUTING REPORT</div><h1>2027 BIG BOARD <span>TOP 30</span></h1></div><div class="dt">UPDATED<b>{e(date.upper())}</b></div></div>
 <div class="cols"><div>{col1}</div><div>{col2}</div></div>
 <div class="lg">{legend}</div>
-<div class="ft"><span>@NBATOPSCOUT</span><span>zachigarland.github.io/gsr-draft-lab</span></div></body></html>'''
+<div class="ft"><span>@GarsFrontOffice</span><span>zachigarland.github.io/gsr-draft-lab</span></div></body></html>'''
 hp = '/tmp/claude-0/og/top30.html'; open(hp, 'w').write(page)
 js = f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1080,height:1350}},deviceScaleFactor:2}});await p.goto('file://{hp}');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);await p.screenshot({{path:'{out}'}});const w=await p.evaluate(()=>[...document.querySelectorAll('.nm')].filter(e=>e.scrollWidth>e.parentElement.clientWidth+1).map(e=>e.textContent));console.log('overflow',JSON.stringify(w));await b.close()}})()"""
 open('/tmp/claude-0/og/shot30.js', 'w').write(js)

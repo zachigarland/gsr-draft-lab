@@ -47,7 +47,7 @@ def card(p):
 <div class="row2"><div class="comps"><div class="lab">NBA COMPS</div><div><i>CEILING</i>{e(p.get('boom'))}</div><div><i>LIKELY</i>{e(p.get('proj'))}</div><div><i>FLOOR</i>{e(p.get('bust'))}</div></div>
 <div><div class="lab">{('PERCENTILE VS ' + sw.get('grp', '').upper() + ' ON THE BOARD') if strengths else ''}</div>{strengths}</div></div>
 <div class="why">{e(why)}</div></div></div>
-<div class="ft"><span>GAR'S SCOUTING REPORT · @NBATOPSCOUT</span><span>2027 BIG BOARD · {e(DATE.upper())}</span></div></body></html>"""
+<div class="ft"><span>GAR'S SCOUTING REPORT · @GarsFrontOffice</span><span>2027 BIG BOARD · {e(DATE.upper())}</span></div></body></html>"""
 tmp = '/tmp/claude-0/og/cards'; os.makedirs(tmp, exist_ok=True)
 jobs = []
 for p in b:

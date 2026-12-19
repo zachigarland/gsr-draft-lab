@@ -86,7 +86,7 @@ m = re.search(r'<p class="note">Pick a 2026 prospect and the engine.*?</p>', h, 
 h = h.replace(m.group(0), '<p class="note">Pick a 2027 prospect and the engine finds the 2026 draft-class players whose college numbers look most like his so far, with where each of them went in the draft. 2027 matches use per-36 points, rebounds, assists, blocks, steals and TS% from the 2026-27 season. You can still pick a 2026 prospect to compare him against his own class on per-36 points, rebounds, assists, TS%, usage and BPM. Everything is converted to z-scores so no single stat dominates.</p>', 1)
 
 # ---- header and notes ----
-sub('@NBATOPSCOUT · Draft Lab v6 · up to date Nov 13, 2026', '@NBATOPSCOUT · Draft Lab · up to date '+TXT)
+sub('@GarsFrontOffice · Draft Lab v6 · up to date Nov 13, 2026', '@GarsFrontOffice · Draft Lab · up to date '+TXT)
 sub('Board date <b>Nov 13, 2026</b><br>Cross-checked vs <b>ESPN · B/R · FanSided (Nov)</b> and <b>CBS · NDR · Tankathon · HoopObsession (Sept)</b>',
     'Board date <b>'+TXT+'</b><br>Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b>, <b>NDR (Nov)</b> and <b>CBS · HoopObsession (Sept)</b>')
 sub('2026-27 college lines are ESPN team stats pages through Nov 13 (2 to 4 games), so treat them as flags, not samples.',

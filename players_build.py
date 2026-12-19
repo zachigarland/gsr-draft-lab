@@ -219,7 +219,7 @@ def stat_comps_html(name, SC):
 
 def xpost(p, url):
     from urllib.parse import quote
-    t = f"{p['name']} ({p['team']}) is No. {p['rank']} on @NBATOPSCOUT's 2027 NBA Draft board."
+    t = f"{p['name']} ({p['team']}) is No. {p['rank']} on @GarsFrontOffice's 2027 NBA Draft board."
     if p.get('ret'): t += " Tagged as needing another year."
     if p.get('boom'): t += f" Ceiling: {p['boom']}. Likely: {p.get('proj') or '-'}."
     t += " Full report:"
