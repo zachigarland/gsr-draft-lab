@@ -111,7 +111,7 @@ PAGE_CSS = """
   .strip{grid-template-columns:1fr 1fr}.strip>div:nth-child(3){border-left:0}.strip>div:nth-child(n+3){border-top:1px solid var(--line)}
   .grid2,.comps{grid-template-columns:1fr}.comps>div{border-left:0;border-top:1px solid var(--line)}.comps>div:first-child{border-top:0}}
 """
-TIERCOL = {'S': '#B5172E', 'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#0F8B8D', 'W': '#7B61C9'}
+TIERCOL = {'S': '#D71920', 'A': '#111111', 'B': '#36373B', 'C': '#55575C', 'D': '#6E7177', 'E': '#8F9297', 'F': '#8F9297', 'W': '#B0B2B6'}
 
 def head(title, desc, url, depth, extra_ld, og=None):
     up = '../' * depth
@@ -161,7 +161,7 @@ def stat_table(p, e):
             f'<tr><td>{esc(lg)}</td>{td}</tr>{per36}</table></div>')
 
 
-TIERC = {'Star': '#E2500A', 'Starter': '#1F5FA8', 'Rotation': '#1E8E4F', 'Bench': '#5A6878', 'Fringe': '#9AA6B2', 'Early career': '#7A5CC0'}
+TIERC = {'Star': '#D71920', 'Starter': '#111111', 'Rotation': '#55575C', 'Bench': '#6E7177', 'Fringe': '#9AA6B2', 'Early career': '#B0B2B6'}
 def ordn(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 def statprofile_html(p):
@@ -248,9 +248,9 @@ def player_page(p, ctx):
     meta = ' · '.join(x for x in [esc(p['pos']), esc(p.get('ht', '')), (esc(p['wt']) + ' lbs') if p.get('wt') else '', esc(p.get('cls', '')),
                                   ('draft-night age ' + age_txt(p)) if age_txt(p) else ''] if x)
     _tc = (TEAMS.get(p['team']) or (None, '#0B2239'))[1]
-    out.append(f'''<div class="ph" style="--team:{_tc};--tierc:{TIERCOL.get(tier, '#0B2239')}"><div class="rk"><small>GSR RANK</small>{p["rank"]}</div>
+    out.append(f'''<div class="ph" style="--team:{_tc};--tierc:{TIERCOL.get(tier, '#0B2239')}"><div class="rk"><small>GAR RANK</small>{p["rank"]}</div>
       <div class="nmrow">{CB.avatar(p, TEAMS)}<div><h1>{esc(p["name"])}</h1>{('<div class="injb">Injured: '+esc(p["inj"])+'</div>') if p.get("inj") else ""}<div class="meta">{team_tag(p["team"], TEAMS)} <b style="color:var(--fg)">{esc(p["team"])}</b> · {meta}</div></div></div>
-      <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span>{('<span class="tierpill" style="background:#7B61C9" title="' + ('My take: he should play another season overseas before entering the draft' if p.get('cls') == 'Intl' else 'My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move') + '">Needs another year</span>') if p.get("ret") else ""}</div></div>''')
+      <div class="tiers"><span class="tierpill" style="background:{TIERCOL.get(tier, "#999")}">{TIERNAME.get(tier, tier)}</span>{('<span class="tierpill" style="background:#111111" title="' + ('My take: he should play another season overseas before entering the draft' if p.get('cls') == 'Intl' else 'My take: he should go back to school for another year. He may be ready, but with NIL money I think staying is the better move') + '">Needs another year</span>') if p.get("ret") else ""}</div></div>''')
     cons = p.get('consensus'); delta = p.get('delta')
     mv = p.get('move') or ''
     mvhead = re.match(r'^(Up \d+|Down \d+|Same spot|New)', mv)

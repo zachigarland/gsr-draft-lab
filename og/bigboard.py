@@ -14,7 +14,7 @@ if not os.path.isdir(FONTS):
 b = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])[:N]
 try: last = json.load(open(W + 'og/last_bigboard.json'))
 except Exception: last = {}
-TC = {'S': '#B5172E', 'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#0F8B8D', 'W': '#7B61C9'}
+TC = {'S': '#D71920', 'A': '#111111', 'B': '#36373B', 'C': '#55575C', 'D': '#6E7177', 'E': '#8F9297', 'F': '#8F9297', 'W': '#B0B2B6'}
 TD = {'S': 'All-Star / starter', 'A': 'Starter / rotational piece', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 e = html.escape
 def short(t): return t.replace(' (Spain)', '').replace(' (France)', '').replace(' (Italy)', '').replace('South East Melbourne Phoenix', 'SE Melbourne')
