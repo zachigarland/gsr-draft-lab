@@ -133,3 +133,60 @@ def r2k_table(players):
     for s in SKILLS:
         t[s] = knots([p[s] for p in rostered], ATTR_CURVE)
     return t
+
+
+def apply_ratings(players):
+    """Blend in 2026-27 production: data/ratings_2627.txt holds each re-rated player's new engine
+    overall. Skill ratings move by the same amount so box scores follow the new rating."""
+    new = {}
+    for l in open(HERE / "data/ratings_2627.txt", encoding="utf-8"):
+        if l.startswith("#") or "|" not in l: continue
+        n, v = l.rstrip("\n").rsplit("|", 1); new[n] = int(v)
+    hit = 0
+    for p in players:
+        if p["name"] not in new: continue
+        d = new[p["name"]] - p["ovr"]
+        p["ovr"] = new[p["name"]]
+        for s in SKILLS[:9]:  # skills, not physical tools (speed, strength, vertical, stamina)
+            p[s] = int(max(25, min(99, p[s] + (round(d*0.7) if d > 0 else d))))  # rises lean on the overall more than raw skills
+        hit += 1
+    return hit, len(new)
+
+
+def apply_tendencies(players):
+    """Per-player shot volume (usg), assist rate (astR) and rebound rate (rebR), fit so each
+    player's sim per-36 matches his real 2026-27 per-36 (data/espn_per36_2627.txt). Weight on
+    the real numbers grows with minutes played. Players with no 2026-27 sample get the league
+    default, so ratings alone set their line."""
+    import re, unicodedata
+    def nz(s):
+        s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+        for suf in (" jr.", " jr", " iii", " ii"): s = s.replace(suf, "")
+        return re.sub(r"[^a-z]", "", s)
+    alias = {"ronaldholland": "ronholland"}
+    real = {}
+    for l in open(HERE / "data/espn_per36_2627.txt", encoding="utf-8"):
+        if l.startswith("#") or "|" not in l: continue
+        n, pt, a, r, mi = l.strip().split("|")
+        k = nz(n); real[alias.get(k, k)] = (float(pt), float(a), float(r), int(mi))
+    cl = lambda x, a, b: max(a, min(b, x))
+    G_PTS, G_AST, G_REB = 0.71, 0.55, 1.0  # league-wide sim to real ratios (median, 400+ min)
+    def base(p):
+        off = (p["three"] + p["finish"] + p["pass_"] + p["handle"]) / 4
+        fga = 7 + off / 99 * 15; tr = cl(.08 + p["three"] / 99 * .58, .05, .75)
+        tp = .26 + p["three"] / 99 * .23; wp = .42 + p["finish"] / 99 * .23
+        fta = 1.5 + p["ft"] / 99 * 4 + p["finish"] / 99 * 3.5; fp = .52 + p["ft"] / 99 * .4
+        return fga * (tr * tp * 3 + (1 - tr) * wp * 2) + fta * fp, p["pass_"] / 9, (p["reb_off"] * .4 + p["reb_def"] * .6) / 10
+    hit = 0
+    for p in players:
+        bp, ba, br = base(p)
+        r = real.get(nz(p["name"]))
+        if not r:
+            p["usg"], p["astR"], p["rebR"] = G_PTS, G_AST, G_REB
+            continue
+        w = cl(r[3] / 500, 0, 1) * 0.9
+        p["usg"] = round(cl((w * r[0] + (1 - w) * bp * G_PTS) / bp, 0.35, 1.5), 3)
+        p["astR"] = round(cl((w * r[1] + (1 - w) * ba * G_AST) / ba, 0.2, 1.4), 3)
+        p["rebR"] = round(cl((w * r[2] + (1 - w) * br * G_REB) / br, 0.4, 2.2), 3)
+        hit += 1
+    return hit, len(real)

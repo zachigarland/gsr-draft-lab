@@ -16,6 +16,10 @@ sys.path.insert(0, str(HERE))
 from data_step import update_players, r2k_table
 players, DEAD, ROSTER_REPORT = update_players(players)
 R2K = r2k_table(players)
+from data_step import apply_ratings
+print("re-rated (2026-27 stats):", apply_ratings(players))
+from data_step import apply_tendencies
+print("tendencies (2026-27 per-36):", apply_tendencies(players))
 print("rosters:", {k: (len(v) if isinstance(v, list) else v) for k, v in ROSTER_REPORT.items()})
 L[pi] = "const PLAYERS_SEED = " + json.dumps(players) + ";\nconst DEAD_MONEY_SEED = " + json.dumps(DEAD) + ";\nconst R2K = " + json.dumps(R2K) + ";"
 
