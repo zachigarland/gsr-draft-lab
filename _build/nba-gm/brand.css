@@ -1,0 +1,17 @@
+/* ---- NBA GM on the Gar's Front Office brand: red, black, grey, white.
+   Every game color maps onto the site variables in tools/brand.css, so the header's
+   light/dark toggle drives the whole page. ---- */
+:root{
+  --body:"Barlow","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --gm-bg:var(--ink); --gm-panel:var(--ink); --gm-panel2:var(--panel); --gm-panel3:var(--panel-2); --gm-border:var(--line);
+  --gm-text:var(--fg); --gm-text2:var(--fg); --gm-muted:var(--muted);
+  --gm-accent:var(--accent); --gm-accent-ink:#fff; --gm-accent2:var(--fg);
+  --gm-good:var(--fg); --gm-good-bg:var(--panel-2);
+  --gm-bad:var(--accent); --gm-bad-bg:var(--accent-soft);
+  --gm-tax:var(--muted); --gm-tax-bg:var(--panel-2);
+  --gm-apron1:var(--fg); --gm-apron1-bg:var(--panel-2);
+  --gm-apron2:var(--accent); --gm-apron2-bg:var(--accent-soft);
+  --gm-shadow:none;
+  --gm-font-display:var(--display); --gm-font-body:var(--body); --gm-font-mono:var(--mono);
+}

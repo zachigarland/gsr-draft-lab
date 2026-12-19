@@ -1,0 +1,232 @@
+# Second round of edits: real pick ledger, 2K ratings and progression, dead money, options,
+# saved cap figures, salary raises. Exec'd inside build_gm.py (uses doc, rep, cut, HERE).
+
+# ---------- pick ledger ----------
+cut("/* ============================== REAL DRAFT-PICK OWNERSHIP", "// who (if anyone) holds originalTeam's round-R pick",
+    (HERE / "ledger.js").read_text() + "const PICK_SWAPS = []; // two-team swaps now live in LEDGER_OPS\n")
+rep("""      const pk = {id:uid(), year:relativeYear, round, from:t.key};
+      if(res.protection) pk.protection = res.protection;
+      if(res.note) pk.note = res.note;""",
+    """      const pk = {id:uid(), year:relativeYear, round, from:t.key};
+      if(res.protection) pk.protection = res.protection;
+      if(res.note) pk.note = res.note;
+      if(round===1 && (LEDGER_OPS[yearAbs]||[]).some(op=>(op.swap||op.rank||[]).includes(t.key) || (op.lacPhi && ['LAC','BOS','PHI'].includes(t.key)))){
+        pk.cond = true; pk.note = (pk.note?pk.note+'. ':'') + 'Conditional: a swap or "most favorable of" deal settles it on draft night';
+      }""")
+rep("""  const prot = pk.protection ? ` <span class="badge" title="${pk.note||'Protected'}" style="color:var(--gm-tax);border-color:var(--gm-tax)">PROTECTED</span>` : '';
+  return `${year} Round ${pk.round}${via}${prot}`;""",
+    """  const prot = pk.protection ? ` <span class="badge" title="${pk.note||'Protected'}" style="color:var(--gm-tax);border-color:var(--gm-tax)">TOP ${pk.protection.n} PROT.</span>` : '';
+  const cond = pk.cond ? ` <span class="badge" title="${esc(pk.note||'')}">COND.</span>` : '';
+  return `${year} Round ${pk.round}${via}${prot}${cond}`;""")
+
+# ---------- 2K ratings: display layer ----------
+rep("""function ratingClass(v){
+  if(v>=95) return "rt-elite"; if(v>=88) return "rt-90"; if(v>=78) return "rt-80"; if(v>=68) return "rt-70";
+  if(v>=58) return "rt-60"; if(v>=48) return "rt-50"; return "rt-40";
+}""", """// colors on the 2K-style scale shown on screen (see map2k)
+function ratingClass(v){
+  if(v>=95) return "rt-elite"; if(v>=90) return "rt-90"; if(v>=80) return "rt-80"; if(v>=72) return "rt-70";
+  if(v>=64) return "rt-60"; if(v>=55) return "rt-50"; return "rt-40";
+}""")
+rep("<th>Player</th><th>Pos</th><th>Age</th><th>OVR</th><th>3PT</th>", "<th>Player</th><th>Pos</th><th>Age</th><th>OVR</th><th>POT</th><th>3PT</th>")
+rep("""    <td>${ratingSpan(p.ovr)}</td>
+    <td>${ratingSpan(p.three)}</td>""", """    <td>${ratingSpan(p.ovr)}</td><td class="muted mono" title="Potential">${pot2k(p)}</td>
+    <td>${ratingSpan(p.three)}</td>""")
+rep("""<td class="center">${p.rookie_scale?'<span class="badge">RC</span>':''} ${p.years_remaining}yr</td>""",
+    """<td class="center">${p.rookie_scale?'<span class="badge">RC</span>':''} ${p.years_remaining}yr${(p.options||[]).some(o=>o.y>=1&&o.y<p.years_remaining)?` <span class="badge" title="${optionText(p)}">${(p.options||[]).find(o=>o.y>=1&&o.y<p.years_remaining).t==='t'?'TO':'PO'}</span>`:''}</td>""")
+doc = re.sub(r"ratingSpan\(p\.(three|finish|pass_|reb_def|perim_d|int_d)\)", r"ratingSpan(map2k('\1',p.\1))", doc)
+doc = doc.replace("ratingSpan(p.ovr)", "ratingSpan(ovr2k(p))")
+doc = doc.replace("('OVR '+top.ovr)", "('OVR '+ovr2k(top))")
+doc = doc.replace("OVR ${p.ovr}", "OVR ${ovr2k(p)}")
+m = re.search(r"  const ratingGroups = \[\n(.*?)\n  \];", doc, re.S); assert m
+groups = re.sub(r"\['([^']+)',p\.(\w+)\]", r"['\1',map2k('\2',p.\2)]", m.group(1))
+doc = doc[:m.start(1)] + groups + doc[m.end(1):]
+# profile: potential, options and rating history
+rep("""        ${!p.retired ? `<p>Salary: <b>${fmtM(p.salary)}</b> · ${p.years_remaining} yr(s) remaining ${p.rookie_scale?'· Rookie Scale':''}""",
+    """        ${!p.retired ? `<p class="small">Potential: <b>${pot2k(p)}</b> <span class="badge">${potGrade(pot2k(p))}</span>${(p.ovrHist||[]).length>1?` <span class="muted"> · Rating history: ${(p.ovrHist||[]).slice(-6).map(h=>h.v).join(' → ')}</span>`:''}</p>` : ''}
+        ${!p.retired ? `<p>Salary: <b>${fmtM(p.salary)}</b> · ${p.years_remaining} yr(s) remaining ${optionText(p)?'· '+optionText(p)+' ':''}${p.rookie_scale?'· Rookie Scale':''}""")
+
+# ---------- progression module, dead money, options, saved cap ----------
+rep("""  return clamp(chance, 0, 0.97);
+}
+</script>""", """  return clamp(chance, 0, 0.97);
+}
+""" + (HERE / "gm2k.js").read_text() + "\n</script>")
+rep("""  games.forEach(g=>{ const sim = simulateGame(g.home,g.away); recordResult(g,sim); dayResults.push({g,sim}); });
+  tickInjuries();""", """  games.forEach(g=>{ const sim = simulateGame(g.home,g.away); recordResult(g,sim); dayResults.push({g,sim}); });
+  maybeInSeasonProgression();
+  tickInjuries();""")
+rep("""function rolloverToNextSeason(){
+  STATE.players.forEach(p=>{""", """function rolloverToNextSeason(){
+  const progBefore = {}; STATE.players.forEach(p=>{ if(!p.retired) progBefore[p.uid] = p.ovr; });
+  STATE.players.forEach(p=>{""")
+rep("""    if(p.team){
+      p.years_remaining = Math.max(0, p.years_remaining-1);""", """    if(p.team){
+      // contracts step up each season (rookie scale about 8%, veteran deals about 3%), matching the cap sheet projection
+      if(p.years_remaining>1 && !p.two_way) p.salary = projectedSalary(p,1);
+      p.options = (p.options||[]).map(o=>({y:o.y-1, t:o.t})).filter(o=>o.y>=1);
+      p.years_remaining = Math.max(0, p.years_remaining-1);""")
+rep("""  const newlyRetired = STATE.players.filter(p=>p.retired);""", """  logProgression('offseason', 'Offseason progression', progBefore);
+  rollDeadMoney();
+  STATE.progDone = [];
+  const newlyRetired = STATE.players.filter(p=>p.retired);""")
+rep("""  CBA.BAE = Math.round(CBA.BAE*CBA.CAP_GROWTH);
+  STATE.seasonYear += 1;""", """  CBA.BAE = Math.round(CBA.BAE*CBA.CAP_GROWTH);
+  snapshotCBA();
+  STATE.seasonYear += 1;""")
+rep("""  return sum(rosterOf(teamKey).filter(p=>!p.two_way), p=>p.salary);""",
+    """  return sum(rosterOf(teamKey).filter(p=>!p.two_way), p=>p.salary) + deadMoneyFor(teamKey, 0);""")
+rep("""    const total = sum(held, p=>projectedSalary(p,y));""", """    const total = sum(held, p=>projectedSalary(p,y)) + deadMoneyFor(teamKey, y);""")
+rep("""function saveGame(){
+  try{""", """let SAVE_TIMER = null;
+// saving the whole league is slow once a save gets big, so saves are batched: the real save
+// happens a moment after the last change (and right away if the page is closed)
+function saveGame(){ clearTimeout(SAVE_TIMER); SAVE_TIMER = setTimeout(saveGameNow, 250); }
+function saveGameNow(){
+  clearTimeout(SAVE_TIMER);
+  snapshotCBA();
+  try{""")
+rep("""  if(!STATE.awardsHistory) STATE.awardsHistory = [];""", """  restoreCBA();
+  if(!STATE.deadMoney) STATE.deadMoney = [];
+  if(!STATE.progLog) STATE.progLog = [];
+  if(!STATE.awardsHistory) STATE.awardsHistory = [];""")
+rep("""function newGame(userTeamKey){
+  const players = PLAYERS_SEED.map(p=>freshPlayer(p));""", """function newGame(userTeamKey){
+  Object.assign(CBA, JSON.parse(JSON.stringify(CBA_BASE)));
+  const players = PLAYERS_SEED.map(p=>freshPlayer(JSON.parse(JSON.stringify(p))));""")
+rep("""  STATE.gmSeat.expectedWins = expectedWinsFor(userTeamKey);
+  STATE.ownerMandate = issueOwnerMandate();
+  buildSchedule();""", """  STATE.deadMoney = DEAD_MONEY_SEED.map(d=>({team:d.team, name:d.name, amounts:Array(d.years).fill(d.amount)}));
+  STATE.progLog = []; STATE.progDone = [];
+  snapshotCBA();
+  STATE.gmSeat.expectedWins = expectedWinsFor(userTeamKey);
+  STATE.ownerMandate = issueOwnerMandate();
+  buildSchedule();""")
+# waiving now leaves dead money on the books
+rep("""  p.lastTeam = p.team;
+  p.team = null;
+  p.salary = 0;
+  if(stretch){""", """  const fromTeam = p._waivedFrom || p.team, yrs = Math.max(1, p.years_remaining||1), owed = remaining*yrs*(buyoutPct/100);
+  if(stretch){ const n = 2*yrs+1; addDeadMoney(fromTeam, p.name, Array(n).fill(Math.round(owed/n))); }
+  else addDeadMoney(fromTeam, p.name, Array(yrs).fill(Math.round(owed/yrs)));
+  p.lastTeam = p.team;
+  p.team = null;
+  p.salary = 0;
+  p.years_remaining = 0;
+  if(stretch){""")
+rep("""    logNews(`${p.name} is waived and stretched: ${fmtM(paid)} spread over ${years} seasons.`);""",
+    """    logNews(`${p.name} is waived and stretched: ${fmtM(owed)} owed, spread over ${2*yrs+1} seasons as dead money.`);""")
+rep("""    logNews(`${p.name} is waived and bought out for ${fmtM(paid)} (cash savings this year: ${fmtM(savings)}).`);""",
+    """    logNews(`${p.name} is waived. His ${fmtM(owed)} stays on the cap as dead money.`);""")
+rep("""function beginFreeAgency(){
+""", """function beginFreeAgency(){
+  STATE.mleUsed = {};
+  decideOptions();
+""")
+rep("""      </tr>`).join('')}</tbody>
+    </table>
+    </div>
+  </div>`;
+}
+</script>
+<script>
+/* ---------- TRADE MACHINE ---------- */""", """      </tr>`).join('')}</tbody>
+    </table>
+    </div>
+  </div>
+  ${renderDeadMoneyCard(VIEWTEAM)}`;
+}
+</script>
+<script>
+/* ---------- TRADE MACHINE ---------- */""")
+rep("""const stretch = confirm(`Waive ${p.name}? Click OK to STRETCH the remaining salary over future seasons, or Cancel to pay it out this year.`);""",
+    """const stretch = confirm(`Waive ${p.name}? His remaining money stays on your cap as dead money. OK stretches it over ${2*Math.max(1,p.years_remaining||1)+1} seasons. Cancel keeps it on the normal schedule.`);""")
+
+# ---------- progression page ----------
+rep("""      ${navItem('news','News Feed')}""", """      ${navItem('progression','Progression')}
+      ${navItem('news','News Feed')}""")
+rep("""    case 'news': return renderNews();
+    case 'about': return renderAbout();""", """    case 'news': return renderNews();
+    case 'progression': return renderProgression();
+    case 'about': return renderAbout();""")
+rep("""  const backBtn = document.getElementById('btnBackFromProfile');""", """  const progPick = document.getElementById('progPick'); if(progPick) progPick.onchange = e=>{ PROG_VIEW = +e.target.value; render(); };
+  const backBtn = document.getElementById('btnBackFromProfile');""")
+
+# ---------- rosters never drop below 14 ----------
+rep("""    // the real NBA requires at least 12 active players regardless of cap room — a cap-strapped""",
+    """    if(tk!==STATE.userTeam) fillRoster(tk);
+    // the real NBA requires at least 12 active players regardless of cap room — a cap-strapped""")
+rep("""  STATE.gmSeat.expectedWins = expectedWinsFor(STATE.userTeam);
+  STATE.ownerMandate = issueOwnerMandate();
+  buildSchedule();
+  STATE.phase = "regular";""", """  fillAllRosters();
+  STATE.gmSeat.expectedWins = expectedWinsFor(STATE.userTeam);
+  STATE.ownerMandate = issueOwnerMandate();
+  buildSchedule();
+  STATE.phase = "regular";""")
+
+# ---------- offseason progression driven on the 2K scale ----------
+rep("""  if(growth>0){
+    const ovrTarget = clamp(p.potential + randInt(-4,2), 25, 99);
+    p.ovr = clamp(Math.round(p.ovr + (ovrTarget-p.ovr)*growth), 25, 99);
+  } else {
+    p.ovr = clamp(p.ovr + skillAgeDelta(p.age), 25, 99);
+  }
+  p.age += 1;""", """  // overall follows the 2K-scale age curve (see offseasonOvrChange); skill ratings are re-anchored
+  // so they move with it, keeping box scores in line with the new rating
+  const before = p.ovr, skillMean = SKILL_ATTRS.reduce((s,k)=>s+p[k],0)/SKILL_ATTRS.length;
+  const dOvr = offseasonOvrChange(Object.assign({}, p, {ovr:before, _dev:devLevel}));
+  p.ovr = clamp(before + dOvr, 25, 99);
+  const shift = Math.round((dOvr) - (SKILL_ATTRS.reduce((s,k)=>s+p[k],0)/SKILL_ATTRS.length - skillMean0));
+  if(shift) SKILL_ATTRS.forEach(k=>{ p[k] = clamp(p[k] + shift, 25, 99); });
+  p.age += 1;""")
+rep("""function progressPlayer(p, devLevel){
+  if(p.potential===undefined) p.potential = estimatePotential(p);""", """function progressPlayer(p, devLevel){
+  if(p.potential===undefined) p.potential = estimatePotential(p);
+  const skillMean0 = SKILL_ATTRS.reduce((s,k)=>s+p[k],0)/SKILL_ATTRS.length;""")
+
+rep("""  logProgression('offseason', 'Offseason progression', progBefore);""", """  normalizeLeague();
+  logProgression('offseason', 'Offseason progression', progBefore);""")
+rep("""  STATE.progLog = []; STATE.progDone = [];
+  snapshotCBA();""", """  STATE.progLog = []; STATE.progDone = [];
+  STATE.leagueBase = leagueSnapshot();
+  snapshotCBA();""")
+rep("""  if(!STATE.progLog) STATE.progLog = [];""", """  if(!STATE.progLog) STATE.progLog = [];
+  if(!STATE.leagueBase) STATE.leagueBase = leagueSnapshot();""")
+rep("""  cpuOfferTradeToUserTick();
+  saveGame();
+  return dayResults;""", """  cpuOfferTradeToUserTick();
+  saveSoon();
+  return dayResults;""")
+
+rep("""  STATE.freeAgents = freeAgentPool().sort((a,b)=>b.ovr-a.ovr);
+  logNews(`Free agency has opened. ${STATE.freeAgents.length} players are on the market.`);""",
+    """  STATE.freeAgents = []; // was a full copy of every free agent in the save; the pool is always read live
+  logNews(`Free agency has opened. ${freeAgentPool().length} players are on the market.`);""")
+rep("""  p.team = teamKey; p.salary = salary; p.years_remaining = years; p.yos += 0;""",
+    """  p.team = teamKey; p.salary = salary; p.years_remaining = years; p.yos += 0; p.faSeasons = 0; p.two_way = false; p.options = [];""")
+rep("""  const newlyRetired = STATE.players.filter(p=>p.retired);
+  STATE.retiredPlayers.push(...newlyRetired);""", """  cullFreeAgents();
+  const newlyRetired = STATE.players.filter(p=>p.retired);
+  // only real careers go in the record books (keeps saves small)
+  STATE.retiredPlayers.push(...newlyRetired.filter(p=>p.hof || careerGames(p)>=150));""")
+
+rep("""function estimateFAAsk(p){
+  const base = 1500000 + Math.pow(p.ovr/99, 4)*45000000;
+  return Math.round(base/50000)*50000;""", """function estimateFAAsk(p){
+  const yos = p.yos||0, maxShare = yos>=10 ? 0.35 : yos>=7 ? 0.30 : 0.25;
+  let share = Math.min(faAskShare(ovr2k(p)), maxShare);
+  if(p.age>=33) share *= 0.7; else if(p.age>=31) share *= 0.85;
+  const base = Math.max(minSalary(yos), share*CBA.CAP);
+  return Math.round(base/50000)*50000;""")
+rep("""  return CBA.MIN_SCALE[y] || CBA.MIN_SCALE[10];""", """  return Math.round((CBA.MIN_SCALE[y] || CBA.MIN_SCALE[10]) * (typeof CBA_BASE!=='undefined' ? capRatio() : 1));""")
+
+rep("""  const p1 = 13600000, p30 = 2450000;""", """  const r = typeof CBA_BASE!=='undefined' ? capRatio() : 1;
+  const p1 = 14750000*r, p30 = 2600000*r; // 2026-27 No. 1 pick scale (AJ Dybantsa) and No. 30""")
+
+# ---------- CPU teams don't trade conditional picks (the ledger settles those on draft night) ----------
+n0 = doc.count(".picks.sort((a,b)=>pickTradeValue(b)-pickTradeValue(a))")
+assert n0 == 4, n0
+doc = re.sub(r"(\w+)\.picks\.sort\(\(a,b\)=>pickTradeValue\(b\)-pickTradeValue\(a\)\)", r"tradeablePicks(\1).sort((a,b)=>pickTradeValue(b)-pickTradeValue(a))", doc)
+rep("  const extraPick = cpuObj.picks.filter(pk=>!giveK.some(g=>g.id===pk.id))", "  const extraPick = tradeablePicks(cpuObj).filter(pk=>!giveK.some(g=>g.id===pk.id))")
+rep("function freeAgentPool(){", "function isCondPick(pk){ return !!(pk.cond || /Conditional/.test(pk.note||'')); }\nfunction tradeablePicks(teamObj){ return (teamObj.picks||[]).filter(pk=>!isCondPick(pk)); }\nfunction freeAgentPool(){")

@@ -1,0 +1,96 @@
+# ESPN 2026-27 (Dec 18, 2026). Section 1: current team where ESPN and Basketball Reference disagree or list two teams.
+# name|espn_team
+@team
+Klay Thompson|MIA
+Kentavious Caldwell-Pope|PHI
+Damian Lillard|POR
+Kevin Porter Jr.|ORL
+Olivier-Maxence Prosper|MEM
+Bradley Beal|LAC
+Walter Clayton|DAL
+Jordan Hawkins|CHI
+Cam Whitmore|DEN
+Ryan Nembhard|DEN
+Micah Peavy|OKC
+Dalton Knecht|NYK
+Johni Broome|MIN
+Devin Carter|BOS
+# Section 2: players on ESPN rosters with no contract row (two-way or 10-day deals).
+# name|team|gp|mpg|pts|reb|ast|age|pos
+@new
+Quenton Jackson|IND|21|21.0|9.1|3.2|2.6|28|G
+Javon Small|MEM|20|18.3|8.9|2.8|4.5|23|G
+Jalen Slawson|IND|24|14.7|4.6|3.7|1.5|27|F
+Leaky Black|SAC|21|16.7|3.6|2.8|1.4|27|F
+Chaney Johnson|BRK|18|13.8|3.6|2.1|0.8|24|F
+Braden Smith|IND|17|14.3|3.9|1.5|3.0|23|G
+Jayson Kent|POR|16|14.4|5.1|1.9|0.4|24|G
+Dylan Cardwell|SAC|17|12.9|3.2|4.3|0.7|25|C
+Jahmai Mashack|MEM|17|11.2|1.1|1.6|1.2|24|G
+LJ Cryer|GSW|17|10.5|6.3|0.6|1.5|25|G
+Josh Dix|OKC|12|14.7|2.7|1.5|0.8|22|G
+Grant Nelson|BRK|10|15.7|2.7|3.6|2.2|24|F
+Zyon Pullin|MIN|13|11.5|5.7|1.5|1.5|25|G
+Norchad Omier|CLE|11|12.4|3.5|4.5|1.2|25|C
+Graham Ike|GSW|16|8.3|3.7|2.1|1.0|24|F
+Bryce Hopkins|DEN|9|13.3|4.4|2.0|0.3|24|F
+Elijah Harkless|DET|12|9.9|3.2|1.3|2.5|26|G
+Alex Morales|ORL|13|9.1|1.3|1.6|0.6|29|G
+Chris Youngblood|POR|11|10.3|4.0|1.1|0.6|24|G
+Jaron Pierre Jr.|NOP|7|14.1|6.1|2.4|0.1|24|G
+Jaylin Sellers|CHI|8|12.0|6.0|0.8|1.9|23|G
+Kobe Brown|IND|10|9.5|3.4|1.5|0.7|26|G
+Brooks Barnhizer|OKC|16|5.4|1.7|1.4|0.6|24|F
+Oscar Tshiebwe|HOU|12|7.2|2.6|3.0|0.8|27|C
+Malevy Leons|GSW|14|5.4|1.2|1.1|0.3|27|F
+Ja'Kobi Gillespie|SAS|8|9.4|3.5|0.6|1.0|22|G
+Jonathan Mogbo|SAC|5|14.4|3.0|2.2|0.8|25|F
+Tacko Fall|PHI|11|6.0|1.8|1.7|0.1|31|C
+Malachi Smith|TOR|7|8.6|3.7|1.0|0.7|27|G
+Riley Minix|CLE|4|13.8|3.0|2.0|0.0|26|F
+RayJ Dennis|ATL|6|7.8|4.2|1.8|2.0|25|G
+Cam Christie|LAC|9|4.8|1.4|0.3|0.2|21|G
+Tobe Awaka|CHI|4|10.3|2.0|5.3|0.8|22|F
+Duop Reath|PHO|9|4.3|2.3|1.1|0.0|30|C
+Rayan Rupert|PHI|5|7.6|2.4|2.6|0.6|22|G
+Carson Cooper|LAL|4|9.0|2.5|2.8|1.8|22|C
+Tobi Lawal|DAL|8|4.5|1.4|1.1|0.4|23|F
+Caleb Love|PHI|6|5.8|1.3|0.5|0.3|25|G
+Nate Bittle|TOR|4|8.5|1.3|1.0|0.5|23|C
+Julian Reese|NOP|6|5.3|1.0|1.0|0.2|23|F
+# Section 3: more players on ESPN rosters with no contract row, under 5 mpg or few games (name|team|age|pos)
+@fringe
+John Tonje|POR|25|F
+Tristan Enaruna|CLE|25|F
+Jett Howard|DAL|23|G
+Nick Martinelli|LAC|22|F
+Jalen Pickett|LAC|27|G
+Pat Spencer|PHO|30|G
+David Jones Garcia|SAS|25|F
+Zack Austin|CLE|25|G
+Isaac Jones|DET|26|C
+Colin Castleton|ORL|26|C
+Tyler Nickel|NYK|23|F
+Cormac Ryan|MIL|28|G
+Tyler Bilodeau|BRK|22|F
+Dalen Terry|OKC|24|G
+PJ Hall|CHO|24|C
+Keshad Johnson|MIA|25|F
+Malik Dia|NOP|22|F
+Blake Wesley|LAC|23|G
+Dillon Mitchell|BOS|23|F
+Felix Okpara|WAS|22|F
+Chris Manon|LAL|25|G
+Tre Donaldson|MIA|23|G
+Maliq Brown|SAS|23|F
+John Ukomadu|WAS|25|F
+Drew Timme|PHO|26|F
+Jalen Wilson|ATL|26|F
+Amari Williams|BOS|24|F
+Jaden Akins|NYK|23|G
+Rocco Zikarsky|MIN|20|C
+Reece Beekman|WAS|25|G
+Harrison Ingram|UTA|24|F
+Kobe Bufkin|UTA|23|G
+Jonas Aidoo|UTA|24|C
+Ernest Udeh Jr.|CLE|22|C
