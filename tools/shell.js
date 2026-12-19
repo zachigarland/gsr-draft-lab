@@ -9,7 +9,7 @@
   const BASE = me ? me.src.replace(/tools\/shell\.js.*$/,"") : "/";
   const path = location.href.split(/[?#]/)[0];
   const NAV = [
-    ["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["compare/", "Compare"], ["teams/", "Teams"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["about/", "About"]
+    ["home/", "Home"], ["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["compare/", "Compare"], ["teams/", "Teams"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["about/", "About"]
   ];
   if(CONFIG.substack) NAV.push([CONFIG.substack, "Newsletter"]);
   const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -33,7 +33,7 @@
   function mount(){
     const hd = document.createElement("header"); hd.className = "gsr-hd";
     hd.innerHTML = `<div class="gsr-in">
-      <a class="gsr-logo" href="${BASE}"><img src="${BASE}tools/gars-logo.svg" alt="" width="42" height="42"><span class="gsr-wm"><b>Gar's Scouting Report</b><span>@GarsFrontOffice</span></span></a>
+      <a class="gsr-logo" href="${BASE}home/"><img src="${BASE}tools/gars-logo.svg" alt="" width="42" height="42"><span class="gsr-wm"><b>Gar's Scouting Report</b><span>@GarsFrontOffice</span></span></a>
       <div class="gsr-search" role="search">
         <input type="search" id="gsr-q" placeholder="Search prospects" aria-label="Search prospects" autocomplete="off">
         <div class="gsr-res" id="gsr-res" role="listbox" hidden></div>
@@ -46,7 +46,7 @@
     const ft = document.createElement("footer"); ft.className = "gsr-ft";
     ft.innerHTML = `<div class="gsr-in">
       <div><b>Gar's Scouting Report</b><p>Independent NBA Draft scouting. Big boards, reports, comps and draft tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
-      <div><b>Draft</b>${NAV.slice(0,9).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
+      <div><b>Draft</b>${NAV.slice(1,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
       <div><b>Site</b><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}sitemap.xml">Sitemap</a></div>
       <p class="gsr-fine">Stats from ESPN, RealGM and league sites. Pick rules from the NBA, Hoops Rumors and RealGM. Not affiliated with the NBA or any team.</p>
     </div>`;

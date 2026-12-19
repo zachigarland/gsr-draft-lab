@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gar's Front Office | NBA Draft Big Board, NBA GM and CBB GM</title>
+<meta name="description" content="Gar's Front Office: the Gar's Scouting Report 2027 NBA Draft big board and draft tools, plus NBA GM and college basketball GM modes.">
+<link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/home/">
+<meta property="og:title" content="Gar's Front Office">
+<meta property="og:description" content="2027 NBA Draft big board, mock draft and prospect reports. NBA GM and CBB GM coming soon.">
+<meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/tools/gars-logo-1024.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/tools.css?v=20261215c">
+<script src="../tools/shell.js?v=20261218r" defer></script>
+<script src="../tools/tools.js?v=20261215c" defer></script>
+<style>
+.fo-title{padding:26px 0 14px;border-bottom:2px solid var(--fg);margin-bottom:22px}
+.fo-title .kicker{color:var(--accent);font-size:15px}
+.fo-title h1{font-size:clamp(40px,6vw,64px);line-height:.92;margin:4px 0 8px}
+.fo-title p{color:var(--muted);font-size:17px;margin:0;max-width:640px}
+
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:30px}
+@media (max-width:900px){.doors{grid-template-columns:1fr}}
+.door{border:1px solid var(--line);background:var(--ink);display:flex;flex-direction:column}
+.door-hd{background:#0E0E0E;color:#fff;padding:12px 14px;border-bottom:3px solid var(--accent);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.door.soon .door-hd{border-bottom-color:#55575C}
+.door-hd h2{margin:0;font-size:26px;color:#fff}
+.status{font:700 12px/1 var(--display);font-style:italic;text-transform:uppercase;letter-spacing:.06em;padding:4px 7px;background:var(--accent);color:#fff;white-space:nowrap}
+.door.soon .status{background:#3A3A40}
+.door-bd{padding:14px;display:flex;flex-direction:column;gap:12px;flex:1}
+.door-bd p{margin:0;font-size:15px;line-height:1.5;color:var(--muted)}
+.door-bd .sub{font:700 14px var(--display);font-style:italic;text-transform:uppercase;letter-spacing:.04em;color:var(--fg)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.links a,.sec-hd a{text-decoration:none}
+.feat{margin:0;padding-left:18px;font-size:14px;line-height:1.6;color:var(--muted)}
+
+.mini{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.mini li{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.mini .r{font:800 20px/1 var(--display);font-style:italic;width:28px;text-align:right}
+.mini a{color:var(--fg);font-weight:600;text-decoration:none}
+.mini a:hover{color:var(--accent)}
+.mini .t{margin-left:auto;font:700 13px var(--display);font-style:italic;color:#fff;padding:2px 6px}
+
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:34px}
+@media (max-width:900px){.cols{grid-template-columns:1fr}}
+.sec-hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--fg);margin-bottom:8px;gap:10px}
+.sec-hd h2{margin:0;font-size:28px}
+.sec-hd a{font:700 15px var(--display);font-style:italic;text-transform:uppercase}
+table.top{width:100%;border-collapse:collapse;font-size:14px}
+table.top th{text-align:left;font:600 11px var(--mono);color:var(--muted);text-transform:uppercase;padding:6px 6px;border-bottom:1px solid var(--line)}
+table.top td{padding:8px 6px;border-bottom:1px solid var(--line)}
+table.top td.r{font:800 22px/1 var(--display);font-style:italic;width:34px;text-align:right}
+table.top a{color:var(--fg);font-weight:600;text-decoration:none}
+table.top a:hover{color:var(--accent)}
+table.top .t{font:700 13px var(--display);font-style:italic;color:#fff;padding:2px 6px}
+.side{border:1px solid var(--line);background:var(--panel);padding:16px}
+.side h2{margin:0 0 6px;font-size:24px}
+.side p{margin:0 0 12px;font-size:15px;line-height:1.5;color:var(--muted)}
+.side iframe{width:100%;max-width:100%;height:150px;border:0;background:#fff}
+.follow{display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.follow a{font-weight:600}
+.updated{font-size:13px;color:var(--muted);margin:8px 0 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="fo-title">
+    <div class="kicker">NBA Draft, NBA GM and CBB GM</div>
+    <h1>Gar's Front Office</h1>
+    <p>My NBA Draft big board and scouting reports, plus front office games for the NBA and college hoops. By Gar (@GarsFrontOffice).</p>
+  </header>
+
+  <section class="doors" aria-label="Sections">
+    <article class="door">
+      <div class="door-hd"><h2>NBA Draft</h2><span class="status">Live</span></div>
+      <div class="door-bd">
+        <div class="sub">Gar's Scouting Report</div>
+        <p>My 2027 big board: <span id="n-prospects">every</span> prospects ranked, a full report on each player, outlet comparisons, a mock draft and a lottery sim.</p>
+        <ol class="mini" id="mini"></ol>
+        <div class="links">
+          <a class="btn primary" href="../">Big Board</a>
+          <a class="btn" href="../mock/">Mock Draft</a>
+          <a class="btn" href="../players/">Prospects</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="door soon">
+      <div class="door-hd"><h2>NBA GM</h2><span class="status">Coming soon</span></div>
+      <div class="door-bd">
+        <div class="sub">Run an NBA team</div>
+        <p>Take over any team with real rosters and contracts.</p>
+        <ul class="feat">
+          <li>Salary cap, tax and both aprons</li>
+          <li>Trades and free agency</li>
+          <li>The draft, using my big board</li>
+          <li>Full season sim</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="door soon">
+      <div class="door-hd"><h2>CBB GM</h2><span class="status">Coming soon</span></div>
+      <div class="door-bd">
+        <div class="sub">College franchise mode</div>
+        <p>Build a college program from the ground up.</p>
+        <ul class="feat">
+          <li>Recruiting with real recruit rankings</li>
+          <li>Roster building and the transfer portal</li>
+          <li>Season and tournament sim</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <div class="cols">
+    <section>
+      <div class="sec-hd"><h2>2027 Big Board: Top 10</h2><a href="../">Full board</a></div>
+      <table class="top">
+        <thead><tr><th style="text-align:right">#</th><th>Player</th><th>School</th><th>Pos</th><th>Tier</th></tr></thead>
+        <tbody id="top10"><tr><td colspan="5">Loading the board...</td></tr></tbody>
+      </table>
+      <p class="updated" id="upd"></p>
+    </section>
+
+    <aside class="side">
+      <h2>Newsletter</h2>
+      <p>Board updates, prospect reports and draft notes in your inbox. Free.</p>
+      <iframe src="https://garsscoutingreport.substack.com/embed" title="Subscribe to Gar's Scouting Report on Substack" loading="lazy" scrolling="no"></iframe>
+      <div class="follow">
+        <a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a>
+        <a href="https://www.youtube.com/@GarsScoutingReport" rel="noopener">YouTube</a>
+        <a href="https://garsscoutingreport.substack.com" rel="noopener">Substack</a>
+      </div>
+    </aside>
+  </div>
+
+</div>
+<script>
+addEventListener("DOMContentLoaded", async () => {
+  const TC = {S:"var(--tS)",A:"var(--tA)",B:"var(--tB)",C:"var(--tC)",D:"var(--tD)",E:"var(--tE)",F:"var(--tF)",W:"var(--tW)"};
+  const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  try{
+    const board = await GSR.loadBoard();
+    document.getElementById("n-prospects").textContent = board.length;
+    const link = p => `../players/${p.id}/`;
+    const tier = p => `<span class="t" style="background:${TC[p.tier]||"#555"}">${p.tier==="W"?"WATCH":p.tier}</span>`;
+    document.getElementById("mini").innerHTML = board.slice(0,5).map(p =>
+      `<li><span class="r">${p.rank}</span><a href="${link(p)}">${esc(p.name)}</a><span style="color:var(--muted)">${esc(p.team)}</span>${tier(p)}</li>`).join("");
+    document.getElementById("top10").innerHTML = board.slice(0,10).map(p =>
+      `<tr><td class="r">${p.rank}</td><td><a href="${link(p)}">${esc(p.name)}</a></td><td>${GSR.schoolTag(p.team)} ${esc(p.team)}</td><td>${esc(p.pos)}</td><td>${tier(p)}</td></tr>`).join("");
+    if(GSR.boardDate) document.getElementById("upd").textContent = "Updated " + GSR.boardDate + ".";
+  }catch(e){
+    document.getElementById("top10").innerHTML = `<tr><td colspan="5"><a href="../">See the full board</a></td></tr>`;
+  }
+});
+</script>
+</body>
+</html>
