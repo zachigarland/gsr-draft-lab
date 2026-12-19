@@ -71,8 +71,9 @@ MAIN = '/home/claude/gsr-draft-lab/'
 if os.path.isdir(MAIN + '.git'):
     shutil.copytree(W + 'site/players', MAIN + 'players', dirs_exist_ok=True)
     shutil.copytree(W + 'site/stats', MAIN + 'stats', dirs_exist_ok=True)
+    shutil.copytree(W + 'site/data', MAIN + 'data', dirs_exist_ok=True)
     shutil.copy(W + 'site/sitemap.xml', MAIN + 'sitemap.xml')
-    subprocess.run(['git', '-C', MAIN, 'add', 'players', 'stats', 'sitemap.xml'], check=False)
+    subprocess.run(['git', '-C', MAIN, 'add', 'players', 'stats', 'data', 'sitemap.xml'], check=False)
     print('player pages copied to the main repo and staged')
 # rank and stat history, one snapshot per day, for movers charts later
 hist = {}

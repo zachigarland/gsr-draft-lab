@@ -213,3 +213,6 @@ h = h.replace('Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b
 h = h.replace("FanSided from Christopher Kline's early-December top 100.", "FanSided from Christopher Kline's early-December top 100, Vecenie from Sam Vecenie's Dec 11 top 100 on the Game Theory podcast, and TPM from Tawny Park Metrics' December consensus of 71 public boards.")
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('v9 post ok', 'Nov 22' in h)
+
+# Move the big data blocks into site/data/*.js so the board page stays small (see split_data.py)
+import sys as _sd; _sd.path.insert(0, '/home/claude/work'); import split_data; split_data.split('/home/claude/work/site')
