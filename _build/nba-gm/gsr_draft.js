@@ -155,6 +155,7 @@ function slotOwner(slot){
   if(held && held.protection && ownerKey!==slot.orig){
     const prot = held.protection;
     if(prot.type==='top' && slot.pick<=prot.n) owner = slot.orig;
+    if(prot.type==='range' && slot.pick>=prot.lo && slot.pick<=prot.hi) owner = slot.orig;
   }
   // the real ledger decides 2027 picks, unless the pick has been traded inside this game
   if(slot.ledger && !(held && held.movedInGame)) owner = slot.ledger;

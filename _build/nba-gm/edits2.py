@@ -15,7 +15,7 @@ rep("""      const pk = {id:uid(), year:relativeYear, round, from:t.key};
       }""")
 rep("""  const prot = pk.protection ? ` <span class="badge" title="${pk.note||'Protected'}" style="color:var(--gm-tax);border-color:var(--gm-tax)">PROTECTED</span>` : '';
   return `${year} Round ${pk.round}${via}${prot}`;""",
-    """  const prot = pk.protection ? ` <span class="badge" title="${pk.note||'Protected'}" style="color:var(--gm-tax);border-color:var(--gm-tax)">TOP ${pk.protection.n} PROT.</span>` : '';
+    """  const prot = pk.protection ? ` <span class="badge" title="${pk.note||'Protected'}" style="color:var(--gm-tax);border-color:var(--gm-tax)">${pk.protection.type==='range' ? (30+pk.protection.lo)+'-'+(30+pk.protection.hi) : pk.round===2 ? '31-'+(30+pk.protection.n) : 'TOP '+pk.protection.n} PROT.</span>` : '';
   const cond = pk.cond ? ` <span class="badge" title="${esc(pk.note||'')}">COND.</span>` : '';
   return `${year} Round ${pk.round}${via}${prot}${cond}`;""")
 
@@ -63,7 +63,11 @@ rep("""function rolloverToNextSeason(){
 rep("""    if(p.team){
       p.years_remaining = Math.max(0, p.years_remaining-1);""", """    if(p.team){
       // contracts step up each season (rookie scale about 8%, veteran deals about 3%), matching the cap sheet projection
-      if(p.years_remaining>1 && !p.two_way) p.salary = projectedSalary(p,1);
+      if(p.years_remaining>1 && !p.two_way){
+        const next = projectedSalary(p,1);
+        if(p.ladderR && p.ladderSal===p.salary){ const r0 = p.ladderR[0]; p.ladderR = p.ladderR.slice(1).map(r=>r/r0); p.ladderSal = next; if(!p.ladderR.length) delete p.ladderR; }
+        p.salary = next;
+      }
       p.options = (p.options||[]).map(o=>({y:o.y-1, t:o.t})).filter(o=>o.y>=1);
       p.years_remaining = Math.max(0, p.years_remaining-1);""")
 rep("""  const newlyRetired = STATE.players.filter(p=>p.retired);""", """  logProgression('offseason', 'Offseason progression', progBefore);
@@ -299,3 +303,44 @@ rep("""    const reb36 = (p.reb_off*0.4 + p.reb_def*0.6)/10;
     const ast36 = p.pass_/9;""", """    const reb36 = (p.reb_off*0.4 + p.reb_def*0.6)/10*(p.rebR ?? 1);
     const ast36 = p.pass_/9*(p.astR ?? 0.55);""")
 rep("""    const tov36 = clamp(1.0 + (fga36+ast36)/22 - p.handle/140, 0.4, 5.2);""", """    const tov36 = clamp(0.6 + (fga36+ast36)/16 - p.handle/160, 0.4, 5.2);""")
+# opening depth charts follow real 2026-27 minutes as well as rating; 10-man rotations
+rep("""  const leftover = Object.values(byUid).sort((a,b)=>b.ovr-a.ovr);""",
+    """  const leftover = Object.values(byUid).sort((a,b)=>roleKey(b)-roleKey(a));""")
+rep("""  if(!custom || !custom.length) return roster.slice().sort((a,b)=>b.ovr-a.ovr);""",
+    """  const roleKey = p => p.ovr + (STATE.seasonLabel==='2026-27' ? clamp(((p.rmpg ?? 8)-20)*0.6, -6, 8) : 0);
+  if(!custom || !custom.length) return roster.slice().sort((a,b)=>roleKey(b)-roleKey(a));""")
+rep("""  const rotation = byMin.slice(0,9); // top 9""", """  const rotation = byMin.slice(0,10); // top 10""")
+rep("""  const weights = [1.15,1.1,1.05,1.0,0.95,0.75,0.65,0.55,0.45];""", """  const weights = [1.15,1.1,1.05,1.0,0.95,0.75,0.65,0.55,0.45,0.35];""")
+rep("""  const ROTATION_WEIGHTS = [1.15,1.1,1.05,1.0,0.95,0.75,0.65,0.55,0.45];""", """  const ROTATION_WEIGHTS = [1.15,1.1,1.05,1.0,0.95,0.75,0.65,0.55,0.45,0.35];""")
+rep("""    const deepBench = (fullOrder||[]).slice(9, 9+DEEP_BENCH_SIZE);""", """    const deepBench = (fullOrder||[]).slice(10, 10+DEEP_BENCH_SIZE);""")
+rep("""    const inRotation = i<9;""", """    const inRotation = i<10;""")
+rep("""The top 9, in order, are who actually plays""", """The top 10, in order, are who actually plays""")
+doc = doc.replace("CPU teams always run auto-by-OVR", "CPU teams run an automatic order (by OVR, and in 2026-27 also by each player's real minutes this season)", 1)
+# 2026-27: bench players who really play get real spot minutes, not just garbage time
+rep("""      const playChance = clamp(0.16 - i*0.02 + blowout*0.6, 0.02, 0.95);""",
+    """      const realRole = (STATE.seasonLabel==='2026-27' && i<2 && p.rmpg>=10) ? clamp((p.rmpg-8)/16, 0, 0.6) : 0;
+      const playChance = Math.max(realRole, clamp(0.16 - i*0.02 + blowout*0.6, 0.02, 0.95));""")
+rep("""      const min = clamp(Math.round(noise(2,7) + blowout*noise(3,10) - i*0.7), 1, 18);""",
+    """      const min = realRole ? clamp(Math.round(p.rmpg*noise(0.5,0.95) + blowout*noise(0,4)), 2, 20) : clamp(Math.round(noise(2,7) + blowout*noise(3,10) - i*0.7), 1, 18);""")
+# salary floor: at the end of the regular season a team under the floor pays the shortfall to its players
+rep("""function seedPlayoffs(){""", """function settleSalaryFloor(){
+  STATE.floorPaid ||= {};
+  if(STATE.floorPaid[STATE.seasonLabel]) return;
+  const paid = {};
+  STATE.teams.forEach(t=>{ const short = CBA.FLOOR - teamSalaryTotal(t.key); if(short>0) paid[t.key] = Math.round(short); });
+  STATE.floorPaid[STATE.seasonLabel] = paid;
+  const keys = Object.keys(paid);
+  if(keys.length) logNews(`Salary floor: ${keys.map(k=>teamInfo(k).abbr+' '+fmtM(paid[k])).join(', ')} paid the shortfall to their players.`);
+  if(paid[STATE.userTeam]) logNews(`Your team finished ${fmtM(paid[STATE.userTeam])} under the salary floor and paid that amount to your players.`);
+}
+function seedPlayoffs(){
+  settleSalaryFloor();""")
+rep("""        <p><b>Room to 2nd apron:</b> ${fmtM0(Math.max(0,CBA.APRON2-sal))}</p>""",
+    """        <p><b>Room to 2nd apron:</b> ${fmtM0(Math.max(0,CBA.APRON2-sal))}</p>
+        <p><b>Salary floor:</b> ${sal>=CBA.FLOOR ? 'met' : fmtM0(CBA.FLOOR-sal)+' short. If the team is still under the floor when the regular season ends, it pays the difference to its players.'}</p>
+        ${(()=>{ const hist = Object.entries(STATE.floorPaid||{}).filter(([s,m])=>m[VIEWTEAM]).map(([s,m])=>s+': '+fmtM0(m[VIEWTEAM])); return hist.length?`<p class="muted"><b>Floor shortfall paid:</b> ${hist.join(', ')}</p>`:''; })()}""")
+
+# exact salary ladders from Basketball Reference (Dec 19): later years as ratios of this year's salary
+rep("""  const growth = p.rookie_scale ? 1.08 : 1.03;""", """  if(p.ladderR && p.ladderSal===p.salary && p.ladderR.length>=yearOffset) return Math.round(p.salary*p.ladderR[yearOffset-1]/10000)*10000;
+  const growth = p.rookie_scale ? 1.08 : 1.03;""")
+doc = doc.replace("veteran deals assume a mod", "real contracts follow their actual year-by-year amounts from Basketball Reference; other veteran deals assume a mod", 1)

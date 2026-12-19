@@ -190,3 +190,43 @@ def apply_tendencies(players):
         p["rebR"] = round(cl((w * r[2] + (1 - w) * br * G_REB) / br, 0.4, 2.2), 3)
         hit += 1
     return hit, len(real)
+
+
+def apply_real_minutes(players):
+    """Real 2026-27 minutes per game (data/espn_mpg_2627.raw, ESPN Dec 19) as p['rmpg'], used to
+    set the opening depth chart so the sim's rotations look like this season's."""
+    import re, unicodedata
+    def nz(s):
+        s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+        for suf in (" jr.", " jr", " iii", " ii"): s = s.replace(suf, "")
+        return re.sub(r"[^a-z]", "", s)
+    alias = {"ronaldholland": "ronholland"}
+    mp = {}
+    for item in open(HERE / "data/espn_mpg_2627.raw", encoding="utf-8").read().strip().split(";"):
+        n, gp, m = item.split("|"); k = nz(n); mp[alias.get(k, k)] = float(m)
+    hit = 0
+    for p in players:
+        m = mp.get(nz(p["name"]))
+        if m is not None: p["rmpg"] = m; hit += 1
+    return hit, len(mp)
+
+
+def apply_ladders(players):
+    """Exact future salaries (data/bbref_ladders.raw, Basketball Reference Dec 19): stored as
+    ratios to this season's salary, so they stay right even where the game's figure differs a bit."""
+    import re, unicodedata
+    def nz(s):
+        s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+        for suf in (" jr.", " jr", " iii", " ii"): s = s.replace(suf, "")
+        return re.sub(r"[^a-z]", "", s)
+    L = {}
+    for item in open(HERE / "data/bbref_ladders.raw", encoding="utf-8").read().strip().split(";"):
+        n, v = item.split("|"); L.setdefault(nz(n), [int(x) for x in v.split(",")])
+    hit = 0
+    for p in players:
+        lad = L.get(nz(p["name"]))
+        if not lad or len(lad) < 2 or not p.get("salary") or p.get("two_way"): continue
+        if abs(lad[0]*1000 - p["salary"]) > 0.25*p["salary"]: continue  # different contract than the game has
+        p["ladderR"] = [round(x/lad[0], 4) for x in lad[1:]]
+        p["ladderSal"] = p["salary"]; hit += 1
+    return hit, len(L)
