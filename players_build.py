@@ -119,7 +119,7 @@ def head(title, desc, url, depth, extra_ld, og=None):
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>try{{if(localStorage.getItem("gsrTheme")==="dark"){{document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0D1621"}}}}catch(e){{}}</script>
+<script>try{{if(localStorage.getItem("gsrTheme")==="dark"){{document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}}}catch(e){{}}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
