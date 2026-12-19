@@ -51,8 +51,8 @@ HEAD = """<!doctype html>
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="../tools/shell.js?v=20261219a" defer></script>
-<script src="../tools/tools.js?v=20261215c" defer></script>
+<script src="../tools/shell.js?v=20261219d" defer></script>
+<script src="../tools/tools.js?v=20261219d" defer></script>
 <style>"""
 body = "\n".join(L[style_end + 1:])
 assert body.lstrip().startswith('<div id="root"></div>')

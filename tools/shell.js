@@ -80,10 +80,16 @@
     let b = null;
     try{ if(typeof BOARD!=="undefined" && Array.isArray(BOARD)) b = BOARD; }catch(e){}
     if(!b){
-      try{
-        const h = await fetch(BASE+"index.html",{cache:"no-cache"}).then(r=>r.text());
-        const m = h.match(/const BOARD\s*=\s*(\[[\s\S]*?\]);\s*\n/); b = m ? JSON.parse(m[1]) : [];
-      }catch(e){ b = []; }
+      try{ if(window.GSR_DATA && Array.isArray(window.GSR_DATA.BOARD)) b = window.GSR_DATA.BOARD; }catch(e){}
+      if(!b) try{
+        const t = await fetch(BASE+"data/board.js",{cache:"no-cache"}).then(r=>{ if(!r.ok) throw 0; return r.text(); });
+        b = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}")+1)).BOARD || [];
+      }catch(e){
+        try{
+          const h = await fetch(BASE+"index.html",{cache:"no-cache"}).then(r=>r.text());
+          const m = h.match(/const BOARD\s*=\s*(\[[\s\S]*?\]);\s*\n/); b = m ? JSON.parse(m[1]) : [];
+        }catch(e2){ b = []; }
+      }
     }
     LIST = b.map(p=>({id:slug(p.name), name:p.name, team:p.team, pos:p.pos, rank:p.rank, tier:p.tier})).sort((a,b)=>a.rank-b.rank);
     return LIST;

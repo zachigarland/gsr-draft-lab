@@ -221,12 +221,20 @@ GSR.needFit = (needs, team, grp) => { const n = needs && needs[team]; if(!n||!gr
 /* ---------- prospect board (read from the main page so it stays current) ---------- */
 GSR.slug = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 GSR.loadBoard = async function(){
-  const h = await fetch(GSR.BASE+"index.html",{cache:"no-cache"}).then(r=>r.text());
-  const grab = (name) => { const m = h.match(new RegExp("const "+name+"\\s*=\\s*([\\[{][\\s\\S]*?[\\]}]);\\s*\\n")); return m ? JSON.parse(m[1]) : null; };
-  const board = grab("BOARD") || [];
-  GSR.TEAMCOL = grab("TEAMCOL") || {};
-  const dm = h.match(/up to date ([A-Z][a-z]{2} \d{1,2}, \d{4})/);
-  GSR.boardDate = dm ? dm[1] : "";
+  /* board data lives in data/board.js (written by split_data.py); fall back to the old inline copy in index.html */
+  let board = null;
+  try{
+    const t = await fetch(GSR.BASE+"data/board.js",{cache:"no-cache"}).then(r=>{ if(!r.ok) throw 0; return r.text(); });
+    const d = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}")+1));
+    board = d.BOARD || []; GSR.TEAMCOL = d.TEAMCOL || {}; GSR.boardDate = d.date || "";
+  }catch(e){
+    const h = await fetch(GSR.BASE+"index.html",{cache:"no-cache"}).then(r=>r.text());
+    const grab = (name) => { const m = h.match(new RegExp("const "+name+"\\s*=\\s*([\\[{][\\s\\S]*?[\\]}]);\\s*\\n")); return m ? JSON.parse(m[1]) : null; };
+    board = grab("BOARD") || [];
+    GSR.TEAMCOL = grab("TEAMCOL") || {};
+    const dm = h.match(/up to date ([A-Z][a-z]{2} \d{1,2}, \d{4})/);
+    GSR.boardDate = dm ? dm[1] : "";
+  }
   board.forEach(p=>{
     p.id = GSR.slug(p.name);
     const o = [p.espn,p.br,p.cbs,p.ndr].filter(v=>typeof v==="number");
