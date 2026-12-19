@@ -19,7 +19,7 @@
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
   const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261215c"; document.head.appendChild(thc);
-  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261218a"; document.head.appendChild(brc);
+  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261219a"; document.head.appendChild(brc);
   if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
   const setTheme = t => { document.documentElement.style.background=""; if(t==="dark") document.documentElement.dataset.theme="dark"; else delete document.documentElement.dataset.theme;
@@ -42,12 +42,18 @@
       <nav class="gsr-nav" aria-label="Site">${NAV.map(([h,t])=>{ const ext=/^https?:/.test(h); return `<a href="${ext?h:BASE+h}"${isCurrent(h)?' aria-current="page"':''}${ext?' rel="noopener"':''}>${t}</a>`; }).join("")}</nav>
     </div>`;
     document.body.insertBefore(hd, document.body.firstChild);
+    // skip link for keyboard and screen reader users
+    const tgt = document.querySelector("main") || document.querySelector("h1");
+    if(tgt){ if(!tgt.id) tgt.id = "main"; if(!/^(MAIN)$/.test(tgt.tagName)) tgt.setAttribute("tabindex","-1");
+      const sk = document.createElement("a"); sk.className = "gsr-skip"; sk.href = "#"+tgt.id; sk.textContent = "Skip to content";
+      document.body.insertBefore(sk, hd); }
     const tb = hd.querySelector(".gsr-theme"); tb.onclick = () => setTheme(getTheme()==="dark" ? "light" : "dark"); setTheme(getTheme());
     const ft = document.createElement("footer"); ft.className = "gsr-ft";
     ft.innerHTML = `<div class="gsr-in">
       <div><b>Gar's Scouting Report</b><p>Independent NBA Draft scouting. Big boards, reports, comps and draft tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
       <div><b>Draft</b>${NAV.slice(1,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
-      <div><b>Site</b><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}sitemap.xml">Sitemap</a></div>
+      <div><b>Site</b><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}privacy/">Privacy</a><a href="${BASE}sitemap.xml">Sitemap</a></div>
+      ${CONFIG.substack?`<form class="gsr-sub" action="${CONFIG.substack}/subscribe" method="get" target="_blank" rel="noopener"><label for="gsr-sub-e"><b>Newsletter</b><span>Board updates and draft notes by email. Free.</span></label><div><input type="email" id="gsr-sub-e" name="email" required placeholder="you@email.com" autocomplete="email"><button type="submit">Subscribe</button></div></form>`:""}
       <p class="gsr-fine">Stats from ESPN, RealGM and league sites. Pick rules from the NBA, Hoops Rumors and RealGM. Not affiliated with the NBA or any team.</p>
     </div>`;
     document.body.appendChild(ft);
@@ -56,6 +62,9 @@
       document.documentElement.style.setProperty("--gsr-hd", hd.offsetHeight+"px"); };
     fit(); addEventListener("resize", fit); document.body.style.paddingBottom = "0";
     initSearch();
+    // wide tables that scroll sideways need to be reachable by keyboard
+    const scrollRegions = () => document.querySelectorAll(".scrollx,.tablewrap").forEach(el=>{ if(el.scrollWidth>el.clientWidth+2 && !el.hasAttribute("tabindex")){ el.tabIndex = 0; el.setAttribute("role","region"); if(!el.getAttribute("aria-label")) el.setAttribute("aria-label","Scrollable table"); } });
+    scrollRegions(); setTimeout(scrollRegions, 2500); addEventListener("resize", scrollRegions);
     const cur = hd.querySelector('.gsr-nav a[aria-current]'); if(cur){ const nv = cur.parentElement; nv.scrollLeft = Math.max(0, cur.offsetLeft - 12); }
     if(CONFIG.goatcounter){
       const s=document.createElement("script"); s.async=true; s.src="https://gc.zgo.at/count.js";

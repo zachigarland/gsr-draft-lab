@@ -344,3 +344,4 @@ rep("""        <p><b>Room to 2nd apron:</b> ${fmtM0(Math.max(0,CBA.APRON2-sal))}
 rep("""  const growth = p.rookie_scale ? 1.08 : 1.03;""", """  if(p.ladderR && p.ladderSal===p.salary && p.ladderR.length>=yearOffset) return Math.round(p.salary*p.ladderR[yearOffset-1]/10000)*10000;
   const growth = p.rookie_scale ? 1.08 : 1.03;""")
 doc = doc.replace("veteran deals assume a mod", "real contracts follow their actual year-by-year amounts from Basketball Reference; other veteran deals assume a mod", 1)
+rep("""        <select id="newTeamSelect" class="teamselect">""", """        <select id="newTeamSelect" class="teamselect" aria-label="Team to run">""")

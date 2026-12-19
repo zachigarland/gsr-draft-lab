@@ -100,3 +100,19 @@ html .tag.Int,html[data-theme="dark"] .tag.Int.Int{background:var(--panel-2)!imp
 .ph .rk small{color:var(--brand-grey)!important;font-family:var(--display)!important;font-style:italic;font-weight:700;font-size:13px!important}
 
 @media (max-width:720px){ .mast h1{font-size:40px!important} }
+
+/* skip link, footer newsletter signup (Dec 19) */
+.gsr-skip{position:absolute;left:8px;top:-60px;z-index:1000;background:var(--fg);color:var(--ink)!important;padding:8px 12px;font-weight:700;text-decoration:none}
+.gsr-skip:focus{top:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.gsr-sub{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.gsr-sub label{display:flex;flex-direction:column;gap:2px;font-size:14px}
+.gsr-sub label span{color:#B4B7BC;font-size:13px}
+.gsr-sub div{display:flex;gap:6px;flex:1 1 280px;max-width:420px}
+.gsr-sub input{flex:1;min-width:0;border:1px solid var(--line);background:var(--ink);color:var(--fg);padding:8px 10px;font:inherit;border-radius:0}
+.gsr-sub button{border:0;background:#D71920;color:#fff;padding:8px 14px;font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:16px;cursor:pointer;border-radius:0}
+
+/* white on red needs the darker brand red in dark mode too (contrast) */
+html[data-theme="dark"] .door:not(.soon) .door-hd .status{background:#D71920!important}
+html:not([data-theme="dark"]) .mv.up{color:#15703E!important}
+html[data-theme="dark"] .kicker{color:#FF3B41!important}

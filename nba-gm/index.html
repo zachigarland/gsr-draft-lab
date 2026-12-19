@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="../tools/shell.js?v=20261218s" defer></script>
+<script src="../tools/shell.js?v=20261219a" defer></script>
 <script src="../tools/tools.js?v=20261215c" defer></script>
 <style>
 /* ---- NBA GM on the Gar's Front Office brand: red, black, grey, white.
@@ -4073,7 +4073,7 @@ function renderStartScreen(){
       <h3 style="margin-top:0">Start a new game</h3>
       <p class="small muted">Pick the team you will run. The CPU runs the other 29.</p>
       <div class="flexrow">
-        <select id="newTeamSelect" class="teamselect">${teamOptions}</select>
+        <select id="newTeamSelect" class="teamselect" aria-label="Team to run">${teamOptions}</select>
         <button class="primary" id="btnNewGame">Start Season</button>
       </div>
       <p class="tiny muted" style="margin-top:16px">Ratings come from real 2025-26 box score and advanced stats. Rosters and contracts as of Dec. 18, 2026. Your save lives in this browser.</p>

@@ -276,21 +276,31 @@ GSR.download = function(canvas, name){
   const a = document.createElement("a"); a.download = name; a.href = canvas.toDataURL("image/png"); a.click();
 };
 /* Canvas header used by all three image exports. */
+// share graphics in the site look: black header, red rule, condensed italic caps, square corners.
+// GSR.gfxDark = true switches the body to black for a dark version.
+GSR.gfxDark = false;
+GSR.gfx = function(){ return GSR.gfxDark
+  ? {bg:"#0E0E0E", fg:"#F2F2F3", sub:"#A3A6AB", soft:"#1A1A1C", line:"#2E2E33", foot:"#161618", footFg:"#A3A6AB", red:"#FF3B41"}
+  : {bg:"#FFFFFF", fg:"#111111", sub:"#5F6368", soft:"#F5F5F6", line:"#DCDCE0", foot:"#F5F5F6", footFg:"#5F6368", red:"#D71920"}; };
+GSR.COND = "'GFO Cond', 'Barlow Condensed', 'Arial Narrow', sans-serif";
+GSR.loadGfxFonts = function(){ try{ return Promise.all(["italic 800 40px 'GFO Cond'","italic 700 20px 'GFO Cond'"].map(f=>document.fonts.load(f))).then(()=>document.fonts.ready); }catch(e){ return Promise.resolve(); } };
 GSR.drawHeader = function(ctx, W, title, sub){
-  ctx.fillStyle="#0B2239"; ctx.fillRect(0,0,W,120);
-  ctx.fillStyle="#E2500A"; ctx.fillRect(0,120,W,6);
-  ctx.fillStyle="#fff"; ctx.font="54px 'Bebas Neue', Impact, sans-serif"; ctx.textBaseline="alphabetic";
-  ctx.fillText(title, 40, 70);
-  ctx.font="500 20px 'IBM Plex Mono', monospace"; ctx.fillStyle="#C9D6E3"; ctx.fillText(sub, 40, 102);
-  ctx.textAlign="right"; ctx.font="30px 'Bebas Neue', Impact, sans-serif"; ctx.fillStyle="#fff";
+  ctx.fillStyle="#0E0E0E"; ctx.fillRect(0,0,W,120);
+  ctx.fillStyle="#D71920"; ctx.fillRect(0,120,W,6);
+  ctx.fillStyle="#fff"; ctx.font="italic 800 56px "+GSR.COND; ctx.textBaseline="alphabetic";
+  ctx.fillText(String(title).toUpperCase(), 40, 70);
+  ctx.font="500 19px 'IBM Plex Mono', monospace"; ctx.fillStyle="#C8C9CC"; ctx.fillText(sub, 40, 102);
+  ctx.textAlign="right"; ctx.font="italic 800 32px "+GSR.COND; ctx.fillStyle="#fff";
   ctx.fillText("GAR'S SCOUTING REPORT", W-40, 62);
-  ctx.font="500 18px 'IBM Plex Mono', monospace"; ctx.fillStyle="#E2500A"; ctx.fillText("@GarsFrontOffice", W-40, 92);
+  ctx.font="500 18px 'IBM Plex Mono', monospace"; ctx.fillStyle="#FF3B41"; ctx.fillText("@GarsFrontOffice", W-40, 92);
   ctx.textAlign="left";
 };
 GSR.drawFooter = function(ctx, W, H){
-  ctx.fillStyle="#EDF1F6"; ctx.fillRect(0,H-54,W,54);
-  ctx.fillStyle="#5A6878"; ctx.font="500 17px 'IBM Plex Mono', monospace";
+  const c = GSR.gfx();
+  ctx.fillStyle=c.foot; ctx.fillRect(0,H-54,W,54);
+  ctx.fillStyle=c.red; ctx.fillRect(0,H-54,W,3);
+  ctx.fillStyle=c.footFg; ctx.font="500 17px 'IBM Plex Mono', monospace";
   ctx.fillText("zachigarland.github.io/gsr-draft-lab", 40, H-21);
 };
-GSR.roundRect = function(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); };
+GSR.roundRect = function(ctx,x,y,w,h,r){ r = 0; /* square corners, per the brand */ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); };
 })();
