@@ -1,6 +1,6 @@
 # Gar's Scouting Report: 2027 NBA Draft Lab
 
-Preseason 2027 NBA Draft big board by [@NBATOPSCOUT](https://x.com/NBATOPSCOUT).
+Preseason 2027 NBA Draft big board by [@GarsFrontOffice](https://x.com/GarsFrontOffice).
 
 Live site: https://zachigarland.github.io/gsr-draft-lab/
 

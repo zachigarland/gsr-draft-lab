@@ -119,7 +119,7 @@ $("#share").onclick = ()=>G.copy(location.href, "Link copied");
 const TCOLS = {S:"#B5172E",A:"#E2500A",B:"#1F5FA8",C:"#2E8B57",D:"#B07D2B",F:"#0F8B8D"};
 $("#cpx").onclick = ()=>{
   const ps = sel.map(id=>BY[id]); if(ps.length<2){ G.toast("Add at least two players"); return; }
-  const lines = [ps.map(p=>p.name).join(" vs ") + " on @NBATOPSCOUT's 2027 board", ""].concat(ps.map(p=>`${p.name}: No. ${p.rank}. ${p.pts!=null?`${f1(p.pts)} pts, ${f1(p.reb)} reb, ${f1(p.ast)} ast. `:""}Ceiling: ${p.boom}.`));
+  const lines = [ps.map(p=>p.name).join(" vs ") + " on @GarsFrontOffice's 2027 board", ""].concat(ps.map(p=>`${p.name}: No. ${p.rank}. ${p.pts!=null?`${f1(p.pts)} pts, ${f1(p.reb)} reb, ${f1(p.ast)} ast. `:""}Ceiling: ${p.boom}.`));
   G.postX(G.fitX(lines), location.href);
 };
 $("#cimg").onclick = async ()=>{

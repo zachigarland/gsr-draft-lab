@@ -38,7 +38,7 @@
 .titlein{font-family:var(--display);font-size:26px;letter-spacing:.3px;color:var(--navy);width:100%;max-width:520px}
 .count{font-family:var(--mono);font-size:12px;color:var(--muted)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2027 NBA Big Board Builder", "description": "Build, tier and share your own 2027 NBA Draft big board.", "url": "https://zachigarland.github.io/gsr-draft-lab/bigboard/", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/NBATOPSCOUT"}, "isPartOf": {"@type": "WebSite", "name": "Gar's Scouting Report", "url": "https://zachigarland.github.io/gsr-draft-lab/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2027 NBA Big Board Builder", "description": "Build, tier and share your own 2027 NBA Draft big board.", "url": "https://zachigarland.github.io/gsr-draft-lab/bigboard/", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"}, "isPartOf": {"@type": "WebSite", "name": "Gar's Scouting Report", "url": "https://zachigarland.github.io/gsr-draft-lab/"}}</script>
 </head>
 <body>
 <div class="wrap">
@@ -201,7 +201,7 @@ function shareURL(){
 $("#share").onclick = ()=>GSR.copy(shareURL(),"Share link copied");
 $("#postx").onclick = ()=>{
   const ps = S.items.filter(i=>i.k==="p").slice(0,5).map((i,k)=>`${k+1}. ${P(i.id).name}`);
-  const text = `${S.title}\n\n${ps.join("\n")}\n\nBuilt with the @NBATOPSCOUT board builder:`;
+  const text = `${S.title}\n\n${ps.join("\n")}\n\nBuilt with the @GarsFrontOffice board builder:`;
   window.open("https://x.com/intent/post?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(shareURL()), "_blank", "noopener");
 };
 $("#txt").onclick = ()=>{

@@ -284,7 +284,7 @@ GSR.drawHeader = function(ctx, W, title, sub){
   ctx.font="500 20px 'IBM Plex Mono', monospace"; ctx.fillStyle="#C9D6E3"; ctx.fillText(sub, 40, 102);
   ctx.textAlign="right"; ctx.font="30px 'Bebas Neue', Impact, sans-serif"; ctx.fillStyle="#fff";
   ctx.fillText("GAR'S SCOUTING REPORT", W-40, 62);
-  ctx.font="500 18px 'IBM Plex Mono', monospace"; ctx.fillStyle="#E2500A"; ctx.fillText("@NBATOPSCOUT", W-40, 92);
+  ctx.font="500 18px 'IBM Plex Mono', monospace"; ctx.fillStyle="#E2500A"; ctx.fillText("@GarsFrontOffice", W-40, 92);
   ctx.textAlign="left";
 };
 GSR.drawFooter = function(ctx, W, H){
