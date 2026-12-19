@@ -1,0 +1,102 @@
+/* Gar's Front Office brand layer: red, black, grey, white.
+   Loaded by tools/shell.js after shell.css and theme.css, so it wins on every page.
+   Look: plain and data first, like Tankathon and Spotrac, with 2K-style condensed italic headings.
+   No decorative stripes, dot grids or gradients. */
+
+@font-face{font-family:"GFO Cond";font-style:italic;font-weight:800;font-display:swap;src:url(fonts/BarlowCondensed-ExtraBoldItalic.woff2) format("woff2")}
+@font-face{font-family:"GFO Cond";font-style:italic;font-weight:700;font-display:swap;src:url(fonts/BarlowCondensed-BoldItalic.woff2) format("woff2")}
+@font-face{font-family:"GFO Cond";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/BarlowCondensed-Bold.woff2) format("woff2")}
+@font-face{font-family:"GFO Cond";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/BarlowCondensed-SemiBold.woff2) format("woff2")}
+
+:root{
+  --brand-red:#D71920; --brand-red-dark:#A8121A; --brand-black:#0E0E0E; --brand-grey:#8A8D91;
+  --ink:#FFFFFF; --panel:#F5F5F6; --panel-2:#EBEBED; --line:#DCDCE0;
+  --fg:#111111; --muted:#5F6368;
+  --navy:#111111; --blue:#A8121A; --accent:#D71920; --accent-soft:rgba(215,25,32,.08);
+  /* Tiers: red at the top, then black down to grey */
+  --tS:#D71920; --tA:#111111; --tB:#36373B; --tC:#55575C; --tD:#6E7177; --tE:#8F9297; --tF:#8F9297; --tW:#B0B2B6;
+  --display:"GFO Cond","Barlow Condensed","Arial Narrow",sans-serif;
+}
+html[data-theme="dark"]{
+  --ink:#0B0B0C; --panel:#161618; --panel-2:#1F1F22; --line:#2E2E33;
+  --fg:#F2F2F3; --muted:#A3A6AB; --navy:#F2F2F3; --blue:#FF5A5F;
+  --accent:#FF3B41; --accent-soft:rgba(255,59,65,.16);
+  --tS:#FF3B41; --tA:#F2F2F3; --tB:#C9CACD; --tC:#9C9EA3; --tD:#7C7F85; --tE:#62656A; --tF:#62656A; --tW:#4A4C50;
+  background:#0B0B0C;
+}
+
+/* Type: condensed italic caps for headings and labels, plain text for everything else */
+h1,h2,h3,.tab,.gsr-nav a,.gsr-logo b,.tierhead h3,.rk,.tierpill,.kicker,.mast .kicker,.chip,.btn{
+  font-family:var(--display)!important;font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+.chip,.btn{font-weight:700}
+
+/* Square corners */
+.mast,.chip,.btn,.seg,.seg button,.viewtog,.viewtog button,select,input,.retnote,.tierhead,.card,.tcard,.ncard,.tbl,
+.gsr-search input,.gsr-theme,.tierpill,.rett,.injt,.badge,.ph{border-radius:2px!important}
+
+/* ---------- Header and footer ---------- */
+.gsr-hd{background:var(--brand-black)!important;border-bottom:3px solid var(--brand-red)!important;backdrop-filter:none}
+.gsr-logo{flex-direction:row!important;align-items:center;gap:10px;color:#fff!important}
+.gsr-logo img{width:40px;height:40px;display:block;flex:0 0 auto}
+.gsr-logo .gsr-wm{display:flex;flex-direction:column;line-height:1}
+.gsr-logo b{color:#fff!important;font-size:24px!important}
+.gsr-logo span{color:var(--brand-grey)!important;font-family:var(--display)!important;font-style:italic;font-weight:700;font-size:12px!important;letter-spacing:.06em;text-transform:uppercase}
+.gsr-nav a{color:#DADADD!important;font-size:18px!important;padding:6px 10px!important;border-radius:0!important}
+.gsr-nav a:hover{background:#222226!important;color:#fff!important}
+.gsr-nav a[aria-current="page"]{background:transparent!important;color:#fff!important;box-shadow:inset 0 -3px 0 var(--brand-red)}
+.gsr-search input{background:#1C1C1F!important;color:#fff!important;border-color:#333338!important}
+.gsr-search input::placeholder{color:#9A9DA2}
+.gsr-search input:focus{outline-color:var(--brand-red)!important}
+.gsr-hd .gsr-theme{color:#fff;border-color:#3A3A40}
+.gsr-ft{background:var(--brand-black)!important;border-top:3px solid var(--brand-red)}
+.gsr-ft a:hover{color:var(--brand-red)!important}
+
+/* ---------- Board title block: plain, like a stats site ---------- */
+.mast{background:none!important;color:var(--fg)!important;padding:22px 0 16px!important;margin-top:6px!important;
+  border:0!important;border-bottom:2px solid var(--fg)!important;clip-path:none!important}
+.mast::before,.mast::after{display:none!important}
+.mast .kicker{color:var(--brand-red)!important;font-size:15px!important;letter-spacing:.04em}
+.mast h1{color:var(--fg)!important;text-shadow:none!important;line-height:.92!important;font-size:clamp(38px,6vw,64px)!important}
+.mast h1 span{color:var(--brand-red)!important}
+.mast .handle,.mast .intro{color:var(--muted)!important}
+.mast .handle b{color:var(--fg)!important}
+.mast .stamp{background:var(--panel)!important;color:var(--muted)!important;border-left:3px solid var(--brand-red)}
+.mast .stamp b{color:var(--fg)!important}
+
+/* Page tabs: underline the active one */
+.tabs{border-bottom:1px solid var(--line)!important}
+.tab{font-size:19px!important;color:var(--muted)!important;border-bottom:3px solid transparent!important}
+.tab[aria-selected="true"]{color:var(--fg)!important;border-bottom-color:var(--brand-red)!important;background:none!important}
+
+/* Tier headers: plain dark bar with a tier color edge */
+.tierhead{background:var(--brand-black)!important;border-left:8px solid var(--tc)!important;padding:7px 14px!important;margin:24px 0 4px!important}
+.tierhead h3{color:#fff!important;font-size:22px!important;margin:0}
+.tierhead span{color:#B8BABE!important;font-size:14px!important}
+.tierhead .dot{display:none}
+html[data-theme="dark"] .tierhead{background:#1D1D20!important}
+
+/* Filter chips */
+.chip{font-size:15px!important;letter-spacing:.02em}
+.chip .dot{border-radius:0!important;width:10px;height:10px;box-shadow:0 0 0 1px var(--line)}
+.chip[aria-pressed="true"]{background:var(--fg)!important;color:var(--ink)!important;border-color:var(--fg)!important}
+
+/* "Another year" note and tag: grey and black, no purple (needs extra weight to beat theme.css) */
+html .retnote,html[data-theme="dark"] .retnote.retnote{background:var(--panel)!important;border:0!important;border-left:4px solid var(--fg)!important}
+html .rett,html[data-theme="dark"] .rett.rett{background:var(--fg)!important;color:var(--ink)!important;font-family:var(--display)!important;
+  font-style:italic;font-weight:700!important;font-size:11px!important;letter-spacing:.06em!important}
+html .tag.Int,html[data-theme="dark"] .tag.Int.Int{background:var(--panel-2)!important;color:var(--fg)!important}
+
+/* Buttons and links */
+.btn.primary{background:var(--brand-red)!important;border-color:var(--brand-red)!important;color:#fff!important}
+.btn.primary:hover{background:var(--brand-red-dark)!important}
+.btn.dark,.sitenav a[aria-current="page"],.toast{background:var(--brand-black)!important}
+:focus-visible{outline-color:var(--brand-red)}
+
+/* ---------- Player page header: solid black, no stripes ---------- */
+.ph{background:var(--brand-black)!important;border-top:0!important;border-bottom:3px solid var(--brand-red)!important;color:#fff;padding:18px 20px!important}
+.ph h1{color:#fff!important}
+.ph .meta,.ph .meta *{color:#C9CACD!important}
+.ph .rk{color:#fff!important}
+.ph .rk small{color:var(--brand-grey)!important;font-family:var(--display)!important;font-style:italic;font-weight:700;font-size:13px!important}
+
+@media (max-width:720px){ .mast h1{font-size:40px!important} }

@@ -3,7 +3,7 @@
 (function(){
   const CONFIG = {
     goatcounter: "",          // set to the GoatCounter code (e.g. "garsscouting") to turn on visit counting
-    substack: ""              // set to the Substack URL to show "Newsletter" in the nav
+    substack: "https://garsscoutingreport.substack.com"   // shows "Newsletter" in the nav and footer
   };
   const me = document.currentScript || [...document.scripts].find(s=>/tools\/shell\.js/.test(s.src));
   const BASE = me ? me.src.replace(/tools\/shell\.js.*$/,"") : "/";
@@ -19,6 +19,8 @@
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
   const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261215c"; document.head.appendChild(thc);
+  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261218a"; document.head.appendChild(brc);
+  if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
   const setTheme = t => { document.documentElement.style.background=""; if(t==="dark") document.documentElement.dataset.theme="dark"; else delete document.documentElement.dataset.theme;
     try{ localStorage.setItem("gsrTheme", t); }catch(e){}
@@ -31,7 +33,7 @@
   function mount(){
     const hd = document.createElement("header"); hd.className = "gsr-hd";
     hd.innerHTML = `<div class="gsr-in">
-      <a class="gsr-logo" href="${BASE}"><b>Gar's Scouting Report</b><span>@GarsFrontOffice</span></a>
+      <a class="gsr-logo" href="${BASE}"><img src="${BASE}tools/gars-logo.svg" alt="" width="42" height="42"><span class="gsr-wm"><b>Gar's Scouting Report</b><span>@GarsFrontOffice</span></span></a>
       <div class="gsr-search" role="search">
         <input type="search" id="gsr-q" placeholder="Search prospects" aria-label="Search prospects" autocomplete="off">
         <div class="gsr-res" id="gsr-res" role="listbox" hidden></div>

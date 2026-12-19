@@ -116,7 +116,7 @@ function table(){
 }
 function update(){ history.replaceState(null,"","?p="+sel.join(",")); pickers(); table(); }
 $("#share").onclick = ()=>G.copy(location.href, "Link copied");
-const TCOLS = {S:"#B5172E",A:"#E2500A",B:"#1F5FA8",C:"#2E8B57",D:"#B07D2B",F:"#0F8B8D"};
+const TCOLS = {S:"#D71920",A:"#111111",B:"#36373B",C:"#55575C",D:"#6E7177",F:"#8F9297"};
 $("#cpx").onclick = ()=>{
   const ps = sel.map(id=>BY[id]); if(ps.length<2){ G.toast("Add at least two players"); return; }
   const lines = [ps.map(p=>p.name).join(" vs ") + " on @GarsFrontOffice's 2027 board", ""].concat(ps.map(p=>`${p.name}: No. ${p.rank}. ${p.pts!=null?`${f1(p.pts)} pts, ${f1(p.reb)} reb, ${f1(p.ast)} ast. `:""}Ceiling: ${p.boom}.`));
@@ -143,7 +143,7 @@ $("#cimg").onclick = async ()=>{
     g.fillStyle = "#5A6878"; g.font = "500 16px Barlow, Arial"; g.fillText(fit(`${p.team} · ${p.pos} · ${p.ht||""}`, colW-40), x+20, y+144);
     g.font = "600 14px 'IBM Plex Mono', monospace"; let tx = x+20;
     const pill = (t, bg) => { const w = g.measureText(t).width + 16; g.fillStyle = bg; G.roundRect(g, tx, y+158, w, 24, 5); g.fill(); g.fillStyle = "#fff"; g.fillText(t, tx+8, y+175); tx += w + 8; };
-    pill("TIER " + p.tier, tc); if(p.ret) pill("ANOTHER YEAR", "#7B61C9");
+    pill("TIER " + p.tier, tc); if(p.ret) pill("ANOTHER YEAR", "#B0B2B6");
     let yy = y + 222;
     g.font = "600 13px 'IBM Plex Mono', monospace"; g.fillStyle = "#5A6878"; g.fillText("2026-27", x+20, yy); yy += 10;
     stats.forEach(([lab,k],j)=>{
