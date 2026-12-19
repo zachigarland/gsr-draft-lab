@@ -22,7 +22,7 @@ try:
     pg.evaluate("let g=0; while(regularSeasonRemaining() && g<300){ simulateDay(); g++; }")
     print("cpu trades:", pg.evaluate("STATE.cpuTradesThisSeason"), pg.evaluate("STATE.news.filter(n=>/^TRADE/.test(n.msg)).slice(0,6).map(n=>n.msg.slice(0,170))"))
     print("offers to user this season:", pg.evaluate("STATE.userTradeOffersThisSeason"))
-    pg.evaluate("NAV='tradefinder'; render()"); pg.click("#btnFindTrades"); pg.wait_for_timeout(300); pg.screenshot(path="shots/30_finder.png", full_page=False)
+    pg.evaluate("STATE.flowEvent=null; NAV='tradefinder'; render()"); pg.click("#btnFindTrades"); pg.wait_for_timeout(300); pg.screenshot(path="shots/30_finder.png", full_page=False)
     b.close()
 finally: srv.terminate()
 print("ERRORS", errs[:5])

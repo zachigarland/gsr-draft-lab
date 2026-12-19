@@ -64,7 +64,7 @@ function tradeCacheKey(){ return `${STATE.seasonYear}-${STATE.phase}-${STATE.day
 function tradeContext(teamKey){
   const key = tradeCacheKey();
   if(TRADE_CACHE.ctxKey!==key){ TRADE_CACHE.ctxKey = key; TRADE_CACHE.ctx = {}; }
-  if(!TRADE_CACHE.ctx[teamKey]) TRADE_CACHE.ctx[teamKey] = {tier: teamIdentity(teamKey).tier, counts: positionCounts(teamKey), sal: teamSalaryTotal(teamKey), size: rosterOf(teamKey).length};
+  if(!TRADE_CACHE.ctx[teamKey]){ const ro = rosterOf(teamKey); TRADE_CACHE.ctx[teamKey] = {tier: teamIdentity(teamKey).tier, counts: positionCounts(teamKey), sal: teamSalaryTotal(teamKey), size: ro.filter(p=>!p.two_way).length, top3: ro.slice().sort((a,b)=>playerTradeValue(b)-playerTradeValue(a)).slice(0,3).map(p=>p.uid)}; }
   return TRADE_CACHE.ctx[teamKey];
 }
 function contextPlayerMult(p, receiver){
@@ -97,7 +97,11 @@ function sideValue(players, picks, receiver){
 // A CPU team's read on a deal: what it gets over what it gives, both valued through its own
 // situation. It needs to come out ahead (CPU_TRADE_ACCEPT_MIN), and pays for extra roster spots.
 function cpuDealRatio(cpu, cpuGetsP, cpuGetsK, cpuGivesP, cpuGivesK){
-  const gets = sideValue(cpuGetsP, cpuGetsK, cpu), gives = sideValue(cpuGivesP, cpuGivesK, cpu);
+  const gets = sideValue(cpuGetsP, cpuGetsK, cpu);
+  let gives = sideValue(cpuGivesP, cpuGivesK, cpu);
+  // giving up one of its three best players costs more: teams don't move stars for value alone
+  const top3 = tradeContext(cpu).top3;
+  if((cpuGivesP||[]).some(p=>top3.includes(p.uid))) gives *= (typeof gameDiff==='function' ? gameDiff().starPremium : 1.15);
   const extra = Math.max(0, tradeContext(cpu).size - (cpuGivesP||[]).length + (cpuGetsP||[]).length - 15);
   const net = gets - extra*0.6;
   return gives>0.05 ? net/gives : (net>0.05 ? 2 : 1);
@@ -132,14 +136,23 @@ function tradeablePoolFor(teamKey){
    that makes sense for where it is (a rebuilder won't take on vets, a contender won't sell its
    rotation for picks). Deals are ranked by how good they are for you, but the CPU always comes
    out a little ahead, the way real trades work. */
-function legalCached(sal, outgoing, incoming){
-  const outSum = sum(outgoing.filter(p=>!p.two_way), p=>p.salary), inSum = sum(incoming.filter(p=>!p.two_way), p=>p.salary);
-  const projected = sal - outSum + inSum;
-  if(projected >= CBA.APRON2) return !((incoming.length>1 && outgoing.length===1) || inSum > outSum);
-  if(projected >= CBA.APRON1) return !(outgoing.length>1 || inSum > outSum + 250000);
-  if(sal >= CBA.TAX) return inSum <= outSum*1.25 + 100000;
-  return inSum <= (outSum<=7500000 ? outSum+7500000 : outSum*1.75+100000);
+// 2023 CBA salary matching (see tradeLegality): under the cap after the trade, anything goes;
+// below the 1st apron, 200%+$250K / +$7.5M / 125%+$250K bands (scaled to the cap); at or above
+// the 1st apron, no more than 100% back; at or above the 2nd apron, no combining salaries.
+function salaryMatchReasons(sal, outgoing, incoming){
+  const out = outgoing.filter(p=>!p.two_way), inc = incoming.filter(p=>!p.two_way);
+  const outSum = sum(out, p=>p.salary), inSum = sum(inc, p=>p.salary), projected = sal - outSum + inSum;
+  const scale = CBA.CAP/140588000, T1 = 7500000*scale, T2 = 29000000*scale, PAD = 250000, reasons = [];
+  if(!(projected <= CBA.CAP || inSum <= outSum)){
+    if(projected < CBA.APRON1){
+      const allowed = outSum<=T1 ? outSum*2+PAD : outSum<=T2 ? outSum+T1 : outSum*1.25+PAD;
+      if(inSum > allowed) reasons.push(`Salary matching: sending out ${fmtM(outSum)} allows taking back up to ${fmtM(allowed)}, not ${fmtM(inSum)}.`);
+    } else reasons.push(`Over the 1st apron after this trade (${fmtM(projected)}), so the team can't take back more salary than it sends out (${fmtM(outSum)} out, ${fmtM(inSum)} in).`);
+  }
+  if(projected >= CBA.APRON2 && out.length>1 && inSum > Math.max(...out.map(p=>p.salary))) reasons.push("2nd-apron teams can't combine two or more salaries to bring back a bigger one.");
+  return reasons;
 }
+function legalCached(sal, outgoing, incoming){ return salaryMatchReasons(sal, outgoing, incoming).length===0; }
 function findTrades(offerUids, offerPickIds, needFilter){
   const teamA = STATE.userTeam, teamAObj = STATE.teams.find(t=>t.key===teamA);
   let offerPlayers = rosterOf(teamA).filter(p=>(offerUids||[]).includes(p.uid));

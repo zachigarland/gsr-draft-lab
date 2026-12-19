@@ -345,3 +345,151 @@ rep("""  const growth = p.rookie_scale ? 1.08 : 1.03;""", """  if(p.ladderR && p
   const growth = p.rookie_scale ? 1.08 : 1.03;""")
 doc = doc.replace("veteran deals assume a mod", "real contracts follow their actual year-by-year amounts from Basketball Reference; other veteran deals assume a mod", 1)
 rep("""        <select id="newTeamSelect" class="teamselect">""", """        <select id="newTeamSelect" class="teamselect" aria-label="Team to run">""")
+
+# ---------- team strength (Dec 19 pass 3) ----------
+# The old off/def attribute blend had no relation to real results (Boston rated last, Washington 7th).
+# Team strength now comes from player overalls like 2K: minutes-weighted rotation overall plus the
+# top three players. In 2026-27 each team also carries how far its real point differential sits
+# above or below what its ratings predict, for the share of that rotation still together.
+rep("""  return {off, def, ovr:(off+def)/2, roster:rotation, fullOrder:byMin};""",
+    """  const sw = rotation.reduce((s,p,i)=>s+(weights[i]||0.3),0) || 1;
+  const wavg = rotation.reduce((s,p,i)=>s+p.ovr*(weights[i]||0.3),0)/sw;
+  const top3 = roster.map(p=>p.ovr).sort((a,b)=>b-a).slice(0,3);
+  let strength = 0.7*wavg + 0.3*(top3.reduce((a,b)=>a+b,0)/Math.max(1,top3.length));
+  strength += (moraleEffect + (coach ? ((coach.offense+coach.defense)/2-50)/50*1.2 : 0));
+  strength += realFormAdj(teamKey, roster) / TEAM_PTS_PER_OVR;
+  if(teamKey===STATE.userTeam) strength += DIFFICULTY_SIM_EDGE[STATE.difficulty||'medium'];
+  return {off, def, ovr:strength, roster:rotation, fullOrder:byMin};""")
+rep("""function teamOverall(teamKey){""", """const TEAM_PTS_PER_OVR = 2.1;  // points of expected margin per point of team strength
+const DIFFICULTY_SIM_EDGE = {easy:1.2, medium:0, hard:-0.6};
+function realFormAdj(teamKey, roster){
+  if(STATE.seasonLabel!=='2026-27' || !STATE.teamAdj || !STATE.teamAdj[teamKey]) return 0;
+  const ck = STATE.day+':'+(STATE.tradeVersion||0)+':'+STATE.players.length;
+  if(!realFormAdj.cache || realFormAdj.cache.k!==ck){
+    const tot = {}, kept = {};
+    STATE.players.forEach(p=>{ if(!p.t0 || !p.rmpg) return; tot[p.t0] = (tot[p.t0]||0)+p.rmpg; if(p.team===p.t0) kept[p.t0] = (kept[p.t0]||0)+p.rmpg; });
+    realFormAdj.cache = {k:ck, tot, kept};
+  }
+  const c = realFormAdj.cache, tot = c.tot[teamKey]||0;
+  if(!tot) return 0;
+  return STATE.teamAdj[teamKey] * Math.pow((c.kept[teamKey]||0)/tot, 2);
+}
+function teamOverall(teamKey){""")
+rep("""  const hRating = H.off - A.def + (H.def - A.off)*0.15 + homeCourt;
+  const aRating = A.off - H.def + (A.def - H.off)*0.15;
+  const pace = 98 + randInt(-4,6);
+  const baseScore = pace*1.08;
+  let hScore = Math.round(baseScore + hRating*0.9 + (Math.random()*14-7));
+  let aScore = Math.round(baseScore + aRating*0.9 + (Math.random()*14-7));""",
+    """  // expected margin from team strength, real-NBA spread: about 12 points of game-to-game noise
+  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;
+  const gauss = () => { let u=0,v=0; while(!u) u=Math.random(); while(!v) v=Math.random(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
+  const baseScore = 114 + randInt(-6,6);
+  let hScore = Math.round(baseScore + margin/2 + gauss()*8.5);
+  let aScore = Math.round(baseScore - margin/2 + gauss()*8.5);""")
+# 82-game schedule in the real NBA format: 4 vs each division rival, 4 vs six other conference
+# teams and 3 vs the other four, 2 vs every team in the other conference
+_i = doc.index("function buildSchedule(){"); _j = doc.index("function shuffleArr(")
+doc = doc[:_i] + """function buildSchedule(){
+  const keys = TEAMS.map(t=>t.key), info = {}; TEAMS.forEach(t=>info[t.key]=t);
+  const conf = c => TEAMS.filter(t=>t.conf===c).map(t=>t.key);
+  const games = [];
+  const series = (a,b,n,flip) => { for(let g=0; g<n; g++){ const homeA = (g%2===0) !== !!flip; games.push(homeA?{home:a,away:b}:{home:b,away:a}); } };
+  ['East','West'].forEach(c=>{
+    const divs = {}; conf(c).forEach(k=>(divs[info[k].div] ||= []).push(k));
+    const D = Object.values(divs);
+    D.forEach(d=>{ for(let i=0;i<d.length;i++) for(let j=i+1;j<d.length;j++) series(d[i],d[j],4); });
+    for(let a=0;a<D.length;a++) for(let b=a+1;b<D.length;b++){
+      D[a].forEach((x,s1)=>D[b].forEach((y,s2)=>{ const off = ((s1-s2)%5+5)%5; series(x,y, (off===0||off===1||off===4) ? 4 : 3, (s1+s2+a)%2); }));
+    }
+  });
+  conf('East').forEach(e=>conf('West').forEach(w=>series(e,w,2)));
+  shuffleArr(games);
+  // place games day by day, a team plays at most once a day, the league dark around the All-Star break
+  const TOTAL_DAYS = 172, last = {}; keys.forEach(k=>last[k]=-9);
+  const byDay = []; let pending = games;
+  for(let d=1; d<=TOTAL_DAYS && pending.length; d++){
+    if(d===ALL_STAR_DAY || d===ALL_STAR_DAY+1 || d===ALL_STAR_DAY-1) continue;
+    const busy = new Set(), left = [];
+    const daysLeft = TOTAL_DAYS - d + 1, target = Math.ceil(pending.length/Math.max(1,daysLeft));
+    let n = 0;
+    for(const g of pending){
+      const rest = Math.min(d-last[g.home], d-last[g.away]);
+      if(n < target+2 && !busy.has(g.home) && !busy.has(g.away) && (rest>1 || daysLeft<12)){
+        busy.add(g.home); busy.add(g.away); last[g.home]=d; last[g.away]=d; byDay.push({home:g.home, away:g.away, day:d, played:false}); n++;
+      } else left.push(g);
+    }
+    pending = left;
+  }
+  let d = TOTAL_DAYS; pending.forEach(g=>{ d++; byDay.push({home:g.home, away:g.away, day:d, played:false}); });
+  byDay.sort((a,b)=>a.day-b.day);
+  STATE.schedule = byDay;
+}
+""" + doc[_j:]
+# trade salary rules from the 2023 CBA (the rules in force for 2026-27):
+#  - a team that ends the trade under the cap can take in anything
+#  - below the 1st apron after the trade: outgoing up to ~$8.5M can bring back 200% + $250K,
+#    up to ~$33M brings back outgoing + ~$8.5M, above that 125% + $250K (bands scale with the cap)
+#  - at or above the 1st apron after the trade: no more than 100% of outgoing salary
+#  - at or above the 2nd apron: also no combining two or more outgoing salaries
+_i = doc.index("function tradeLegality(teamKey, outgoing, incoming){"); _j = doc.index("function executeTrade(")
+doc = doc[:_i] + """function tradeLegality(teamKey, outgoing, incoming){
+  const out = outgoing.filter(p=>!p.two_way), inc = incoming.filter(p=>!p.two_way);
+  const outSum = sum(out, p=>p.salary), inSum = sum(inc, p=>p.salary);
+  const sal = teamSalaryTotal(teamKey), projected = sal - outSum + inSum;
+  const reasons = [];
+  const scale = CBA.CAP/140588000, T1 = 7500000*scale, T2 = 29000000*scale, PAD = 250000;
+  if(projected <= CBA.CAP || inSum <= outSum) {
+    // under the cap after the deal, or taking back no more than goes out
+  } else if(projected < CBA.APRON1){
+    const allowed = outSum<=T1 ? outSum*2+PAD : outSum<=T2 ? outSum+T1 : outSum*1.25+PAD;
+    if(inSum > allowed) reasons.push(`Salary matching: sending out ${fmtM(outSum)} lets this team take back up to ${fmtM(allowed)}, not ${fmtM(inSum)}.`);
+  } else {
+    reasons.push(`Over the 1st apron after this trade (${fmtM(projected)}), so the team can't take back more salary than it sends out (${fmtM(outSum)} out, ${fmtM(inSum)} in).`);
+  }
+  if(projected >= CBA.APRON2 && out.length>1 && inSum > Math.max(...out.map(p=>p.salary))) reasons.push("2nd-apron teams can't combine two or more salaries to bring back a bigger one.");
+  if(rosterOf(teamKey).length - outgoing.length + incoming.length > 15) reasons.push("This would put the roster over 15 players. Waive someone first.");
+  return {legal: reasons.length===0, reasons, projected};
+}
+
+""" + doc[_j:]
+
+# ---------- Dec 19 pass 3: league layer hooks ----------
+_i = doc.index("function tradeLegality(teamKey, outgoing, incoming){"); _j = doc.index("function executeTrade(")
+doc = doc[:_i] + """function tradeLegality(teamKey, outgoing, incoming){
+  const ctx = tradeContext(teamKey);   // salary and roster size, cached for the day
+  const reasons = salaryMatchReasons(ctx.sal, outgoing, incoming);
+  if(typeof tradesLocked==='function' && tradesLocked()) reasons.unshift('The trade deadline has passed. Trades reopen after the Finals.');
+  if(ctx.size - outgoing.filter(p=>!p.two_way).length + incoming.filter(p=>!p.two_way).length > 15) reasons.push("This would put the roster over 15 players. Waive someone first.");
+  const outSum = sum(outgoing.filter(p=>!p.two_way), p=>p.salary), inSum = sum(incoming.filter(p=>!p.two_way), p=>p.salary);
+  return {legal: reasons.length===0, reasons, projected: ctx.sal - outSum + inSum};
+}
+
+""" + doc[_j:]
+import re as _re2
+doc = _re2.sub(r"\bCPU_TRADE_ACCEPT_MIN\b(?! =)", "tradeAcceptMin()", doc)
+rep("const CPU_TRADE_DEADLINE_DAY = 135;", "const CPU_TRADE_DEADLINE_DAY = 108; // about Feb 4, the real deadline")
+rep("const ALL_STAR_DAY = 100;", "const ALL_STAR_DAY = 117;")
+rep("""<div class="small muted">${STATE.seasonLabel} · Day ${STATE.day} · ${phaseLabel()}</div>""",
+    """<div class="small muted">${STATE.seasonLabel} · ${calendarLabel()} · ${phaseLabel()}${STATE.leagueName ? ' · '+esc(STATE.leagueName) : ''} · ${(DIFFICULTY[STATE.difficulty]||DIFFICULTY.medium).label}</div>""")
+rep("""      ${STATE.phase==='freeagency'||STATE.phase==='resigning' ? navItem('freeagency','Free Agency') : ''}""",
+    """      ${navItem('freeagency', STATE.phase==='freeagency'||STATE.phase==='resigning' ? 'Free Agency' : 'Free Agents')}""")
+rep("""      ${navItem('leaders','Leaders')}""", """      ${navItem('teamstats','Team Stats')}
+      ${navItem('leaders','Leaders')}""")
+rep("""    case 'leaders': return renderLeaders();""", """    case 'leaders': return renderLeaders();
+    case 'teamstats': return renderTeamStats();""")
+# the front office no longer signs players for you: you get a prompt instead (see league.js)
+rep("""  while(rosterOf(tk).length < ROSTER_TARGET && guard++ < 15){""", """  while(tk!==STATE.userTeam && rosterOf(tk).length < ROSTER_TARGET && guard++ < 15){""")
+# rookie-scale team options: real teams keep young players on cheap rookie deals
+rep("""      if(ask < next*0.7){""", """      if(ask < next*0.7 && !(p.rookie_scale && (p.age<=23 || ovr2k(p)>=70 || pot2k(p)>=78))){""")
+rep("""    const sendList = [...r.giveP.map(p=>p.name), ...r.giveK.map(pk=>pickLabelUI(pk,teamA))].join(', ')||'nothing';
+    const getList = [...r.getP.map(p=>p.name), ...r.getK.map(pk=>pickLabelUI(pk,r.teamB))].join(', ')||'nothing';""",
+    """    const sendList = [...r.giveP.map(p=>`${p.name} <span class="muted small">(${ovr2k(p)})</span>`), ...r.giveK.map(pk=>pickLabelUI(pk,teamA))].join(', ')||'nothing';
+    const getList = [...r.getP.map(p=>`${p.name} <span class="muted small">(${ovr2k(p)})</span>`), ...r.getK.map(pk=>pickLabelUI(pk,r.teamB))].join(', ')||'nothing';""")
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league.js").read_text() + """
+/* ---------- BOOT ---------- */""")
+rep("""  const shuffled = cpuTeams.slice().sort(()=>Math.random()-0.5);
+  for(const cpuTeam of shuffled){
+    const deal = buildCpuOfferForUser(cpuTeam);""", """  const shuffled = cpuTeams.slice().sort(()=>Math.random()-0.5);
+  for(const cpuTeam of shuffled.slice(0, 6)){   // a handful of teams shop you each time, not all 29
+    const deal = buildCpuOfferForUser(cpuTeam);""")

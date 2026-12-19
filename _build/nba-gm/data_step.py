@@ -230,3 +230,51 @@ def apply_ladders(players):
         p["ladderR"] = [round(x/lad[0], 4) for x in lad[1:]]
         p["ladderSal"] = p["salary"]; hit += 1
     return hit, len(L)
+
+
+def team_adjustments(players):
+    """How much better or worse each team is playing in 2026-27 than its players' ratings say
+    (ESPN point differential, Dec 19), in points per game, shrunk toward zero. Used only in the
+    2026-27 season and only for the share of that rotation still together. Also tags each
+    player's opening team (t0) so the sim can tell."""
+    import statistics as st
+    real = {}
+    for l in open(HERE / "data/espn_standings_1219.txt"):
+        if l.startswith("#") or "|" not in l: continue
+        k, w, lo, d = l.strip().split("|"); real[k] = (int(w), int(lo), float(d))
+    for p in players: p["t0"] = p.get("team")
+    mix = {}
+    for t in real:
+        ro = sorted([p for p in players if p.get("team") == t], key=lambda p: -(p.get("rmpg") or 0))[:10]
+        w = [p.get("rmpg") or 0 for p in ro]
+        if not sum(w): continue
+        wavg = sum(p["ovr"] * x for p, x in zip(ro, w)) / sum(w)
+        top3 = sum(sorted([p["ovr"] for p in players if p.get("team") == t], reverse=True)[:3]) / 3
+        mix[t] = 0.7 * wavg + 0.3 * top3
+    ts = list(mix); xs = [mix[t] for t in ts]; ys = [real[t][2] for t in ts]
+    mx, my = st.mean(xs), st.mean(ys)
+    b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+    adj = {t: round(0.6 * (real[t][2] - (my + b * (mix[t] - mx))), 2) for t in ts}
+    return adj, round(b, 2)
+
+
+def future_classes():
+    """Real names for the 2028-2030 draft classes: 2028 from the site's own 2028 board (/2028/),
+    2029 and 2030 from NBA Draft Room's running mocks (Dec 19, 2026). Later classes are generated."""
+    import json, re
+    out = {}
+    from pathlib import Path
+    cands = [HERE.parents[1] / "2028/index.html", Path("/home/claude/gsr-draft-lab/2028/index.html")]
+    s = next(c for c in cands if c.exists()).read_text(encoding="utf-8")
+    i = s.index("const D=") + len("const D=")
+    D, _ = json.JSONDecoder().raw_decode(s[i:])
+    out["2028"] = [{"name": r["n"], "pos": r.get("pos") or "SF", "age": 19, "real": True,
+                    "college": r.get("t"), "note": (r.get("note") or "")[:200]} for r in D["rows"][:60]]
+    for yr in ("2029", "2030"):
+        rows = []
+        for item in open(HERE / f"data/ndr_{yr}.raw", encoding="utf-8").read().strip().split(";"):
+            n, pos, orig, ht = item.split("|")
+            rows.append({"name": n, "pos": pos.split("/")[0], "age": 19, "real": True, "college": orig,
+                         "note": f"{ht}, {orig}. NBA Draft Room {yr} mock, Dec 2026."})
+        out[yr] = rows
+    return out

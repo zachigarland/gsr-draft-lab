@@ -24,8 +24,20 @@ from data_step import apply_real_minutes
 print("real minutes:", apply_real_minutes(players))
 from data_step import apply_ladders
 print("salary ladders:", apply_ladders(players))
+from data_step import team_adjustments
+TEAM_ADJ, TEAM_SLOPE = team_adjustments(players)
+print("team adj slope:", TEAM_SLOPE, "range", min(TEAM_ADJ.values()), max(TEAM_ADJ.values()))
+
+# real names for the 2028-2030 classes (replaces the older research lists, drops 2031)
+from data_step import future_classes
+_fc = future_classes()
+_ri = next(i for i in DATA if L[i].startswith("const REAL_DRAFT_PROSPECTS"))
+_old = json.loads(L[_ri][L[_ri].index("=") + 1:].strip().rstrip(";"))
+_new = {"2027": _old.get("2027", []), **_fc}
+L[_ri] = "const REAL_DRAFT_PROSPECTS = " + json.dumps(_new) + ";"
+print("future classes:", {k: len(v) for k, v in _new.items()})
 print("rosters:", {k: (len(v) if isinstance(v, list) else v) for k, v in ROSTER_REPORT.items()})
-L[pi] = "const PLAYERS_SEED = " + json.dumps(players) + ";\nconst DEAD_MONEY_SEED = " + json.dumps(DEAD) + ";\nconst R2K = " + json.dumps(R2K) + ";"
+L[pi] = "const PLAYERS_SEED = " + json.dumps(players) + ";\nconst DEAD_MONEY_SEED = " + json.dumps(DEAD) + ";\nconst R2K = " + json.dumps(R2K) + ";\nconst TEAM_REAL_DIFF_2627 = " + json.dumps({l.split("|")[0]: float(l.strip().split("|")[3]) for l in open(HERE / "data/espn_standings_1219.txt") if "|" in l and not l.startswith("#")}) + ";"
 
 # ---------- head and CSS ----------
 style_start = next(i for i, l in enumerate(L) if l.strip() == "<style>")
@@ -192,5 +204,7 @@ Path(out_path).parent.mkdir(parents=True, exist_ok=True)
 import re as _re
 doc, _n = _re.subn(r"<p>Player ratings \(0-99\) are derived from real 2025-26[^<]*", "<p>Player ratings started from 2025-26 box score rates and advanced metrics, then were re-rated in December 2026 against real 2026-27 production (ESPN per-36 numbers through Dec 19), weighted by minutes played. Young players with small samples lean on draft position. Each player's shot volume, assist rate and rebound rate in the sim are also fit to his real 2026-27 per-36 line, so a high-usage scorer plays like one. Ratings are a model, not an official rating.", doc)
 assert _n == 1, "about ratings text"
+doc = doc.replace("<p>Player ratings started from 2025-26", """<p><b>Season and leagues (Dec. 19, 2026).</b> Each league has a name and a difficulty, and several can be saved in one browser. The season is 82 games in the real NBA format, the trade deadline is Feb. 4 and the sim stops for it, and prompts walk you from the deadline to the playoffs, the draft and free agency. Team strength comes from player overalls like 2K, and in 2026-27 each team also carries how far its real point differential (ESPN, Dec. 19) sits above or below what its ratings predict, for the share of that rotation still together. Trades follow the 2023 CBA salary rules, and CPU teams ask more for their three best players. Free agents can be signed all year with cap space, the mid-level exception or a minimum deal. Head coaches are the real 2026-27 coaches. The 2028 draft class comes from the Gar's Scouting Report 2028 board, 2029 and 2030 from NBA Draft Room's running mocks, and later classes are generated.</p>
+    <p>Player ratings started from 2025-26""", 1)
 Path(out_path).write_text(doc, encoding="utf-8")
 print("wrote", out_path, len(doc))

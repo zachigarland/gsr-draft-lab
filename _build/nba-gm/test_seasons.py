@@ -48,7 +48,7 @@ try:
             pg.evaluate("finishDraft(); STATE.phase='freeagency'; beginFreeAgency(); cpuFreeAgencyPass(); cpuFreeAgencyPass(); rolloverToNextSeason();")
             print(json.dumps(m)); print("  draft:", d); print("  offseason prog by age [n, mean, min, max]:", json.dumps(pg.evaluate(AGE)), round(time.time()-t0, 1), "s")
         # reload keeps the grown cap
-        cap = pg.evaluate("CBA.CAP"); pg.evaluate("saveGameNow(); Object.assign(CBA, CBA_BASE); loadGame();")
+        cap = pg.evaluate("CBA.CAP"); pg.evaluate("(async()=>{ const id=STATE.slotId; await saveGameNow(); Object.assign(CBA, CBA_BASE); await loadSlot(id); })()")
         print("cap before/after reload:", cap, pg.evaluate("CBA.CAP"))
         b.close()
 finally:
