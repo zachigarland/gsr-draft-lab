@@ -185,5 +185,8 @@ for i, l in enumerate(lines):
     lines[i] = l
 doc = "\n".join(lines)
 Path(out_path).parent.mkdir(parents=True, exist_ok=True)
+import re as _re
+doc, _n = _re.subn(r"<p>Player ratings \(0-99\) are derived from real 2025-26[^<]*", "<p>Player ratings started from 2025-26 box score rates and advanced metrics, then were re-rated in December 2026 against real 2026-27 production (ESPN per-36 numbers through Dec 19), weighted by minutes played. Young players with small samples lean on draft position. Each player's shot volume, assist rate and rebound rate in the sim are also fit to his real 2026-27 per-36 line, so a high-usage scorer plays like one. Ratings are a model, not an official rating.", doc)
+assert _n == 1, "about ratings text"
 Path(out_path).write_text(doc, encoding="utf-8")
 print("wrote", out_path, len(doc))
