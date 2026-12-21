@@ -64,7 +64,7 @@ try:
         pg.evaluate("NAV='roster'; render()")
         pg.screenshot(path=f"{OUT}/9_dark_roster.png")
         # next season rollover + mobile
-        pg.evaluate("if(STATE) STATE.flowEvent=null; render()"); pg.click("#btnRunFA"); pg.evaluate("autoFillUserRoster(); STATE.flowEvent=null; render()"); pg.click("#btnEndFA")
+        pg.evaluate("if(STATE) STATE.flowEvent=null; render()"); pg.click("#btnFASimAll"); pg.evaluate("autoFillUserRoster(); STATE.flowEvent=null; render()"); pg.click("#btnEndFA")
         print("season:", pg.evaluate("STATE.seasonLabel"))
         pg.set_viewport_size({"width": 390, "height": 844})
         pg.evaluate("NAV='dashboard'; render()")

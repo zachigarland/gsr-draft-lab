@@ -214,7 +214,7 @@ function fillAllRosters(){ STATE.teams.forEach(t=>fillRoster(t.key)); }
    28-year-old holds, a 33-year-old loses about 2.5, a 36-year-old about 5), scaled by how far a
    young player sits from his potential, with player-to-player spread. It is then converted back
    to the engine scale so box scores follow. */
-const AGE_CURVE_2K = {19:2.8,20:2.6,21:2.3,22:1.9,23:1.5,24:1.1,25:0.8,26:0.5,27:0.3,28:0.1,29:-0.3,30:-0.8,31:-1.3,32:-1.9,33:-2.5,34:-3.2,35:-4};
+const AGE_CURVE_2K = {19:2.8,20:2.6,21:2.3,22:1.9,23:1.5,24:1.1,25:0.8,26:0.5,27:0.3,28:0.1,29:-0.3,30:-0.7,31:-1.1,32:-1.6,33:-2.1,34:-2.6,35:-3.1,36:-3.6,37:-4.1,38:-4.6,39:-5.2};
 function inv2k(key, k){
   const kn = R2K[key] || R2K.ovr;
   if(k <= kn[0][1]) return kn[0][0] - (kn[0][1]-k)/0.8;
@@ -223,7 +223,9 @@ function inv2k(key, k){
 }
 function offseasonOvrChange(p){
   const k = ovr2k(p), kp = pot2k(p);
-  let base = AGE_CURVE_2K[clamp(p.age,19,35)]; if(p.age>=36) base = -5.5;
+  let base = AGE_CURVE_2K[clamp(p.age,19,39)];
+  if(base<0 && k>=84) base *= 0.7;
+  if(typeof mentorBonus==='function') base += mentorBonus(p);   // a veteran mentor helps a young player grow   // great players age more slowly (2K kept a 37-year-old Durant in the high 80s)
   if(base>0) base *= clamp((kp-k)/6, 0.2, 1.15) * (1 + (p._dev||0)*0.08); // development staff speeds growth
   const spread = p.age<=24 ? 2.2 : p.age<=30 ? 1.3 : 1.6;
   let d = base + (Math.random()+Math.random()-1)*spread;

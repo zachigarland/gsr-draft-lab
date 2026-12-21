@@ -361,7 +361,7 @@ rep("""  return {off, def, ovr:(off+def)/2, roster:rotation, fullOrder:byMin};""
   if(teamKey===STATE.userTeam) strength += DIFFICULTY_SIM_EDGE[STATE.difficulty||'medium'];
   return {off, def, ovr:strength, roster:rotation, fullOrder:byMin};""")
 rep("""function teamOverall(teamKey){""", """const TEAM_PTS_PER_OVR = 2.1;  // points of expected margin per point of team strength
-const DIFFICULTY_SIM_EDGE = {easy:1.2, medium:0, hard:-0.6};
+const DIFFICULTY_SIM_EDGE = {easy:0.8, medium:0, hard:0};
 function realFormAdj(teamKey, roster){
   if(STATE.seasonLabel!=='2026-27' || !STATE.teamAdj || !STATE.teamAdj[teamKey]) return 0;
   const ck = STATE.day+':'+(STATE.tradeVersion||0)+':'+STATE.players.length;
@@ -493,3 +493,87 @@ rep("""  const shuffled = cpuTeams.slice().sort(()=>Math.random()-0.5);
     const deal = buildCpuOfferForUser(cpuTeam);""", """  const shuffled = cpuTeams.slice().sort(()=>Math.random()-0.5);
   for(const cpuTeam of shuffled.slice(0, 6)){   // a handful of teams shop you each time, not all 29
     const deal = buildCpuOfferForUser(cpuTeam);""")
+
+# ---------- Dec 20 pass 4 ----------
+# contracts signed in the offseason start next season: the rollover at the end of free agency
+# used to count their first year as already played (a 2-year deal ran one season, rookies got 3)
+rep("""    if(p.team){
+      // contracts step up each season""", """    if(p.team && p.newDeal){ delete p.newDeal; }
+    else if(p.team){
+      // contracts step up each season""")
+rep("""  p.team = teamKey; p.salary = salary; p.years_remaining = years; p.yos += 0; p.faSeasons = 0; p.two_way = false; p.options = [];""",
+    """  p.team = teamKey; p.salary = salary; p.years_remaining = years; p.yos += 0; p.faSeasons = 0; p.two_way = false; p.options = [];
+  if(!['regular','playoffs'].includes(STATE.phase)) p.newDeal = true; else delete p.newDeal;""")
+rep("""    rookie_scale: slot.round===1, two_way: slot.round===2, years_remaining: slot.round===1 ? 4 : 2,""",
+    """    rookie_scale: slot.round===1, two_way: slot.round===2, years_remaining: slot.round===1 ? 4 : 2, newDeal: true,""")
+# morale: rookie-scale players aren't upset about rookie-scale pay until their final year, and
+# every player keeps the reasons for his mood so the profile can show them
+rep("""  const underpaid = p.salary>0 && estMkt > p.salary*1.5 && p.ovr>=70;
+  if(underpaid) target -= 20;""", """  const underpaid = p.salary>0 && estMkt > p.salary*1.5 && p.ovr>=70 && (!p.rookie_scale || p.years_remaining<=1);
+  if(underpaid) target -= (p.rookie_scale ? 8 : 15);
+  const why = [];
+  if(!inRotation && p.ovr>=68) why.push('Wants a bigger role');
+  else if(inRotation && rank<5 && !badRecord) why.push('Happy with his role');
+  if(games>=15 && wp>=0.60) why.push('Team is winning');
+  if(badRecord) why.push('Team is losing');
+  if(underpaid) why.push(p.rookie_scale ? 'Wants an extension' : 'Feels underpaid');
+  if(p.age>=30 && badRecord) why.push('Wants to win before his career ends');
+  if(p.tradeStatus==='block') why.push('Knows he is on the trade block');
+  if(p.mentor) why.push('Learning from his mentor');
+  if(p.mentee) why.push('Mentoring a young player');
+  if(p.mentor || p.mentee) target += 4;
+  p.moraleWhy = why;""")
+# lottery: the 3-2-1 rules run every year (the league votes on 2030 and later; this keeps the current
+# rules), no team's own pick can be top five three drafts in a row, and the first 16 picks of
+# round 2 go in reverse order of the lottery
+rep("""function lottery321(year){ return year>=2027 && year<=2029 && gsrReady() && !!GSR.classify; }""",
+    """function lottery321(year){ return year>=2027 && gsrReady() && !!GSR.classify; }""")
+rep("""      cl.lottery.forEach(x=>{ x.bar1 = x.t===prev; x.bar5 = false; });""",
+    """      const h = STATE.top5History || {}, y1 = h[year-1] || [], y2 = h[year-2] || [];
+      cl.lottery.forEach(x=>{ x.bar1 = x.t===prev; const gm = toGM(x.t); x.bar5 = y1.includes(gm) && y2.includes(gm); });""")
+rep("""    STATE.lastLotteryWinner = order[0];
+    return order;""", """    STATE.lastLotteryWinner = order[0];
+    (STATE.top5History ||= {})[year] = order.slice(0,5);
+    STATE.lotteryOrder16 = order.slice(0,16);
+    return order;""")
+rep("""  if(!STATE.draftOrder2) STATE.draftOrder2 = STATE.teams.slice().sort((a,b)=>winPct(a)-winPct(b) || b.losses-a.losses).map(t=>t.key);""",
+    """  if(!STATE.draftOrder2){
+    draftOrder();
+    const byRecord = STATE.teams.slice().sort((a,b)=>winPct(a)-winPct(b) || b.losses-a.losses).map(t=>t.key);
+    const lot = (STATE.lotteryOrder16 && STATE.lotteryInfo && STATE.lotteryInfo.system==='321') ? STATE.lotteryOrder16.slice().reverse() : null;
+    STATE.draftOrder2 = lot ? [...lot, ...byRecord.filter(k=>!lot.includes(k))] : byRecord;
+  }""")
+# coach gameplan: your set minutes drive both the box score and team strength
+rep("""  const hBox = [...boxFor(H.roster, 240 - hDeep.minTotal), ...hDeep.box];
+  const aBox = [...boxFor(A.roster, 240 - aDeep.minTotal), ...aDeep.box];""", """  function planBox(teamKey){
+    const gp = STATE.gameplan && STATE.gameplan[teamKey];
+    if(teamKey!==STATE.userTeam || !gp || !gp.on) return null;
+    const ros = rosterOf(teamKey).filter(p=>!(p.injuryWeeks>0) && (gp.min[p.uid]||0)>0);
+    if(ros.length<5) return null;
+    let mins = ros.map(p=>gp.min[p.uid]*noise(0.92,1.08)); const ms = sum(mins)||1;
+    mins = mins.map(m=>clamp(Math.round(m*240/ms), 1, 48));
+    return ros.map((p,i)=>{ const min = mins[i], line = statLineForMinutes(p, min); persistBoxLine(p, min, line); return {uid:p.uid, name:p.name, min, ...line}; });
+  }
+  const hBox = planBox(home) || [...boxFor(H.roster, 240 - hDeep.minTotal), ...hDeep.box];
+  const aBox = planBox(away) || [...boxFor(A.roster, 240 - aDeep.minTotal), ...aDeep.box];""")
+rep("""  const sw = rotation.reduce((s,p,i)=>s+(weights[i]||0.3),0) || 1;
+  const wavg = rotation.reduce((s,p,i)=>s+p.ovr*(weights[i]||0.3),0)/sw;""", """  const sw = rotation.reduce((s,p,i)=>s+(weights[i]||0.3),0) || 1;
+  let wavg = rotation.reduce((s,p,i)=>s+p.ovr*(weights[i]||0.3),0)/sw;
+  const gpl = STATE.gameplan && STATE.gameplan[teamKey];
+  if(teamKey===STATE.userTeam && gpl && gpl.on){
+    const ros = roster.filter(p=>!(p.injuryWeeks>0) && (gpl.min[p.uid]||0)>0), tm = ros.reduce((s,p)=>s+gpl.min[p.uid],0);
+    if(ros.length>=5 && tm>0) wavg = ros.reduce((s,p)=>s + p.ovr*gpl.min[p.uid],0)/tm;   // stars on the bench cost you
+  }""")
+# trade machine: names open the player page
+rep("""      ${playerAvatar(p,20)} ${p.name} <span class="muted small">${p.pos} · OVR ${ovr2k(p)} · ${fmtM(p.salary)}</span>""",
+    """      ${playerAvatar(p,20)} <span class="click plink" data-player="${p.uid}" title="Open player page">${p.name}</span> <span class="muted small">${p.pos} · Age ${p.age} · OVR ${ovr2k(p)} · ${fmtM(p.salary)}</span>""")
+# the profile's scouting tags become the Badges card (league2.js)
+_i = doc.index("""    ${(()=>{ const tags = playerScoutingTags(p); if(!tags.length) return ''; return `<div class="muted small" style="margin-top:10px">Scouting tags</div>""")
+_j = doc.index("})()}", _i) + len("})()}")
+doc = doc[:_i] + doc[_j:]
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + """
+/* ---------- BOOT ---------- */""")
+# after year one, stacked teams stop running away: margins past 8 points count half (keeps wins near the real 15-68 range)
+rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  let margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR;
+  if(STATE.seasonYear>1 && Math.abs(margin)>8) margin = Math.sign(margin)*(8 + (Math.abs(margin)-8)*0.5);
+  margin += homeCourt;""")

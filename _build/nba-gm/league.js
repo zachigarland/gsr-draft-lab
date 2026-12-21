@@ -7,9 +7,9 @@
 
 /* ---------- difficulty ---------- */
 const DIFFICULTY = {
-  easy:   {label:'Easy',   tradeMin:1.0,  starPremium:1.05, faAsk:0.9,  faFit:8,   note:'CPU teams take fair trades, free agents ask a little less, your team gets a small boost in the sim.'},
-  medium: {label:'Medium', tradeMin:1.1,  starPremium:1.15, faAsk:1.0,  faFit:0,   note:'CPU teams need to win the trade by their own read. Like 2K\'s default.'},
-  hard:   {label:'Hard',   tradeMin:1.22, starPremium:1.3,  faAsk:1.1,  faFit:-8,  note:'CPU teams want a clear win, protect their stars harder, and free agents are choosier. No sim help.'},
+  easy:   {label:'Easy',   tradeMin:1.0,  starPremium:1.05, pickPremium:1.0, simEdge:0.8, faAsk:0.9,  faFit:8,   note:'CPU teams take fair trades, free agents ask a little less, your team gets a small boost in the sim.'},
+  medium: {label:'Medium', tradeMin:1.1,  starPremium:1.15, pickPremium:1.2, simEdge:0, faAsk:1.0,  faFit:0,   note:'CPU teams need to win the trade by their own read. Like 2K\'s default.'},
+  hard:   {label:'Hard',   tradeMin:1.22, starPremium:1.3,  pickPremium:1.45, simEdge:0,  faAsk:1.1,  faFit:-8,  note:'CPU teams want a clear win, guard their stars and their own first-round picks, and free agents are choosier. The sim plays it straight.'},
 };
 function gameDiff(){ return DIFFICULTY[(STATE && STATE.difficulty) || 'medium']; }
 function tradeAcceptMin(){ return gameDiff().tradeMin; }
@@ -504,7 +504,7 @@ function findTradesForTarget(targetUid){
 }
 function tfCard(r){
   const info = teamInfo(r.teamB), teamA = STATE.userTeam;
-  const pl = p => `${p.name} <span class="muted small">(${ovr2k(p)})</span>`;
+  const pl = p => `<span class="click plink" data-player="${p.uid}">${p.name}</span> <span class="muted small">(${ovr2k(p)})</span>`;
   const send = [...r.giveP.map(pl), ...r.giveK.map(pk=>pickLabelUI(pk,teamA))].join(', ') || 'nothing';
   const get = [...r.getP.map(pl), ...(r.getK||[]).map(pk=>pickLabelUI(pk,r.teamB))].join(', ') || 'nothing';
   const cfg = JSON.stringify({teamB:r.teamB, giveA:r.giveP.map(p=>p.uid), giveB:r.getP.map(p=>p.uid), picksA:r.giveK.map(pk=>pk.id), picksB:(r.getK||[]).map(pk=>pk.id)});
@@ -534,10 +534,12 @@ function render(){
     if(!STATE){ root.innerHTML = renderStartScreen(); attachStartHandlers(); return; }
     if(STATE.gmSeat && STATE.gmSeat.fired){ root.innerHTML = renderFiredScreen(); attachFiredHandlers(); return; }
     VIEWTEAM = VIEWTEAM || STATE.userTeam;
+    if(typeof trackHistory==='function') trackHistory();
     BOX_REGISTRY = {}; BOX_SEQ = 0;
     root.innerHTML = renderApp() + renderFlowModal();
     attachAppHandlers();
     afterRender();
+    if(typeof afterRender2==='function') afterRender2();
     bindFlowModal();
   }catch(err){ console.error('render failed', err); showCrashScreen(err); }
 }

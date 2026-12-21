@@ -47,13 +47,29 @@ function projectedSlots(){
   return out;
 }
 function pickTradeValue(pk){
+  const ck = tradeCacheKey();
+  if(TRADE_CACHE.pvKey!==ck){ TRADE_CACHE.pvKey = ck; TRADE_CACHE.pv = {}; }
+  const mk = pk.id || (pk.year+'-'+pk.round+'-'+pk.from);
+  if(TRADE_CACHE.pv[mk]!==undefined) return TRADE_CACHE.pv[mk];
+  return (TRADE_CACHE.pv[mk] = pickTradeValueRaw(pk));
+}
+function pickTradeValueRaw(pk){
   const out = Math.max(0, pk.year-1);
   if(pk.round===2) return 0.35*Math.pow(0.92, out);
   const proj = projectedSlots()[pk.from] || 15.5;
   const reg = Math.min(1, out*0.35);                     // the further out, the more it regresses to an average pick
-  const slot = proj*(1-reg) + 15.5*reg;
-  let v = slotValue(slot) * Math.pow(0.9, out);
-  if(pk.protection && pk.protection.type==='top') v *= slot<=pk.protection.n ? 0.3 : 0.85;
+  const mean = proj*(1-reg) + 15.5*reg;
+  // a pick is a lottery ticket: price the spread of where it could land, not just its average,
+  // so an unprotected pick a few years out keeps real value (it could be No. 1)
+  const sd = 3 + 4*out;
+  let tot = 0, wsum = 0;
+  for(let s=1; s<=30; s++){
+    const w = Math.exp(-((s-mean)**2)/(2*sd*sd));
+    let v = slotValue(s);
+    if(pk.protection && pk.protection.type==='top' && s<=pk.protection.n) v = 0;   // protected: it stays home
+    tot += v*w; wsum += w;
+  }
+  let v = (tot/wsum) * Math.pow(0.93, out);
   if(pk.cond) v *= 0.8;
   return v;
 }
@@ -88,9 +104,14 @@ function contextPickMult(receiver){
 }
 // Value of a package to the team receiving it. Stacking pieces has diminishing returns: the second
 // asset counts 75%, the third 55%, and so on, so quantity never buys quality.
-function sideValue(players, picks, receiver){
+function sideValue(players, picks, receiver, giving){
+  // a team giving up its own first-round picks holds them dear whatever its timeline (and more so
+  // on harder difficulty); a team receiving picks values them by where it is
+  const pickMult = pk => giving
+    ? Math.max(1, contextPickMult(receiver)) * (pk.from===receiver && pk.round===1 ? (pk.year - STATE.seasonYear <= 1 && ['rebuilding','tanking'].includes(tradeContext(receiver).tier) ? 1.6 : 1.25) : 1) * (typeof gameDiff==='function' ? gameDiff().pickPremium : 1.2)
+    : contextPickMult(receiver);
   const vals = [...(players||[]).map(p=>playerTradeValue(p)*contextPlayerMult(p, receiver)),
-                ...(picks||[]).map(pk=>pickTradeValue(pk)*contextPickMult(receiver))].sort((a,b)=>b-a);
+                ...(picks||[]).map(pk=>pickTradeValue(pk)*pickMult(pk))].sort((a,b)=>b-a);
   const w = [1, 0.75, 0.55, 0.4, 0.3];
   return vals.reduce((s,v,i)=>s + v*(w[i]===undefined ? 0.25 : w[i]), 0);
 }
@@ -98,7 +119,7 @@ function sideValue(players, picks, receiver){
 // situation. It needs to come out ahead (CPU_TRADE_ACCEPT_MIN), and pays for extra roster spots.
 function cpuDealRatio(cpu, cpuGetsP, cpuGetsK, cpuGivesP, cpuGivesK){
   const gets = sideValue(cpuGetsP, cpuGetsK, cpu);
-  let gives = sideValue(cpuGivesP, cpuGivesK, cpu);
+  let gives = sideValue(cpuGivesP, cpuGivesK, cpu, true);
   // giving up one of its three best players costs more: teams don't move stars for value alone
   const top3 = tradeContext(cpu).top3;
   if((cpuGivesP||[]).some(p=>top3.includes(p.uid))) gives *= (typeof gameDiff==='function' ? gameDiff().starPremium : 1.15);

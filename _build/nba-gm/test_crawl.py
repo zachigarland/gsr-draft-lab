@@ -34,7 +34,7 @@ try:
         crawl("offseason")
         pg.evaluate("STATE.flowEvent=null; render()"); pg.click("#btnGoDraft"); crawl("draft")
         pg.evaluate("STATE.flowEvent=null; render()"); pg.click("#btnSimDraft"); pg.evaluate("STATE.flowEvent=null; render()"); pg.click("#btnFinishDraft"); crawl("free agency")
-        pg.evaluate("STATE.flowEvent=null; render()"); pg.click("#btnRunFA"); pg.evaluate("autoFillUserRoster(); STATE.flowEvent=null; render()"); pg.click("#btnEndFA"); crawl("season 2")
+        pg.evaluate("STATE.flowEvent=null; render()"); pg.click("#btnFASimAll"); pg.evaluate("autoFillUserRoster(); STATE.flowEvent=null; render()"); pg.click("#btnEndFA"); crawl("season 2")
         pg.evaluate("NAV='progression'; render()"); pg.screenshot(path="/home/claude/build/shots/24_progression_off.png")
         top = pg.evaluate("STATE.players.filter(p=>p.team==='BOS').sort((a,b)=>b.ovr-a.ovr).slice(0,1)[0].uid")
         pg.evaluate(f"VIEWPLAYER='{top}'; render()"); pg.screenshot(path="/home/claude/build/shots/25_profile.png")

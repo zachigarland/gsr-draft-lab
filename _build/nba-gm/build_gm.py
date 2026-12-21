@@ -18,6 +18,10 @@ players, DEAD, ROSTER_REPORT = update_players(players)
 R2K = r2k_table(players)
 from data_step import apply_ratings
 print("re-rated (2026-27 stats):", apply_ratings(players))
+# attribute display tables from the re-rated league, so a player's raised skills don't all read 96-99
+_R2Kafter = r2k_table(players)
+for _k in _R2Kafter:
+    if _k != "ovr": R2K[_k] = _R2Kafter[_k]
 from data_step import apply_tendencies
 print("tendencies (2026-27 per-36):", apply_tendencies(players))
 from data_step import apply_real_minutes
@@ -63,8 +67,8 @@ HEAD = """<!doctype html>
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="../tools/shell.js?v=20261219d" defer></script>
-<script src="../tools/tools.js?v=20261219d" defer></script>
+<script src="../tools/shell.js?v=20261219a" defer></script>
+<script src="../tools/tools.js?v=20261215c" defer></script>
 <style>"""
 body = "\n".join(L[style_end + 1:])
 assert body.lstrip().startswith('<div id="root"></div>')

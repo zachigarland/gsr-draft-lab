@@ -188,6 +188,7 @@ def apply_tendencies(players):
         p["usg"] = round(cl((w * r[0] + (1 - w) * bp * G_PTS) / bp, 0.35, 1.5), 3)
         p["astR"] = round(cl((w * r[1] + (1 - w) * ba * G_AST) / ba, 0.2, 1.4), 3)
         p["rebR"] = round(cl((w * r[2] + (1 - w) * br * G_REB) / br, 0.4, 2.2), 3)
+        p["real2627"] = {"pts36": r[0], "ast36": r[1], "reb36": r[2], "min": r[3]}
         hit += 1
     return hit, len(real)
 
@@ -203,11 +204,13 @@ def apply_real_minutes(players):
     alias = {"ronaldholland": "ronholland"}
     mp = {}
     for item in open(HERE / "data/espn_mpg_2627.raw", encoding="utf-8").read().strip().split(";"):
-        n, gp, m = item.split("|"); k = nz(n); mp[alias.get(k, k)] = float(m)
+        n, gp, m = item.split("|"); k = nz(n); mp[alias.get(k, k)] = (float(m), int(gp))
     hit = 0
     for p in players:
         m = mp.get(nz(p["name"]))
-        if m is not None: p["rmpg"] = m; hit += 1
+        if m is not None:
+            p["rmpg"] = m[0]; hit += 1
+            if p.get("real2627"): p["real2627"].update({"mpg": m[0], "gp": m[1]})
     return hit, len(mp)
 
 
