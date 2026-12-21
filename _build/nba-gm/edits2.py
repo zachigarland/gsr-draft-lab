@@ -582,3 +582,14 @@ rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  l
 rep("rookie_scale:rank<=30, two_way:rank>30", "rookie_scale:rank<=STATE.teams.length, two_way:rank>STATE.teams.length")
 rep("years_remaining: rank<=30?4:2", "years_remaining: rank<=STATE.teams.length?4:2")
 doc = doc.replace("} of 30</div>", "} of ${STATE.teams.length}</div>")
+# team direction: a team that has traded its picks away has no reason to tank (the old sign
+# pushed it toward tanking), and a team with a superstar doesn't tank or blow it up
+rep("""  const score = clamp((strength*2-1) + pickSurplus*0.15, -1, 1); // -1 full tank .. +1 full contend""",
+    """  const score = clamp((strength*2-1) - pickSurplus*0.15, -1, 1); // -1 full tank .. +1 full contend; owing picks away pushes toward competing""")
+rep("""  if(tier==='tanking' && games>=10 && recordPct>0.30) tier = 'rebuilding';
+  return Object.assign({tier, score}, TEAM_IDENTITY_LABELS[tier]);""", """  if(tier==='tanking' && games>=10 && recordPct>0.30) tier = 'rebuilding';
+  const ORDER = ['tanking','rebuilding','retooling','competitive','contending'];
+  const best = STATE.players.filter(p=>p.team===teamKey && !p.two_way).reduce((m,p)=>Math.max(m, ovr2k(p)), 0);
+  const floor = best>=93 ? 'competitive' : best>=89 ? 'retooling' : null;   // Denver with Jokic is not a tank job
+  if(floor && ORDER.indexOf(tier) < ORDER.indexOf(floor) && !(games>=30 && recordPct<0.35)) tier = floor;
+  return Object.assign({tier, score}, TEAM_IDENTITY_LABELS[tier]);""")

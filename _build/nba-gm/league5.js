@@ -15,7 +15,9 @@ function snapshotTeams(){ STATE.leagueTeams = JSON.parse(JSON.stringify(TEAMS));
 const __newGame5 = window.newGame;
 window.newGame = function(){ restoreTeams(BASE_TEAMS); const r = __newGame5.apply(this, arguments); snapshotTeams(); STATE.expansion = defaultExpansion(); return r; };
 const __norm5 = window.normalizeLoadedState;
-window.normalizeLoadedState = function(){ restoreTeams(STATE && STATE.leagueTeams ? STATE.leagueTeams : BASE_TEAMS); const r = __norm5.apply(this, arguments); if(STATE && !STATE.expansion) STATE.expansion = defaultExpansion(); return r; };
+window.normalizeLoadedState = function(){ restoreTeams(STATE && STATE.leagueTeams ? STATE.leagueTeams : BASE_TEAMS); const r = __norm5.apply(this, arguments); if(STATE && !STATE.expansion) STATE.expansion = defaultExpansion();
+  if(STATE && STATE.expansion && !STATE.expansion.done){ const lv = STATE.expansion.teams.find(t=>t.key==='LVS'); if(lv && lv.name==='Neon'){ lv.name = 'Vipers'; lv.colors = ['#1B1B1B','#2BB673']; } }
+  return r; };
 
 /* ---------- schedule for any league shape ----------
    Each team plays every team in the other conference twice. Inside the conference it plays some
@@ -255,7 +257,7 @@ function bindTrade3(){
 function defaultExpansion(){
   return {mode:'off', joinYear:4, done:false,
     teams:[{key:'SEA', abbr:'SEA', city:'Seattle', name:'SuperSonics', conf:'West', div:'Northwest', colors:['#00653A','#FFC200']},
-           {key:'LVS', abbr:'LV', city:'Las Vegas', name:'Neon', conf:'West', div:'Pacific', colors:['#1B1B1B','#C8A15A']}],
+           {key:'LVS', abbr:'LV', city:'Las Vegas', name:'Vipers', conf:'West', div:'Pacific', colors:['#1B1B1B','#2BB673']}],
     move:{key:'MEM', conf:'East', div:'Southeast'}};
 }
 function expansionDue(){ const e = STATE.expansion; return e && e.mode!=='off' && !e.done && STATE.seasonYear === e.joinYear-1; }
