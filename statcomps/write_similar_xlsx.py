@@ -72,7 +72,7 @@ lines = [
  'Class year is counted from the player\'s first Division I season in the data. Junior college transfers and players from outside D1 count as freshmen in their first D1 season.',
  'NBA careers are matched by name, and only to NBA careers that start after the college season.',
  'International prospects have no college season, so they have no matches (see the Prospects tab).',
- 'Prospect stats are 2026-27 games through Dec 14.',
+ 'Prospect stats are 2026-27 games through Dec 20.',
 ]
 for l in lines: h.append([l])
 h['A1'].font = Font(bold=True); h['A11'].font = Font(bold=True)
