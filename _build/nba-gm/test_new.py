@@ -31,7 +31,14 @@ try:
     n=0
     while pg.query_selector("#btnPlayoffGame") and n<40: clr(pg); pg.click("#btnPlayoffGame"); n+=1
     print("playoff game clicks:", n, "round", pg.evaluate("STATE.playoffs.round"))
-    clr(pg); pg.click("#btnGoOffseason"); clr(pg); pg.click("#btnGoDraft"); pg.wait_for_timeout(200)
+    clr(pg); pg.click("#btnGoOffseason")
+    pg.evaluate("STATE.flowEvent=null; NAV='meetings'; render()"); pg.click('[data-vote="0:y"]'); pg.screenshot(path=f"{OUT}/n_meet.png")
+    pg.evaluate("NAV='roster'; RATINGS_VIEW=true; render()"); pg.screenshot(path=f"{OUT}/n_ratings.png", full_page=True)
+    pg.evaluate("(()=>{const y=rosterOf('CHI').find(p=>p.age<=22); const m=rosterOf('CHI').filter(p=>p.age>=29).sort((a,b)=>b.ovr-a.ovr)[0]; y.mentor=m.uid; m.mentee=y.uid; VIEWPLAYER=y.uid; render();})()"); pg.screenshot(path=f"{OUT}/n_mentor.png", full_page=True)
+    pg.evaluate("VIEWPLAYER=null; render()")
+    clr(pg); pg.click("#btnGoDraft"); pg.wait_for_timeout(200)
+    pg.evaluate("NAV='playoffs'; render()"); pg.screenshot(path=f"{OUT}/n_bracket.png", full_page=True)
+    pg.evaluate("NAV='cup'; render()"); pg.screenshot(path=f"{OUT}/n_cup.png", full_page=True)
     print("lottery16:", pg.evaluate("(STATE.lotteryOrder16||[]).length"), pg.evaluate("JSON.stringify(Object.keys(STATE.top5History||{}))"))
     clr(pg)
     if pg.query_selector("#btnDraftNext"): pg.click("#btnDraftNext"); print("picks made after Next Pick:", pg.evaluate("STATE.draftLive.idx"))

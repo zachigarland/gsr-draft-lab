@@ -48,7 +48,7 @@ function chemTarget(tk){
   const cont = rot.length ? rot.filter(p=>seasonsWith(p)>=1).length / rot.length : 0.6;
   const mor = rot.length ? rot.reduce((s,p)=>s + (p.morale ?? 70), 0)/rot.length : 70;
   let v = 50 + (cont - 0.6)*40 + (mor - 70)*0.5;
-  if(g>=5) v += (t.wins/g - 0.5)*50;
+  if(g>=5) v += (t.wins/g - 0.5)*30;
   if(tk===STATE.userTeam) v += ((STATE.gmTrust ?? 50) - 50)*0.15;
   return clamp(v, 5, 98);
 }
@@ -62,8 +62,8 @@ window.teamOverall = function(tk){
   const r = __teamOverall3.apply(this, arguments);
   if(!STATE || !STATE.chem || !r) return r;
   // year one is already tuned to each team's real 2026-27 results, so chemistry counts half and duos start in year two
-  let adj = (chemOf(tk) - 50)/50 * 0.9 * (STATE.seasonYear>1 ? 1 : 0.5);
-  if(STATE.seasonYear>1 && (STATE.phase==='regular' || STATE.phase==='playoffs')) adj += Math.min(1, teamDuos(tk).length*0.5);
+  let adj = (chemOf(tk) - 50)/50 * 0.6 * (STATE.seasonYear>1 ? 1 : 0.5);
+  if(STATE.seasonYear>1 && (STATE.phase==='regular' || STATE.phase==='playoffs')) adj += Math.min(0.8, teamDuos(tk).length*0.4);
   r.ovr += adj; r.chemAdj = adj;
   return r;
 };
