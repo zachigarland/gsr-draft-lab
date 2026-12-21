@@ -33,9 +33,9 @@ x['ts'] = x.points / (2 * (x.field_goals_attempted + 0.44 * x.free_throws_attemp
 x['tpr'] = x.three_point_field_goals_attempted / fga
 x['ftr'] = x.free_throws_attempted / fga
 x['ftp'] = (x.free_throws_made + 7) / (x.free_throws_attempted + 10)
-x['tpp'] = (x.three_point_field_goals_made + 10) / (x.three_point_field_goals_attempted + 30)
+x['tpp'] = (x.three_point_field_goals_made + 5) / (x.three_point_field_goals_attempted + 15)
 F = ['pts40', 'reb40', 'ast40', 'stl40', 'blk40', 'tov40', 'ts', 'tpr', 'ftr', 'ftp', 'tpp']
-WT = dict(pts40=1.0, reb40=1.0, ast40=1.2, stl40=.8, blk40=.9, tov40=.5, ts=1.0, tpr=.9, ftr=.6, ftp=.7, tpp=.6)
+WT = dict(pts40=1.0, reb40=1.2, ast40=1.2, stl40=1.4, blk40=1.3, tov40=.5, ts=1.0, tpr=.9, ftr=.6, ftp=.7, tpp=1.4)
 for s, g in x.groupby('season'):
     ref = g[g.minutes >= (150 if s == CUR else 400)]
     for c in F:
@@ -117,7 +117,9 @@ for p in board:
         out[p['name']] = dict(rank=p['rank'], team=p['team'], cls=p['cls'], ht=p['ht'], pos=p['pos'], none=True); continue
     r = row.sort_values('minutes').iloc[-1]
     ht = inches(p.get('ht')); yr = CLS.get(p.get('cls'), int(r.yr))
-    cand = pool[(pool.yr.clip(upper=4) == min(yr, 4)) & ((pool.height - ht).abs() <= 2)] if ht else pool[pool.yr == yr]
+    same = pool[pool.yr.clip(upper=4) == min(yr, 4)]
+    cand = same[(same.height - ht).abs() <= 1] if ht else same
+    if ht and len(cand) < 150: cand = same[(same.height - ht).abs() <= 2]
     zc = [c + '_z' for c in F]
     if pd.notna(r.sos_pct):
         for band in (15, 25, 40):
@@ -126,7 +128,8 @@ for p in board:
         cand = near
     d = sum(WT[c] * (cand[c + '_z'] - r[c + '_z']) ** 2 for c in F)
     if pd.notna(r.sos_z): d = d + 1.5 * (cand.sos_z - r.sos_z) ** 2
-    cand = cand.assign(dist=np.sqrt(d / (sum(WT.values()) + 1.5))).dropna(subset=['dist']).sort_values('dist')
+    if ht: d = d + 1.0 * (cand.height - ht) ** 2
+    cand = cand.assign(dist=np.sqrt(d / (sum(WT.values()) + 2.5))).dropna(subset=['dist']).sort_values('dist')
     cand['nba'] = [career(n, se, a) is not None for n, se, a in zip(cand['name'], cand.season, cand.athlete_id)]
     top25 = cand.head(25); hit = int(top25.nba.sum())
 
