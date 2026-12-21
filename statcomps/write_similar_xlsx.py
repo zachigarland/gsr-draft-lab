@@ -12,7 +12,7 @@ hdr = PatternFill('solid', fgColor='F3F3F3')
 wb = Workbook(); ws = wb.active; ws.title = 'Similar seasons'
 H = ['Board rank', 'Prospect', '#', 'Player', 'Similarity', 'Season', 'College', 'Schedule pctile', 'Team pctile', 'Class', 'Age', 'Ht',
      'PTS', 'REB', 'AST', 'STL', 'BLK', 'TOV', 'FG%', '3P%', '3PA', 'FT%', 'TS%', 'MPG', 'G',
-     'NBA result', 'NBA G', 'NBA PPG', 'NBA MPG', 'Best NBA PPG']
+     'Draft', 'NBA result', 'NBA G', 'NBA MPG', 'NBA PPG', 'NBA RPG', 'NBA APG', 'NBA SPG', 'NBA BPG', 'NBA FG%', 'NBA 3P%', 'NBA FT%', 'Best NBA PPG']
 ws.append(H)
 def res(c):
     if c['nba']: return 'Reached NBA'
@@ -23,11 +23,12 @@ for name, v in sorted(d.items(), key=lambda kv: kv[1]['rank']):
     me = v['me']
     ws.append([v['rank'], name, 'Now', f"{name} (this season)", None, '2026-27', v['team'], me.get('sos_pct'), me.get('team_pct'), v['cls'], ages.get(name), v['ht'],
                me['pts'], me['reb'], me['ast'], me['stl'], me['blk'], me['tov'], me['fg'], me['tp'], me['tpa'], me['ft'], me['ts'], me['mpg'], me['gp'],
-               None, None, None, None, None])
+               ] + [None] * 13)
     for i, c in enumerate(v['comps'], 1):
         ws.append([v['rank'], name, i, c['name'], c['sim'], c['season'], c['team'], c.get('sos_pct'), c.get('team_pct'), CL[c['yr']], c.get('age'), c['ht'],
                    c['pts'], c['reb'], c['ast'], c['stl'], c['blk'], c['tov'], c['fg'], c['tp'], c['tpa'], c['ft'], c['ts'], c['mpg'], c['gp'],
-                   res(c), c['nba_g'] or None, c['nba_ppg'], c['nba_mpg'], c['nba_best']]); n += 1
+                   c['draft'], res(c), c['nba_g'] or None, c['nba_mpg'], c['nba_ppg'], c.get('nba_rpg'), c.get('nba_apg'), c.get('nba_spg'), c.get('nba_bpg'),
+                   c.get('nba_fg'), c.get('nba_tp'), c.get('nba_ft'), c['nba_best']]); n += 1
 for c in ws[1]: c.fill = hdr
 for row in ws.iter_rows(min_row=2):
     if row[2].value == 'Now':
@@ -61,6 +62,7 @@ lines = [
  'Similarity is 0 to 100. Above 75 is a close statistical match. Below 60 means nobody in the pool looks much like him.',
  'Schedule pctile: how strong the team\'s opponents were that season, from 0 (weakest in D1) to 100 (toughest), rated from every game score with a margin-of-victory model adjusted for opponent and home court. Team pctile: how good the team itself was, on the same scale.',
  'For prospects, schedule and team strength use their team\'s full 2025-26 season, because December schedules are mostly non-conference games.',
+ 'Draft: year and pick number (2015 #2). Undrafted = never picked. Still in college = still playing college ball this season. NBA stats are career per-game averages through Dec 2026, and percentages are career makes over attempts.',
  'NBA result: Reached NBA = played at least one NBA game (careers through Dec 2026). Too early = the season was 2024-25 or 2025-26 and the player has no NBA games yet. No NBA games = an older season with no NBA career.',
  '',
  'Data flags',
@@ -73,7 +75,7 @@ lines = [
  'Prospect stats are 2026-27 games through Dec 14.',
 ]
 for l in lines: h.append([l])
-h['A1'].font = Font(bold=True); h['A10'].font = Font(bold=True)
+h['A1'].font = Font(bold=True); h['A11'].font = Font(bold=True)
 h.column_dimensions['A'].width = 140
 for r in h.iter_rows():
     for c in r: c.alignment = Alignment(wrap_text=True, vertical='top')

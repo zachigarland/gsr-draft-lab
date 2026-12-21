@@ -40,7 +40,17 @@ for s, g in x.groupby('season'):
     ref = g[g.minutes >= (150 if s == CUR else 400)]
     for c in F:
         x.loc[g.index, c + '_z'] = (g[c] - ref[c].mean()) / ref[c].std()
-x = x.join(core[['height', 'draft_selection', 'date_of_birth']], on='athlete_id')
+x = x.join(core[['height', 'date_of_birth']], on='athlete_id')
+_c = pd.read_parquet(D + 'core_all.parquet').dropna(subset=['draft_selection']).drop_duplicates('athlete_id').set_index('athlete_id')
+x = x.join(_c[['draft_year', 'draft_selection']], on='athlete_id')
+DR = {}
+for d in json.load(open(D + 'drafts_2022_2026.json')): DR.setdefault(norm(d['name']), []).append((d['year'], d['pick']))
+STILL = set(x[x.season == CUR].athlete_id)
+def draft(c):
+    if pd.notna(c.draft_selection) and pd.notna(c.draft_year) and c.draft_year >= c.season: return int(c.draft_year), int(c.draft_selection)
+    for y, p in DR.get(norm(c['name']), []):
+        if y >= c.season: return y, p
+    return None
 dob = pd.to_datetime(x.date_of_birth, errors='coerce', utc=True)
 x['age'] = (pd.to_datetime(x.season.astype(str) + '-06-25', utc=True) - dob).dt.days / 365.25
 ts = pd.read_parquet(D + 'team_strength.parquet')
@@ -58,14 +68,19 @@ for se, g in x.groupby('season'):
 # NBA outcome per athlete
 # NBA careers keyed by normalized name (college and NBA ids differ for older players)
 nba['k'] = nba.name.map(norm)
-nc = nba.groupby('k').agg(g=('gp', 'sum'), mins=('minutes', 'sum'), pts=('points', 'sum'), first=('season', 'min'))
+nc = nba.groupby('k').agg(g=('gp', 'sum'), mins=('minutes', 'sum'), pts=('points', 'sum'), first=('season', 'min'),
+    reb=('rebounds', 'sum'), ast=('assists', 'sum'), stl=('steals', 'sum'), blk=('blocks', 'sum'),
+    fgm=('field_goals_made', 'sum'), fga=('field_goals_attempted', 'sum'), tpm=('three_point_field_goals_made', 'sum'),
+    tpa=('three_point_field_goals_attempted', 'sum'), ftm=('free_throws_made', 'sum'), fta=('free_throws_attempted', 'sum'))
 best = nba.assign(ppg=nba.points / nba.gp).query('gp>=40').groupby('k').ppg.max()
 nc['ppg'] = nc.pts / nc.g; nc['mpg'] = nc.mins / nc.g; nc['best'] = best
-def career(name, season):
+LASTCOL = None
+def career(name, season, aid=None):
     k = norm(name)
     if k not in nc.index: return None
     r = nc.loc[k]
     if r['first'] < season: return None          # same name, different (older) player
+    if aid is not None and LASTCOL is not None and aid in LASTCOL.index and r['first'] > LASTCOL[aid] + 2: return None  # same name, NBA career starts too late to be him
     return r
 def outcome(name, season):
     r = career(name, season)
@@ -73,6 +88,7 @@ def outcome(name, season):
     b = r.best if pd.notna(r.best) else r.ppg
     return f"NBA {int(r.g)} g, {r.ppg:.1f} ppg, {r.mpg:.0f} mpg (best {b:.1f})"
 
+LASTCOL = x.groupby('athlete_id').season.max()
 pool = x[(x.season >= 2007) & (x.season < CUR) & (x.minutes >= 400) & x.height.notna() & x.sos_pct.notna()].copy()
 # 2006-07 to 2008-09: class year rests on 2004-05 and 2005-06 data, which miss some games, so drop
 # "freshmen" and "sophomores" whose known draft-night age is too old for that class
@@ -111,7 +127,7 @@ for p in board:
     d = sum(WT[c] * (cand[c + '_z'] - r[c + '_z']) ** 2 for c in F)
     if pd.notna(r.sos_z): d = d + 1.5 * (cand.sos_z - r.sos_z) ** 2
     cand = cand.assign(dist=np.sqrt(d / (sum(WT.values()) + 1.5))).dropna(subset=['dist']).sort_values('dist')
-    cand['nba'] = [career(n, se) is not None for n, se in zip(cand['name'], cand.season)]
+    cand['nba'] = [career(n, se, a) is not None for n, se, a in zip(cand['name'], cand.season, cand.athlete_id)]
     top25 = cand.head(25); hit = int(top25.nba.sum())
 
     res = []
@@ -120,7 +136,7 @@ for p in board:
         sim = max(0, round(100 - c.dist * 40))
         gp = c.gp; pg = lambda k: round(c[k] / gp, 1)
         pct = lambda m_, a_: round(c[m_] / c[a_] * 100, 1) if c[a_] else None
-        cr = career(c['name'], c.season)
+        cr = career(c['name'], c.season, c.athlete_id)
         res.append(dict(name=c['name'], team=c.team, season=f"{c.season-1}-{str(c.season)[2:]}", yr=int(c.yr), ht=hs, gp=int(gp),
             mpg=round(c.minutes / gp, 1), pts=pg('points'), reb=pg('rebounds'), ast=pg('assists'), stl=pg('steals'), blk=pg('blocks'), tov=pg('turnovers'),
             fg=pct('field_goals_made', 'field_goals_attempted'), tp=pct('three_point_field_goals_made', 'three_point_field_goals_attempted'),
@@ -128,7 +144,12 @@ for p in board:
             nba=bool(cr is not None), nba_g=int(cr.g) if cr is not None else 0, nba_ppg=round(cr.ppg, 1) if cr is not None else None,
             nba_mpg=round(cr.mpg, 1) if cr is not None else None, nba_best=round(cr.best, 1) if cr is not None and pd.notna(cr.best) else None, sim=sim,
             sos_pct=int(c.sos_pct) if pd.notna(c.sos_pct) else None, team_pct=int(c.rating_pct) if pd.notna(c.rating_pct) else None,
-            age=round(c.age, 1) if pd.notna(c.age) else None))
+            age=round(c.age, 1) if pd.notna(c.age) else None,
+            draft=(lambda dr: f"{dr[0]} #{dr[1]}" if dr else ('Still in college' if c.athlete_id in STILL else 'Undrafted'))(draft(c)),
+            draft_pick=(draft(c) or (None, None))[1],
+            **({} if cr is None else dict(nba_rpg=round(cr.reb / cr.g, 1), nba_apg=round(cr.ast / cr.g, 1), nba_spg=round(cr.stl / cr.g, 1),
+                nba_bpg=round(cr.blk / cr.g, 1), nba_fg=round(cr.fgm / cr.fga * 100, 1) if cr.fga else None,
+                nba_tp=round(cr.tpm / cr.tpa * 100, 1) if cr.tpa else None, nba_ft=round(cr.ftm / cr.fta * 100, 1) if cr.fta else None))))
     pr = r; gp = pr.gp
     me = dict(pts=round(pr.points/gp,1), reb=round(pr.rebounds/gp,1), ast=round(pr.assists/gp,1), stl=round(pr.steals/gp,1), blk=round(pr.blocks/gp,1),
               tov=round(pr.turnovers/gp,1), fg=round(pr.field_goals_made/max(pr.field_goals_attempted,1)*100,1),
