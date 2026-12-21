@@ -542,6 +542,7 @@ function render(){
     if(typeof afterRender2==='function') afterRender2();
     if(typeof afterRender3==='function') afterRender3();
     if(typeof afterRender4==='function') afterRender4();
+    if(typeof afterRender5==='function') afterRender5();
     bindFlowModal();
   }catch(err){ console.error('render failed', err); showCrashScreen(err); }
 }

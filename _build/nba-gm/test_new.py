@@ -12,6 +12,9 @@ try:
     pg.evaluate("HELP_OPEN=false; DIFFICULTY_KEY='hard'; STATE.difficulty='hard'; render()")
     pg.evaluate("NAV='dashboard'; render()"); pg.screenshot(path=f"{OUT}/n_dash.png")
     pg.evaluate("NAV='frontoffice'; render()"); pg.screenshot(path=f"{OUT}/n_fo.png")
+    pg.evaluate("NAV='trade3'; render()"); pg.click('#t3add'); pg.screenshot(path=f"{OUT}/n_trade3.png")
+    pg.evaluate("NAV='customize'; render()"); pg.click('input[name=expmode][value=real]'); pg.click('#expSave'); pg.screenshot(path=f"{OUT}/n_custom.png", full_page=True)
+    print("expansion:", pg.evaluate("JSON.stringify([STATE.expansion.mode, STATE.expansion.joinYear])"))
     clr(pg); pg.click("#btnPlayNext"); print("after 1 game:", pg.evaluate("(t=>t.wins+'-'+t.losses)(STATE.teams.find(t=>t.key==='CHI'))"), pg.evaluate("TOAST"))
     clr(pg); pg.click("#btnPlayNext"); print("after 2:", pg.evaluate("(t=>t.wins+'-'+t.losses)(STATE.teams.find(t=>t.key==='CHI'))"))
     # gameplan

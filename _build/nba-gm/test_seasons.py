@@ -44,7 +44,7 @@ try:
             pg.evaluate("""if(!STATE.awardsComputedThisSeason) computeSeasonAwards(); STATE.phase='playoffs'; seedPlayoffs(); resolvePlayInAndSeedBracket();
               let k=0; while(STATE.playoffs.round<=4 && k<10){ advancePlayoffRound(); k++; }
               STATE.phase='offseason'; evaluateGMSeat(); STATE.phase='draft'; generateDraftClass(); startLiveDraft(); simDraftPicks(false);""")
-            d = pg.evaluate("[STATE.draftSource.type, STATE.draftLive.picks.slice(0,3).map(x=>x.team+' '+x.name+' '+ovr2k(STATE.players.find(p=>p.uid===x.uid))+'/'+pot2k(STATE.players.find(p=>p.uid===x.uid))).join(' | '), STATE.lotteryInfo.system]")
+            d = pg.evaluate("[STATE.draftSource.type, STATE.draftLive.picks.filter(x=>x.uid).slice(0,3).map(x=>x.team+' '+x.name+' '+ovr2k(STATE.players.find(p=>p.uid===x.uid))+'/'+pot2k(STATE.players.find(p=>p.uid===x.uid))).join(' | '), STATE.lotteryInfo.system]")
             pg.evaluate("finishDraft(); STATE.phase='freeagency'; beginFreeAgency(); cpuFreeAgencyPass(); cpuFreeAgencyPass(); rolloverToNextSeason();")
             print(json.dumps(m)); print("  draft:", d); print("  offseason prog by age [n, mean, min, max]:", json.dumps(pg.evaluate(AGE)), round(time.time()-t0, 1), "s")
         # reload keeps the grown cap

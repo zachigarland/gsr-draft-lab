@@ -571,9 +571,14 @@ rep("""      ${playerAvatar(p,20)} ${p.name} <span class="muted small">${p.pos} 
 _i = doc.index("""    ${(()=>{ const tags = playerScoutingTags(p); if(!tags.length) return ''; return `<div class="muted small" style="margin-top:10px">Scouting tags</div>""")
 _j = doc.index("})()}", _i) + len("})()}")
 doc = doc[:_i] + doc[_j:]
-rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + """
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + """
 /* ---------- BOOT ---------- */""")
 # after year one, stacked teams stop running away: margins past 8 points count half (keeps wins near the real 15-68 range)
 rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  let margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR;
-  if(STATE.seasonYear>1 && Math.abs(margin)>8) margin = Math.sign(margin)*(8 + (Math.abs(margin)-8)*0.5);
+  if(STATE.seasonYear>1 && Math.abs(margin)>7) margin = Math.sign(margin)*(7 + (Math.abs(margin)-7)*0.4);
   margin += homeCourt;""")
+
+# any league size (expansion): first-round count and "of N" ranks follow the number of teams
+rep("rookie_scale:rank<=30, two_way:rank>30", "rookie_scale:rank<=STATE.teams.length, two_way:rank>STATE.teams.length")
+rep("years_remaining: rank<=30?4:2", "years_remaining: rank<=STATE.teams.length?4:2")
+doc = doc.replace("} of 30</div>", "} of ${STATE.teams.length}</div>")

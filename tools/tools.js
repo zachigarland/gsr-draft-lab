@@ -81,7 +81,8 @@ GSR.STATUS = {releg:"Relegated (3 worst)", out:"Missed play-in", pi910:"Play-in 
 
 GSR.drawLottery = function(lot, rng = Math.random){
   let rem = lot.slice(); const order = [];
-  for(let k=1;k<=16;k++){
+  const N = lot.length; // 16 in a 30-team league; more after expansion
+  for(let k=1;k<=N;k++){
     let pool = rem;
     const r = rem.filter(x=>x.status==="releg");
     if(k<=12 && r.length>0 && r.length >= 12-k+1) pool = r;
