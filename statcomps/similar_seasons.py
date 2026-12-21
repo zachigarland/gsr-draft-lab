@@ -115,7 +115,7 @@ for p in board:
     top25 = cand.head(25); hit = int(top25.nba.sum())
 
     res = []
-    for _, c in cand.head(10).iterrows():
+    for _, c in cand.head(20).iterrows():
         h = int(c.height); hs = f"{h//12}'{h%12}\""
         sim = max(0, round(100 - c.dist * 40))
         gp = c.gp; pg = lambda k: round(c[k] / gp, 1)

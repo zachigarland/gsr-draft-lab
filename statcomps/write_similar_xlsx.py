@@ -56,7 +56,7 @@ h = wb.create_sheet('How it works')
 lines = [
  'How the similar seasons are found',
  'Pool: every Division I season from 2006-07 through 2025-26 with at least 400 minutes, players who made the NBA and players who did not (ESPN box scores via sportsdataverse).',
- 'A prospect is only compared with players in the same class year, within 2 inches of his listed height, and with a similar schedule strength (within 15 percentile points, widened to 25 or 40 only when fewer than 25 seasons qualify).',
+ 'A prospect is only compared with players in the same class year, within 2 inches of his listed height, and with a similar schedule strength (within 15 percentile points, widened to 25 or 40 only when fewer than 25 seasons qualify). The 20 closest seasons are listed for each prospect.',
  'Similarity uses per-40 points, rebounds, assists, steals, blocks and turnovers, plus true shooting, 3-point attempt rate, free throw rate, FT%, 3P% and schedule strength. Each stat is compared against that season\'s players, so eras line up.',
  'Similarity is 0 to 100. Above 75 is a close statistical match. Below 60 means nobody in the pool looks much like him.',
  'Schedule pctile: how strong the team\'s opponents were that season, from 0 (weakest in D1) to 100 (toughest), rated from every game score with a margin-of-victory model adjusted for opponent and home court. Team pctile: how good the team itself was, on the same scale.',
