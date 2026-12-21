@@ -13,7 +13,7 @@ D = '/home/claude/work/statcomps/'
 URL = 'https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_player_boxscores/player_box_{}.parquet'
 COLS = ['game_id', 'season', 'team_id', 'team_location', 'home_away', 'team_score', 'opponent_team_id', 'opponent_team_score']
 rows = []
-for yr in range(2010, 2028):
+for yr in range(2006, 2028):
     f = f'/tmp/pb{yr}.parquet'
     if not os.path.exists(f) or yr == 2027:
         urllib.request.urlretrieve(URL.format(yr), f)

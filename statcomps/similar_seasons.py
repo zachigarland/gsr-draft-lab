@@ -40,7 +40,9 @@ for s, g in x.groupby('season'):
     ref = g[g.minutes >= (150 if s == CUR else 400)]
     for c in F:
         x.loc[g.index, c + '_z'] = (g[c] - ref[c].mean()) / ref[c].std()
-x = x.join(core[['height', 'draft_selection']], on='athlete_id')
+x = x.join(core[['height', 'draft_selection', 'date_of_birth']], on='athlete_id')
+dob = pd.to_datetime(x.date_of_birth, errors='coerce', utc=True)
+x['age'] = (pd.to_datetime(x.season.astype(str) + '-06-25', utc=True) - dob).dt.days / 365.25
 ts = pd.read_parquet(D + 'team_strength.parquet')
 x = x.merge(ts[['season', 'team', 'sos', 'sos_pct', 'rating_pct']], on=['season', 'team'], how='left')
 # prospects: December schedules are mostly non-conference, so use the team's full 2025-26 schedule strength
@@ -71,7 +73,11 @@ def outcome(name, season):
     b = r.best if pd.notna(r.best) else r.ppg
     return f"NBA {int(r.g)} g, {r.ppg:.1f} ppg, {r.mpg:.0f} mpg (best {b:.1f})"
 
-pool = x[(x.season >= 2010) & (x.season < CUR) & (x.minutes >= 400) & x.height.notna() & x.sos_pct.notna()].copy()  # 2010+: class year is countable
+pool = x[(x.season >= 2007) & (x.season < CUR) & (x.minutes >= 400) & x.height.notna() & x.sos_pct.notna()].copy()
+# 2006-07 to 2008-09: class year rests on 2004-05 and 2005-06 data, which miss some games, so drop
+# "freshmen" and "sophomores" whose known draft-night age is too old for that class
+old = (pool.season <= 2009) & pool.age.notna() & (((pool.yr == 1) & (pool.age > 20.5)) | ((pool.yr == 2) & (pool.age > 21.5)))
+pool = pool[~old]
 cur = x[(x.season == CUR) & (x.minutes >= 100)].copy(); cur['k'] = cur.name.map(norm)
 
 CLS = {'Fr': 1, 'So': 2, 'Jr': 3, 'Sr': 4, 'Gr': 4}
@@ -121,7 +127,8 @@ for p in board:
             tpa=round(c.three_point_field_goals_attempted / gp, 1), ft=pct('free_throws_made', 'free_throws_attempted'), ts=round(c.ts * 100, 1),
             nba=bool(cr is not None), nba_g=int(cr.g) if cr is not None else 0, nba_ppg=round(cr.ppg, 1) if cr is not None else None,
             nba_mpg=round(cr.mpg, 1) if cr is not None else None, nba_best=round(cr.best, 1) if cr is not None and pd.notna(cr.best) else None, sim=sim,
-            sos_pct=int(c.sos_pct) if pd.notna(c.sos_pct) else None, team_pct=int(c.rating_pct) if pd.notna(c.rating_pct) else None))
+            sos_pct=int(c.sos_pct) if pd.notna(c.sos_pct) else None, team_pct=int(c.rating_pct) if pd.notna(c.rating_pct) else None,
+            age=round(c.age, 1) if pd.notna(c.age) else None))
     pr = r; gp = pr.gp
     me = dict(pts=round(pr.points/gp,1), reb=round(pr.rebounds/gp,1), ast=round(pr.assists/gp,1), stl=round(pr.steals/gp,1), blk=round(pr.blocks/gp,1),
               tov=round(pr.turnovers/gp,1), fg=round(pr.field_goals_made/max(pr.field_goals_attempted,1)*100,1),

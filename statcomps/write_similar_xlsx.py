@@ -5,11 +5,12 @@ from openpyxl.styles import Font, PatternFill, Alignment
 
 D = '/home/claude/work/statcomps/'
 d = json.load(open(D + 'similar_seasons.json'))
+ages = {p['name']: p.get('age') for p in json.load(open('/home/claude/work/board_current.json'))}
 CL = {1: 'Fr', 2: 'So', 3: 'Jr', 4: 'Sr+'}
 hdr = PatternFill('solid', fgColor='F3F3F3')
 
 wb = Workbook(); ws = wb.active; ws.title = 'Similar seasons'
-H = ['Board rank', 'Prospect', '#', 'Player', 'Similarity', 'Season', 'College', 'Schedule pctile', 'Team pctile', 'Class', 'Ht',
+H = ['Board rank', 'Prospect', '#', 'Player', 'Similarity', 'Season', 'College', 'Schedule pctile', 'Team pctile', 'Class', 'Age', 'Ht',
      'PTS', 'REB', 'AST', 'STL', 'BLK', 'TOV', 'FG%', '3P%', '3PA', 'FT%', 'TS%', 'MPG', 'G',
      'NBA result', 'NBA G', 'NBA PPG', 'NBA MPG', 'Best NBA PPG']
 ws.append(H)
@@ -20,11 +21,11 @@ n = 0
 for name, v in sorted(d.items(), key=lambda kv: kv[1]['rank']):
     if v.get('none'): continue
     me = v['me']
-    ws.append([v['rank'], name, 'Now', f"{name} (this season)", None, '2026-27', v['team'], me.get('sos_pct'), me.get('team_pct'), v['cls'], v['ht'],
+    ws.append([v['rank'], name, 'Now', f"{name} (this season)", None, '2026-27', v['team'], me.get('sos_pct'), me.get('team_pct'), v['cls'], ages.get(name), v['ht'],
                me['pts'], me['reb'], me['ast'], me['stl'], me['blk'], me['tov'], me['fg'], me['tp'], me['tpa'], me['ft'], me['ts'], me['mpg'], me['gp'],
                None, None, None, None, None])
     for i, c in enumerate(v['comps'], 1):
-        ws.append([v['rank'], name, i, c['name'], c['sim'], c['season'], c['team'], c.get('sos_pct'), c.get('team_pct'), CL[c['yr']], c['ht'],
+        ws.append([v['rank'], name, i, c['name'], c['sim'], c['season'], c['team'], c.get('sos_pct'), c.get('team_pct'), CL[c['yr']], c.get('age'), c['ht'],
                    c['pts'], c['reb'], c['ast'], c['stl'], c['blk'], c['tov'], c['fg'], c['tp'], c['tpa'], c['ft'], c['ts'], c['mpg'], c['gp'],
                    res(c), c['nba_g'] or None, c['nba_ppg'], c['nba_mpg'], c['nba_best']]); n += 1
 for c in ws[1]: c.fill = hdr
@@ -33,9 +34,9 @@ for row in ws.iter_rows(min_row=2):
         for c in row: c.font = Font(bold=True)
 ws.freeze_panes = 'C2'
 ws.auto_filter.ref = f"A1:{ws.cell(1, len(H)).column_letter}{ws.max_row}"
-for k, w in dict(A=8, B=22, C=5, D=26, E=9, F=9, G=18, H=10, I=9, J=6, K=6).items(): ws.column_dimensions[k].width = w
-for col in ['L','M','N','O','P','Q','R','S','T','U','V','W','X','Z','AA','AB','AC']: ws.column_dimensions[col].width = 7
-ws.column_dimensions['Y'].width = 14
+for k, w in dict(A=8, B=22, C=5, D=26, E=9, F=9, G=18, H=10, I=9, J=6, K=6, L=6).items(): ws.column_dimensions[k].width = w
+for col in ['M','N','O','P','Q','R','S','T','U','V','W','X','Y','AA','AB','AC','AD']: ws.column_dimensions[col].width = 7
+ws.column_dimensions['Z'].width = 14
 
 p = wb.create_sheet('Prospects')
 p.append(['Board rank', 'Prospect', 'Team', 'Schedule pctile', 'Class', 'Ht', 'Pos', 'PTS', 'REB', 'AST', 'STL', 'BLK', 'FG%', '3P%', '3PA', 'FT%', 'TS%', 'G',
@@ -54,7 +55,7 @@ for k, w in dict(A=8, B=22, C=16, D=10, E=6, F=6, G=8, S=14, T=48).items(): p.co
 h = wb.create_sheet('How it works')
 lines = [
  'How the similar seasons are found',
- 'Pool: every Division I season from 2009-10 through 2025-26 with at least 400 minutes, players who made the NBA and players who did not (ESPN box scores via sportsdataverse).',
+ 'Pool: every Division I season from 2006-07 through 2025-26 with at least 400 minutes, players who made the NBA and players who did not (ESPN box scores via sportsdataverse).',
  'A prospect is only compared with players in the same class year, within 2 inches of his listed height, and with a similar schedule strength (within 15 percentile points, widened to 25 or 40 only when fewer than 25 seasons qualify).',
  'Similarity uses per-40 points, rebounds, assists, steals, blocks and turnovers, plus true shooting, 3-point attempt rate, free throw rate, FT%, 3P% and schedule strength. Each stat is compared against that season\'s players, so eras line up.',
  'Similarity is 0 to 100. Above 75 is a close statistical match. Below 60 means nobody in the pool looks much like him.',
@@ -63,7 +64,9 @@ lines = [
  'NBA result: Reached NBA = played at least one NBA game (careers through Dec 2026). Too early = the season was 2024-25 or 2025-26 and the player has no NBA games yet. No NBA games = an older season with no NBA career.',
  '',
  'Data flags',
- 'Weight is not in this data source, so it is not used.',
+ 'Weight is not in this data source, so it is not used. Handedness is not in it either.',
+ 'Age is draft-night age where a birth date is known (mostly players who reached the NBA). Seasons before 2006-07 are not in the data in any usable form.',
+ 'For 2006-07 to 2008-09, class year rests on 2004-05 and 2005-06 data, which miss some games, so freshmen and sophomores with a known age too old for that class were dropped.',
  'Class year is counted from the player\'s first Division I season in the data. Junior college transfers and players from outside D1 count as freshmen in their first D1 season.',
  'NBA careers are matched by name, and only to NBA careers that start after the college season.',
  'International prospects have no college season, so they have no matches (see the Prospects tab).',
