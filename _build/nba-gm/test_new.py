@@ -10,6 +10,8 @@ try:
     pg.goto("http://localhost:8767/nba-gm/",wait_until="networkidle"); pg.wait_for_timeout(1500)
     pg.select_option("#newTeamSelect","CHI"); pg.click("#btnNewGame"); pg.wait_for_timeout(400)
     pg.evaluate("HELP_OPEN=false; DIFFICULTY_KEY='hard'; STATE.difficulty='hard'; render()")
+    pg.evaluate("NAV='dashboard'; render()"); pg.screenshot(path=f"{OUT}/n_dash.png")
+    pg.evaluate("NAV='frontoffice'; render()"); pg.screenshot(path=f"{OUT}/n_fo.png")
     clr(pg); pg.click("#btnPlayNext"); print("after 1 game:", pg.evaluate("(t=>t.wins+'-'+t.losses)(STATE.teams.find(t=>t.key==='CHI'))"), pg.evaluate("TOAST"))
     clr(pg); pg.click("#btnPlayNext"); print("after 2:", pg.evaluate("(t=>t.wins+'-'+t.losses)(STATE.teams.find(t=>t.key==='CHI'))"))
     # gameplan
@@ -40,6 +42,7 @@ try:
     pg.evaluate(f"openOfferModal('{top}')"); pg.screenshot(path=f"{OUT}/n_offer.png")
     pg.click('[data-flowbtn="0"]'); print("toast after offer:", pg.evaluate("TOAST")); print("my offer:", pg.evaluate(f"JSON.stringify(faOffers('{top}'))"))
     for _ in range(3): clr(pg); pg.click("#btnFADay")
+    pg.evaluate("NAV='freeagency'; render()"); pg.screenshot(path=f"{OUT}/n_fa2.png")
     print("day:", pg.evaluate("STATE.faMarket.day"), "signed so far:", pg.evaluate("STATE.players.filter(p=>p.team && p.newDeal).length"))
     clr(pg); pg.click("#btnFASimAll"); pg.evaluate("autoFillUserRoster(); STATE.flowEvent=null; render()")
     print("FA news:", pg.evaluate("JSON.stringify(STATE.news.slice(0,8))")[:900])

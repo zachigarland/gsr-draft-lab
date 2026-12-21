@@ -540,6 +540,7 @@ function render(){
     attachAppHandlers();
     afterRender();
     if(typeof afterRender2==='function') afterRender2();
+    if(typeof afterRender3==='function') afterRender3();
     bindFlowModal();
   }catch(err){ console.error('render failed', err); showCrashScreen(err); }
 }
