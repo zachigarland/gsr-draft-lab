@@ -84,17 +84,17 @@ for r in h.iter_rows():
 import os
 if os.path.exists(D + 'comp_proposals.json'):
     cp = wb.create_sheet('Comps to decide', 0)
-    CH = ['Rank', 'Prospect', 'Pos', 'Class', 'Site ceiling now', 'Site likely now', 'Site floor now',
+    CH = ['Rank', 'Prospect', 'Pos', 'Class', 'Comps must match', 'Site ceiling now', 'Site likely now', 'Site floor now',
           'Ceiling option 1', 'Ceiling option 2', 'Likely option 1', 'Likely option 2', 'Floor option 1', 'Floor option 2',
           'Flag', 'YOUR CEILING', 'YOUR LIKELY', 'YOUR FLOOR']
     cp.append(CH)
     for r in json.load(open(D + 'comp_proposals.json')):
         g = lambda k, i: (r.get(k) or [None, None])[i] if len(r.get(k) or []) > i else None
-        cp.append([r['rank'], r['name'], r['pos'], r['cls'], *r['site'], g('ceil', 0), g('ceil', 1), g('likely', 0), g('likely', 1),
+        cp.append([r['rank'], r['name'], r['pos'], r['cls'], r.get('style') or None, *r['site'], g('ceil', 0), g('ceil', 1), g('likely', 0), g('likely', 1),
                    g('floor', 0), g('floor', 1), r['flag'] or None, None, None, None])
     for c in cp[1]: c.font = Font(bold=True); c.fill = hdr
-    for c in cp[1][14:]: c.fill = PatternFill('solid', fgColor='FCE4E4')
-    cp.freeze_panes = 'C2'; cp.auto_filter.ref = f"A1:Q{cp.max_row}"
-    for k, w in dict(A=6, B=22, C=8, D=6, E=20, F=20, G=20, H=32, I=32, J=32, K=32, L=32, M=32, N=30, O=20, P=20, Q=20).items(): cp.column_dimensions[k].width = w
+    for c in cp[1][15:]: c.fill = PatternFill('solid', fgColor='FCE4E4')
+    cp.freeze_panes = 'C2'; cp.auto_filter.ref = f"A1:R{cp.max_row}"
+    for k, w in dict(A=6, B=22, C=8, D=6, E=22, F=20, G=20, H=20, I=44, J=44, K=44, L=44, M=44, N=44, O=30, P=20, Q=20, R=20).items(): cp.column_dimensions[k].width = w
 
 wb.save(D + 'similar_seasons.xlsx'); print(n, 'match rows')

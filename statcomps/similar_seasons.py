@@ -165,7 +165,9 @@ for p in board:
         cr = career(c['name'], c.season, c.athlete_id)
         if cr is None or any(x['name'] == c['name'] for x in pool_nba): continue
         pool_nba.append(dict(name=c['name'], season=f"{c.season-1}-{str(c.season)[2:]}", sim=max(0, round(100 - c.dist * 40)),
-            nba_g=int(cr.g), nba_ppg=round(cr.ppg, 1), nba_mpg=round(cr.mpg, 1), nba_best=round(cr.best, 1) if pd.notna(cr.best) else None))
-        if len(pool_nba) == 12: break
+            nba_g=int(cr.g), nba_ppg=round(cr.ppg, 1), nba_mpg=round(cr.mpg, 1), nba_best=round(cr.best, 1) if pd.notna(cr.best) else None,
+            nba_tp=round(cr.tpm / cr.tpa * 100, 1) if cr.tpa else None, nba_tpa=round(cr.tpa / cr.g, 1), nba_spg=round(cr.stl / cr.g, 2),
+            nba_bpg=round(cr.blk / cr.g, 2), nba_rpg=round(cr.reb / cr.g, 1), nba_apg=round(cr.ast / cr.g, 1)))
+        if len(pool_nba) == 40: break
     out[p['name']] = dict(rank=p['rank'], team=p['team'], cls=p['cls'], ht=p['ht'], pos=p['pos'], me=me, hit25=hit, comps=res, nba_pool=pool_nba)
 json.dump(out, open(D + 'similar_seasons.json', 'w'), indent=1)

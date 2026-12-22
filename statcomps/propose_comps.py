@@ -7,14 +7,29 @@ D = '/home/claude/work/statcomps/'
 d = json.load(open(D + 'similar_seasons.json'))
 board = {p['name']: p for p in json.load(open('/home/claude/work/board_current.json'))}
 def val(c): return (c['nba_mpg'] or 0) * min((c['nba_g'] or 0) / 500, 1) + 0.3 * (c['nba_best'] or 0)
-def tag(c): return f"{c['name']} ({c['sim']}, {c['nba_ppg']} ppg, {c['nba_g']} g)"
+def tag(c): return f"{c['name']} ({c['sim']} sim, {c['nba_ppg']} ppg, {c.get('nba_tp')} 3P%, {c.get('nba_spg')} spg, {c['nba_g']} g)"
 out = []
 for n, p in sorted(board.items(), key=lambda kv: kv[1]['rank']):
     v = d.get(n, {})
-    nba = [dict(c, v=val(c)) for c in v.get('nba_pool', [])]
+    pool = [dict(c, v=val(c)) for c in v.get('nba_pool', [])]
+    me = v.get('me') or {}
+    per40 = lambda k: (me.get(k) or 0) * 40 / max(me.get('mpg') or 1, 1)
+    big = 'C' in p['pos'] or p['pos'].startswith('PF')
+    traits = []   # (label, test) the comp's NBA career has to pass
+    if (me.get('tp') or 0) >= 35 and (me.get('tpa') or 0) >= 3: traits.append(('shooter', lambda c: (c.get('nba_tp') or 0) >= 35 and (c.get('nba_tpa') or 0) >= 2.5))
+    if not big and per40('stl') >= 2.2: traits.append(('defender', lambda c: (c.get('nba_spg') or 0) >= 1.1))
+    if big and per40('blk') >= 2.5: traits.append(('rim protector', lambda c: (c.get('nba_bpg') or 0) >= 1.0))
+    if not big and (me.get('ast') or 0) >= 5: traits.append(('playmaker', lambda c: (c.get('nba_apg') or 0) >= 4))
+    used = list(traits)
+    while True:
+        nba = [c for c in pool if all(t(c) for _, t in used)]
+        if len(nba) >= 6 or not used: break
+        used = used[:-1]
+    nba = (nba or pool)[:12] if len(nba) > 12 else nba
     nba.sort(key=lambda c: -c['v'])
     k = len(nba)
-    row = dict(rank=p['rank'], name=n, pos=p['pos'], cls=p['cls'], site=[p.get('boom'), p.get('proj'), p.get('bust')], n_nba=k)
+    row = dict(rank=p['rank'], name=n, pos=p['pos'], cls=p['cls'], site=[p.get('boom'), p.get('proj'), p.get('bust')], n_nba=k,
+               style=', '.join(l for l, _ in used) + (f" (dropped: {', '.join(l for l, _ in traits if (l, _) not in used)})" if len(used) < len(traits) else ''))
     if k >= 6:
         mid = k // 2
         row['ceil'] = [tag(c) for c in nba[:2]]

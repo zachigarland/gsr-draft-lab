@@ -9,18 +9,19 @@
    "Nickeil Alexander-Walker",
    "Shake Milton"
   ],
-  "n_nba": 12,
+  "n_nba": 6,
+  "style": "shooter, defender",
   "ceil": [
-   "James Harden (67, 23.6 ppg, 1442 g)",
-   "John Wall (56, 18.8 ppg, 688 g)"
+   "James Harden (67 sim, 23.6 ppg, 36.1 3P%, 1.48 spg, 1442 g)",
+   "Bradley Beal (53 sim, 21.5 ppg, 37.5 3P%, 1.12 spg, 859 g)"
   ],
   "likely": [
-   "Coby White (57, 15.4 ppg, 496 g)",
-   "Marcus Smart (61, 10.7 ppg, 830 g)"
+   "Anthony Edwards (53 sim, 24.6 ppg, 36.9 3P%, 1.31 spg, 506 g)",
+   "Jrue Holiday (53 sim, 15.8 ppg, 36.8 3P%, 1.4 spg, 1215 g)"
   ],
   "floor": [
-   "Jaden Springer (56, 2.9 ppg, 116 g)",
-   "Jordan Adams (59, 3.1 ppg, 35 g)"
+   "Cason Wallace (56 sim, 7.6 ppg, 37.6 3P%, 1.53 spg, 279 g)",
+   "Keon Ellis (52 sim, 6.3 ppg, 40.2 3P%, 1.12 spg, 257 g)"
   ],
   "flag": ""
  },
@@ -35,17 +36,18 @@
    "Tony Allen"
   ],
   "n_nba": 12,
+  "style": "shooter (dropped: defender)",
   "ceil": [
-   "James Harden (71, 23.6 ppg, 1442 g)",
-   "Gary Harris (59, 9.8 ppg, 705 g)"
+   "James Harden (71 sim, 23.6 ppg, 36.1 3P%, 1.48 spg, 1442 g)",
+   "Bradley Beal (58 sim, 21.5 ppg, 37.5 3P%, 1.12 spg, 859 g)"
   ],
   "likely": [
-   "Justise Winslow (64, 8.2 ppg, 362 g)",
-   "Stanley Johnson (71, 6.3 ppg, 456 g)"
+   "Malik Beasley (59 sim, 11.5 ppg, 39.0 3P%, 0.65 spg, 619 g)",
+   "Alec Burks (64 sim, 10.5 ppg, 38.5 3P%, 0.66 spg, 822 g)"
   ],
   "floor": [
-   "Cam Whitmore (65, 10.1 ppg, 125 g)",
-   "Jordan Adams (64, 3.1 ppg, 35 g)"
+   "Brice Sensabaugh (55 sim, 11.9 ppg, 38.4 3P%, 0.62 spg, 199 g)",
+   "Keon Ellis (58 sim, 6.3 ppg, 40.2 3P%, 1.12 spg, 257 g)"
   ],
   "flag": ""
  },
@@ -59,18 +61,19 @@
    "Deni Avdija",
    "Stanley Johnson"
   ],
-  "n_nba": 12,
+  "n_nba": 11,
+  "style": "shooter",
   "ceil": [
-   "Jayson Tatum (70, 23.7 ppg, 755 g)",
-   "Andrew Wiggins (72, 17.9 ppg, 903 g)"
+   "Jayson Tatum (70 sim, 23.7 ppg, 36.4 3P%, 1.12 spg, 755 g)",
+   "Andrew Wiggins (72 sim, 17.9 ppg, 35.9 3P%, 0.96 spg, 903 g)"
   ],
   "likely": [
-   "Marcus Morris Sr. (73, 12.0 ppg, 909 g)",
-   "Jabari Parker (75, 14.0 ppg, 321 g)"
+   "Tobias Harris (68 sim, 16.0 ppg, 36.4 3P%, 0.81 spg, 1113 g)",
+   "Harrison Barnes (67 sim, 13.1 ppg, 38.2 3P%, 0.66 spg, 1184 g)"
   ],
   "floor": [
-   "Josh Jackson (72, 11.3 ppg, 291 g)",
-   "Lamar Stevens (70, 5.6 ppg, 222 g)"
+   "Brice Sensabaugh (63 sim, 11.9 ppg, 38.4 3P%, 0.62 spg, 199 g)",
+   "Jordan Hamilton (66 sim, 5.8 ppg, 35.6 3P%, 0.48 spg, 154 g)"
   ],
   "flag": ""
  },
@@ -85,17 +88,18 @@
    "Pelle Larsson"
   ],
   "n_nba": 12,
+  "style": "shooter (dropped: defender, playmaker)",
   "ceil": [
-   "Dillon Brooks (70, 14.9 ppg, 605 g)",
-   "Evan Turner (75, 9.5 ppg, 768 g)"
+   "Harrison Barnes (63 sim, 13.1 ppg, 38.2 3P%, 0.66 spg, 1184 g)",
+   "Dillon Brooks (70 sim, 14.9 ppg, 35.5 3P%, 0.91 spg, 605 g)"
   ],
   "likely": [
-   "Chase Budinger (64, 7.9 ppg, 406 g)",
-   "Kyle Singler (68, 6.5 ppg, 359 g)"
+   "Taurean Prince (64 sim, 9.7 ppg, 38.5 3P%, 0.79 spg, 642 g)",
+   "Greivis Vasquez (63 sim, 8.8 ppg, 35.0 3P%, 0.58 spg, 424 g)"
   ],
   "floor": [
-   "Bryce Dejean-Jones (65, 5.6 ppg, 14 g)",
-   "D.J. Kennedy (64, 6.0 ppg, 2 g)"
+   "Henry Walker (58 sim, 5.9 ppg, 36.7 3P%, 0.53 spg, 187 g)",
+   "Jordan Hamilton (60 sim, 5.8 ppg, 35.6 3P%, 0.48 spg, 154 g)"
   ],
   "flag": ""
  },
@@ -110,17 +114,18 @@
    "Cam Reddish"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Jaylen Brown (72, 19.9 ppg, 840 g)",
-   "Al-Farouq Aminu (68, 7.7 ppg, 749 g)"
+   "Jaylen Brown (72 sim, 19.9 ppg, 35.8 3P%, 1.01 spg, 840 g)",
+   "Al-Farouq Aminu (68 sim, 7.7 ppg, 33.8 3P%, 0.95 spg, 749 g)"
   ],
   "likely": [
-   "JaKarr Sampson (73, 5.2 ppg, 240 g)",
-   "Troy Williams (72, 5.6 ppg, 77 g)"
+   "JaKarr Sampson (73 sim, 5.2 ppg, 24.8 3P%, 0.39 spg, 240 g)",
+   "Troy Williams (72 sim, 5.6 ppg, 28.9 3P%, 0.74 spg, 77 g)"
   ],
   "floor": [
-   "Robert Woodard II (68, 1.1 ppg, 25 g)",
-   "Branden Dawson (68, 0.8 ppg, 6 g)"
+   "Robert Woodard II (68 sim, 1.1 ppg, 20.0 3P%, 0.04 spg, 25 g)",
+   "Branden Dawson (68 sim, 0.8 ppg, None 3P%, 0.0 spg, 6 g)"
   ],
   "flag": ""
  },
@@ -134,18 +139,19 @@
    "Davion Mitchell",
    "Dennis Smith Jr."
   ],
-  "n_nba": 12,
+  "n_nba": 11,
+  "style": "defender",
   "ceil": [
-   "Donovan Mitchell (68, 25.2 ppg, 721 g)",
-   "De'Aaron Fox (72, 20.6 ppg, 659 g)"
+   "Donovan Mitchell (68 sim, 25.2 ppg, 36.3 3P%, 1.39 spg, 721 g)",
+   "John Wall (58 sim, 18.8 ppg, 31.9 3P%, 1.62 spg, 688 g)"
   ],
   "likely": [
-   "Reggie Jackson (67, 12.2 ppg, 971 g)",
-   "Dion Waiters (69, 12.8 ppg, 441 g)"
+   "Mike Conley (63 sim, 13.5 ppg, 38.7 3P%, 1.32 spg, 1356 g)",
+   "Eric Bledsoe (58 sim, 13.5 ppg, 33.2 3P%, 1.34 spg, 803 g)"
   ],
   "floor": [
-   "TyTy Washington Jr. (64, 3.0 ppg, 72 g)",
-   "Maalik Wayns (65, 2.7 ppg, 29 g)"
+   "Dennis Smith Jr. (64 sim, 9.7 ppg, 29.7 3P%, 1.15 spg, 327 g)",
+   "Cason Wallace (67 sim, 7.6 ppg, 37.6 3P%, 1.53 spg, 279 g)"
   ],
   "flag": ""
  },
@@ -160,17 +166,18 @@
    "Malik Beasley"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Klay Thompson (73, 18.5 ppg, 1118 g)",
-   "Harrison Barnes (77, 13.1 ppg, 1184 g)"
+   "Klay Thompson (73 sim, 18.5 ppg, 40.8 3P%, 0.82 spg, 1118 g)",
+   "Khris Middleton (72 sim, 16.3 ppg, 38.6 3P%, 1.12 spg, 935 g)"
   ],
   "likely": [
-   "James Anderson (75, 5.8 ppg, 249 g)",
-   "Dwayne Bacon (75, 7.3 ppg, 206 g)"
+   "De'Andre Hunter (72 sim, 14.6 ppg, 36.5 3P%, 0.66 spg, 418 g)",
+   "Joe Harris (71 sim, 10.3 ppg, 43.2 3P%, 0.48 spg, 527 g)"
   ],
   "floor": [
-   "CJ Wilcox (73, 2.0 ppg, 67 g)",
-   "Trey Alexander (75, 2.5 ppg, 32 g)"
+   "Chase Budinger (73 sim, 7.9 ppg, 35.3 3P%, 0.52 spg, 406 g)",
+   "Danuel House Jr. (70 sim, 7.3 ppg, 35.3 3P%, 0.55 spg, 320 g)"
   ],
   "flag": ""
  },
@@ -185,17 +192,18 @@
    "Aron Baynes"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Roy Hibbert (56, 10.2 ppg, 716 g)",
-   "Mason Plumlee (52, 7.5 ppg, 959 g)"
+   "Roy Hibbert (56 sim, 10.2 ppg, 25.9 3P%, 0.35 spg, 716 g)",
+   "Mason Plumlee (52 sim, 7.5 ppg, 3.8 3P%, 0.66 spg, 959 g)"
   ],
   "likely": [
-   "Branden Carlson (39, 4.5 ppg, 88 g)",
-   "Marshall Plumlee (34, 2.0 ppg, 27 g)"
+   "Branden Carlson (39 sim, 4.5 ppg, 32.9 3P%, 0.15 spg, 88 g)",
+   "Marshall Plumlee (34 sim, 2.0 ppg, None 3P%, 0.15 spg, 27 g)"
   ],
   "floor": [
-   "Jon Teske (35, 0.0 ppg, 3 g)",
-   "Jesse Edwards (42, 0.0 ppg, 2 g)"
+   "Jon Teske (35 sim, 0.0 ppg, None 3P%, 0.33 spg, 3 g)",
+   "Jesse Edwards (42 sim, 0.0 ppg, None 3P%, 0.0 spg, 2 g)"
   ],
   "flag": "No star among his 12 closest NBA matches"
  },
@@ -210,17 +218,18 @@
    "Jaden Hardy"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Anthony Edwards (77, 24.6 ppg, 506 g)",
-   "Eric Gordon (76, 15.2 ppg, 993 g)"
+   "Anthony Edwards (77 sim, 24.6 ppg, 36.9 3P%, 1.31 spg, 506 g)",
+   "Eric Gordon (76 sim, 15.2 ppg, 37.1 3P%, 0.83 spg, 993 g)"
   ],
   "likely": [
-   "Max Strus (74, 10.2 ppg, 419 g)",
-   "Jaylen Nowell (79, 8.7 ppg, 213 g)"
+   "Max Strus (74 sim, 10.2 ppg, 36.5 3P%, 0.57 spg, 419 g)",
+   "Jaylen Nowell (79 sim, 8.7 ppg, 31.4 3P%, 0.47 spg, 213 g)"
   ],
   "floor": [
-   "Xavier Munford (76, 4.2 ppg, 24 g)",
-   "Willie Warren (75, 1.9 ppg, 19 g)"
+   "Xavier Munford (76 sim, 4.2 ppg, 30.3 3P%, 0.83 spg, 24 g)",
+   "Willie Warren (75 sim, 1.9 ppg, 33.3 3P%, 0.32 spg, 19 g)"
   ],
   "flag": ""
  },
@@ -235,17 +244,18 @@
    "Boban Marjanovic"
   ],
   "n_nba": 10,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Lauri Markkanen (40, 18.9 ppg, 505 g)",
-   "Brook Lopez (63, 15.3 ppg, 1292 g)"
+   "Lauri Markkanen (40 sim, 18.9 ppg, 37.0 3P%, 0.72 spg, 505 g)",
+   "Brook Lopez (63 sim, 15.3 ppg, 35.2 3P%, 0.58 spg, 1292 g)"
   ],
   "likely": [
-   "Chet Holmgren (48, 16.0 ppg, 237 g)",
-   "Luke Kornet (29, 5.1 ppg, 507 g)"
+   "Chet Holmgren (48 sim, 16.0 ppg, 35.5 3P%, 0.68 spg, 237 g)",
+   "Luke Kornet (29 sim, 5.1 ppg, 32.5 3P%, 0.35 spg, 507 g)"
   ],
   "floor": [
-   "Hasheem Thabeet (38, 2.1 ppg, 229 g)",
-   "Hunter Dickinson (58, 2.4 ppg, 5 g)"
+   "Hasheem Thabeet (38 sim, 2.1 ppg, None 3P%, 0.26 spg, 229 g)",
+   "Hunter Dickinson (58 sim, 2.4 ppg, 0.0 3P%, 0.2 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -260,6 +270,7 @@
    "Killian Hayes"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -273,17 +284,18 @@
    "Allen Crabbe"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Dillon Brooks (75, 14.9 ppg, 605 g)",
-   "Jeremy Lamb (80, 10.0 ppg, 585 g)"
+   "Harrison Barnes (72 sim, 13.1 ppg, 38.2 3P%, 0.66 spg, 1184 g)",
+   "Dillon Brooks (75 sim, 14.9 ppg, 35.5 3P%, 0.91 spg, 605 g)"
   ],
   "likely": [
-   "Jordan Hawkins (81, 7.8 ppg, 188 g)",
-   "Johnny Juzang (78, 6.9 ppg, 122 g)"
+   "Chase Budinger (75 sim, 7.9 ppg, 35.3 3P%, 0.52 spg, 406 g)",
+   "Svi Mykhailiuk (71 sim, 6.8 ppg, 36.6 3P%, 0.52 spg, 410 g)"
   ],
   "floor": [
-   "Brandon Sampson (76, 5.1 ppg, 14 g)",
-   "Payton Sandfort (75, 8.8 ppg, 4 g)"
+   "Jabari Brown (74 sim, 11.9 ppg, 37.1 3P%, 0.63 spg, 19 g)",
+   "Payton Sandfort (75 sim, 8.8 ppg, 41.2 3P%, 0.25 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -298,17 +310,18 @@
    "Justin Champagnie"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Khris Middleton (74, 16.3 ppg, 935 g)",
-   "Jae Crowder (74, 9.4 ppg, 923 g)"
+   "Khris Middleton (74 sim, 16.3 ppg, 38.6 3P%, 1.12 spg, 935 g)",
+   "Jae Crowder (74 sim, 9.4 ppg, 34.5 3P%, 0.97 spg, 923 g)"
   ],
   "likely": [
-   "Cam Whitmore (76, 10.1 ppg, 125 g)",
-   "Jordan Walsh (80, 3.5 ppg, 161 g)"
+   "Cam Whitmore (76 sim, 10.1 ppg, 34.7 3P%, 0.62 spg, 125 g)",
+   "Jordan Walsh (80 sim, 3.5 ppg, 32.5 3P%, 0.52 spg, 161 g)"
   ],
   "floor": [
-   "Keyontae Johnson (74, 1.2 ppg, 9 g)",
-   "D.J. Kennedy (80, 6.0 ppg, 2 g)"
+   "Keyontae Johnson (74 sim, 1.2 ppg, 33.3 3P%, 0.11 spg, 9 g)",
+   "D.J. Kennedy (80 sim, 6.0 ppg, 50.0 3P%, 1.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -323,17 +336,18 @@
    "Cole Aldrich"
   ],
   "n_nba": 7,
+  "style": "",
   "ceil": [
-   "Roy Hibbert (66, 10.2 ppg, 716 g)",
-   "Luke Kornet (41, 5.1 ppg, 507 g)"
+   "Roy Hibbert (66 sim, 10.2 ppg, 25.9 3P%, 0.35 spg, 716 g)",
+   "Luke Kornet (41 sim, 5.1 ppg, 32.5 3P%, 0.35 spg, 507 g)"
   ],
   "likely": [
-   "Hasheem Thabeet (36, 2.1 ppg, 229 g)",
-   "Solomon Alabi (58, 1.6 ppg, 24 g)"
+   "Hasheem Thabeet (36 sim, 2.1 ppg, None 3P%, 0.26 spg, 229 g)",
+   "Solomon Alabi (58 sim, 1.6 ppg, None 3P%, 0.17 spg, 24 g)"
   ],
   "floor": [
-   "Hunter Dickinson (51, 2.4 ppg, 5 g)",
-   "Jon Teske (53, 0.0 ppg, 3 g)"
+   "Hunter Dickinson (51 sim, 2.4 ppg, 0.0 3P%, 0.2 spg, 5 g)",
+   "Jon Teske (53 sim, 0.0 ppg, None 3P%, 0.33 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -348,17 +362,18 @@
    "Evan Turner"
   ],
   "n_nba": 12,
+  "style": "shooter (dropped: playmaker)",
   "ceil": [
-   "James Harden (71, 23.6 ppg, 1442 g)",
-   "Dillon Brooks (68, 14.9 ppg, 605 g)"
+   "James Harden (71 sim, 23.6 ppg, 36.1 3P%, 1.48 spg, 1442 g)",
+   "Dillon Brooks (68 sim, 14.9 ppg, 35.5 3P%, 0.91 spg, 605 g)"
   ],
   "likely": [
-   "Greivis Vasquez (67, 8.8 ppg, 424 g)",
-   "Georges Niang (68, 7.2 ppg, 623 g)"
+   "Luke Kennard (63 sim, 9.5 ppg, 44.2 3P%, 0.56 spg, 596 g)",
+   "Greivis Vasquez (67 sim, 8.8 ppg, 35.0 3P%, 0.58 spg, 424 g)"
   ],
   "floor": [
-   "Dominique Jones (67, 3.1 ppg, 79 g)",
-   "Billy Garrett Jr. (74, 6.5 ppg, 4 g)"
+   "Jordan Hamilton (61 sim, 5.8 ppg, 35.6 3P%, 0.48 spg, 154 g)",
+   "Payton Sandfort (62 sim, 8.8 ppg, 41.2 3P%, 0.25 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -373,6 +388,7 @@
    "Mickael Pietrus"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -386,17 +402,18 @@
    "Terry Taylor"
   ],
   "n_nba": 9,
+  "style": "",
   "ceil": [
-   "Pascal Siakam (68, 18.5 ppg, 811 g)",
-   "Kenneth Faried (53, 11.2 ppg, 496 g)"
+   "Pascal Siakam (68 sim, 18.5 ppg, 33.8 3P%, 0.92 spg, 811 g)",
+   "Kenneth Faried (53 sim, 11.2 ppg, 23.9 3P%, 0.73 spg, 496 g)"
   ],
   "likely": [
-   "Mouhamadou Gueye (51, 3.2 ppg, 13 g)",
-   "Riley Minix (72, 3.4 ppg, 14 g)"
+   "Mouhamadou Gueye (51 sim, 3.2 ppg, 12.5 3P%, 0.38 spg, 13 g)",
+   "Riley Minix (72 sim, 3.4 ppg, 25.0 3P%, 0.14 spg, 14 g)"
   ],
   "floor": [
-   "Jameel Warney (66, 5.7 ppg, 3 g)",
-   "Trey Gilder (45, 1.0 ppg, 2 g)"
+   "Jameel Warney (66 sim, 5.7 ppg, None 3P%, 0.0 spg, 3 g)",
+   "Trey Gilder (45 sim, 1.0 ppg, None 3P%, 0.5 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -411,6 +428,7 @@
    "Kris Dunn"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -424,17 +442,18 @@
    "Shabazz Muhammad"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Georges Niang (62, 7.2 ppg, 623 g)",
-   "Quincy Pondexter (63, 4.7 ppg, 383 g)"
+   "Georges Niang (62 sim, 7.2 ppg, 39.1 3P%, 0.32 spg, 623 g)",
+   "Quincy Pondexter (63 sim, 4.7 ppg, 36.1 3P%, 0.38 spg, 383 g)"
   ],
   "likely": [
-   "Lamar Stevens (58, 5.6 ppg, 222 g)",
-   "Luke Harangody (67, 3.7 ppg, 69 g)"
+   "Lamar Stevens (58 sim, 5.6 ppg, 28.7 3P%, 0.46 spg, 222 g)",
+   "Luke Harangody (67 sim, 3.7 ppg, 24.1 3P%, 0.3 spg, 69 g)"
   ],
   "floor": [
-   "Jamel Artis (61, 5.1 ppg, 15 g)",
-   "Yante Maten (62, 1.0 ppg, 2 g)"
+   "Jamel Artis (61 sim, 5.1 ppg, 27.6 3P%, 0.13 spg, 15 g)",
+   "Yante Maten (62 sim, 1.0 ppg, 0.0 3P%, 0.5 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -448,18 +467,19 @@
    "Jeff Green",
    "Dean Wade"
   ],
-  "n_nba": 12,
+  "n_nba": 7,
+  "style": "shooter",
   "ceil": [
-   "Dean Wade (82, 5.1 ppg, 389 g)",
-   "Micah Potter (74, 6.1 ppg, 123 g)"
+   "Chandler Parsons (71 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)",
+   "Cameron Johnson (68 sim, 12.6 ppg, 39.4 3P%, 0.83 spg, 454 g)"
   ],
   "likely": [
-   "Cole Swider (76, 3.1 ppg, 35 g)",
-   "Jamorko Pickett (73, 3.8 ppg, 13 g)"
+   "Dean Wade (82 sim, 5.1 ppg, 36.4 3P%, 0.65 spg, 389 g)",
+   "Sandro Mamukelashvili (67 sim, 7.1 ppg, 36.3 3P%, 0.46 spg, 296 g)"
   ],
   "floor": [
-   "David Wear (73, 0.0 ppg, 2 g)",
-   "Donte Grantham (81, 0.0 ppg, 2 g)"
+   "Micah Potter (74 sim, 6.1 ppg, 38.7 3P%, 0.36 spg, 123 g)",
+   "Duje Dukan (65 sim, 6.0 ppg, 40.0 3P%, 1.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -474,17 +494,18 @@
    "Josh Okogie"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Caris LeVert (75, 13.0 ppg, 632 g)",
-   "Gerald Henderson (77, 11.1 ppg, 549 g)"
+   "Caris LeVert (75 sim, 13.0 ppg, 34.4 3P%, 1.0 spg, 632 g)",
+   "Gerald Henderson (77 sim, 11.1 ppg, 32.4 3P%, 0.67 spg, 549 g)"
   ],
   "likely": [
-   "Landry Fields (76, 6.7 ppg, 263 g)",
-   "Sam Young (75, 5.6 ppg, 277 g)"
+   "Landry Fields (76 sim, 6.7 ppg, 32.7 3P%, 0.84 spg, 263 g)",
+   "Sam Young (75 sim, 5.6 ppg, 27.3 3P%, 0.52 spg, 277 g)"
   ],
   "floor": [
-   "D.J. Kennedy (79, 6.0 ppg, 2 g)",
-   "Kris Joseph (79, 0.9 ppg, 10 g)"
+   "D.J. Kennedy (79 sim, 6.0 ppg, 50.0 3P%, 1.0 spg, 2 g)",
+   "Kris Joseph (79 sim, 0.9 ppg, 0.0 3P%, 0.3 spg, 10 g)"
   ],
   "flag": ""
  },
@@ -498,18 +519,19 @@
    "Terrence Shannon Jr.",
    "Hamidou Diallo"
   ],
-  "n_nba": 12,
+  "n_nba": 6,
+  "style": "defender",
   "ceil": [
-   "Kentavious Caldwell-Pope (70, 10.8 ppg, 1053 g)",
-   "Gary Harris (66, 9.8 ppg, 705 g)"
+   "Kawhi Leonard (58 sim, 20.8 ppg, 39.2 3P%, 1.73 spg, 956 g)",
+   "Mikal Bridges (58 sim, 14.5 ppg, 36.9 3P%, 1.18 spg, 732 g)"
   ],
   "likely": [
-   "Keon Ellis (68, 6.3 ppg, 257 g)",
-   "MarShon Brooks (69, 7.8 ppg, 205 g)"
+   "Kentavious Caldwell-Pope (70 sim, 10.8 ppg, 36.5 3P%, 1.14 spg, 1053 g)",
+   "Matisse Thybulle (65 sim, 5.0 ppg, 34.8 3P%, 1.6 spg, 425 g)"
   ],
   "floor": [
-   "Xavier Sneed (66, 1.7 ppg, 13 g)",
-   "Josh Reaves (67, 2.4 ppg, 5 g)"
+   "Keon Ellis (68 sim, 6.3 ppg, 40.2 3P%, 1.12 spg, 257 g)",
+   "Jerome Dyson (67 sim, 7.4 ppg, 12.5 3P%, 1.22 spg, 9 g)"
   ],
   "flag": ""
  },
@@ -524,6 +546,7 @@
    "Georges Niang"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -537,17 +560,18 @@
    "Keita Bates-Diop"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Chandler Parsons (77, 12.8 ppg, 452 g)",
-   "De'Andre Hunter (73, 14.6 ppg, 418 g)"
+   "Dillon Brooks (73 sim, 14.9 ppg, 35.5 3P%, 0.91 spg, 605 g)",
+   "Chandler Parsons (77 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)"
   ],
   "likely": [
-   "Justin Jackson (75, 5.9 ppg, 286 g)",
-   "Chuma Okeke (73, 6.2 ppg, 202 g)"
+   "Rodney Hood (78 sim, 10.2 ppg, 36.0 3P%, 0.65 spg, 490 g)",
+   "Doug McDermott (71 sim, 8.3 ppg, 40.8 3P%, 0.21 spg, 751 g)"
   ],
   "floor": [
-   "Vic Law (75, 2.0 ppg, 9 g)",
-   "Vincent Edwards (73, 1.5 ppg, 2 g)"
+   "Jordan Hamilton (72 sim, 5.8 ppg, 35.6 3P%, 0.48 spg, 154 g)",
+   "Blake Hinson (74 sim, 11.9 ppg, 46.8 3P%, 0.36 spg, 14 g)"
   ],
   "flag": ""
  },
@@ -561,18 +585,19 @@
    "Nenad Krstic",
    "Moses Brown"
   ],
-  "n_nba": 12,
+  "n_nba": 11,
+  "style": "rim protector",
   "ceil": [
-   "Karl-Anthony Towns (73, 22.3 ppg, 821 g)",
-   "Deandre Ayton (79, 15.2 ppg, 547 g)"
+   "Kevin Durant (48 sim, 27.2 ppg, 38.6 3P%, 1.02 spg, 1407 g)",
+   "Karl-Anthony Towns (73 sim, 22.3 ppg, 39.5 3P%, 0.81 spg, 821 g)"
   ],
   "likely": [
-   "Kosta Koufos (66, 5.6 ppg, 717 g)",
-   "Nick Richards (71, 7.0 ppg, 310 g)"
+   "Evan Mobley (72 sim, 16.6 ppg, 32.5 3P%, 0.81 spg, 392 g)",
+   "DeAndre Jordan (61 sim, 8.5 ppg, 12.5 3P%, 0.52 spg, 1195 g)"
   ],
   "floor": [
-   "Diamond Stone (71, 1.4 ppg, 7 g)",
-   "Jaime Echenique (64, 0.0 ppg, 1 g)"
+   "Mo Bamba (54 sim, 6.7 ppg, 35.9 3P%, 0.35 spg, 386 g)",
+   "Greg Oden (64 sim, 7.6 ppg, None 3P%, 0.38 spg, 114 g)"
   ],
   "flag": ""
  },
@@ -587,17 +612,18 @@
    "Tony Bradley"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Joakim Noah (59, 8.8 ppg, 735 g)",
-   "Kelly Olynyk (68, 9.7 ppg, 898 g)"
+   "Joakim Noah (59 sim, 8.8 ppg, 0.0 3P%, 0.8 spg, 735 g)",
+   "Kelly Olynyk (68 sim, 9.7 ppg, 36.8 3P%, 0.75 spg, 898 g)"
   ],
   "likely": [
-   "Justin Hamilton (57, 6.1 ppg, 113 g)",
-   "Randolph Morris (63, 1.9 ppg, 74 g)"
+   "Justin Hamilton (57 sim, 6.1 ppg, 30.9 3P%, 0.54 spg, 113 g)",
+   "Randolph Morris (63 sim, 1.9 ppg, None 3P%, 0.19 spg, 74 g)"
   ],
   "floor": [
-   "Daniel Ochefu (59, 1.1 ppg, 22 g)",
-   "N'Faly Dante (60, 3.4 ppg, 8 g)"
+   "Daniel Ochefu (59 sim, 1.1 ppg, None 3P%, 0.09 spg, 22 g)",
+   "N'Faly Dante (60 sim, 3.4 ppg, None 3P%, 0.38 spg, 8 g)"
   ],
   "flag": ""
  },
@@ -611,18 +637,19 @@
    "Christian Wood",
    "Anthony Randolph"
   ],
-  "n_nba": 12,
+  "n_nba": 7,
+  "style": "rim protector",
   "ceil": [
-   "Lavoy Allen (66, 4.7 ppg, 413 g)",
-   "Drew Eubanks (67, 5.6 ppg, 430 g)"
+   "Myles Turner (60 sim, 13.7 ppg, 36.5 3P%, 0.67 spg, 799 g)",
+   "Derrick Favors (61 sim, 10.4 ppg, 20.0 3P%, 0.73 spg, 832 g)"
   ],
   "likely": [
-   "Deyonta Davis (66, 4.3 ppg, 108 g)",
-   "Kai Jones (67, 3.5 ppg, 107 g)"
+   "Onyeka Okongwu (63 sim, 10.4 ppg, 35.4 3P%, 0.74 spg, 441 g)",
+   "Daniel Gafford (58 sim, 9.3 ppg, 66.7 3P%, 0.53 spg, 482 g)"
   ],
   "floor": [
-   "Diamond Stone (67, 1.4 ppg, 7 g)",
-   "Mangok Mathiang (65, 2.0 ppg, 4 g)"
+   "Ekpe Udoh (58 sim, 3.4 ppg, 0.0 3P%, 0.45 spg, 397 g)",
+   "Freddie Gillespie (59 sim, 4.6 ppg, 0.0 3P%, 0.55 spg, 29 g)"
   ],
   "flag": ""
  },
@@ -637,17 +664,18 @@
    "Collin Gillespie"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Jamal Murray (59, 19.6 ppg, 717 g)",
-   "D'Angelo Russell (61, 16.8 ppg, 692 g)"
+   "Zach LaVine (57 sim, 20.7 ppg, 39.0 3P%, 0.87 spg, 718 g)",
+   "Jamal Murray (59 sim, 19.6 ppg, 39.0 3P%, 1.01 spg, 717 g)"
   ],
   "likely": [
-   "Allen Crabbe (60, 9.0 ppg, 397 g)",
-   "Isaiah Joe (62, 8.0 ppg, 454 g)"
+   "Jodie Meeks (56 sim, 8.9 ppg, 37.1 3P%, 0.74 spg, 569 g)",
+   "Ben McLemore (59 sim, 8.9 ppg, 36.3 3P%, 0.63 spg, 571 g)"
   ],
   "floor": [
-   "Ben Hansbrough (67, 1.7 ppg, 34 g)",
-   "Willie Warren (60, 1.9 ppg, 19 g)"
+   "Ty Jerome (65 sim, 10.3 ppg, 38.0 3P%, 0.76 spg, 270 g)",
+   "Tyler Dorsey (59 sim, 6.6 ppg, 35.1 3P%, 0.29 spg, 107 g)"
   ],
   "flag": ""
  },
@@ -662,17 +690,18 @@
    "Isaiah Joe"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Jordan Poole (84, 16.3 ppg, 502 g)",
-   "Austin Reaves (78, 16.3 ppg, 381 g)"
+   "Austin Reaves (78 sim, 16.3 ppg, 36.8 3P%, 0.78 spg, 381 g)",
+   "Donte DiVincenzo (75 sim, 10.8 ppg, 37.8 3P%, 1.19 spg, 556 g)"
   ],
   "likely": [
-   "Lindy Waters III (81, 4.4 ppg, 208 g)",
-   "Tyler Dorsey (79, 6.6 ppg, 107 g)"
+   "Caleb Martin (75 sim, 7.8 ppg, 36.8 3P%, 0.84 spg, 434 g)",
+   "Pat Connaughton (74 sim, 5.8 ppg, 35.9 3P%, 0.45 spg, 721 g)"
   ],
   "floor": [
-   "Chris Babb (81, 1.6 ppg, 14 g)",
-   "Jabari Bird (78, 3.5 ppg, 11 g)"
+   "Jabari Brown (82 sim, 11.9 ppg, 37.1 3P%, 0.63 spg, 19 g)",
+   "Cormac Ryan (77 sim, 14.3 ppg, 45.8 3P%, 1.0 spg, 11 g)"
   ],
   "flag": ""
  },
@@ -687,17 +716,18 @@
    "Ed Davis"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Jakob Poeltl (72, 8.9 ppg, 690 g)",
-   "Gorgui Dieng (70, 7.2 ppg, 637 g)"
+   "Jakob Poeltl (72 sim, 8.9 ppg, 33.3 3P%, 0.66 spg, 690 g)",
+   "Gorgui Dieng (70 sim, 7.2 ppg, 35.5 3P%, 0.74 spg, 637 g)"
   ],
   "likely": [
-   "Kai Jones (71, 3.5 ppg, 107 g)",
-   "Adreian Payne (77, 4.0 ppg, 107 g)"
+   "Kai Jones (71 sim, 3.5 ppg, 23.1 3P%, 0.31 spg, 107 g)",
+   "Adreian Payne (77 sim, 4.0 ppg, 25.4 3P%, 0.42 spg, 107 g)"
   ],
   "floor": [
-   "Donta Hall (73, 4.8 ppg, 25 g)",
-   "JaJuan Johnson (72, 3.2 ppg, 36 g)"
+   "Donta Hall (73 sim, 4.8 ppg, None 3P%, 0.32 spg, 25 g)",
+   "JaJuan Johnson (72 sim, 3.2 ppg, None 3P%, 0.14 spg, 36 g)"
   ],
   "flag": ""
  },
@@ -712,17 +742,18 @@
    "Oso Ighodaro"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Jakob Poeltl (75, 8.9 ppg, 690 g)",
-   "Nic Claxton (65, 10.3 ppg, 410 g)"
+   "Jakob Poeltl (75 sim, 8.9 ppg, 33.3 3P%, 0.66 spg, 690 g)",
+   "Nic Claxton (65 sim, 10.3 ppg, 18.6 3P%, 0.69 spg, 410 g)"
   ],
   "likely": [
-   "Meyers Leonard (64, 5.6 ppg, 482 g)",
-   "Cole Aldrich (60, 3.2 ppg, 343 g)"
+   "Meyers Leonard (64 sim, 5.6 ppg, 39.6 3P%, 0.19 spg, 482 g)",
+   "Cole Aldrich (60 sim, 3.2 ppg, None 3P%, 0.41 spg, 343 g)"
   ],
   "floor": [
-   "Hunter Dickinson (68, 2.4 ppg, 5 g)",
-   "Alex Kirk (62, 1.0 ppg, 4 g)"
+   "Hunter Dickinson (68 sim, 2.4 ppg, 0.0 3P%, 0.2 spg, 5 g)",
+   "Alex Kirk (62 sim, 1.0 ppg, None 3P%, 0.0 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -737,17 +768,18 @@
    "Ian Mahinmi"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Joakim Noah (66, 8.8 ppg, 735 g)",
-   "Mason Plumlee (65, 7.5 ppg, 959 g)"
+   "Joakim Noah (66 sim, 8.8 ppg, 0.0 3P%, 0.8 spg, 735 g)",
+   "Mason Plumlee (65 sim, 7.5 ppg, 3.8 3P%, 0.66 spg, 959 g)"
   ],
   "likely": [
-   "Olivier Sarr (62, 4.7 ppg, 50 g)",
-   "Colin Castleton (66, 3.3 ppg, 49 g)"
+   "Olivier Sarr (62 sim, 4.7 ppg, 39.1 3P%, 0.18 spg, 50 g)",
+   "Colin Castleton (66 sim, 3.3 ppg, 12.5 3P%, 0.22 spg, 49 g)"
   ],
   "floor": [
-   "Courtney Sims (64, 1.2 ppg, 5 g)",
-   "Tyler Davis (63, 0.0 ppg, 1 g)"
+   "Courtney Sims (64 sim, 1.2 ppg, None 3P%, 0.0 spg, 5 g)",
+   "Tyler Davis (63 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -762,17 +794,18 @@
    "Kennedy Chandler"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Kemba Walker (67, 19.3 ppg, 784 g)",
-   "Payton Pritchard (60, 10.1 ppg, 521 g)"
+   "Kemba Walker (67 sim, 19.3 ppg, 35.8 3P%, 1.22 spg, 784 g)",
+   "Payton Pritchard (60 sim, 10.1 ppg, 38.8 3P%, 0.53 spg, 521 g)"
   ],
   "likely": [
-   "Tim Frazier (63, 4.8 ppg, 298 g)",
-   "Sundiata Gaines (60, 4.6 ppg, 113 g)"
+   "Tim Frazier (63 sim, 4.8 ppg, 32.6 3P%, 0.65 spg, 298 g)",
+   "Sundiata Gaines (60 sim, 4.6 ppg, 30.6 3P%, 0.73 spg, 113 g)"
   ],
   "floor": [
-   "Chucky Hepburn (63, 0.0 ppg, 2 g)",
-   "Shamorie Ponds (78, 2.2 ppg, 4 g)"
+   "Chucky Hepburn (63 sim, 0.0 ppg, 0.0 3P%, 0.5 spg, 2 g)",
+   "Shamorie Ponds (78 sim, 2.2 ppg, 50.0 3P%, 0.0 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -787,17 +820,18 @@
    "Steve Novak"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Cameron Johnson (74, 12.6 ppg, 454 g)",
-   "Solomon Hill (76, 5.3 ppg, 482 g)"
+   "Desmond Bane (71 sim, 18.3 ppg, 40.8 3P%, 1.01 spg, 451 g)",
+   "Cameron Johnson (74 sim, 12.6 ppg, 39.4 3P%, 0.83 spg, 454 g)"
   ],
   "likely": [
-   "Andrew White III (80, 4.6 ppg, 15 g)",
-   "Jules Bernard (73, 3.9 ppg, 19 g)"
+   "Corey Kispert (72 sim, 10.6 ppg, 37.9 3P%, 0.42 spg, 368 g)",
+   "Georges Niang (70 sim, 7.2 ppg, 39.1 3P%, 0.32 spg, 623 g)"
   ],
   "floor": [
-   "James Southerland (74, 3.5 ppg, 4 g)",
-   "Marial Shayok (76, 2.8 ppg, 4 g)"
+   "Jaylin Williams (71 sim, 5.4 ppg, 37.8 3P%, 0.47 spg, 281 g)",
+   "Andrew White III (80 sim, 4.6 ppg, 36.7 3P%, 0.2 spg, 15 g)"
   ],
   "flag": ""
  },
@@ -811,18 +845,19 @@
    "Moses Moody",
    "Jahmi'us Ramsey"
   ],
-  "n_nba": 12,
+  "n_nba": 8,
+  "style": "shooter (dropped: defender)",
   "ceil": [
-   "Buddy Hield (76, 14.3 ppg, 805 g)",
-   "Donte DiVincenzo (77, 10.8 ppg, 556 g)"
+   "Klay Thompson (72 sim, 18.5 ppg, 40.8 3P%, 0.82 spg, 1118 g)",
+   "Buddy Hield (76 sim, 14.3 ppg, 39.6 3P%, 0.85 spg, 805 g)"
   ],
   "likely": [
-   "Wendell Moore Jr. (74, 2.2 ppg, 102 g)",
-   "Lester Quinones (74, 4.9 ppg, 54 g)"
+   "Norman Powell (70 sim, 13.6 ppg, 39.3 3P%, 0.83 spg, 782 g)",
+   "Wayne Ellington (76 sim, 8.1 ppg, 38.2 3P%, 0.54 spg, 773 g)"
   ],
   "floor": [
-   "Jerome Dyson (74, 7.4 ppg, 9 g)",
-   "Ty-Shon Alexander (78, 0.7 ppg, 15 g)"
+   "Kendrick Nunn (71 sim, 11.7 ppg, 35.7 3P%, 0.68 spg, 213 g)",
+   "Lindy Waters III (71 sim, 4.4 ppg, 36.1 3P%, 0.35 spg, 208 g)"
   ],
   "flag": ""
  },
@@ -837,17 +872,18 @@
    "Mo Bamba"
   ],
   "n_nba": 12,
+  "style": " (dropped: shooter, rim protector)",
   "ceil": [
-   "Kevin Durant (65, 27.2 ppg, 1407 g)",
-   "Wendell Carter Jr. (65, 11.9 ppg, 502 g)"
+   "Kevin Durant (65 sim, 27.2 ppg, 38.6 3P%, 1.02 spg, 1407 g)",
+   "Wendell Carter Jr. (65 sim, 11.9 ppg, 31.8 3P%, 0.67 spg, 502 g)"
   ],
   "likely": [
-   "Donte Greene (73, 6.2 ppg, 248 g)",
-   "Mfiondu Kabengele (64, 2.6 ppg, 55 g)"
+   "Donte Greene (73 sim, 6.2 ppg, 30.4 3P%, 0.45 spg, 248 g)",
+   "Mfiondu Kabengele (64 sim, 2.6 ppg, 30.1 3P%, 0.22 spg, 55 g)"
   ],
   "floor": [
-   "Grant Jerrett (64, 2.3 ppg, 7 g)",
-   "Jaime Echenique (64, 0.0 ppg, 1 g)"
+   "Grant Jerrett (64 sim, 2.3 ppg, 6.7 3P%, 0.29 spg, 7 g)",
+   "Jaime Echenique (64 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -862,17 +898,18 @@
    "Jordan Nwora"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Thaddeus Young (64, 12.0 ppg, 1228 g)",
-   "Duncan Robinson (66, 11.2 ppg, 598 g)"
+   "Gordon Hayward (58 sim, 15.1 ppg, 36.9 3P%, 0.96 spg, 871 g)",
+   "Dillon Brooks (56 sim, 14.9 ppg, 35.5 3P%, 0.91 spg, 605 g)"
   ],
   "likely": [
-   "Luke Babbitt (66, 4.8 ppg, 375 g)",
-   "Justin Jackson (65, 5.9 ppg, 286 g)"
+   "Terrence Ross (58 sim, 10.8 ppg, 35.9 3P%, 0.8 spg, 779 g)",
+   "Rodney Hood (60 sim, 10.2 ppg, 36.0 3P%, 0.65 spg, 490 g)"
   ],
   "floor": [
-   "Alex Poythress (63, 3.9 ppg, 51 g)",
-   "Louis King (62, 4.8 ppg, 27 g)"
+   "Taylor Hendricks (61 sim, 7.5 ppg, 36.1 3P%, 0.76 spg, 119 g)",
+   "Blake Hinson (56 sim, 11.9 ppg, 46.8 3P%, 0.36 spg, 14 g)"
   ],
   "flag": ""
  },
@@ -887,17 +924,18 @@
    "Trey Burke"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender, playmaker)",
   "ceil": [
-   "Kemba Walker (51, 19.3 ppg, 784 g)",
-   "Shane Larkin (53, 5.4 ppg, 266 g)"
+   "Kemba Walker (51 sim, 19.3 ppg, 35.8 3P%, 1.22 spg, 784 g)",
+   "Shane Larkin (53 sim, 5.4 ppg, 33.4 3P%, 0.93 spg, 266 g)"
   ],
   "likely": [
-   "Carsen Edwards (47, 3.7 ppg, 74 g)",
-   "Malachi Smith (48, 6.6 ppg, 19 g)"
+   "Carsen Edwards (47 sim, 3.7 ppg, 29.9 3P%, 0.28 spg, 74 g)",
+   "Malachi Smith (48 sim, 6.6 ppg, 41.7 3P%, 0.63 spg, 19 g)"
   ],
   "floor": [
-   "Marcus Paige (53, 2.4 ppg, 5 g)",
-   "Shamorie Ponds (53, 2.2 ppg, 4 g)"
+   "Marcus Paige (53 sim, 2.4 ppg, 25.0 3P%, 0.0 spg, 5 g)",
+   "Shamorie Ponds (53 sim, 2.2 ppg, 50.0 3P%, 0.0 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -912,17 +950,18 @@
    "Leonard Miller"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Brandon Ingram (79, 19.6 ppg, 601 g)",
-   "Jerami Grant (74, 13.3 ppg, 832 g)"
+   "Brandon Ingram (79 sim, 19.6 ppg, 36.4 3P%, 0.73 spg, 601 g)",
+   "Jerami Grant (74 sim, 13.3 ppg, 36.7 3P%, 0.67 spg, 832 g)"
   ],
   "likely": [
-   "Chuma Okeke (74, 6.2 ppg, 202 g)",
-   "Sam Dekker (73, 5.4 ppg, 204 g)"
+   "Chuma Okeke (74 sim, 6.2 ppg, 32.1 3P%, 0.89 spg, 202 g)",
+   "Sam Dekker (73 sim, 5.4 ppg, 29.2 3P%, 0.5 spg, 204 g)"
   ],
   "floor": [
-   "Marcus Derrickson (70, 4.2 ppg, 11 g)",
-   "Vic Law (71, 2.0 ppg, 9 g)"
+   "Marcus Derrickson (70 sim, 4.2 ppg, 50.0 3P%, 0.0 spg, 11 g)",
+   "Vic Law (71 sim, 2.0 ppg, 25.0 3P%, 0.22 spg, 9 g)"
   ],
   "flag": ""
  },
@@ -936,18 +975,19 @@
    "Kris Dunn",
    "Jordan Goodwin"
   ],
-  "n_nba": 12,
+  "n_nba": 8,
+  "style": "shooter (dropped: defender, playmaker)",
   "ceil": [
-   "Josh Richardson (75, 11.3 ppg, 586 g)",
-   "Alex Caruso (72, 7.0 ppg, 560 g)"
+   "Desmond Bane (60 sim, 18.3 ppg, 40.8 3P%, 1.01 spg, 451 g)",
+   "Josh Richardson (75 sim, 11.3 ppg, 36.3 3P%, 1.01 spg, 586 g)"
   ],
   "likely": [
-   "Trent Forrest (69, 2.7 ppg, 155 g)",
-   "Kyle Weaver (72, 4.9 ppg, 74 g)"
+   "Taurean Prince (58 sim, 9.7 ppg, 38.5 3P%, 0.79 spg, 642 g)",
+   "Alex Caruso (72 sim, 7.0 ppg, 37.1 3P%, 1.34 spg, 560 g)"
   ],
   "floor": [
-   "Marcus Garrett (72, 2.6 ppg, 16 g)",
-   "J.P. Macura (70, 2.0 ppg, 3 g)"
+   "Terence Davis (70 sim, 7.9 ppg, 36.7 3P%, 0.64 spg, 239 g)",
+   "Lindy Waters III (60 sim, 4.4 ppg, 36.1 3P%, 0.35 spg, 208 g)"
   ],
   "flag": ""
  },
@@ -962,17 +1002,18 @@
    "Isaiah Stevens"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender, playmaker)",
   "ceil": [
-   "Terence Davis (69, 7.9 ppg, 239 g)",
-   "Sean Kilpatrick (66, 10.5 ppg, 154 g)"
+   "Terence Davis (69 sim, 7.9 ppg, 36.7 3P%, 0.64 spg, 239 g)",
+   "Sean Kilpatrick (66 sim, 10.5 ppg, 33.5 3P%, 0.47 spg, 154 g)"
   ],
   "likely": [
-   "Nolan Smith (76, 3.3 ppg, 83 g)",
-   "Ben Uzoh (65, 4.1 ppg, 59 g)"
+   "Nolan Smith (76 sim, 3.3 ppg, 26.0 3P%, 0.3 spg, 83 g)",
+   "Ben Uzoh (65 sim, 4.1 ppg, 33.3 3P%, 0.51 spg, 59 g)"
   ],
   "floor": [
-   "Isaiah Wong (65, 5.5 ppg, 22 g)",
-   "Jeremiah Martin (68, 4.7 ppg, 21 g)"
+   "Isaiah Wong (65 sim, 5.5 ppg, 38.2 3P%, 0.5 spg, 22 g)",
+   "Jeremiah Martin (68 sim, 4.7 ppg, 31.4 3P%, 0.57 spg, 21 g)"
   ],
   "flag": ""
  },
@@ -987,17 +1028,18 @@
    "Reggie Evans"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Tyler Zeller (64, 6.8 ppg, 436 g)",
-   "Miles Plumlee (73, 4.9 ppg, 347 g)"
+   "Tyler Zeller (64 sim, 6.8 ppg, 27.3 3P%, 0.25 spg, 436 g)",
+   "Miles Plumlee (73 sim, 4.9 ppg, None 3P%, 0.44 spg, 347 g)"
   ],
   "likely": [
-   "Cory Jefferson (67, 4.0 ppg, 51 g)",
-   "Alex Poythress (64, 3.9 ppg, 51 g)"
+   "Cory Jefferson (67 sim, 4.0 ppg, 12.5 3P%, 0.2 spg, 51 g)",
+   "Alex Poythress (64 sim, 3.9 ppg, 35.8 3P%, 0.2 spg, 51 g)"
   ],
   "floor": [
-   "Jack Cooley (79, 2.9 ppg, 23 g)",
-   "Brice Johnson (64, 2.4 ppg, 20 g)"
+   "Jack Cooley (79 sim, 2.9 ppg, None 3P%, 0.3 spg, 23 g)",
+   "Brice Johnson (64 sim, 2.4 ppg, 0.0 3P%, 0.55 spg, 20 g)"
   ],
   "flag": ""
  },
@@ -1012,17 +1054,18 @@
    "Jared Butler"
   ],
   "n_nba": 12,
+  "style": " (dropped: playmaker)",
   "ceil": [
-   "Jalen Brunson (43, 20.2 ppg, 673 g)",
-   "Reggie Jackson (39, 12.2 ppg, 971 g)"
+   "Jalen Brunson (43 sim, 20.2 ppg, 37.8 3P%, 0.74 spg, 673 g)",
+   "Reggie Jackson (39 sim, 12.2 ppg, 34.9 3P%, 0.66 spg, 971 g)"
   ],
   "likely": [
-   "Jorge Gutierrez (44, 2.8 ppg, 51 g)",
-   "Tyshawn Taylor (49, 2.9 ppg, 60 g)"
+   "Jorge Gutierrez (44 sim, 2.8 ppg, 17.6 3P%, 0.37 spg, 51 g)",
+   "Tyshawn Taylor (49 sim, 2.9 ppg, 36.0 3P%, 0.42 spg, 60 g)"
   ],
   "floor": [
-   "Cassius Winston (59, 2.0 ppg, 29 g)",
-   "Sean Pedulla (42, 1.9 ppg, 7 g)"
+   "Cassius Winston (59 sim, 2.0 ppg, 41.7 3P%, 0.07 spg, 29 g)",
+   "Sean Pedulla (42 sim, 1.9 ppg, 30.0 3P%, 0.0 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -1037,17 +1080,18 @@
    "Daniel Theis"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Mason Plumlee (62, 7.5 ppg, 959 g)",
-   "Dwight Powell (64, 6.3 ppg, 806 g)"
+   "Mason Plumlee (62 sim, 7.5 ppg, 3.8 3P%, 0.66 spg, 959 g)",
+   "Dwight Powell (64 sim, 6.3 ppg, 29.2 3P%, 0.57 spg, 806 g)"
   ],
   "likely": [
-   "Eric Moreland (61, 1.8 ppg, 90 g)",
-   "Olivier Sarr (59, 4.7 ppg, 50 g)"
+   "Eric Moreland (61 sim, 1.8 ppg, 100.0 3P%, 0.36 spg, 90 g)",
+   "Olivier Sarr (59 sim, 4.7 ppg, 39.1 3P%, 0.18 spg, 50 g)"
   ],
   "floor": [
-   "Mangok Mathiang (57, 2.0 ppg, 4 g)",
-   "Angel Delgado (61, 1.5 ppg, 2 g)"
+   "Mangok Mathiang (57 sim, 2.0 ppg, None 3P%, 0.25 spg, 4 g)",
+   "Angel Delgado (61 sim, 1.5 ppg, None 3P%, 0.5 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -1062,17 +1106,18 @@
    "Tacko Fall"
   ],
   "n_nba": 9,
+  "style": "",
   "ceil": [
-   "Jay Huff (48, 7.3 ppg, 195 g)",
-   "Robert Sacre (48, 4.1 ppg, 191 g)"
+   "Jay Huff (48 sim, 7.3 ppg, 34.8 3P%, 0.33 spg, 195 g)",
+   "Robert Sacre (48 sim, 4.1 ppg, 0.0 3P%, 0.3 spg, 191 g)"
   ],
   "likely": [
-   "Jerome Adolphus Jordan (57, 2.7 ppg, 67 g)",
-   "AJ Hammons (55, 2.3 ppg, 21 g)"
+   "Jerome Adolphus Jordan (57 sim, 2.7 ppg, None 3P%, 0.13 spg, 67 g)",
+   "AJ Hammons (55 sim, 2.3 ppg, 50.0 3P%, 0.05 spg, 21 g)"
   ],
   "floor": [
-   "Vladislav Goldin (54, 0.8 ppg, 9 g)",
-   "Jesse Edwards (51, 0.0 ppg, 2 g)"
+   "Vladislav Goldin (54 sim, 0.8 ppg, None 3P%, 0.0 spg, 9 g)",
+   "Jesse Edwards (51 sim, 0.0 ppg, None 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -1087,17 +1132,18 @@
    "Troy Brown Jr."
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Jerami Grant (70, 13.3 ppg, 832 g)",
-   "Naji Marshall (73, 10.0 ppg, 404 g)"
+   "Jerami Grant (70 sim, 13.3 ppg, 36.7 3P%, 0.67 spg, 832 g)",
+   "Naji Marshall (73 sim, 10.0 ppg, 30.0 3P%, 0.87 spg, 404 g)"
   ],
   "likely": [
-   "Chandler Hutchison (75, 5.4 ppg, 104 g)",
-   "Colby Jones (73, 3.3 ppg, 68 g)"
+   "Chandler Hutchison (75 sim, 5.4 ppg, 30.9 3P%, 0.6 spg, 104 g)",
+   "Colby Jones (73 sim, 3.3 ppg, 24.7 3P%, 0.49 spg, 68 g)"
   ],
   "floor": [
-   "D.J. Kennedy (72, 6.0 ppg, 2 g)",
-   "Antonio Anderson (75, 2.0 ppg, 1 g)"
+   "D.J. Kennedy (72 sim, 6.0 ppg, 50.0 3P%, 1.0 spg, 2 g)",
+   "Antonio Anderson (75 sim, 2.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -1111,18 +1157,19 @@
    "Robert Covington",
    "Kessler Edwards"
   ],
-  "n_nba": 12,
+  "n_nba": 7,
+  "style": "shooter",
   "ceil": [
-   "Danny Green (74, 8.6 ppg, 998 g)",
-   "Jaime Jaquez Jr. (73, 12.2 ppg, 247 g)"
+   "O.G. Anunoby (72 sim, 13.6 ppg, 37.8 3P%, 1.32 spg, 650 g)",
+   "P.J. Washington (68 sim, 13.2 ppg, 35.3 3P%, 0.95 spg, 490 g)"
   ],
   "likely": [
-   "Spencer Jones (74, 4.6 ppg, 98 g)",
-   "Robbie John Hummel (75, 3.9 ppg, 98 g)"
+   "Otto Porter Jr. (68 sim, 10.2 ppg, 39.4 3P%, 1.12 spg, 574 g)",
+   "Danny Green (74 sim, 8.6 ppg, 39.8 3P%, 1.03 spg, 998 g)"
   ],
   "floor": [
-   "Vic Law (75, 2.0 ppg, 9 g)",
-   "Jalen Bridges (77, 1.1 ppg, 8 g)"
+   "Jaylin Williams (75 sim, 5.4 ppg, 37.8 3P%, 0.47 spg, 281 g)",
+   "Isaiah Livers (70 sim, 5.0 ppg, 35.2 3P%, 0.52 spg, 130 g)"
   ],
   "flag": ""
  },
@@ -1136,18 +1183,19 @@
    "Tre Mann",
    "Tony Wroten"
   ],
-  "n_nba": 12,
+  "n_nba": 6,
+  "style": "defender",
   "ceil": [
-   "Jrue Holiday (76, 15.8 ppg, 1215 g)",
-   "Evan Turner (75, 9.5 ppg, 768 g)"
+   "Shai Gilgeous-Alexander (69 sim, 25.5 ppg, 35.9 3P%, 1.4 spg, 620 g)",
+   "Jrue Holiday (76 sim, 15.8 ppg, 36.8 3P%, 1.4 spg, 1215 g)"
   ],
   "likely": [
-   "Josh Green (73, 5.9 ppg, 409 g)",
-   "Jerome Robinson (74, 4.1 ppg, 138 g)"
+   "Dejounte Murray (66 sim, 15.5 ppg, 34.0 3P%, 1.49 spg, 546 g)",
+   "Alex Caruso (66 sim, 7.0 ppg, 37.1 3P%, 1.34 spg, 560 g)"
   ],
   "floor": [
-   "Damion Baugh (71, 7.3 ppg, 15 g)",
-   "Troy Caupain (77, 2.5 ppg, 4 g)"
+   "Matisse Thybulle (66 sim, 5.0 ppg, 34.8 3P%, 1.6 spg, 425 g)",
+   "Kadary Richmond (67 sim, 8.3 ppg, 50.0 3P%, 2.67 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -1161,18 +1209,19 @@
    "Doug McDermott",
    "Svi Mykhailiuk"
   ],
-  "n_nba": 12,
+  "n_nba": 10,
+  "style": "shooter",
   "ceil": [
-   "Cameron Johnson (76, 12.6 ppg, 454 g)",
-   "Svi Mykhailiuk (76, 6.8 ppg, 410 g)"
+   "Chandler Parsons (59 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)",
+   "Dorian Finney-Smith (64 sim, 8.0 ppg, 36.2 3P%, 0.8 spg, 677 g)"
   ],
   "likely": [
-   "Cole Swider (80, 3.1 ppg, 35 g)",
-   "Jamel Artis (69, 5.1 ppg, 15 g)"
+   "Svi Mykhailiuk (76 sim, 6.8 ppg, 36.6 3P%, 0.52 spg, 410 g)",
+   "Jaylin Williams (67 sim, 5.4 ppg, 37.8 3P%, 0.47 spg, 281 g)"
   ],
   "floor": [
-   "Jalen Bridges (77, 1.1 ppg, 8 g)",
-   "Duje Dukan (69, 6.0 ppg, 1 g)"
+   "Andrew White III (69 sim, 4.6 ppg, 36.7 3P%, 0.2 spg, 15 g)",
+   "Duje Dukan (69 sim, 6.0 ppg, 40.0 3P%, 1.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -1187,17 +1236,18 @@
    "Kevin Knox II"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Franz Wagner (71, 19.6 ppg, 362 g)",
-   "Saddiq Bey (68, 14.7 ppg, 393 g)"
+   "Franz Wagner (71 sim, 19.6 ppg, 31.4 3P%, 1.04 spg, 362 g)",
+   "Saddiq Bey (68 sim, 14.7 ppg, 35.3 3P%, 0.85 spg, 393 g)"
   ],
   "likely": [
-   "Caleb Houstan (69, 3.8 ppg, 195 g)",
-   "DaJuan Summers (72, 3.7 ppg, 75 g)"
+   "Caleb Houstan (69 sim, 3.8 ppg, 37.5 3P%, 0.26 spg, 195 g)",
+   "DaJuan Summers (72 sim, 3.7 ppg, 36.7 3P%, 0.24 spg, 75 g)"
   ],
   "floor": [
-   "Ben Bentil (70, 0.0 ppg, 3 g)",
-   "Donte Grantham (74, 0.0 ppg, 2 g)"
+   "Ben Bentil (70 sim, 0.0 ppg, 0.0 3P%, 0.0 spg, 3 g)",
+   "Donte Grantham (74 sim, 0.0 ppg, 0.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -1212,17 +1262,18 @@
    "Chuck Hayes"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Trevor Booker (67, 6.9 ppg, 544 g)",
-   "Dante Cunningham (69, 5.7 ppg, 732 g)"
+   "Trevor Booker (67 sim, 6.9 ppg, 30.2 3P%, 0.66 spg, 544 g)",
+   "Dante Cunningham (69 sim, 5.7 ppg, 34.7 3P%, 0.64 spg, 732 g)"
   ],
   "likely": [
-   "Juwan Morgan (71, 1.3 ppg, 69 g)",
-   "Keshad Johnson (67, 3.4 ppg, 53 g)"
+   "Juwan Morgan (71 sim, 1.3 ppg, 29.4 3P%, 0.1 spg, 69 g)",
+   "Keshad Johnson (67 sim, 3.4 ppg, 31.4 3P%, 0.38 spg, 53 g)"
   ],
   "floor": [
-   "Branden Dawson (70, 0.8 ppg, 6 g)",
-   "Moses Wright (73, 1.2 ppg, 4 g)"
+   "Branden Dawson (70 sim, 0.8 ppg, None 3P%, 0.0 spg, 6 g)",
+   "Moses Wright (73 sim, 1.2 ppg, 0.0 3P%, 0.0 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -1237,17 +1288,18 @@
    "Markus Howard"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Klay Thompson (70, 18.5 ppg, 1118 g)",
-   "Jordan Clarkson (72, 14.8 ppg, 900 g)"
+   "Klay Thompson (70 sim, 18.5 ppg, 40.8 3P%, 0.82 spg, 1118 g)",
+   "Derrick White (61 sim, 13.4 ppg, 36.2 3P%, 0.86 spg, 679 g)"
   ],
   "likely": [
-   "AJ Green (73, 7.2 ppg, 271 g)",
-   "Treveon Graham (71, 4.1 ppg, 185 g)"
+   "Max Strus (74 sim, 10.2 ppg, 36.5 3P%, 0.57 spg, 419 g)",
+   "Allen Crabbe (63 sim, 9.0 ppg, 38.8 3P%, 0.59 spg, 397 g)"
   ],
   "floor": [
-   "James Bouknight (69, 4.9 ppg, 78 g)",
-   "Isaiah Wong (71, 5.5 ppg, 22 g)"
+   "Tyler Dorsey (68 sim, 6.6 ppg, 35.1 3P%, 0.29 spg, 107 g)",
+   "Jabari Brown (67 sim, 11.9 ppg, 37.1 3P%, 0.63 spg, 19 g)"
   ],
   "flag": ""
  },
@@ -1262,17 +1314,18 @@
    "Dalen Terry"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Kawhi Leonard (76, 20.8 ppg, 956 g)",
-   "Wesley Matthews (72, 11.3 ppg, 1052 g)"
+   "Kawhi Leonard (76 sim, 20.8 ppg, 39.2 3P%, 1.73 spg, 956 g)",
+   "Wesley Matthews (72 sim, 11.3 ppg, 37.4 3P%, 0.94 spg, 1052 g)"
   ],
   "likely": [
-   "Henry Walker (72, 5.9 ppg, 187 g)",
-   "Ricky Council IV (72, 6.8 ppg, 104 g)"
+   "Henry Walker (72 sim, 5.9 ppg, 36.7 3P%, 0.53 spg, 187 g)",
+   "Ricky Council IV (72 sim, 6.8 ppg, 27.3 3P%, 0.38 spg, 104 g)"
   ],
   "floor": [
-   "Dereon Seabron (79, 1.6 ppg, 11 g)",
-   "D.J. Kennedy (73, 6.0 ppg, 2 g)"
+   "Dereon Seabron (79 sim, 1.6 ppg, 50.0 3P%, 0.18 spg, 11 g)",
+   "D.J. Kennedy (73 sim, 6.0 ppg, 50.0 3P%, 1.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -1287,17 +1340,18 @@
    "Sasha Vujacic"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Miles Bridges (70, 15.8 ppg, 525 g)",
-   "Khris Middleton (69, 16.3 ppg, 935 g)"
+   "Khris Middleton (69 sim, 16.3 ppg, 38.6 3P%, 1.12 spg, 935 g)",
+   "Harrison Barnes (70 sim, 13.1 ppg, 38.2 3P%, 0.66 spg, 1184 g)"
   ],
   "likely": [
-   "Saddiq Bey (69, 14.7 ppg, 393 g)",
-   "Rodney Hood (70, 10.2 ppg, 490 g)"
+   "Rodney Hood (70 sim, 10.2 ppg, 36.0 3P%, 0.65 spg, 490 g)",
+   "Georges Niang (70 sim, 7.2 ppg, 39.1 3P%, 0.32 spg, 623 g)"
   ],
   "floor": [
-   "Jordan Nwora (70, 7.2 ppg, 219 g)",
-   "Jordan Hamilton (77, 5.8 ppg, 154 g)"
+   "Jordan Hamilton (77 sim, 5.8 ppg, 35.6 3P%, 0.48 spg, 154 g)",
+   "Payton Sandfort (68 sim, 8.8 ppg, 41.2 3P%, 0.25 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -1312,17 +1366,18 @@
    "Filip Petrusev"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Roy Hibbert (49, 10.2 ppg, 716 g)",
-   "Mason Plumlee (49, 7.5 ppg, 959 g)"
+   "Roy Hibbert (49 sim, 10.2 ppg, 25.9 3P%, 0.35 spg, 716 g)",
+   "Mason Plumlee (49 sim, 7.5 ppg, 3.8 3P%, 0.66 spg, 959 g)"
   ],
   "likely": [
-   "Branden Carlson (62, 4.5 ppg, 88 g)",
-   "AJ Hammons (40, 2.3 ppg, 21 g)"
+   "Branden Carlson (62 sim, 4.5 ppg, 32.9 3P%, 0.15 spg, 88 g)",
+   "AJ Hammons (40 sim, 2.3 ppg, 50.0 3P%, 0.05 spg, 21 g)"
   ],
   "floor": [
-   "Jesse Edwards (40, 0.0 ppg, 2 g)",
-   "Steven Hill (32, 2.0 ppg, 1 g)"
+   "Jesse Edwards (40 sim, 0.0 ppg, None 3P%, 0.0 spg, 2 g)",
+   "Steven Hill (32 sim, 2.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -1337,6 +1392,7 @@
    "Dante Exum"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -1349,18 +1405,19 @@
    "Delon Wright",
    "Elfrid Payton"
   ],
-  "n_nba": 12,
+  "n_nba": 7,
+  "style": "defender",
   "ceil": [
-   "Jrue Holiday (65, 15.8 ppg, 1215 g)",
-   "Tyreke Evans (66, 15.7 ppg, 602 g)"
+   "Jrue Holiday (65 sim, 15.8 ppg, 36.8 3P%, 1.4 spg, 1215 g)",
+   "Tyreke Evans (66 sim, 15.7 ppg, 32.5 3P%, 1.23 spg, 602 g)"
   ],
   "likely": [
-   "Talen Horton-Tucker (66, 9.2 ppg, 312 g)",
-   "Tony Wroten (66, 10.8 ppg, 149 g)"
+   "Dejounte Murray (74 sim, 15.5 ppg, 34.0 3P%, 1.49 spg, 546 g)",
+   "Draymond Green (59 sim, 9.0 ppg, 31.7 3P%, 1.34 spg, 1140 g)"
   ],
   "floor": [
-   "Vander Blue (66, 3.0 ppg, 10 g)",
-   "Kadary Richmond (66, 8.3 ppg, 3 g)"
+   "Jerome Dyson (62 sim, 7.4 ppg, 12.5 3P%, 1.22 spg, 9 g)",
+   "Kadary Richmond (66 sim, 8.3 ppg, 50.0 3P%, 2.67 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -1375,6 +1432,7 @@
    "Bruno Caboclo"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -1388,17 +1446,18 @@
    "Mindaugas Kuzminskas"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Kyle Singler (70, 6.5 ppg, 359 g)",
-   "Quincy Pondexter (68, 4.7 ppg, 383 g)"
+   "Kyle Singler (70 sim, 6.5 ppg, 36.3 3P%, 0.57 spg, 359 g)",
+   "Quincy Pondexter (68 sim, 4.7 ppg, 36.1 3P%, 0.38 spg, 383 g)"
   ],
   "likely": [
-   "Kevin Jones (69, 3.0 ppg, 32 g)",
-   "Keion Brooks Jr. (69, 10.1 ppg, 14 g)"
+   "Kevin Jones (69 sim, 3.0 ppg, None 3P%, 0.28 spg, 32 g)",
+   "Keion Brooks Jr. (69 sim, 10.1 ppg, 32.6 3P%, 0.71 spg, 14 g)"
   ],
   "floor": [
-   "Cameron McGriff (71, 4.7 ppg, 3 g)",
-   "Yante Maten (75, 1.0 ppg, 2 g)"
+   "Cameron McGriff (71 sim, 4.7 ppg, 33.3 3P%, 0.0 spg, 3 g)",
+   "Yante Maten (75 sim, 1.0 ppg, 0.0 3P%, 0.5 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -1413,17 +1472,18 @@
    "Jon Leuer"
   ],
   "n_nba": 12,
+  "style": " (dropped: shooter)",
   "ceil": [
-   "Franz Wagner (70, 19.6 ppg, 362 g)",
-   "Markieff Morris (72, 10.0 ppg, 842 g)"
+   "Franz Wagner (70 sim, 19.6 ppg, 31.4 3P%, 1.04 spg, 362 g)",
+   "Markieff Morris (72 sim, 10.0 ppg, 34.3 3P%, 0.73 spg, 842 g)"
   ],
   "likely": [
-   "Kai Jones (67, 3.5 ppg, 107 g)",
-   "Brandon Davies (68, 3.7 ppg, 78 g)"
+   "Kai Jones (67 sim, 3.5 ppg, 23.1 3P%, 0.31 spg, 107 g)",
+   "Brandon Davies (68 sim, 3.7 ppg, 22.7 3P%, 0.54 spg, 78 g)"
   ],
   "floor": [
-   "Tyler Lydon (79, 0.9 ppg, 25 g)",
-   "Kyle Wiltjer (66, 1.1 ppg, 15 g)"
+   "Tyler Lydon (79 sim, 0.9 ppg, 40.0 3P%, 0.08 spg, 25 g)",
+   "Kyle Wiltjer (66 sim, 1.1 ppg, 35.7 3P%, 0.2 spg, 15 g)"
   ],
   "flag": ""
  },
@@ -1438,17 +1498,18 @@
    "Jahlil Okafor"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "DeAndre Jordan (65, 8.5 ppg, 1195 g)",
-   "Jakob Poeltl (63, 8.9 ppg, 690 g)"
+   "DeAndre Jordan (65 sim, 8.5 ppg, 12.5 3P%, 0.52 spg, 1195 g)",
+   "Jakob Poeltl (63 sim, 8.9 ppg, 33.3 3P%, 0.66 spg, 690 g)"
   ],
   "likely": [
-   "Nick Richards (69, 7.0 ppg, 310 g)",
-   "Byron Mullens (78, 7.4 ppg, 190 g)"
+   "Nick Richards (69 sim, 7.0 ppg, 29.2 3P%, 0.23 spg, 310 g)",
+   "Byron Mullens (78 sim, 7.4 ppg, 31.9 3P%, 0.39 spg, 190 g)"
   ],
   "floor": [
-   "AJ Hammons (65, 2.3 ppg, 21 g)",
-   "Diamond Stone (66, 1.4 ppg, 7 g)"
+   "AJ Hammons (65 sim, 2.3 ppg, 50.0 3P%, 0.05 spg, 21 g)",
+   "Diamond Stone (66 sim, 1.4 ppg, None 3P%, 0.0 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -1463,6 +1524,7 @@
    "Jordan Hill"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -1476,17 +1538,18 @@
    "Cam Spencer"
   ],
   "n_nba": 12,
+  "style": "shooter (dropped: defender)",
   "ceil": [
-   "Mikal Bridges (74, 14.5 ppg, 732 g)",
-   "Klay Thompson (75, 18.5 ppg, 1118 g)"
+   "Mikal Bridges (74 sim, 14.5 ppg, 36.9 3P%, 1.18 spg, 732 g)",
+   "Klay Thompson (75 sim, 18.5 ppg, 40.8 3P%, 0.82 spg, 1118 g)"
   ],
   "likely": [
-   "Jared Dudley (65, 7.2 ppg, 945 g)",
-   "Wayne Ellington (67, 8.1 ppg, 773 g)"
+   "Reggie Bullock (65 sim, 7.4 ppg, 38.5 3P%, 0.59 spg, 581 g)",
+   "Jodie Meeks (73 sim, 8.9 ppg, 37.1 3P%, 0.74 spg, 569 g)"
   ],
   "floor": [
-   "Cory Higgins (71, 3.8 ppg, 43 g)",
-   "D.J. Kennedy (65, 6.0 ppg, 2 g)"
+   "Lindy Waters III (64 sim, 4.4 ppg, 36.1 3P%, 0.35 spg, 208 g)",
+   "Jabari Brown (62 sim, 11.9 ppg, 37.1 3P%, 0.63 spg, 19 g)"
   ],
   "flag": ""
  },
@@ -1501,17 +1564,18 @@
    "Tyrus Thomas"
   ],
   "n_nba": 12,
+  "style": "rim protector",
   "ceil": [
-   "Myles Turner (63, 13.7 ppg, 799 g)",
-   "Andre Drummond (68, 11.8 ppg, 1020 g)"
+   "Karl-Anthony Towns (56 sim, 22.3 ppg, 39.5 3P%, 0.81 spg, 821 g)",
+   "Myles Turner (63 sim, 13.7 ppg, 36.5 3P%, 0.67 spg, 799 g)"
   ],
   "likely": [
-   "Mo Bamba (69, 6.7 ppg, 386 g)",
-   "Ekpe Udoh (66, 3.4 ppg, 397 g)"
+   "Onyeka Okongwu (56 sim, 10.4 ppg, 35.4 3P%, 0.74 spg, 441 g)",
+   "Nic Claxton (61 sim, 10.3 ppg, 18.6 3P%, 0.69 spg, 410 g)"
   ],
   "floor": [
-   "Daniel Orton (65, 2.8 ppg, 53 g)",
-   "Jaime Echenique (64, 0.0 ppg, 1 g)"
+   "Ekpe Udoh (66 sim, 3.4 ppg, 0.0 3P%, 0.45 spg, 397 g)",
+   "Greg Oden (57 sim, 7.6 ppg, None 3P%, 0.38 spg, 114 g)"
   ],
   "flag": ""
  },
@@ -1525,18 +1589,19 @@
    "Mo Bamba",
    "Hasheem Thabeet"
   ],
-  "n_nba": 12,
+  "n_nba": 8,
+  "style": "rim protector",
   "ceil": [
-   "Brook Lopez (65, 15.3 ppg, 1292 g)",
-   "Robin Lopez (69, 8.4 ppg, 1028 g)"
+   "Karl-Anthony Towns (39 sim, 22.3 ppg, 39.5 3P%, 0.81 spg, 821 g)",
+   "Brook Lopez (65 sim, 15.3 ppg, 35.2 3P%, 0.58 spg, 1292 g)"
   ],
   "likely": [
-   "Byron Mullens (56, 7.4 ppg, 190 g)",
-   "Justin Hamilton (57, 6.1 ppg, 113 g)"
+   "Robin Lopez (69 sim, 8.4 ppg, 29.7 3P%, 0.22 spg, 1028 g)",
+   "Chet Holmgren (19 sim, 16.0 ppg, 35.5 3P%, 0.68 spg, 237 g)"
   ],
   "floor": [
-   "Thomas Welsh (58, 2.0 ppg, 9 g)",
-   "Alex Kirk (64, 1.0 ppg, 4 g)"
+   "Dereck Lively II (39 sim, 8.2 ppg, 33.3 3P%, 0.6 spg, 121 g)",
+   "Greg Oden (39 sim, 7.6 ppg, None 3P%, 0.38 spg, 114 g)"
   ],
   "flag": ""
  },
@@ -1551,17 +1616,18 @@
    "Jordan Hawkins"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Desmond Bane (74, 18.3 ppg, 451 g)",
-   "Arron Afflalo (75, 10.6 ppg, 792 g)"
+   "Desmond Bane (74 sim, 18.3 ppg, 40.8 3P%, 1.01 spg, 451 g)",
+   "Arron Afflalo (75 sim, 10.6 ppg, 38.3 3P%, 0.44 spg, 792 g)"
   ],
   "likely": [
-   "Caleb Martin (74, 7.8 ppg, 434 g)",
-   "Justin Anderson (82, 5.3 ppg, 255 g)"
+   "Brandon Rush (72 sim, 6.5 ppg, 40.2 3P%, 0.45 spg, 503 g)",
+   "Caleb Martin (74 sim, 7.8 ppg, 36.8 3P%, 0.84 spg, 434 g)"
   ],
   "floor": [
-   "Davon Reed (74, 3.1 ppg, 119 g)",
-   "Jabari Brown (76, 11.9 ppg, 19 g)"
+   "Jabari Brown (76 sim, 11.9 ppg, 37.1 3P%, 0.63 spg, 19 g)",
+   "Cormac Ryan (72 sim, 14.3 ppg, 45.8 3P%, 1.0 spg, 11 g)"
   ],
   "flag": ""
  },
@@ -1576,17 +1642,18 @@
    "Drew Timme"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Mason Plumlee (68, 7.5 ppg, 959 g)",
-   "Frank Kaminsky (74, 8.6 ppg, 428 g)"
+   "Mason Plumlee (68 sim, 7.5 ppg, 3.8 3P%, 0.66 spg, 959 g)",
+   "Frank Kaminsky (74 sim, 8.6 ppg, 34.8 3P%, 0.43 spg, 428 g)"
   ],
   "likely": [
-   "Ryan Kelly (64, 6.0 ppg, 163 g)",
-   "Luka Garza (63, 5.9 ppg, 230 g)"
+   "Ryan Kelly (64 sim, 6.0 ppg, 31.6 3P%, 0.48 spg, 163 g)",
+   "Luka Garza (63 sim, 5.9 ppg, 37.2 3P%, 0.24 spg, 230 g)"
   ],
   "floor": [
-   "Erik Jay Murphy (63, 0.3 ppg, 19 g)",
-   "Mike Tobey (63, 1.0 ppg, 2 g)"
+   "Erik Jay Murphy (63 sim, 0.3 ppg, 0.0 3P%, 0.0 spg, 19 g)",
+   "Mike Tobey (63 sim, 1.0 ppg, None 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -1601,6 +1668,7 @@
    "Jaylen Clark"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -1614,17 +1682,18 @@
    "Kira Lewis Jr."
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Jalen Brunson (76, 20.2 ppg, 673 g)",
-   "Tyrese Maxey (73, 21.0 ppg, 466 g)"
+   "Donovan Mitchell (67 sim, 25.2 ppg, 36.3 3P%, 1.39 spg, 721 g)",
+   "Jalen Brunson (76 sim, 20.2 ppg, 37.8 3P%, 0.74 spg, 673 g)"
   ],
   "likely": [
-   "Donald Sloan (75, 5.4 ppg, 220 g)",
-   "Scotty Pippen Jr. (73, 10.3 ppg, 127 g)"
+   "Brandon Knight (68 sim, 14.0 ppg, 35.3 3P%, 0.86 spg, 450 g)",
+   "Malik Monk (71 sim, 12.3 ppg, 35.4 3P%, 0.61 spg, 610 g)"
   ],
   "floor": [
-   "Xavier Munford (76, 4.2 ppg, 24 g)",
-   "Daryl Macon (74, 2.3 ppg, 15 g)"
+   "Scotty Pippen Jr. (73 sim, 10.3 ppg, 38.6 3P%, 1.35 spg, 127 g)",
+   "Chasson Randle (72 sim, 5.7 ppg, 36.1 3P%, 0.49 spg, 119 g)"
   ],
   "flag": ""
  },
@@ -1638,18 +1707,19 @@
    "Jordan Hawkins",
    "Josh Christopher"
   ],
-  "n_nba": 12,
+  "n_nba": 6,
+  "style": "shooter",
   "ceil": [
-   "Cameron Johnson (60, 12.6 ppg, 454 g)",
-   "Damion Lee (70, 7.4 ppg, 339 g)"
+   "Cameron Johnson (60 sim, 12.6 ppg, 39.4 3P%, 0.83 spg, 454 g)",
+   "Jalen Williams (51 sim, 18.1 ppg, 36.6 3P%, 1.36 spg, 293 g)"
   ],
   "likely": [
-   "Terry Taylor (63, 4.7 ppg, 96 g)",
-   "Miye Oni (67, 1.7 ppg, 90 g)"
+   "Damion Lee (70 sim, 7.4 ppg, 37.0 3P%, 0.58 spg, 339 g)",
+   "AJ Green (71 sim, 7.2 ppg, 42.1 3P%, 0.35 spg, 271 g)"
   ],
   "floor": [
-   "Andrew Funk (64, 0.0 ppg, 5 g)",
-   "Rob Edwards (69, 1.5 ppg, 2 g)"
+   "Daniss Jenkins (55 sim, 9.6 ppg, 35.5 3P%, 0.81 spg, 112 g)",
+   "Anthony Lamb (57 sim, 5.9 ppg, 35.1 3P%, 0.38 spg, 93 g)"
   ],
   "flag": ""
  },
@@ -1664,17 +1734,18 @@
    "Julian Phillips"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Brandon Ingram (70, 19.6 ppg, 601 g)",
-   "Miles Bridges (75, 15.8 ppg, 525 g)"
+   "Brandon Ingram (70 sim, 19.6 ppg, 36.4 3P%, 0.73 spg, 601 g)",
+   "Harrison Barnes (69 sim, 13.1 ppg, 38.2 3P%, 0.66 spg, 1184 g)"
   ],
   "likely": [
-   "Justin Jackson (79, 5.9 ppg, 286 g)",
-   "Chuma Okeke (81, 6.2 ppg, 202 g)"
+   "Saddiq Bey (69 sim, 14.7 ppg, 35.3 3P%, 0.85 spg, 393 g)",
+   "Joe Harris (68 sim, 10.3 ppg, 43.2 3P%, 0.48 spg, 527 g)"
   ],
   "floor": [
-   "Adonis Thomas (70, 2.3 ppg, 6 g)",
-   "Jalen Bridges (74, 1.1 ppg, 8 g)"
+   "Jordan Hamilton (67 sim, 5.8 ppg, 35.6 3P%, 0.48 spg, 154 g)",
+   "AJ Griffin (67 sim, 7.5 ppg, 37.2 3P%, 0.47 spg, 92 g)"
   ],
   "flag": ""
  },
@@ -1689,17 +1760,18 @@
    "Jericho Sims"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Trevor Booker (74, 6.9 ppg, 544 g)",
-   "Dante Cunningham (75, 5.7 ppg, 732 g)"
+   "Trevor Booker (74 sim, 6.9 ppg, 30.2 3P%, 0.66 spg, 544 g)",
+   "Dante Cunningham (75 sim, 5.7 ppg, 34.7 3P%, 0.64 spg, 732 g)"
   ],
   "likely": [
-   "Oscar Tshiebwe (76, 6.1 ppg, 62 g)",
-   "Alex Poythress (64, 3.9 ppg, 51 g)"
+   "Oscar Tshiebwe (76 sim, 6.1 ppg, None 3P%, 0.55 spg, 62 g)",
+   "Alex Poythress (64 sim, 3.9 ppg, 35.8 3P%, 0.2 spg, 51 g)"
   ],
   "floor": [
-   "Josh Oduro (69, 8.3 ppg, 3 g)",
-   "Matt Costello (73, 1.0 ppg, 4 g)"
+   "Josh Oduro (69 sim, 8.3 ppg, 0.0 3P%, 0.0 spg, 3 g)",
+   "Matt Costello (73 sim, 1.0 ppg, None 3P%, 0.5 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -1714,17 +1786,18 @@
    "Christian Koloko"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Pascal Siakam (76, 18.5 ppg, 811 g)",
-   "Robert Covington (52, 10.7 ppg, 645 g)"
+   "Pascal Siakam (76 sim, 18.5 ppg, 33.8 3P%, 0.92 spg, 811 g)",
+   "Robert Covington (52 sim, 10.7 ppg, 36.4 3P%, 1.53 spg, 645 g)"
   ],
   "likely": [
-   "Dylan Windler (65, 3.2 ppg, 101 g)",
-   "Malcolm Thomas (61, 1.9 ppg, 41 g)"
+   "Dylan Windler (65 sim, 3.2 ppg, 34.7 3P%, 0.36 spg, 101 g)",
+   "Malcolm Thomas (61 sim, 1.9 ppg, 9.1 3P%, 0.15 spg, 41 g)"
   ],
   "floor": [
-   "Kevin Hervey (56, 1.9 ppg, 9 g)",
-   "Jameel Warney (66, 5.7 ppg, 3 g)"
+   "Kevin Hervey (56 sim, 1.9 ppg, 15.0 3P%, 0.11 spg, 9 g)",
+   "Jameel Warney (66 sim, 5.7 ppg, None 3P%, 0.0 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -1739,17 +1812,18 @@
    "Ante Zizic"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Jakob Poeltl (61, 8.9 ppg, 690 g)",
-   "Kelly Olynyk (64, 9.7 ppg, 898 g)"
+   "Jakob Poeltl (61 sim, 8.9 ppg, 33.3 3P%, 0.66 spg, 690 g)",
+   "Kelly Olynyk (64 sim, 9.7 ppg, 36.8 3P%, 0.75 spg, 898 g)"
   ],
   "likely": [
-   "Mouhamed Gueye (46, 4.7 ppg, 125 g)",
-   "Perry Jones (44, 3.4 ppg, 149 g)"
+   "Mouhamed Gueye (46 sim, 4.7 ppg, 28.4 3P%, 0.77 spg, 125 g)",
+   "Perry Jones (44 sim, 3.4 ppg, 29.3 3P%, 0.24 spg, 149 g)"
   ],
   "floor": [
-   "Hunter Dickinson (47, 2.4 ppg, 5 g)",
-   "Carson Cooper (47, 2.0 ppg, 3 g)"
+   "Hunter Dickinson (47 sim, 2.4 ppg, 0.0 3P%, 0.2 spg, 5 g)",
+   "Carson Cooper (47 sim, 2.0 ppg, None 3P%, 0.0 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -1763,18 +1837,19 @@
    "Jae'Sean Tate",
    "Johnny Juzang"
   ],
-  "n_nba": 12,
+  "n_nba": 6,
+  "style": "shooter",
   "ceil": [
-   "Wesley Matthews (79, 11.3 ppg, 1052 g)",
-   "Taurean Prince (78, 9.7 ppg, 642 g)"
+   "Wesley Matthews (79 sim, 11.3 ppg, 37.4 3P%, 0.94 spg, 1052 g)",
+   "Austin Reaves (71 sim, 16.3 ppg, 36.8 3P%, 0.78 spg, 381 g)"
   ],
   "likely": [
-   "Sam Young (81, 5.6 ppg, 277 g)",
-   "Eric Paschall (79, 9.7 ppg, 163 g)"
+   "Dorian Finney-Smith (75 sim, 8.0 ppg, 36.2 3P%, 0.8 spg, 677 g)",
+   "Taurean Prince (78 sim, 9.7 ppg, 38.5 3P%, 0.79 spg, 642 g)"
   ],
   "floor": [
-   "Emanuel Miller (79, 2.3 ppg, 11 g)",
-   "Marial Shayok (82, 2.8 ppg, 4 g)"
+   "Georges Niang (84 sim, 7.2 ppg, 39.1 3P%, 0.32 spg, 623 g)",
+   "Danuel House Jr. (72 sim, 7.3 ppg, 35.3 3P%, 0.55 spg, 320 g)"
   ],
   "flag": ""
  },
@@ -1789,17 +1864,18 @@
    "Quincy Pondexter"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Khris Middleton (76, 16.3 ppg, 935 g)",
-   "Mike Scott (74, 6.6 ppg, 611 g)"
+   "Khris Middleton (76 sim, 16.3 ppg, 38.6 3P%, 1.12 spg, 935 g)",
+   "Mike Scott (74 sim, 6.6 ppg, 36.0 3P%, 0.32 spg, 611 g)"
   ],
   "likely": [
-   "Jordan Walsh (77, 3.5 ppg, 161 g)",
-   "Chris Livingston (76, 1.4 ppg, 47 g)"
+   "Jordan Walsh (77 sim, 3.5 ppg, 32.5 3P%, 0.52 spg, 161 g)",
+   "Chris Livingston (76 sim, 1.4 ppg, 5.9 3P%, 0.17 spg, 47 g)"
   ],
   "floor": [
-   "Marial Shayok (74, 2.8 ppg, 4 g)",
-   "Aaron Henry (77, 0.3 ppg, 6 g)"
+   "Marial Shayok (74 sim, 2.8 ppg, 33.3 3P%, 0.0 spg, 4 g)",
+   "Aaron Henry (77 sim, 0.3 ppg, 0.0 3P%, 0.0 spg, 6 g)"
   ],
   "flag": ""
  },
@@ -1813,18 +1889,19 @@
    "Jordan Miller",
    "Jalen Bridges"
   ],
-  "n_nba": 12,
+  "n_nba": 9,
+  "style": "shooter",
   "ceil": [
-   "Taurean Prince (79, 9.7 ppg, 642 g)",
-   "Solomon Hill (80, 5.3 ppg, 482 g)"
+   "Dorian Finney-Smith (73 sim, 8.0 ppg, 36.2 3P%, 0.8 spg, 677 g)",
+   "Taurean Prince (79 sim, 9.7 ppg, 38.5 3P%, 0.79 spg, 642 g)"
   ],
   "likely": [
-   "Eugene Omoruyi (78, 5.7 ppg, 86 g)",
-   "Anthony Brown (74, 3.9 ppg, 41 g)"
+   "Georges Niang (76 sim, 7.2 ppg, 39.1 3P%, 0.32 spg, 623 g)",
+   "Damion Lee (70 sim, 7.4 ppg, 37.0 3P%, 0.58 spg, 339 g)"
   ],
   "floor": [
-   "Emanuel Miller (78, 2.3 ppg, 11 g)",
-   "Marial Shayok (83, 2.8 ppg, 4 g)"
+   "Jamison Battle (69 sim, 5.6 ppg, 41.3 3P%, 0.23 spg, 145 g)",
+   "Andrew White III (73 sim, 4.6 ppg, 36.7 3P%, 0.2 spg, 15 g)"
   ],
   "flag": ""
  },
@@ -1839,17 +1916,18 @@
    "Kessler Edwards"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Harrison Barnes (68, 13.1 ppg, 1184 g)",
-   "Desmond Bane (69, 18.3 ppg, 451 g)"
+   "Harrison Barnes (68 sim, 13.1 ppg, 38.2 3P%, 0.66 spg, 1184 g)",
+   "Desmond Bane (69 sim, 18.3 ppg, 40.8 3P%, 1.01 spg, 451 g)"
   ],
   "likely": [
-   "Chase Budinger (66, 7.9 ppg, 406 g)",
-   "Sam Hauser (67, 7.3 ppg, 411 g)"
+   "Terrence Ross (65 sim, 10.8 ppg, 35.9 3P%, 0.8 spg, 779 g)",
+   "Rodney Hood (72 sim, 10.2 ppg, 36.0 3P%, 0.65 spg, 490 g)"
   ],
   "floor": [
-   "P.J. Hairston (75, 5.9 ppg, 113 g)",
-   "Malik Fitts (66, 1.2 ppg, 26 g)"
+   "Nik Stauskas (66 sim, 6.5 ppg, 35.2 3P%, 0.39 spg, 353 g)",
+   "Hollis Thompson (66 sim, 7.7 ppg, 38.6 3P%, 0.63 spg, 265 g)"
   ],
   "flag": ""
  },
@@ -1863,18 +1941,19 @@
    "Jalen Wilson",
    "Ochai Agbaji"
   ],
-  "n_nba": 12,
+  "n_nba": 8,
+  "style": "shooter",
   "ceil": [
-   "Miles Bridges (77, 15.8 ppg, 525 g)",
-   "Khris Middleton (80, 16.3 ppg, 935 g)"
+   "Gordon Hayward (65 sim, 15.1 ppg, 36.9 3P%, 0.96 spg, 871 g)",
+   "Khris Middleton (80 sim, 16.3 ppg, 38.6 3P%, 1.12 spg, 935 g)"
   ],
   "likely": [
-   "Troy Williams (74, 5.6 ppg, 77 g)",
-   "KZ Okpala (73, 2.3 ppg, 95 g)"
+   "Terrence Ross (71 sim, 10.8 ppg, 35.9 3P%, 0.8 spg, 779 g)",
+   "Greivis Vasquez (67 sim, 8.8 ppg, 35.0 3P%, 0.58 spg, 424 g)"
   ],
   "floor": [
-   "Jamel Artis (75, 5.1 ppg, 15 g)",
-   "Isaiah Crawford (72, 1.8 ppg, 40 g)"
+   "Danuel House Jr. (75 sim, 7.3 ppg, 35.3 3P%, 0.55 spg, 320 g)",
+   "Jake LaRavia (67 sim, 7.2 ppg, 35.6 3P%, 0.96 spg, 246 g)"
   ],
   "flag": ""
  },
@@ -1889,17 +1968,18 @@
    "Ja'Kobe Walter"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Jordan Poole (79, 16.3 ppg, 502 g)",
-   "Tim Hardaway Jr. (76, 13.3 ppg, 957 g)"
+   "Malcolm Brogdon (73 sim, 15.0 ppg, 38.7 3P%, 0.76 spg, 506 g)",
+   "Buddy Hield (70 sim, 14.3 ppg, 39.6 3P%, 0.85 spg, 805 g)"
   ],
   "likely": [
-   "Wayne Ellington (75, 8.1 ppg, 773 g)",
-   "Damyean Dotson (78, 7.5 ppg, 212 g)"
+   "Ayo Dosunmu (74 sim, 11.6 ppg, 38.6 3P%, 0.86 spg, 389 g)",
+   "Wayne Ellington (75 sim, 8.1 ppg, 38.2 3P%, 0.54 spg, 773 g)"
   ],
   "floor": [
-   "Ty-Shon Alexander (75, 0.7 ppg, 15 g)",
-   "Dusty Hannahs (75, 5.0 ppg, 4 g)"
+   "Tyler Dorsey (74 sim, 6.6 ppg, 35.1 3P%, 0.29 spg, 107 g)",
+   "Cormac Ryan (71 sim, 14.3 ppg, 45.8 3P%, 1.0 spg, 11 g)"
   ],
   "flag": ""
  },
@@ -1914,6 +1994,7 @@
    "Luka Garza"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -1926,18 +2007,19 @@
    "Jamaree Bouyea",
    "Isaiah Stevens"
   ],
-  "n_nba": 12,
+  "n_nba": 7,
+  "style": "shooter",
   "ceil": [
-   "Tyler Johnson (69, 9.6 ppg, 376 g)",
-   "Matthew Dellavedova (73, 5.3 ppg, 528 g)"
+   "Langston Galloway (62 sim, 8.1 ppg, 36.7 3P%, 0.67 spg, 458 g)",
+   "Tyler Johnson (69 sim, 9.6 ppg, 36.2 3P%, 0.78 spg, 376 g)"
   ],
   "likely": [
-   "Chasson Randle (69, 5.7 ppg, 119 g)",
-   "Charles Jenkins (77, 3.9 ppg, 103 g)"
+   "Bryn Forbes (55 sim, 8.6 ppg, 40.7 3P%, 0.36 spg, 469 g)",
+   "Jordan Goodwin (40 sim, 7.1 ppg, 35.0 3P%, 1.12 spg, 241 g)"
   ],
   "floor": [
-   "Justin Robinson (71, 2.6 ppg, 43 g)",
-   "Darius Brown II (70, 0.0 ppg, 1 g)"
+   "Marcus Sasser (71 sim, 6.7 ppg, 37.9 3P%, 0.57 spg, 185 g)",
+   "Chasson Randle (69 sim, 5.7 ppg, 36.1 3P%, 0.49 spg, 119 g)"
   ],
   "flag": ""
  },
@@ -1952,17 +2034,18 @@
    "Jake LaRavia"
   ],
   "n_nba": 12,
+  "style": " (dropped: shooter)",
   "ceil": [
-   "Pascal Siakam (46, 18.5 ppg, 811 g)",
-   "Robert Covington (70, 10.7 ppg, 645 g)"
+   "Pascal Siakam (46 sim, 18.5 ppg, 33.8 3P%, 0.92 spg, 811 g)",
+   "Robert Covington (70 sim, 10.7 ppg, 36.4 3P%, 1.53 spg, 645 g)"
   ],
   "likely": [
-   "Alec Peters (76, 4.1 ppg, 20 g)",
-   "Josh Davis (54, 1.9 ppg, 15 g)"
+   "Alec Peters (76 sim, 4.1 ppg, 31.0 3P%, 0.1 spg, 20 g)",
+   "Josh Davis (54 sim, 1.9 ppg, 30.8 3P%, 0.47 spg, 15 g)"
   ],
   "floor": [
-   "Jameel Warney (62, 5.7 ppg, 3 g)",
-   "Trey Gilder (50, 1.0 ppg, 2 g)"
+   "Jameel Warney (62 sim, 5.7 ppg, None 3P%, 0.0 spg, 3 g)",
+   "Trey Gilder (50 sim, 1.0 ppg, None 3P%, 0.5 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -1977,17 +2060,18 @@
    "Ziaire Williams"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "DeMar DeRozan (77, 21.0 ppg, 1355 g)",
-   "Michael Kidd-Gilchrist (75, 8.3 ppg, 455 g)"
+   "DeMar DeRozan (77 sim, 21.0 ppg, 29.6 3P%, 0.99 spg, 1355 g)",
+   "Michael Kidd-Gilchrist (75 sim, 8.3 ppg, 26.5 3P%, 0.65 spg, 455 g)"
   ],
   "likely": [
-   "Justin Champagnie (74, 7.0 ppg, 193 g)",
-   "Romeo Langford (82, 4.7 ppg, 149 g)"
+   "Justin Champagnie (74 sim, 7.0 ppg, 34.2 3P%, 0.75 spg, 193 g)",
+   "Romeo Langford (82 sim, 4.7 ppg, 29.5 3P%, 0.43 spg, 149 g)"
   ],
   "floor": [
-   "Devin Robinson (77, 6.1 ppg, 8 g)",
-   "Carrick Felix (76, 2.7 ppg, 7 g)"
+   "Devin Robinson (77 sim, 6.1 ppg, 0.0 3P%, 0.62 spg, 8 g)",
+   "Carrick Felix (76 sim, 2.7 ppg, 40.0 3P%, 0.0 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -2002,6 +2086,7 @@
    "Chimezie Metu"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -2015,17 +2100,18 @@
    "Jordan McLaughlin"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Grayson Allen (66, 11.1 ppg, 497 g)",
-   "Monte Morris (59, 9.3 ppg, 482 g)"
+   "Grayson Allen (66 sim, 11.1 ppg, 40.4 3P%, 0.78 spg, 497 g)",
+   "Monte Morris (59 sim, 9.3 ppg, 38.0 3P%, 0.7 spg, 482 g)"
   ],
   "likely": [
-   "Jalen Pickett (61, 3.7 ppg, 142 g)",
-   "Sundiata Gaines (71, 4.6 ppg, 113 g)"
+   "Jalen Pickett (61 sim, 3.7 ppg, 38.7 3P%, 0.27 spg, 142 g)",
+   "Sundiata Gaines (71 sim, 4.6 ppg, 30.6 3P%, 0.73 spg, 113 g)"
   ],
   "floor": [
-   "Keith Appling (64, 1.2 ppg, 5 g)",
-   "Matt Mooney (71, 0.4 ppg, 5 g)"
+   "Keith Appling (64 sim, 1.2 ppg, 0.0 3P%, 0.2 spg, 5 g)",
+   "Matt Mooney (71 sim, 0.4 ppg, 0.0 3P%, 0.6 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -2040,17 +2126,18 @@
    "James Ennis III"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Wesley Johnson (69, 6.9 ppg, 618 g)",
-   "Trendon Watford (70, 7.5 ppg, 284 g)"
+   "Wesley Johnson (69 sim, 6.9 ppg, 33.7 3P%, 0.76 spg, 618 g)",
+   "Trendon Watford (70 sim, 7.5 ppg, 32.3 3P%, 0.47 spg, 284 g)"
   ],
   "likely": [
-   "Hunter Tyson (70, 2.2 ppg, 97 g)",
-   "DaJuan Summers (77, 3.7 ppg, 75 g)"
+   "Hunter Tyson (70 sim, 2.2 ppg, 27.1 3P%, 0.14 spg, 97 g)",
+   "DaJuan Summers (77 sim, 3.7 ppg, 36.7 3P%, 0.24 spg, 75 g)"
   ],
   "floor": [
-   "Jalen Bridges (70, 1.1 ppg, 8 g)",
-   "Michael Gbinije (69, 0.4 ppg, 9 g)"
+   "Jalen Bridges (70 sim, 1.1 ppg, 28.6 3P%, 0.0 spg, 8 g)",
+   "Michael Gbinije (69 sim, 0.4 ppg, 0.0 3P%, 0.0 spg, 9 g)"
   ],
   "flag": ""
  },
@@ -2065,17 +2152,18 @@
    "Isaiah Stevens"
   ],
   "n_nba": 12,
+  "style": " (dropped: playmaker)",
   "ceil": [
-   "Payton Pritchard (72, 10.1 ppg, 521 g)",
-   "Monte Morris (73, 9.3 ppg, 482 g)"
+   "Payton Pritchard (72 sim, 10.1 ppg, 38.8 3P%, 0.53 spg, 521 g)",
+   "Monte Morris (73 sim, 9.3 ppg, 38.0 3P%, 0.7 spg, 482 g)"
   ],
   "likely": [
-   "Chris Wright (74, 3.6 ppg, 33 g)",
-   "Adam Flagler (78, 1.9 ppg, 36 g)"
+   "Chris Wright (74 sim, 3.6 ppg, 0.0 3P%, 0.42 spg, 33 g)",
+   "Adam Flagler (78 sim, 1.9 ppg, 19.2 3P%, 0.22 spg, 36 g)"
   ],
   "floor": [
-   "London Perrantes (73, 0.6 ppg, 12 g)",
-   "Keith Appling (76, 1.2 ppg, 5 g)"
+   "London Perrantes (73 sim, 0.6 ppg, 0.0 3P%, 0.17 spg, 12 g)",
+   "Keith Appling (76 sim, 1.2 ppg, 0.0 3P%, 0.2 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -2089,18 +2177,19 @@
    "Josh Okogie",
    "Jaylen Martin"
   ],
-  "n_nba": 12,
+  "n_nba": 7,
+  "style": "defender",
   "ceil": [
-   "Bradley Beal (60, 21.5 ppg, 859 g)",
-   "Mikal Bridges (65, 14.5 ppg, 732 g)"
+   "James Harden (58 sim, 23.6 ppg, 36.1 3P%, 1.48 spg, 1442 g)",
+   "Bradley Beal (60 sim, 21.5 ppg, 37.5 3P%, 1.12 spg, 859 g)"
   ],
   "likely": [
-   "Patrick Williams (60, 8.9 ppg, 369 g)",
-   "Keon Ellis (67, 6.3 ppg, 257 g)"
+   "Mikal Bridges (65 sim, 14.5 ppg, 36.9 3P%, 1.18 spg, 732 g)",
+   "Draymond Green (59 sim, 9.0 ppg, 31.7 3P%, 1.34 spg, 1140 g)"
   ],
   "floor": [
-   "Aaron Henry (60, 0.3 ppg, 6 g)",
-   "Scottie Lewis (64, 0.5 ppg, 2 g)"
+   "Matisse Thybulle (59 sim, 5.0 ppg, 34.8 3P%, 1.6 spg, 425 g)",
+   "Keon Ellis (67 sim, 6.3 ppg, 40.2 3P%, 1.12 spg, 257 g)"
   ],
   "flag": ""
  },
@@ -2115,6 +2204,7 @@
    "Rodions Kurucs"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -2128,17 +2218,18 @@
    "Trevion Williams"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Jericho Sims (63, 3.0 ppg, 275 g)",
-   "Tarik Black (65, 4.7 ppg, 227 g)"
+   "Jericho Sims (63 sim, 3.0 ppg, 0.0 3P%, 0.24 spg, 275 g)",
+   "Tarik Black (65 sim, 4.7 ppg, 14.3 3P%, 0.37 spg, 227 g)"
   ],
   "likely": [
-   "Cory Jefferson (66, 4.0 ppg, 51 g)",
-   "Alex Poythress (69, 3.9 ppg, 51 g)"
+   "Cory Jefferson (66 sim, 4.0 ppg, 12.5 3P%, 0.2 spg, 51 g)",
+   "Alex Poythress (69 sim, 3.9 ppg, 35.8 3P%, 0.2 spg, 51 g)"
   ],
   "floor": [
-   "Josh Oduro (63, 8.3 ppg, 3 g)",
-   "Yante Maten (69, 1.0 ppg, 2 g)"
+   "Josh Oduro (63 sim, 8.3 ppg, 0.0 3P%, 0.0 spg, 3 g)",
+   "Yante Maten (69 sim, 1.0 ppg, 0.0 3P%, 0.5 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -2153,17 +2244,18 @@
    "Cheick Diallo"
   ],
   "n_nba": 12,
+  "style": "rim protector",
   "ceil": [
-   "Andre Drummond (70, 11.8 ppg, 1020 g)",
-   "Steven Adams (78, 8.6 ppg, 874 g)"
+   "Karl-Anthony Towns (47 sim, 22.3 ppg, 39.5 3P%, 0.81 spg, 821 g)",
+   "Brook Lopez (60 sim, 15.3 ppg, 35.2 3P%, 0.58 spg, 1292 g)"
   ],
   "likely": [
-   "Willie Cauley-Stein (71, 8.6 ppg, 428 g)",
-   "Alex Len (70, 6.6 ppg, 700 g)"
+   "DeAndre Jordan (62 sim, 8.5 ppg, 12.5 3P%, 0.52 spg, 1195 g)",
+   "Jakob Poeltl (61 sim, 8.9 ppg, 33.3 3P%, 0.66 spg, 690 g)"
   ],
   "floor": [
-   "AJ Hammons (67, 2.3 ppg, 21 g)",
-   "Thomas Welsh (82, 2.0 ppg, 9 g)"
+   "Dereck Lively II (47 sim, 8.2 ppg, 33.3 3P%, 0.6 spg, 121 g)",
+   "Greg Oden (48 sim, 7.6 ppg, None 3P%, 0.38 spg, 114 g)"
   ],
   "flag": ""
  },
@@ -2178,17 +2270,18 @@
    "Ousmane Dieng"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Brook Lopez (60, 15.3 ppg, 1292 g)",
-   "Spencer Hawes (61, 8.6 ppg, 716 g)"
+   "Brook Lopez (60 sim, 15.3 ppg, 35.2 3P%, 0.58 spg, 1292 g)",
+   "Spencer Hawes (61 sim, 8.6 ppg, 35.1 3P%, 0.38 spg, 716 g)"
   ],
   "likely": [
-   "Byron Mullens (60, 7.4 ppg, 190 g)",
-   "Kai Jones (58, 3.5 ppg, 107 g)"
+   "Byron Mullens (60 sim, 7.4 ppg, 31.9 3P%, 0.39 spg, 190 g)",
+   "Kai Jones (58 sim, 3.5 ppg, 23.1 3P%, 0.31 spg, 107 g)"
   ],
   "floor": [
-   "Hunter Dickinson (55, 2.4 ppg, 5 g)",
-   "Diamond Stone (56, 1.4 ppg, 7 g)"
+   "Hunter Dickinson (55 sim, 2.4 ppg, 0.0 3P%, 0.2 spg, 5 g)",
+   "Diamond Stone (56 sim, 1.4 ppg, None 3P%, 0.0 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -2203,17 +2296,18 @@
    "Shaquille Harrison"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Norman Powell (45, 13.6 ppg, 782 g)",
-   "Kris Dunn (53, 7.5 ppg, 521 g)"
+   "Norman Powell (45 sim, 13.6 ppg, 39.3 3P%, 0.83 spg, 782 g)",
+   "Kris Dunn (53 sim, 7.5 ppg, 33.6 3P%, 1.5 spg, 521 g)"
   ],
   "likely": [
-   "Ron Baker (44, 3.1 ppg, 94 g)",
-   "Briante Weber (45, 3.0 ppg, 47 g)"
+   "Ron Baker (44 sim, 3.1 ppg, 25.6 3P%, 0.7 spg, 94 g)",
+   "Briante Weber (45 sim, 3.0 ppg, 19.2 3P%, 0.85 spg, 47 g)"
   ],
   "floor": [
-   "Josh Reaves (58, 2.4 ppg, 5 g)",
-   "Matt Mooney (48, 0.4 ppg, 5 g)"
+   "Josh Reaves (58 sim, 2.4 ppg, 0.0 3P%, 0.0 spg, 5 g)",
+   "Matt Mooney (48 sim, 0.4 ppg, 0.0 3P%, 0.6 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -2228,17 +2322,18 @@
    "Adem Bona"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Dante Cunningham (74, 5.7 ppg, 732 g)",
-   "Gorgui Dieng (75, 7.2 ppg, 637 g)"
+   "Dante Cunningham (74 sim, 5.7 ppg, 34.7 3P%, 0.64 spg, 732 g)",
+   "Gorgui Dieng (75 sim, 7.2 ppg, 35.5 3P%, 0.74 spg, 637 g)"
   ],
   "likely": [
-   "D.J. White (75, 5.8 ppg, 139 g)",
-   "Julian Reese (75, 8.4 ppg, 19 g)"
+   "D.J. White (75 sim, 5.8 ppg, 33.3 3P%, 0.28 spg, 139 g)",
+   "Julian Reese (75 sim, 8.4 ppg, None 3P%, 1.0 spg, 19 g)"
   ],
   "floor": [
-   "Amile Jefferson (73, 1.4 ppg, 29 g)",
-   "Matt Costello (74, 1.0 ppg, 4 g)"
+   "Amile Jefferson (73 sim, 1.4 ppg, None 3P%, 0.14 spg, 29 g)",
+   "Matt Costello (74 sim, 1.0 ppg, None 3P%, 0.5 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -2253,17 +2348,18 @@
    "Kel'el Ware"
   ],
   "n_nba": 12,
+  "style": "rim protector",
   "ceil": [
-   "Karl-Anthony Towns (54, 22.3 ppg, 821 g)",
-   "Evan Mobley (54, 16.6 ppg, 392 g)"
+   "Kevin Durant (49 sim, 27.2 ppg, 38.6 3P%, 1.02 spg, 1407 g)",
+   "Karl-Anthony Towns (54 sim, 22.3 ppg, 39.5 3P%, 0.81 spg, 821 g)"
   ],
   "likely": [
-   "Kai Jones (60, 3.5 ppg, 107 g)",
-   "Justin Patton (57, 3.9 ppg, 22 g)"
+   "DeAndre Jordan (42 sim, 8.5 ppg, 12.5 3P%, 0.52 spg, 1195 g)",
+   "Jakob Poeltl (45 sim, 8.9 ppg, 33.3 3P%, 0.66 spg, 690 g)"
   ],
   "floor": [
-   "Diamond Stone (58, 1.4 ppg, 7 g)",
-   "Jaime Echenique (62, 0.0 ppg, 1 g)"
+   "Mo Bamba (50 sim, 6.7 ppg, 35.9 3P%, 0.35 spg, 386 g)",
+   "Greg Oden (49 sim, 7.6 ppg, None 3P%, 0.38 spg, 114 g)"
   ],
   "flag": ""
  },
@@ -2278,17 +2374,18 @@
    "Juancho Hernangomez"
   ],
   "n_nba": 12,
+  "style": " (dropped: shooter)",
   "ceil": [
-   "Chandler Parsons (71, 12.8 ppg, 452 g)",
-   "Dean Wade (60, 5.1 ppg, 389 g)"
+   "Chandler Parsons (71 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)",
+   "Dean Wade (60 sim, 5.1 ppg, 36.4 3P%, 0.65 spg, 389 g)"
   ],
   "likely": [
-   "Rob Kurz (51, 3.9 ppg, 40 g)",
-   "Mamadi Diakite (51, 2.7 ppg, 65 g)"
+   "Rob Kurz (51 sim, 3.9 ppg, 39.5 3P%, 0.35 spg, 40 g)",
+   "Mamadi Diakite (51 sim, 2.7 ppg, 23.1 3P%, 0.32 spg, 65 g)"
   ],
   "floor": [
-   "Dennis Horner (55, 0.7 ppg, 7 g)",
-   "David Wear (61, 0.0 ppg, 2 g)"
+   "Dennis Horner (55 sim, 0.7 ppg, 0.0 3P%, 0.0 spg, 7 g)",
+   "David Wear (61 sim, 0.0 ppg, 0.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -2303,17 +2400,18 @@
    "Markus Howard"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Kemba Walker (72, 19.3 ppg, 784 g)",
-   "Terry Rozier (72, 13.7 ppg, 714 g)"
+   "Kemba Walker (72 sim, 19.3 ppg, 35.8 3P%, 1.22 spg, 784 g)",
+   "Terry Rozier (72 sim, 13.7 ppg, 35.9 3P%, 0.92 spg, 714 g)"
   ],
   "likely": [
-   "Malachi Flynn (75, 5.3 ppg, 222 g)",
-   "Kira Lewis Jr. (75, 5.2 ppg, 132 g)"
+   "Malachi Flynn (75 sim, 5.3 ppg, 33.2 3P%, 0.55 spg, 222 g)",
+   "Kira Lewis Jr. (75 sim, 5.2 ppg, 29.3 3P%, 0.52 spg, 132 g)"
   ],
   "floor": [
-   "Mac McClung (71, 5.9 ppg, 17 g)",
-   "Sean Pedulla (73, 1.9 ppg, 7 g)"
+   "Mac McClung (71 sim, 5.9 ppg, 26.7 3P%, 0.71 spg, 17 g)",
+   "Sean Pedulla (73 sim, 1.9 ppg, 30.0 3P%, 0.0 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -2328,17 +2426,18 @@
    "Jalen Bridges"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Josh Hart (76, 10.5 ppg, 674 g)",
-   "Desmond Bane (72, 18.3 ppg, 451 g)"
+   "Josh Hart (76 sim, 10.5 ppg, 34.7 3P%, 1.08 spg, 674 g)",
+   "Desmond Bane (72 sim, 18.3 ppg, 40.8 3P%, 1.01 spg, 451 g)"
   ],
   "likely": [
-   "Alonzo Gee (71, 6.7 ppg, 409 g)",
-   "Jaime Jaquez Jr. (81, 12.2 ppg, 247 g)"
+   "Alonzo Gee (71 sim, 6.7 ppg, 32.6 3P%, 0.92 spg, 409 g)",
+   "Jaime Jaquez Jr. (81 sim, 12.2 ppg, 32.6 3P%, 0.84 spg, 247 g)"
   ],
   "floor": [
-   "Robert Woodard II (74, 1.1 ppg, 25 g)",
-   "Keyontae Johnson (73, 1.2 ppg, 9 g)"
+   "Robert Woodard II (74 sim, 1.1 ppg, 20.0 3P%, 0.04 spg, 25 g)",
+   "Keyontae Johnson (73 sim, 1.2 ppg, 33.3 3P%, 0.11 spg, 9 g)"
   ],
   "flag": ""
  },
@@ -2353,17 +2452,18 @@
    "Isaiah Jackson"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Roy Hibbert (63, 10.2 ppg, 716 g)",
-   "Mason Plumlee (64, 7.5 ppg, 959 g)"
+   "Roy Hibbert (63 sim, 10.2 ppg, 25.9 3P%, 0.35 spg, 716 g)",
+   "Mason Plumlee (64 sim, 7.5 ppg, 3.8 3P%, 0.66 spg, 959 g)"
   ],
   "likely": [
-   "Aaron Gray (64, 3.4 ppg, 324 g)",
-   "Jeff Withey (55, 3.3 ppg, 205 g)"
+   "Aaron Gray (64 sim, 3.4 ppg, 0.0 3P%, 0.3 spg, 324 g)",
+   "Jeff Withey (55 sim, 3.3 ppg, 14.3 3P%, 0.28 spg, 205 g)"
   ],
   "floor": [
-   "Hunter Dickinson (64, 2.4 ppg, 5 g)",
-   "Jon Teske (60, 0.0 ppg, 3 g)"
+   "Hunter Dickinson (64 sim, 2.4 ppg, 0.0 3P%, 0.2 spg, 5 g)",
+   "Jon Teske (60 sim, 0.0 ppg, None 3P%, 0.33 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -2377,18 +2477,19 @@
    "Collin Gillespie",
    "Max Abmas"
   ],
-  "n_nba": 12,
+  "n_nba": 7,
+  "style": "shooter (dropped: playmaker)",
   "ceil": [
-   "Jalen Brunson (83, 20.2 ppg, 673 g)",
-   "Grayson Allen (68, 11.1 ppg, 497 g)"
+   "Jalen Brunson (83 sim, 20.2 ppg, 37.8 3P%, 0.74 spg, 673 g)",
+   "Grayson Allen (68 sim, 11.1 ppg, 40.4 3P%, 0.78 spg, 497 g)"
   ],
   "likely": [
-   "Chasson Randle (67, 5.7 ppg, 119 g)",
-   "Joe Young (67, 3.3 ppg, 131 g)"
+   "Seth Curry (66 sim, 10.0 ppg, 43.5 3P%, 0.65 spg, 600 g)",
+   "Devonte' Graham (61 sim, 10.9 ppg, 35.4 3P%, 0.75 spg, 345 g)"
   ],
   "floor": [
-   "Taurean Green (73, 1.7 ppg, 16 g)",
-   "Darius Johnson-Odom (71, 0.0 ppg, 6 g)"
+   "Chasson Randle (67 sim, 5.7 ppg, 36.1 3P%, 0.49 spg, 119 g)",
+   "Duane Washington Jr. (65 sim, 9.1 ppg, 37.1 3P%, 0.41 spg, 79 g)"
   ],
   "flag": ""
  },
@@ -2403,17 +2504,18 @@
    "Tyler Kolek"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender, playmaker)",
   "ceil": [
-   "Garrett Temple (61, 5.9 ppg, 795 g)",
-   "Jerian Grant (59, 6.0 ppg, 285 g)"
+   "Garrett Temple (61 sim, 5.9 ppg, 33.9 3P%, 0.78 spg, 795 g)",
+   "Jerian Grant (59 sim, 6.0 ppg, 31.6 3P%, 0.73 spg, 285 g)"
   ],
   "likely": [
-   "Toure' Murry (60, 2.7 ppg, 54 g)",
-   "Damion Baugh (63, 7.3 ppg, 15 g)"
+   "Toure' Murry (60 sim, 2.7 ppg, 41.7 3P%, 0.37 spg, 54 g)",
+   "Damion Baugh (63 sim, 7.3 ppg, 21.4 3P%, 1.0 spg, 15 g)"
   ],
   "floor": [
-   "Troy Caupain (58, 2.5 ppg, 4 g)",
-   "Antonio Anderson (69, 2.0 ppg, 1 g)"
+   "Troy Caupain (58 sim, 2.5 ppg, 66.7 3P%, 0.25 spg, 4 g)",
+   "Antonio Anderson (69 sim, 2.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -2428,17 +2530,18 @@
    "Matthew Mayer"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Marcus Morris Sr. (73, 12.0 ppg, 909 g)",
-   "Rui Hachimura (72, 12.7 ppg, 468 g)"
+   "Marcus Morris Sr. (73 sim, 12.0 ppg, 37.9 3P%, 0.64 spg, 909 g)",
+   "Rui Hachimura (72 sim, 12.7 ppg, 40.9 3P%, 0.61 spg, 468 g)"
   ],
   "likely": [
-   "Jake Layman (72, 4.8 ppg, 249 g)",
-   "Derrick Brown (69, 5.2 ppg, 171 g)"
+   "Jake Layman (72 sim, 4.8 ppg, 29.8 3P%, 0.41 spg, 249 g)",
+   "Derrick Brown (69 sim, 5.2 ppg, 31.7 3P%, 0.52 spg, 171 g)"
   ],
   "floor": [
-   "Graham Ike (68, 4.5 ppg, 13 g)",
-   "Adama Sanogo (70, 3.7 ppg, 12 g)"
+   "Graham Ike (68 sim, 4.5 ppg, 45.5 3P%, 0.38 spg, 13 g)",
+   "Adama Sanogo (70 sim, 3.7 ppg, None 3P%, 0.08 spg, 12 g)"
   ],
   "flag": ""
  },
@@ -2453,17 +2556,18 @@
    "Moses Brown"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Jay Huff (75, 7.3 ppg, 195 g)",
-   "Chris Johnson (60, 3.9 ppg, 220 g)"
+   "Jay Huff (75 sim, 7.3 ppg, 34.8 3P%, 0.33 spg, 195 g)",
+   "Chris Johnson (60 sim, 3.9 ppg, 30.8 3P%, 0.48 spg, 220 g)"
   ],
   "likely": [
-   "Jerome Adolphus Jordan (65, 2.7 ppg, 67 g)",
-   "Dexter Pittman (66, 2.2 ppg, 52 g)"
+   "Jerome Adolphus Jordan (65 sim, 2.7 ppg, None 3P%, 0.13 spg, 67 g)",
+   "Dexter Pittman (66 sim, 2.2 ppg, None 3P%, 0.15 spg, 52 g)"
   ],
   "floor": [
-   "Jesse Edwards (75, 0.0 ppg, 2 g)",
-   "Steven Hill (64, 2.0 ppg, 1 g)"
+   "Jesse Edwards (75 sim, 0.0 ppg, None 3P%, 0.0 spg, 2 g)",
+   "Steven Hill (64 sim, 2.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -2478,17 +2582,18 @@
    "Kai Jones"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Dewayne Dedmon (77, 6.2 ppg, 544 g)",
-   "Brandan Wright (77, 6.9 ppg, 435 g)"
+   "Dewayne Dedmon (77 sim, 6.2 ppg, 33.1 3P%, 0.48 spg, 544 g)",
+   "Brandan Wright (77 sim, 6.9 ppg, 0.0 3P%, 0.46 spg, 435 g)"
   ],
   "likely": [
-   "Mouhamed Gueye (75, 4.7 ppg, 125 g)",
-   "Ivan Rabb (73, 5.8 ppg, 84 g)"
+   "Mouhamed Gueye (75 sim, 4.7 ppg, 28.4 3P%, 0.77 spg, 125 g)",
+   "Ivan Rabb (73 sim, 5.8 ppg, 20.0 3P%, 0.35 spg, 84 g)"
   ],
   "floor": [
-   "Justin Patton (73, 3.9 ppg, 22 g)",
-   "Jaime Echenique (72, 0.0 ppg, 1 g)"
+   "Justin Patton (73 sim, 3.9 ppg, 25.0 3P%, 0.68 spg, 22 g)",
+   "Jaime Echenique (72 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -2503,17 +2608,18 @@
    "Jordan Miller"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Harrison Barnes (74, 13.1 ppg, 1184 g)",
-   "Dillon Brooks (72, 14.9 ppg, 605 g)"
+   "Harrison Barnes (74 sim, 13.1 ppg, 38.2 3P%, 0.66 spg, 1184 g)",
+   "Dillon Brooks (72 sim, 14.9 ppg, 35.5 3P%, 0.91 spg, 605 g)"
   ],
   "likely": [
-   "Jordan Nwora (72, 7.2 ppg, 219 g)",
-   "Marcus Williams (75, 5.2 ppg, 224 g)"
+   "Jordan Nwora (72 sim, 7.2 ppg, 37.2 3P%, 0.42 spg, 219 g)",
+   "Marcus Williams (75 sim, 5.2 ppg, 31.4 3P%, 0.4 spg, 224 g)"
   ],
   "floor": [
-   "KZ Okpala (80, 2.3 ppg, 95 g)",
-   "DaJuan Summers (73, 3.7 ppg, 75 g)"
+   "KZ Okpala (80 sim, 2.3 ppg, 28.3 3P%, 0.24 spg, 95 g)",
+   "DaJuan Summers (73 sim, 3.7 ppg, 36.7 3P%, 0.24 spg, 75 g)"
   ],
   "flag": ""
  },
@@ -2528,17 +2634,18 @@
    "JaKarr Sampson"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Trevor Booker (77, 6.9 ppg, 544 g)",
-   "Dante Cunningham (71, 5.7 ppg, 732 g)"
+   "Trevor Booker (77 sim, 6.9 ppg, 30.2 3P%, 0.66 spg, 544 g)",
+   "Dante Cunningham (71 sim, 5.7 ppg, 34.7 3P%, 0.64 spg, 732 g)"
   ],
   "likely": [
-   "Damion James (69, 4.2 ppg, 36 g)",
-   "Juwan Morgan (76, 1.3 ppg, 69 g)"
+   "Damion James (69 sim, 4.2 ppg, 0.0 3P%, 0.64 spg, 36 g)",
+   "Juwan Morgan (76 sim, 1.3 ppg, 29.4 3P%, 0.1 spg, 69 g)"
   ],
   "floor": [
-   "Matt Costello (68, 1.0 ppg, 4 g)",
-   "Moses Wright (69, 1.2 ppg, 4 g)"
+   "Matt Costello (68 sim, 1.0 ppg, None 3P%, 0.5 spg, 4 g)",
+   "Moses Wright (69 sim, 1.2 ppg, 0.0 3P%, 0.0 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -2553,17 +2660,18 @@
    "Luke Kornet"
   ],
   "n_nba": 12,
+  "style": " (dropped: shooter)",
   "ceil": [
-   "Greg Monroe (53, 12.7 ppg, 673 g)",
-   "Franz Wagner (64, 19.6 ppg, 362 g)"
+   "Greg Monroe (53 sim, 12.7 ppg, 9.5 3P%, 1.03 spg, 673 g)",
+   "Franz Wagner (64 sim, 19.6 ppg, 31.4 3P%, 1.04 spg, 362 g)"
   ],
   "likely": [
-   "Perry Jones (49, 3.4 ppg, 149 g)",
-   "Kai Jones (55, 3.5 ppg, 107 g)"
+   "Perry Jones (49 sim, 3.4 ppg, 29.3 3P%, 0.24 spg, 149 g)",
+   "Kai Jones (55 sim, 3.5 ppg, 23.1 3P%, 0.31 spg, 107 g)"
   ],
   "floor": [
-   "Kyle Wiltjer (58, 1.1 ppg, 15 g)",
-   "Tyler Davis (50, 0.0 ppg, 1 g)"
+   "Kyle Wiltjer (58 sim, 1.1 ppg, 35.7 3P%, 0.2 spg, 15 g)",
+   "Tyler Davis (50 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -2578,17 +2686,18 @@
    "Trent Forrest"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Russell Westbrook (82, 21.0 ppg, 1442 g)",
-   "Malcolm Brogdon (74, 15.0 ppg, 506 g)"
+   "Russell Westbrook (82 sim, 21.0 ppg, 30.7 3P%, 1.57 spg, 1442 g)",
+   "Malcolm Brogdon (74 sim, 15.0 ppg, 38.7 3P%, 0.76 spg, 506 g)"
   ],
   "likely": [
-   "Andrew Harrison (77, 7.0 ppg, 151 g)",
-   "Daniss Jenkins (73, 9.6 ppg, 112 g)"
+   "Andrew Harrison (77 sim, 7.0 ppg, 29.8 3P%, 0.65 spg, 151 g)",
+   "Daniss Jenkins (73 sim, 9.6 ppg, 35.5 3P%, 0.81 spg, 112 g)"
   ],
   "floor": [
-   "Javonte Smart (76, 2.8 ppg, 18 g)",
-   "Xavier Rathan-Mayes (75, 5.8 ppg, 5 g)"
+   "Javonte Smart (76 sim, 2.8 ppg, 29.6 3P%, 0.33 spg, 18 g)",
+   "Xavier Rathan-Mayes (75 sim, 5.8 ppg, 7.1 3P%, 1.2 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -2603,17 +2712,18 @@
    "Charles Bassey"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Festus Ezeli (59, 4.0 ppg, 224 g)",
-   "Dylan Cardwell (67, 5.1 ppg, 57 g)"
+   "Festus Ezeli (59 sim, 4.0 ppg, None 3P%, 0.24 spg, 224 g)",
+   "Dylan Cardwell (67 sim, 5.1 ppg, 40.0 3P%, 0.61 spg, 57 g)"
   ],
   "likely": [
-   "Rakeem Christmas (60, 2.2 ppg, 28 g)",
-   "Amile Jefferson (67, 1.4 ppg, 29 g)"
+   "Rakeem Christmas (60 sim, 2.2 ppg, None 3P%, 0.11 spg, 28 g)",
+   "Amile Jefferson (67 sim, 1.4 ppg, None 3P%, 0.14 spg, 29 g)"
   ],
   "floor": [
-   "Kyle Alexander (76, 1.0 ppg, 2 g)",
-   "Javin DeLaurier (63, 0.0 ppg, 1 g)"
+   "Kyle Alexander (76 sim, 1.0 ppg, None 3P%, 0.0 spg, 2 g)",
+   "Javin DeLaurier (63 sim, 0.0 ppg, None 3P%, 1.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -2628,17 +2738,18 @@
    "Jaylen Nowell"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Cameron Johnson (72, 12.6 ppg, 454 g)",
-   "Patty Mills (73, 8.5 ppg, 1017 g)"
+   "Cameron Johnson (72 sim, 12.6 ppg, 39.4 3P%, 0.83 spg, 454 g)",
+   "Patty Mills (73 sim, 8.5 ppg, 38.5 3P%, 0.62 spg, 1017 g)"
   ],
   "likely": [
-   "Bez Mbeng (79, 8.1 ppg, 15 g)",
-   "Javon Freeman-Liberty (75, 7.0 ppg, 22 g)"
+   "Bez Mbeng (79 sim, 8.1 ppg, 19.4 3P%, 2.27 spg, 15 g)",
+   "Javon Freeman-Liberty (75 sim, 7.0 ppg, 23.8 3P%, 0.45 spg, 22 g)"
   ],
   "floor": [
-   "Curtis Jones (80, 2.9 ppg, 10 g)",
-   "Terquavion Smith (72, 3.5 ppg, 15 g)"
+   "Curtis Jones (80 sim, 2.9 ppg, 33.3 3P%, 0.4 spg, 10 g)",
+   "Terquavion Smith (72 sim, 3.5 ppg, 37.1 3P%, 0.53 spg, 15 g)"
   ],
   "flag": ""
  },
@@ -2653,17 +2764,18 @@
    "Justin Anderson"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Josh Richardson (42, 11.3 ppg, 586 g)",
-   "Norman Powell (41, 13.6 ppg, 782 g)"
+   "Josh Richardson (42 sim, 11.3 ppg, 36.3 3P%, 1.01 spg, 586 g)",
+   "Norman Powell (41 sim, 13.6 ppg, 39.3 3P%, 0.83 spg, 782 g)"
   ],
   "likely": [
-   "Trent Forrest (47, 2.7 ppg, 155 g)",
-   "Deonte Burton (45, 2.5 ppg, 74 g)"
+   "Trent Forrest (47 sim, 2.7 ppg, 18.5 3P%, 0.37 spg, 155 g)",
+   "Deonte Burton (45 sim, 2.5 ppg, 22.0 3P%, 0.18 spg, 74 g)"
   ],
   "floor": [
-   "D.J. Kennedy (41, 6.0 ppg, 2 g)",
-   "Josh Reaves (62, 2.4 ppg, 5 g)"
+   "D.J. Kennedy (41 sim, 6.0 ppg, 50.0 3P%, 1.0 spg, 2 g)",
+   "Josh Reaves (62 sim, 2.4 ppg, 0.0 3P%, 0.0 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -2678,6 +2790,7 @@
    "Julian Champagnie"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -2691,17 +2804,18 @@
    "Johnny Juzang"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Luc Mbah a Moute (75, 6.4 ppg, 714 g)",
-   "Jalen Wilson (77, 7.5 ppg, 175 g)"
+   "Luc Mbah a Moute (75 sim, 6.4 ppg, 32.8 3P%, 0.89 spg, 714 g)",
+   "Jalen Wilson (77 sim, 7.5 ppg, 34.0 3P%, 0.42 spg, 175 g)"
   ],
   "likely": [
-   "Drew Peterson (75, 2.1 ppg, 33 g)",
-   "Nigel Hayes (78, 3.0 ppg, 9 g)"
+   "Drew Peterson (75 sim, 2.1 ppg, 32.0 3P%, 0.3 spg, 33 g)",
+   "Nigel Hayes (78 sim, 3.0 ppg, 25.0 3P%, 0.22 spg, 9 g)"
   ],
   "floor": [
-   "Cameron McGriff (80, 4.7 ppg, 3 g)",
-   "Donte Grantham (74, 0.0 ppg, 2 g)"
+   "Cameron McGriff (80 sim, 4.7 ppg, 33.3 3P%, 0.0 spg, 3 g)",
+   "Donte Grantham (74 sim, 0.0 ppg, 0.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -2716,17 +2830,18 @@
    "Isaiah Mobley"
   ],
   "n_nba": 10,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Kenneth Faried (44, 11.2 ppg, 496 g)",
-   "Jordan Hamilton (45, 5.8 ppg, 154 g)"
+   "Kenneth Faried (44 sim, 11.2 ppg, 23.9 3P%, 0.73 spg, 496 g)",
+   "Jordan Hamilton (45 sim, 5.8 ppg, 35.6 3P%, 0.48 spg, 154 g)"
   ],
   "likely": [
-   "Nathan Knight (38, 3.5 ppg, 116 g)",
-   "Jalen Slawson (57, 4.4 ppg, 42 g)"
+   "Nathan Knight (38 sim, 3.5 ppg, 24.7 3P%, 0.23 spg, 116 g)",
+   "Jalen Slawson (57 sim, 4.4 ppg, 34.4 3P%, 0.86 spg, 42 g)"
   ],
   "floor": [
-   "Erik McCree (41, 0.0 ppg, 4 g)",
-   "Jerrelle Benimon (41, 0.0 ppg, 1 g)"
+   "Erik McCree (41 sim, 0.0 ppg, 0.0 3P%, 0.25 spg, 4 g)",
+   "Jerrelle Benimon (41 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -2741,17 +2856,18 @@
    "Javonte Smart"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Norman Powell (72, 13.6 ppg, 782 g)",
-   "Terence Davis (72, 7.9 ppg, 239 g)"
+   "Norman Powell (72 sim, 13.6 ppg, 39.3 3P%, 0.83 spg, 782 g)",
+   "Terence Davis (72 sim, 7.9 ppg, 36.7 3P%, 0.64 spg, 239 g)"
   ],
   "likely": [
-   "Ron Baker (72, 3.1 ppg, 94 g)",
-   "Jamaree Bouyea (69, 4.5 ppg, 76 g)"
+   "Ron Baker (72 sim, 3.1 ppg, 25.6 3P%, 0.7 spg, 94 g)",
+   "Jamaree Bouyea (69 sim, 4.5 ppg, 28.0 3P%, 0.53 spg, 76 g)"
   ],
   "floor": [
-   "Isaiah Wong (68, 5.5 ppg, 22 g)",
-   "Jeremiah Martin (76, 4.7 ppg, 21 g)"
+   "Isaiah Wong (68 sim, 5.5 ppg, 38.2 3P%, 0.5 spg, 22 g)",
+   "Jeremiah Martin (76 sim, 4.7 ppg, 31.4 3P%, 0.57 spg, 21 g)"
   ],
   "flag": ""
  },
@@ -2766,17 +2882,18 @@
    "Trendon Watford"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Kyle Kuzma (81, 16.1 ppg, 664 g)",
-   "Wilson Chandler (77, 12.4 ppg, 691 g)"
+   "Kyle Kuzma (81 sim, 16.1 ppg, 33.3 3P%, 0.56 spg, 664 g)",
+   "Wilson Chandler (77 sim, 12.4 ppg, 34.0 3P%, 0.7 spg, 691 g)"
   ],
   "likely": [
-   "Lamar Stevens (80, 5.6 ppg, 222 g)",
-   "Sam Dekker (79, 5.4 ppg, 204 g)"
+   "Lamar Stevens (80 sim, 5.6 ppg, 28.7 3P%, 0.46 spg, 222 g)",
+   "Sam Dekker (79 sim, 5.4 ppg, 29.2 3P%, 0.5 spg, 204 g)"
   ],
   "floor": [
-   "Isaiah Hicks (80, 4.4 ppg, 21 g)",
-   "Robert Franks (77, 6.1 ppg, 7 g)"
+   "Isaiah Hicks (80 sim, 4.4 ppg, 22.2 3P%, 0.14 spg, 21 g)",
+   "Robert Franks (77 sim, 6.1 ppg, 33.3 3P%, 0.43 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -2791,17 +2908,18 @@
    "Charles Bassey"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Joakim Noah (66, 8.8 ppg, 735 g)",
-   "Nick Richards (66, 7.0 ppg, 310 g)"
+   "Joakim Noah (66 sim, 8.8 ppg, 0.0 3P%, 0.8 spg, 735 g)",
+   "Nick Richards (66 sim, 7.0 ppg, 29.2 3P%, 0.23 spg, 310 g)"
   ],
   "likely": [
-   "Christian Koloko (76, 2.9 ppg, 121 g)",
-   "Eric Moreland (68, 1.8 ppg, 90 g)"
+   "Christian Koloko (76 sim, 2.9 ppg, 8.0 3P%, 0.36 spg, 121 g)",
+   "Eric Moreland (68 sim, 1.8 ppg, 100.0 3P%, 0.36 spg, 90 g)"
   ],
   "floor": [
-   "Hamady Ndiaye (76, 0.6 ppg, 32 g)",
-   "Jesse Edwards (80, 0.0 ppg, 2 g)"
+   "Hamady Ndiaye (76 sim, 0.6 ppg, None 3P%, 0.06 spg, 32 g)",
+   "Jesse Edwards (80 sim, 0.0 ppg, None 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -2816,17 +2934,18 @@
    "Carsen Edwards"
   ],
   "n_nba": 12,
+  "style": " (dropped: shooter)",
   "ceil": [
-   "Ochai Agbaji (71, 7.3 ppg, 262 g)",
-   "Donald Sloan (75, 5.4 ppg, 220 g)"
+   "Ochai Agbaji (71 sim, 7.3 ppg, 33.9 3P%, 0.55 spg, 262 g)",
+   "Donald Sloan (75 sim, 5.4 ppg, 30.7 3P%, 0.38 spg, 220 g)"
   ],
   "likely": [
-   "Ron Harper Jr. (72, 3.3 ppg, 58 g)",
-   "Cormac Ryan (79, 14.3 ppg, 11 g)"
+   "Ron Harper Jr. (72 sim, 3.3 ppg, 32.3 3P%, 0.28 spg, 58 g)",
+   "Cormac Ryan (79 sim, 14.3 ppg, 45.8 3P%, 1.0 spg, 11 g)"
   ],
   "floor": [
-   "Joe Crawford (76, 4.5 ppg, 2 g)",
-   "Rob Edwards (75, 1.5 ppg, 2 g)"
+   "Joe Crawford (76 sim, 4.5 ppg, 25.0 3P%, 0.5 spg, 2 g)",
+   "Rob Edwards (75 sim, 1.5 ppg, 25.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -2841,17 +2960,18 @@
    "Jarrett Culver"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Terance Mann (67, 7.9 ppg, 517 g)",
-   "Matisse Thybulle (65, 5.0 ppg, 425 g)"
+   "Terance Mann (67 sim, 7.9 ppg, 37.3 3P%, 0.56 spg, 517 g)",
+   "Matisse Thybulle (65 sim, 5.0 ppg, 34.8 3P%, 1.6 spg, 425 g)"
   ],
   "likely": [
-   "Elliot Williams (68, 5.0 ppg, 107 g)",
-   "Jared Rhoden (64, 5.5 ppg, 45 g)"
+   "Elliot Williams (68 sim, 5.0 ppg, 31.0 3P%, 0.42 spg, 107 g)",
+   "Jared Rhoden (64 sim, 5.5 ppg, 32.2 3P%, 0.38 spg, 45 g)"
   ],
   "floor": [
-   "Keyontae Johnson (64, 1.2 ppg, 9 g)",
-   "Branden Dawson (70, 0.8 ppg, 6 g)"
+   "Keyontae Johnson (64 sim, 1.2 ppg, 33.3 3P%, 0.11 spg, 9 g)",
+   "Branden Dawson (70 sim, 0.8 ppg, None 3P%, 0.0 spg, 6 g)"
   ],
   "flag": ""
  },
@@ -2866,17 +2986,18 @@
    "James White"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Josh Huestis (78, 2.4 ppg, 82 g)",
-   "Leaky Black (70, 4.2 ppg, 56 g)"
+   "Josh Huestis (78 sim, 2.4 ppg, 31.5 3P%, 0.21 spg, 82 g)",
+   "Leaky Black (70 sim, 4.2 ppg, 37.8 3P%, 0.82 spg, 56 g)"
   ],
   "likely": [
-   "Marcus Landry (74, 2.4 ppg, 18 g)",
-   "Yves Pons (78, 1.2 ppg, 11 g)"
+   "Marcus Landry (74 sim, 2.4 ppg, 32.1 3P%, 0.06 spg, 18 g)",
+   "Yves Pons (78 sim, 1.2 ppg, 33.3 3P%, 0.09 spg, 11 g)"
   ],
   "floor": [
-   "Taylor Griffin (72, 1.2 ppg, 8 g)",
-   "Dexter Dennis (70, 5.5 ppg, 4 g)"
+   "Taylor Griffin (72 sim, 1.2 ppg, 0.0 3P%, 0.0 spg, 8 g)",
+   "Dexter Dennis (70 sim, 5.5 ppg, 12.5 3P%, 0.0 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -2891,17 +3012,18 @@
    "Rayan Rupert"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Rui Hachimura (59, 12.7 ppg, 468 g)",
-   "Luke Babbitt (58, 4.8 ppg, 375 g)"
+   "Rui Hachimura (59 sim, 12.7 ppg, 40.9 3P%, 0.61 spg, 468 g)",
+   "Luke Babbitt (58 sim, 4.8 ppg, 40.3 3P%, 0.24 spg, 375 g)"
   ],
   "likely": [
-   "Cleanthony Early (61, 4.6 ppg, 52 g)",
-   "Drew Timme (59, 5.7 ppg, 35 g)"
+   "Cleanthony Early (61 sim, 4.6 ppg, 26.3 3P%, 0.5 spg, 52 g)",
+   "Drew Timme (59 sim, 5.7 ppg, 33.3 3P%, 0.29 spg, 35 g)"
   ],
   "floor": [
-   "Graham Ike (60, 4.5 ppg, 13 g)",
-   "Malik Dia (61, 2.0 ppg, 2 g)"
+   "Graham Ike (60 sim, 4.5 ppg, 45.5 3P%, 0.38 spg, 13 g)",
+   "Malik Dia (61 sim, 2.0 ppg, 0.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -2916,17 +3038,18 @@
    "Sean May"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Lavoy Allen (63, 4.7 ppg, 413 g)",
-   "Sandro Mamukelashvili (62, 7.1 ppg, 296 g)"
+   "Lavoy Allen (63 sim, 4.7 ppg, 13.3 3P%, 0.32 spg, 413 g)",
+   "Sandro Mamukelashvili (62 sim, 7.1 ppg, 36.3 3P%, 0.46 spg, 296 g)"
   ],
   "likely": [
-   "Johnathan Williams (63, 5.5 ppg, 37 g)",
-   "Drew Timme (56, 5.7 ppg, 35 g)"
+   "Johnathan Williams (63 sim, 5.5 ppg, 0.0 3P%, 0.24 spg, 37 g)",
+   "Drew Timme (56 sim, 5.7 ppg, 33.3 3P%, 0.29 spg, 35 g)"
   ],
   "floor": [
-   "Matt Costello (56, 1.0 ppg, 4 g)",
-   "Dennis Horner (62, 0.7 ppg, 7 g)"
+   "Matt Costello (56 sim, 1.0 ppg, None 3P%, 0.5 spg, 4 g)",
+   "Dennis Horner (62 sim, 0.7 ppg, 0.0 3P%, 0.0 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -2941,17 +3064,18 @@
    "Frank Mason III"
   ],
   "n_nba": 12,
+  "style": " (dropped: playmaker)",
   "ceil": [
-   "Ish Smith (59, 7.0 ppg, 821 g)",
-   "Devonte' Graham (68, 10.9 ppg, 345 g)"
+   "Ish Smith (59 sim, 7.0 ppg, 32.3 3P%, 0.67 spg, 821 g)",
+   "Devonte' Graham (68 sim, 10.9 ppg, 35.4 3P%, 0.75 spg, 345 g)"
   ],
   "likely": [
-   "Nolan Smith (65, 3.3 ppg, 83 g)",
-   "Zavier Simpson (67, 7.8 ppg, 11 g)"
+   "Nolan Smith (65 sim, 3.3 ppg, 26.0 3P%, 0.3 spg, 83 g)",
+   "Zavier Simpson (67 sim, 7.8 ppg, 24.0 3P%, 1.09 spg, 11 g)"
   ],
   "floor": [
-   "Jahmir Young (61, 1.9 ppg, 19 g)",
-   "Keith Appling (66, 1.2 ppg, 5 g)"
+   "Jahmir Young (61 sim, 1.9 ppg, 36.4 3P%, 0.05 spg, 19 g)",
+   "Keith Appling (66 sim, 1.2 ppg, 0.0 3P%, 0.2 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -2966,6 +3090,7 @@
    "Deividas Sirvydis"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -2979,17 +3104,18 @@
    "Micah Potter"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Dwight Powell (69, 6.3 ppg, 806 g)",
-   "Miles Plumlee (60, 4.9 ppg, 347 g)"
+   "Dwight Powell (69 sim, 6.3 ppg, 29.2 3P%, 0.57 spg, 806 g)",
+   "Miles Plumlee (60 sim, 4.9 ppg, None 3P%, 0.44 spg, 347 g)"
   ],
   "likely": [
-   "Malik Williams (78, 2.7 ppg, 7 g)",
-   "Daniel Ochefu (63, 1.1 ppg, 22 g)"
+   "Malik Williams (78 sim, 2.7 ppg, 20.0 3P%, 0.43 spg, 7 g)",
+   "Daniel Ochefu (63 sim, 1.1 ppg, None 3P%, 0.09 spg, 22 g)"
   ],
   "floor": [
-   "Angel Delgado (62, 1.5 ppg, 2 g)",
-   "Javin DeLaurier (64, 0.0 ppg, 1 g)"
+   "Angel Delgado (62 sim, 1.5 ppg, None 3P%, 0.5 spg, 2 g)",
+   "Javin DeLaurier (64 sim, 0.0 ppg, None 3P%, 1.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -3004,6 +3130,7 @@
    "Yogi Ferrell"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -3017,17 +3144,18 @@
    "Markus Howard"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Norman Powell (75, 13.6 ppg, 782 g)",
-   "Garrett Temple (71, 5.9 ppg, 795 g)"
+   "Norman Powell (75 sim, 13.6 ppg, 39.3 3P%, 0.83 spg, 782 g)",
+   "Garrett Temple (71 sim, 5.9 ppg, 33.9 3P%, 0.78 spg, 795 g)"
   ],
   "likely": [
-   "Toure' Murry (83, 2.7 ppg, 54 g)",
-   "Jorge Gutierrez (74, 2.8 ppg, 51 g)"
+   "Toure' Murry (83 sim, 2.7 ppg, 41.7 3P%, 0.37 spg, 54 g)",
+   "Jorge Gutierrez (74 sim, 2.8 ppg, 17.6 3P%, 0.37 spg, 51 g)"
   ],
   "floor": [
-   "Marcus Garrett (73, 2.6 ppg, 16 g)",
-   "RJ Nembhard Jr. (74, 1.1 ppg, 14 g)"
+   "Marcus Garrett (73 sim, 2.6 ppg, 33.3 3P%, 0.5 spg, 16 g)",
+   "RJ Nembhard Jr. (74 sim, 1.1 ppg, 0.0 3P%, 0.07 spg, 14 g)"
   ],
   "flag": ""
  },
@@ -3042,17 +3170,18 @@
    "Markus Howard"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender, playmaker)",
   "ceil": [
-   "Kemba Walker (74, 19.3 ppg, 784 g)",
-   "Payton Pritchard (66, 10.1 ppg, 521 g)"
+   "Kemba Walker (74 sim, 19.3 ppg, 35.8 3P%, 1.22 spg, 784 g)",
+   "Payton Pritchard (66 sim, 10.1 ppg, 38.8 3P%, 0.53 spg, 521 g)"
   ],
   "likely": [
-   "Isaiah Taylor (66, 6.1 ppg, 73 g)",
-   "Chris Wright (68, 3.6 ppg, 33 g)"
+   "Isaiah Taylor (66 sim, 6.1 ppg, 24.1 3P%, 0.48 spg, 73 g)",
+   "Chris Wright (68 sim, 3.6 ppg, 0.0 3P%, 0.42 spg, 33 g)"
   ],
   "floor": [
-   "Sean Pedulla (64, 1.9 ppg, 7 g)",
-   "Keith Appling (64, 1.2 ppg, 5 g)"
+   "Sean Pedulla (64 sim, 1.9 ppg, 30.0 3P%, 0.0 spg, 7 g)",
+   "Keith Appling (64 sim, 1.2 ppg, 0.0 3P%, 0.2 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -3066,18 +3195,19 @@
    "Pat Connaughton",
    "Jodie Meeks"
   ],
-  "n_nba": 12,
+  "n_nba": 10,
+  "style": "shooter",
   "ceil": [
-   "Josh Hart (80, 10.5 ppg, 674 g)",
-   "Solomon Hill (82, 5.3 ppg, 482 g)"
+   "Desmond Bane (77 sim, 18.3 ppg, 40.8 3P%, 1.01 spg, 451 g)",
+   "Josh Richardson (74 sim, 11.3 ppg, 36.3 3P%, 1.01 spg, 586 g)"
   ],
   "likely": [
-   "Davon Reed (84, 3.1 ppg, 119 g)",
-   "Admiral Schofield (80, 3.3 ppg, 130 g)"
+   "Justin Holiday (74 sim, 7.9 ppg, 36.6 3P%, 0.9 spg, 696 g)",
+   "Damion Lee (73 sim, 7.4 ppg, 37.0 3P%, 0.58 spg, 339 g)"
   ],
   "floor": [
-   "Keyontae Johnson (79, 1.2 ppg, 9 g)",
-   "J.P. Macura (80, 2.0 ppg, 3 g)"
+   "Terence Davis (73 sim, 7.9 ppg, 36.7 3P%, 0.64 spg, 239 g)",
+   "Cormac Ryan (76 sim, 14.3 ppg, 45.8 3P%, 1.0 spg, 11 g)"
   ],
   "flag": ""
  },
@@ -3092,17 +3222,18 @@
    "Jaylen Nowell"
   ],
   "n_nba": 12,
+  "style": " (dropped: shooter, defender)",
   "ceil": [
-   "Rodney Stuckey (62, 12.4 ppg, 678 g)",
-   "Elfrid Payton (54, 9.7 ppg, 528 g)"
+   "Rodney Stuckey (62 sim, 12.4 ppg, 29.8 3P%, 0.87 spg, 678 g)",
+   "Elfrid Payton (54 sim, 9.7 ppg, 28.6 3P%, 1.16 spg, 528 g)"
   ],
   "likely": [
-   "Ray McCallum (55, 6.2 ppg, 148 g)",
-   "Charles Jenkins (65, 3.9 ppg, 103 g)"
+   "Ray McCallum (55 sim, 6.2 ppg, 33.5 3P%, 0.53 spg, 148 g)",
+   "Charles Jenkins (65 sim, 3.9 ppg, 18.2 3P%, 0.47 spg, 103 g)"
   ],
   "floor": [
-   "Curtis Jones (58, 2.9 ppg, 10 g)",
-   "Rob Edwards (57, 1.5 ppg, 2 g)"
+   "Curtis Jones (58 sim, 2.9 ppg, 33.3 3P%, 0.4 spg, 10 g)",
+   "Rob Edwards (57 sim, 1.5 ppg, 25.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -3117,17 +3248,18 @@
    "Max Abmas"
   ],
   "n_nba": 12,
+  "style": "shooter (dropped: playmaker)",
   "ceil": [
-   "Klay Thompson (59, 18.5 ppg, 1118 g)",
-   "Derrick White (66, 13.4 ppg, 679 g)"
+   "Klay Thompson (59 sim, 18.5 ppg, 40.8 3P%, 0.82 spg, 1118 g)",
+   "Derrick White (66 sim, 13.4 ppg, 36.2 3P%, 0.86 spg, 679 g)"
   ],
   "likely": [
-   "Brandin Podziemski (59, 12.0 ppg, 254 g)",
-   "AJ Green (68, 7.2 ppg, 271 g)"
+   "Max Strus (55 sim, 10.2 ppg, 36.5 3P%, 0.57 spg, 419 g)",
+   "Landry Shamet (60 sim, 8.0 ppg, 39.0 3P%, 0.47 spg, 553 g)"
   ],
   "floor": [
-   "Jason Preston (62, 2.4 ppg, 22 g)",
-   "Milton Doyle (66, 3.4 ppg, 10 g)"
+   "AJ Green (68 sim, 7.2 ppg, 42.1 3P%, 0.35 spg, 271 g)",
+   "Sam Merrill (61 sim, 7.5 ppg, 39.1 3P%, 0.52 spg, 283 g)"
   ],
   "flag": ""
  },
@@ -3141,18 +3273,19 @@
    "Jared Dudley",
    "Pete Nance"
   ],
-  "n_nba": 12,
+  "n_nba": 6,
+  "style": "shooter",
   "ceil": [
-   "Chandler Parsons (78, 12.8 ppg, 452 g)",
-   "Sandro Mamukelashvili (79, 7.1 ppg, 296 g)"
+   "Chandler Parsons (78 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)",
+   "Dorian Finney-Smith (72 sim, 8.0 ppg, 36.2 3P%, 0.8 spg, 677 g)"
   ],
   "likely": [
-   "Drew Peterson (82, 2.1 ppg, 33 g)",
-   "Jamorko Pickett (75, 3.8 ppg, 13 g)"
+   "Toumani Camara (65 sim, 10.9 ppg, 36.4 3P%, 1.19 spg, 257 g)",
+   "Dean Wade (73 sim, 5.1 ppg, 36.4 3P%, 0.65 spg, 389 g)"
   ],
   "floor": [
-   "Ryan Reid (78, 2.0 ppg, 4 g)",
-   "J.J. O'Brien (75, 0.0 ppg, 2 g)"
+   "Sandro Mamukelashvili (79 sim, 7.1 ppg, 36.3 3P%, 0.46 spg, 296 g)",
+   "Jaylin Williams (79 sim, 5.4 ppg, 37.8 3P%, 0.47 spg, 281 g)"
   ],
   "flag": ""
  },
@@ -3167,17 +3300,18 @@
    "Isaiah Stevens"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Fred VanVleet (75, 14.6 ppg, 625 g)",
-   "Eric Bledsoe (65, 13.5 ppg, 803 g)"
+   "Fred VanVleet (75 sim, 14.6 ppg, 37.4 3P%, 1.33 spg, 625 g)",
+   "Eric Bledsoe (65 sim, 13.5 ppg, 33.2 3P%, 1.34 spg, 803 g)"
   ],
   "likely": [
-   "Shane Larkin (74, 5.4 ppg, 266 g)",
-   "Phil Pressey (66, 3.2 ppg, 146 g)"
+   "Shane Larkin (74 sim, 5.4 ppg, 33.4 3P%, 0.93 spg, 266 g)",
+   "Phil Pressey (66 sim, 3.2 ppg, 25.3 3P%, 0.79 spg, 146 g)"
   ],
   "floor": [
-   "David Stockton (73, 2.5 ppg, 8 g)",
-   "Shamorie Ponds (78, 2.2 ppg, 4 g)"
+   "David Stockton (73 sim, 2.5 ppg, 50.0 3P%, 0.25 spg, 8 g)",
+   "Shamorie Ponds (78 sim, 2.2 ppg, 50.0 3P%, 0.0 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -3192,17 +3326,18 @@
    "Jake Layman"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Chandler Parsons (61, 12.8 ppg, 452 g)",
-   "Dorian Finney-Smith (60, 8.0 ppg, 677 g)"
+   "Chandler Parsons (61 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)",
+   "Dorian Finney-Smith (60 sim, 8.0 ppg, 36.2 3P%, 0.8 spg, 677 g)"
   ],
   "likely": [
-   "Travis Wear (58, 4.0 ppg, 68 g)",
-   "Josh Huestis (60, 2.4 ppg, 82 g)"
+   "Travis Wear (58 sim, 4.0 ppg, 36.4 3P%, 0.28 spg, 68 g)",
+   "Josh Huestis (60 sim, 2.4 ppg, 31.5 3P%, 0.21 spg, 82 g)"
   ],
   "floor": [
-   "Jalen Bridges (62, 1.1 ppg, 8 g)",
-   "Donte Grantham (63, 0.0 ppg, 2 g)"
+   "Jalen Bridges (62 sim, 1.1 ppg, 28.6 3P%, 0.0 spg, 8 g)",
+   "Donte Grantham (63 sim, 0.0 ppg, 0.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -3217,17 +3352,18 @@
    "Mario Hezonja"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Blake Griffin (72, 18.9 ppg, 834 g)",
-   "Marcus Morris Sr. (74, 12.0 ppg, 909 g)"
+   "Blake Griffin (72 sim, 18.9 ppg, 33.0 3P%, 0.83 spg, 834 g)",
+   "Marcus Morris Sr. (74 sim, 12.0 ppg, 37.9 3P%, 0.64 spg, 909 g)"
   ],
   "likely": [
-   "Trendon Watford (76, 7.5 ppg, 284 g)",
-   "Jeremiah Robinson-Earl (70, 5.9 ppg, 218 g)"
+   "Trendon Watford (76 sim, 7.5 ppg, 32.3 3P%, 0.47 spg, 284 g)",
+   "Jeremiah Robinson-Earl (70 sim, 5.9 ppg, 33.6 3P%, 0.51 spg, 218 g)"
   ],
   "floor": [
-   "Kendall Brown (76, 1.2 ppg, 29 g)",
-   "Ben Moore (85, 0.0 ppg, 2 g)"
+   "Kendall Brown (76 sim, 1.2 ppg, 0.0 3P%, 0.14 spg, 29 g)",
+   "Ben Moore (85 sim, 0.0 ppg, None 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -3242,6 +3378,7 @@
    "Frank Ntilikina"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -3255,17 +3392,18 @@
    "Jaden Hardy"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Malcolm Brogdon (80, 15.0 ppg, 506 g)",
-   "Tre Mann (78, 8.2 ppg, 246 g)"
+   "Malcolm Brogdon (80 sim, 15.0 ppg, 38.7 3P%, 0.76 spg, 506 g)",
+   "Tre Mann (78 sim, 8.2 ppg, 34.2 3P%, 0.71 spg, 246 g)"
   ],
   "likely": [
-   "Kobe Bufkin (81, 4.1 ppg, 44 g)",
-   "Khyri Thomas (79, 4.1 ppg, 42 g)"
+   "Kobe Bufkin (81 sim, 4.1 ppg, 21.2 3P%, 0.27 spg, 44 g)",
+   "Khyri Thomas (79 sim, 4.1 ppg, 31.2 3P%, 0.5 spg, 42 g)"
   ],
   "floor": [
-   "J.P. Macura (76, 2.0 ppg, 3 g)",
-   "Troy Caupain (78, 2.5 ppg, 4 g)"
+   "J.P. Macura (76 sim, 2.0 ppg, 0.0 3P%, 0.0 spg, 3 g)",
+   "Troy Caupain (78 sim, 2.5 ppg, 66.7 3P%, 0.25 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -3280,17 +3418,18 @@
    "Kessler Edwards"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Franz Wagner (79, 19.6 ppg, 362 g)",
-   "Naz Reid (75, 12.0 ppg, 551 g)"
+   "Franz Wagner (79 sim, 19.6 ppg, 31.4 3P%, 1.04 spg, 362 g)",
+   "Naz Reid (75 sim, 12.0 ppg, 37.0 3P%, 0.68 spg, 551 g)"
   ],
   "likely": [
-   "Earl Clark (77, 4.3 ppg, 271 g)",
-   "Jarell Martin (80, 5.3 ppg, 192 g)"
+   "Earl Clark (77 sim, 4.3 ppg, 31.7 3P%, 0.33 spg, 271 g)",
+   "Jarell Martin (80 sim, 5.3 ppg, 34.4 3P%, 0.37 spg, 192 g)"
   ],
   "floor": [
-   "Chaney Johnson (75, 6.3 ppg, 32 g)",
-   "Julian Reese (76, 8.4 ppg, 19 g)"
+   "Chaney Johnson (75 sim, 6.3 ppg, 30.4 3P%, 0.72 spg, 32 g)",
+   "Julian Reese (76 sim, 8.4 ppg, None 3P%, 1.0 spg, 19 g)"
   ],
   "flag": ""
  },
@@ -3305,17 +3444,18 @@
    "Trevion Williams"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Greg Monroe (79, 12.7 ppg, 673 g)",
-   "Josh McRoberts (69, 5.4 ppg, 452 g)"
+   "Greg Monroe (79 sim, 12.7 ppg, 9.5 3P%, 1.03 spg, 673 g)",
+   "Josh McRoberts (69 sim, 5.4 ppg, 33.9 3P%, 0.52 spg, 452 g)"
   ],
   "likely": [
-   "Jarell Martin (71, 5.3 ppg, 192 g)",
-   "Mouhamed Gueye (71, 4.7 ppg, 125 g)"
+   "Jarell Martin (71 sim, 5.3 ppg, 34.4 3P%, 0.37 spg, 192 g)",
+   "Mouhamed Gueye (71 sim, 4.7 ppg, 28.4 3P%, 0.77 spg, 125 g)"
   ],
   "floor": [
-   "Daniel Ochefu (69, 1.1 ppg, 22 g)",
-   "Chinanu Onuaku (70, 2.6 ppg, 7 g)"
+   "Daniel Ochefu (69 sim, 1.1 ppg, None 3P%, 0.09 spg, 22 g)",
+   "Chinanu Onuaku (70 sim, 2.6 ppg, None 3P%, 0.57 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -3330,17 +3470,18 @@
    "Drew Timme"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Jordan Hill (81, 7.7 ppg, 428 g)",
-   "Tyler Zeller (77, 6.8 ppg, 436 g)"
+   "Jordan Hill (81 sim, 7.7 ppg, 13.6 3P%, 0.36 spg, 428 g)",
+   "Tyler Zeller (77 sim, 6.8 ppg, 27.3 3P%, 0.25 spg, 436 g)"
   ],
   "likely": [
-   "Samardo Samuels (81, 5.9 ppg, 108 g)",
-   "Travis Wear (77, 4.0 ppg, 68 g)"
+   "Samardo Samuels (81 sim, 5.9 ppg, 0.0 3P%, 0.35 spg, 108 g)",
+   "Travis Wear (77 sim, 4.0 ppg, 36.4 3P%, 0.28 spg, 68 g)"
   ],
   "floor": [
-   "Ben Bentil (75, 0.0 ppg, 3 g)",
-   "Tyler Davis (75, 0.0 ppg, 1 g)"
+   "Ben Bentil (75 sim, 0.0 ppg, 0.0 3P%, 0.0 spg, 3 g)",
+   "Tyler Davis (75 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -3355,17 +3496,18 @@
    "Craig Porter Jr."
   ],
   "n_nba": 12,
+  "style": " (dropped: defender, playmaker)",
   "ceil": [
-   "Elfrid Payton (44, 9.7 ppg, 528 g)",
-   "Ramon Sessions (30, 10.3 ppg, 712 g)"
+   "Elfrid Payton (44 sim, 9.7 ppg, 28.6 3P%, 1.16 spg, 528 g)",
+   "Ramon Sessions (30 sim, 10.3 ppg, 31.4 3P%, 0.67 spg, 712 g)"
   ],
   "likely": [
-   "Ray McCallum (35, 6.2 ppg, 148 g)",
-   "Charles Jenkins (29, 3.9 ppg, 103 g)"
+   "Ray McCallum (35 sim, 6.2 ppg, 33.5 3P%, 0.53 spg, 148 g)",
+   "Charles Jenkins (29 sim, 3.9 ppg, 18.2 3P%, 0.47 spg, 103 g)"
   ],
   "floor": [
-   "Quincy Olivari (28, 1.5 ppg, 2 g)",
-   "Darius Brown II (56, 0.0 ppg, 1 g)"
+   "Quincy Olivari (28 sim, 1.5 ppg, 20.0 3P%, 0.0 spg, 2 g)",
+   "Darius Brown II (56 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -3380,17 +3522,18 @@
    "Markus Howard"
   ],
   "n_nba": 12,
+  "style": " (dropped: shooter, defender)",
   "ceil": [
-   "Isaiah Thomas (66, 17.7 ppg, 582 g)",
-   "Shane Larkin (79, 5.4 ppg, 266 g)"
+   "Isaiah Thomas (66 sim, 17.7 ppg, 35.9 3P%, 0.85 spg, 582 g)",
+   "Shane Larkin (79 sim, 5.4 ppg, 33.4 3P%, 0.93 spg, 266 g)"
   ],
   "likely": [
-   "Chris Chiozza (64, 3.3 ppg, 101 g)",
-   "Markus Howard (62, 3.7 ppg, 73 g)"
+   "Chris Chiozza (64 sim, 3.3 ppg, 34.0 3P%, 0.48 spg, 101 g)",
+   "Markus Howard (62 sim, 3.7 ppg, 35.6 3P%, 0.18 spg, 73 g)"
   ],
   "floor": [
-   "Isaiah Stevens (69, 1.7 ppg, 6 g)",
-   "David Stockton (63, 2.5 ppg, 8 g)"
+   "Isaiah Stevens (69 sim, 1.7 ppg, 0.0 3P%, 1.0 spg, 6 g)",
+   "David Stockton (63 sim, 2.5 ppg, 50.0 3P%, 0.25 spg, 8 g)"
   ],
   "flag": ""
  },
@@ -3405,17 +3548,18 @@
    "Trevion Williams"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Joakim Noah (64, 8.8 ppg, 735 g)",
-   "Andrew Nicholson (68, 6.0 ppg, 285 g)"
+   "Joakim Noah (64 sim, 8.8 ppg, 0.0 3P%, 0.8 spg, 735 g)",
+   "Andrew Nicholson (68 sim, 6.0 ppg, 32.1 3P%, 0.26 spg, 285 g)"
   ],
   "likely": [
-   "Derrick Caracter (78, 2.0 ppg, 40 g)",
-   "Drew Timme (64, 5.7 ppg, 35 g)"
+   "Derrick Caracter (78 sim, 2.0 ppg, None 3P%, 0.1 spg, 40 g)",
+   "Drew Timme (64 sim, 5.7 ppg, 33.3 3P%, 0.29 spg, 35 g)"
   ],
   "floor": [
-   "Josh Oduro (75, 8.3 ppg, 3 g)",
-   "Kevin Hervey (66, 1.9 ppg, 9 g)"
+   "Josh Oduro (75 sim, 8.3 ppg, 0.0 3P%, 0.0 spg, 3 g)",
+   "Kevin Hervey (66 sim, 1.9 ppg, 15.0 3P%, 0.11 spg, 9 g)"
   ],
   "flag": ""
  },
@@ -3430,17 +3574,18 @@
    "Thomas Bryant"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Nic Claxton (69, 10.3 ppg, 410 g)",
-   "Robin Lopez (60, 8.4 ppg, 1028 g)"
+   "Nic Claxton (69 sim, 10.3 ppg, 18.6 3P%, 0.69 spg, 410 g)",
+   "Robin Lopez (60 sim, 8.4 ppg, 29.7 3P%, 0.22 spg, 1028 g)"
   ],
   "likely": [
-   "Solomon Alabi (70, 1.6 ppg, 24 g)",
-   "AJ Hammons (70, 2.3 ppg, 21 g)"
+   "Solomon Alabi (70 sim, 1.6 ppg, None 3P%, 0.17 spg, 24 g)",
+   "AJ Hammons (70 sim, 2.3 ppg, 50.0 3P%, 0.05 spg, 21 g)"
   ],
   "floor": [
-   "Jaime Echenique (64, 0.0 ppg, 1 g)",
-   "Jonas Aidoo (69, 0.0 ppg, 1 g)"
+   "Jaime Echenique (64 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)",
+   "Jonas Aidoo (69 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -3455,17 +3600,18 @@
    "Justin Champagnie"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Evan Turner (76, 9.5 ppg, 768 g)",
-   "Solomon Hill (73, 5.3 ppg, 482 g)"
+   "Evan Turner (76 sim, 9.5 ppg, 29.8 3P%, 0.75 spg, 768 g)",
+   "Solomon Hill (73 sim, 5.3 ppg, 33.3 3P%, 0.65 spg, 482 g)"
   ],
   "likely": [
-   "Archie Goodwin (72, 6.3 ppg, 165 g)",
-   "Jeffery Taylor (73, 6.1 ppg, 131 g)"
+   "Archie Goodwin (72 sim, 6.3 ppg, 23.6 3P%, 0.42 spg, 165 g)",
+   "Jeffery Taylor (73 sim, 6.1 ppg, 32.0 3P%, 0.55 spg, 131 g)"
   ],
   "floor": [
-   "Timmy Allen (74, 2.6 ppg, 5 g)",
-   "Rawle Alkins (72, 3.7 ppg, 10 g)"
+   "Timmy Allen (74 sim, 2.6 ppg, 0.0 3P%, 0.8 spg, 5 g)",
+   "Rawle Alkins (72 sim, 3.7 ppg, 25.0 3P%, 0.1 spg, 10 g)"
   ],
   "flag": ""
  },
@@ -3480,17 +3626,18 @@
    "Pete Nance"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "DeMarre Carroll (74, 9.0 ppg, 636 g)",
-   "Montrezl Harrell (78, 11.9 ppg, 548 g)"
+   "DeMarre Carroll (74 sim, 9.0 ppg, 35.8 3P%, 0.91 spg, 636 g)",
+   "Montrezl Harrell (78 sim, 11.9 ppg, 11.1 3P%, 0.51 spg, 548 g)"
   ],
   "likely": [
-   "Gary Clark (78, 3.2 ppg, 177 g)",
-   "Troy Williams (75, 5.6 ppg, 77 g)"
+   "Gary Clark (78 sim, 3.2 ppg, 32.7 3P%, 0.32 spg, 177 g)",
+   "Troy Williams (75 sim, 5.6 ppg, 28.9 3P%, 0.74 spg, 77 g)"
   ],
   "floor": [
-   "Branden Dawson (76, 0.8 ppg, 6 g)",
-   "Ben Moore (76, 0.0 ppg, 2 g)"
+   "Branden Dawson (76 sim, 0.8 ppg, None 3P%, 0.0 spg, 6 g)",
+   "Ben Moore (76 sim, 0.0 ppg, None 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -3505,17 +3652,18 @@
    "Sam Merrill"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Miles Bridges (79, 15.8 ppg, 525 g)",
-   "Kevin Huerter (77, 11.2 ppg, 608 g)"
+   "Klay Thompson (74 sim, 18.5 ppg, 40.8 3P%, 0.82 spg, 1118 g)",
+   "Khris Middleton (76 sim, 16.3 ppg, 38.6 3P%, 1.12 spg, 935 g)"
   ],
   "likely": [
-   "Bennedict Mathurin (81, 15.4 ppg, 300 g)",
-   "Danuel House Jr. (78, 7.3 ppg, 320 g)"
+   "Terrence Ross (73 sim, 10.8 ppg, 35.9 3P%, 0.8 spg, 779 g)",
+   "Max Strus (82 sim, 10.2 ppg, 36.5 3P%, 0.57 spg, 419 g)"
   ],
   "floor": [
-   "Jamel Artis (83, 5.1 ppg, 15 g)",
-   "Malik Fitts (77, 1.2 ppg, 26 g)"
+   "Julian Strawther (76 sim, 6.9 ppg, 35.0 3P%, 0.44 spg, 189 g)",
+   "Jabari Brown (74 sim, 11.9 ppg, 37.1 3P%, 0.63 spg, 19 g)"
   ],
   "flag": ""
  },
@@ -3530,17 +3678,18 @@
    "Jordan Miller"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Bradley Beal (72, 21.5 ppg, 859 g)",
-   "Kentavious Caldwell-Pope (72, 10.8 ppg, 1053 g)"
+   "Bradley Beal (72 sim, 21.5 ppg, 37.5 3P%, 1.12 spg, 859 g)",
+   "Kentavious Caldwell-Pope (72 sim, 10.8 ppg, 36.5 3P%, 1.14 spg, 1053 g)"
   ],
   "likely": [
-   "Jaden Ivey (74, 14.8 ppg, 218 g)",
-   "Ochai Agbaji (76, 7.3 ppg, 262 g)"
+   "Jaden Ivey (74 sim, 14.8 ppg, 35.5 3P%, 0.78 spg, 218 g)",
+   "Ochai Agbaji (76 sim, 7.3 ppg, 33.9 3P%, 0.55 spg, 262 g)"
   ],
   "floor": [
-   "Malachi Richardson (73, 2.9 ppg, 69 g)",
-   "Ron Harper Jr. (79, 3.3 ppg, 58 g)"
+   "Malachi Richardson (73 sim, 2.9 ppg, 30.1 3P%, 0.23 spg, 69 g)",
+   "Ron Harper Jr. (79 sim, 3.3 ppg, 32.3 3P%, 0.28 spg, 58 g)"
   ],
   "flag": ""
  },
@@ -3554,18 +3703,19 @@
    "Jalen Wilson",
    "Pete Nance"
   ],
-  "n_nba": 12,
+  "n_nba": 6,
+  "style": "shooter",
   "ceil": [
-   "Chandler Parsons (76, 12.8 ppg, 452 g)",
-   "Jeff Green (74, 11.3 ppg, 1355 g)"
+   "Chandler Parsons (76 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)",
+   "Marcus Morris Sr. (67 sim, 12.0 ppg, 37.9 3P%, 0.64 spg, 909 g)"
   ],
   "likely": [
-   "Isaiah Roby (72, 7.7 ppg, 151 g)",
-   "Jake Layman (73, 4.8 ppg, 249 g)"
+   "Dean Wade (69 sim, 5.1 ppg, 36.4 3P%, 0.65 spg, 389 g)",
+   "Hollis Thompson (67 sim, 7.7 ppg, 38.6 3P%, 0.63 spg, 265 g)"
   ],
   "floor": [
-   "Isaiah Mobley (79, 2.7 ppg, 22 g)",
-   "Justin Harper (73, 2.1 ppg, 21 g)"
+   "Sandro Mamukelashvili (71 sim, 7.1 ppg, 36.3 3P%, 0.46 spg, 296 g)",
+   "Blake Hinson (68 sim, 11.9 ppg, 46.8 3P%, 0.36 spg, 14 g)"
   ],
   "flag": ""
  },
@@ -3580,17 +3730,18 @@
    "Jarell Martin"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Domantas Sabonis (57, 15.9 ppg, 711 g)",
-   "Richaun Holmes (65, 8.5 ppg, 491 g)"
+   "Domantas Sabonis (57 sim, 15.9 ppg, 33.9 3P%, 0.77 spg, 711 g)",
+   "Richaun Holmes (65 sim, 8.5 ppg, 26.9 3P%, 0.49 spg, 491 g)"
   ],
   "likely": [
-   "Eric Moreland (56, 1.8 ppg, 90 g)",
-   "Malevy Leons (60, 2.3 ppg, 42 g)"
+   "Eric Moreland (56 sim, 1.8 ppg, 100.0 3P%, 0.36 spg, 90 g)",
+   "Malevy Leons (60 sim, 2.3 ppg, 23.8 3P%, 0.38 spg, 42 g)"
   ],
   "floor": [
-   "Keith Benson (55, 0.0 ppg, 3 g)",
-   "Malik Dia (53, 2.0 ppg, 2 g)"
+   "Keith Benson (55 sim, 0.0 ppg, None 3P%, 0.0 spg, 3 g)",
+   "Malik Dia (53 sim, 2.0 ppg, 0.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -3604,18 +3755,19 @@
    "Dean Wade",
    "Isaiah Mobley"
   ],
-  "n_nba": 12,
+  "n_nba": 6,
+  "style": "shooter",
   "ceil": [
-   "Chandler Parsons (70, 12.8 ppg, 452 g)",
-   "Marcus Morris Sr. (72, 12.0 ppg, 909 g)"
+   "Chandler Parsons (70 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)",
+   "Marcus Morris Sr. (72 sim, 12.0 ppg, 37.9 3P%, 0.64 spg, 909 g)"
   ],
   "likely": [
-   "Jalen McDaniels (70, 6.7 ppg, 259 g)",
-   "Kris Murray (75, 5.0 ppg, 212 g)"
+   "Otto Porter Jr. (78 sim, 10.2 ppg, 39.4 3P%, 1.12 spg, 574 g)",
+   "Bobby Portis (68 sim, 11.9 ppg, 38.5 3P%, 0.6 spg, 796 g)"
   ],
   "floor": [
-   "Jarrod Uthoff (72, 3.7 ppg, 16 g)",
-   "Trey Thompkins (69, 2.3 ppg, 23 g)"
+   "Dean Wade (66 sim, 5.1 ppg, 36.4 3P%, 0.65 spg, 389 g)",
+   "Jordan Nwora (71 sim, 7.2 ppg, 37.2 3P%, 0.42 spg, 219 g)"
   ],
   "flag": ""
  },
@@ -3630,17 +3782,18 @@
    "Jahmi'us Ramsey"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Cameron Johnson (66, 12.6 ppg, 454 g)",
-   "Tristan Thompson (73, 8.1 ppg, 923 g)"
+   "Cameron Johnson (66 sim, 12.6 ppg, 39.4 3P%, 0.83 spg, 454 g)",
+   "Tristan Thompson (73 sim, 8.1 ppg, 23.3 3P%, 0.44 spg, 923 g)"
   ],
   "likely": [
-   "Nate Wolters (66, 5.5 ppg, 84 g)",
-   "A.J. Lawson (69, 4.6 ppg, 119 g)"
+   "Nate Wolters (66 sim, 5.5 ppg, 26.1 3P%, 0.51 spg, 84 g)",
+   "A.J. Lawson (69 sim, 4.6 ppg, 33.6 3P%, 0.31 spg, 119 g)"
   ],
   "floor": [
-   "Chris Youngblood (62, 2.8 ppg, 38 g)",
-   "Jalen Harris (77, 7.4 ppg, 13 g)"
+   "Chris Youngblood (62 sim, 2.8 ppg, 33.8 3P%, 0.18 spg, 38 g)",
+   "Jalen Harris (77 sim, 7.4 ppg, 47.2 3P%, 0.62 spg, 13 g)"
   ],
   "flag": ""
  },
@@ -3655,17 +3808,18 @@
    "Kyle Guy"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender)",
   "ceil": [
-   "Donte DiVincenzo (77, 10.8 ppg, 556 g)",
-   "Ty Jerome (81, 10.3 ppg, 270 g)"
+   "Donte DiVincenzo (77 sim, 10.8 ppg, 37.8 3P%, 1.19 spg, 556 g)",
+   "Ty Jerome (81 sim, 10.3 ppg, 38.0 3P%, 0.76 spg, 270 g)"
   ],
   "likely": [
-   "Wendell Moore Jr. (79, 2.2 ppg, 102 g)",
-   "Gabe Pruitt (84, 2.0 ppg, 61 g)"
+   "Wendell Moore Jr. (79 sim, 2.2 ppg, 24.6 3P%, 0.35 spg, 102 g)",
+   "Gabe Pruitt (84 sim, 2.0 ppg, 27.9 3P%, 0.33 spg, 61 g)"
   ],
   "floor": [
-   "Andy Rautins (76, 1.6 ppg, 5 g)",
-   "J.P. Macura (82, 2.0 ppg, 3 g)"
+   "Andy Rautins (76 sim, 1.6 ppg, 25.0 3P%, 0.2 spg, 5 g)",
+   "J.P. Macura (82 sim, 2.0 ppg, 0.0 3P%, 0.0 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -3680,17 +3834,18 @@
    "Ryan Kalkbrenner"
   ],
   "n_nba": 12,
+  "style": " (dropped: rim protector)",
   "ceil": [
-   "Nic Claxton (76, 10.3 ppg, 410 g)",
-   "Tyler Zeller (78, 6.8 ppg, 436 g)"
+   "Nic Claxton (76 sim, 10.3 ppg, 18.6 3P%, 0.69 spg, 410 g)",
+   "Tyler Zeller (78 sim, 6.8 ppg, 27.3 3P%, 0.25 spg, 436 g)"
   ],
   "likely": [
-   "Ryan Kelly (72, 6.0 ppg, 163 g)",
-   "Mfiondu Kabengele (72, 2.6 ppg, 55 g)"
+   "Ryan Kelly (72 sim, 6.0 ppg, 31.6 3P%, 0.48 spg, 163 g)",
+   "Mfiondu Kabengele (72 sim, 2.6 ppg, 30.1 3P%, 0.22 spg, 55 g)"
   ],
   "floor": [
-   "Jaime Echenique (79, 0.0 ppg, 1 g)",
-   "Jonas Aidoo (74, 0.0 ppg, 1 g)"
+   "Jaime Echenique (79 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)",
+   "Jonas Aidoo (74 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -3705,17 +3860,18 @@
    "Trevion Williams"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Nikola Vucevic (67, 16.8 ppg, 1080 g)",
-   "Kyle Kuzma (67, 16.1 ppg, 664 g)"
+   "Nikola Vucevic (67 sim, 16.8 ppg, 34.8 3P%, 0.81 spg, 1080 g)",
+   "Kyle Kuzma (67 sim, 16.1 ppg, 33.3 3P%, 0.56 spg, 664 g)"
   ],
   "likely": [
-   "Derrick Brown (66, 5.2 ppg, 171 g)",
-   "Bruno Fernando (72, 3.9 ppg, 227 g)"
+   "Derrick Brown (66 sim, 5.2 ppg, 31.7 3P%, 0.52 spg, 171 g)",
+   "Bruno Fernando (72 sim, 3.9 ppg, 12.2 3P%, 0.26 spg, 227 g)"
   ],
   "floor": [
-   "Jarnell Stokes (65, 2.4 ppg, 28 g)",
-   "Tobe Awaka (74, 2.0 ppg, 4 g)"
+   "Jarnell Stokes (65 sim, 2.4 ppg, None 3P%, 0.25 spg, 28 g)",
+   "Tobe Awaka (74 sim, 2.0 ppg, None 3P%, 0.25 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -3730,17 +3886,18 @@
    "Jaxson Hayes"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Brook Lopez (43, 15.3 ppg, 1292 g)",
-   "Jakob Poeltl (55, 8.9 ppg, 690 g)"
+   "Brook Lopez (43 sim, 15.3 ppg, 35.2 3P%, 0.58 spg, 1292 g)",
+   "Jakob Poeltl (55 sim, 8.9 ppg, 33.3 3P%, 0.66 spg, 690 g)"
   ],
   "likely": [
-   "Alex Len (53, 6.6 ppg, 700 g)",
-   "Luke Kornet (61, 5.1 ppg, 507 g)"
+   "Alex Len (53 sim, 6.6 ppg, 32.2 3P%, 0.36 spg, 700 g)",
+   "Luke Kornet (61 sim, 5.1 ppg, 32.5 3P%, 0.35 spg, 507 g)"
   ],
   "floor": [
-   "Lawson Lovering (67, 2.7 ppg, 7 g)",
-   "Jon Teske (60, 0.0 ppg, 3 g)"
+   "Lawson Lovering (67 sim, 2.7 ppg, None 3P%, 0.71 spg, 7 g)",
+   "Jon Teske (60 sim, 0.0 ppg, None 3P%, 0.33 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -3755,17 +3912,18 @@
    "Markus Howard"
   ],
   "n_nba": 12,
+  "style": " (dropped: defender, playmaker)",
   "ceil": [
-   "Kemba Walker (65, 19.3 ppg, 784 g)",
-   "Davion Mitchell (67, 8.5 ppg, 406 g)"
+   "Kemba Walker (65 sim, 19.3 ppg, 35.8 3P%, 1.22 spg, 784 g)",
+   "Davion Mitchell (67 sim, 8.5 ppg, 36.3 3P%, 0.72 spg, 406 g)"
   ],
   "likely": [
-   "Shabazz Napier (68, 7.1 ppg, 350 g)",
-   "Isaiah Taylor (65, 6.1 ppg, 73 g)"
+   "Shabazz Napier (68 sim, 7.1 ppg, 34.6 3P%, 0.83 spg, 350 g)",
+   "Isaiah Taylor (65 sim, 6.1 ppg, 24.1 3P%, 0.48 spg, 73 g)"
   ],
   "floor": [
-   "Maalik Wayns (64, 2.7 ppg, 29 g)",
-   "Josh Gray (80, 4.9 ppg, 7 g)"
+   "Maalik Wayns (64 sim, 2.7 ppg, 22.6 3P%, 0.28 spg, 29 g)",
+   "Josh Gray (80 sim, 4.9 ppg, 23.1 3P%, 1.14 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -3780,6 +3938,7 @@
    "Jaden Springer"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -3793,17 +3952,18 @@
    "Jaden Hardy"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Tyrese Maxey (81, 21.0 ppg, 466 g)",
-   "Malcolm Brogdon (78, 15.0 ppg, 506 g)"
+   "Tyrese Maxey (81 sim, 21.0 ppg, 37.5 3P%, 1.05 spg, 466 g)",
+   "Malcolm Brogdon (78 sim, 15.0 ppg, 38.7 3P%, 0.76 spg, 506 g)"
   ],
   "likely": [
-   "Mason Jones (75, 4.4 ppg, 51 g)",
-   "Xavier Munford (82, 4.2 ppg, 24 g)"
+   "Mason Jones (75 sim, 4.4 ppg, 32.9 3P%, 0.2 spg, 51 g)",
+   "Xavier Munford (82 sim, 4.2 ppg, 30.3 3P%, 0.83 spg, 24 g)"
   ],
   "floor": [
-   "Ty-Shon Alexander (75, 0.7 ppg, 15 g)",
-   "Malik Newman (76, 5.0 ppg, 2 g)"
+   "Ty-Shon Alexander (75 sim, 0.7 ppg, 22.2 3P%, 0.0 spg, 15 g)",
+   "Malik Newman (76 sim, 5.0 ppg, 0.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  },
@@ -3818,17 +3978,18 @@
    "Tyler Kolek"
   ],
   "n_nba": 7,
+  "style": " (dropped: shooter, playmaker)",
   "ceil": [
-   "Stephen Curry (44, 25.1 ppg, 1248 g)",
-   "CJ McCollum (45, 19.5 ppg, 956 g)"
+   "Stephen Curry (44 sim, 25.1 ppg, 41.8 3P%, 1.49 spg, 1248 g)",
+   "CJ McCollum (45 sim, 19.5 ppg, 39.1 3P%, 0.89 spg, 956 g)"
   ],
   "likely": [
-   "Jeremy Lin (60, 11.4 ppg, 505 g)",
-   "Bobby Brown (74, 4.4 ppg, 161 g)"
+   "Jeremy Lin (60 sim, 11.4 ppg, 33.7 3P%, 1.05 spg, 505 g)",
+   "Bobby Brown (74 sim, 4.4 ppg, 32.2 3P%, 0.25 spg, 161 g)"
   ],
   "floor": [
-   "Will Cherry (55, 1.9 ppg, 8 g)",
-   "Matt Mooney (58, 0.4 ppg, 5 g)"
+   "Will Cherry (55 sim, 1.9 ppg, 22.2 3P%, 0.75 spg, 8 g)",
+   "Matt Mooney (58 sim, 0.4 ppg, 0.0 3P%, 0.6 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -3843,17 +4004,18 @@
    "Kendall Brown"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Mikal Bridges (71, 14.5 ppg, 732 g)",
-   "Patrick Williams (72, 8.9 ppg, 369 g)"
+   "Mikal Bridges (71 sim, 14.5 ppg, 36.9 3P%, 1.18 spg, 732 g)",
+   "Patrick Williams (72 sim, 8.9 ppg, 37.9 3P%, 0.82 spg, 369 g)"
   ],
   "likely": [
-   "Justin Anderson (73, 5.3 ppg, 255 g)",
-   "Gary Clark (72, 3.2 ppg, 177 g)"
+   "Justin Anderson (73 sim, 5.3 ppg, 29.5 3P%, 0.43 spg, 255 g)",
+   "Gary Clark (72 sim, 3.2 ppg, 32.7 3P%, 0.32 spg, 177 g)"
   ],
   "floor": [
-   "Branden Dawson (72, 0.8 ppg, 6 g)",
-   "Hunter Sallis (73, 1.0 ppg, 7 g)"
+   "Branden Dawson (72 sim, 0.8 ppg, None 3P%, 0.0 spg, 6 g)",
+   "Hunter Sallis (73 sim, 1.0 ppg, None 3P%, 0.0 spg, 7 g)"
   ],
   "flag": ""
  },
@@ -3868,17 +4030,18 @@
    "Kessler Edwards"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Chandler Parsons (74, 12.8 ppg, 452 g)",
-   "Corey Brewer (74, 8.6 ppg, 873 g)"
+   "Chandler Parsons (74 sim, 12.8 ppg, 37.2 3P%, 0.92 spg, 452 g)",
+   "Corey Brewer (74 sim, 8.6 ppg, 28.4 3P%, 1.22 spg, 873 g)"
   ],
   "likely": [
-   "Kris Murray (69, 5.0 ppg, 212 g)",
-   "Jake Layman (68, 4.8 ppg, 249 g)"
+   "Kris Murray (69 sim, 5.0 ppg, 25.2 3P%, 0.75 spg, 212 g)",
+   "Jake Layman (68 sim, 4.8 ppg, 29.8 3P%, 0.41 spg, 249 g)"
   ],
   "floor": [
-   "Craig Brackins (66, 1.8 ppg, 17 g)",
-   "Demetris Nichols (66, 1.2 ppg, 18 g)"
+   "Craig Brackins (66 sim, 1.8 ppg, 21.4 3P%, 0.06 spg, 17 g)",
+   "Demetris Nichols (66 sim, 1.2 ppg, 20.0 3P%, 0.0 spg, 18 g)"
   ],
   "flag": ""
  },
@@ -3892,18 +4055,19 @@
    "Cole Anthony",
    "Nick Smith Jr."
   ],
-  "n_nba": 12,
+  "n_nba": 7,
+  "style": "defender",
   "ceil": [
-   "Jrue Holiday (72, 15.8 ppg, 1215 g)",
-   "Dion Waiters (67, 12.8 ppg, 441 g)"
+   "Jrue Holiday (72 sim, 15.8 ppg, 36.8 3P%, 1.4 spg, 1215 g)",
+   "Dejounte Murray (63 sim, 15.5 ppg, 34.0 3P%, 1.49 spg, 546 g)"
   ],
   "likely": [
-   "Tyler Ennis (71, 4.2 ppg, 187 g)",
-   "Caleb Love (70, 9.7 ppg, 53 g)"
+   "Kris Dunn (67 sim, 7.5 ppg, 33.6 3P%, 1.5 spg, 521 g)",
+   "De'Anthony Melton (60 sim, 9.3 ppg, 35.8 3P%, 1.4 spg, 456 g)"
   ],
   "floor": [
-   "Javonte Smart (68, 2.8 ppg, 18 g)",
-   "Trevon Duval (73, 2.5 ppg, 2 g)"
+   "Jerome Dyson (61 sim, 7.4 ppg, 12.5 3P%, 1.22 spg, 9 g)",
+   "Xavier Rathan-Mayes (60 sim, 5.8 ppg, 7.1 3P%, 1.2 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -3918,17 +4082,18 @@
    "Jahmi'us Ramsey"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Kris Dunn (67, 7.5 ppg, 521 g)",
-   "Andrew Nembhard (72, 11.7 ppg, 321 g)"
+   "Kris Dunn (67 sim, 7.5 ppg, 33.6 3P%, 1.5 spg, 521 g)",
+   "Andrew Nembhard (72 sim, 11.7 ppg, 36.4 3P%, 0.98 spg, 321 g)"
   ],
   "likely": [
-   "Jared Butler (66, 6.6 ppg, 149 g)",
-   "Darius Morris (67, 3.5 ppg, 136 g)"
+   "Jared Butler (66 sim, 6.6 ppg, 34.1 3P%, 0.62 spg, 149 g)",
+   "Darius Morris (67 sim, 3.5 ppg, 32.9 3P%, 0.34 spg, 136 g)"
   ],
   "floor": [
-   "Jordan Bone (76, 2.8 ppg, 24 g)",
-   "Ty-Shon Alexander (69, 0.7 ppg, 15 g)"
+   "Jordan Bone (76 sim, 2.8 ppg, 28.6 3P%, 0.12 spg, 24 g)",
+   "Ty-Shon Alexander (69 sim, 0.7 ppg, 22.2 3P%, 0.0 spg, 15 g)"
   ],
   "flag": ""
  },
@@ -3943,17 +4108,18 @@
    "Kendall Brown"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Dillon Brooks (72, 14.9 ppg, 605 g)",
-   "Taurean Prince (73, 9.7 ppg, 642 g)"
+   "Dillon Brooks (72 sim, 14.9 ppg, 35.5 3P%, 0.91 spg, 605 g)",
+   "Taurean Prince (73 sim, 9.7 ppg, 38.5 3P%, 0.79 spg, 642 g)"
   ],
   "likely": [
-   "Mike Scott (72, 6.6 ppg, 611 g)",
-   "Trendon Watford (80, 7.5 ppg, 284 g)"
+   "Mike Scott (72 sim, 6.6 ppg, 36.0 3P%, 0.32 spg, 611 g)",
+   "Trendon Watford (80 sim, 7.5 ppg, 32.3 3P%, 0.47 spg, 284 g)"
   ],
   "floor": [
-   "D.J. Kennedy (75, 6.0 ppg, 2 g)",
-   "Kris Joseph (72, 0.9 ppg, 10 g)"
+   "D.J. Kennedy (75 sim, 6.0 ppg, 50.0 3P%, 1.0 spg, 2 g)",
+   "Kris Joseph (72 sim, 0.9 ppg, 0.0 3P%, 0.3 spg, 10 g)"
   ],
   "flag": ""
  },
@@ -3967,18 +4133,19 @@
    "Collin Gillespie",
    "Jalen Pickett"
   ],
-  "n_nba": 12,
+  "n_nba": 10,
+  "style": "shooter (dropped: playmaker)",
   "ceil": [
-   "Donte DiVincenzo (74, 10.8 ppg, 556 g)",
-   "Ayo Dosunmu (79, 11.6 ppg, 389 g)"
+   "Klay Thompson (62 sim, 18.5 ppg, 40.8 3P%, 0.82 spg, 1118 g)",
+   "Donte DiVincenzo (74 sim, 10.8 ppg, 37.8 3P%, 1.19 spg, 556 g)"
   ],
   "likely": [
-   "Acie Law (81, 3.8 ppg, 199 g)",
-   "Wendell Moore Jr. (76, 2.2 ppg, 102 g)"
+   "Wayne Ellington (68 sim, 8.1 ppg, 38.2 3P%, 0.54 spg, 773 g)",
+   "Landry Shamet (72 sim, 8.0 ppg, 39.0 3P%, 0.47 spg, 553 g)"
   ],
   "floor": [
-   "Javonte Smart (71, 2.8 ppg, 18 g)",
-   "Jarron Cumberland (72, 0.7 ppg, 3 g)"
+   "Denzel Valentine (74 sim, 6.9 ppg, 35.9 3P%, 0.61 spg, 259 g)",
+   "Lindy Waters III (61 sim, 4.4 ppg, 36.1 3P%, 0.35 spg, 208 g)"
   ],
   "flag": ""
  },
@@ -3993,17 +4160,18 @@
    "Usman Garuba"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Gorgui Dieng (68, 7.2 ppg, 637 g)",
-   "Ekpe Udoh (72, 3.4 ppg, 397 g)"
+   "Gorgui Dieng (68 sim, 7.2 ppg, 35.5 3P%, 0.74 spg, 637 g)",
+   "Ekpe Udoh (72 sim, 3.4 ppg, 0.0 3P%, 0.45 spg, 397 g)"
   ],
   "likely": [
-   "D.J. White (67, 5.8 ppg, 139 g)",
-   "Mamadi Diakite (67, 2.7 ppg, 65 g)"
+   "D.J. White (67 sim, 5.8 ppg, 33.3 3P%, 0.28 spg, 139 g)",
+   "Mamadi Diakite (67 sim, 2.7 ppg, 23.1 3P%, 0.32 spg, 65 g)"
   ],
   "floor": [
-   "Tariq Owens (69, 1.3 ppg, 3 g)",
-   "Jonas Aidoo (69, 0.0 ppg, 1 g)"
+   "Tariq Owens (69 sim, 1.3 ppg, 0.0 3P%, 0.33 spg, 3 g)",
+   "Jonas Aidoo (69 sim, 0.0 ppg, None 3P%, 0.0 spg, 1 g)"
   ],
   "flag": ""
  },
@@ -4018,17 +4186,18 @@
    "Jordan Hall"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Arron Afflalo (75, 10.6 ppg, 792 g)",
-   "Anthony Morrow (72, 9.4 ppg, 571 g)"
+   "Malcolm Brogdon (68 sim, 15.0 ppg, 38.7 3P%, 0.76 spg, 506 g)",
+   "Wesley Matthews (66 sim, 11.3 ppg, 37.4 3P%, 0.94 spg, 1052 g)"
   ],
   "likely": [
-   "Jabari Brown (76, 11.9 ppg, 19 g)",
-   "Malcolm Lee (72, 3.9 ppg, 36 g)"
+   "Anthony Morrow (72 sim, 9.4 ppg, 41.6 3P%, 0.56 spg, 571 g)",
+   "Tony Snell (67 sim, 5.9 ppg, 39.1 3P%, 0.43 spg, 643 g)"
   ],
   "floor": [
-   "Andre Dawkins (73, 0.8 ppg, 4 g)",
-   "MJ Walker (69, 0.0 ppg, 2 g)"
+   "Jabari Brown (76 sim, 11.9 ppg, 37.1 3P%, 0.63 spg, 19 g)",
+   "Cormac Ryan (69 sim, 14.3 ppg, 45.8 3P%, 1.0 spg, 11 g)"
   ],
   "flag": ""
  },
@@ -4043,17 +4212,18 @@
    "Kendall Brown"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Khris Middleton (77, 16.3 ppg, 935 g)",
-   "Luc Mbah a Moute (71, 6.4 ppg, 714 g)"
+   "Khris Middleton (77 sim, 16.3 ppg, 38.6 3P%, 1.12 spg, 935 g)",
+   "Luc Mbah a Moute (71 sim, 6.4 ppg, 32.8 3P%, 0.89 spg, 714 g)"
   ],
   "likely": [
-   "Jeffery Taylor (71, 6.1 ppg, 131 g)",
-   "Devyn Marble (74, 2.4 ppg, 41 g)"
+   "Jeffery Taylor (71 sim, 6.1 ppg, 32.0 3P%, 0.55 spg, 131 g)",
+   "Devyn Marble (74 sim, 2.4 ppg, 22.2 3P%, 0.54 spg, 41 g)"
   ],
   "floor": [
-   "Nigel Hayes (79, 3.0 ppg, 9 g)",
-   "Billy Garrett Jr. (76, 6.5 ppg, 4 g)"
+   "Nigel Hayes (79 sim, 3.0 ppg, 25.0 3P%, 0.22 spg, 9 g)",
+   "Billy Garrett Jr. (76 sim, 6.5 ppg, 0.0 3P%, 0.25 spg, 4 g)"
   ],
   "flag": ""
  },
@@ -4068,17 +4238,18 @@
    "Jordan Hall"
   ],
   "n_nba": 12,
+  "style": "shooter",
   "ceil": [
-   "Nickeil Alexander-Walker (80, 10.9 ppg, 525 g)",
-   "Aaron Nesmith (79, 9.5 ppg, 410 g)"
+   "Zach LaVine (77 sim, 20.7 ppg, 39.0 3P%, 0.87 spg, 718 g)",
+   "Klay Thompson (76 sim, 18.5 ppg, 40.8 3P%, 0.82 spg, 1118 g)"
   ],
   "likely": [
-   "Joshua Primo (88, 5.6 ppg, 57 g)",
-   "Malachi Richardson (84, 2.9 ppg, 69 g)"
+   "Aaron Nesmith (79 sim, 9.5 ppg, 37.6 3P%, 0.65 spg, 410 g)",
+   "Quentin Grimes (79 sim, 10.9 ppg, 36.5 3P%, 0.78 spg, 354 g)"
   ],
   "floor": [
-   "Xavier Silas (81, 2.6 ppg, 5 g)",
-   "MJ Walker (79, 0.0 ppg, 2 g)"
+   "Kendrick Nunn (78 sim, 11.7 ppg, 35.7 3P%, 0.68 spg, 213 g)",
+   "Tyler Dorsey (76 sim, 6.6 ppg, 35.1 3P%, 0.29 spg, 107 g)"
   ],
   "flag": ""
  },
@@ -4093,17 +4264,18 @@
    "Jalen Bridges"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Dorian Finney-Smith (78, 8.0 ppg, 677 g)",
-   "Christian Braun (73, 9.5 ppg, 349 g)"
+   "Dorian Finney-Smith (78 sim, 8.0 ppg, 36.2 3P%, 0.8 spg, 677 g)",
+   "Christian Braun (73 sim, 9.5 ppg, 35.6 3P%, 0.77 spg, 349 g)"
   ],
   "likely": [
-   "Oshae Brissett (78, 6.4 ppg, 242 g)",
-   "Sam Dekker (76, 5.4 ppg, 204 g)"
+   "Oshae Brissett (78 sim, 6.4 ppg, 33.9 3P%, 0.52 spg, 242 g)",
+   "Sam Dekker (76 sim, 5.4 ppg, 29.2 3P%, 0.5 spg, 204 g)"
   ],
   "floor": [
-   "Vic Law (78, 2.0 ppg, 9 g)",
-   "Jalen Bridges (75, 1.1 ppg, 8 g)"
+   "Vic Law (78 sim, 2.0 ppg, 25.0 3P%, 0.22 spg, 9 g)",
+   "Jalen Bridges (75 sim, 1.1 ppg, 28.6 3P%, 0.0 spg, 8 g)"
   ],
   "flag": ""
  },
@@ -4118,17 +4290,18 @@
    "Collin Gillespie"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Kemba Walker (71, 19.3 ppg, 784 g)",
-   "Tim Frazier (72, 4.8 ppg, 298 g)"
+   "Kemba Walker (71 sim, 19.3 ppg, 35.8 3P%, 1.22 spg, 784 g)",
+   "Tim Frazier (72 sim, 4.8 ppg, 32.6 3P%, 0.65 spg, 298 g)"
   ],
   "likely": [
-   "Justin Robinson (68, 2.6 ppg, 43 g)",
-   "Chris Wright (75, 3.6 ppg, 33 g)"
+   "Justin Robinson (68 sim, 2.6 ppg, 31.2 3P%, 0.28 spg, 43 g)",
+   "Chris Wright (75 sim, 3.6 ppg, 0.0 3P%, 0.42 spg, 33 g)"
   ],
   "floor": [
-   "Sean Pedulla (80, 1.9 ppg, 7 g)",
-   "Keith Appling (75, 1.2 ppg, 5 g)"
+   "Sean Pedulla (80 sim, 1.9 ppg, 30.0 3P%, 0.0 spg, 7 g)",
+   "Keith Appling (75 sim, 1.2 ppg, 0.0 3P%, 0.2 spg, 5 g)"
   ],
   "flag": ""
  },
@@ -4143,6 +4316,7 @@
    "Moses Brown"
   ],
   "n_nba": 0,
+  "style": "",
   "flag": "International: no college season to match"
  },
  {
@@ -4156,17 +4330,18 @@
    "Romeo Langford"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Alonzo Gee (78, 6.7 ppg, 409 g)",
-   "Jaime Jaquez Jr. (80, 12.2 ppg, 247 g)"
+   "Alonzo Gee (78 sim, 6.7 ppg, 32.6 3P%, 0.92 spg, 409 g)",
+   "Jaime Jaquez Jr. (80 sim, 12.2 ppg, 32.6 3P%, 0.84 spg, 247 g)"
   ],
   "likely": [
-   "Kelan Martin (81, 5.5 ppg, 95 g)",
-   "Jared Rhoden (82, 5.5 ppg, 45 g)"
+   "Kelan Martin (81 sim, 5.5 ppg, 30.7 3P%, 0.32 spg, 95 g)",
+   "Jared Rhoden (82 sim, 5.5 ppg, 32.2 3P%, 0.38 spg, 45 g)"
   ],
   "floor": [
-   "Tony Mitchell (78, 1.3 ppg, 21 g)",
-   "Cameron McGriff (78, 4.7 ppg, 3 g)"
+   "Tony Mitchell (78 sim, 1.3 ppg, 50.0 3P%, 0.33 spg, 21 g)",
+   "Cameron McGriff (78 sim, 4.7 ppg, 33.3 3P%, 0.0 spg, 3 g)"
   ],
   "flag": ""
  },
@@ -4181,17 +4356,18 @@
    "Jett Howard"
   ],
   "n_nba": 12,
+  "style": "",
   "ceil": [
-   "Dean Wade (70, 5.1 ppg, 389 g)",
-   "Landry Fields (76, 6.7 ppg, 263 g)"
+   "Dean Wade (70 sim, 5.1 ppg, 36.4 3P%, 0.65 spg, 389 g)",
+   "Landry Fields (76 sim, 6.7 ppg, 32.7 3P%, 0.84 spg, 263 g)"
   ],
   "likely": [
-   "James Young (67, 2.2 ppg, 105 g)",
-   "DaJuan Summers (71, 3.7 ppg, 75 g)"
+   "James Young (67 sim, 2.2 ppg, 28.3 3P%, 0.23 spg, 105 g)",
+   "DaJuan Summers (71 sim, 3.7 ppg, 36.7 3P%, 0.24 spg, 75 g)"
   ],
   "floor": [
-   "Aleem Ford (66, 2.8 ppg, 5 g)",
-   "Donte Grantham (69, 0.0 ppg, 2 g)"
+   "Aleem Ford (66 sim, 2.8 ppg, 13.3 3P%, 0.2 spg, 5 g)",
+   "Donte Grantham (69 sim, 0.0 ppg, 0.0 3P%, 0.0 spg, 2 g)"
   ],
   "flag": ""
  }
