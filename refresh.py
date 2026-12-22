@@ -50,7 +50,7 @@ shutil.copy(W + 'site/index.html', MAIN + 'index.html')
 
 # 4. similar seasons workbook on the new numbers
 run([sys.executable, W + 'statcomps/team_strength.py'])
-run([sys.executable, W + 'statcomps/similar_seasons.py', '1', '176'])
+run([sys.executable, W + 'statcomps/similar_seasons.py', '1', '400'])
 run([sys.executable, W + 'statcomps/write_similar_xlsx.py'])
 
 # 5. show what changed

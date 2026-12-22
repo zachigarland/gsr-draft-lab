@@ -725,13 +725,13 @@
    "Shooter",
    "Young for his class"
   ],
-  "off": "Runs the offense and shoots off the catch.",
-  "def": "Uses his length to disrupt.",
-  "str": "6.5 assists and 44% from three, and he should have been a high school senior this year.",
-  "weak": "He's 6'2\" and 180, and teams will test him on defense.",
-  "swing": "Scoring off the dribble.",
-  "why_comp": "Conley is the crafty, smart point guard who shoots and runs a team for a decade. Tyus Jones is the steady, low-turnover backup. Tre Jones is the floor: a smart backup point guard who sticks.",
-  "outlets": "SI noted that his length causes disruption on defense despite his size.",
+  "off": "Pass-first point guard who runs pick and roll and spaces the floor.",
+  "def": "Quick hands, undersized.",
+  "str": "Real point guard instincts as one of the youngest players in college basketball, and he's shooting it well from three.",
+  "weak": "6-2 and 180 pounds, and he doesn't get to the rim or the line much.",
+  "swing": "Size. Can a 6-2 guard who doesn't live at the rim hold up against NBA guards?",
+  "why_comp": "Knight is the ceiling: a 6'2\" point guard who carved out a role off NBA benches for several seasons. Graham is the likely outcome: a 6'2\" point guard who carved out a role off NBA benches for several seasons. Nunn is the floor: a scoring guard who can get hot.",
+  "outlets": "ESPN 30. Consensus None.",
   "why": "His point guard skills are real right away. His size caps where he goes."
  },
  "Shelton Henderson": {
@@ -2566,5 +2566,144 @@
   "why_comp": "Lamb is the ceiling: a scoring wing who shoots it. Duarte is the likely outcome: a shooting wing who can score in bunches. Henry is the floor: a 6'5\" guard who had a strong college career but only got a short NBA look.",
   "outlets": "Not on the outlet boards I track yet.",
   "why": "Long, athletic wing with defensive tools, playing efficient minutes as a freshman on a top team."
+ },
+ "Isaiah Johnson": {
+  "badges": [
+   "Shot maker",
+   "Combo guard"
+  ],
+  "off": "Combo guard who scores off the dribble and runs pick and roll.",
+  "str": "He makes tough shots, shoots it from three and can play on or off the ball.",
+  "weak": "His finishing inside the arc and his defense are average.",
+  "swing": "Defense and efficiency inside the arc.",
+  "why": "A proven Power Four scorer at 6-4 who can play the point.",
+  "def": "Active hands, average size.",
+  "outlets": "ESPN 78. Consensus None.",
+  "why_comp": "Harris is the ceiling: a 6'4\" point guard who carved out a shooting role off NBA benches for several seasons. Ellington is the likely outcome: a shooter who moves off the ball. Mann is the floor: a scoring guard off the bench."
+ },
+ "Bastien Grasshoff": {
+  "badges": [
+   "Big guard",
+   "Passer"
+  ],
+  "off": "Big combo guard who makes reads and spaces the floor.",
+  "str": "He's a 6-6 guard with real passing feel, and he plays real minutes for a pro team at 19.",
+  "weak": "He's thin, and he isn't a high-volume scorer yet.",
+  "swing": "Strength and creation against pros.",
+  "why": "A 6-6 guard with feel, playing real pro minutes at 19.",
+  "def": "Size and length for a guard.",
+  "outlets": "ESPN 83. Consensus None.",
+  "why_comp": "Topic is the ceiling: a big European point guard who runs an offense with size and feel. Maledon is the likely outcome: a French combo guard who plays a backup role. Hayes is the floor: a French lottery guard whose shot never came around."
+ },
+ "Aden Holloway": {
+  "badges": [
+   "Knockdown shooter",
+   "Free-throw shooter"
+  ],
+  "off": "High-volume shooter who can also run some offense.",
+  "str": "He's one of the best high-volume shooters in the country and an elite free-throw shooter.",
+  "weak": "He's 6-1, doesn't rebound, and isn't a disruptive defender.",
+  "swing": "Size and defense. Can a 6-1 shooter guard NBA guards?",
+  "why": "Elite shooting travels, even for a small guard.",
+  "def": "Undersized.",
+  "outlets": "ESPN 91. Consensus None.",
+  "why_comp": "Curry is the ceiling: an elite shooter off the bench. Douglas is the likely outcome: a 6'1\" point guard who carved out a role off NBA benches for several seasons. Randle is the floor: a 6'1\" point guard who bounced between the end of NBA benches and the G League."
+ },
+ "PJ Haggerty": {
+  "badges": [
+   "Scorer",
+   "Downhill"
+  ],
+  "off": "Downhill scorer who lives in the midrange and at the rim.",
+  "str": "He scores at all three levels, gets steals, and has done it at every stop.",
+  "weak": "He's older, he rarely shoots threes, and he turns it over.",
+  "swing": "Efficiency and age. He has to show his scoring translates to a smaller role.",
+  "why": "One of the best pure scorers in college basketball.",
+  "def": "Active hands, gets steals.",
+  "outlets": "ESPN 99. Consensus None.",
+  "why_comp": "Brooks is the ceiling: a 6'4\" guard who bounced between the end of NBA benches and the G League. Freeman-Liberty is the likely outcome: a 6'4\" guard who had a strong college career but only got a short NBA look. Macura is the floor: a 6'4\" guard who had a strong college career but only got a short NBA look."
+ },
+ "Swann Penda": {
+  "badges": [
+   "Long frame",
+   "Young"
+  ],
+  "off": "Long forward who is still finding his offensive role.",
+  "str": "He's 6-8 with a long frame, and he's one of the youngest pros on the board.",
+  "weak": "He's 175 pounds and plays very little against pros so far.",
+  "swing": "Strength and a real role. He's 175 pounds and has to earn minutes against pros.",
+  "why": "A long, young forward from the same program that developed his brother.",
+  "def": "Length and mobility on the wing.",
+  "outlets": "ESPN 86. Consensus None.",
+  "why_comp": "Coulibaly is the ceiling: a long French wing who defends first and keeps growing. His brother Noah is the likely outcome: a versatile French forward who defends and fits in. Rupert is the floor: a long French wing who struggles to score."
+ },
+ "Rodney Rice": {
+  "badges": [
+   "Shot maker",
+   "Playmaker"
+  ],
+  "off": "Scoring guard who shoots on volume and runs some offense.",
+  "str": "He scores, makes plays and makes his free throws.",
+  "weak": "His shooting inside the arc is poor and he turns it over.",
+  "swing": "Efficiency inside the arc and turnovers.",
+  "why": "A big guard who can score and run an offense.",
+  "def": "Average size and length.",
+  "outlets": "ESPN 98. Consensus None.",
+  "why_comp": "Dellavedova is the ceiling: a 6'4\" point guard who carved out a role off NBA benches for several seasons. Higgins is the likely outcome: a 6'4\" point guard who had a strong college career but only got a short NBA look. Cumberland is the floor: a 6'4\" point guard who had a strong college career but only got a short NBA look."
+ },
+ "Eric Reibe": {
+  "badges": [
+   "Size",
+   "Skilled big"
+  ],
+  "off": "Skilled center who scores in the post and can pass.",
+  "str": "He's a 7-1 center with real skill and title-game experience.",
+  "weak": "He hasn't played this season, and his mobility in space is a question.",
+  "swing": "Health and a role. He hasn't played yet this season.",
+  "why": "A skilled 7-footer who was a top recruit, if he gets on the floor.",
+  "def": "Size at the rim.",
+  "outlets": "ESPN 60. Consensus None.",
+  "why_comp": "Hartenstein is the ceiling: a German center who passes, screens and protects the rim. Wagner is the likely outcome: a German big who brings energy and can stretch the floor. Theis is the floor: a German backup big who sets screens and defends."
+ },
+ "Jayden Ross": {
+  "badges": [
+   "3-and-D wing"
+  ],
+  "off": "Spot-up wing who shoots it and cuts.",
+  "str": "He's a 6-7 wing shooting it well from three and making his free throws.",
+  "weak": "He's 23 on draft night and doesn't create much.",
+  "swing": "Age and creation. He's a 3-and-D senior who doesn't create much.",
+  "why": "A 6-7 shooter on a winning program.",
+  "def": "Long wing who can guard multiple spots.",
+  "outlets": "ESPN 76. Consensus None.",
+  "why_comp": "Harris is the ceiling: an elite spot-up shooter. Miller is the likely outcome: a 6'7\" wing who carved out a shooting role off NBA benches for several seasons. Battle is the floor: a 6'7\" wing who bounced between the end of NBA benches and the G League."
+ },
+ "KJ Lewis": {
+  "badges": [
+   "Defender",
+   "Rebounder"
+  ],
+  "off": "Slashing guard who attacks closeouts.",
+  "str": "He defends, rebounds well for a guard and plays hard.",
+  "weak": "He doesn't shoot many threes, and his scoring is limited.",
+  "swing": "Shooting. He has to become a reliable shooter to stick.",
+  "why": "Defense and toughness at 6-4.",
+  "def": "Physical guard who gets steals and blocks.",
+  "outlets": "ESPN 87. Consensus None.",
+  "why_comp": "Davis is the ceiling: a scoring guard who can heat up. Patterson is the likely outcome: a 6'4\" guard who had a strong college career but only got a short NBA look. Macura is the floor: a 6'4\" guard who had a strong college career but only got a short NBA look."
+ },
+ "Zvonimir Ivisic": {
+  "badges": [
+   "Shot blocker",
+   "Stretch big"
+  ],
+  "off": "Stretch big who can step out to the three-point line.",
+  "str": "He's 7-2, blocks shots in limited minutes and can step out.",
+  "weak": "His three hasn't fallen, and he plays limited minutes.",
+  "swing": "A bigger role. He's playing limited minutes behind his twin brother.",
+  "why": "Size and shot blocking at 7-2.",
+  "def": "Shot blocker.",
+  "outlets": "ESPN 94. Consensus None.",
+  "why_comp": "Plumlee is the ceiling: a mobile center who passes and finishes around the rim. Ndiaye is the likely outcome: a 7'2\" center who had a strong college career but only got a short NBA look. Edwards is the floor: a 7'2\" center who had a strong college career but only got a short NBA look."
  }
 }

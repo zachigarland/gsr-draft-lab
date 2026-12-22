@@ -2444,6 +2444,90 @@
    }
   ]
  },
+ "Davion Thompson": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "11.3 pts, 2.3 reb, 6.1 ast, 66 TS%",
+  "games": 12,
+  "mpg": 28.8,
+  "comps": [
+   {
+    "name": "Jon Leuer",
+    "college": "Sam Houston",
+    "season": 2005,
+    "ht": "6'4\"",
+    "age": 1.7,
+    "line": "11.4 pts, 4.1 reb, 2.8 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 385,
+    "nba_ppg": 6.3,
+    "nba_mpg": 15.6,
+    "best_ppg": 10.2,
+    "tier": "Bench",
+    "sim": 0
+   },
+   {
+    "name": "Donte Grantham",
+    "college": "Clemson",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 20.3,
+    "line": "8.8 pts, 4.6 reb, 1.7 ast, 46 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 1.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Xavier Cooks",
+    "college": "Winthrop",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 19.8,
+    "line": "7.8 pts, 6.1 reb, 1.5 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 10,
+    "nba_ppg": 3.8,
+    "nba_mpg": 12.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Elijah Bryant",
+    "college": "Elon",
+    "season": 2015,
+    "ht": "6'5\"",
+    "age": 20.2,
+    "line": "14.2 pts, 4.2 reb, 2.7 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 11,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Gary Clark",
+    "college": "Cincinnati",
+    "season": 2015,
+    "ht": "6'6\"",
+    "age": 20.6,
+    "line": "7.8 pts, 7.2 reb, 1.7 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 177,
+    "nba_ppg": 3.2,
+    "nba_mpg": 13.5,
+    "best_ppg": 4.1,
+    "tier": "Bench",
+    "sim": 0
+   }
+  ]
+ },
  "Pryce Sandfort": {
   "status": "ok",
   "season": "2026-27",
@@ -4460,6 +4544,90 @@
    }
   ]
  },
+ "Isaiah Johnson": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "14.3 pts, 2.6 reb, 3.0 ast, 61 TS%",
+  "games": 13,
+  "mpg": 28.5,
+  "comps": [
+   {
+    "name": "Jon Leuer",
+    "college": "Sam Houston",
+    "season": 2005,
+    "ht": "6'4\"",
+    "age": 1.7,
+    "line": "11.4 pts, 4.1 reb, 2.8 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 385,
+    "nba_ppg": 6.3,
+    "nba_mpg": 15.6,
+    "best_ppg": 10.2,
+    "tier": "Bench",
+    "sim": 0
+   },
+   {
+    "name": "Donte Grantham",
+    "college": "Clemson",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 20.3,
+    "line": "8.8 pts, 4.6 reb, 1.7 ast, 46 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 1.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Xavier Cooks",
+    "college": "Winthrop",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 19.8,
+    "line": "7.8 pts, 6.1 reb, 1.5 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 10,
+    "nba_ppg": 3.8,
+    "nba_mpg": 12.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Elijah Bryant",
+    "college": "Elon",
+    "season": 2015,
+    "ht": "6'5\"",
+    "age": 20.2,
+    "line": "14.2 pts, 4.2 reb, 2.7 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 11,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Gary Clark",
+    "college": "Cincinnati",
+    "season": 2015,
+    "ht": "6'6\"",
+    "age": 20.6,
+    "line": "7.8 pts, 7.2 reb, 1.7 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 177,
+    "nba_ppg": 3.2,
+    "nba_mpg": 13.5,
+    "best_ppg": 4.1,
+    "tier": "Bench",
+    "sim": 0
+   }
+  ]
+ },
  "Brady Koehler": {
   "status": "ok",
   "season": "2026-27",
@@ -5558,6 +5726,9 @@
    }
   ]
  },
+ "Bastien Grasshoff": {
+  "status": "no college stats"
+ },
  "Arafan Diane": {
   "status": "ok",
   "season": "2026-27",
@@ -5810,6 +5981,90 @@
    }
   ]
  },
+ "Aden Holloway": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "16.7 pts, 2.5 reb, 3.5 ast, 73 TS%",
+  "games": 11,
+  "mpg": 30.5,
+  "comps": [
+   {
+    "name": "Jon Leuer",
+    "college": "Sam Houston",
+    "season": 2005,
+    "ht": "6'4\"",
+    "age": 1.7,
+    "line": "11.4 pts, 4.1 reb, 2.8 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 385,
+    "nba_ppg": 6.3,
+    "nba_mpg": 15.6,
+    "best_ppg": 10.2,
+    "tier": "Bench",
+    "sim": 0
+   },
+   {
+    "name": "Donte Grantham",
+    "college": "Clemson",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 20.3,
+    "line": "8.8 pts, 4.6 reb, 1.7 ast, 46 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 1.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Xavier Cooks",
+    "college": "Winthrop",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 19.8,
+    "line": "7.8 pts, 6.1 reb, 1.5 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 10,
+    "nba_ppg": 3.8,
+    "nba_mpg": 12.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Elijah Bryant",
+    "college": "Elon",
+    "season": 2015,
+    "ht": "6'5\"",
+    "age": 20.2,
+    "line": "14.2 pts, 4.2 reb, 2.7 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 11,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Gary Clark",
+    "college": "Cincinnati",
+    "season": 2015,
+    "ht": "6'6\"",
+    "age": 20.6,
+    "line": "7.8 pts, 7.2 reb, 1.7 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 177,
+    "nba_ppg": 3.2,
+    "nba_mpg": 13.5,
+    "best_ppg": 4.1,
+    "tier": "Bench",
+    "sim": 0
+   }
+  ]
+ },
  "Cheickh Niang": {
   "status": "no college stats"
  },
@@ -5978,6 +6233,90 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 76.0
+   }
+  ]
+ },
+ "PJ Haggerty": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "20.1 pts, 4.7 reb, 2.9 ast, 60 TS%",
+  "games": 10,
+  "mpg": 28.5,
+  "comps": [
+   {
+    "name": "Jon Leuer",
+    "college": "Sam Houston",
+    "season": 2005,
+    "ht": "6'4\"",
+    "age": 1.7,
+    "line": "11.4 pts, 4.1 reb, 2.8 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 385,
+    "nba_ppg": 6.3,
+    "nba_mpg": 15.6,
+    "best_ppg": 10.2,
+    "tier": "Bench",
+    "sim": 0
+   },
+   {
+    "name": "Donte Grantham",
+    "college": "Clemson",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 20.3,
+    "line": "8.8 pts, 4.6 reb, 1.7 ast, 46 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 1.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Xavier Cooks",
+    "college": "Winthrop",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 19.8,
+    "line": "7.8 pts, 6.1 reb, 1.5 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 10,
+    "nba_ppg": 3.8,
+    "nba_mpg": 12.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Elijah Bryant",
+    "college": "Elon",
+    "season": 2015,
+    "ht": "6'5\"",
+    "age": 20.2,
+    "line": "14.2 pts, 4.2 reb, 2.7 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 11,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Gary Clark",
+    "college": "Cincinnati",
+    "season": 2015,
+    "ht": "6'6\"",
+    "age": 20.6,
+    "line": "7.8 pts, 7.2 reb, 1.7 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 177,
+    "nba_ppg": 3.2,
+    "nba_mpg": 13.5,
+    "best_ppg": 4.1,
+    "tier": "Bench",
+    "sim": 0
    }
   ]
  },
@@ -6319,6 +6658,9 @@
     "sim": 66.0
    }
   ]
+ },
+ "Swann Penda": {
+  "status": "no college stats"
  },
  "Darius Ratliff": {
   "status": "ok",
@@ -6908,6 +7250,90 @@
    }
   ]
  },
+ "Rodney Rice": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "18.1 pts, 3.6 reb, 5.0 ast, 60 TS%",
+  "games": 11,
+  "mpg": 33.6,
+  "comps": [
+   {
+    "name": "Jon Leuer",
+    "college": "Sam Houston",
+    "season": 2005,
+    "ht": "6'4\"",
+    "age": 1.7,
+    "line": "11.4 pts, 4.1 reb, 2.8 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 385,
+    "nba_ppg": 6.3,
+    "nba_mpg": 15.6,
+    "best_ppg": 10.2,
+    "tier": "Bench",
+    "sim": 0
+   },
+   {
+    "name": "Donte Grantham",
+    "college": "Clemson",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 20.3,
+    "line": "8.8 pts, 4.6 reb, 1.7 ast, 46 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 1.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Xavier Cooks",
+    "college": "Winthrop",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 19.8,
+    "line": "7.8 pts, 6.1 reb, 1.5 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 10,
+    "nba_ppg": 3.8,
+    "nba_mpg": 12.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Elijah Bryant",
+    "college": "Elon",
+    "season": 2015,
+    "ht": "6'5\"",
+    "age": 20.2,
+    "line": "14.2 pts, 4.2 reb, 2.7 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 11,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Gary Clark",
+    "college": "Cincinnati",
+    "season": 2015,
+    "ht": "6'6\"",
+    "age": 20.6,
+    "line": "7.8 pts, 7.2 reb, 1.7 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 177,
+    "nba_ppg": 3.2,
+    "nba_mpg": 13.5,
+    "best_ppg": 4.1,
+    "tier": "Bench",
+    "sim": 0
+   }
+  ]
+ },
  "Larry Johnson": {
   "status": "ok",
   "season": "2026-27",
@@ -7157,6 +7583,90 @@
     "best_ppg": 6.9,
     "tier": "Bench",
     "sim": 71.0
+   }
+  ]
+ },
+ "Eric Reibe": {
+  "status": "ok",
+  "season": "2025-26",
+  "season_line": "5.9 pts, 3.3 reb, 0.5 ast, 66 TS%",
+  "games": 40,
+  "mpg": 13.8,
+  "comps": [
+   {
+    "name": "Branden Carlson",
+    "college": "Utah",
+    "season": 2020,
+    "ht": "7'0\"",
+    "age": 21.0,
+    "line": "7.0 pts, 3.9 reb, 0.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 88,
+    "nba_ppg": 4.5,
+    "nba_mpg": 9.9,
+    "best_ppg": 5.8,
+    "tier": "Early career",
+    "sim": 78.0
+   },
+   {
+    "name": "Jericho Sims",
+    "college": "Texas",
+    "season": 2020,
+    "ht": "6'10\"",
+    "age": 21.7,
+    "line": "9.7 pts, 8.2 reb, 0.8 ast, 66 TS%",
+    "pick": 58,
+    "nba_g": 275,
+    "nba_ppg": 3.0,
+    "nba_mpg": 14.9,
+    "best_ppg": 5.1,
+    "tier": "Bench",
+    "sim": 75.0
+   },
+   {
+    "name": "N'Faly Dante",
+    "college": "Oregon",
+    "season": 2022,
+    "ht": "6'11\"",
+    "age": 20.7,
+    "line": "8.1 pts, 6.3 reb, 0.7 ast, 67 TS%",
+    "pick": null,
+    "nba_g": 8,
+    "nba_ppg": 3.4,
+    "nba_mpg": 8.4,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 74.0
+   },
+   {
+    "name": "Justin Patton",
+    "college": "Creighton",
+    "season": 2017,
+    "ht": "6'11\"",
+    "age": 20.0,
+    "line": "12.9 pts, 6.2 reb, 1.2 ast, 68 TS%",
+    "pick": 16,
+    "nba_g": 22,
+    "nba_ppg": 3.9,
+    "nba_mpg": 13.4,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 73.0
+   },
+   {
+    "name": "Drew Eubanks",
+    "college": "Oregon State",
+    "season": 2018,
+    "ht": "6'10\"",
+    "age": 21.4,
+    "line": "13.2 pts, 6.8 reb, 1.1 ast, 66 TS%",
+    "pick": null,
+    "nba_g": 430,
+    "nba_ppg": 5.6,
+    "nba_mpg": 15.1,
+    "best_ppg": 7.7,
+    "tier": "Bench",
+    "sim": 73.0
    }
   ]
  },
@@ -7664,6 +8174,90 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 75.0
+   }
+  ]
+ },
+ "Jayden Ross": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "11.0 pts, 2.8 reb, 1.1 ast, 64 TS%",
+  "games": 12,
+  "mpg": 30.2,
+  "comps": [
+   {
+    "name": "Alex Ducas",
+    "college": "Saint Mary's",
+    "season": 2023,
+    "ht": "6'7\"",
+    "age": 22.5,
+    "line": "12.5 pts, 4.3 reb, 1.0 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 21,
+    "nba_ppg": 1.7,
+    "nba_mpg": 6.0,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 86.0
+   },
+   {
+    "name": "Duncan Robinson",
+    "college": "Michigan",
+    "season": 2017,
+    "ht": "6'7\"",
+    "age": 23.2,
+    "line": "7.7 pts, 1.7 reb, 0.9 ast, 64 TS%",
+    "pick": null,
+    "nba_g": 598,
+    "nba_ppg": 11.2,
+    "nba_mpg": 25.7,
+    "best_ppg": 13.1,
+    "tier": "Rotation",
+    "sim": 86.0
+   },
+   {
+    "name": "Sean McDermott",
+    "college": "Butler",
+    "season": 2019,
+    "ht": "6'6\"",
+    "age": 22.6,
+    "line": "9.5 pts, 3.9 reb, 0.5 ast, 61 TS%",
+    "pick": null,
+    "nba_g": 18,
+    "nba_ppg": 2.2,
+    "nba_mpg": 8.8,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 83.0
+   },
+   {
+    "name": "Jalen Bridges",
+    "college": "Baylor",
+    "season": 2024,
+    "ht": "6'7\"",
+    "age": 23.1,
+    "line": "12.2 pts, 5.7 reb, 1.4 ast, 62 TS%",
+    "pick": null,
+    "nba_g": 8,
+    "nba_ppg": 1.1,
+    "nba_mpg": 3.9,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 83.0
+   },
+   {
+    "name": "Chaundee Brown Jr.",
+    "college": "Michigan",
+    "season": 2021,
+    "ht": "6'6\"",
+    "age": 22.6,
+    "line": "7.9 pts, 3.1 reb, 0.7 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 5,
+    "nba_ppg": 6.2,
+    "nba_mpg": 20.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 79.0
    }
   ]
  },
@@ -8927,6 +9521,90 @@
    }
   ]
  },
+ "KJ Lewis": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "9.2 pts, 4.2 reb, 2.1 ast, 56 TS%",
+  "games": 13,
+  "mpg": 24.7,
+  "comps": [
+   {
+    "name": "Jon Leuer",
+    "college": "Sam Houston",
+    "season": 2005,
+    "ht": "6'4\"",
+    "age": 1.7,
+    "line": "11.4 pts, 4.1 reb, 2.8 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 385,
+    "nba_ppg": 6.3,
+    "nba_mpg": 15.6,
+    "best_ppg": 10.2,
+    "tier": "Bench",
+    "sim": 0
+   },
+   {
+    "name": "Donte Grantham",
+    "college": "Clemson",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 20.3,
+    "line": "8.8 pts, 4.6 reb, 1.7 ast, 46 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 1.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Xavier Cooks",
+    "college": "Winthrop",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 19.8,
+    "line": "7.8 pts, 6.1 reb, 1.5 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 10,
+    "nba_ppg": 3.8,
+    "nba_mpg": 12.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Elijah Bryant",
+    "college": "Elon",
+    "season": 2015,
+    "ht": "6'5\"",
+    "age": 20.2,
+    "line": "14.2 pts, 4.2 reb, 2.7 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 11,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Gary Clark",
+    "college": "Cincinnati",
+    "season": 2015,
+    "ht": "6'6\"",
+    "age": 20.6,
+    "line": "7.8 pts, 7.2 reb, 1.7 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 177,
+    "nba_ppg": 3.2,
+    "nba_mpg": 13.5,
+    "best_ppg": 4.1,
+    "tier": "Bench",
+    "sim": 0
+   }
+  ]
+ },
  "Mohammad Habhab": {
   "status": "ok",
   "season": "2026-27",
@@ -10184,6 +10862,90 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 74.0
+   }
+  ]
+ },
+ "Zvonimir Ivisic": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "5.2 pts, 4.2 reb, 0.6 ast, 62 TS%",
+  "games": 10,
+  "mpg": 12.9,
+  "comps": [
+   {
+    "name": "Jon Leuer",
+    "college": "Sam Houston",
+    "season": 2005,
+    "ht": "6'4\"",
+    "age": 1.7,
+    "line": "11.4 pts, 4.1 reb, 2.8 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 385,
+    "nba_ppg": 6.3,
+    "nba_mpg": 15.6,
+    "best_ppg": 10.2,
+    "tier": "Bench",
+    "sim": 0
+   },
+   {
+    "name": "Donte Grantham",
+    "college": "Clemson",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 20.3,
+    "line": "8.8 pts, 4.6 reb, 1.7 ast, 46 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 1.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Xavier Cooks",
+    "college": "Winthrop",
+    "season": 2015,
+    "ht": "6'8\"",
+    "age": 19.8,
+    "line": "7.8 pts, 6.1 reb, 1.5 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 10,
+    "nba_ppg": 3.8,
+    "nba_mpg": 12.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Elijah Bryant",
+    "college": "Elon",
+    "season": 2015,
+    "ht": "6'5\"",
+    "age": 20.2,
+    "line": "14.2 pts, 4.2 reb, 2.7 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 11,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 0
+   },
+   {
+    "name": "Gary Clark",
+    "college": "Cincinnati",
+    "season": 2015,
+    "ht": "6'6\"",
+    "age": 20.6,
+    "line": "7.8 pts, 7.2 reb, 1.7 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 177,
+    "nba_ppg": 3.2,
+    "nba_mpg": 13.5,
+    "best_ppg": 4.1,
+    "tier": "Bench",
+    "sim": 0
    }
   ]
  },
