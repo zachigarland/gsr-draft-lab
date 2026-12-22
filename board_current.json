@@ -11345,60 +11345,7 @@
   }
  },
  {
-  "wt": "",
-  "age": 20.1,
-  "espn": 83,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "stats": "2025-26 (age 18): 8.7 PPG, 2.2 APG, 37.8% from three across Betclic Elite, BCL and the Espoirs (RealGM).",
-  "outlets": 1,
-  "consensus": null,
-  "delta": null,
-  "prev": "",
-  "src": [],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "Betclic ELITE 2026-27 per bebasket.fr: 9.1 pts, 2.3 reb, 2.6 ast a game.",
-  "sl": {
-   "g": null,
-   "pts": 9.1,
-   "reb": 2.3,
-   "ast": 2.6,
-   "blk": null,
-   "stl": null,
-   "fg": null,
-   "ft": null,
-   "tp": null,
-   "lg": "Betclic ELITE"
-  },
-  "sv": null,
-  "tpm": null,
-  "ret": true,
-  "name": "Bastien Grasshoff",
-  "team": "Le Mans (France)",
-  "cls": "Intl",
-  "pos": "PG/SG",
-  "ht": "6'6\"",
-  "note": "6-6 French combo guard playing for Le Mans in the Betclic Elite and EuroCup. Born June 2007. A big guard who passes and shoots it, in a real rotation role against pros.",
-  "swing": "Strength and creation against pros.",
-  "depth": "Rotation guard for Le Mans.",
-  "outlook": "Added in the Dec 22 update from ESPN's top 100.",
-  "move": "New on the board in the Dec 22 update.",
-  "boom": "Nikola Topic",
-  "proj": "Theo Maledon",
-  "bust": "Killian Hayes",
   "rank": 74,
-  "tier": "F"
- },
- {
-  "rank": 75,
   "tier": "F",
   "name": "Arafan Diane",
   "team": "Houston",
@@ -11574,7 +11521,7 @@
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "rank": 76,
+  "rank": 75,
   "tier": "F",
   "tk": 59,
   "ts": 0.571,
@@ -11597,7 +11544,7 @@
   "ret": false
  },
  {
-  "rank": 77,
+  "rank": 76,
   "tier": "F",
   "name": "Lincoln Williams",
   "team": "Illinois",
@@ -11808,7 +11755,7 @@
   "boom": "Seth Curry",
   "proj": "Toney Douglas",
   "bust": "Chasson Randle",
-  "rank": 78,
+  "rank": 77,
   "tier": "F",
   "adv": {
    "g": 11,
@@ -11919,7 +11866,7 @@
   }
  },
  {
-  "rank": 79,
+  "rank": 78,
   "tier": "F",
   "name": "Cheickh Niang",
   "team": "Trento (Italy)",
@@ -11977,7 +11924,7 @@
   "ret": true
  },
  {
-  "rank": 80,
+  "rank": 79,
   "tier": "F",
   "name": "Sayon Keita",
   "team": "North Carolina",
@@ -12132,7 +12079,7 @@
   }
  },
  {
-  "rank": 81,
+  "rank": 80,
   "tier": "F",
   "name": "Maximo Adams",
   "team": "North Carolina",
@@ -12354,7 +12301,7 @@
   "boom": "MarShon Brooks",
   "proj": "Javon Freeman-Liberty",
   "bust": "J.P. Macura",
-  "rank": 82,
+  "rank": 81,
   "tier": "F",
   "adv": {
    "g": 10,
@@ -12469,7 +12416,7 @@
   }
  },
  {
-  "rank": 83,
+  "rank": 82,
   "tier": "F",
   "name": "Baye Ndongo",
   "team": "Pittsburgh",
@@ -12628,7 +12575,7 @@
   }
  },
  {
-  "rank": 84,
+  "rank": 83,
   "tier": "F",
   "name": "Klark Reithauser",
   "team": "Chalon (France)",
@@ -12678,7 +12625,7 @@
   "ret": true
  },
  {
-  "rank": 85,
+  "rank": 84,
   "tier": "F",
   "name": "Lucas Toukam",
   "team": "Northern Arizona",
@@ -12832,7 +12779,7 @@
   }
  },
  {
-  "rank": 86,
+  "rank": 85,
   "tier": "F",
   "name": "Miikka Muurinen",
   "team": "Arkansas",
@@ -12992,7 +12939,7 @@
   }
  },
  {
-  "rank": 87,
+  "rank": 86,
   "tier": "F",
   "name": "Ivan Juric",
   "team": "Penn State",
@@ -13147,49 +13094,7 @@
   }
  },
  {
-  "wt": "",
-  "age": 19.4,
-  "espn": 86,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "stats": "Played for the Paris U18 and Espoirs team in 2024-25 before joining Le Mans for 2025-26. BWB Europe 2025.",
-  "outlets": 1,
-  "consensus": null,
-  "delta": null,
-  "prev": "",
-  "src": [],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "",
-  "sl": null,
-  "sv": null,
-  "tpm": null,
-  "ret": true,
-  "name": "Swann Penda",
-  "team": "Le Mans (France)",
-  "cls": "Intl",
-  "pos": "SF/PF",
-  "ht": "6'8\"",
-  "note": "6-8 French forward at Le Mans, born February 2008. Younger brother of Magic forward Noah Penda. Plays under Guillaume Vizade, who also coached his brother.",
-  "swing": "Strength and a real role. He's 175 pounds and has to earn minutes against pros.",
-  "depth": "Deep reserve for Le Mans.",
-  "outlook": "Added in the Dec 22 update from ESPN's top 100.",
-  "move": "New on the board in the Dec 22 update.",
-  "boom": "Bilal Coulibaly",
-  "proj": "Noah Penda",
-  "bust": "Rayan Rupert",
-  "rank": 88,
-  "tier": "F"
- },
- {
-  "rank": 89,
+  "rank": 87,
   "tier": "F",
   "name": "Darius Ratliff",
   "team": "USC",
@@ -13348,7 +13253,7 @@
   }
  },
  {
-  "rank": 90,
+  "rank": 88,
   "tier": "F",
   "name": "Keyshawn Hall",
   "team": "St. John's",
@@ -13501,7 +13406,7 @@
   }
  },
  {
-  "rank": 91,
+  "rank": 89,
   "tier": "F",
   "name": "Gavin Placide",
   "team": "Wake Forest",
@@ -13648,7 +13553,7 @@
   }
  },
  {
-  "rank": 92,
+  "rank": 90,
   "tier": "F",
   "name": "JJ Andrews",
   "team": "Arkansas",
@@ -13813,7 +13718,7 @@
   }
  },
  {
-  "rank": 93,
+  "rank": 91,
   "tier": "F",
   "name": "Sam Lewis",
   "team": "Virginia",
@@ -13976,7 +13881,7 @@
   }
  },
  {
-  "rank": 94,
+  "rank": 92,
   "tier": "F",
   "name": "Jasiah Jervis",
   "team": "Michigan State",
@@ -14134,7 +14039,7 @@
   }
  },
  {
-  "rank": 95,
+  "rank": 93,
   "tier": "F",
   "espn": null,
   "br": null,
@@ -14338,7 +14243,7 @@
   "boom": "Matthew Dellavedova",
   "proj": "Cory Higgins",
   "bust": "Jarron Cumberland",
-  "rank": 96,
+  "rank": 94,
   "tier": "F",
   "adv": {
    "g": 11,
@@ -14449,7 +14354,7 @@
   }
  },
  {
-  "rank": 97,
+  "rank": 95,
   "tier": "F",
   "name": "Larry Johnson",
   "team": "McNeese",
@@ -14596,7 +14501,7 @@
   }
  },
  {
-  "rank": 98,
+  "rank": 96,
   "tier": "F",
   "name": "Trey McKenney",
   "team": "Michigan",
@@ -14758,7 +14663,7 @@
   }
  },
  {
-  "rank": 99,
+  "rank": 97,
   "tier": "F",
   "name": "Roman Domon",
   "team": "Murray State",
@@ -14925,49 +14830,7 @@
   }
  },
  {
-  "wt": "",
-  "age": 21.0,
-  "espn": 60,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "stats": "Played as a freshman on UConn's 2025-26 national runner-up team. Former ESPN No. 2 center in the 2025 class.",
-  "outlets": 1,
-  "consensus": null,
-  "delta": null,
-  "prev": "",
-  "src": [],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "",
-  "sl": null,
-  "sv": null,
-  "tpm": null,
-  "ret": true,
-  "name": "Eric Reibe",
-  "team": "USC",
-  "cls": "So",
-  "pos": "C",
-  "ht": "7'1\"",
-  "note": "7-1 sophomore center at USC from Hannover, Germany. UConn transfer who played in the national title game as a freshman. Hasn't played yet this season.",
-  "swing": "Health and a role. He hasn't played yet this season.",
-  "depth": "Hasn't played yet this season.",
-  "outlook": "Added in the Dec 22 update from ESPN's top 100.",
-  "move": "New on the board in the Dec 22 update.",
-  "boom": "Isaiah Hartenstein",
-  "proj": "Moritz Wagner",
-  "bust": "Daniel Theis",
-  "rank": 100,
-  "tier": "F"
- },
- {
-  "rank": 101,
+  "rank": 98,
   "tier": "F",
   "name": "Josiah Lake II",
   "team": "Oregon State",
@@ -15117,7 +14980,7 @@
   }
  },
  {
-  "rank": 102,
+  "rank": 99,
   "tier": "F",
   "name": "Trevin Jirak",
   "team": "Iowa",
@@ -15280,7 +15143,7 @@
   }
  },
  {
-  "rank": 103,
+  "rank": 100,
   "tier": "F",
   "name": "Abdou Toure",
   "team": "Arkansas",
@@ -15438,7 +15301,7 @@
   }
  },
  {
-  "rank": 104,
+  "rank": 101,
   "tier": "F",
   "name": "Jalen Haynes",
   "team": "Southern Illinois",
@@ -15606,7 +15469,7 @@
   }
  },
  {
-  "rank": 105,
+  "rank": 102,
   "tier": "F",
   "name": "Cameron Houindo",
   "team": "Cedevita",
@@ -15668,7 +15531,7 @@
   "ret": true
  },
  {
-  "rank": 106,
+  "rank": 103,
   "tier": "F",
   "name": "Blue Cain",
   "team": "Georgia",
@@ -15827,7 +15690,7 @@
   }
  },
  {
-  "rank": 107,
+  "rank": 104,
   "tier": "F",
   "name": "Cruz Davis",
   "team": "Texas Tech",
@@ -16031,7 +15894,7 @@
   "boom": "Joe Harris",
   "proj": "Darius Miller",
   "bust": "Jamison Battle",
-  "rank": 108,
+  "rank": 105,
   "tier": "F",
   "adv": {
    "g": 12,
@@ -16146,7 +16009,7 @@
   }
  },
  {
-  "rank": 109,
+  "rank": 106,
   "tier": "F",
   "name": "Dame Sarr",
   "team": "Duke",
@@ -16308,7 +16171,7 @@
   }
  },
  {
-  "rank": 110,
+  "rank": 107,
   "tier": "F",
   "name": "Neoklis Avdalas",
   "team": "North Carolina",
@@ -16465,7 +16328,7 @@
   }
  },
  {
-  "rank": 111,
+  "rank": 108,
   "tier": "F",
   "name": "Dedan Thomas Jr.",
   "team": "Houston",
@@ -16632,7 +16495,7 @@
   }
  },
  {
-  "rank": 112,
+  "rank": 109,
   "tier": "F",
   "name": "Pharrel Payne",
   "team": "Maryland",
@@ -16791,7 +16654,7 @@
   }
  },
  {
-  "rank": 113,
+  "rank": 110,
   "tier": "F",
   "name": "Kashie Natt",
   "team": "Oklahoma State",
@@ -16946,7 +16809,7 @@
   }
  },
  {
-  "rank": 114,
+  "rank": 111,
   "tier": "F",
   "name": "Flory Bidunga",
   "team": "Louisville",
@@ -17094,7 +16957,7 @@
   }
  },
  {
-  "rank": 115,
+  "rank": 112,
   "tier": "F",
   "name": "Thijs De Ridder",
   "team": "Virginia",
@@ -17282,7 +17145,7 @@
   "swing": "Age and athleticism. A senior stretch four needs to shoot it at a high clip to stick.",
   "depth": "Projected starting PF at Louisville alongside Bidunga, with Ekezie behind them.",
   "outlook": "B/R mocks him 40, FanSided ranks him 48.",
-  "rank": 116,
+  "rank": 113,
   "tier": "F",
   "prev_rank": 73,
   "espn": null,
@@ -17417,7 +17280,7 @@
   }
  },
  {
-  "rank": 117,
+  "rank": 114,
   "tier": "F",
   "name": "Kayden Mingo",
   "team": "Baylor",
@@ -17576,7 +17439,7 @@
   }
  },
  {
-  "rank": 118,
+  "rank": 115,
   "tier": "F",
   "name": "Christian Gurdak",
   "team": "Rutgers",
@@ -17735,7 +17598,7 @@
   }
  },
  {
-  "rank": 119,
+  "rank": 116,
   "tier": "F",
   "name": "Chandler Bing",
   "team": "Vanderbilt",
@@ -17894,7 +17757,7 @@
   }
  },
  {
-  "rank": 120,
+  "rank": 117,
   "tier": "F",
   "name": "Moustapha Thiam",
   "team": "Michigan",
@@ -18047,7 +17910,7 @@
   }
  },
  {
-  "rank": 121,
+  "rank": 118,
   "tier": "F",
   "name": "Mantas Juzenas",
   "team": "Saint Mary's",
@@ -18210,7 +18073,7 @@
   }
  },
  {
-  "rank": 122,
+  "rank": 119,
   "tier": "F",
   "name": "Quinn Ellis",
   "team": "St. John's",
@@ -18373,7 +18236,7 @@
   }
  },
  {
-  "rank": 123,
+  "rank": 120,
   "tier": "F",
   "name": "Sebastian Rancik",
   "team": "Florida State",
@@ -18589,7 +18452,7 @@
   "boom": "Terence Davis",
   "proj": "Lamar Patterson",
   "bust": "J.P. Macura",
-  "rank": 124,
+  "rank": 121,
   "tier": "F",
   "adv": {
    "g": 13,
@@ -18700,7 +18563,7 @@
   }
  },
  {
-  "rank": 125,
+  "rank": 122,
   "tier": "F",
   "name": "Mohammad Habhab",
   "team": "Eastern Michigan",
@@ -18854,7 +18717,7 @@
   }
  },
  {
-  "rank": 126,
+  "rank": 123,
   "tier": "F",
   "name": "Magoon Gwath",
   "team": "DePaul",
@@ -19013,7 +18876,7 @@
   }
  },
  {
-  "rank": 127,
+  "rank": 124,
   "tier": "F",
   "name": "Tre Singleton",
   "team": "Iowa State",
@@ -19172,7 +19035,7 @@
   }
  },
  {
-  "rank": 128,
+  "rank": 125,
   "tier": "F",
   "name": "Trent Egbiremolen",
   "team": "Siena",
@@ -19335,7 +19198,7 @@
   }
  },
  {
-  "rank": 129,
+  "rank": 126,
   "tier": "F",
   "name": "Xavier Edmonds",
   "team": "TCU",
@@ -19521,7 +19384,7 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "rank": 130,
+  "rank": 127,
   "tier": "F",
   "tk": 58,
   "ts": 0.592,
@@ -19661,7 +19524,7 @@
   }
  },
  {
-  "rank": 131,
+  "rank": 128,
   "tier": "F",
   "name": "Massamba Diop",
   "team": "Gonzaga",
@@ -19807,7 +19670,7 @@
   }
  },
  {
-  "rank": 132,
+  "rank": 129,
   "tier": "F",
   "name": "Miles Rubin",
   "team": "Tennessee",
@@ -19966,7 +19829,60 @@
   }
  },
  {
-  "rank": 133,
+  "wt": "",
+  "age": 20.1,
+  "espn": 83,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "stats": "2025-26 (age 18): 8.7 PPG, 2.2 APG, 37.8% from three across Betclic Elite, BCL and the Espoirs (RealGM).",
+  "outlets": 1,
+  "consensus": null,
+  "delta": null,
+  "prev": "",
+  "src": [],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "Betclic ELITE 2026-27 per bebasket.fr: 9.1 pts, 2.3 reb, 2.6 ast a game.",
+  "sl": {
+   "g": null,
+   "pts": 9.1,
+   "reb": 2.3,
+   "ast": 2.6,
+   "blk": null,
+   "stl": null,
+   "fg": null,
+   "ft": null,
+   "tp": null,
+   "lg": "Betclic ELITE"
+  },
+  "sv": null,
+  "tpm": null,
+  "ret": true,
+  "name": "Bastien Grasshoff",
+  "team": "Le Mans (France)",
+  "cls": "Intl",
+  "pos": "PG/SG",
+  "ht": "6'6\"",
+  "note": "6-6 French combo guard playing for Le Mans in the Betclic Elite and EuroCup. Born June 2007. A big guard who passes and shoots it, in a real rotation role against pros.",
+  "swing": "Strength and creation against pros.",
+  "depth": "Rotation guard for Le Mans.",
+  "outlook": "Added in the Dec 22 update from ESPN's top 100.",
+  "move": "New on the board in the Dec 22 update.",
+  "boom": "Nikola Topic",
+  "proj": "Theo Maledon",
+  "bust": "Killian Hayes",
+  "rank": 130,
+  "tier": "F"
+ },
+ {
+  "rank": 131,
   "tier": "F",
   "name": "Rakim Chaney",
   "team": "Valparaiso",
@@ -20120,7 +20036,7 @@
   }
  },
  {
-  "rank": 134,
+  "rank": 132,
   "tier": "F",
   "name": "Trent Perry",
   "team": "UCLA",
@@ -20279,7 +20195,7 @@
   }
  },
  {
-  "rank": 135,
+  "rank": 133,
   "tier": "F",
   "name": "Miles Byrd",
   "team": "Providence",
@@ -20471,7 +20387,7 @@
   "swing": "Health. No timeline yet on the foot.",
   "depth": "Starting forward before the injury. Colben Landrew took his spot.",
   "outlook": "ESPN ranks him 50.",
-  "rank": 136,
+  "rank": 134,
   "tier": "F",
   "prev_rank": 89,
   "espn": null,
@@ -20599,7 +20515,7 @@
   }
  },
  {
-  "rank": 137,
+  "rank": 135,
   "tier": "F",
   "name": "Juke Harris",
   "team": "Tennessee",
@@ -20751,7 +20667,7 @@
   }
  },
  {
-  "rank": 138,
+  "rank": 136,
   "tier": "F",
   "name": "Darren Harris",
   "team": "Indiana",
@@ -20914,7 +20830,7 @@
   }
  },
  {
-  "rank": 139,
+  "rank": 137,
   "tier": "F",
   "name": "Bryson Lucas",
   "team": "Florida Gulf Coast",
@@ -21121,7 +21037,7 @@
   "boom": "Mason Plumlee",
   "proj": "Hamady Ndiaye",
   "bust": "Jesse Edwards",
-  "rank": 140,
+  "rank": 138,
   "tier": "F",
   "adv": {
    "g": 10,
@@ -21232,7 +21148,7 @@
   }
  },
  {
-  "rank": 141,
+  "rank": 139,
   "tier": "F",
   "name": "Anthony Robinson II",
   "team": "Florida State",
@@ -21391,7 +21307,7 @@
   }
  },
  {
-  "rank": 142,
+  "rank": 140,
   "tier": "F",
   "name": "Dillan Shaw",
   "team": "Arizona State",
@@ -21579,7 +21495,7 @@
   "swing": "Whether his production holds up in Big Ten play against size.",
   "depth": "Starting PF for Jake Diebler.",
   "outlook": "ESPN ranks him 49, B/R mocks him 35.",
-  "rank": 143,
+  "rank": 141,
   "tier": "F",
   "prev_rank": 71,
   "espn": null,
@@ -21701,7 +21617,7 @@
   }
  },
  {
-  "rank": 144,
+  "rank": 142,
   "tier": "F",
   "espn": null,
   "br": 59,
@@ -21856,7 +21772,7 @@
   }
  },
  {
-  "rank": 145,
+  "rank": 143,
   "tier": "F",
   "name": "John Blackwell",
   "team": "Duke",
@@ -22012,7 +21928,7 @@
   }
  },
  {
-  "rank": 146,
+  "rank": 144,
   "tier": "F",
   "name": "Jaxon Richardson",
   "team": "Alabama",
@@ -22167,7 +22083,7 @@
   }
  },
  {
-  "rank": 147,
+  "rank": 145,
   "tier": "F",
   "name": "Coen Carr",
   "team": "Michigan State",
@@ -22322,7 +22238,7 @@
   }
  },
  {
-  "rank": 148,
+  "rank": 146,
   "tier": "F",
   "name": "Braden Huff",
   "team": "Gonzaga",
@@ -22481,7 +22397,7 @@
   }
  },
  {
-  "rank": 149,
+  "rank": 147,
   "tier": "F",
   "name": "Elliot Cadeau",
   "team": "Michigan",
@@ -22674,7 +22590,7 @@
    "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "rank": 150,
+  "rank": 148,
   "tier": "F",
   "ho": null,
   "ws": "",
@@ -22809,7 +22725,7 @@
   }
  },
  {
-  "rank": 151,
+  "rank": 149,
   "tier": "F",
   "espn": 95,
   "br": 52,
@@ -22864,7 +22780,49 @@
   "ret": true
  },
  {
-  "rank": 152,
+  "wt": "",
+  "age": 21.0,
+  "espn": 60,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "stats": "Played as a freshman on UConn's 2025-26 national runner-up team. Former ESPN No. 2 center in the 2025 class.",
+  "outlets": 1,
+  "consensus": null,
+  "delta": null,
+  "prev": "",
+  "src": [],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "",
+  "sl": null,
+  "sv": null,
+  "tpm": null,
+  "ret": true,
+  "name": "Eric Reibe",
+  "team": "USC",
+  "cls": "So",
+  "pos": "C",
+  "ht": "7'1\"",
+  "note": "7-1 sophomore center at USC from Hannover, Germany. UConn transfer who played in the national title game as a freshman. Had foot surgery in the offseason and hasn't played yet this season.",
+  "swing": "Health. He had foot surgery after re-aggravating an old injury, and hasn't played this season.",
+  "depth": "Out after offseason foot surgery. No return date announced.",
+  "outlook": "Added in the Dec 22 update from ESPN's top 100.",
+  "move": "New on the board in the Dec 22 update.",
+  "boom": "Isaiah Hartenstein",
+  "proj": "Moritz Wagner",
+  "bust": "Daniel Theis",
+  "rank": 150,
+  "tier": "F"
+ },
+ {
+  "rank": 151,
   "tier": "F",
   "name": "Money Williams",
   "team": "Boston College",
@@ -23019,7 +22977,7 @@
   }
  },
  {
-  "rank": 153,
+  "rank": 152,
   "tier": "F",
   "name": "Robert Wright III",
   "team": "BYU",
@@ -23186,7 +23144,7 @@
   }
  },
  {
-  "rank": 154,
+  "rank": 153,
   "tier": "F",
   "name": "Amani Hansberry",
   "team": "Virginia Tech",
@@ -23348,7 +23306,7 @@
   }
  },
  {
-  "rank": 155,
+  "rank": 154,
   "tier": "F",
   "name": "Darius Bivins",
   "team": "Saint Mary's",
@@ -23507,7 +23465,7 @@
   }
  },
  {
-  "rank": 156,
+  "rank": 155,
   "tier": "F",
   "name": "Thomas Dowd",
   "team": "Auburn",
@@ -23674,7 +23632,7 @@
   }
  },
  {
-  "rank": 157,
+  "rank": 156,
   "tier": "F",
   "name": "Roko Prkacin",
   "team": "Penn State",
@@ -23833,7 +23791,7 @@
   }
  },
  {
-  "rank": 158,
+  "rank": 157,
   "tier": "F",
   "name": "Adam Atamna",
   "team": "Ratiopharm Ulm",
@@ -23892,7 +23850,7 @@
   "ret": true
  },
  {
-  "rank": 159,
+  "rank": 158,
   "tier": "F",
   "name": "Dante Allen",
   "team": "Miami",
@@ -24047,7 +24005,7 @@
   }
  },
  {
-  "rank": 160,
+  "rank": 159,
   "tier": "F",
   "name": "Chase Foster",
   "team": "Pittsburgh",
@@ -24214,7 +24172,7 @@
   }
  },
  {
-  "rank": 161,
+  "rank": 160,
   "tier": "F",
   "name": "Jaden Toombs",
   "team": "SMU",
@@ -24365,7 +24323,7 @@
   }
  },
  {
-  "rank": 162,
+  "rank": 161,
   "tier": "F",
   "name": "Dellquan Warren",
   "team": "McNeese",
@@ -24523,7 +24481,7 @@
   }
  },
  {
-  "rank": 163,
+  "rank": 162,
   "tier": "F",
   "name": "Chance Mallory",
   "team": "Virginia",
@@ -24681,7 +24639,7 @@
   }
  },
  {
-  "rank": 164,
+  "rank": 163,
   "tier": "F",
   "name": "Zayden High",
   "team": "South Florida",
@@ -24840,7 +24798,7 @@
   }
  },
  {
-  "rank": 165,
+  "rank": 164,
   "tier": "F",
   "name": "Johann Grünloh",
   "team": "Virginia",
@@ -25003,7 +24961,7 @@
   }
  },
  {
-  "rank": 166,
+  "rank": 165,
   "tier": "F",
   "name": "Aiden Derkack",
   "team": "Dayton",
@@ -25166,7 +25124,7 @@
   }
  },
  {
-  "rank": 167,
+  "rank": 166,
   "tier": "F",
   "name": "David Punch",
   "team": "Texas",
@@ -25333,7 +25291,7 @@
   "boom": "Max Strus",
   "proj": "Tre Mann",
   "bust": "Ron Harper Jr.",
-  "rank": 168,
+  "rank": 167,
   "tier": "F",
   "depth": "Top reserve (CBS, Sept 2026). Duke's wing rotation is deep.",
   "prev": "HS senior (Frisco Heritage): 22.9 PPG, 8.6 RPG, 3.3 APG, 3.2 SPG. Texas Gatorade POY. Son of Josh Howard.",
@@ -25482,7 +25440,7 @@
   }
  },
  {
-  "rank": 169,
+  "rank": 168,
   "tier": "F",
   "name": "Jalen Shelley",
   "team": "Texas A&M",
@@ -25641,7 +25599,7 @@
   }
  },
  {
-  "rank": 170,
+  "rank": 169,
   "tier": "F",
   "name": "Nolan Minessale",
   "team": "Marquette",
@@ -25787,6 +25745,48 @@
    ],
    "small": false
   }
+ },
+ {
+  "wt": "",
+  "age": 19.4,
+  "espn": 86,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "stats": "Played for the Paris U18 and Espoirs team in 2024-25 before joining Le Mans for 2025-26. BWB Europe 2025.",
+  "outlets": 1,
+  "consensus": null,
+  "delta": null,
+  "prev": "",
+  "src": [],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "",
+  "sl": null,
+  "sv": null,
+  "tpm": null,
+  "ret": true,
+  "name": "Swann Penda",
+  "team": "Le Mans (France)",
+  "cls": "Intl",
+  "pos": "SF/PF",
+  "ht": "6'8\"",
+  "note": "6-8 French forward at Le Mans, born February 2008. Younger brother of Magic forward Noah Penda. Plays under Guillaume Vizade, who also coached his brother.",
+  "swing": "Strength and a real role. He's 175 pounds and has to earn minutes against pros.",
+  "depth": "Deep reserve for Le Mans.",
+  "outlook": "Added in the Dec 22 update from ESPN's top 100.",
+  "move": "New on the board in the Dec 22 update.",
+  "boom": "Bilal Coulibaly",
+  "proj": "Noah Penda",
+  "bust": "Rayan Rupert",
+  "rank": 170,
+  "tier": "F"
  },
  {
   "rank": 171,
