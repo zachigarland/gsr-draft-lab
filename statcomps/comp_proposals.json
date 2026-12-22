@@ -1,0 +1,4198 @@
+[
+ {
+  "rank": 1,
+  "name": "Quentin Coleman",
+  "pos": "SG",
+  "cls": "Fr",
+  "site": [
+   "Derrick White",
+   "Nickeil Alexander-Walker",
+   "Shake Milton"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "James Harden (67, 23.6 ppg, 1442 g)",
+   "John Wall (56, 18.8 ppg, 688 g)"
+  ],
+  "likely": [
+   "Coby White (57, 15.4 ppg, 496 g)",
+   "Marcus Smart (61, 10.7 ppg, 830 g)"
+  ],
+  "floor": [
+   "Jaden Springer (56, 2.9 ppg, 116 g)",
+   "Jordan Adams (59, 3.1 ppg, 35 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 2,
+  "name": "Caleb Holt",
+  "pos": "SG/PG",
+  "cls": "Fr",
+  "site": [
+   "Victor Oladipo",
+   "Jalen Suggs",
+   "Tony Allen"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "James Harden (71, 23.6 ppg, 1442 g)",
+   "Gary Harris (59, 9.8 ppg, 705 g)"
+  ],
+  "likely": [
+   "Justise Winslow (64, 8.2 ppg, 362 g)",
+   "Stanley Johnson (71, 6.3 ppg, 456 g)"
+  ],
+  "floor": [
+   "Cam Whitmore (65, 10.1 ppg, 125 g)",
+   "Jordan Adams (64, 3.1 ppg, 35 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 3,
+  "name": "Tyran Stokes",
+  "pos": "SF",
+  "cls": "Fr",
+  "site": [
+   "Jalen Johnson",
+   "Deni Avdija",
+   "Stanley Johnson"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jayson Tatum (70, 23.7 ppg, 755 g)",
+   "Andrew Wiggins (72, 17.9 ppg, 903 g)"
+  ],
+  "likely": [
+   "Marcus Morris Sr. (73, 12.0 ppg, 909 g)",
+   "Jabari Parker (75, 14.0 ppg, 321 g)"
+  ],
+  "floor": [
+   "Josh Jackson (72, 11.3 ppg, 291 g)",
+   "Lamar Stevens (70, 5.6 ppg, 222 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 4,
+  "name": "Ivan Kharchenkov",
+  "pos": "SG/SF",
+  "cls": "So",
+  "site": [
+   "Nicolas Batum",
+   "Josh Hart",
+   "Pelle Larsson"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dillon Brooks (70, 14.9 ppg, 605 g)",
+   "Evan Turner (75, 9.5 ppg, 768 g)"
+  ],
+  "likely": [
+   "Chase Budinger (64, 7.9 ppg, 406 g)",
+   "Kyle Singler (68, 6.5 ppg, 359 g)"
+  ],
+  "floor": [
+   "Bryce Dejean-Jones (65, 5.6 ppg, 14 g)",
+   "D.J. Kennedy (64, 6.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 5,
+  "name": "Bruce Branch III",
+  "pos": "SF",
+  "cls": "Fr",
+  "site": [
+   "Trey Murphy III",
+   "Kelly Oubre Jr.",
+   "Cam Reddish"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jaylen Brown (72, 19.9 ppg, 840 g)",
+   "Al-Farouq Aminu (68, 7.7 ppg, 749 g)"
+  ],
+  "likely": [
+   "JaKarr Sampson (73, 5.2 ppg, 240 g)",
+   "Troy Williams (72, 5.6 ppg, 77 g)"
+  ],
+  "floor": [
+   "Robert Woodard II (68, 1.1 ppg, 25 g)",
+   "Branden Dawson (68, 0.8 ppg, 6 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 6,
+  "name": "Jordan Smith Jr.",
+  "pos": "PG/SG",
+  "cls": "Fr",
+  "site": [
+   "Eric Bledsoe",
+   "Davion Mitchell",
+   "Dennis Smith Jr."
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Donovan Mitchell (68, 25.2 ppg, 721 g)",
+   "De'Aaron Fox (72, 20.6 ppg, 659 g)"
+  ],
+  "likely": [
+   "Reggie Jackson (67, 12.2 ppg, 971 g)",
+   "Dion Waiters (69, 12.8 ppg, 441 g)"
+  ],
+  "floor": [
+   "TyTy Washington Jr. (64, 3.0 ppg, 72 g)",
+   "Maalik Wayns (65, 2.7 ppg, 29 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 7,
+  "name": "Alijah Arenas",
+  "pos": "SG",
+  "cls": "So",
+  "site": [
+   "Bradley Beal",
+   "Kevin Martin",
+   "Malik Beasley"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Klay Thompson (73, 18.5 ppg, 1118 g)",
+   "Harrison Barnes (77, 13.1 ppg, 1184 g)"
+  ],
+  "likely": [
+   "James Anderson (75, 5.8 ppg, 249 g)",
+   "Dwayne Bacon (75, 7.3 ppg, 206 g)"
+  ],
+  "floor": [
+   "CJ Wilcox (73, 2.0 ppg, 67 g)",
+   "Trey Alexander (75, 2.5 ppg, 32 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 8,
+  "name": "Motiejus Krivas",
+  "pos": "C",
+  "cls": "Sr",
+  "site": [
+   "Ivica Zubac",
+   "Jusuf Nurkic",
+   "Aron Baynes"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Roy Hibbert (56, 10.2 ppg, 716 g)",
+   "Mason Plumlee (52, 7.5 ppg, 959 g)"
+  ],
+  "likely": [
+   "Branden Carlson (39, 4.5 ppg, 88 g)",
+   "Marshall Plumlee (34, 2.0 ppg, 27 g)"
+  ],
+  "floor": [
+   "Jon Teske (35, 0.0 ppg, 3 g)",
+   "Jesse Edwards (42, 0.0 ppg, 2 g)"
+  ],
+  "flag": "No star among his 12 closest NBA matches"
+ },
+ {
+  "rank": 9,
+  "name": "Jason Crowe Jr.",
+  "pos": "PG/SG",
+  "cls": "Fr",
+  "site": [
+   "D'Angelo Russell",
+   "Malik Monk",
+   "Jaden Hardy"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Anthony Edwards (77, 24.6 ppg, 506 g)",
+   "Eric Gordon (76, 15.2 ppg, 993 g)"
+  ],
+  "likely": [
+   "Max Strus (74, 10.2 ppg, 419 g)",
+   "Jaylen Nowell (79, 8.7 ppg, 213 g)"
+  ],
+  "floor": [
+   "Xavier Munford (76, 4.2 ppg, 24 g)",
+   "Willie Warren (75, 1.9 ppg, 19 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 10,
+  "name": "Luigi Suigo",
+  "pos": "C",
+  "cls": "Fr",
+  "site": [
+   "Zydrunas Ilgauskas",
+   "Zach Edey",
+   "Boban Marjanovic"
+  ],
+  "n_nba": 10,
+  "ceil": [
+   "Lauri Markkanen (40, 18.9 ppg, 505 g)",
+   "Brook Lopez (63, 15.3 ppg, 1292 g)"
+  ],
+  "likely": [
+   "Chet Holmgren (48, 16.0 ppg, 237 g)",
+   "Luke Kornet (29, 5.1 ppg, 507 g)"
+  ],
+  "floor": [
+   "Hasheem Thabeet (38, 2.1 ppg, 229 g)",
+   "Hunter Dickinson (58, 2.4 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 11,
+  "name": "Stefan Joksimovic",
+  "pos": "PG/SF",
+  "cls": "Intl",
+  "site": [
+   "Toni Kukoc",
+   "Kyshawn George",
+   "Killian Hayes"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 12,
+  "name": "Braylon Mullins",
+  "pos": "SG",
+  "cls": "So",
+  "site": [
+   "Jeff Hornacek",
+   "Gary Trent Jr.",
+   "Allen Crabbe"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dillon Brooks (75, 14.9 ppg, 605 g)",
+   "Jeremy Lamb (80, 10.0 ppg, 585 g)"
+  ],
+  "likely": [
+   "Jordan Hawkins (81, 7.8 ppg, 188 g)",
+   "Johnny Juzang (78, 6.9 ppg, 122 g)"
+  ],
+  "floor": [
+   "Brandon Sampson (76, 5.1 ppg, 14 g)",
+   "Payton Sandfort (75, 8.8 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 13,
+  "name": "Colben Landrew",
+  "pos": "SG/SF",
+  "cls": "Fr",
+  "site": [
+   "Gerald Wallace",
+   "Isaac Okoro",
+   "Justin Champagnie"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Khris Middleton (74, 16.3 ppg, 935 g)",
+   "Jae Crowder (74, 9.4 ppg, 923 g)"
+  ],
+  "likely": [
+   "Cam Whitmore (76, 10.1 ppg, 125 g)",
+   "Jordan Walsh (80, 3.5 ppg, 161 g)"
+  ],
+  "floor": [
+   "Keyontae Johnson (74, 1.2 ppg, 9 g)",
+   "D.J. Kennedy (80, 6.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 14,
+  "name": "Daniel Jacobsen",
+  "pos": "C",
+  "cls": "Jr",
+  "site": [
+   "Donovan Clingan",
+   "Robin Lopez",
+   "Cole Aldrich"
+  ],
+  "n_nba": 7,
+  "ceil": [
+   "Roy Hibbert (66, 10.2 ppg, 716 g)",
+   "Luke Kornet (41, 5.1 ppg, 507 g)"
+  ],
+  "likely": [
+   "Hasheem Thabeet (36, 2.1 ppg, 229 g)",
+   "Solomon Alabi (58, 1.6 ppg, 24 g)"
+  ],
+  "floor": [
+   "Hunter Dickinson (51, 2.4 ppg, 5 g)",
+   "Jon Teske (53, 0.0 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 15,
+  "name": "Amari Allen",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Khris Middleton",
+   "Caris LeVert",
+   "Evan Turner"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "James Harden (71, 23.6 ppg, 1442 g)",
+   "Dillon Brooks (68, 14.9 ppg, 605 g)"
+  ],
+  "likely": [
+   "Greivis Vasquez (67, 8.8 ppg, 424 g)",
+   "Georges Niang (68, 7.2 ppg, 623 g)"
+  ],
+  "floor": [
+   "Dominique Jones (67, 3.1 ppg, 79 g)",
+   "Billy Garrett Jr. (74, 6.5 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 16,
+  "name": "Hugo Yimga-Moukouri",
+  "pos": "SF/PF",
+  "cls": "Intl",
+  "site": [
+   "OG Anunoby",
+   "Bilal Coulibaly",
+   "Mickael Pietrus"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 17,
+  "name": "Tim Ibukunoluwa",
+  "pos": "SF/PF",
+  "cls": "Fr",
+  "site": [
+   "Paul Millsap",
+   "Precious Achiuwa",
+   "Terry Taylor"
+  ],
+  "n_nba": 9,
+  "ceil": [
+   "Pascal Siakam (68, 18.5 ppg, 811 g)",
+   "Kenneth Faried (53, 11.2 ppg, 496 g)"
+  ],
+  "likely": [
+   "Mouhamadou Gueye (51, 3.2 ppg, 13 g)",
+   "Riley Minix (72, 3.4 ppg, 14 g)"
+  ],
+  "floor": [
+   "Jameel Warney (66, 5.7 ppg, 3 g)",
+   "Trey Gilder (45, 1.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 18,
+  "name": "Brandon McCoy",
+  "pos": "PG/SG",
+  "cls": "Fr",
+  "site": [
+   "Jrue Holiday",
+   "Cason Wallace",
+   "Kris Dunn"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 19,
+  "name": "Andrej Stojakovic",
+  "pos": "SF",
+  "cls": "Sr",
+  "site": [
+   "Jaime Jaquez Jr.",
+   "Rodney Hood",
+   "Shabazz Muhammad"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Georges Niang (62, 7.2 ppg, 623 g)",
+   "Quincy Pondexter (63, 4.7 ppg, 383 g)"
+  ],
+  "likely": [
+   "Lamar Stevens (58, 5.6 ppg, 222 g)",
+   "Luke Harangody (67, 3.7 ppg, 69 g)"
+  ],
+  "floor": [
+   "Jamel Artis (61, 5.1 ppg, 15 g)",
+   "Yante Maten (62, 1.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 20,
+  "name": "Thomas Haugh",
+  "pos": "SF/PF",
+  "cls": "Sr",
+  "site": [
+   "Chandler Parsons",
+   "Jeff Green",
+   "Dean Wade"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dean Wade (82, 5.1 ppg, 389 g)",
+   "Micah Potter (74, 6.1 ppg, 123 g)"
+  ],
+  "likely": [
+   "Cole Swider (76, 3.1 ppg, 35 g)",
+   "Jamorko Pickett (73, 3.8 ppg, 13 g)"
+  ],
+  "floor": [
+   "David Wear (73, 0.0 ppg, 2 g)",
+   "Donte Grantham (81, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 21,
+  "name": "Billy Richmond III",
+  "pos": "SG/SF",
+  "cls": "Jr",
+  "site": [
+   "Andre Iguodala",
+   "Thabo Sefolosha",
+   "Josh Okogie"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Caris LeVert (75, 13.0 ppg, 632 g)",
+   "Gerald Henderson (77, 11.1 ppg, 549 g)"
+  ],
+  "likely": [
+   "Landry Fields (76, 6.7 ppg, 263 g)",
+   "Sam Young (75, 5.6 ppg, 277 g)"
+  ],
+  "floor": [
+   "D.J. Kennedy (79, 6.0 ppg, 2 g)",
+   "Kris Joseph (79, 0.9 ppg, 10 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 22,
+  "name": "Tounde Yessoufou",
+  "pos": "SG/SF",
+  "cls": "So",
+  "site": [
+   "Lu Dort",
+   "Terrence Shannon Jr.",
+   "Hamidou Diallo"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kentavious Caldwell-Pope (70, 10.8 ppg, 1053 g)",
+   "Gary Harris (66, 9.8 ppg, 705 g)"
+  ],
+  "likely": [
+   "Keon Ellis (68, 6.3 ppg, 257 g)",
+   "MarShon Brooks (69, 7.8 ppg, 205 g)"
+  ],
+  "floor": [
+   "Xavier Sneed (66, 1.7 ppg, 13 g)",
+   "Josh Reaves (67, 2.4 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 23,
+  "name": "David Mirkovic",
+  "pos": "PF",
+  "cls": "So",
+  "site": [
+   "Boris Diaw",
+   "Danny Wolf",
+   "Georges Niang"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 24,
+  "name": "Caleb Gaskins",
+  "pos": "SF/PF",
+  "cls": "Fr",
+  "site": [
+   "Jerami Grant",
+   "P.J. Washington",
+   "Keita Bates-Diop"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Chandler Parsons (77, 12.8 ppg, 452 g)",
+   "De'Andre Hunter (73, 14.6 ppg, 418 g)"
+  ],
+  "likely": [
+   "Justin Jackson (75, 5.9 ppg, 286 g)",
+   "Chuma Okeke (73, 6.2 ppg, 202 g)"
+  ],
+  "floor": [
+   "Vic Law (75, 2.0 ppg, 9 g)",
+   "Vincent Edwards (73, 1.5 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 25,
+  "name": "Michael Ruzic",
+  "pos": "C",
+  "cls": "Fr",
+  "site": [
+   "Jarrett Allen",
+   "Nenad Krstic",
+   "Moses Brown"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Karl-Anthony Towns (73, 22.3 ppg, 821 g)",
+   "Deandre Ayton (79, 15.2 ppg, 547 g)"
+  ],
+  "likely": [
+   "Kosta Koufos (66, 5.6 ppg, 717 g)",
+   "Nick Richards (71, 7.0 ppg, 310 g)"
+  ],
+  "floor": [
+   "Diamond Stone (71, 1.4 ppg, 7 g)",
+   "Jaime Echenique (64, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 26,
+  "name": "Matas Vokietaitis",
+  "pos": "C",
+  "cls": "Jr",
+  "site": [
+   "Jonas Valanciunas",
+   "Nick Richards",
+   "Tony Bradley"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Joakim Noah (59, 8.8 ppg, 735 g)",
+   "Kelly Olynyk (68, 9.7 ppg, 898 g)"
+  ],
+  "likely": [
+   "Justin Hamilton (57, 6.1 ppg, 113 g)",
+   "Randolph Morris (63, 1.9 ppg, 74 g)"
+  ],
+  "floor": [
+   "Daniel Ochefu (59, 1.1 ppg, 22 g)",
+   "N'Faly Dante (60, 3.4 ppg, 8 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 27,
+  "name": "Toni Bryant",
+  "pos": "PF/C",
+  "cls": "Fr",
+  "site": [
+   "John Collins",
+   "Christian Wood",
+   "Anthony Randolph"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Lavoy Allen (66, 4.7 ppg, 413 g)",
+   "Drew Eubanks (67, 5.6 ppg, 430 g)"
+  ],
+  "likely": [
+   "Deyonta Davis (66, 4.3 ppg, 108 g)",
+   "Kai Jones (67, 3.5 ppg, 107 g)"
+  ],
+  "floor": [
+   "Diamond Stone (67, 1.4 ppg, 7 g)",
+   "Mangok Mathiang (65, 2.0 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 28,
+  "name": "Ethan Brown",
+  "pos": "SG/PG",
+  "cls": "Fr",
+  "site": [
+   "Reed Sheppard",
+   "Brent Barry",
+   "Collin Gillespie"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jamal Murray (59, 19.6 ppg, 717 g)",
+   "D'Angelo Russell (61, 16.8 ppg, 692 g)"
+  ],
+  "likely": [
+   "Allen Crabbe (60, 9.0 ppg, 397 g)",
+   "Isaiah Joe (62, 8.0 ppg, 454 g)"
+  ],
+  "floor": [
+   "Ben Hansbrough (67, 1.7 ppg, 34 g)",
+   "Willie Warren (60, 1.9 ppg, 19 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 29,
+  "name": "Matt Able",
+  "pos": "SG",
+  "cls": "So",
+  "site": [
+   "Wesley Matthews",
+   "Max Christie",
+   "Isaiah Joe"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jordan Poole (84, 16.3 ppg, 502 g)",
+   "Austin Reaves (78, 16.3 ppg, 381 g)"
+  ],
+  "likely": [
+   "Lindy Waters III (81, 4.4 ppg, 208 g)",
+   "Tyler Dorsey (79, 6.6 ppg, 107 g)"
+  ],
+  "floor": [
+   "Chris Babb (81, 1.6 ppg, 14 g)",
+   "Jabari Bird (78, 3.5 ppg, 11 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 30,
+  "name": "Najai Hines",
+  "pos": "C",
+  "cls": "So",
+  "site": [
+   "Steven Adams",
+   "Kendrick Perkins",
+   "Ed Davis"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jakob Poeltl (72, 8.9 ppg, 690 g)",
+   "Gorgui Dieng (70, 7.2 ppg, 637 g)"
+  ],
+  "likely": [
+   "Kai Jones (71, 3.5 ppg, 107 g)",
+   "Adreian Payne (77, 4.0 ppg, 107 g)"
+  ],
+  "floor": [
+   "Donta Hall (73, 4.8 ppg, 25 g)",
+   "JaJuan Johnson (72, 3.2 ppg, 36 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 31,
+  "name": "Malachi Moreno",
+  "pos": "C",
+  "cls": "So",
+  "site": [
+   "Jarrett Allen",
+   "Zach Collins",
+   "Oso Ighodaro"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jakob Poeltl (75, 8.9 ppg, 690 g)",
+   "Nic Claxton (65, 10.3 ppg, 410 g)"
+  ],
+  "likely": [
+   "Meyers Leonard (64, 5.6 ppg, 482 g)",
+   "Cole Aldrich (60, 3.2 ppg, 343 g)"
+  ],
+  "floor": [
+   "Hunter Dickinson (68, 2.4 ppg, 5 g)",
+   "Alex Kirk (62, 1.0 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 32,
+  "name": "Patrick Ngongba II",
+  "pos": "C",
+  "cls": "Jr",
+  "site": [
+   "Isaiah Hartenstein",
+   "Goga Bitadze",
+   "Ian Mahinmi"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Joakim Noah (66, 8.8 ppg, 735 g)",
+   "Mason Plumlee (65, 7.5 ppg, 959 g)"
+  ],
+  "likely": [
+   "Olivier Sarr (62, 4.7 ppg, 50 g)",
+   "Colin Castleton (66, 3.3 ppg, 49 g)"
+  ],
+  "floor": [
+   "Courtney Sims (64, 1.2 ppg, 5 g)",
+   "Tyler Davis (63, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 33,
+  "name": "Tyler Tanner",
+  "pos": "PG",
+  "cls": "Jr",
+  "site": [
+   "Fred VanVleet",
+   "Ty Lawson",
+   "Kennedy Chandler"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kemba Walker (67, 19.3 ppg, 784 g)",
+   "Payton Pritchard (60, 10.1 ppg, 521 g)"
+  ],
+  "likely": [
+   "Tim Frazier (63, 4.8 ppg, 298 g)",
+   "Sundiata Gaines (60, 4.6 ppg, 113 g)"
+  ],
+  "floor": [
+   "Chucky Hepburn (63, 0.0 ppg, 2 g)",
+   "Shamorie Ponds (78, 2.2 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 34,
+  "name": "Pryce Sandfort",
+  "pos": "SF",
+  "cls": "Sr",
+  "site": [
+   "Kyle Korver",
+   "Sam Hauser",
+   "Steve Novak"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Cameron Johnson (74, 12.6 ppg, 454 g)",
+   "Solomon Hill (76, 5.3 ppg, 482 g)"
+  ],
+  "likely": [
+   "Andrew White III (80, 4.6 ppg, 15 g)",
+   "Jules Bernard (73, 3.9 ppg, 19 g)"
+  ],
+  "floor": [
+   "James Southerland (74, 3.5 ppg, 4 g)",
+   "Marial Shayok (76, 2.8 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 35,
+  "name": "Mercy Miller",
+  "pos": "SG",
+  "cls": "Jr",
+  "site": [
+   "Arron Afflalo",
+   "Moses Moody",
+   "Jahmi'us Ramsey"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Buddy Hield (76, 14.3 ppg, 805 g)",
+   "Donte DiVincenzo (77, 10.8 ppg, 556 g)"
+  ],
+  "likely": [
+   "Wendell Moore Jr. (74, 2.2 ppg, 102 g)",
+   "Lester Quinones (74, 4.9 ppg, 54 g)"
+  ],
+  "floor": [
+   "Jerome Dyson (74, 7.4 ppg, 9 g)",
+   "Ty-Shon Alexander (78, 0.7 ppg, 15 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 36,
+  "name": "Adonis Ratliff",
+  "pos": "PF/C",
+  "cls": "Fr",
+  "site": [
+   "Myles Turner",
+   "Channing Frye",
+   "Mo Bamba"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kevin Durant (65, 27.2 ppg, 1407 g)",
+   "Wendell Carter Jr. (65, 11.9 ppg, 502 g)"
+  ],
+  "likely": [
+   "Donte Greene (73, 6.2 ppg, 248 g)",
+   "Mfiondu Kabengele (64, 2.6 ppg, 55 g)"
+  ],
+  "floor": [
+   "Grant Jerrett (64, 2.3 ppg, 7 g)",
+   "Jaime Echenique (64, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 37,
+  "name": "Asim Djulovic",
+  "pos": "SF/PF",
+  "cls": "Fr",
+  "site": [
+   "Bojan Bogdanovic",
+   "Vladimir Radmanovic",
+   "Jordan Nwora"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Thaddeus Young (64, 12.0 ppg, 1228 g)",
+   "Duncan Robinson (66, 11.2 ppg, 598 g)"
+  ],
+  "likely": [
+   "Luke Babbitt (66, 4.8 ppg, 375 g)",
+   "Justin Jackson (65, 5.9 ppg, 286 g)"
+  ],
+  "floor": [
+   "Alex Poythress (63, 3.9 ppg, 51 g)",
+   "Louis King (62, 4.8 ppg, 27 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 38,
+  "name": "Miles Sadler",
+  "pos": "PG",
+  "cls": "Fr",
+  "site": [
+   "Dennis Schroder",
+   "Jose Alvarado",
+   "Trey Burke"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kemba Walker (51, 19.3 ppg, 784 g)",
+   "Shane Larkin (53, 5.4 ppg, 266 g)"
+  ],
+  "likely": [
+   "Carsen Edwards (47, 3.7 ppg, 74 g)",
+   "Malachi Smith (48, 6.6 ppg, 19 g)"
+  ],
+  "floor": [
+   "Marcus Paige (53, 2.4 ppg, 5 g)",
+   "Shamorie Ponds (53, 2.2 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 39,
+  "name": "Christian Collins",
+  "pos": "SF",
+  "cls": "Fr",
+  "site": [
+   "Toumani Camara",
+   "Al-Farouq Aminu",
+   "Leonard Miller"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Brandon Ingram (79, 19.6 ppg, 601 g)",
+   "Jerami Grant (74, 13.3 ppg, 832 g)"
+  ],
+  "likely": [
+   "Chuma Okeke (74, 6.2 ppg, 202 g)",
+   "Sam Dekker (73, 5.4 ppg, 204 g)"
+  ],
+  "floor": [
+   "Marcus Derrickson (70, 4.2 ppg, 11 g)",
+   "Vic Law (71, 2.0 ppg, 9 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 40,
+  "name": "Silas Demary Jr.",
+  "pos": "PG",
+  "cls": "Sr",
+  "site": [
+   "Shaun Livingston",
+   "Kris Dunn",
+   "Jordan Goodwin"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Josh Richardson (75, 11.3 ppg, 586 g)",
+   "Alex Caruso (72, 7.0 ppg, 560 g)"
+  ],
+  "likely": [
+   "Trent Forrest (69, 2.7 ppg, 155 g)",
+   "Kyle Weaver (72, 4.9 ppg, 74 g)"
+  ],
+  "floor": [
+   "Marcus Garrett (72, 2.6 ppg, 16 g)",
+   "J.P. Macura (70, 2.0 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 41,
+  "name": "Mason Falslev",
+  "pos": "SG",
+  "cls": "Sr",
+  "site": [
+   "Jose Alvarado",
+   "Matthew Dellavedova",
+   "Isaiah Stevens"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Terence Davis (69, 7.9 ppg, 239 g)",
+   "Sean Kilpatrick (66, 10.5 ppg, 154 g)"
+  ],
+  "likely": [
+   "Nolan Smith (76, 3.3 ppg, 83 g)",
+   "Ben Uzoh (65, 4.1 ppg, 59 g)"
+  ],
+  "floor": [
+   "Isaiah Wong (65, 5.5 ppg, 22 g)",
+   "Jeremiah Martin (68, 4.7 ppg, 21 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 42,
+  "name": "Rueben Chinyelu",
+  "pos": "C",
+  "cls": "Sr",
+  "site": [
+   "Isaiah Stewart",
+   "Bismack Biyombo",
+   "Reggie Evans"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Tyler Zeller (64, 6.8 ppg, 436 g)",
+   "Miles Plumlee (73, 4.9 ppg, 347 g)"
+  ],
+  "likely": [
+   "Cory Jefferson (67, 4.0 ppg, 51 g)",
+   "Alex Poythress (64, 3.9 ppg, 51 g)"
+  ],
+  "floor": [
+   "Jack Cooley (79, 2.9 ppg, 23 g)",
+   "Brice Johnson (64, 2.4 ppg, 20 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 43,
+  "name": "Jeremy Fears Jr.",
+  "pos": "PG",
+  "cls": "Jr",
+  "site": [
+   "Andre Miller",
+   "T.J. McConnell",
+   "Jared Butler"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jalen Brunson (43, 20.2 ppg, 673 g)",
+   "Reggie Jackson (39, 12.2 ppg, 971 g)"
+  ],
+  "likely": [
+   "Jorge Gutierrez (44, 2.8 ppg, 51 g)",
+   "Tyshawn Taylor (49, 2.9 ppg, 60 g)"
+  ],
+  "floor": [
+   "Cassius Winston (59, 2.0 ppg, 29 g)",
+   "Sean Pedulla (42, 1.9 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 44,
+  "name": "Alex Condon",
+  "pos": "PF/C",
+  "cls": "Sr",
+  "site": [
+   "Jakob Poeltl",
+   "Nick Collison",
+   "Daniel Theis"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Mason Plumlee (62, 7.5 ppg, 959 g)",
+   "Dwight Powell (64, 6.3 ppg, 806 g)"
+  ],
+  "likely": [
+   "Eric Moreland (61, 1.8 ppg, 90 g)",
+   "Olivier Sarr (59, 4.7 ppg, 50 g)"
+  ],
+  "floor": [
+   "Mangok Mathiang (57, 2.0 ppg, 4 g)",
+   "Angel Delgado (61, 1.5 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 45,
+  "name": "William Berg",
+  "pos": "C",
+  "cls": "Sr",
+  "site": [
+   "Zach Edey",
+   "Greg Ostertag",
+   "Tacko Fall"
+  ],
+  "n_nba": 9,
+  "ceil": [
+   "Jay Huff (48, 7.3 ppg, 195 g)",
+   "Robert Sacre (48, 4.1 ppg, 191 g)"
+  ],
+  "likely": [
+   "Jerome Adolphus Jordan (57, 2.7 ppg, 67 g)",
+   "AJ Hammons (55, 2.3 ppg, 21 g)"
+  ],
+  "floor": [
+   "Vladislav Goldin (54, 0.8 ppg, 9 g)",
+   "Jesse Edwards (51, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 46,
+  "name": "Davis Fogle",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Gordon Hayward",
+   "Jaylon Tyson",
+   "Troy Brown Jr."
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jerami Grant (70, 13.3 ppg, 832 g)",
+   "Naji Marshall (73, 10.0 ppg, 404 g)"
+  ],
+  "likely": [
+   "Chandler Hutchison (75, 5.4 ppg, 104 g)",
+   "Colby Jones (73, 3.3 ppg, 68 g)"
+  ],
+  "floor": [
+   "D.J. Kennedy (72, 6.0 ppg, 2 g)",
+   "Antonio Anderson (75, 2.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 47,
+  "name": "Jordan Scott",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Shane Battier",
+   "Robert Covington",
+   "Kessler Edwards"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Danny Green (74, 8.6 ppg, 998 g)",
+   "Jaime Jaquez Jr. (73, 12.2 ppg, 247 g)"
+  ],
+  "likely": [
+   "Spencer Jones (74, 4.6 ppg, 98 g)",
+   "Robbie John Hummel (75, 3.9 ppg, 98 g)"
+  ],
+  "floor": [
+   "Vic Law (75, 2.0 ppg, 9 g)",
+   "Jalen Bridges (77, 1.1 ppg, 8 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 48,
+  "name": "Austin Goosby",
+  "pos": "PG/SG",
+  "cls": "Fr",
+  "site": [
+   "Coby White",
+   "Tre Mann",
+   "Tony Wroten"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jrue Holiday (76, 15.8 ppg, 1215 g)",
+   "Evan Turner (75, 9.5 ppg, 768 g)"
+  ],
+  "likely": [
+   "Josh Green (73, 5.9 ppg, 409 g)",
+   "Jerome Robinson (74, 4.1 ppg, 138 g)"
+  ],
+  "floor": [
+   "Damion Baugh (71, 7.3 ppg, 15 g)",
+   "Troy Caupain (77, 2.5 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 49,
+  "name": "Milan Momcilovic",
+  "pos": "PF",
+  "cls": "Sr",
+  "site": [
+   "Ryan Anderson",
+   "Doug McDermott",
+   "Svi Mykhailiuk"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Cameron Johnson (76, 12.6 ppg, 454 g)",
+   "Svi Mykhailiuk (76, 6.8 ppg, 410 g)"
+  ],
+  "likely": [
+   "Cole Swider (80, 3.1 ppg, 35 g)",
+   "Jamel Artis (69, 5.1 ppg, 15 g)"
+  ],
+  "floor": [
+   "Jalen Bridges (77, 1.1 ppg, 8 g)",
+   "Duje Dukan (69, 6.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 50,
+  "name": "Anthony Thompson",
+  "pos": "SF/PF",
+  "cls": "Fr",
+  "site": [
+   "Rashard Lewis",
+   "Cam Johnson",
+   "Kevin Knox II"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Franz Wagner (71, 19.6 ppg, 362 g)",
+   "Saddiq Bey (68, 14.7 ppg, 393 g)"
+  ],
+  "likely": [
+   "Caleb Houstan (69, 3.8 ppg, 195 g)",
+   "DaJuan Summers (72, 3.7 ppg, 75 g)"
+  ],
+  "floor": [
+   "Ben Bentil (70, 0.0 ppg, 3 g)",
+   "Donte Grantham (74, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 51,
+  "name": "Joseph Tugler",
+  "pos": "PF",
+  "cls": "Sr",
+  "site": [
+   "P.J. Tucker",
+   "Xavier Tillman",
+   "Chuck Hayes"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Trevor Booker (67, 6.9 ppg, 544 g)",
+   "Dante Cunningham (69, 5.7 ppg, 732 g)"
+  ],
+  "likely": [
+   "Juwan Morgan (71, 1.3 ppg, 69 g)",
+   "Keshad Johnson (67, 3.4 ppg, 53 g)"
+  ],
+  "floor": [
+   "Branden Dawson (70, 0.8 ppg, 6 g)",
+   "Moses Wright (73, 1.2 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 52,
+  "name": "Jake Hall",
+  "pos": "SG",
+  "cls": "So",
+  "site": [
+   "Ben Gordon",
+   "Jordan Clarkson",
+   "Markus Howard"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Klay Thompson (70, 18.5 ppg, 1118 g)",
+   "Jordan Clarkson (72, 14.8 ppg, 900 g)"
+  ],
+  "likely": [
+   "AJ Green (73, 7.2 ppg, 271 g)",
+   "Treveon Graham (71, 4.1 ppg, 185 g)"
+  ],
+  "floor": [
+   "James Bouknight (69, 4.9 ppg, 78 g)",
+   "Isaiah Wong (71, 5.5 ppg, 22 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 53,
+  "name": "Shelton Henderson",
+  "pos": "SG/SF",
+  "cls": "So",
+  "site": [
+   "Tyreke Evans",
+   "Lance Stephenson",
+   "Dalen Terry"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kawhi Leonard (76, 20.8 ppg, 956 g)",
+   "Wesley Matthews (72, 11.3 ppg, 1052 g)"
+  ],
+  "likely": [
+   "Henry Walker (72, 5.9 ppg, 187 g)",
+   "Ricky Council IV (72, 6.8 ppg, 104 g)"
+  ],
+  "floor": [
+   "Dereon Seabron (79, 1.6 ppg, 11 g)",
+   "D.J. Kennedy (73, 6.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 54,
+  "name": "Stefan Vaaks",
+  "pos": "SG/SF",
+  "cls": "So",
+  "site": [
+   "Bogdan Bogdanovic",
+   "Baylor Scheierman",
+   "Sasha Vujacic"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Miles Bridges (70, 15.8 ppg, 525 g)",
+   "Khris Middleton (69, 16.3 ppg, 935 g)"
+  ],
+  "likely": [
+   "Saddiq Bey (69, 14.7 ppg, 393 g)",
+   "Rodney Hood (70, 10.2 ppg, 490 g)"
+  ],
+  "floor": [
+   "Jordan Nwora (70, 7.2 ppg, 219 g)",
+   "Jordan Hamilton (77, 5.8 ppg, 154 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 55,
+  "name": "Tomislav Ivisic",
+  "pos": "C",
+  "cls": "Sr",
+  "site": [
+   "Mehmet Okur",
+   "Jock Landale",
+   "Filip Petrusev"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Roy Hibbert (49, 10.2 ppg, 716 g)",
+   "Mason Plumlee (49, 7.5 ppg, 959 g)"
+  ],
+  "likely": [
+   "Branden Carlson (62, 4.5 ppg, 88 g)",
+   "AJ Hammons (40, 2.3 ppg, 21 g)"
+  ],
+  "floor": [
+   "Jesse Edwards (40, 0.0 ppg, 2 g)",
+   "Steven Hill (32, 2.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 56,
+  "name": "Dash Daniels",
+  "pos": "PG/SG",
+  "cls": "Intl",
+  "site": [
+   "Dyson Daniels",
+   "Ayo Dosunmu",
+   "Dante Exum"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 57,
+  "name": "Dylan Mingo",
+  "pos": "PG",
+  "cls": "Fr",
+  "site": [
+   "Dejounte Murray",
+   "Delon Wright",
+   "Elfrid Payton"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jrue Holiday (65, 15.8 ppg, 1215 g)",
+   "Tyreke Evans (66, 15.7 ppg, 602 g)"
+  ],
+  "likely": [
+   "Talen Horton-Tucker (66, 9.2 ppg, 312 g)",
+   "Tony Wroten (66, 10.8 ppg, 149 g)"
+  ],
+  "floor": [
+   "Vander Blue (66, 3.0 ppg, 10 g)",
+   "Kadary Richmond (66, 8.3 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 58,
+  "name": "Babatunde Oladotun",
+  "pos": "SF",
+  "cls": "Fr",
+  "site": [
+   "Brandon Ingram",
+   "Nikola Jovic",
+   "Bruno Caboclo"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 59,
+  "name": "Paulius Murauskas",
+  "pos": "PF",
+  "cls": "Sr",
+  "site": [
+   "Luis Scola",
+   "Jonas Jerebko",
+   "Mindaugas Kuzminskas"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kyle Singler (70, 6.5 ppg, 359 g)",
+   "Quincy Pondexter (68, 4.7 ppg, 383 g)"
+  ],
+  "likely": [
+   "Kevin Jones (69, 3.0 ppg, 32 g)",
+   "Keion Brooks Jr. (69, 10.1 ppg, 14 g)"
+  ],
+  "floor": [
+   "Cameron McGriff (71, 4.7 ppg, 3 g)",
+   "Yante Maten (75, 1.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 60,
+  "name": "Brady Koehler",
+  "pos": "PF/C",
+  "cls": "So",
+  "site": [
+   "Brook Lopez",
+   "Mike Muscala",
+   "Jon Leuer"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Franz Wagner (70, 19.6 ppg, 362 g)",
+   "Markieff Morris (72, 10.0 ppg, 842 g)"
+  ],
+  "likely": [
+   "Kai Jones (67, 3.5 ppg, 107 g)",
+   "Brandon Davies (68, 3.7 ppg, 78 g)"
+  ],
+  "floor": [
+   "Tyler Lydon (79, 0.9 ppg, 25 g)",
+   "Kyle Wiltjer (66, 1.1 ppg, 15 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 61,
+  "name": "Arafan Diane",
+  "pos": "C",
+  "cls": "Fr",
+  "site": [
+   "Al Jefferson",
+   "Enes Freedom",
+   "Jahlil Okafor"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "DeAndre Jordan (65, 8.5 ppg, 1195 g)",
+   "Jakob Poeltl (63, 8.9 ppg, 690 g)"
+  ],
+  "likely": [
+   "Nick Richards (69, 7.0 ppg, 310 g)",
+   "Byron Mullens (78, 7.4 ppg, 190 g)"
+  ],
+  "floor": [
+   "AJ Hammons (65, 2.3 ppg, 21 g)",
+   "Diamond Stone (66, 1.4 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 62,
+  "name": "JT Toppin",
+  "pos": "PF",
+  "cls": "Sr",
+  "site": [
+   "John Collins",
+   "Trayce Jackson-Davis",
+   "Jordan Hill"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 63,
+  "name": "Collin Chandler",
+  "pos": "SG",
+  "cls": "Jr",
+  "site": [
+   "J.J. Redick",
+   "Duncan Robinson",
+   "Cam Spencer"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Mikal Bridges (74, 14.5 ppg, 732 g)",
+   "Klay Thompson (75, 18.5 ppg, 1118 g)"
+  ],
+  "likely": [
+   "Jared Dudley (65, 7.2 ppg, 945 g)",
+   "Wayne Ellington (67, 8.1 ppg, 773 g)"
+  ],
+  "floor": [
+   "Cory Higgins (71, 3.8 ppg, 43 g)",
+   "D.J. Kennedy (65, 6.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 64,
+  "name": "Cameron Williams",
+  "pos": "PF/C",
+  "cls": "Fr",
+  "site": [
+   "Jonathan Isaac",
+   "Chris Boucher",
+   "Tyrus Thomas"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Myles Turner (63, 13.7 ppg, 799 g)",
+   "Andre Drummond (68, 11.8 ppg, 1020 g)"
+  ],
+  "likely": [
+   "Mo Bamba (69, 6.7 ppg, 386 g)",
+   "Ekpe Udoh (66, 3.4 ppg, 397 g)"
+  ],
+  "floor": [
+   "Daniel Orton (65, 2.8 ppg, 53 g)",
+   "Jaime Echenique (64, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 65,
+  "name": "Obinna Ekezie Jr.",
+  "pos": "C",
+  "cls": "Fr",
+  "site": [
+   "Myles Turner",
+   "Mo Bamba",
+   "Hasheem Thabeet"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Brook Lopez (65, 15.3 ppg, 1292 g)",
+   "Robin Lopez (69, 8.4 ppg, 1028 g)"
+  ],
+  "likely": [
+   "Byron Mullens (56, 7.4 ppg, 190 g)",
+   "Justin Hamilton (57, 6.1 ppg, 113 g)"
+  ],
+  "floor": [
+   "Thomas Welsh (58, 2.0 ppg, 9 g)",
+   "Alex Kirk (64, 1.0 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 66,
+  "name": "Paul McNeil",
+  "pos": "SG",
+  "cls": "Jr",
+  "site": [
+   "Grayson Allen",
+   "Gradey Dick",
+   "Jordan Hawkins"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Desmond Bane (74, 18.3 ppg, 451 g)",
+   "Arron Afflalo (75, 10.6 ppg, 792 g)"
+  ],
+  "likely": [
+   "Caleb Martin (74, 7.8 ppg, 434 g)",
+   "Justin Anderson (82, 5.3 ppg, 255 g)"
+  ],
+  "floor": [
+   "Davon Reed (74, 3.1 ppg, 119 g)",
+   "Jabari Brown (76, 11.9 ppg, 19 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 67,
+  "name": "J.P. Estrella",
+  "pos": "C",
+  "cls": "Sr",
+  "site": [
+   "Spencer Hawes",
+   "Moritz Wagner",
+   "Drew Timme"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Mason Plumlee (68, 7.5 ppg, 959 g)",
+   "Frank Kaminsky (74, 8.6 ppg, 428 g)"
+  ],
+  "likely": [
+   "Ryan Kelly (64, 6.0 ppg, 163 g)",
+   "Luka Garza (63, 5.9 ppg, 230 g)"
+  ],
+  "floor": [
+   "Erik Jay Murphy (63, 0.3 ppg, 19 g)",
+   "Mike Tobey (63, 1.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 68,
+  "name": "Cheickh Niang",
+  "pos": "SG/SF",
+  "cls": "Intl",
+  "site": [
+   "VJ Edgecombe",
+   "Keon Ellis",
+   "Jaylen Clark"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 69,
+  "name": "Marcus Johnson",
+  "pos": "PG/SG",
+  "cls": "Fr",
+  "site": [
+   "Collin Sexton",
+   "Bones Hyland",
+   "Kira Lewis Jr."
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jalen Brunson (76, 20.2 ppg, 673 g)",
+   "Tyrese Maxey (73, 21.0 ppg, 466 g)"
+  ],
+  "likely": [
+   "Donald Sloan (75, 5.4 ppg, 220 g)",
+   "Scotty Pippen Jr. (73, 10.3 ppg, 127 g)"
+  ],
+  "floor": [
+   "Xavier Munford (76, 4.2 ppg, 24 g)",
+   "Daryl Macon (74, 2.3 ppg, 15 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 70,
+  "name": "Christian Gibson",
+  "pos": "SG",
+  "cls": "Fr",
+  "site": [
+   "Bennedict Mathurin",
+   "Jordan Hawkins",
+   "Josh Christopher"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Cameron Johnson (60, 12.6 ppg, 454 g)",
+   "Damion Lee (70, 7.4 ppg, 339 g)"
+  ],
+  "likely": [
+   "Terry Taylor (63, 4.7 ppg, 96 g)",
+   "Miye Oni (67, 1.7 ppg, 90 g)"
+  ],
+  "floor": [
+   "Andrew Funk (64, 0.0 ppg, 5 g)",
+   "Rob Edwards (69, 1.5 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 71,
+  "name": "Maximo Adams",
+  "pos": "SG/SF",
+  "cls": "Fr",
+  "site": [
+   "Tobias Harris",
+   "Harrison Ingram",
+   "Julian Phillips"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Brandon Ingram (70, 19.6 ppg, 601 g)",
+   "Miles Bridges (75, 15.8 ppg, 525 g)"
+  ],
+  "likely": [
+   "Justin Jackson (79, 5.9 ppg, 286 g)",
+   "Chuma Okeke (81, 6.2 ppg, 202 g)"
+  ],
+  "floor": [
+   "Adonis Thomas (70, 2.3 ppg, 6 g)",
+   "Jalen Bridges (74, 1.1 ppg, 8 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 72,
+  "name": "Baye Ndongo",
+  "pos": "PF/C",
+  "cls": "Sr",
+  "site": [
+   "Kenneth Faried",
+   "Kevon Looney",
+   "Jericho Sims"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Trevor Booker (74, 6.9 ppg, 544 g)",
+   "Dante Cunningham (75, 5.7 ppg, 732 g)"
+  ],
+  "likely": [
+   "Oscar Tshiebwe (76, 6.1 ppg, 62 g)",
+   "Alex Poythress (64, 3.9 ppg, 51 g)"
+  ],
+  "floor": [
+   "Josh Oduro (69, 8.3 ppg, 3 g)",
+   "Matt Costello (73, 1.0 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 73,
+  "name": "Lucas Toukam",
+  "pos": "PF",
+  "cls": "Fr",
+  "site": [
+   "Pascal Siakam",
+   "Precious Achiuwa",
+   "Christian Koloko"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Pascal Siakam (76, 18.5 ppg, 811 g)",
+   "Robert Covington (52, 10.7 ppg, 645 g)"
+  ],
+  "likely": [
+   "Dylan Windler (65, 3.2 ppg, 101 g)",
+   "Malcolm Thomas (61, 1.9 ppg, 41 g)"
+  ],
+  "floor": [
+   "Kevin Hervey (56, 1.9 ppg, 9 g)",
+   "Jameel Warney (66, 5.7 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 74,
+  "name": "Ivan Juric",
+  "pos": "C",
+  "cls": "So",
+  "site": [
+   "Jusuf Nurkic",
+   "Zaza Pachulia",
+   "Ante Zizic"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jakob Poeltl (61, 8.9 ppg, 690 g)",
+   "Kelly Olynyk (64, 9.7 ppg, 898 g)"
+  ],
+  "likely": [
+   "Mouhamed Gueye (46, 4.7 ppg, 125 g)",
+   "Perry Jones (44, 3.4 ppg, 149 g)"
+  ],
+  "floor": [
+   "Hunter Dickinson (47, 2.4 ppg, 5 g)",
+   "Carson Cooper (47, 2.0 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 75,
+  "name": "Keyshawn Hall",
+  "pos": "SF/PF",
+  "cls": "Sr",
+  "site": [
+   "Dillon Brooks",
+   "Jae'Sean Tate",
+   "Johnny Juzang"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Wesley Matthews (79, 11.3 ppg, 1052 g)",
+   "Taurean Prince (78, 9.7 ppg, 642 g)"
+  ],
+  "likely": [
+   "Sam Young (81, 5.6 ppg, 277 g)",
+   "Eric Paschall (79, 9.7 ppg, 163 g)"
+  ],
+  "floor": [
+   "Emanuel Miller (79, 2.3 ppg, 11 g)",
+   "Marial Shayok (82, 2.8 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 76,
+  "name": "JJ Andrews",
+  "pos": "SG/SF",
+  "cls": "Fr",
+  "site": [
+   "Harrison Barnes",
+   "Keldon Johnson",
+   "Quincy Pondexter"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Khris Middleton (76, 16.3 ppg, 935 g)",
+   "Mike Scott (74, 6.6 ppg, 611 g)"
+  ],
+  "likely": [
+   "Jordan Walsh (77, 3.5 ppg, 161 g)",
+   "Chris Livingston (76, 1.4 ppg, 47 g)"
+  ],
+  "floor": [
+   "Marial Shayok (74, 2.8 ppg, 4 g)",
+   "Aaron Henry (77, 0.3 ppg, 6 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 77,
+  "name": "Sam Lewis",
+  "pos": "SF",
+  "cls": "Sr",
+  "site": [
+   "Kevin Huerter",
+   "Jordan Miller",
+   "Jalen Bridges"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Taurean Prince (79, 9.7 ppg, 642 g)",
+   "Solomon Hill (80, 5.3 ppg, 482 g)"
+  ],
+  "likely": [
+   "Eugene Omoruyi (78, 5.7 ppg, 86 g)",
+   "Anthony Brown (74, 3.9 ppg, 41 g)"
+  ],
+  "floor": [
+   "Emanuel Miller (78, 2.3 ppg, 11 g)",
+   "Marial Shayok (83, 2.8 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 78,
+  "name": "Braden Frager",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Cam Johnson",
+   "Max Christie",
+   "Kessler Edwards"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Harrison Barnes (68, 13.1 ppg, 1184 g)",
+   "Desmond Bane (69, 18.3 ppg, 451 g)"
+  ],
+  "likely": [
+   "Chase Budinger (66, 7.9 ppg, 406 g)",
+   "Sam Hauser (67, 7.3 ppg, 411 g)"
+  ],
+  "floor": [
+   "P.J. Hairston (75, 5.9 ppg, 113 g)",
+   "Malik Fitts (66, 1.2 ppg, 26 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 79,
+  "name": "Nasir Meyer",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Josh Hart",
+   "Jalen Wilson",
+   "Ochai Agbaji"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Miles Bridges (77, 15.8 ppg, 525 g)",
+   "Khris Middleton (80, 16.3 ppg, 935 g)"
+  ],
+  "likely": [
+   "Troy Williams (74, 5.6 ppg, 77 g)",
+   "KZ Okpala (73, 2.3 ppg, 95 g)"
+  ],
+  "floor": [
+   "Jamel Artis (75, 5.1 ppg, 15 g)",
+   "Isaiah Crawford (72, 1.8 ppg, 40 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 80,
+  "name": "Trey McKenney",
+  "pos": "SG",
+  "cls": "So",
+  "site": [
+   "Norman Powell",
+   "Marcus Thornton",
+   "Ja'Kobe Walter"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jordan Poole (79, 16.3 ppg, 502 g)",
+   "Tim Hardaway Jr. (76, 13.3 ppg, 957 g)"
+  ],
+  "likely": [
+   "Wayne Ellington (75, 8.1 ppg, 773 g)",
+   "Damyean Dotson (78, 7.5 ppg, 212 g)"
+  ],
+  "floor": [
+   "Ty-Shon Alexander (75, 0.7 ppg, 15 g)",
+   "Dusty Hannahs (75, 5.0 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 81,
+  "name": "Pavle Backo",
+  "pos": "C",
+  "cls": "Intl",
+  "site": [
+   "Nikola Vucevic",
+   "Moritz Wagner",
+   "Luka Garza"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 82,
+  "name": "Josiah Lake II",
+  "pos": "PG",
+  "cls": "Sr",
+  "site": [
+   "D.J. Augustin",
+   "Jamaree Bouyea",
+   "Isaiah Stevens"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Tyler Johnson (69, 9.6 ppg, 376 g)",
+   "Matthew Dellavedova (73, 5.3 ppg, 528 g)"
+  ],
+  "likely": [
+   "Chasson Randle (69, 5.7 ppg, 119 g)",
+   "Charles Jenkins (77, 3.9 ppg, 103 g)"
+  ],
+  "floor": [
+   "Justin Robinson (71, 2.6 ppg, 43 g)",
+   "Darius Brown II (70, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 83,
+  "name": "Jon Mekonnen",
+  "pos": "SF/PF",
+  "cls": "So",
+  "site": [
+   "Cameron Johnson",
+   "Sam Hauser",
+   "Jake LaRavia"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Pascal Siakam (46, 18.5 ppg, 811 g)",
+   "Robert Covington (70, 10.7 ppg, 645 g)"
+  ],
+  "likely": [
+   "Alec Peters (76, 4.1 ppg, 20 g)",
+   "Josh Davis (54, 1.9 ppg, 15 g)"
+  ],
+  "floor": [
+   "Jameel Warney (62, 5.7 ppg, 3 g)",
+   "Trey Gilder (50, 1.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 84,
+  "name": "Abdou Toure",
+  "pos": "SG/SF",
+  "cls": "Fr",
+  "site": [
+   "Lu Dort",
+   "Derrick Jones Jr.",
+   "Ziaire Williams"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "DeMar DeRozan (77, 21.0 ppg, 1355 g)",
+   "Michael Kidd-Gilchrist (75, 8.3 ppg, 455 g)"
+  ],
+  "likely": [
+   "Justin Champagnie (74, 7.0 ppg, 193 g)",
+   "Romeo Langford (82, 4.7 ppg, 149 g)"
+  ],
+  "floor": [
+   "Devin Robinson (77, 6.1 ppg, 8 g)",
+   "Carrick Felix (76, 2.7 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 85,
+  "name": "Cameron Houindo",
+  "pos": "PF",
+  "cls": "Intl",
+  "site": [
+   "Brandon Clarke",
+   "Precious Achiuwa",
+   "Chimezie Metu"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 86,
+  "name": "Cruz Davis",
+  "pos": "PG",
+  "cls": "Sr",
+  "site": [
+   "Patrick Beverley",
+   "Jalen Pickett",
+   "Jordan McLaughlin"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Grayson Allen (66, 11.1 ppg, 497 g)",
+   "Monte Morris (59, 9.3 ppg, 482 g)"
+  ],
+  "likely": [
+   "Jalen Pickett (61, 3.7 ppg, 142 g)",
+   "Sundiata Gaines (71, 4.6 ppg, 113 g)"
+  ],
+  "floor": [
+   "Keith Appling (64, 1.2 ppg, 5 g)",
+   "Matt Mooney (71, 0.4 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 87,
+  "name": "Dame Sarr",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Jaden McDaniels",
+   "Dorian Finney-Smith",
+   "James Ennis III"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Wesley Johnson (69, 6.9 ppg, 618 g)",
+   "Trendon Watford (70, 7.5 ppg, 284 g)"
+  ],
+  "likely": [
+   "Hunter Tyson (70, 2.2 ppg, 97 g)",
+   "DaJuan Summers (77, 3.7 ppg, 75 g)"
+  ],
+  "floor": [
+   "Jalen Bridges (70, 1.1 ppg, 8 g)",
+   "Michael Gbinije (69, 0.4 ppg, 9 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 88,
+  "name": "Dedan Thomas Jr.",
+  "pos": "PG",
+  "cls": "Sr",
+  "site": [
+   "Tyus Jones",
+   "Jose Alvarado",
+   "Isaiah Stevens"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Payton Pritchard (72, 10.1 ppg, 521 g)",
+   "Monte Morris (73, 9.3 ppg, 482 g)"
+  ],
+  "likely": [
+   "Chris Wright (74, 3.6 ppg, 33 g)",
+   "Adam Flagler (78, 1.9 ppg, 36 g)"
+  ],
+  "floor": [
+   "London Perrantes (73, 0.6 ppg, 12 g)",
+   "Keith Appling (76, 1.2 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 89,
+  "name": "Lincoln Williams",
+  "pos": "SG/SF",
+  "cls": "Fr",
+  "site": [
+   "Mikal Bridges",
+   "Josh Okogie",
+   "Jaylen Martin"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Bradley Beal (60, 21.5 ppg, 859 g)",
+   "Mikal Bridges (65, 14.5 ppg, 732 g)"
+  ],
+  "likely": [
+   "Patrick Williams (60, 8.9 ppg, 369 g)",
+   "Keon Ellis (67, 6.3 ppg, 257 g)"
+  ],
+  "floor": [
+   "Aaron Henry (60, 0.3 ppg, 6 g)",
+   "Scottie Lewis (64, 0.5 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 90,
+  "name": "Klark Reithauser",
+  "pos": "SF",
+  "cls": "Intl",
+  "site": [
+   "Evan Fournier",
+   "Cedi Osman",
+   "Rodions Kurucs"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 91,
+  "name": "Pharrel Payne",
+  "pos": "PF/C",
+  "cls": "Sr",
+  "site": [
+   "Montrezl Harrell",
+   "Jericho Sims",
+   "Trevion Williams"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jericho Sims (63, 3.0 ppg, 275 g)",
+   "Tarik Black (65, 4.7 ppg, 227 g)"
+  ],
+  "likely": [
+   "Cory Jefferson (66, 4.0 ppg, 51 g)",
+   "Alex Poythress (69, 3.9 ppg, 51 g)"
+  ],
+  "floor": [
+   "Josh Oduro (63, 8.3 ppg, 3 g)",
+   "Yante Maten (69, 1.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 92,
+  "name": "Sayon Keita",
+  "pos": "C",
+  "cls": "Fr",
+  "site": [
+   "Dereck Lively II",
+   "Mark Williams",
+   "Cheick Diallo"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Andre Drummond (70, 11.8 ppg, 1020 g)",
+   "Steven Adams (78, 8.6 ppg, 874 g)"
+  ],
+  "likely": [
+   "Willie Cauley-Stein (71, 8.6 ppg, 428 g)",
+   "Alex Len (70, 6.6 ppg, 700 g)"
+  ],
+  "floor": [
+   "AJ Hammons (67, 2.3 ppg, 21 g)",
+   "Thomas Welsh (82, 2.0 ppg, 9 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 93,
+  "name": "Miikka Muurinen",
+  "pos": "PF/C",
+  "cls": "Fr",
+  "site": [
+   "Jabari Smith Jr.",
+   "Jalen Smith",
+   "Ousmane Dieng"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Brook Lopez (60, 15.3 ppg, 1292 g)",
+   "Spencer Hawes (61, 8.6 ppg, 716 g)"
+  ],
+  "likely": [
+   "Byron Mullens (60, 7.4 ppg, 190 g)",
+   "Kai Jones (58, 3.5 ppg, 107 g)"
+  ],
+  "floor": [
+   "Hunter Dickinson (55, 2.4 ppg, 5 g)",
+   "Diamond Stone (56, 1.4 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 94,
+  "name": "Kashie Natt",
+  "pos": "SG",
+  "cls": "Sr",
+  "site": [
+   "Avery Bradley",
+   "Jordan Goodwin",
+   "Shaquille Harrison"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Norman Powell (45, 13.6 ppg, 782 g)",
+   "Kris Dunn (53, 7.5 ppg, 521 g)"
+  ],
+  "likely": [
+   "Ron Baker (44, 3.1 ppg, 94 g)",
+   "Briante Weber (45, 3.0 ppg, 47 g)"
+  ],
+  "floor": [
+   "Josh Reaves (58, 2.4 ppg, 5 g)",
+   "Matt Mooney (48, 0.4 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 95,
+  "name": "Flory Bidunga",
+  "pos": "C",
+  "cls": "Jr",
+  "site": [
+   "Clint Capela",
+   "Daniel Gafford",
+   "Adem Bona"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dante Cunningham (74, 5.7 ppg, 732 g)",
+   "Gorgui Dieng (75, 7.2 ppg, 637 g)"
+  ],
+  "likely": [
+   "D.J. White (75, 5.8 ppg, 139 g)",
+   "Julian Reese (75, 8.4 ppg, 19 g)"
+  ],
+  "floor": [
+   "Amile Jefferson (73, 1.4 ppg, 29 g)",
+   "Matt Costello (74, 1.0 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 96,
+  "name": "Darius Ratliff",
+  "pos": "C",
+  "cls": "Fr",
+  "site": [
+   "Jaren Jackson Jr.",
+   "Day'Ron Sharpe",
+   "Kel'el Ware"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Karl-Anthony Towns (54, 22.3 ppg, 821 g)",
+   "Evan Mobley (54, 16.6 ppg, 392 g)"
+  ],
+  "likely": [
+   "Kai Jones (60, 3.5 ppg, 107 g)",
+   "Justin Patton (57, 3.9 ppg, 22 g)"
+  ],
+  "floor": [
+   "Diamond Stone (58, 1.4 ppg, 7 g)",
+   "Jaime Echenique (62, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 97,
+  "name": "Alvaro Folgueiras",
+  "pos": "PF",
+  "cls": "Sr",
+  "site": [
+   "Dario Saric",
+   "Jorge Garbajosa",
+   "Juancho Hernangomez"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Chandler Parsons (71, 12.8 ppg, 452 g)",
+   "Dean Wade (60, 5.1 ppg, 389 g)"
+  ],
+  "likely": [
+   "Rob Kurz (51, 3.9 ppg, 40 g)",
+   "Mamadi Diakite (51, 2.7 ppg, 65 g)"
+  ],
+  "floor": [
+   "Dennis Horner (55, 0.7 ppg, 7 g)",
+   "David Wear (61, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 98,
+  "name": "Kayden Mingo",
+  "pos": "PG",
+  "cls": "So",
+  "site": [
+   "Jaden Ivey",
+   "Collin Gillespie",
+   "Markus Howard"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kemba Walker (72, 19.3 ppg, 784 g)",
+   "Terry Rozier (72, 13.7 ppg, 714 g)"
+  ],
+  "likely": [
+   "Malachi Flynn (75, 5.3 ppg, 222 g)",
+   "Kira Lewis Jr. (75, 5.2 ppg, 132 g)"
+  ],
+  "floor": [
+   "Mac McClung (71, 5.9 ppg, 17 g)",
+   "Sean Pedulla (73, 1.9 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 99,
+  "name": "Chandler Bing",
+  "pos": "SG/SF",
+  "cls": "So",
+  "site": [
+   "Josh Okogie",
+   "Jordan Miller",
+   "Jalen Bridges"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Josh Hart (76, 10.5 ppg, 674 g)",
+   "Desmond Bane (72, 18.3 ppg, 451 g)"
+  ],
+  "likely": [
+   "Alonzo Gee (71, 6.7 ppg, 409 g)",
+   "Jaime Jaquez Jr. (81, 12.2 ppg, 247 g)"
+  ],
+  "floor": [
+   "Robert Woodard II (74, 1.1 ppg, 25 g)",
+   "Keyontae Johnson (73, 1.2 ppg, 9 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 100,
+  "name": "Moustapha Thiam",
+  "pos": "C",
+  "cls": "Jr",
+  "site": [
+   "Mitchell Robinson",
+   "Bol Bol",
+   "Isaiah Jackson"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Roy Hibbert (63, 10.2 ppg, 716 g)",
+   "Mason Plumlee (64, 7.5 ppg, 959 g)"
+  ],
+  "likely": [
+   "Aaron Gray (64, 3.4 ppg, 324 g)",
+   "Jeff Withey (55, 3.3 ppg, 205 g)"
+  ],
+  "floor": [
+   "Hunter Dickinson (64, 2.4 ppg, 5 g)",
+   "Jon Teske (60, 0.0 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 101,
+  "name": "John Mobley Jr.",
+  "pos": "PG",
+  "cls": "Jr",
+  "site": [
+   "Tyus Jones",
+   "Collin Gillespie",
+   "Max Abmas"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jalen Brunson (83, 20.2 ppg, 673 g)",
+   "Grayson Allen (68, 11.1 ppg, 497 g)"
+  ],
+  "likely": [
+   "Chasson Randle (67, 5.7 ppg, 119 g)",
+   "Joe Young (67, 3.3 ppg, 131 g)"
+  ],
+  "floor": [
+   "Taurean Green (73, 1.7 ppg, 16 g)",
+   "Darius Johnson-Odom (71, 0.0 ppg, 6 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 102,
+  "name": "Quinn Ellis",
+  "pos": "PG",
+  "cls": "Sr",
+  "site": [
+   "Tre Jones",
+   "Kendall Marshall",
+   "Tyler Kolek"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Garrett Temple (61, 5.9 ppg, 795 g)",
+   "Jerian Grant (59, 6.0 ppg, 285 g)"
+  ],
+  "likely": [
+   "Toure' Murry (60, 2.7 ppg, 54 g)",
+   "Damion Baugh (63, 7.3 ppg, 15 g)"
+  ],
+  "floor": [
+   "Troy Caupain (58, 2.5 ppg, 4 g)",
+   "Antonio Anderson (69, 2.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 103,
+  "name": "Sebastian Rancik",
+  "pos": "PF",
+  "cls": "Jr",
+  "site": [
+   "Nikola Mirotic",
+   "Jake LaRavia",
+   "Matthew Mayer"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Marcus Morris Sr. (73, 12.0 ppg, 909 g)",
+   "Rui Hachimura (72, 12.7 ppg, 468 g)"
+  ],
+  "likely": [
+   "Jake Layman (72, 4.8 ppg, 249 g)",
+   "Derrick Brown (69, 5.2 ppg, 171 g)"
+  ],
+  "floor": [
+   "Graham Ike (68, 4.5 ppg, 13 g)",
+   "Adama Sanogo (70, 3.7 ppg, 12 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 104,
+  "name": "Magoon Gwath",
+  "pos": "C",
+  "cls": "Sr",
+  "site": [
+   "Theo Ratliff",
+   "Christian Koloko",
+   "Moses Brown"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jay Huff (75, 7.3 ppg, 195 g)",
+   "Chris Johnson (60, 3.9 ppg, 220 g)"
+  ],
+  "likely": [
+   "Jerome Adolphus Jordan (65, 2.7 ppg, 67 g)",
+   "Dexter Pittman (66, 2.2 ppg, 52 g)"
+  ],
+  "floor": [
+   "Jesse Edwards (75, 0.0 ppg, 2 g)",
+   "Steven Hill (64, 2.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 105,
+  "name": "Gavin Placide",
+  "pos": "PF/C",
+  "cls": "Fr",
+  "site": [
+   "Nic Claxton",
+   "Usman Garuba",
+   "Kai Jones"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dewayne Dedmon (77, 6.2 ppg, 544 g)",
+   "Brandan Wright (77, 6.9 ppg, 435 g)"
+  ],
+  "likely": [
+   "Mouhamed Gueye (75, 4.7 ppg, 125 g)",
+   "Ivan Rabb (73, 5.8 ppg, 84 g)"
+  ],
+  "floor": [
+   "Justin Patton (73, 3.9 ppg, 22 g)",
+   "Jaime Echenique (72, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 106,
+  "name": "Tre Singleton",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Kenrich Williams",
+   "Jalen Wilson",
+   "Jordan Miller"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Harrison Barnes (74, 13.1 ppg, 1184 g)",
+   "Dillon Brooks (72, 14.9 ppg, 605 g)"
+  ],
+  "likely": [
+   "Jordan Nwora (72, 7.2 ppg, 219 g)",
+   "Marcus Williams (75, 5.2 ppg, 224 g)"
+  ],
+  "floor": [
+   "KZ Okpala (80, 2.3 ppg, 95 g)",
+   "DaJuan Summers (73, 3.7 ppg, 75 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 107,
+  "name": "Xavier Edmonds",
+  "pos": "PF",
+  "cls": "Sr",
+  "site": [
+   "Brandon Bass",
+   "Kenrich Williams",
+   "JaKarr Sampson"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Trevor Booker (77, 6.9 ppg, 544 g)",
+   "Dante Cunningham (71, 5.7 ppg, 732 g)"
+  ],
+  "likely": [
+   "Damion James (69, 4.2 ppg, 36 g)",
+   "Juwan Morgan (76, 1.3 ppg, 69 g)"
+  ],
+  "floor": [
+   "Matt Costello (68, 1.0 ppg, 4 g)",
+   "Moses Wright (69, 1.2 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 108,
+  "name": "Trevin Jirak",
+  "pos": "PF/C",
+  "cls": "So",
+  "site": [
+   "Kelly Olynyk",
+   "Moritz Wagner",
+   "Luke Kornet"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Greg Monroe (53, 12.7 ppg, 673 g)",
+   "Franz Wagner (64, 19.6 ppg, 362 g)"
+  ],
+  "likely": [
+   "Perry Jones (49, 3.4 ppg, 149 g)",
+   "Kai Jones (55, 3.5 ppg, 107 g)"
+  ],
+  "floor": [
+   "Kyle Wiltjer (58, 1.1 ppg, 15 g)",
+   "Tyler Davis (50, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 109,
+  "name": "Cayden Boozer",
+  "pos": "PG",
+  "cls": "So",
+  "site": [
+   "Marcus Smart",
+   "Cory Joseph",
+   "Trent Forrest"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Russell Westbrook (82, 21.0 ppg, 1442 g)",
+   "Malcolm Brogdon (74, 15.0 ppg, 506 g)"
+  ],
+  "likely": [
+   "Andrew Harrison (77, 7.0 ppg, 151 g)",
+   "Daniss Jenkins (73, 9.6 ppg, 112 g)"
+  ],
+  "floor": [
+   "Javonte Smart (76, 2.8 ppg, 18 g)",
+   "Xavier Rathan-Mayes (75, 5.8 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 110,
+  "name": "Miles Rubin",
+  "pos": "C",
+  "cls": "Sr",
+  "site": [
+   "Robert Williams III",
+   "Ekpe Udoh",
+   "Charles Bassey"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Festus Ezeli (59, 4.0 ppg, 224 g)",
+   "Dylan Cardwell (67, 5.1 ppg, 57 g)"
+  ],
+  "likely": [
+   "Rakeem Christmas (60, 2.2 ppg, 28 g)",
+   "Amile Jefferson (67, 1.4 ppg, 29 g)"
+  ],
+  "floor": [
+   "Kyle Alexander (76, 1.0 ppg, 2 g)",
+   "Javin DeLaurier (63, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 111,
+  "name": "Rakim Chaney",
+  "pos": "PG/SG",
+  "cls": "So",
+  "site": [
+   "Davion Mitchell",
+   "Jared Butler",
+   "Jaylen Nowell"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Cameron Johnson (72, 12.6 ppg, 454 g)",
+   "Patty Mills (73, 8.5 ppg, 1017 g)"
+  ],
+  "likely": [
+   "Bez Mbeng (79, 8.1 ppg, 15 g)",
+   "Javon Freeman-Liberty (75, 7.0 ppg, 22 g)"
+  ],
+  "floor": [
+   "Curtis Jones (80, 2.9 ppg, 10 g)",
+   "Terquavion Smith (72, 3.5 ppg, 15 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 112,
+  "name": "Miles Byrd",
+  "pos": "SG/SF",
+  "cls": "Sr",
+  "site": [
+   "Matisse Thybulle",
+   "DeAndre Liggins",
+   "Justin Anderson"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Josh Richardson (42, 11.3 ppg, 586 g)",
+   "Norman Powell (41, 13.6 ppg, 782 g)"
+  ],
+  "likely": [
+   "Trent Forrest (47, 2.7 ppg, 155 g)",
+   "Deonte Burton (45, 2.5 ppg, 74 g)"
+  ],
+  "floor": [
+   "D.J. Kennedy (41, 6.0 ppg, 2 g)",
+   "Josh Reaves (62, 2.4 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 113,
+  "name": "Nik Khamenia",
+  "pos": "SF/PF",
+  "cls": "So",
+  "site": [
+   "Mike Dunleavy Jr.",
+   "Haywood Highsmith",
+   "Julian Champagnie"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 114,
+  "name": "Juke Harris",
+  "pos": "SG/SF",
+  "cls": "Jr",
+  "site": [
+   "Terrence Ross",
+   "Wesley Johnson",
+   "Johnny Juzang"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Luc Mbah a Moute (75, 6.4 ppg, 714 g)",
+   "Jalen Wilson (77, 7.5 ppg, 175 g)"
+  ],
+  "likely": [
+   "Drew Peterson (75, 2.1 ppg, 33 g)",
+   "Nigel Hayes (78, 3.0 ppg, 9 g)"
+  ],
+  "floor": [
+   "Cameron McGriff (80, 4.7 ppg, 3 g)",
+   "Donte Grantham (74, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 115,
+  "name": "Bryson Lucas",
+  "pos": "SF/PF",
+  "cls": "Sr",
+  "site": [
+   "Royce O'Neale",
+   "Kenrich Williams",
+   "Isaiah Mobley"
+  ],
+  "n_nba": 10,
+  "ceil": [
+   "Kenneth Faried (44, 11.2 ppg, 496 g)",
+   "Jordan Hamilton (45, 5.8 ppg, 154 g)"
+  ],
+  "likely": [
+   "Nathan Knight (38, 3.5 ppg, 116 g)",
+   "Jalen Slawson (57, 4.4 ppg, 42 g)"
+  ],
+  "floor": [
+   "Erik McCree (41, 0.0 ppg, 4 g)",
+   "Jerrelle Benimon (41, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 116,
+  "name": "Anthony Robinson II",
+  "pos": "SG",
+  "cls": "Sr",
+  "site": [
+   "Davion Mitchell",
+   "Ramon Sessions",
+   "Javonte Smart"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Norman Powell (72, 13.6 ppg, 782 g)",
+   "Terence Davis (72, 7.9 ppg, 239 g)"
+  ],
+  "likely": [
+   "Ron Baker (72, 3.1 ppg, 94 g)",
+   "Jamaree Bouyea (69, 4.5 ppg, 76 g)"
+  ],
+  "floor": [
+   "Isaiah Wong (68, 5.5 ppg, 22 g)",
+   "Jeremiah Martin (76, 4.7 ppg, 21 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 117,
+  "name": "Amare Bynum",
+  "pos": "PF",
+  "cls": "So",
+  "site": [
+   "P.J. Washington",
+   "Obi Toppin",
+   "Trendon Watford"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kyle Kuzma (81, 16.1 ppg, 664 g)",
+   "Wilson Chandler (77, 12.4 ppg, 691 g)"
+  ],
+  "likely": [
+   "Lamar Stevens (80, 5.6 ppg, 222 g)",
+   "Sam Dekker (79, 5.4 ppg, 204 g)"
+  ],
+  "floor": [
+   "Isaiah Hicks (80, 4.4 ppg, 21 g)",
+   "Robert Franks (77, 6.1 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 118,
+  "name": "Somto Cyril",
+  "pos": "C",
+  "cls": "Jr",
+  "site": [
+   "Clint Capela",
+   "Jericho Sims",
+   "Charles Bassey"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Joakim Noah (66, 8.8 ppg, 735 g)",
+   "Nick Richards (66, 7.0 ppg, 310 g)"
+  ],
+  "likely": [
+   "Christian Koloko (76, 2.9 ppg, 121 g)",
+   "Eric Moreland (68, 1.8 ppg, 90 g)"
+  ],
+  "floor": [
+   "Hamady Ndiaye (76, 0.6 ppg, 32 g)",
+   "Jesse Edwards (80, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 119,
+  "name": "John Blackwell",
+  "pos": "SG",
+  "cls": "Sr",
+  "site": [
+   "Max Strus",
+   "Anthony Morrow",
+   "Carsen Edwards"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Ochai Agbaji (71, 7.3 ppg, 262 g)",
+   "Donald Sloan (75, 5.4 ppg, 220 g)"
+  ],
+  "likely": [
+   "Ron Harper Jr. (72, 3.3 ppg, 58 g)",
+   "Cormac Ryan (79, 14.3 ppg, 11 g)"
+  ],
+  "floor": [
+   "Joe Crawford (76, 4.5 ppg, 2 g)",
+   "Rob Edwards (75, 1.5 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 120,
+  "name": "Jaxon Richardson",
+  "pos": "SF",
+  "cls": "Fr",
+  "site": [
+   "Miles Bridges",
+   "Peyton Watson",
+   "Jarrett Culver"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Terance Mann (67, 7.9 ppg, 517 g)",
+   "Matisse Thybulle (65, 5.0 ppg, 425 g)"
+  ],
+  "likely": [
+   "Elliot Williams (68, 5.0 ppg, 107 g)",
+   "Jared Rhoden (64, 5.5 ppg, 45 g)"
+  ],
+  "floor": [
+   "Keyontae Johnson (64, 1.2 ppg, 9 g)",
+   "Branden Dawson (70, 0.8 ppg, 6 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 121,
+  "name": "Coen Carr",
+  "pos": "SF",
+  "cls": "Sr",
+  "site": [
+   "Derrick Jones Jr.",
+   "Javonte Green",
+   "James White"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Josh Huestis (78, 2.4 ppg, 82 g)",
+   "Leaky Black (70, 4.2 ppg, 56 g)"
+  ],
+  "likely": [
+   "Marcus Landry (74, 2.4 ppg, 18 g)",
+   "Yves Pons (78, 1.2 ppg, 11 g)"
+  ],
+  "floor": [
+   "Taylor Griffin (72, 1.2 ppg, 8 g)",
+   "Dexter Dennis (70, 5.5 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 122,
+  "name": "Roman Domon",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Hedo Turkoglu",
+   "Timothe Luwawu-Cabarrot",
+   "Rayan Rupert"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Rui Hachimura (59, 12.7 ppg, 468 g)",
+   "Luke Babbitt (58, 4.8 ppg, 375 g)"
+  ],
+  "likely": [
+   "Cleanthony Early (61, 4.6 ppg, 52 g)",
+   "Drew Timme (59, 5.7 ppg, 35 g)"
+  ],
+  "floor": [
+   "Graham Ike (60, 4.5 ppg, 13 g)",
+   "Malik Dia (61, 2.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 123,
+  "name": "Braden Huff",
+  "pos": "PF/C",
+  "cls": "Sr",
+  "site": [
+   "Luka Garza",
+   "Drew Timme",
+   "Sean May"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Lavoy Allen (63, 4.7 ppg, 413 g)",
+   "Sandro Mamukelashvili (62, 7.1 ppg, 296 g)"
+  ],
+  "likely": [
+   "Johnathan Williams (63, 5.5 ppg, 37 g)",
+   "Drew Timme (56, 5.7 ppg, 35 g)"
+  ],
+  "floor": [
+   "Matt Costello (56, 1.0 ppg, 4 g)",
+   "Dennis Horner (62, 0.7 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 124,
+  "name": "Elliot Cadeau",
+  "pos": "PG",
+  "cls": "Sr",
+  "site": [
+   "Raymond Felton",
+   "Tyler Kolek",
+   "Frank Mason III"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Ish Smith (59, 7.0 ppg, 821 g)",
+   "Devonte' Graham (68, 10.9 ppg, 345 g)"
+  ],
+  "likely": [
+   "Nolan Smith (65, 3.3 ppg, 83 g)",
+   "Zavier Simpson (67, 7.8 ppg, 11 g)"
+  ],
+  "floor": [
+   "Jahmir Young (61, 1.9 ppg, 19 g)",
+   "Keith Appling (66, 1.2 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 125,
+  "name": "Neoklis Avdalas",
+  "pos": "SG/SF",
+  "cls": "So",
+  "site": [
+   "Kyle Anderson",
+   "Dalano Banton",
+   "Deividas Sirvydis"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 126,
+  "name": "Nolan Winter",
+  "pos": "C",
+  "cls": "Sr",
+  "site": [
+   "Frank Kaminsky",
+   "Jon Leuer",
+   "Micah Potter"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dwight Powell (69, 6.3 ppg, 806 g)",
+   "Miles Plumlee (60, 4.9 ppg, 347 g)"
+  ],
+  "likely": [
+   "Malik Williams (78, 2.7 ppg, 7 g)",
+   "Daniel Ochefu (63, 1.1 ppg, 22 g)"
+  ],
+  "floor": [
+   "Angel Delgado (62, 1.5 ppg, 2 g)",
+   "Javin DeLaurier (64, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 127,
+  "name": "Marc-Owen Fodzo Dada",
+  "pos": "PG",
+  "cls": "Intl",
+  "site": [
+   "T.J. Ford",
+   "Ish Smith",
+   "Yogi Ferrell"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 128,
+  "name": "Money Williams",
+  "pos": "SG",
+  "cls": "Sr",
+  "site": [
+   "Lou Williams",
+   "Jaylen Nowell",
+   "Markus Howard"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Norman Powell (75, 13.6 ppg, 782 g)",
+   "Garrett Temple (71, 5.9 ppg, 795 g)"
+  ],
+  "likely": [
+   "Toure' Murry (83, 2.7 ppg, 54 g)",
+   "Jorge Gutierrez (74, 2.8 ppg, 51 g)"
+  ],
+  "floor": [
+   "Marcus Garrett (73, 2.6 ppg, 16 g)",
+   "RJ Nembhard Jr. (74, 1.1 ppg, 14 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 129,
+  "name": "Robert Wright III",
+  "pos": "PG",
+  "cls": "Jr",
+  "site": [
+   "Tyus Jones",
+   "Jaylen Nowell",
+   "Markus Howard"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kemba Walker (74, 19.3 ppg, 784 g)",
+   "Payton Pritchard (66, 10.1 ppg, 521 g)"
+  ],
+  "likely": [
+   "Isaiah Taylor (66, 6.1 ppg, 73 g)",
+   "Chris Wright (68, 3.6 ppg, 33 g)"
+  ],
+  "floor": [
+   "Sean Pedulla (64, 1.9 ppg, 7 g)",
+   "Keith Appling (64, 1.2 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 130,
+  "name": "Blue Cain",
+  "pos": "SG",
+  "cls": "Sr",
+  "site": [
+   "Gary Harris",
+   "Pat Connaughton",
+   "Jodie Meeks"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Josh Hart (80, 10.5 ppg, 674 g)",
+   "Solomon Hill (82, 5.3 ppg, 482 g)"
+  ],
+  "likely": [
+   "Davon Reed (84, 3.1 ppg, 119 g)",
+   "Admiral Schofield (80, 3.3 ppg, 130 g)"
+  ],
+  "floor": [
+   "Keyontae Johnson (79, 1.2 ppg, 9 g)",
+   "J.P. Macura (80, 2.0 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 131,
+  "name": "Larry Johnson",
+  "pos": "SG",
+  "cls": "So",
+  "site": [
+   "Monta Ellis",
+   "Jordan Clarkson",
+   "Jaylen Nowell"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Rodney Stuckey (62, 12.4 ppg, 678 g)",
+   "Elfrid Payton (54, 9.7 ppg, 528 g)"
+  ],
+  "likely": [
+   "Ray McCallum (55, 6.2 ppg, 148 g)",
+   "Charles Jenkins (65, 3.9 ppg, 103 g)"
+  ],
+  "floor": [
+   "Curtis Jones (58, 2.9 ppg, 10 g)",
+   "Rob Edwards (57, 1.5 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 132,
+  "name": "Jalen Haynes",
+  "pos": "PG",
+  "cls": "So",
+  "site": [
+   "C.J. McCollum",
+   "Kendrick Nunn",
+   "Max Abmas"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Klay Thompson (59, 18.5 ppg, 1118 g)",
+   "Derrick White (66, 13.4 ppg, 679 g)"
+  ],
+  "likely": [
+   "Brandin Podziemski (59, 12.0 ppg, 254 g)",
+   "AJ Green (68, 7.2 ppg, 271 g)"
+  ],
+  "floor": [
+   "Jason Preston (62, 2.4 ppg, 22 g)",
+   "Milton Doyle (66, 3.4 ppg, 10 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 133,
+  "name": "Amani Hansberry",
+  "pos": "PF",
+  "cls": "Sr",
+  "site": [
+   "Grant Williams",
+   "Jared Dudley",
+   "Pete Nance"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Chandler Parsons (78, 12.8 ppg, 452 g)",
+   "Sandro Mamukelashvili (79, 7.1 ppg, 296 g)"
+  ],
+  "likely": [
+   "Drew Peterson (82, 2.1 ppg, 33 g)",
+   "Jamorko Pickett (75, 3.8 ppg, 13 g)"
+  ],
+  "floor": [
+   "Ryan Reid (78, 2.0 ppg, 4 g)",
+   "J.J. O'Brien (75, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 134,
+  "name": "Darius Bivins",
+  "pos": "PG",
+  "cls": "Fr",
+  "site": [
+   "Patty Mills",
+   "Jose Alvarado",
+   "Isaiah Stevens"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Fred VanVleet (75, 14.6 ppg, 625 g)",
+   "Eric Bledsoe (65, 13.5 ppg, 803 g)"
+  ],
+  "likely": [
+   "Shane Larkin (74, 5.4 ppg, 266 g)",
+   "Phil Pressey (66, 3.2 ppg, 146 g)"
+  ],
+  "floor": [
+   "David Stockton (73, 2.5 ppg, 8 g)",
+   "Shamorie Ponds (78, 2.2 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 135,
+  "name": "Thomas Dowd",
+  "pos": "PF",
+  "cls": "Sr",
+  "site": [
+   "Kenrich Williams",
+   "Luc Mbah a Moute",
+   "Jake Layman"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Chandler Parsons (61, 12.8 ppg, 452 g)",
+   "Dorian Finney-Smith (60, 8.0 ppg, 677 g)"
+  ],
+  "likely": [
+   "Travis Wear (58, 4.0 ppg, 68 g)",
+   "Josh Huestis (60, 2.4 ppg, 82 g)"
+  ],
+  "floor": [
+   "Jalen Bridges (62, 1.1 ppg, 8 g)",
+   "Donte Grantham (63, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 136,
+  "name": "Roko Prkacin",
+  "pos": "SF/PF",
+  "cls": "Fr",
+  "site": [
+   "Dario Saric",
+   "Georges Niang",
+   "Mario Hezonja"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Blake Griffin (72, 18.9 ppg, 834 g)",
+   "Marcus Morris Sr. (74, 12.0 ppg, 909 g)"
+  ],
+  "likely": [
+   "Trendon Watford (76, 7.5 ppg, 284 g)",
+   "Jeremiah Robinson-Earl (70, 5.9 ppg, 218 g)"
+  ],
+  "floor": [
+   "Kendall Brown (76, 1.2 ppg, 29 g)",
+   "Ben Moore (85, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 137,
+  "name": "Adam Atamna",
+  "pos": "SG",
+  "cls": "Intl",
+  "site": [
+   "Jordan Poole",
+   "Ty Jerome",
+   "Frank Ntilikina"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 138,
+  "name": "Dante Allen",
+  "pos": "SG",
+  "cls": "So",
+  "site": [
+   "Josh Hart",
+   "Malik Beasley",
+   "Jaden Hardy"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Malcolm Brogdon (80, 15.0 ppg, 506 g)",
+   "Tre Mann (78, 8.2 ppg, 246 g)"
+  ],
+  "likely": [
+   "Kobe Bufkin (81, 4.1 ppg, 44 g)",
+   "Khyri Thomas (79, 4.1 ppg, 42 g)"
+  ],
+  "floor": [
+   "J.P. Macura (76, 2.0 ppg, 3 g)",
+   "Troy Caupain (78, 2.5 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 139,
+  "name": "Chase Foster",
+  "pos": "PF",
+  "cls": "Fr",
+  "site": [
+   "Jerami Grant",
+   "Kenrich Williams",
+   "Kessler Edwards"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Franz Wagner (79, 19.6 ppg, 362 g)",
+   "Naz Reid (75, 12.0 ppg, 551 g)"
+  ],
+  "likely": [
+   "Earl Clark (77, 4.3 ppg, 271 g)",
+   "Jarell Martin (80, 5.3 ppg, 192 g)"
+  ],
+  "floor": [
+   "Chaney Johnson (75, 6.3 ppg, 32 g)",
+   "Julian Reese (76, 8.4 ppg, 19 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 140,
+  "name": "Jaden Toombs",
+  "pos": "PF/C",
+  "cls": "So",
+  "site": [
+   "Trayce Jackson-Davis",
+   "Jalen Smith",
+   "Trevion Williams"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Greg Monroe (79, 12.7 ppg, 673 g)",
+   "Josh McRoberts (69, 5.4 ppg, 452 g)"
+  ],
+  "likely": [
+   "Jarell Martin (71, 5.3 ppg, 192 g)",
+   "Mouhamed Gueye (71, 4.7 ppg, 125 g)"
+  ],
+  "floor": [
+   "Daniel Ochefu (69, 1.1 ppg, 22 g)",
+   "Chinanu Onuaku (70, 2.6 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 141,
+  "name": "Christian Gurdak",
+  "pos": "C",
+  "cls": "So",
+  "site": [
+   "Isaiah Stewart",
+   "Kevon Looney",
+   "Drew Timme"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jordan Hill (81, 7.7 ppg, 428 g)",
+   "Tyler Zeller (77, 6.8 ppg, 436 g)"
+  ],
+  "likely": [
+   "Samardo Samuels (81, 5.9 ppg, 108 g)",
+   "Travis Wear (77, 4.0 ppg, 68 g)"
+  ],
+  "floor": [
+   "Ben Bentil (75, 0.0 ppg, 3 g)",
+   "Tyler Davis (75, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 142,
+  "name": "Dellquan Warren",
+  "pos": "PG",
+  "cls": "Jr",
+  "site": [
+   "Jose Alvarado",
+   "Jordan McLaughlin",
+   "Craig Porter Jr."
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Elfrid Payton (44, 9.7 ppg, 528 g)",
+   "Ramon Sessions (30, 10.3 ppg, 712 g)"
+  ],
+  "likely": [
+   "Ray McCallum (35, 6.2 ppg, 148 g)",
+   "Charles Jenkins (29, 3.9 ppg, 103 g)"
+  ],
+  "floor": [
+   "Quincy Olivari (28, 1.5 ppg, 2 g)",
+   "Darius Brown II (56, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 143,
+  "name": "Chance Mallory",
+  "pos": "PG",
+  "cls": "So",
+  "site": [
+   "Nate Robinson",
+   "Jose Alvarado",
+   "Markus Howard"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Isaiah Thomas (66, 17.7 ppg, 582 g)",
+   "Shane Larkin (79, 5.4 ppg, 266 g)"
+  ],
+  "likely": [
+   "Chris Chiozza (64, 3.3 ppg, 101 g)",
+   "Markus Howard (62, 3.7 ppg, 73 g)"
+  ],
+  "floor": [
+   "Isaiah Stevens (69, 1.7 ppg, 6 g)",
+   "David Stockton (63, 2.5 ppg, 8 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 144,
+  "name": "Zayden High",
+  "pos": "PF/C",
+  "cls": "Jr",
+  "site": [
+   "Trayce Jackson-Davis",
+   "Jalen Smith",
+   "Trevion Williams"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Joakim Noah (64, 8.8 ppg, 735 g)",
+   "Andrew Nicholson (68, 6.0 ppg, 285 g)"
+  ],
+  "likely": [
+   "Derrick Caracter (78, 2.0 ppg, 40 g)",
+   "Drew Timme (64, 5.7 ppg, 35 g)"
+  ],
+  "floor": [
+   "Josh Oduro (75, 8.3 ppg, 3 g)",
+   "Kevin Hervey (66, 1.9 ppg, 9 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 145,
+  "name": "Johann Gr\u00fcnloh",
+  "pos": "C",
+  "cls": "So",
+  "site": [
+   "Walker Kessler",
+   "Drew Eubanks",
+   "Thomas Bryant"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Nic Claxton (69, 10.3 ppg, 410 g)",
+   "Robin Lopez (60, 8.4 ppg, 1028 g)"
+  ],
+  "likely": [
+   "Solomon Alabi (70, 1.6 ppg, 24 g)",
+   "AJ Hammons (70, 2.3 ppg, 21 g)"
+  ],
+  "floor": [
+   "Jaime Echenique (64, 0.0 ppg, 1 g)",
+   "Jonas Aidoo (69, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 146,
+  "name": "Aiden Derkack",
+  "pos": "SG/SF",
+  "cls": "Fr",
+  "site": [
+   "Josh Hart",
+   "Royce O'Neale",
+   "Justin Champagnie"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Evan Turner (76, 9.5 ppg, 768 g)",
+   "Solomon Hill (73, 5.3 ppg, 482 g)"
+  ],
+  "likely": [
+   "Archie Goodwin (72, 6.3 ppg, 165 g)",
+   "Jeffery Taylor (73, 6.1 ppg, 131 g)"
+  ],
+  "floor": [
+   "Timmy Allen (74, 2.6 ppg, 5 g)",
+   "Rawle Alkins (72, 3.7 ppg, 10 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 147,
+  "name": "David Punch",
+  "pos": "PF",
+  "cls": "Jr",
+  "site": [
+   "Kenrich Williams",
+   "Jalen Wilson",
+   "Pete Nance"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "DeMarre Carroll (74, 9.0 ppg, 636 g)",
+   "Montrezl Harrell (78, 11.9 ppg, 548 g)"
+  ],
+  "likely": [
+   "Gary Clark (78, 3.2 ppg, 177 g)",
+   "Troy Williams (75, 5.6 ppg, 77 g)"
+  ],
+  "floor": [
+   "Branden Dawson (76, 0.8 ppg, 6 g)",
+   "Ben Moore (76, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 148,
+  "name": "Mantas Juzenas",
+  "pos": "SG",
+  "cls": "So",
+  "site": [
+   "Mike Miller",
+   "Isaiah Joe",
+   "Sam Merrill"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Miles Bridges (79, 15.8 ppg, 525 g)",
+   "Kevin Huerter (77, 11.2 ppg, 608 g)"
+  ],
+  "likely": [
+   "Bennedict Mathurin (81, 15.4 ppg, 300 g)",
+   "Danuel House Jr. (78, 7.3 ppg, 320 g)"
+  ],
+  "floor": [
+   "Jamel Artis (83, 5.1 ppg, 15 g)",
+   "Malik Fitts (77, 1.2 ppg, 26 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 149,
+  "name": "Bryson Howard",
+  "pos": "SG/SF",
+  "cls": "Fr",
+  "site": [
+   "Brandin Podziemski",
+   "Christian Braun",
+   "Jordan Miller"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Bradley Beal (72, 21.5 ppg, 859 g)",
+   "Kentavious Caldwell-Pope (72, 10.8 ppg, 1053 g)"
+  ],
+  "likely": [
+   "Jaden Ivey (74, 14.8 ppg, 218 g)",
+   "Ochai Agbaji (76, 7.3 ppg, 262 g)"
+  ],
+  "floor": [
+   "Malachi Richardson (73, 2.9 ppg, 69 g)",
+   "Ron Harper Jr. (79, 3.3 ppg, 58 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 150,
+  "name": "Jalen Shelley",
+  "pos": "PF",
+  "cls": "Jr",
+  "site": [
+   "Kenrich Williams",
+   "Jalen Wilson",
+   "Pete Nance"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Chandler Parsons (76, 12.8 ppg, 452 g)",
+   "Jeff Green (74, 11.3 ppg, 1355 g)"
+  ],
+  "likely": [
+   "Isaiah Roby (72, 7.7 ppg, 151 g)",
+   "Jake Layman (73, 4.8 ppg, 249 g)"
+  ],
+  "floor": [
+   "Isaiah Mobley (79, 2.7 ppg, 22 g)",
+   "Justin Harper (73, 2.1 ppg, 21 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 151,
+  "name": "Mohammad Habhab",
+  "pos": "PF",
+  "cls": "So",
+  "site": [
+   "Pascal Siakam",
+   "Precious Achiuwa",
+   "Jarell Martin"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Domantas Sabonis (57, 15.9 ppg, 711 g)",
+   "Richaun Holmes (65, 8.5 ppg, 491 g)"
+  ],
+  "likely": [
+   "Eric Moreland (56, 1.8 ppg, 90 g)",
+   "Malevy Leons (60, 2.3 ppg, 42 g)"
+  ],
+  "floor": [
+   "Keith Benson (55, 0.0 ppg, 3 g)",
+   "Malik Dia (53, 2.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 152,
+  "name": "Thijs De Ridder",
+  "pos": "PF",
+  "cls": "So",
+  "site": [
+   "Dario Saric",
+   "Dean Wade",
+   "Isaiah Mobley"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Chandler Parsons (70, 12.8 ppg, 452 g)",
+   "Marcus Morris Sr. (72, 12.0 ppg, 909 g)"
+  ],
+  "likely": [
+   "Jalen McDaniels (70, 6.7 ppg, 259 g)",
+   "Kris Murray (75, 5.0 ppg, 212 g)"
+  ],
+  "floor": [
+   "Jarrod Uthoff (72, 3.7 ppg, 16 g)",
+   "Trey Thompkins (69, 2.3 ppg, 23 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 153,
+  "name": "Trent Egbiremolen",
+  "pos": "SG",
+  "cls": "Fr",
+  "site": [
+   "Gary Trent Jr.",
+   "Josh Okogie",
+   "Jahmi'us Ramsey"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Cameron Johnson (66, 12.6 ppg, 454 g)",
+   "Tristan Thompson (73, 8.1 ppg, 923 g)"
+  ],
+  "likely": [
+   "Nate Wolters (66, 5.5 ppg, 84 g)",
+   "A.J. Lawson (69, 4.6 ppg, 119 g)"
+  ],
+  "floor": [
+   "Chris Youngblood (62, 2.8 ppg, 38 g)",
+   "Jalen Harris (77, 7.4 ppg, 13 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 154,
+  "name": "Nolan Minessale",
+  "pos": "SG",
+  "cls": "Jr",
+  "site": [
+   "Sam Merrill",
+   "Cam Spencer",
+   "Kyle Guy"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Donte DiVincenzo (77, 10.8 ppg, 556 g)",
+   "Ty Jerome (81, 10.3 ppg, 270 g)"
+  ],
+  "likely": [
+   "Wendell Moore Jr. (79, 2.2 ppg, 102 g)",
+   "Gabe Pruitt (84, 2.0 ppg, 61 g)"
+  ],
+  "floor": [
+   "Andy Rautins (76, 1.6 ppg, 5 g)",
+   "J.P. Macura (82, 2.0 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 155,
+  "name": "Bryson Tiller",
+  "pos": "C",
+  "cls": "So",
+  "site": [
+   "Isaiah Stewart",
+   "Moussa Diabate",
+   "Ryan Kalkbrenner"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Nic Claxton (76, 10.3 ppg, 410 g)",
+   "Tyler Zeller (78, 6.8 ppg, 436 g)"
+  ],
+  "likely": [
+   "Ryan Kelly (72, 6.0 ppg, 163 g)",
+   "Mfiondu Kabengele (72, 2.6 ppg, 55 g)"
+  ],
+  "floor": [
+   "Jaime Echenique (79, 0.0 ppg, 1 g)",
+   "Jonas Aidoo (74, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 156,
+  "name": "DeWayne Brown II",
+  "pos": "PF",
+  "cls": "So",
+  "site": [
+   "Jaylin Williams",
+   "Charles Bassey",
+   "Trevion Williams"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Nikola Vucevic (67, 16.8 ppg, 1080 g)",
+   "Kyle Kuzma (67, 16.1 ppg, 664 g)"
+  ],
+  "likely": [
+   "Derrick Brown (66, 5.2 ppg, 171 g)",
+   "Bruno Fernando (72, 3.9 ppg, 227 g)"
+  ],
+  "floor": [
+   "Jarnell Stokes (65, 2.4 ppg, 28 g)",
+   "Tobe Awaka (74, 2.0 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 157,
+  "name": "Massamba Diop",
+  "pos": "C",
+  "cls": "So",
+  "site": [
+   "Nic Claxton",
+   "Neemias Queta",
+   "Jaxson Hayes"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Brook Lopez (43, 15.3 ppg, 1292 g)",
+   "Jakob Poeltl (55, 8.9 ppg, 690 g)"
+  ],
+  "likely": [
+   "Alex Len (53, 6.6 ppg, 700 g)",
+   "Luke Kornet (61, 5.1 ppg, 507 g)"
+  ],
+  "floor": [
+   "Lawson Lovering (67, 2.7 ppg, 7 g)",
+   "Jon Teske (60, 0.0 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 158,
+  "name": "Nigel James",
+  "pos": "PG",
+  "cls": "So",
+  "site": [
+   "Kendrick Nunn",
+   "Scotty Pippen Jr.",
+   "Markus Howard"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kemba Walker (65, 19.3 ppg, 784 g)",
+   "Davion Mitchell (67, 8.5 ppg, 406 g)"
+  ],
+  "likely": [
+   "Shabazz Napier (68, 7.1 ppg, 350 g)",
+   "Isaiah Taylor (65, 6.1 ppg, 73 g)"
+  ],
+  "floor": [
+   "Maalik Wayns (64, 2.7 ppg, 29 g)",
+   "Josh Gray (80, 4.9 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 159,
+  "name": "Killyan Toure",
+  "pos": "PG/SG",
+  "cls": "So",
+  "site": [
+   "Iman Shumpert",
+   "Jevon Carter",
+   "Jaden Springer"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 160,
+  "name": "Julius Price",
+  "pos": "SG",
+  "cls": "Fr",
+  "site": [
+   "Anfernee Simons",
+   "Malik Beasley",
+   "Jaden Hardy"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Tyrese Maxey (81, 21.0 ppg, 466 g)",
+   "Malcolm Brogdon (78, 15.0 ppg, 506 g)"
+  ],
+  "likely": [
+   "Mason Jones (75, 4.4 ppg, 51 g)",
+   "Xavier Munford (82, 4.2 ppg, 24 g)"
+  ],
+  "floor": [
+   "Ty-Shon Alexander (75, 0.7 ppg, 15 g)",
+   "Malik Newman (76, 5.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 161,
+  "name": "Pace Prosser",
+  "pos": "PG",
+  "cls": "Jr",
+  "site": [
+   "Tyus Jones",
+   "Collin Gillespie",
+   "Tyler Kolek"
+  ],
+  "n_nba": 7,
+  "ceil": [
+   "Stephen Curry (44, 25.1 ppg, 1248 g)",
+   "CJ McCollum (45, 19.5 ppg, 956 g)"
+  ],
+  "likely": [
+   "Jeremy Lin (60, 11.4 ppg, 505 g)",
+   "Bobby Brown (74, 4.4 ppg, 161 g)"
+  ],
+  "floor": [
+   "Will Cherry (55, 1.9 ppg, 8 g)",
+   "Matt Mooney (58, 0.4 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 162,
+  "name": "Anthony Felesi",
+  "pos": "SG",
+  "cls": "Fr",
+  "site": [
+   "Josh Okogie",
+   "Jaylen Martin",
+   "Kendall Brown"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Mikal Bridges (71, 14.5 ppg, 732 g)",
+   "Patrick Williams (72, 8.9 ppg, 369 g)"
+  ],
+  "likely": [
+   "Justin Anderson (73, 5.3 ppg, 255 g)",
+   "Gary Clark (72, 3.2 ppg, 177 g)"
+  ],
+  "floor": [
+   "Branden Dawson (72, 0.8 ppg, 6 g)",
+   "Hunter Sallis (73, 1.0 ppg, 7 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 163,
+  "name": "Kanon Catchings",
+  "pos": "SF",
+  "cls": "Jr",
+  "site": [
+   "Cam Johnson",
+   "Kris Murray",
+   "Kessler Edwards"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Chandler Parsons (74, 12.8 ppg, 452 g)",
+   "Corey Brewer (74, 8.6 ppg, 873 g)"
+  ],
+  "likely": [
+   "Kris Murray (69, 5.0 ppg, 212 g)",
+   "Jake Layman (68, 4.8 ppg, 249 g)"
+  ],
+  "floor": [
+   "Craig Brackins (66, 1.8 ppg, 17 g)",
+   "Demetris Nichols (66, 1.2 ppg, 18 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 164,
+  "name": "Deron Rippey Jr.",
+  "pos": "PG",
+  "cls": "Fr",
+  "site": [
+   "Jaden Ivey",
+   "Cole Anthony",
+   "Nick Smith Jr."
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Jrue Holiday (72, 15.8 ppg, 1215 g)",
+   "Dion Waiters (67, 12.8 ppg, 441 g)"
+  ],
+  "likely": [
+   "Tyler Ennis (71, 4.2 ppg, 187 g)",
+   "Caleb Love (70, 9.7 ppg, 53 g)"
+  ],
+  "floor": [
+   "Javonte Smart (68, 2.8 ppg, 18 g)",
+   "Trevon Duval (73, 2.5 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 165,
+  "name": "Taylen Kinney",
+  "pos": "PG",
+  "cls": "Fr",
+  "site": [
+   "Tyus Jones",
+   "Jalen Pickett",
+   "Jahmi'us Ramsey"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kris Dunn (67, 7.5 ppg, 521 g)",
+   "Andrew Nembhard (72, 11.7 ppg, 321 g)"
+  ],
+  "likely": [
+   "Jared Butler (66, 6.6 ppg, 149 g)",
+   "Darius Morris (67, 3.5 ppg, 136 g)"
+  ],
+  "floor": [
+   "Jordan Bone (76, 2.8 ppg, 24 g)",
+   "Ty-Shon Alexander (69, 0.7 ppg, 15 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 166,
+  "name": "Jalen Haralson",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Josh Okogie",
+   "Jaylen Martin",
+   "Kendall Brown"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dillon Brooks (72, 14.9 ppg, 605 g)",
+   "Taurean Prince (73, 9.7 ppg, 642 g)"
+  ],
+  "likely": [
+   "Mike Scott (72, 6.6 ppg, 611 g)",
+   "Trendon Watford (80, 7.5 ppg, 284 g)"
+  ],
+  "floor": [
+   "D.J. Kennedy (75, 6.0 ppg, 2 g)",
+   "Kris Joseph (72, 0.9 ppg, 10 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 167,
+  "name": "Trent Perry",
+  "pos": "PG",
+  "cls": "Jr",
+  "site": [
+   "Tre Jones",
+   "Collin Gillespie",
+   "Jalen Pickett"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Donte DiVincenzo (74, 10.8 ppg, 556 g)",
+   "Ayo Dosunmu (79, 11.6 ppg, 389 g)"
+  ],
+  "likely": [
+   "Acie Law (81, 3.8 ppg, 199 g)",
+   "Wendell Moore Jr. (76, 2.2 ppg, 102 g)"
+  ],
+  "floor": [
+   "Javonte Smart (71, 2.8 ppg, 18 g)",
+   "Jarron Cumberland (72, 0.7 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 168,
+  "name": "Jacob Cofie",
+  "pos": "SF/PF",
+  "cls": "Jr",
+  "site": [
+   "Larry Nance Jr.",
+   "Zeke Nnaji",
+   "Usman Garuba"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Gorgui Dieng (68, 7.2 ppg, 637 g)",
+   "Ekpe Udoh (72, 3.4 ppg, 397 g)"
+  ],
+  "likely": [
+   "D.J. White (67, 5.8 ppg, 139 g)",
+   "Mamadi Diakite (67, 2.7 ppg, 65 g)"
+  ],
+  "floor": [
+   "Tariq Owens (69, 1.3 ppg, 3 g)",
+   "Jonas Aidoo (69, 0.0 ppg, 1 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 169,
+  "name": "Darren Harris",
+  "pos": "SG",
+  "cls": "Jr",
+  "site": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Jordan Hall"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Arron Afflalo (75, 10.6 ppg, 792 g)",
+   "Anthony Morrow (72, 9.4 ppg, 571 g)"
+  ],
+  "likely": [
+   "Jabari Brown (76, 11.9 ppg, 19 g)",
+   "Malcolm Lee (72, 3.9 ppg, 36 g)"
+  ],
+  "floor": [
+   "Andre Dawkins (73, 0.8 ppg, 4 g)",
+   "MJ Walker (69, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 170,
+  "name": "Kam Taylor",
+  "pos": "SG",
+  "cls": "Jr",
+  "site": [
+   "Josh Okogie",
+   "Jaylen Martin",
+   "Kendall Brown"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Khris Middleton (77, 16.3 ppg, 935 g)",
+   "Luc Mbah a Moute (71, 6.4 ppg, 714 g)"
+  ],
+  "likely": [
+   "Jeffery Taylor (71, 6.1 ppg, 131 g)",
+   "Devyn Marble (74, 2.4 ppg, 41 g)"
+  ],
+  "floor": [
+   "Nigel Hayes (79, 3.0 ppg, 9 g)",
+   "Billy Garrett Jr. (76, 6.5 ppg, 4 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 171,
+  "name": "Jasiah Jervis",
+  "pos": "SG",
+  "cls": "Fr",
+  "site": [
+   "Desmond Bane",
+   "Isaiah Joe",
+   "Jordan Hall"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Nickeil Alexander-Walker (80, 10.9 ppg, 525 g)",
+   "Aaron Nesmith (79, 9.5 ppg, 410 g)"
+  ],
+  "likely": [
+   "Joshua Primo (88, 5.6 ppg, 57 g)",
+   "Malachi Richardson (84, 2.9 ppg, 69 g)"
+  ],
+  "floor": [
+   "Xavier Silas (81, 2.6 ppg, 5 g)",
+   "MJ Walker (79, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 172,
+  "name": "Dillan Shaw",
+  "pos": "SF",
+  "cls": "So",
+  "site": [
+   "Josh Hart",
+   "Jordan Miller",
+   "Jalen Bridges"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dorian Finney-Smith (78, 8.0 ppg, 677 g)",
+   "Christian Braun (73, 9.5 ppg, 349 g)"
+  ],
+  "likely": [
+   "Oshae Brissett (78, 6.4 ppg, 242 g)",
+   "Sam Dekker (76, 5.4 ppg, 204 g)"
+  ],
+  "floor": [
+   "Vic Law (78, 2.0 ppg, 9 g)",
+   "Jalen Bridges (75, 1.1 ppg, 8 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 173,
+  "name": "Tahaad Pettiford",
+  "pos": "PG",
+  "cls": "Jr",
+  "site": [
+   "Jordan Clarkson",
+   "Jared Butler",
+   "Collin Gillespie"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Kemba Walker (71, 19.3 ppg, 784 g)",
+   "Tim Frazier (72, 4.8 ppg, 298 g)"
+  ],
+  "likely": [
+   "Justin Robinson (68, 2.6 ppg, 43 g)",
+   "Chris Wright (75, 3.6 ppg, 33 g)"
+  ],
+  "floor": [
+   "Sean Pedulla (80, 1.9 ppg, 7 g)",
+   "Keith Appling (75, 1.2 ppg, 5 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 174,
+  "name": "Mouhamed Faye",
+  "pos": "C",
+  "cls": "Intl",
+  "site": [
+   "Clint Capela",
+   "Mouhamed Gueye",
+   "Moses Brown"
+  ],
+  "n_nba": 0,
+  "flag": "International: no college season to match"
+ },
+ {
+  "rank": 175,
+  "name": "Karter Knox",
+  "pos": "SF",
+  "cls": "Jr",
+  "site": [
+   "Caleb Martin",
+   "Ochai Agbaji",
+   "Romeo Langford"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Alonzo Gee (78, 6.7 ppg, 409 g)",
+   "Jaime Jaquez Jr. (80, 12.2 ppg, 247 g)"
+  ],
+  "likely": [
+   "Kelan Martin (81, 5.5 ppg, 95 g)",
+   "Jared Rhoden (82, 5.5 ppg, 45 g)"
+  ],
+  "floor": [
+   "Tony Mitchell (78, 1.3 ppg, 21 g)",
+   "Cameron McGriff (78, 4.7 ppg, 3 g)"
+  ],
+  "flag": ""
+ },
+ {
+  "rank": 176,
+  "name": "Cole Cloer",
+  "pos": "SF",
+  "cls": "Fr",
+  "site": [
+   "Moses Moody",
+   "Dalton Knecht",
+   "Jett Howard"
+  ],
+  "n_nba": 12,
+  "ceil": [
+   "Dean Wade (70, 5.1 ppg, 389 g)",
+   "Landry Fields (76, 6.7 ppg, 263 g)"
+  ],
+  "likely": [
+   "James Young (67, 2.2 ppg, 105 g)",
+   "DaJuan Summers (71, 3.7 ppg, 75 g)"
+  ],
+  "floor": [
+   "Aleem Ford (66, 2.8 ppg, 5 g)",
+   "Donte Grantham (69, 0.0 ppg, 2 g)"
+  ],
+  "flag": ""
+ }
+]

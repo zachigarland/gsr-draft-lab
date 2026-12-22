@@ -79,4 +79,22 @@ h['A1'].font = Font(bold=True); h['A11'].font = Font(bold=True)
 h.column_dimensions['A'].width = 140
 for r in h.iter_rows():
     for c in r: c.alignment = Alignment(wrap_text=True, vertical='top')
+
+# Comps to decide: two picks per slot from his 12 closest NBA matches, plus blank columns for Zach's call
+import os
+if os.path.exists(D + 'comp_proposals.json'):
+    cp = wb.create_sheet('Comps to decide', 0)
+    CH = ['Rank', 'Prospect', 'Pos', 'Class', 'Site ceiling now', 'Site likely now', 'Site floor now',
+          'Ceiling option 1', 'Ceiling option 2', 'Likely option 1', 'Likely option 2', 'Floor option 1', 'Floor option 2',
+          'Flag', 'YOUR CEILING', 'YOUR LIKELY', 'YOUR FLOOR']
+    cp.append(CH)
+    for r in json.load(open(D + 'comp_proposals.json')):
+        g = lambda k, i: (r.get(k) or [None, None])[i] if len(r.get(k) or []) > i else None
+        cp.append([r['rank'], r['name'], r['pos'], r['cls'], *r['site'], g('ceil', 0), g('ceil', 1), g('likely', 0), g('likely', 1),
+                   g('floor', 0), g('floor', 1), r['flag'] or None, None, None, None])
+    for c in cp[1]: c.font = Font(bold=True); c.fill = hdr
+    for c in cp[1][14:]: c.fill = PatternFill('solid', fgColor='FCE4E4')
+    cp.freeze_panes = 'C2'; cp.auto_filter.ref = f"A1:Q{cp.max_row}"
+    for k, w in dict(A=6, B=22, C=8, D=6, E=20, F=20, G=20, H=32, I=32, J=32, K=32, L=32, M=32, N=30, O=20, P=20, Q=20).items(): cp.column_dimensions[k].width = w
+
 wb.save(D + 'similar_seasons.xlsx'); print(n, 'match rows')

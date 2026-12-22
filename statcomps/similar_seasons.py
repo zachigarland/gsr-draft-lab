@@ -158,5 +158,14 @@ for p in board:
               tov=round(pr.turnovers/gp,1), fg=round(pr.field_goals_made/max(pr.field_goals_attempted,1)*100,1),
               tp=round(pr.three_point_field_goals_made/max(pr.three_point_field_goals_attempted,1)*100,1), tpa=round(pr.three_point_field_goals_attempted/gp,1),
               ft=round(pr.free_throws_made/max(pr.free_throws_attempted,1)*100,1), ts=round(pr.ts*100,1), gp=int(gp), mpg=round(pr.minutes/gp,1), sos_pct=int(pr.sos_pct) if pd.notna(pr.sos_pct) else None, team_pct=int(pr.rating_pct) if pd.notna(pr.rating_pct) else None)
-    out[p['name']] = dict(rank=p['rank'], team=p['team'], cls=p['cls'], ht=p['ht'], pos=p['pos'], me=me, hit25=hit, comps=res)
+    pool_nba = []
+    for _, c in cand[cand.nba & (cand.season <= 2024)].iterrows():
+        dr = draft(c)
+        if dr and dr[0] >= 2024: continue
+        cr = career(c['name'], c.season, c.athlete_id)
+        if cr is None or any(x['name'] == c['name'] for x in pool_nba): continue
+        pool_nba.append(dict(name=c['name'], season=f"{c.season-1}-{str(c.season)[2:]}", sim=max(0, round(100 - c.dist * 40)),
+            nba_g=int(cr.g), nba_ppg=round(cr.ppg, 1), nba_mpg=round(cr.mpg, 1), nba_best=round(cr.best, 1) if pd.notna(cr.best) else None))
+        if len(pool_nba) == 12: break
+    out[p['name']] = dict(rank=p['rank'], team=p['team'], cls=p['cls'], ht=p['ht'], pos=p['pos'], me=me, hit25=hit, comps=res, nba_pool=pool_nba)
 json.dump(out, open(D + 'similar_seasons.json', 'w'), indent=1)
