@@ -1,9 +1,8 @@
 # GSR Draft Lab pipeline (not served)
-Clone this branch to /home/claude/work. Daily run:
-1. Run fetch_espn.js in a Chrome tab on espn.com, wait ~90s, read window.__t in 900-char slices, save as espn_raw.txt.
-2. python3 daily.py espn_raw.txt "<stats-through date, e.g. Nov 24>" <today ISO> "<today, e.g. Nov 25, 2026>"
-3. Copy site/index.html to the main branch, bump sitemap.xml lastmod, push main. Commit board_current.json and espn_current.json back to this branch.
-
+Clone this branch to /home/claude/work and the main branch to /home/claude/gsr-draft-lab. Refresh (only when Zach asks):
+1. python3 refresh.py  (dry run: builds everything from the sportsdataverse box score file and shows what changed)
+2. python3 refresh.py --publish  (same, then pushes main and this branch)
+No Chrome step. statcomps/raw_from_box.py turns player_box_2027.parquet into espn_raw.txt. Totals match the ESPN team stats pages exactly except minutes (rounding, a minute or two a season). The file posts each morning with the previous night's games. The old Chrome path (fetch_espn.js, then daily.py by hand) still works as a backup.
 
 ## Tools pages
 The mock draft, board builder and lottery pages live on main under mock/, bigboard/, lottery/ and tools/. They read the player data from the main index.html at load time, so the daily refresh updates them automatically. tools_patch.py adds the site nav to the main page during each build.
