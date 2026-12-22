@@ -64,7 +64,7 @@ if not PUBLISH:
 run(GIT + ['-C', MAIN, 'commit', '-qm', f'Stats through {thru_txt}'])
 run(['git', '-C', MAIN, '-c', 'push.negotiate=true', 'push', '-q'])
 run(['git', '-C', W, 'add', 'board_current.json', 'espn_current.json', 'espn_raw.txt', 'history.json',
-     'last_games.json', 'gamelogs.json', 'statcomps', 'refresh.py'])
+     'last_games.json', 'gamelogs.json', 'statcomps', 'refresh.py', 'reports_all.json'])
 run(GIT + ['-C', W, 'commit', '-qm', f'Refresh: stats through {thru_txt}'])
 run(['git', '-C', W, '-c', 'push.negotiate=true', 'push', '-q'])
 print('live: site and pipeline pushed')

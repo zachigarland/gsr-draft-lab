@@ -1,0 +1,2701 @@
+{
+ "Quentin Coleman": {
+  "ceil": [
+   "James Harden",
+   "Bradley Beal",
+   "Anthony Edwards"
+  ],
+  "likely": [
+   "Collin Sexton",
+   "Coby White",
+   "Alec Burks"
+  ],
+  "floor": [
+   "Isaiah Joe",
+   "Cason Wallace",
+   "Keon Ellis"
+  ]
+ },
+ "Caleb Holt": {
+  "ceil": [
+   "James Harden",
+   "Bradley Beal",
+   "Jamal Murray"
+  ],
+  "likely": [
+   "Nickeil Alexander-Walker",
+   "Malik Beasley",
+   "Alec Burks"
+  ],
+  "floor": [
+   "Brice Sensabaugh",
+   "Keon Ellis",
+   "Tyler Dorsey"
+  ]
+ },
+ "Tyran Stokes": {
+  "ceil": [
+   "Jayson Tatum",
+   "Andrew Wiggins",
+   "Brandon Ingram"
+  ],
+  "likely": [
+   "Tobias Harris",
+   "Harrison Barnes",
+   "Marcus Morris Sr."
+  ],
+  "floor": [
+   "Brandon Miller",
+   "Brice Sensabaugh",
+   "Jordan Hamilton"
+  ]
+ },
+ "Ivan Kharchenkov": {
+  "ceil": [
+   "Kawhi Leonard",
+   "Harrison Barnes",
+   "Dillon Brooks"
+  ],
+  "likely": [
+   "Otto Porter Jr.",
+   "Taurean Prince",
+   "Greivis Vasquez"
+  ],
+  "floor": [
+   "Jordan Nwora",
+   "Henry Walker",
+   "Jordan Hamilton"
+  ]
+ },
+ "Bruce Branch III": {
+  "ceil": [
+   "Jaylen Brown",
+   "Al-Farouq Aminu",
+   "Maurice Harkless"
+  ],
+  "likely": [
+   "Trendon Watford",
+   "JaKarr Sampson",
+   "Troy Williams"
+  ],
+  "floor": [
+   "Devin Robinson",
+   "Robert Woodard II",
+   "Branden Dawson"
+  ]
+ },
+ "Jordan Smith Jr.": {
+  "ceil": [
+   "Donovan Mitchell",
+   "John Wall",
+   "De'Aaron Fox"
+  ],
+  "likely": [
+   "Mike Conley",
+   "Eric Bledsoe",
+   "Marcus Smart"
+  ],
+  "floor": [
+   "Kris Dunn",
+   "Dennis Smith Jr.",
+   "Cason Wallace"
+  ]
+ },
+ "Alijah Arenas": {
+  "ceil": [
+   "Klay Thompson",
+   "Khris Middleton",
+   "Harrison Barnes"
+  ],
+  "likely": [
+   "De'Andre Hunter",
+   "Joe Harris",
+   "Taurean Prince"
+  ],
+  "floor": [
+   "Max Strus",
+   "Chase Budinger",
+   "Danuel House Jr."
+  ]
+ },
+ "Motiejus Krivas": {
+  "ceil": [
+   "Roy Hibbert",
+   "Mason Plumlee",
+   "Frank Kaminsky"
+  ],
+  "likely": [
+   "Marshall Plumlee",
+   "AJ Hammons",
+   "Liam Robbins"
+  ],
+  "floor": [
+   "Jon Teske",
+   "Jesse Edwards",
+   "Steven Hill"
+  ]
+ },
+ "Jason Crowe Jr.": {
+  "ceil": [
+   "Anthony Edwards",
+   "Eric Gordon",
+   "Coby White"
+  ],
+  "likely": [
+   "Max Strus",
+   "Jordan Crawford",
+   "Jaylen Nowell"
+  ],
+  "floor": [
+   "Mason Jones",
+   "Xavier Munford",
+   "Willie Warren"
+  ]
+ },
+ "Luigi Suigo": {
+  "ceil": [
+   "Lauri Markkanen",
+   "Brook Lopez",
+   "Spencer Hawes"
+  ],
+  "likely": [
+   "Chet Holmgren",
+   "Luke Kornet",
+   "Dereck Lively II"
+  ],
+  "floor": [
+   "Moses Brown",
+   "Hasheem Thabeet",
+   "Hunter Dickinson"
+  ]
+ },
+ "Braylon Mullins": {
+  "ceil": [
+   "Harrison Barnes",
+   "Dillon Brooks",
+   "Tim Hardaway Jr."
+  ],
+  "likely": [
+   "Georges Niang",
+   "Chase Budinger",
+   "Svi Mykhailiuk"
+  ],
+  "floor": [
+   "Jordan Hamilton",
+   "Jabari Brown",
+   "Payton Sandfort"
+  ]
+ },
+ "Colben Landrew": {
+  "ceil": [
+   "Khris Middleton",
+   "Jae Crowder",
+   "Maurice Harkless"
+  ],
+  "likely": [
+   "Chris Duarte",
+   "Cam Whitmore",
+   "Jordan Walsh"
+  ],
+  "floor": [
+   "Keyontae Johnson",
+   "D.J. Kennedy",
+   "Branden Dawson"
+  ]
+ },
+ "Daniel Jacobsen": {
+  "ceil": [
+   "Roy Hibbert",
+   "Luke Kornet"
+  ],
+  "likely": [
+   "Hasheem Thabeet",
+   "Solomon Alabi"
+  ],
+  "floor": [
+   "Lawson Lovering",
+   "Hunter Dickinson",
+   "Jon Teske"
+  ]
+ },
+ "Amari Allen": {
+  "ceil": [
+   "James Harden",
+   "Dillon Brooks",
+   "Desmond Bane"
+  ],
+  "likely": [
+   "De'Andre Hunter",
+   "Nickeil Alexander-Walker",
+   "Luke Kennard"
+  ],
+  "floor": [
+   "Nik Stauskas",
+   "Jordan Hamilton",
+   "Payton Sandfort"
+  ]
+ },
+ "Tim Ibukunoluwa": {
+  "ceil": [
+   "Pascal Siakam",
+   "Kenneth Faried",
+   "Isaac Jones"
+  ],
+  "likely": [
+   "Mouhamadou Gueye",
+   "Riley Minix",
+   "Joel Bolomboy"
+  ],
+  "floor": [
+   "Tony Mitchell",
+   "Jameel Warney",
+   "Trey Gilder"
+  ]
+ },
+ "Andrej Stojakovic": {
+  "ceil": [
+   "Georges Niang",
+   "Quincy Pondexter",
+   "Sam Young"
+  ],
+  "likely": [
+   "Luke Harangody",
+   "Malik Hairston",
+   "Jaron Blossomgame"
+  ],
+  "floor": [
+   "Marial Shayok",
+   "Vincent Edwards",
+   "Yante Maten"
+  ]
+ },
+ "Thomas Haugh": {
+  "ceil": [
+   "Dean Wade",
+   "Jon Leuer",
+   "Jake Layman"
+  ],
+  "likely": [
+   "Hunter Tyson",
+   "Rob Kurz",
+   "Cole Swider"
+  ],
+  "floor": [
+   "Vincent Edwards",
+   "David Wear",
+   "Donte Grantham"
+  ]
+ },
+ "Billy Richmond III": {
+  "ceil": [
+   "Caris LeVert",
+   "Gerald Henderson",
+   "Brandon Rush"
+  ],
+  "likely": [
+   "Landry Fields",
+   "Sam Young",
+   "MarShon Brooks"
+  ],
+  "floor": [
+   "Colby Jones",
+   "D.J. Kennedy",
+   "Kris Joseph"
+  ]
+ },
+ "Tounde Yessoufou": {
+  "ceil": [
+   "Kentavious Caldwell-Pope",
+   "Gary Harris",
+   "Devin Vassell"
+  ],
+  "likely": [
+   "Keon Ellis",
+   "MarShon Brooks",
+   "Terence Davis"
+  ],
+  "floor": [
+   "Xavier Sneed",
+   "Josh Reaves",
+   "Scottie Lewis"
+  ]
+ },
+ "Caleb Gaskins": {
+  "ceil": [
+   "Dillon Brooks",
+   "Chandler Parsons",
+   "Dorian Finney-Smith"
+  ],
+  "likely": [
+   "Rodney Hood",
+   "Naz Reid",
+   "Doug McDermott"
+  ],
+  "floor": [
+   "Micah Potter",
+   "Jordan Hamilton",
+   "Blake Hinson"
+  ]
+ },
+ "Michael Ruzic": {
+  "ceil": [
+   "Kevin Durant",
+   "Karl-Anthony Towns",
+   "Brook Lopez"
+  ],
+  "likely": [
+   "Evan Mobley",
+   "DeAndre Jordan",
+   "Jakob Poeltl"
+  ],
+  "floor": [
+   "Robin Lopez",
+   "Mo Bamba",
+   "Greg Oden"
+  ]
+ },
+ "Matas Vokietaitis": {
+  "ceil": [
+   "Joakim Noah",
+   "Kelly Olynyk",
+   "Mason Plumlee"
+  ],
+  "likely": [
+   "Jerome Adolphus Jordan",
+   "Randolph Morris",
+   "Dexter Pittman"
+  ],
+  "floor": [
+   "N'Faly Dante",
+   "Hunter Dickinson",
+   "Mike Tobey"
+  ]
+ },
+ "Toni Bryant": {
+  "ceil": [
+   "Onyeka Okongwu",
+   "Lavoy Allen",
+   "Drew Eubanks"
+  ],
+  "likely": [
+   "Samardo Samuels",
+   "Deyonta Davis",
+   "Kai Jones"
+  ],
+  "floor": [
+   "Tyler Lydon",
+   "Diamond Stone",
+   "Mangok Mathiang"
+  ]
+ },
+ "Ethan Brown": {
+  "ceil": [
+   "James Harden",
+   "Devin Booker",
+   "Zach LaVine"
+  ],
+  "likely": [
+   "Tyrese Haliburton",
+   "Nickeil Alexander-Walker",
+   "Jodie Meeks"
+  ],
+  "floor": [
+   "Isaiah Joe",
+   "Ty Jerome",
+   "Tyler Dorsey"
+  ]
+ },
+ "Matt Able": {
+  "ceil": [
+   "Malcolm Brogdon",
+   "Austin Reaves",
+   "Donte DiVincenzo"
+  ],
+  "likely": [
+   "Caleb Martin",
+   "Allen Crabbe",
+   "Pat Connaughton"
+  ],
+  "floor": [
+   "Tyler Dorsey",
+   "Jabari Brown",
+   "Cormac Ryan"
+  ]
+ },
+ "Najai Hines": {
+  "ceil": [
+   "Jakob Poeltl",
+   "Nic Claxton",
+   "Gorgui Dieng"
+  ],
+  "likely": [
+   "Justin Hamilton",
+   "Kai Jones",
+   "Adreian Payne"
+  ],
+  "floor": [
+   "Johnathan Motley",
+   "Donta Hall",
+   "JaJuan Johnson"
+  ]
+ },
+ "Malachi Moreno": {
+  "ceil": [
+   "Brook Lopez",
+   "Jakob Poeltl",
+   "Nic Claxton"
+  ],
+  "likely": [
+   "Tyler Zeller",
+   "Meyers Leonard",
+   "Cole Aldrich"
+  ],
+  "floor": [
+   "Hunter Dickinson",
+   "Alex Kirk",
+   "Jonas Aidoo"
+  ]
+ },
+ "Patrick Ngongba II": {
+  "ceil": [
+   "Joakim Noah",
+   "Mason Plumlee",
+   "Ekpe Udoh"
+  ],
+  "likely": [
+   "Olivier Sarr",
+   "Colin Castleton",
+   "Randolph Morris"
+  ],
+  "floor": [
+   "Daniel Ochefu",
+   "Courtney Sims",
+   "Tyler Davis"
+  ]
+ },
+ "Tyler Tanner": {
+  "ceil": [
+   "Kemba Walker",
+   "Payton Pritchard",
+   "Jevon Carter"
+  ],
+  "likely": [
+   "Frank Mason III",
+   "Sundiata Gaines",
+   "Chris Chiozza"
+  ],
+  "floor": [
+   "Marcus Paige",
+   "Chucky Hepburn",
+   "Shamorie Ponds"
+  ]
+ },
+ "Pryce Sandfort": {
+  "ceil": [
+   "Desmond Bane",
+   "Dorian Finney-Smith",
+   "Cameron Johnson"
+  ],
+  "likely": [
+   "Corey Kispert",
+   "Georges Niang",
+   "Sam Hauser"
+  ],
+  "floor": [
+   "Darius Miller",
+   "Jaylin Williams",
+   "Andrew White III"
+  ]
+ },
+ "Mercy Miller": {
+  "ceil": [
+   "Buddy Hield",
+   "Donte DiVincenzo",
+   "E'Twaun Moore"
+  ],
+  "likely": [
+   "Wendell Moore Jr.",
+   "Lester Quinones",
+   "Cory Higgins"
+  ],
+  "floor": [
+   "Jerome Dyson",
+   "Ty-Shon Alexander",
+   "Hunter Sallis"
+  ]
+ },
+ "Adonis Ratliff": {
+  "ceil": [
+   "Kevin Durant",
+   "Wendell Carter Jr.",
+   "Greg Monroe"
+  ],
+  "likely": [
+   "Donte Greene",
+   "Quincy Miller",
+   "Mfiondu Kabengele"
+  ],
+  "floor": [
+   "Grant Jerrett",
+   "Diamond Stone",
+   "Jaime Echenique"
+  ]
+ },
+ "Asim Djulovic": {
+  "ceil": [
+   "Gordon Hayward",
+   "Dillon Brooks",
+   "De'Andre Hunter"
+  ],
+  "likely": [
+   "Rodney Hood",
+   "Sam Hauser",
+   "Jake LaRavia"
+  ],
+  "floor": [
+   "Jordan Hamilton",
+   "Jamison Battle",
+   "Blake Hinson"
+  ]
+ },
+ "Miles Sadler": {
+  "ceil": [
+   "Kemba Walker",
+   "Fred VanVleet",
+   "Jose Alvarado"
+  ],
+  "likely": [
+   "Ryan Nembhard",
+   "Carsen Edwards",
+   "Kadeem Allen"
+  ],
+  "floor": [
+   "David Stockton",
+   "Marcus Paige",
+   "Shamorie Ponds"
+  ]
+ },
+ "Christian Collins": {
+  "ceil": [
+   "Brandon Ingram",
+   "Miles Bridges",
+   "Jerami Grant"
+  ],
+  "likely": [
+   "Justin Jackson",
+   "Chuma Okeke",
+   "Sam Dekker"
+  ],
+  "floor": [
+   "Marcus Derrickson",
+   "Vic Law",
+   "Jalen Bridges"
+  ]
+ },
+ "Silas Demary Jr.": {
+  "ceil": [
+   "Josh Richardson",
+   "Alex Caruso",
+   "Greivis Vasquez"
+  ],
+  "likely": [
+   "Kyle Weaver",
+   "Toure' Murry",
+   "Devyn Marble"
+  ],
+  "floor": [
+   "Marcus Garrett",
+   "Taze Moore",
+   "J.P. Macura"
+  ]
+ },
+ "Mason Falslev": {
+  "ceil": [
+   "Norman Powell",
+   "Terence Davis",
+   "Sean Kilpatrick"
+  ],
+  "likely": [
+   "Nolan Smith",
+   "Ben Uzoh",
+   "Skylar Mays"
+  ],
+  "floor": [
+   "Quinndary Weatherspoon",
+   "Isaiah Wong",
+   "Jeremiah Martin"
+  ]
+ },
+ "Rueben Chinyelu": {
+  "ceil": [
+   "Tyler Zeller",
+   "Miles Plumlee",
+   "Jericho Sims"
+  ],
+  "likely": [
+   "Cory Jefferson",
+   "Alex Poythress",
+   "Donta Hall"
+  ],
+  "floor": [
+   "Amile Jefferson",
+   "Brice Johnson",
+   "Matt Costello"
+  ]
+ },
+ "Jeremy Fears Jr.": {
+  "ceil": [
+   "Jalen Brunson",
+   "Reggie Jackson",
+   "Kris Dunn"
+  ],
+  "likely": [
+   "Isaiah Taylor",
+   "Jorge Gutierrez",
+   "Tyshawn Taylor"
+  ],
+  "floor": [
+   "Maalik Wayns",
+   "Cassius Winston",
+   "Sean Pedulla"
+  ]
+ },
+ "Alex Condon": {
+  "ceil": [
+   "Mason Plumlee",
+   "Dwight Powell",
+   "Frank Kaminsky"
+  ],
+  "likely": [
+   "Eric Moreland",
+   "Olivier Sarr",
+   "Tolu Smith"
+  ],
+  "floor": [
+   "N'Faly Dante",
+   "Mangok Mathiang",
+   "Angel Delgado"
+  ]
+ },
+ "William Berg": {
+  "ceil": [
+   "Jay Huff",
+   "Robert Sacre",
+   "Branden Carlson"
+  ],
+  "likely": [
+   "Jerome Adolphus Jordan",
+   "AJ Hammons",
+   "Hamady Ndiaye"
+  ],
+  "floor": [
+   "Thomas Welsh",
+   "Vladislav Goldin",
+   "Jesse Edwards"
+  ]
+ },
+ "Davis Fogle": {
+  "ceil": [
+   "Jerami Grant",
+   "Naji Marshall",
+   "Alonzo Gee"
+  ],
+  "likely": [
+   "Chandler Hutchison",
+   "Eugene Omoruyi",
+   "Colby Jones"
+  ],
+  "floor": [
+   "RaiQuan Gray",
+   "D.J. Kennedy",
+   "Antonio Anderson"
+  ]
+ },
+ "Jordan Scott": {
+  "ceil": [
+   "Danny Green",
+   "Kyle Singler",
+   "Jaime Jaquez Jr."
+  ],
+  "likely": [
+   "Jake Layman",
+   "Spencer Jones",
+   "Robbie John Hummel"
+  ],
+  "floor": [
+   "Marcus Derrickson",
+   "Vic Law",
+   "Jalen Bridges"
+  ]
+ },
+ "Austin Goosby": {
+  "ceil": [
+   "Jrue Holiday",
+   "Evan Turner",
+   "Bruce Brown"
+  ],
+  "likely": [
+   "Josh Green",
+   "Darius Miller",
+   "Denzel Valentine"
+  ],
+  "floor": [
+   "Colby Jones",
+   "Damion Baugh",
+   "Troy Caupain"
+  ]
+ },
+ "Milan Momcilovic": {
+  "ceil": [
+   "Chandler Parsons",
+   "Dorian Finney-Smith",
+   "Cameron Johnson"
+  ],
+  "likely": [
+   "Svi Mykhailiuk",
+   "Jaylin Williams",
+   "Micah Potter"
+  ],
+  "floor": [
+   "Jamison Battle",
+   "Andrew White III",
+   "Duje Dukan"
+  ]
+ },
+ "Anthony Thompson": {
+  "ceil": [
+   "Franz Wagner",
+   "Saddiq Bey",
+   "Dean Wade"
+  ],
+  "likely": [
+   "Micah Potter",
+   "Caleb Houstan",
+   "Wenyen Gabriel"
+  ],
+  "floor": [
+   "Blake Hinson",
+   "Ben Bentil",
+   "Donte Grantham"
+  ]
+ },
+ "Joseph Tugler": {
+  "ceil": [
+   "Justin Holiday",
+   "Trevor Booker",
+   "Dante Cunningham"
+  ],
+  "likely": [
+   "Josh Huestis",
+   "Juwan Morgan",
+   "Stanley Umude"
+  ],
+  "floor": [
+   "Taylor Griffin",
+   "Branden Dawson",
+   "Moses Wright"
+  ]
+ },
+ "Jake Hall": {
+  "ceil": [
+   "Klay Thompson",
+   "Derrick White",
+   "Will Barton"
+  ],
+  "likely": [
+   "Max Strus",
+   "Allen Crabbe",
+   "Quentin Grimes"
+  ],
+  "floor": [
+   "Sam Merrill",
+   "Tyler Dorsey",
+   "Jabari Brown"
+  ]
+ },
+ "Shelton Henderson": {
+  "ceil": [
+   "Kawhi Leonard",
+   "Wesley Matthews",
+   "Draymond Green"
+  ],
+  "likely": [
+   "Jarrett Culver",
+   "Henry Walker",
+   "Jeffery Taylor"
+  ],
+  "floor": [
+   "Timmy Allen",
+   "Dereon Seabron",
+   "D.J. Kennedy"
+  ]
+ },
+ "Stefan Vaaks": {
+  "ceil": [
+   "Khris Middleton",
+   "Harrison Barnes",
+   "Dillon Brooks"
+  ],
+  "likely": [
+   "Rodney Hood",
+   "Georges Niang",
+   "Chase Budinger"
+  ],
+  "floor": [
+   "Johnny Juzang",
+   "Jordan Hamilton",
+   "Payton Sandfort"
+  ]
+ },
+ "Tomislav Ivisic": {
+  "ceil": [
+   "Roy Hibbert",
+   "Mason Plumlee",
+   "Frank Kaminsky"
+  ],
+  "likely": [
+   "Marshall Plumlee",
+   "AJ Hammons",
+   "Hamady Ndiaye"
+  ],
+  "floor": [
+   "Jon Teske",
+   "Jesse Edwards",
+   "Steven Hill"
+  ]
+ },
+ "Dylan Mingo": {
+  "ceil": [
+   "Jrue Holiday",
+   "Tyreke Evans",
+   "Dejounte Murray"
+  ],
+  "likely": [
+   "Tony Wroten",
+   "Keon Johnson",
+   "Trent Forrest"
+  ],
+  "floor": [
+   "Jerome Dyson",
+   "Vander Blue",
+   "Kadary Richmond"
+  ]
+ },
+ "Paulius Murauskas": {
+  "ceil": [
+   "Kyle Singler",
+   "Landry Fields",
+   "Quincy Pondexter"
+  ],
+  "likely": [
+   "Jaron Blossomgame",
+   "Jalen Jones",
+   "Kevin Jones"
+  ],
+  "floor": [
+   "Josh Oduro",
+   "Cameron McGriff",
+   "Yante Maten"
+  ]
+ },
+ "Brady Koehler": {
+  "ceil": [
+   "Franz Wagner",
+   "Markieff Morris",
+   "Thomas Bryant"
+  ],
+  "likely": [
+   "Ivan Rabb",
+   "Kai Jones",
+   "Travis Wear"
+  ],
+  "floor": [
+   "Trey Thompkins",
+   "Tyler Lydon",
+   "Kyle Wiltjer"
+  ]
+ },
+ "Arafan Diane": {
+  "ceil": [
+   "Steven Adams",
+   "DeAndre Jordan",
+   "Jakob Poeltl"
+  ],
+  "likely": [
+   "Nick Richards",
+   "Byron Mullens",
+   "Justin Hamilton"
+  ],
+  "floor": [
+   "Hunter Dickinson",
+   "Thomas Welsh",
+   "Diamond Stone"
+  ]
+ },
+ "Collin Chandler": {
+  "ceil": [
+   "Mikal Bridges",
+   "Klay Thompson",
+   "Desmond Bane"
+  ],
+  "likely": [
+   "Danny Green",
+   "Reggie Bullock",
+   "Jodie Meeks"
+  ],
+  "floor": [
+   "Julian Strawther",
+   "Lindy Waters III",
+   "Jabari Brown"
+  ]
+ },
+ "Cameron Williams": {
+  "ceil": [
+   "Karl-Anthony Towns",
+   "Jaren Jackson Jr.",
+   "Myles Turner"
+  ],
+  "likely": [
+   "Jakob Poeltl",
+   "Onyeka Okongwu",
+   "Nic Claxton"
+  ],
+  "floor": [
+   "Jonathan Isaac",
+   "Ekpe Udoh",
+   "Greg Oden"
+  ]
+ },
+ "Obinna Ekezie Jr.": {
+  "ceil": [
+   "Brook Lopez",
+   "Spencer Hawes",
+   "Robin Lopez"
+  ],
+  "likely": [
+   "Luke Kornet",
+   "Byron Mullens",
+   "Justin Hamilton"
+  ],
+  "floor": [
+   "Hunter Dickinson",
+   "Thomas Welsh",
+   "Alex Kirk"
+  ]
+ },
+ "Paul McNeil": {
+  "ceil": [
+   "Desmond Bane",
+   "Arron Afflalo",
+   "Reggie Bullock"
+  ],
+  "likely": [
+   "Brandon Rush",
+   "Tony Snell",
+   "Caleb Martin"
+  ],
+  "floor": [
+   "Lindy Waters III",
+   "Jabari Brown",
+   "Cormac Ryan"
+  ]
+ },
+ "J.P. Estrella": {
+  "ceil": [
+   "Mason Plumlee",
+   "Frank Kaminsky",
+   "Tyler Zeller"
+  ],
+  "likely": [
+   "Luka Garza",
+   "Adreian Payne",
+   "Branden Carlson"
+  ],
+  "floor": [
+   "Brice Johnson",
+   "Erik Jay Murphy",
+   "Mike Tobey"
+  ]
+ },
+ "Marcus Johnson": {
+  "ceil": [
+   "Donovan Mitchell",
+   "Jalen Brunson",
+   "Tyrese Maxey"
+  ],
+  "likely": [
+   "Brandon Knight",
+   "Malik Monk",
+   "Immanuel Quickley"
+  ],
+  "floor": [
+   "Kendrick Nunn",
+   "Scotty Pippen Jr.",
+   "Chasson Randle"
+  ]
+ },
+ "Christian Gibson": {
+  "ceil": [
+   "Cameron Johnson",
+   "Damion Lee",
+   "AJ Green"
+  ],
+  "likely": [
+   "Anthony Lamb",
+   "Orlando Johnson",
+   "Terry Taylor"
+  ],
+  "floor": [
+   "Milton Doyle",
+   "Andrew Funk",
+   "Rob Edwards"
+  ]
+ },
+ "Maximo Adams": {
+  "ceil": [
+   "Brandon Ingram",
+   "Harrison Barnes",
+   "Jerami Grant"
+  ],
+  "likely": [
+   "Joe Harris",
+   "Terrence Ross",
+   "Rodney Hood"
+  ],
+  "floor": [
+   "Justin Edwards",
+   "Jordan Hamilton",
+   "AJ Griffin"
+  ]
+ },
+ "Baye Ndongo": {
+  "ceil": [
+   "Trevor Booker",
+   "Dante Cunningham",
+   "Keita Bates-Diop"
+  ],
+  "likely": [
+   "Oscar Tshiebwe",
+   "Alex Poythress",
+   "Johnathan Williams"
+  ],
+  "floor": [
+   "Brice Johnson",
+   "Josh Oduro",
+   "Matt Costello"
+  ]
+ },
+ "Lucas Toukam": {
+  "ceil": [
+   "Pascal Siakam",
+   "Robert Covington",
+   "Anthony Johnson"
+  ],
+  "likely": [
+   "Malcolm Thomas",
+   "James Nunnally",
+   "Drew Peterson"
+  ],
+  "floor": [
+   "Kevin Hervey",
+   "Jameel Warney",
+   "Trey Gilder"
+  ]
+ },
+ "Ivan Juric": {
+  "ceil": [
+   "Jakob Poeltl",
+   "Kelly Olynyk",
+   "Cody Zeller"
+  ],
+  "likely": [
+   "Mouhamed Gueye",
+   "Perry Jones",
+   "Kai Jones"
+  ],
+  "floor": [
+   "Hunter Dickinson",
+   "Carson Cooper",
+   "Alex Kirk"
+  ]
+ },
+ "Keyshawn Hall": {
+  "ceil": [
+   "Wesley Matthews",
+   "Taurean Prince",
+   "Solomon Hill"
+  ],
+  "likely": [
+   "Eric Paschall",
+   "Jalen Wilson",
+   "Wes Iwundu"
+  ],
+  "floor": [
+   "Keyontae Johnson",
+   "Emanuel Miller",
+   "Marial Shayok"
+  ]
+ },
+ "JJ Andrews": {
+  "ceil": [
+   "Khris Middleton",
+   "Naji Marshall",
+   "Mike Scott"
+  ],
+  "likely": [
+   "Dalen Terry",
+   "Jordan Walsh",
+   "Chris Livingston"
+  ],
+  "floor": [
+   "D.J. Kennedy",
+   "Marial Shayok",
+   "Aaron Henry"
+  ]
+ },
+ "Sam Lewis": {
+  "ceil": [
+   "Dorian Finney-Smith",
+   "Taurean Prince",
+   "Justin Holiday"
+  ],
+  "likely": [
+   "Georges Niang",
+   "Damion Lee",
+   "Darius Miller"
+  ],
+  "floor": [
+   "Jaylin Williams",
+   "Jamison Battle",
+   "Andrew White III"
+  ]
+ },
+ "Braden Frager": {
+  "ceil": [
+   "Harrison Barnes",
+   "Desmond Bane",
+   "Otto Porter Jr."
+  ],
+  "likely": [
+   "Rodney Hood",
+   "Chase Budinger",
+   "Sam Hauser"
+  ],
+  "floor": [
+   "Hollis Thompson",
+   "Jordan Nwora",
+   "Jordan Hamilton"
+  ]
+ },
+ "Nasir Meyer": {
+  "ceil": [
+   "Miles Bridges",
+   "Khris Middleton",
+   "Terrence Ross"
+  ],
+  "likely": [
+   "Chris Douglas-Roberts",
+   "Troy Williams",
+   "KZ Okpala"
+  ],
+  "floor": [
+   "Jamel Artis",
+   "Isaiah Crawford",
+   "Vincent Edwards"
+  ]
+ },
+ "Trey McKenney": {
+  "ceil": [
+   "Malcolm Brogdon",
+   "Buddy Hield",
+   "Tim Hardaway Jr."
+  ],
+  "likely": [
+   "Ayo Dosunmu",
+   "Wayne Ellington",
+   "Caleb Martin"
+  ],
+  "floor": [
+   "Lindy Waters III",
+   "Tyler Dorsey",
+   "Cormac Ryan"
+  ]
+ },
+ "Josiah Lake II": {
+  "ceil": [
+   "Tyler Johnson",
+   "Matthew Dellavedova",
+   "Collin Gillespie"
+  ],
+  "likely": [
+   "Charles Jenkins",
+   "Jamaree Bouyea",
+   "Joe Young"
+  ],
+  "floor": [
+   "Sean Singletary",
+   "Jared Terrell",
+   "Darius Brown II"
+  ]
+ },
+ "Jon Mekonnen": {
+  "ceil": [
+   "Pascal Siakam",
+   "Robert Covington",
+   "Kenneth Faried"
+  ],
+  "likely": [
+   "James Nunnally",
+   "Alec Peters",
+   "Mouhamadou Gueye"
+  ],
+  "floor": [
+   "Kevin Hervey",
+   "Jameel Warney",
+   "Trey Gilder"
+  ]
+ },
+ "Abdou Toure": {
+  "ceil": [
+   "DeMar DeRozan",
+   "Michael Kidd-Gilchrist",
+   "Rondae Hollis-Jefferson"
+  ],
+  "likely": [
+   "Bryce McGowens",
+   "Romeo Langford",
+   "Julian Phillips"
+  ],
+  "floor": [
+   "Jabari Bird",
+   "Devin Robinson",
+   "Carrick Felix"
+  ]
+ },
+ "Cruz Davis": {
+  "ceil": [
+   "Grayson Allen",
+   "Kris Dunn",
+   "Monte Morris"
+  ],
+  "likely": [
+   "Caleb Love",
+   "Jalen Pickett",
+   "Sundiata Gaines"
+  ],
+  "floor": [
+   "Jerry Smith",
+   "Keith Appling",
+   "Matt Mooney"
+  ]
+ },
+ "Dame Sarr": {
+  "ceil": [
+   "Wesley Johnson",
+   "Trendon Watford",
+   "Oshae Brissett"
+  ],
+  "likely": [
+   "Olivier-Maxence Prosper",
+   "Hunter Tyson",
+   "DaJuan Summers"
+  ],
+  "floor": [
+   "Kris Joseph",
+   "Jalen Bridges",
+   "Michael Gbinije"
+  ]
+ },
+ "Dedan Thomas Jr.": {
+  "ceil": [
+   "Darren Collison",
+   "Payton Pritchard",
+   "Monte Morris"
+  ],
+  "likely": [
+   "Nolan Smith",
+   "Chris Wright",
+   "Sean Singletary"
+  ],
+  "floor": [
+   "Carlik Jones",
+   "London Perrantes",
+   "Keith Appling"
+  ]
+ },
+ "Lincoln Williams": {
+  "ceil": [
+   "Bradley Beal",
+   "Mikal Bridges",
+   "Jae Crowder"
+  ],
+  "likely": [
+   "Glenn Robinson III",
+   "Keon Ellis",
+   "Cam Whitmore"
+  ],
+  "floor": [
+   "Branden Dawson",
+   "Aaron Henry",
+   "Scottie Lewis"
+  ]
+ },
+ "Pharrel Payne": {
+  "ceil": [
+   "Jericho Sims",
+   "Tarik Black",
+   "D.J. White"
+  ],
+  "likely": [
+   "Mamadi Diakite",
+   "Alex Poythress",
+   "Donta Hall"
+  ],
+  "floor": [
+   "Amile Jefferson",
+   "Josh Oduro",
+   "Yante Maten"
+  ]
+ },
+ "Sayon Keita": {
+  "ceil": [
+   "Karl-Anthony Towns",
+   "Brook Lopez",
+   "Myles Turner"
+  ],
+  "likely": [
+   "DeAndre Jordan",
+   "Jakob Poeltl",
+   "Nic Claxton"
+  ],
+  "floor": [
+   "Mo Bamba",
+   "Dereck Lively II",
+   "Greg Oden"
+  ]
+ },
+ "Miikka Muurinen": {
+  "ceil": [
+   "Brook Lopez",
+   "Spencer Hawes",
+   "Jabari Smith Jr."
+  ],
+  "likely": [
+   "Donte Greene",
+   "Byron Mullens",
+   "Kai Jones"
+  ],
+  "floor": [
+   "Daniel Ochefu",
+   "Hunter Dickinson",
+   "Diamond Stone"
+  ]
+ },
+ "Kashie Natt": {
+  "ceil": [
+   "Norman Powell",
+   "Kris Dunn",
+   "Terence Davis"
+  ],
+  "likely": [
+   "Jamaree Bouyea",
+   "Skylar Mays",
+   "Briante Weber"
+  ],
+  "floor": [
+   "Jerry Smith",
+   "Josh Reaves",
+   "Matt Mooney"
+  ]
+ },
+ "Flory Bidunga": {
+  "ceil": [
+   "Dante Cunningham",
+   "Gorgui Dieng",
+   "Anthony Tolliver"
+  ],
+  "likely": [
+   "Isaiah Roby",
+   "D.J. White",
+   "Julian Reese"
+  ],
+  "floor": [
+   "Ray Spalding",
+   "Amile Jefferson",
+   "Matt Costello"
+  ]
+ },
+ "Darius Ratliff": {
+  "ceil": [
+   "Kevin Durant",
+   "Karl-Anthony Towns",
+   "Brook Lopez"
+  ],
+  "likely": [
+   "DeAndre Jordan",
+   "Jakob Poeltl",
+   "Nic Claxton"
+  ],
+  "floor": [
+   "Mo Bamba",
+   "Dereck Lively II",
+   "Greg Oden"
+  ]
+ },
+ "Alvaro Folgueiras": {
+  "ceil": [
+   "Chandler Parsons",
+   "Dean Wade",
+   "Jon Leuer"
+  ],
+  "likely": [
+   "Travis Wear",
+   "Rob Kurz",
+   "Olivier Sarr"
+  ],
+  "floor": [
+   "Duje Dukan",
+   "Dennis Horner",
+   "David Wear"
+  ]
+ },
+ "Kayden Mingo": {
+  "ceil": [
+   "Kemba Walker",
+   "Terry Rozier",
+   "Payton Pritchard"
+  ],
+  "likely": [
+   "Malachi Flynn",
+   "Chasson Randle",
+   "Kira Lewis Jr."
+  ],
+  "floor": [
+   "Maalik Wayns",
+   "Mac McClung",
+   "Sean Pedulla"
+  ]
+ },
+ "Chandler Bing": {
+  "ceil": [
+   "Josh Hart",
+   "Desmond Bane",
+   "P.J. Washington"
+  ],
+  "likely": [
+   "Solomon Hill",
+   "Alonzo Gee",
+   "Chase Budinger"
+  ],
+  "floor": [
+   "Nigel Hayes",
+   "Robert Woodard II",
+   "Keyontae Johnson"
+  ]
+ },
+ "Moustapha Thiam": {
+  "ceil": [
+   "Roy Hibbert",
+   "Mason Plumlee",
+   "Willie Cauley-Stein"
+  ],
+  "likely": [
+   "Jeff Withey",
+   "Solomon Alabi",
+   "AJ Hammons"
+  ],
+  "floor": [
+   "Mike Tobey",
+   "Jon Teske",
+   "Jesse Edwards"
+  ]
+ },
+ "John Mobley Jr.": {
+  "ceil": [
+   "Jalen Brunson",
+   "Grayson Allen",
+   "Reggie Jackson"
+  ],
+  "likely": [
+   "Acie Law",
+   "Chasson Randle",
+   "Joe Young"
+  ],
+  "floor": [
+   "Ben Hansbrough",
+   "Taurean Green",
+   "Darius Johnson-Odom"
+  ]
+ },
+ "Quinn Ellis": {
+  "ceil": [
+   "Alex Caruso",
+   "Garrett Temple",
+   "Jerian Grant"
+  ],
+  "likely": [
+   "Kyle Weaver",
+   "Toure' Murry",
+   "Damion Baugh"
+  ],
+  "floor": [
+   "Taze Moore",
+   "Troy Caupain",
+   "Antonio Anderson"
+  ]
+ },
+ "Sebastian Rancik": {
+  "ceil": [
+   "Marcus Morris Sr.",
+   "Rui Hachimura",
+   "Carl Landry"
+  ],
+  "likely": [
+   "Jordan Nwora",
+   "Jake Layman",
+   "Derrick Brown"
+  ],
+  "floor": [
+   "Drew Timme",
+   "Graham Ike",
+   "Adama Sanogo"
+  ]
+ },
+ "Magoon Gwath": {
+  "ceil": [
+   "Tyler Zeller",
+   "Jay Huff",
+   "Chris Johnson"
+  ],
+  "likely": [
+   "Jerome Adolphus Jordan",
+   "Dexter Pittman",
+   "AJ Hammons"
+  ],
+  "floor": [
+   "Marcus Cousin",
+   "Jesse Edwards",
+   "Steven Hill"
+  ]
+ },
+ "Gavin Placide": {
+  "ceil": [
+   "Steven Adams",
+   "Derrick Favors",
+   "Dewayne Dedmon"
+  ],
+  "likely": [
+   "Earl Clark",
+   "Mouhamed Gueye",
+   "Ivan Rabb"
+  ],
+  "floor": [
+   "Mfiondu Kabengele",
+   "Justin Patton",
+   "Jaime Echenique"
+  ]
+ },
+ "Tre Singleton": {
+  "ceil": [
+   "Harrison Barnes",
+   "Dillon Brooks",
+   "P.J. Washington"
+  ],
+  "likely": [
+   "Jordan Nwora",
+   "Marcus Williams",
+   "Sam Dekker"
+  ],
+  "floor": [
+   "KZ Okpala",
+   "DaJuan Summers",
+   "Derrick Caracter"
+  ]
+ },
+ "Xavier Edmonds": {
+  "ceil": [
+   "Trevor Booker",
+   "Dante Cunningham",
+   "Herbert Jones"
+  ],
+  "likely": [
+   "Oscar Tshiebwe",
+   "Damion James",
+   "Juwan Morgan"
+  ],
+  "floor": [
+   "Josh Oduro",
+   "Matt Costello",
+   "Moses Wright"
+  ]
+ },
+ "Trevin Jirak": {
+  "ceil": [
+   "Greg Monroe",
+   "Franz Wagner",
+   "Jakob Poeltl"
+  ],
+  "likely": [
+   "Luka Garza",
+   "Perry Jones",
+   "Kai Jones"
+  ],
+  "floor": [
+   "Tyler Lydon",
+   "Kyle Wiltjer",
+   "Tyler Davis"
+  ]
+ },
+ "Cayden Boozer": {
+  "ceil": [
+   "Russell Westbrook",
+   "Malcolm Brogdon",
+   "Andrew Nembhard"
+  ],
+  "likely": [
+   "Daniss Jenkins",
+   "Edmond Sumner",
+   "Lorenzo Brown"
+  ],
+  "floor": [
+   "Kobe Bufkin",
+   "Javonte Smart",
+   "Xavier Rathan-Mayes"
+  ]
+ },
+ "Miles Rubin": {
+  "ceil": [
+   "Miles Plumlee",
+   "Festus Ezeli",
+   "Dylan Cardwell"
+  ],
+  "likely": [
+   "JaJuan Johnson",
+   "Rakeem Christmas",
+   "Amile Jefferson"
+  ],
+  "floor": [
+   "Tariq Owens",
+   "Kyle Alexander",
+   "Javin DeLaurier"
+  ]
+ },
+ "Rakim Chaney": {
+  "ceil": [
+   "Cameron Johnson",
+   "Patty Mills",
+   "Tyler Johnson"
+  ],
+  "likely": [
+   "Shaquille Harrison",
+   "Bez Mbeng",
+   "Javon Freeman-Liberty"
+  ],
+  "floor": [
+   "Jared Terrell",
+   "Curtis Jones",
+   "Terquavion Smith"
+  ]
+ },
+ "Miles Byrd": {
+  "ceil": [
+   "Josh Richardson",
+   "Norman Powell",
+   "Alex Caruso"
+  ],
+  "likely": [
+   "Jordan Miller",
+   "Trent Forrest",
+   "Deonte Burton"
+  ],
+  "floor": [
+   "Taze Moore",
+   "D.J. Kennedy",
+   "Josh Reaves"
+  ]
+ },
+ "Juke Harris": {
+  "ceil": [
+   "Khris Middleton",
+   "Luc Mbah a Moute",
+   "Jalen Wilson"
+  ],
+  "likely": [
+   "Drew Peterson",
+   "Deng Adel",
+   "Nigel Hayes"
+  ],
+  "floor": [
+   "Emanuel Miller",
+   "Cameron McGriff",
+   "Donte Grantham"
+  ]
+ },
+ "Bryson Lucas": {
+  "ceil": [
+   "Kenneth Faried",
+   "Jordan Hamilton",
+   "Jamal Cain"
+  ],
+  "likely": [
+   "Nathan Knight",
+   "Jalen Slawson",
+   "Tristan Enaruna"
+  ],
+  "floor": [
+   "Jameel Warney",
+   "Erik McCree",
+   "Jerrelle Benimon"
+  ]
+ },
+ "Anthony Robinson II": {
+  "ceil": [
+   "Norman Powell",
+   "Kent Bazemore",
+   "Jerian Grant"
+  ],
+  "likely": [
+   "Caleb Love",
+   "Trent Forrest",
+   "Ron Baker"
+  ],
+  "floor": [
+   "Damion Baugh",
+   "Isaiah Wong",
+   "Jeremiah Martin"
+  ]
+ },
+ "Amare Bynum": {
+  "ceil": [
+   "Kyle Kuzma",
+   "Wilson Chandler",
+   "Quincy Pondexter"
+  ],
+  "likely": [
+   "Marcus Williams",
+   "Sam Dekker",
+   "Alex Poythress"
+  ],
+  "floor": [
+   "Isaiah Hicks",
+   "Robert Franks",
+   "Marcus Derrickson"
+  ]
+ },
+ "Somto Cyril": {
+  "ceil": [
+   "Joakim Noah",
+   "Nick Richards",
+   "Larry Sanders"
+  ],
+  "likely": [
+   "Eric Moreland",
+   "Jerome Adolphus Jordan",
+   "Colin Castleton"
+  ],
+  "floor": [
+   "Courtney Sims",
+   "Vladislav Goldin",
+   "Jesse Edwards"
+  ]
+ },
+ "John Blackwell": {
+  "ceil": [
+   "Ochai Agbaji",
+   "Donald Sloan",
+   "Abdel Nader"
+  ],
+  "likely": [
+   "Jordan McRae",
+   "Kelan Martin",
+   "Ron Harper Jr."
+  ],
+  "floor": [
+   "Dexter Dennis",
+   "Joe Crawford",
+   "Rob Edwards"
+  ]
+ },
+ "Jaxon Richardson": {
+  "ceil": [
+   "Terance Mann",
+   "Matisse Thybulle",
+   "Talen Horton-Tucker"
+  ],
+  "likely": [
+   "Jordan Walsh",
+   "Elliot Williams",
+   "Jared Rhoden"
+  ],
+  "floor": [
+   "Keyontae Johnson",
+   "Branden Dawson",
+   "Jaden Akins"
+  ]
+ },
+ "Coen Carr": {
+  "ceil": [
+   "Jeff Adrien",
+   "Josh Huestis",
+   "Leaky Black"
+  ],
+  "likely": [
+   "Keshad Johnson",
+   "Keion Brooks Jr.",
+   "Marcus Landry"
+  ],
+  "floor": [
+   "Emanuel Miller",
+   "Taylor Griffin",
+   "Dexter Dennis"
+  ]
+ },
+ "Roman Domon": {
+  "ceil": [
+   "Paul George",
+   "Rui Hachimura",
+   "Luke Babbitt"
+  ],
+  "likely": [
+   "KZ Okpala",
+   "Cleanthony Early",
+   "Drew Timme"
+  ],
+  "floor": [
+   "Graham Ike",
+   "James Webb III",
+   "Malik Dia"
+  ]
+ },
+ "Braden Huff": {
+  "ceil": [
+   "Chandler Parsons",
+   "Lavoy Allen",
+   "Sandro Mamukelashvili"
+  ],
+  "likely": [
+   "Pete Nance",
+   "Mamadi Diakite",
+   "Johnathan Williams"
+  ],
+  "floor": [
+   "Josh Oduro",
+   "Matt Costello",
+   "Dennis Horner"
+  ]
+ },
+ "Elliot Cadeau": {
+  "ceil": [
+   "Monte Morris",
+   "Ish Smith",
+   "Devonte' Graham"
+  ],
+  "likely": [
+   "Nolan Smith",
+   "Justin Robinson",
+   "Zavier Simpson"
+  ],
+  "floor": [
+   "Bryce Cotton",
+   "Jahmir Young",
+   "Keith Appling"
+  ]
+ },
+ "Nolan Winter": {
+  "ceil": [
+   "Dwight Powell",
+   "Miles Plumlee",
+   "Henry Sims"
+  ],
+  "likely": [
+   "Grant Nelson",
+   "Malik Williams",
+   "Daniel Ochefu"
+  ],
+  "floor": [
+   "Mangok Mathiang",
+   "Angel Delgado",
+   "Javin DeLaurier"
+  ]
+ },
+ "Money Williams": {
+  "ceil": [
+   "Austin Reaves",
+   "Norman Powell",
+   "Garrett Temple"
+  ],
+  "likely": [
+   "Toure' Murry",
+   "Jorge Gutierrez",
+   "Cory Higgins"
+  ],
+  "floor": [
+   "Marcus Garrett",
+   "RJ Nembhard Jr.",
+   "Troy Caupain"
+  ]
+ },
+ "Robert Wright III": {
+  "ceil": [
+   "Kemba Walker",
+   "Payton Pritchard",
+   "Jose Alvarado"
+  ],
+  "likely": [
+   "Isaiah Taylor",
+   "Chris Wright",
+   "Maalik Wayns"
+  ],
+  "floor": [
+   "Myles Powell",
+   "Sean Pedulla",
+   "Keith Appling"
+  ]
+ },
+ "Blue Cain": {
+  "ceil": [
+   "Desmond Bane",
+   "Josh Richardson",
+   "Joe Harris"
+  ],
+  "likely": [
+   "Justin Holiday",
+   "Damion Lee",
+   "Darius Miller"
+  ],
+  "floor": [
+   "Sterling Brown",
+   "Terence Davis",
+   "Cormac Ryan"
+  ]
+ },
+ "Larry Johnson": {
+  "ceil": [
+   "Rodney Stuckey",
+   "Elfrid Payton",
+   "Cameron Payne"
+  ],
+  "likely": [
+   "Charles Jenkins",
+   "Orlando Johnson",
+   "RJ Hunter"
+  ],
+  "floor": [
+   "Armon Johnson",
+   "Curtis Jones",
+   "Rob Edwards"
+  ]
+ },
+ "Jalen Haynes": {
+  "ceil": [
+   "Klay Thompson",
+   "Derrick White",
+   "Austin Reaves"
+  ],
+  "likely": [
+   "Max Strus",
+   "Landry Shamet",
+   "Allen Crabbe"
+  ],
+  "floor": [
+   "Brandin Podziemski",
+   "AJ Green",
+   "Sam Merrill"
+  ]
+ },
+ "Amani Hansberry": {
+  "ceil": [
+   "Chandler Parsons",
+   "Dean Wade",
+   "Sandro Mamukelashvili"
+  ],
+  "likely": [
+   "Drew Peterson",
+   "Jamorko Pickett",
+   "Nigel Hayes"
+  ],
+  "floor": [
+   "Jahmyl Telfort",
+   "Ryan Reid",
+   "J.J. O'Brien"
+  ]
+ },
+ "Darius Bivins": {
+  "ceil": [
+   "Fred VanVleet",
+   "Eric Bledsoe",
+   "Terry Rozier"
+  ],
+  "likely": [
+   "Tim Frazier",
+   "Shane Larkin",
+   "Phil Pressey"
+  ],
+  "floor": [
+   "David Stockton",
+   "Mark Sears",
+   "Shamorie Ponds"
+  ]
+ },
+ "Thomas Dowd": {
+  "ceil": [
+   "Chandler Parsons",
+   "Dorian Finney-Smith",
+   "Dean Wade"
+  ],
+  "likely": [
+   "Travis Wear",
+   "Josh Huestis",
+   "Anthony Brown"
+  ],
+  "floor": [
+   "Taylor Griffin",
+   "Jalen Bridges",
+   "Donte Grantham"
+  ]
+ },
+ "Roko Prkacin": {
+  "ceil": [
+   "Blake Griffin",
+   "Marcus Morris Sr.",
+   "De'Andre Hunter"
+  ],
+  "likely": [
+   "Quincy Pondexter",
+   "Trendon Watford",
+   "Jeremiah Robinson-Earl"
+  ],
+  "floor": [
+   "Braxton Key",
+   "Kendall Brown",
+   "Ben Moore"
+  ]
+ },
+ "Dante Allen": {
+  "ceil": [
+   "Malcolm Brogdon",
+   "Nickeil Alexander-Walker",
+   "Jerian Grant"
+  ],
+  "likely": [
+   "Skylar Mays",
+   "Wendell Moore Jr.",
+   "Kobe Bufkin"
+  ],
+  "floor": [
+   "Joel Ayayi",
+   "J.P. Macura",
+   "Troy Caupain"
+  ]
+ },
+ "Chase Foster": {
+  "ceil": [
+   "Jayson Tatum",
+   "Franz Wagner",
+   "Naz Reid"
+  ],
+  "likely": [
+   "Earl Clark",
+   "Jarell Martin",
+   "JT Thor"
+  ],
+  "floor": [
+   "Cleanthony Early",
+   "Chaney Johnson",
+   "Julian Reese"
+  ]
+ },
+ "Jaden Toombs": {
+  "ceil": [
+   "Greg Monroe",
+   "Josh McRoberts",
+   "Terrence Jones"
+  ],
+  "likely": [
+   "Jarell Martin",
+   "Mouhamed Gueye",
+   "Brandon Davies"
+  ],
+  "floor": [
+   "Daniel Ochefu",
+   "Chinanu Onuaku",
+   "Tyler Davis"
+  ]
+ },
+ "Christian Gurdak": {
+  "ceil": [
+   "Domantas Sabonis",
+   "Jordan Hill",
+   "Tyler Zeller"
+  ],
+  "likely": [
+   "Luka Garza",
+   "Samardo Samuels",
+   "Ivan Rabb"
+  ],
+  "floor": [
+   "Trey Thompkins",
+   "Ben Bentil",
+   "Tyler Davis"
+  ]
+ },
+ "Dellquan Warren": {
+  "ceil": [
+   "Elfrid Payton",
+   "Ramon Sessions",
+   "Matthew Dellavedova"
+  ],
+  "likely": [
+   "Ray McCallum",
+   "Charles Jenkins",
+   "Andrew Goudelock"
+  ],
+  "floor": [
+   "Grant Riller",
+   "Quincy Olivari",
+   "Darius Brown II"
+  ]
+ },
+ "Chance Mallory": {
+  "ceil": [
+   "Isaiah Thomas",
+   "Shane Larkin",
+   "Tyler Ulis"
+  ],
+  "likely": [
+   "Chris Chiozza",
+   "Markus Howard",
+   "Carsen Edwards"
+  ],
+  "floor": [
+   "Sherron Collins",
+   "Isaiah Stevens",
+   "David Stockton"
+  ]
+ },
+ "Zayden High": {
+  "ceil": [
+   "Joakim Noah",
+   "Andrew Nicholson",
+   "Chimezie Metu"
+  ],
+  "likely": [
+   "Olivier Sarr",
+   "Derrick Caracter",
+   "Drew Timme"
+  ],
+  "floor": [
+   "Trey Thompkins",
+   "Josh Oduro",
+   "Kevin Hervey"
+  ]
+ },
+ "Johann Gr\u00fcnloh": {
+  "ceil": [
+   "Nic Claxton",
+   "Robin Lopez",
+   "Mason Plumlee"
+  ],
+  "likely": [
+   "Christian Koloko",
+   "Solomon Alabi",
+   "AJ Hammons"
+  ],
+  "floor": [
+   "Alex Kirk",
+   "Jaime Echenique",
+   "Jonas Aidoo"
+  ]
+ },
+ "Aiden Derkack": {
+  "ceil": [
+   "Jaylen Brown",
+   "Evan Turner",
+   "Solomon Hill"
+  ],
+  "likely": [
+   "Quincy Pondexter",
+   "David Nwaba",
+   "Archie Goodwin"
+  ],
+  "floor": [
+   "Jules Bernard",
+   "Timmy Allen",
+   "Rawle Alkins"
+  ]
+ },
+ "David Punch": {
+  "ceil": [
+   "DeMarre Carroll",
+   "Montrezl Harrell",
+   "Dante Cunningham"
+  ],
+  "likely": [
+   "Gary Clark",
+   "Troy Williams",
+   "Juwan Morgan"
+  ],
+  "floor": [
+   "Jalen Bridges",
+   "Branden Dawson",
+   "Ben Moore"
+  ]
+ },
+ "Mantas Juzenas": {
+  "ceil": [
+   "Klay Thompson",
+   "Khris Middleton",
+   "Kevin Huerter"
+  ],
+  "likely": [
+   "Terrence Ross",
+   "Max Strus",
+   "Tony Snell"
+  ],
+  "floor": [
+   "Julian Strawther",
+   "Jabari Brown",
+   "Cormac Ryan"
+  ]
+ },
+ "Bryson Howard": {
+  "ceil": [
+   "Bradley Beal",
+   "Kentavious Caldwell-Pope",
+   "Max Strus"
+  ],
+  "likely": [
+   "Jaden Ivey",
+   "Ochai Agbaji",
+   "Damyean Dotson"
+  ],
+  "floor": [
+   "Malachi Richardson",
+   "Ron Harper Jr.",
+   "Alondes Williams"
+  ]
+ },
+ "Jalen Shelley": {
+  "ceil": [
+   "Chandler Parsons",
+   "Jeff Green",
+   "Glen Davis"
+  ],
+  "likely": [
+   "Isaiah Roby",
+   "Jake Layman",
+   "Derrick Brown"
+  ],
+  "floor": [
+   "Justin Harper",
+   "Trey Thompkins",
+   "Ben Moore"
+  ]
+ },
+ "Mohammad Habhab": {
+  "ceil": [
+   "Domantas Sabonis",
+   "Richaun Holmes",
+   "Jalen McDaniels"
+  ],
+  "likely": [
+   "Eric Moreland",
+   "Malevy Leons",
+   "Maurice Ndour"
+  ],
+  "floor": [
+   "Josh Oduro",
+   "Keith Benson",
+   "Malik Dia"
+  ]
+ },
+ "Thijs De Ridder": {
+  "ceil": [
+   "Chandler Parsons",
+   "Marcus Morris Sr.",
+   "Franz Wagner"
+  ],
+  "likely": [
+   "Terrence Jones",
+   "Jalen McDaniels",
+   "Kris Murray"
+  ],
+  "floor": [
+   "Jarrod Uthoff",
+   "Trey Thompkins",
+   "Tyler Lydon"
+  ]
+ },
+ "Trent Egbiremolen": {
+  "ceil": [
+   "Cameron Johnson",
+   "Tristan Thompson",
+   "Danuel House Jr."
+  ],
+  "likely": [
+   "A.J. Lawson",
+   "Jordan Williams",
+   "RJ Hunter"
+  ],
+  "floor": [
+   "Jemerrio Jones",
+   "Kevin Murphy",
+   "Hayden Gray"
+  ]
+ },
+ "Nolan Minessale": {
+  "ceil": [
+   "Donte DiVincenzo",
+   "Ryan Anderson",
+   "Ty Jerome"
+  ],
+  "likely": [
+   "Wendell Moore Jr.",
+   "Gabe Pruitt",
+   "Lamar Patterson"
+  ],
+  "floor": [
+   "Jerome Dyson",
+   "Andy Rautins",
+   "J.P. Macura"
+  ]
+ },
+ "Bryson Tiller": {
+  "ceil": [
+   "Nic Claxton",
+   "Tyler Zeller",
+   "Drew Eubanks"
+  ],
+  "likely": [
+   "Ryan Kelly",
+   "Mouhamed Gueye",
+   "Mfiondu Kabengele"
+  ],
+  "floor": [
+   "Alex Kirk",
+   "Jaime Echenique",
+   "Jonas Aidoo"
+  ]
+ },
+ "DeWayne Brown II": {
+  "ceil": [
+   "Nikola Vucevic",
+   "Kyle Kuzma",
+   "Patrick Patterson"
+  ],
+  "likely": [
+   "Derrick Brown",
+   "Bruno Fernando",
+   "Jeff Ayres"
+  ],
+  "floor": [
+   "Julian Reese",
+   "Jarnell Stokes",
+   "Tobe Awaka"
+  ]
+ },
+ "Massamba Diop": {
+  "ceil": [
+   "Brook Lopez",
+   "Jakob Poeltl",
+   "Kelly Olynyk"
+  ],
+  "likely": [
+   "Luke Kornet",
+   "Walker Kessler",
+   "Mark Williams"
+  ],
+  "floor": [
+   "Hamady Ndiaye",
+   "Lawson Lovering",
+   "Jon Teske"
+  ]
+ },
+ "Nigel James": {
+  "ceil": [
+   "Kemba Walker",
+   "Davion Mitchell",
+   "Tre Jones"
+  ],
+  "likely": [
+   "Tim Frazier",
+   "Jonny Flynn",
+   "Phil Pressey"
+  ],
+  "floor": [
+   "Peyton Siva",
+   "Maalik Wayns",
+   "Josh Gray"
+  ]
+ },
+ "Julius Price": {
+  "ceil": [
+   "Jalen Brunson",
+   "Tyrese Maxey",
+   "Malcolm Brogdon"
+  ],
+  "likely": [
+   "James Bouknight",
+   "Lester Quinones",
+   "Mason Jones"
+  ],
+  "floor": [
+   "Mac McClung",
+   "Ty-Shon Alexander",
+   "Malik Newman"
+  ]
+ },
+ "Pace Prosser": {
+  "ceil": [
+   "Stephen Curry",
+   "CJ McCollum"
+  ],
+  "likely": [
+   "Jeremy Lin",
+   "Bobby Brown"
+  ],
+  "floor": [
+   "Jalen Pickett",
+   "Will Cherry",
+   "Matt Mooney"
+  ]
+ },
+ "Anthony Felesi": {
+  "ceil": [
+   "Mikal Bridges",
+   "Patrick Williams",
+   "Jaime Jaquez Jr."
+  ],
+  "likely": [
+   "Gary Clark",
+   "Jordan Walsh",
+   "Kyle Collinsworth"
+  ],
+  "floor": [
+   "Branden Dawson",
+   "Hunter Sallis",
+   "Scottie Lewis"
+  ]
+ },
+ "Kanon Catchings": {
+  "ceil": [
+   "Kyle Kuzma",
+   "Chandler Parsons",
+   "Corey Brewer"
+  ],
+  "likely": [
+   "Justin Jackson",
+   "Kris Murray",
+   "Jake Layman"
+  ],
+  "floor": [
+   "Justin Harper",
+   "Craig Brackins",
+   "Demetris Nichols"
+  ]
+ },
+ "Deron Rippey Jr.": {
+  "ceil": [
+   "Jrue Holiday",
+   "Dion Waiters",
+   "Kris Dunn"
+  ],
+  "likely": [
+   "Tyler Ennis",
+   "Saben Lee",
+   "Caleb Love"
+  ],
+  "floor": [
+   "Ashton Hagans",
+   "Javonte Smart",
+   "Trevon Duval"
+  ]
+ },
+ "Taylen Kinney": {
+  "ceil": [
+   "Kris Dunn",
+   "Andrew Nembhard",
+   "Quentin Grimes"
+  ],
+  "likely": [
+   "Wayne Selden",
+   "Jared Butler",
+   "Caleb Love"
+  ],
+  "floor": [
+   "Nico Mannion",
+   "Jordan Bone",
+   "Ty-Shon Alexander"
+  ]
+ },
+ "Jalen Haralson": {
+  "ceil": [
+   "Khris Middleton",
+   "Dillon Brooks",
+   "Marcus Morris Sr."
+  ],
+  "likely": [
+   "Alonzo Gee",
+   "Mike Scott",
+   "Amir Coffey"
+  ],
+  "floor": [
+   "Colby Jones",
+   "D.J. Kennedy",
+   "Kris Joseph"
+  ]
+ },
+ "Trent Perry": {
+  "ceil": [
+   "Klay Thompson",
+   "Donte DiVincenzo",
+   "Grayson Allen"
+  ],
+  "likely": [
+   "Wayne Ellington",
+   "Landry Shamet",
+   "Caleb Martin"
+  ],
+  "floor": [
+   "Ty Jerome",
+   "Denzel Valentine",
+   "Lindy Waters III"
+  ]
+ },
+ "Jacob Cofie": {
+  "ceil": [
+   "Gorgui Dieng",
+   "Lavoy Allen",
+   "Ekpe Udoh"
+  ],
+  "likely": [
+   "D.J. White",
+   "Josh Harrellson",
+   "Mamadi Diakite"
+  ],
+  "floor": [
+   "Matt Costello",
+   "Tariq Owens",
+   "Jonas Aidoo"
+  ]
+ },
+ "Darren Harris": {
+  "ceil": [
+   "Malcolm Brogdon",
+   "Wesley Matthews",
+   "Josh Richardson"
+  ],
+  "likely": [
+   "Tony Snell",
+   "Allen Crabbe",
+   "Pat Connaughton"
+  ],
+  "floor": [
+   "Jabari Brown",
+   "Cormac Ryan",
+   "Jaylin Sellers"
+  ]
+ },
+ "Kam Taylor": {
+  "ceil": [
+   "Khris Middleton",
+   "Luc Mbah a Moute",
+   "Terance Mann"
+  ],
+  "likely": [
+   "Jeffery Taylor",
+   "Johnny Juzang",
+   "Devyn Marble"
+  ],
+  "floor": [
+   "Nigel Hayes",
+   "Billy Garrett Jr.",
+   "J.J. O'Brien"
+  ]
+ },
+ "Jasiah Jervis": {
+  "ceil": [
+   "Zach LaVine",
+   "Klay Thompson",
+   "Tim Hardaway Jr."
+  ],
+  "likely": [
+   "Allen Crabbe",
+   "Aaron Nesmith",
+   "Quentin Grimes"
+  ],
+  "floor": [
+   "Max Christie",
+   "Kendrick Nunn",
+   "Tyler Dorsey"
+  ]
+ },
+ "Dillan Shaw": {
+  "ceil": [
+   "Wilson Chandler",
+   "Dorian Finney-Smith",
+   "Christian Braun"
+  ],
+  "likely": [
+   "Oshae Brissett",
+   "Sam Dekker",
+   "Greg Smith"
+  ],
+  "floor": [
+   "Vic Law",
+   "Jermaine Samuels",
+   "Jalen Bridges"
+  ]
+ },
+ "Tahaad Pettiford": {
+  "ceil": [
+   "Kemba Walker",
+   "Ish Smith",
+   "Tim Frazier"
+  ],
+  "likely": [
+   "Ky Bowman",
+   "Justin Robinson",
+   "Chris Wright"
+  ],
+  "floor": [
+   "Jared Harper",
+   "Sean Pedulla",
+   "Keith Appling"
+  ]
+ },
+ "Karter Knox": {
+  "ceil": [
+   "Alonzo Gee",
+   "Aaron Wiggins",
+   "Jaime Jaquez Jr."
+  ],
+  "likely": [
+   "Jeffery Taylor",
+   "Eugene Omoruyi",
+   "Kelan Martin"
+  ],
+  "floor": [
+   "Chaundee Brown Jr.",
+   "Tony Mitchell",
+   "Cameron McGriff"
+  ]
+ },
+ "Cole Cloer": {
+  "ceil": [
+   "Saddiq Bey",
+   "Dean Wade",
+   "Landry Fields"
+  ],
+  "likely": [
+   "James Young",
+   "DaJuan Summers",
+   "Blake Hinson"
+  ],
+  "floor": [
+   "Aleem Ford",
+   "Vic Law",
+   "Donte Grantham"
+  ]
+ }
+}
