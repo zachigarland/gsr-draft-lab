@@ -15,7 +15,7 @@ try:
     pg.goto("http://localhost:8765/cbb-gm/"); pg.wait_for_selector(".tcard")
     pg.fill("#pq","Ohio State"); pg.click(".tcard"); pg.wait_for_selector(".bar")
     pg.screenshot(path="/tmp/cbb_home.png")
-    for tab in ["roster","sched","rank","conf","recruit","portal","nil","bracket","teams","hist","home"]:
+    for tab in ["roster","sched","rank","conf","recruit","portal","nil","bracket","teams","program","hist","home"]:
       pg.click(f'[data-tab="{tab}"]'); pg.wait_for_timeout(150)
     # recruiting actions on first recruits
     pg.click('[data-tab="recruit"]')
@@ -23,6 +23,10 @@ try:
       pg.locator(f'[data-ra="{k}"]').nth(3).click(); pg.wait_for_timeout(100)
     pg.locator('[data-ra="call"]').nth(5).click()
     pg.screenshot(path="/tmp/cbb_recruit.png")
+    pg.locator("[data-yr]").nth(1).click(); pg.wait_for_timeout(150); pg.locator('[data-ra="call"]').first.click(); pg.wait_for_timeout(100)
+    pg.click('[data-tab="roster"]'); pg.click("#rotEdit"); pg.wait_for_selector(".modal"); pg.click("#rotSave"); pg.wait_for_timeout(100)
+    if pg.locator(".modal").count(): pg.click(".modal .x")
+    pg.click('[data-tab="program"]'); pg.click('[data-prac="full"]'); pg.wait_for_timeout(100)
     pg.click('[data-tab="roster"]'); pg.locator("[data-player]").first.click(); pg.wait_for_selector(".modal"); pg.screenshot(path="/tmp/cbb_player.png"); pg.click(".modal .x")
     pg.locator("[data-team]").first.click() if pg.locator("[data-team]").count() else None
     if pg.locator(".modal").count(): pg.click(".modal .x")
@@ -35,6 +39,7 @@ try:
         pg.click("#adv"); pg.wait_for_timeout(250)
         if pg.evaluate("CBB.G.phase")=="post" and s==0 and not os.path.exists("/tmp/cbb_bracket.png"):
           pg.click('[data-tab="bracket"]'); pg.screenshot(path="/tmp/cbb_bracket.png", full_page=True)
+          pg.click('[data-tab="hist"]'); pg.screenshot(path="/tmp/cbb_hist.png")
           with pg.expect_download() as d: pg.click("#shareB")
           d.value.save_as("/tmp/cbb_bracket_share.png")
       pg.click('[data-tab="portal"]'); offers=pg.locator("[data-po]")

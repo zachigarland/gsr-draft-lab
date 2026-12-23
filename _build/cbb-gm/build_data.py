@@ -136,36 +136,86 @@ mu, sd = st.mean(raws), st.pstdev(raws)
 
 
 
+# attribute order (same in game.js): Close, Mid, Three, FT, Pass, Handle, PerD, IntD, Steal, Block, OReb, DReb, Speed, Strength, Stamina
+TMPL = {  # typical D1 player at each position (overall about 58)
+ "PG": [52, 56, 60, 70, 66, 68, 60, 34, 58, 28, 30, 40, 76, 45, 70],
+ "SG": [54, 57, 62, 71, 54, 60, 59, 36, 55, 30, 34, 44, 72, 48, 68],
+ "SF": [57, 55, 57, 67, 48, 52, 58, 46, 52, 40, 44, 52, 66, 56, 67],
+ "PF": [62, 50, 47, 62, 42, 42, 50, 58, 45, 54, 58, 62, 58, 66, 65],
+ "C":  [66, 44, 35, 58, 38, 34, 42, 66, 40, 64, 66, 68, 50, 72, 63],
+}
+
+def fine_pos(p, s, h):
+    pos = p.get("pos") or "F"
+    mp = max((s.get("min") or 0), 1)
+    a40 = (s.get("ast") or 0) * 40 / mp if s.get("gp") else 0
+    r40 = (s.get("reb") or 0) * 40 / mp if s.get("gp") else 0
+    if pos == "G":
+        return "PG" if (a40 >= 4.3 or (h <= 75 and a40 >= 3.0) or (h <= 73)) else "SG"
+    if pos == "F":
+        return "PF" if (h >= 81 or r40 >= 10 and h >= 79) else "SF"
+    if pos == "C":
+        return "C"
+    return "SF"
+
 players = []
 for raw, T, p, s in allp:
     z = (raw - mu) / sd
     ovr = clamp(round(58 + 9.5 * z), 35, 94)
     h = hcm(p.get("h"))
+    wt = p.get("w") or (180 + (h - 74) * 7)
     gp = s.get("gp") or 0
-    fga = s.get("fga") or 0; tpa = s.get("tpa") or 0; fta = s.get("fta") or 0
-    tp = (s.get("tpm", 0) + 1.2) / (tpa + 4) if gp else 0.31
-    ft = (s.get("ftm", 0) + 2.8) / (fta + 4) if gp else 0.68
-    two = ((s.get("fgm", 0) - s.get("tpm", 0)) + 2) / ((fga - tpa) + 4) if gp else 0.48
     mp = max(s.get("min") or 1, 1)
+    mins = gp * (s.get("min") or 0)
+    pos = fine_pos(p, s, h)
+    fga = s.get("fga") or 0; tpa = s.get("tpa") or 0; fta = s.get("fta") or 0
     per = lambda k: (s.get(k) or 0) * 40 / mp if gp else 0
-    pos = p.get("pos") or "F"
-    # attributes on a 25-99 scale, blended with overall so small samples stay sane
+    tp = ((s.get("tpm") or 0) + 1.3) / (tpa + 4) if gp else 0.32
+    ft = ((s.get("ftm") or 0) + 2.9) / (fta + 4) if gp else 0.69
+    two = (((s.get("fgm") or 0) - (s.get("tpm") or 0)) + 2) / ((fga - tpa) + 4) if gp else 0.49
     def att(v, lo, hi):
-        return clamp(round(30 + 65 * (v - lo) / (hi - lo)), 25, 99)
-    a_ins = att(two, 0.38, 0.66)
-    a_out = att(tp * min(1, (tpa * 40 / mp) / 5 + 0.35) if gp else 0.2, 0.08, 0.40)
-    a_pla = att(per("ast") - 0.35 * per("tov"), 0, 6)
-    a_reb = att(per("reb"), 2, 13)
-    a_def = att(per("stl") + per("blk") * 0.9, 0.3, 4)
-    a_ft = att(ft, 0.5, 0.88)
-    a_ath = clamp(round(50 + (per("blk") + per("stl")) * 6 + (per("reb") - 6) * 1.5 + (z * 6)), 30, 95)
-    blend = lambda a: clamp(round(a * 0.6 + ovr * 0.4), 25, 99)
+        return 30 + 65 * (v - lo) / (hi - lo)
+    vol3 = min(1.0, (tpa * 40 / mp) / 5) if gp else 0
+    stat = [
+        att(two, 0.40, 0.64) + (h - 78) * 0.8,                          # Close
+        (att(ft, 0.55, 0.88) + att(two, 0.40, 0.60)) / 2,                # Mid
+        att(tp, 0.25, 0.42) * (0.45 + 0.55 * vol3) + 22 * (1 - vol3),    # Three
+        att(ft, 0.55, 0.90),                                             # FT
+        att(per("ast"), 0.5, 7.5),                                       # Pass
+        att(per("ast") - 0.4 * per("tov") + (1 if pos == "PG" else 0) + per("fga") / 14, 0, 7.5),  # Handle
+        att(per("stl"), 0.4, 2.8) * 0.6 + (62 if pos in ("PG", "SG", "SF") else 45) * 0.4,       # PerD
+        att(per("blk"), 0.1, 3.5) * 0.6 + (40 + (h - 76) * 3) * 0.4,                             # IntD
+        att(per("stl"), 0.3, 3.0),                                       # Steal
+        att(per("blk"), 0.0, 4.0),                                       # Block
+        att(per("oreb"), 0.3, 5.0),                                      # OReb
+        att(per("reb") - per("oreb"), 1.5, 10.0),                        # DReb
+        None, None,
+        att(s.get("min") or 0, 8, 36),                                   # Stamina
+    ]
+    w = mins / (mins + 250)
+    base = TMPL[pos]
+    a = []
+    for i in range(15):
+        prior = base[i] + (ovr - 58) * 0.6
+        if i == 12:   # Speed: height and steals
+            v = 96 - (h - 72) * 3.2 + (per("stl") - 1.2) * 4 + (ovr - 58) * 0.3
+        elif i == 13: # Strength: weight
+            v = att(wt, 170, 265) + (ovr - 58) * 0.2
+        elif stat[i] is None:
+            v = prior
+        else:
+            v = w * stat[i] + (1 - w) * prior
+            v = v * 0.85 + (ovr - 58) * 0.25 + base[i] * 0.15
+        a.append(int(clamp(round(v), 25, 99)))
     cls = p.get("cls") or "FR"
-    age = CLS_AGE.get(cls, 21)
     grow = {"FR": 11, "SO": 7, "JR": 4, "SR": 2, "GR": 1}.get(cls, 2)
-    players.append(dict(id=p["id"], t=T["id"], n=p["n"], pos=pos, j=p.get("j") or "", h=h, w=p.get("w") or 0, cls=cls,
-                        home=p.get("hometown") or "", ovr=ovr, pot=clamp(ovr + grow + (hash(p["id"]) % 5), ovr, 97),
-                        a=[blend(a_ins), blend(a_out), blend(a_pla), blend(a_reb), blend(a_def), blend(a_ath), blend(a_ft)],
+    pid = int(p["id"]) if str(p["id"]).isdigit() else len(players)
+    # dev trait: Normal / Impact / Star / Elite, more likely for young, productive players
+    roll = ((pid * 2654435761) % 1000) / 1000
+    dv = 0.55 * max(0, (ovr - 60) / 30) + {"FR": 0.12, "SO": 0.06}.get(cls, 0)
+    dev = 3 if roll < 0.012 + dv * 0.12 else 2 if roll < 0.10 + dv * 0.35 else 1 if roll < 0.35 + dv * 0.3 else 0
+    players.append(dict(id=p["id"], t=T["id"], n=p["n"], pos=pos, j=p.get("j") or "", h=h, w=wt, cls=cls,
+                        home=p.get("hometown") or "", ovr=ovr, pot=clamp(ovr + grow + pid % 5, ovr, 97), dev=dev, a=a,
                         s=[gp, s.get("min") or 0, s.get("pts") or 0, s.get("reb") or 0, s.get("ast") or 0, s.get("stl") or 0,
                            s.get("blk") or 0, s.get("tov") or 0, s.get("fgm") or 0, s.get("fga") or 0, s.get("tpm") or 0,
                            s.get("tpa") or 0, s.get("ftm") or 0, s.get("fta") or 0] if gp else None))
@@ -194,7 +244,18 @@ for line in open(os.path.join(HERE, "data", "recruits_2027.txt")):
     ovr = clamp(round(80 - 9 * math.log10(rk)), 62, 82)   # GFO rating from rank order, not ESPN's grade
     recruits.append(dict(n=n, pos=pos, st=stt, h=int(ft) * 12 + int(inch), rk=rk, ovr=ovr, pot=clamp(ovr + 15 - rk // 25, 76, 97), t=tid, stat=status))
 
-out = dict(pulled="2026-12-23", confs={k: v[0] for k, v in CONF.items()}, cstr={k: v[1] for k, v in CONF.items()},
+future = {}
+fj = json.load(open(os.path.join(HERE, "data", "cbb_recruits_future.json")))
+for yr, key in ((2028, "c2028"), (2029, "c2029")):
+    L = []
+    for line in fj[key]:
+        rk, n, pos, stt, ht, sch = line.split("|")
+        ft_, inch = (ht.split("-") + ["0"])[:2]
+        rk = int(rk)
+        ovr = clamp(round(80 - 9 * math.log10(rk)), 62, 82)
+        L.append(dict(n=n, pos=pos if pos in ("PG", "SG", "SF", "PF", "C") else "SF", st=stt, h=int(ft_) * 12 + int(inch or 0), rk=rk, ovr=ovr, pot=clamp(ovr + 15 - rk // 25, 76, 97), t=None, stat="open"))
+    future[yr] = L
+out = dict(pulled="2026-12-23", tmpl=TMPL, future=future, confs={k: v[0] for k, v in CONF.items()}, cstr={k: v[1] for k, v in CONF.items()},
            teams=[{k: T[k] for k in ("id", "conf", "loc", "nick", "ab", "sh", "c1", "c2", "w", "l", "mov", "coach", "str", "nil", "nilsrc", "tier", "pres", "fac", "titles", "cs")} for T in teams],
            players=players, recruits=recruits)
 dst = os.path.join(HERE, "..", "..", "cbb-gm", "data.js")
