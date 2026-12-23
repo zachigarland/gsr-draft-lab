@@ -66,7 +66,7 @@ function tcolD(t){ let c=t.c1; if(lum(c)>0.85) c=t.c2&&lum(t.c2)<0.85?t.c2:"#333
 function advLabel(){
   const g=G();
   const ctr=g.ctour?Math.max(...Object.values(g.ctour).map(x=>x.rounds.length))+1:1;
-  return {pre:"Sim to end of season",reg:"Sim to end of season",ctour:"Conference tournaments: round "+ctr,sel:"Selection Sunday",or:"Play Opening Round",ncaa:(g.ncaa&&g.ncaa.rounds.length<6?"Play "+["Round of 64","Round of 32","Sweet 16","Elite Eight","Final Four","Title game"][g.ncaa.rounds.length]:"Next"),post:"Run the NBA Draft",draft:"Start offseason",portal:"Close portal, start season"}[g.phase];
+  return {pre:"Sim to end of season",reg:"Sim to end of season",ctour:"Conference tournaments: round "+ctr,sel:"Selection Sunday",or:"Play Opening Round",ncaa:(g.ncaa&&g.ncaa.rounds.length<6?"Play "+["Round of 64","Round of 32","Sweet 16","Elite Eight","Final Four","Title game"][g.ncaa.rounds.length]:"Next"),post:"Run the NBA Draft",draft:"Start offseason",portal:(C.prd<C.PROUNDS-1?"End portal round "+(C.prd+1)+" of "+C.PROUNDS:"Final round, start season")}[g.phase];
 }
 function render(){
   const g=G(); const U=g.teams[g.user];
@@ -83,7 +83,7 @@ function render(){
   const busy=fn=>async()=>{ document.body.style.cursor="wait"; await new Promise(r=>setTimeout(r,20)); fn(); document.body.style.cursor=""; render(); };
   if($("#sd")) $("#sd").onclick=busy(()=>{C.simDay(); C.save();});
   if($("#sw")) $("#sw").onclick=busy(()=>C.simWeek());
-  $("#adv").onclick=busy(()=>{ const was=g.phase; C.advance(); if(was==="reg"||was==="pre"||was==="ctour") tab="conf"; if(was==="sel"||was==="or"||was==="ncaa") tab="bracket"; if(was==="post") tab="draft"; if(was==="draft") tab="portal"; });
+  $("#adv").onclick=busy(()=>{ const was=g.phase; C.advance(); if(was==="reg"||was==="pre"||was==="ctour") tab="conf"; if(was==="sel"||was==="or"||was==="ncaa") tab="bracket"; if(was==="post") tab="draft"; if(was==="draft"||(was==="portal"&&g.phase==="portal")) tab="portal"; });
   ({home,roster,sched,rank:rankings,conf,recruit,portal,nil,bracket,draft,teams,program,hist})[tab]();
   wire();
 }
@@ -291,15 +291,35 @@ function recruit(){
 }
 
 /* ---------- portal ---------- */
+let pFilter="all";
 function portal(){
-  const g=G(), U=g.teams[g.user];
-  const list=g.portal.map(id=>g.players[id]).filter(P=>P&&!P.tid).sort((a,b)=>b.ovr-a.ovr);
-  const sp=C.space(U), full=U.roster.length>=15;
-  V().innerHTML=`<h2>Transfer portal</h2>
-  ${g.phase!=="portal"?'<p class="muted">The portal opens after the NBA Draft. Players with low minutes or low NIL pay are the most likely to leave. Every other school waits until you close the portal, so you get first crack.</p>':`<div class="grid g4"><div class="card"><div class="hd">Roster</div><div class="big">${U.roster.length}/15</div>${full?'<div class="small" style="color:#D71920">Full. Release someone on the Roster tab to sign a transfer.</div>':""}</div><div class="card"><div class="hd">NIL space</div><div class="big">${C.money(Math.max(0,sp))}</div>${sp<=0?'<div class="small" style="color:#D71920">No room. Lower someone\'s pay on the NIL tab.</div>':""}</div><div class="card"><div class="hd">In the portal</div><div class="big">${list.length}</div></div><div class="card"><div class="hd">How it works</div><div class="small">The meter is his chance to take an offer at his asking price. Paying more, having playing time at his spot, prestige and his home state all help. Each time he says no, it gets a little harder.</div></div></div>`}
-  <div class="tw"><table class="t"><thead><tr><th>OVR</th><th>Player</th><th>Pos</th><th>Cl</th><th>POT</th><th>From</th><th>Home</th><th class="n">PPG</th><th class="n">Ask</th><th>Chance at ask</th><th></th></tr></thead><tbody>${list.slice(0,250).map(P=>{ const o=Math.round(C.portalOdds(P,P.ask||0)*100); const last=P.car.length?P.car[P.car.length-1]:null;
-    return `<tr><td>${ovrc(P.ovr)}</td><td>${plink(P)}</td><td>${P.pos}</td><td>${P.cls}</td><td>${potCell(P,true)}</td><td>${chip(P.from)} ${tlink(P.from)}</td><td class="small">${esc(P.home||"")}</td><td class="n">${last&&last.gp?(last.pts/last.gp).toFixed(1):"-"}</td><td class="n">${C.money(P.ask||0)}</td><td><span class="meter" style="width:60px;display:inline-block"><i style="width:${o}%"></i></span> <span class="small">${o}%</span></td><td>${g.phase==="portal"?`<button class="b sm red" data-po="${P.id}">Offer</button>`:""}</td></tr>`; }).join("")||'<tr><td colspan="11" class="muted">Nobody in the portal right now.</td></tr>'}</tbody></table></div>`;
-  V().querySelectorAll("[data-po]").forEach(b=>b.onclick=()=>{ const P=g.players[b.dataset.po]; const v=prompt("NIL offer for "+P.n+" in $ millions. He's asking about "+(P.ask||0).toFixed(2)+". Your space: "+Math.max(0,C.space(U)).toFixed(2), (P.ask||0).toFixed(2)); if(v===null) return; toast(C.portalOffer(P.id, parseFloat(v))); C.save(); render(); });
+  const g=C.G, U=g.teams[g.user]; const sp=C.space(U); const full=U.roster.length>=15;
+  const live=g.phase==="portal"; const rd=Math.min(C.prd+1,C.PROUNDS);
+  let list=g.portal.map(id=>g.players[id]).filter(P=>P&&!P.tid).sort((a,b)=>b.ovr-a.ovr);
+  if(pFilter==="mine") list=list.filter(P=>P.bids&&P.bids[g.user]>0);
+  else if(pFilter!=="all") list=list.filter(P=>P.pos===pFilter);
+  const load=live?(C.bidLoad()[g.user]||{amt:0,n:0}):{amt:0,n:0};
+  const signed=Object.values(g.players).filter(P=>P.userSigned&&P.tid===g.user&&g.phase==="portal");
+  const pri=P=>(P.pp||[]).map((k,i)=>`<div class="small" style="white-space:nowrap">${i===0?"<b>"+C.PPRI[k]+"</b>":C.PPRI[k]}</div>`).join("");
+  const standing=P=>{ const b=C.portalBoard(P); if(!b.length) return '<span class="small muted">No offers yet</span>';
+    return b.slice(0,3).map((x,i)=>`<div class="small" style="white-space:nowrap">${i+1}. ${chip(x.tid)} ${x.tid===g.user?"<b>You</b>":esc(g.teams[x.tid].sh)} ${C.money(x.amt)} <span class="meter" style="width:46px;display:inline-block"><i style="width:${Math.round(x.share*100)}%"></i></span> ${Math.round(x.share*100)}%</div>`).join("")
+      +(b.length>3?`<div class="small muted">+${b.length-3} more${b.slice(3).some(x=>x.tid===g.user)?" (incl. you, No. "+(b.findIndex(x=>x.tid===g.user)+1)+")":""}</div>`:""); };
+  V().innerHTML=`<h2>Transfer portal${live?` <span class="muted" style="font-size:18px">Round ${rd} of ${C.PROUNDS}</span>`:""}</h2>
+  ${!live?'<p class="muted">The portal opens after the NBA Draft. Players with low minutes or low NIL pay are the most likely to leave.</p>':`<div class="grid g4">
+   <div class="card"><div class="hd">Roster</div><div class="big">${U.roster.length}/15</div><div class="small">${15-U.roster.length} open spot${15-U.roster.length===1?"":"s"}</div></div>
+   <div class="card"><div class="hd">NIL space</div><div class="big">${C.money(Math.max(0,sp))}</div><div class="small">${C.money(load.amt)} tied up in ${load.n} offer${load.n===1?"":"s"}</div></div>
+   <div class="card"><div class="hd">Signed this portal</div><div class="big">${signed.length}</div><div class="small">${signed.map(P=>esc(P.n)).join(", ")||"Nobody yet"}</div></div>
+   <div class="card"><div class="hd">How it works</div><div class="small">Every school bids at the same time. Each player weighs the money against his top 3 priorities (bold is No. 1). At the end of each round some players commit to the best offer. Most wait for rounds 4 and 5. You can raise an offer any time.</div></div></div>`}
+  <div class="row" style="margin:10px 0;gap:6px">${["all","mine","PG","SG","SF","PF","C"].map(f=>`<button class="b sm${pFilter===f?" red":""}" data-pf="${f}">${f==="all"?"All":f==="mine"?"My offers":f}</button>`).join("")}</div>
+  <div class="tw"><table class="t"><thead><tr><th>OVR</th><th>Player</th><th>POT</th><th>From</th><th class="n">Ask</th><th>Wants most</th><th>Fit with you</th><th>Top offers</th><th></th></tr></thead><tbody>${list.slice(0,250).map(P=>{ const last=P.car.length?P.car[P.car.length-1]:null; const mine=P.bids&&P.bids[g.user];
+    const lv=x=>C.letter(x);
+    const fit=`<div class="small" style="white-space:nowrap">Scheme ${lv(C.schemeFit(U,P))}</div><div class="small" style="white-space:nowrap">Minutes ${lv(C.pPlay(U,P))}</div><div class="small" style="white-space:nowrap">Home ${lv(C.homeFit(U,{st:(P.home||"").slice(-2)}))}</div>`;
+    return `<tr><td>${ovrc(P.ovr)}</td><td>${plink(P)}<div class="small muted">${P.pos} · ${P.cls} · ${last&&last.gp?(last.pts/last.gp).toFixed(1)+" ppg · ":""}${esc(P.home||"")}</div></td><td>${potCell(P,true)}</td><td>${chip(P.from)}</td><td class="n">${C.money(P.ask||0)}</td><td>${pri(P)}</td><td>${fit}</td><td>${standing(P)}</td><td>${live?`<button class="b sm red" data-po="${P.id}">${mine?"Raise":"Offer"}</button>${mine?` <button class="b sm" data-pull="${P.id}">Pull</button>`:""}`:""}</td></tr>`; }).join("")||'<tr><td colspan="9" class="muted">Nobody here.</td></tr>'}</tbody></table></div>`;
+  V().querySelectorAll("[data-pf]").forEach(b=>b.onclick=()=>{ pFilter=b.dataset.pf; render(); });
+  V().querySelectorAll("[data-pull]").forEach(b=>b.onclick=()=>{ toast(C.portalBid(b.dataset.pull,0)); C.save(); render(); });
+  V().querySelectorAll("[data-po]").forEach(b=>b.onclick=()=>{ const P=g.players[b.dataset.po]; const cur=(P.bids&&P.bids[g.user])||0; const top=C.portalBoard(P)[0];
+    const sug=Math.max(cur*1.15, P.ask||0, top&&top.tid!==g.user?top.amt*1.1:0);
+    const v=prompt(`NIL offer for ${P.n} in $ millions.\nHe's asking ${(P.ask||0).toFixed(2)}.${top?` Best offer now: ${top.tid===g.user?"yours":g.teams[top.tid].sh} at ${top.amt.toFixed(2)}.`:""}\nMost you can offer him: ${(Math.max(0,sp-load.amt+cur)).toFixed(2)}.`, sug.toFixed(2)); if(v===null) return; toast(C.portalBid(P.id, parseFloat(v))); C.save(); render(); });
 }
 
 /* ---------- NIL ---------- */

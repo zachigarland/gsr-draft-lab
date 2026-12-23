@@ -35,7 +35,7 @@ for(let s=0;s<N;s++){
   console.log(' offseason: rosters',Math.min(...T.map(t=>t.roster.length))+'-'+Math.max(...T.map(t=>t.roster.length)),'ovr top',ovr.slice(0,3).join(','),'median',ovr[Math.floor(ovr.length/2)],'dev N/I/S/E',devs.join('/'),'classes',g.year+':'+g.recruits.length,Object.keys(g.future).join(','),'awards POY',g.awards.slice(-1)[0].names[g.awards.slice(-1)[0].poy][0]);
   chk(Object.keys(g.future).length===3,'future classes '+Object.keys(g.future));
   console.log(' goals last',JSON.stringify((g.job.last||[]).map(x=>[x.t,x.ok])),'classRank',g.history.slice(-1)[0].cr);
-  const u2=g.teams[g.user]; console.log(' portal phase: user roster',u2.roster.length,'space',C.space(u2).toFixed(2),'portal size',g.portal.length,'odds top5 at ask',g.portal.slice(0,5).map(id=>C.portalOdds(g.players[id],g.players[id].ask).toFixed(2)).join(','));
+  const u2=g.teams[g.user]; console.log(' portal phase: user roster',u2.roster.length,'space',C.space(u2).toFixed(2),'portal size',g.portal.length,'bidders top5',g.portal.slice(0,5).map(id=>C.portalBoard(g.players[id]).length).join(','), 'ask',g.portal.slice(0,5).map(id=>g.players[id].ask.toFixed(2)).join(','), C.portalBid(g.portal[0], g.players[g.portal[0]].ask));
   if(g.job.fired){ console.log(' FIRED, taking',C.tn(g.job.offers[0])); C.takeJob(g.job.offers[0]); }
   C.advance(); await C.save(); console.log(' save KB',Math.round(store.cbbgmSave3.length/1024));
 }

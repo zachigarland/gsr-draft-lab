@@ -446,7 +446,8 @@ function assignSuitors(){
     ranked.forEach((x,i)=>{ const d=Math.log((i+1)/tr); if(d>-0.9&&d<1.2) pool.push([x[0], Math.exp(-d*d/0.18)]); });
     if(pool.length<4) ranked.slice(Math.max(0,Math.round(tr)-4), Math.round(tr)+4).forEach(x=>pool.push([x[0],1]));
     r.suit=[];
-    for(let k=0;k<6&&pool.length;k++){ let tot=pool.reduce((a,x)=>a+x[1],0), x=rnd()*tot, i=0; for(;i<pool.length-1;i++){ x-=pool[i][1]; if(x<=0) break; } r.suit.push(pool.splice(i,1)[0][0]); }
+    const ns=r.rk<=60?10:r.rk<=200?8:6;   // the best recruits draw more schools
+    for(let k=0;k<ns&&pool.length;k++){ let tot=pool.reduce((a,x)=>a+x[1],0), x=rnd()*tot, i=0; for(;i<pool.length-1;i++){ x-=pool[i][1]; if(x<=0) break; } r.suit.push(pool.splice(i,1)[0][0]); }
     if(r.commit&&!r.suit.includes(r.commit)) r.suit.push(r.commit);
   }
 }
@@ -476,10 +477,10 @@ function weeklyRecruiting(){
       if(!inList(r,tid)) continue;
       if(tid===G.user){ if(!G.autoRec) continue; if(G.board.includes(r.id)) continue; }
       const aiOffer = nextSpace(t)>r.ask*0.5 ? r.ask*(0.7+rnd()*0.5) : 0;
-      r.interest[tid]=(r.interest[tid]||0)+appeal(t,r,aiOffer)*0.05*(0.7+rnd()*0.6);
+      r.interest[tid]=(r.interest[tid]||0)+appeal(t,r,aiOffer)*(r.rk<=150?0.06:0.05)*(0.7+rnd()*0.6);
       if(aiOffer){ r.ai=r.ai||{}; r.ai[tid]=aiOffer; }
     }
-    if(G.board.includes(r.id) && inList(r,G.user)) r.interest[G.user]=(r.interest[G.user]||0)+appeal(user,r,r.offer)*0.05*(0.8+rnd()*0.4);
+    if(G.board.includes(r.id) && inList(r,G.user)) r.interest[G.user]=(r.interest[G.user]||0)+appeal(user,r,r.offer)*0.035*(0.8+rnd()*0.4);
   }
   for(const r of G.recruits){
     if(r.stat==="signed") continue;
@@ -531,7 +532,9 @@ function act(rid, kind, amt){
   G.rp-=cost;
   if(!G.board.includes(rid)) G.board.push(rid);
   if(kind==="scout"){ r.scouted=Math.min(3,r.scouted+1); return "Scouted "+r.n+"."+(r.scouted>=2?(r.tru-r.ovr>=4?" He looks like a GEM.":r.tru-r.ovr<=-4?" He looks like a BUST.":" He is about what his ranking says."):""); }
-  const gain={contact:9,call:16,visit:40}[kind]*(0.7+appeal(T,r,r.offer)/120)*(active?1:0.5);
+  // each repeat of the same pitch to the same recruit is worth less than the last
+  r.acts=r.acts||{}; const n=r.acts[kind]=(r.acts[kind]||0)+1;
+  const gain={contact:8,call:13,visit:34}[kind]*(0.6+appeal(T,r,r.offer)/140)*(active?1:0.5)/(1+0.3*(n-1));
   r.interest[G.user]=(r.interest[G.user]||0)+gain;
   return r.n+": interest up "+gain.toFixed(1)+".";
 }
@@ -852,7 +855,7 @@ function offseason(){
   G.recruits.sort((a,b)=>b.ovr-a.ovr).forEach((r,i)=>r.rk=i+1);
   if(G.recruits.length<1500) genClass(G.recruits,1500-G.recruits.length,G.recruits.length+1,G.year);
   assignSuitors();
-  makeSchedule(); G.phase="portal"; G.ncaa=null; G.ctour=null; G.visits=0; G.rp=rpWeekly(); G.polls=[];
+  makeSchedule(); G.phase="portal"; G.prd=0; G.portal.forEach(id=>portalInit(G.players[id])); aiBids(); G.ncaa=null; G.ctour=null; G.visits=0; G.rp=rpWeekly(); G.polls=[];
   const live=new Set(G.recruits.map(r=>r.id)); Object.values(G.future).forEach(L2=>L2.forEach(r=>live.add(r.id))); G.board=G.board.filter(id=>live.has(id));
   if(!G.job.fired) setGoals();
   log.forEach(addNews);
@@ -872,7 +875,7 @@ function walkOn(T){
   G.players[id]=P; return P;
 }
 function closePortal(){
-  aiPortal();
+  portalRound(true); aiPortal();
   for(const T of Object.values(G.teams)){
     while(T.roster.length<13){ const P=walkOn(T); T.roster.push(P.id); }
     while(T.roster.length>15){ const d=depth(T); const P=d[d.length-1]; removeFromTeam(P); P.gone="cut"; }
@@ -901,26 +904,105 @@ function release(pid){
   const P=G.players[pid]; if(!P||P.tid!==G.user) return "Not on your team.";
   const T=G.teams[G.user]; removeFromTeam(P); P.from=T.id; P.ask=playerValue(P); P.nil=0; payroll(T);
   if(G.rot){ G.rot.st=G.rot.st.filter(x=>x!==pid); delete G.rot.min[pid]; }
-  if(G.phase==="portal") G.portal.push(P.id); else { P.gone="released"; }
+  if(G.phase==="portal"){ portalInit(P); G.portal.push(P.id); } else { P.gone="released"; }
   addNews("You released "+P.n+"."); return P.n+" released.";
 }
-function portalOffer(pid, amt){
+/* ---------- live transfer portal ----------
+   Five rounds. Every school bids NIL money at the same time. Each player weighs the money against
+   what he cares about most (his top 3 priorities) and commits when he is ready; most wait for the later rounds. */
+const PPRI=["NIL money","Playing time","Scheme fit","Close to home","Pro potential","Program prestige","Title contender"];
+const PROUNDS=5;
+function portalInit(P){
+  const w=[3,3,1.6,1.6,1.4,1.4,1.2]; const pp=[]; const pool=PPRI.map((_,i)=>i);
+  while(pp.length<3){ let tot=pool.reduce((s,i)=>s+w[i],0), x=rnd()*tot, k=0; for(;k<pool.length-1;k++){ x-=w[pool[k]]; if(x<=0) break; } pp.push(pool.splice(k,1)[0]); }
+  P.pp=pp; P.bids={}; P.seed=rnd()*1e6|0; delete P.tried;
+}
+function schemeFit(T,P){
+  const t=tacOf(T), ar=archetype(P), a=P.a; let f=0.5;
+  const shoot=/Sharpshooter|Stretch|3-and-D|Scoring Guard/.test(ar), inside=/Post|Rim|Glass|Slash/.test(ar);
+  if(t.off==="three") f+=shoot?0.3:inside?-0.15:0; if(t.off==="inside") f+=inside?0.3:shoot?-0.1:0;
+  if(t.pace==="fast") f+=(a[A.spd]-65)/60; if(t.pace==="slow") f+=(65-a[A.spd])/120;
+  if(t.def==="press") f+=(a[A.stl]+a[A.perd]-130)/80; if(t.def==="zone") f+=(P.pos==="C"||P.pos==="PF"?0.1:0)+(a[A.blk]-60)/120;
+  f+=needAt(T,P.pos)*0.06;
+  return clamp(f,0,1);
+}
+function pPlay(T,P){ return clamp(1-T.roster.map(id=>G.players[id]).filter(p=>p.pos===P.pos&&p.ovr>=P.ovr-3).length*0.3,0,1); }
+/* what one school's offer is worth to this player */
+function portalScore(T,P,amt){
+  const R={pos:P.pos,ovr:P.ovr,st:(P.home||"").slice(-2)}; const g=grades(T,R);
+  const val=[Math.min(1.7,amt/(P.ask||0.05))/1.7, pPlay(T,P), schemeFit(T,P), homeFit(T,R), g[6], g[2], g[3]];
+  const w=[34,12,8,6,8,10,8]; [26,16,10].forEach((x,i)=>{ w[P.pp[i]]+=x; });
+  let s=0; for(let i=0;i<7;i++) s+=w[i]*val[i];
+  if(amt<(P.ask||0)*0.6) s-=15;                       // a lowball offer is close to an insult
+  if(P.from===T.id) s-=12;                            // he left for a reason
+  const h=((P.seed^(+T.id*2654435761))>>>0)%1000/1000; // his own taste for each school
+  return s+(h-0.5)*10;
+}
+function portalBoard(P){
+  const L=Object.entries(P.bids||{}).filter(x=>x[1]>0).map(([tid,amt])=>({tid,amt,s:portalScore(G.teams[tid],P,amt)})).sort((a,b)=>b.s-a.s);
+  if(!L.length) return L;
+  const e=L.map(x=>Math.exp((x.s-L[0].s)/6)); const tot=e.reduce((a,b)=>a+b,0);
+  L.forEach((x,i)=>x.share=e[i]/tot); return L;
+}
+function bidLoad(){ const m={}; for(const id of G.portal){ const P=G.players[id]; if(!P||P.tid) continue; for(const [t,a] of Object.entries(P.bids||{})){ if(!(a>0)) continue; m[t]=m[t]||{amt:0,n:0}; m[t].amt+=a; m[t].n++; } } return m; }
+function aiBids(){
+  const list=G.portal.map(id=>G.players[id]).filter(P=>P&&!P.tid);
+  const load=bidLoad(); const teams=Object.values(G.teams).filter(t=>t.id!==G.user);
+  const lvl={}; teams.forEach(T=>{ const d=depth(T); lvl[T.id]=[d[0]?d[0].ovr:50, d[6]?d[6].ovr:40]; });
+  list.sort((a,b)=>b.ovr-a.ovr);
+  for(const P of list){
+    const want=P.ovr>=75?6:P.ovr>=65?4:P.ovr>=55?2:1;
+    let have=Object.values(P.bids).filter(a=>a>0).length;
+    const board=portalBoard(P), lead=board[0];
+    // schools already bidding raise when they are behind
+    for(const x of board){ if(x.tid===lead.tid||x.tid===G.user) continue; const T=G.teams[x.tid]; const room=space(T)-(load[T.id]?load[T.id].amt:0);
+      if(rnd()<0.6 && room>x.amt*0.15){ const add=Math.min(room, x.amt*(0.1+rnd()*0.2)); P.bids[x.tid]=+(x.amt+add).toFixed(3); load[T.id].amt+=add; } }
+    for(let k=0;k<25&&have<want;k++){
+      const T=pick(teams); if(P.bids[T.id]!==undefined||T.id===P.from) continue;
+      const open=15-T.roster.length-(load[T.id]?load[T.id].n:0); if(open<=0) continue;
+      const [top,sixth]=lvl[T.id]; if(P.ovr<sixth-2||P.ovr>top+6) continue;   // he has to help and the school has to be a step he would take
+      const room=space(T)-(load[T.id]?load[T.id].amt:0); const amt=+((P.ask||0.02)*(0.75+rnd()*0.45)).toFixed(3);
+      if(amt>room) continue;
+      P.bids[T.id]=amt; load[T.id]=load[T.id]||{amt:0,n:0}; load[T.id].amt+=amt; load[T.id].n++; have++;
+    }
+  }
+}
+function portalSign(P,tid,amt){
+  const T=G.teams[tid]; P.tid=T.id; P.nil=+amt.toFixed(3); T.roster.push(P.id); payroll(T);
+  if(tid===G.user){ P.userSigned=1; addNews("Portal: "+P.n+" ("+P.pos+", "+P.ovr+") committed to you for "+money(amt)+"."); }
+  else if(P.bids[G.user]>0) addNews("Portal: "+P.n+" picked "+T.n+" ("+money(amt)+") over your offer.");
+}
+/* end of a round: players who are ready commit to the best offer they have */
+function portalRound(final){
+  G.prd=(G.prd||0)+1;
+  const ready=[0.1,0.2,0.35,0.55,1][Math.min(G.prd,PROUNDS)-1];
+  const list=G.portal.map(id=>G.players[id]).filter(P=>P&&!P.tid);
+  for(const P of list){
+    let board=portalBoard(P).filter(x=>G.teams[x.tid].roster.length<15 && x.amt<=space(G.teams[x.tid])+1e-6);
+    if(!board.length) continue;
+    const sure=board[0].share>0.6 ? 0.15 : 0;
+    if(final || rnd()<ready+sure){ const x=board[0]; portalSign(P,x.tid,x.amt); }
+  }
+  G.portal=G.portal.filter(id=>G.players[id]&&!G.players[id].tid);
+  if(!final) aiBids();
+}
+function portalBid(pid, amt){
   const P=G.players[pid]; const T=G.teams[G.user];
-  if(!P||P.tid) return "He already signed elsewhere.";
-  if(T.roster.length>=15) return "Your roster is full (15).";
-  amt=+amt||0; if(amt>space(T)+1e-6) return "Not enough NIL space ("+money(Math.max(0,space(T)))+").";
-  const odds=portalOdds(P,amt);
-  if(rnd()<odds){ P.tid=T.id; P.nil=amt; P.userSigned=1; T.roster.push(P.id); payroll(T); G.portal=G.portal.filter(x=>x!==pid); addNews("Portal: "+P.n+" ("+P.pos+", "+P.ovr+") is transferring to you for "+money(amt)+"."); return "Signed "+P.n+"!"; }
-  P.tried=(P.tried||0)+1;
-  return P.n+" turned it down ("+Math.round(odds*100)+"% chance at that price). More NIL money, playing time or a better program grade helps.";
+  if(G.phase!=="portal") return "The portal is closed.";
+  if(!P||P.tid) return "He already committed.";
+  amt=+amt||0;
+  if(amt<=0){ delete P.bids[G.user]; return "Offer to "+P.n+" pulled."; }
+  const load=bidLoad(); const mine=load[G.user]||{amt:0,n:0}; const cur=P.bids[G.user]||0;
+  const open=15-T.roster.length;
+  if(!cur && mine.n>=open) return "You have "+mine.n+" offers out and "+open+" open roster spot"+(open===1?"":"s")+". Pull an offer or release a player first.";
+  const room=space(T)-(mine.amt-cur);
+  if(amt>room+1e-6) return "Not enough NIL space. You can still offer "+money(Math.max(0,room))+" in total.";
+  if(cur && amt<cur) return "You can raise an offer but not lower it. Pull it instead.";
+  P.bids[G.user]=+amt.toFixed(3);
+  const b=portalBoard(P); const i=b.findIndex(x=>x.tid===G.user);
+  return "Offer to "+P.n+": "+money(amt)+". "+(i===0?"You're leading":"You're No. "+(i+1)+" of "+b.length)+" ("+Math.round(b[i].share*100)+"% chance if he picked today).";
 }
-/* chance a transfer takes your offer: money vs his ask, prestige, playing time, home state, coach prestige */
-function portalOdds(P, amt){
-  const T=G.teams[G.user]; if(!P||P.tid) return 0;
-  const pt=clamp(1-T.roster.map(id=>G.players[id]).filter(p=>p.pos===P.pos&&p.ovr>=P.ovr-3).length*0.3,0,1);
-  const z = -0.6 + (amt/(P.ask||0.05)-1)*2.2 + (T.pres-(P.ovr+12))/18 + pt*1.0 + (homeFit(T,{st:(P.home||"").slice(-2)})-0.35)*1.2 + G.coachPres/25 - (P.from===G.user?1.5:0) - (P.tried||0)*0.3;
-  return clamp(1/(1+Math.exp(-z)),0.02,0.97);
-}
+function portalOffer(pid,amt){ return portalBid(pid,amt); }
 function setRotation(on, st, min){ G.rot={on:!!on, st:st||[], min:min||{}}; save(); }
 function setDepth(dc, min){ G.depth=dc; G.rot={on:false, st:[], min:min||{}}; save(); }
 function autoDepth(T){ const r=rotation(T); const dc={PG:[],SG:[],SF:[],PF:[],C:[]}; const used=new Set();
@@ -952,7 +1034,7 @@ function advance(){
   else if(G.phase==="ncaa"){ playRound(); if(G.ncaa.champ) G.phase="post"; }
   else if(G.phase==="post"){ runDraft(); G.phase="draft"; }
   else if(G.phase==="draft"){ offseason(); }
-  else if(G.phase==="portal"){ if(G.job.fired) return; closePortal(); G.phase="pre"; addNews("Portal closed. Preseason begins."); }
+  else if(G.phase==="portal"){ if(G.job.fired) return; if((G.prd||0)<PROUNDS-1){ portalRound(); } else { closePortal(); G.phase="pre"; addNews("Portal closed. Preseason begins."); } }
   save();
 }
 function simWeek(){ for(let i=0;i<7;i++) if(!simDay()) break; save(); }
@@ -998,7 +1080,7 @@ async function idbSet(k,v){ try{ const db=await idb(); await new Promise((res,re
 async function idbGet(k){ try{ const db=await idb(); const v=await new Promise((res,rej)=>{ const r=db.transaction("s").objectStore("s").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); if(v) return v; }catch(e){} try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function tune(curve,sd){ if(curve) EMC=curve; if(sd) SD_GAME=sd; emCache=null; }
 
-window.CBB = {get G(){return G;}, setDepth, autoDepth, POS, leaveOdds, classRankings, portalOdds, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
+window.CBB = {get G(){return G;}, setDepth, autoDepth, POS, leaveOdds, classRankings, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
   power, poll, confStandings, teamRating, depth, space, nextSpace, payroll, money, tn, marketValue, playerValue, interestRank, userRoundReached, ORDER,
   appeal, needAt, em, grades, letter, stage, inList, dealbreakerFails, archetype, badges, classRank, tourneyOdds, winP, findRecruit, tune,
   setPractice:(p)=>{ G.practice=p; save(); }, setTac:(k,v)=>{ G.tac=Object.assign({},TAC_DEF,G.tac||{}); G.tac[k]=v; save(); }, tacOf, teamProfile, aiTactics:(T)=>aiTactics(T,G.tacTbl), planEdge, setAuto:(v)=>{ G.autoRec=v?1:0; assignSuitors(); save(); }};
