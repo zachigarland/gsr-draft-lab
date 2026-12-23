@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CBB GM | Gar's Front Office</title>
+<meta name="description" content="Run any of the 365 Division I men's basketball programs: real 2026-27 rosters and stats, NIL budgets, recruiting the 2027 class, the transfer portal and the new 76-team NCAA Tournament.">
+<link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/cbb-gm/">
+<meta property="og:title" content="CBB GM | Gar's Front Office">
+<meta property="og:description" content="365 real D1 rosters, NIL budgets, 2027 recruiting, the transfer portal and the 76-team bracket.">
+<meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/tools/gars-logo-1024.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="../tools/shell.js?v=20261223b" defer></script>
+<style>
+:root{--mono:"IBM Plex Mono",ui-monospace,monospace}
+body{font-family:Barlow,system-ui,sans-serif}
+.cg{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+.cg h1,.cg h2,.cg h3,.cg .tab,.cg .hd{font-family:var(--display);font-style:italic;text-transform:uppercase;letter-spacing:.01em}
+.cg h1{font-size:clamp(38px,6vw,60px);line-height:.92;margin:22px 0 6px}
+.cg h2{font-size:26px;margin:20px 0 8px;border-bottom:2px solid var(--fg);padding-bottom:3px}
+.cg h3{font-size:20px;margin:14px 0 6px}
+.muted{color:var(--muted)} .small{font-size:13px}
+.kick{color:var(--accent);font:700 15px var(--display);font-style:italic;text-transform:uppercase}
+.b{display:inline-block;border:1px solid var(--fg);background:var(--ink);color:var(--fg);font:700 14px var(--display);font-style:italic;text-transform:uppercase;letter-spacing:.03em;padding:8px 12px;cursor:pointer;border-radius:0}
+.b:hover{border-color:var(--accent);color:var(--accent)}
+.b.red{background:var(--brand-red);border-color:var(--brand-red);color:#fff}.b.red:hover{background:var(--brand-red-dark);color:#fff}
+.b.blk{background:#0E0E0E;border-color:#0E0E0E;color:#fff}
+.b.sm{padding:4px 8px;font-size:12px}
+.b:disabled{opacity:.45;cursor:default}
+input,select{font:inherit;padding:7px 8px;border:1px solid var(--line);background:var(--ink);color:var(--fg);border-radius:0}
+.bar{position:sticky;top:0;z-index:20;background:#0E0E0E;color:#fff;border-bottom:3px solid var(--brand-red);display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 12px;margin:0 -16px}
+.bar .tm{font:800 22px/1 var(--display);font-style:italic;text-transform:uppercase}
+.bar .rec{font:600 14px var(--mono)}
+.bar .ph{font:700 13px var(--display);font-style:italic;text-transform:uppercase;color:#bbb}
+.bar .sp{flex:1}
+.bar .b{border-color:#fff;background:#0E0E0E;color:#fff}.bar .b.red{background:var(--brand-red);border-color:var(--brand-red)}
+.tabs{display:flex;gap:0;overflow-x:auto;border-bottom:1px solid var(--line);margin:0 -16px 10px;padding:0 16px;background:var(--panel)}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;font-size:16px;color:var(--fg);cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{border-bottom-color:var(--brand-red);color:var(--accent)}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);background:var(--ink);padding:12px}
+.card .hd{font-size:15px;color:var(--muted);margin-bottom:4px}
+.big{font:800 34px/1 var(--display);font-style:italic}
+.tw{overflow-x:auto;border:1px solid var(--line)}
+table.t{width:100%;border-collapse:collapse;font-size:14px;background:var(--ink)}
+table.t th{text-align:left;font:600 11px var(--mono);color:var(--muted);text-transform:uppercase;padding:7px 6px;border-bottom:1px solid var(--line);white-space:nowrap;position:sticky;top:0;background:var(--panel);cursor:pointer}
+table.t td{padding:6px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.t tr:hover td{background:var(--accent-soft)}
+td.n,th.n{text-align:right;font-family:var(--mono);font-size:13px}
+.chip{display:inline-block;font:700 12px/1 var(--display);font-style:italic;text-transform:uppercase;padding:3px 6px;color:#fff;min-width:34px;text-align:center}
+.lnk{color:var(--fg);font-weight:600;cursor:pointer;text-decoration:none;border:0;background:none;padding:0;font:inherit}
+.lnk:hover{color:var(--accent);text-decoration:underline}
+.ovr{display:inline-block;width:30px;text-align:center;font:700 13px var(--mono);padding:2px 0;color:#fff}
+.est{font:600 10px var(--mono);color:var(--muted);border:1px solid var(--line);padding:1px 3px;margin-left:4px}
+.news li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.news{list-style:none;margin:0;padding:0}
+.meter{height:8px;background:var(--panel-2);position:relative}.meter i{position:absolute;left:0;top:0;bottom:0;background:var(--brand-red)}
+.attr{display:grid;grid-template-columns:110px 1fr 34px;gap:8px;align-items:center;font-size:13px;margin:4px 0}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:50;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:30px 10px}
+.modal .box{background:var(--ink);color:var(--fg);max-width:880px;width:100%;border-top:4px solid var(--brand-red);padding:16px 18px;position:relative}
+.modal .x{position:absolute;right:10px;top:8px}
+.toast2{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#0E0E0E;color:#fff;padding:10px 14px;z-index:60;border-left:4px solid var(--brand-red);font-size:14px;max-width:90vw}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.tcard{border:1px solid var(--line);background:var(--ink);padding:10px;display:flex;gap:10px;align-items:center;cursor:pointer;text-align:left;font:inherit;color:var(--fg)}
+.tcard:hover{border-color:var(--brand-red)}
+.tcard .nm{font:800 19px/1 var(--display);font-style:italic;text-transform:uppercase}
+.brk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:1000px){.brk{grid-template-columns:1fr 1fr}}@media(max-width:600px){.brk{grid-template-columns:1fr}}
+.bg{border:1px solid var(--line);margin:3px 0;font-size:13px;background:var(--ink)}
+.bg div{display:flex;gap:6px;padding:3px 5px;align-items:center}
+.bg .w{font-weight:700}.bg .l{color:var(--muted)}
+.bg .sd{font:600 11px var(--mono);width:18px;text-align:right;color:var(--muted)}
+.bg .sc{margin-left:auto;font:600 12px var(--mono)}
+.sw{display:inline-block;width:10px;height:10px;border:1px solid rgba(0,0,0,.2)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.flag{font:600 12px var(--mono);background:var(--accent-soft);border-left:3px solid var(--brand-red);padding:8px 10px;margin:8px 0}
+</style>
+</head>
+<body>
+<main class="cg" id="app"><p class="muted" style="padding:40px 0">Loading 365 teams…</p></main>
+<script src="data.js?v=20261223b"></script>
+<script src="game.js?v=20261223b"></script>
+<script src="ui.js?v=20261223b"></script>
+</body>
+</html>
