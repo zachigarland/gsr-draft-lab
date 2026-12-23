@@ -241,8 +241,8 @@ for line in open(os.path.join(HERE, "data", "recruits_2027.txt")):
         status = "signed" if flag == "S" else "committed"
     ft, inch = ht.split("-")
     rk = int(rk)
-    ovr = clamp(round(80 - 9 * math.log10(rk)), 62, 82)   # GFO rating from rank order, not ESPN's grade
-    recruits.append(dict(n=n, pos=pos, st=stt, h=int(ft) * 12 + int(inch), rk=rk, ovr=ovr, pot=clamp(ovr + 15 - rk // 25, 76, 97), t=tid, stat=status))
+    ovr = clamp(round(84 - 10 * math.log10(rk)), 64, 86)   # GFO rating from rank order, not ESPN's grade
+    recruits.append(dict(n=n, pos=pos, st=stt, h=int(ft) * 12 + int(inch), rk=rk, ovr=ovr, pot=clamp(ovr + 14 - rk // 25, 78, 97), t=tid, stat=status))
 
 future = {}
 fj = json.load(open(os.path.join(HERE, "data", "cbb_recruits_future.json")))
@@ -252,11 +252,83 @@ for yr, key in ((2028, "c2028"), (2029, "c2029")):
         rk, n, pos, stt, ht, sch = line.split("|")
         ft_, inch = (ht.split("-") + ["0"])[:2]
         rk = int(rk)
-        ovr = clamp(round(80 - 9 * math.log10(rk)), 62, 82)
-        L.append(dict(n=n, pos=pos if pos in ("PG", "SG", "SF", "PF", "C") else "SF", st=stt, h=int(ft_) * 12 + int(inch or 0), rk=rk, ovr=ovr, pot=clamp(ovr + 15 - rk // 25, 76, 97), t=None, stat="open"))
+        ovr = clamp(round(84 - 10 * math.log10(rk)), 64, 86)
+        L.append(dict(n=n, pos=pos if pos in ("PG", "SG", "SF", "PF", "C") else "SF", st=stt, h=int(ft_) * 12 + int(inch or 0), rk=rk, ovr=ovr, pot=clamp(ovr + 14 - rk // 25, 78, 97), t=None, stat="open"))
     future[yr] = L
+# ---- real program history (Sports Reference school index, Dec 23, 2026) and school state ----
+STATE_AB = {"Alabama":"AL","Alaska":"AK","Arizona":"AZ","Arkansas":"AR","California":"CA","Colorado":"CO","Connecticut":"CT","Delaware":"DE","District of Columbia":"DC","Florida":"FL","Georgia":"GA","Hawaii":"HI","Idaho":"ID","Illinois":"IL","Indiana":"IN","Iowa":"IA","Kansas":"KS","Kentucky":"KY","Louisiana":"LA","Maine":"ME","Maryland":"MD","Massachusetts":"MA","Michigan":"MI","Minnesota":"MN","Mississippi":"MS","Missouri":"MO","Montana":"MT","Nebraska":"NE","Nevada":"NV","New Hampshire":"NH","New Jersey":"NJ","New Mexico":"NM","New York":"NY","North Carolina":"NC","North Dakota":"ND","Ohio":"OH","Oklahoma":"OK","Oregon":"OR","Pennsylvania":"PA","Rhode Island":"RI","South Carolina":"SC","South Dakota":"SD","Tennessee":"TN","Texas":"TX","Utah":"UT","Vermont":"VT","Virginia":"VA","Washington":"WA","West Virginia":"WV","Wisconsin":"WI","Wyoming":"WY"}
+import difflib, re as _re
+H = json.load(open(os.path.join(HERE, "data", "cbb_history.json")))
+def norm(x): return _re.sub(r"[^a-z0-9 ]", "", x.lower().replace("&", "and").replace("saint", "st").replace("state", "st").replace("university", ""))
+hist_by = {norm(h[0]): h for h in H}
+SR_ALIAS = {"UMBC": "Maryland-Baltimore County", "UMass Lowell": "Massachusetts-Lowell", "VCU": "Virginia Commonwealth Rams", "SMU": "Southern Methodist Mustangs",
+ "West Florida": "West Florida", "TCU": "Texas Christian Horned Frogs", "BYU": "Brigham Young Cougars", "UConn": "Connecticut Huskies", "USC": "Southern California Trojans",
+ "Charleston": "College of Charleston Cougars", "Florida International": "Florida International", "Delaware": "Delaware Fightin' Blue Hens", "IU Indianapolis": "IUPUI",
+ "UIC": "Illinois-Chicago", "UNLV": "Nevada–Las Vegas Rebels", "Fairleigh Dickinson": "Fairleigh Dickinson", "Le Moyne": "Le Moyne", "Mercyhurst": "Mercyhurst",
+ "New Haven": "New Haven", "UT Martin": "Tennessee-Martin", "Long Island University": "Long Island University", "SIU Edwardsville": "Southern Illinois-Edwardsville",
+ "LSU": "Louisiana State Fighting Tigers", "Ole Miss": "Mississippi Rebels", "VMI": "Virginia Military Institute", "SE Louisiana": "Southeastern Louisiana Lions",
+ "UL Monroe": "Louisiana–Monroe Warhawks", "West Georgia": "West Georgia"}
+hist_map = {}; unmatched = []
+for T in teams:
+    key = norm(T["loc"] + " " + T["nick"])
+    h = hist_by.get(key)
+    if not h and T["loc"] in SR_ALIAS:
+        al = norm(SR_ALIAS[T["loc"]])
+        h = hist_by.get(al) or next((v for k, v in hist_by.items() if k.startswith(al)), None)
+    if not h:
+        m = difflib.get_close_matches(key, list(hist_by), n=1, cutoff=0.82)
+        h = hist_by.get(m[0]) if m else None
+    if h:
+        hist_map[T["id"]] = h
+    else:
+        unmatched.append(T["loc"] + " " + T["nick"])
+print("history unmatched:", len(unmatched), unmatched)
+for T in teams:
+    h = hist_map.get(T["id"])
+    if h:
+        st_ = h[2].split(", ")[-1]
+        T["state"] = STATE_AB.get(st_, "")
+        T["city"] = h[2]
+        T["hist"] = [int(h[3] or 0), int(h[5] or 0), int(h[6] or 0), int(h[7] or 0), int(h[8] or 0), int(h[9] or 0), int(h[10] or 0), int(h[11] or 0), int(h[12] or 0)]  # first yr, W, L, AP final top-25 yrs, reg conf titles, conf tourney titles, NCAA apps, Final Fours, titles
+        T["titles"] = int(h[12] or 0)
+    T.setdefault("proReal", 0)
+    if not h:
+        T["state"] = {"Florida International": "FL", "IU Indianapolis": "IN", "Fairleigh Dickinson": "NJ"}.get(T["loc"], ""); T["city"] = ""; T["hist"] = None
+
+# ---- real 2026-27 schedules (ESPN team schedules, Dec 23, 2026): D1 vs D1 games only ----
+SC = json.load(open(os.path.join(HERE, "data", "cbb_schedules.json")))
+idset = {T["id"] for T in teams}; confof = {T["id"]: T["conf"] for T in teams}
+games = sorted([g for g in SC.values() if g[1] in idset and g[2] in idset], key=lambda g: g[0])
+dates = sorted(set(g[0][:10] for g in games))
+sched = [[dates.index(g[0][:10]), g[1], g[2], g[3], 1 if confof[g[1]] == confof[g[2]] else 0] for g in games]
+print("schedule games", len(sched), "dates", len(dates))
+
+# ---- NBA alumni (Basketball Reference college pages, Dec 23, 2026), ranked by a simple career value ----
+alumni = {}
+ap = os.path.join(HERE, "data", "cbb_nba_alumni.json")
+if os.path.exists(ap):
+    AL = json.load(open(ap))                                   # {bref slug: [rows]}
+    BMAP = json.load(open(os.path.join(HERE, "data", "bref_map.json")))   # {espn team id: bref slug}, checked by hand
+    val = lambda r: r[6] + 1.1 * r[7] + 1.6 * r[8] + 2 * (r[9] + r[10]) + r[5] * 2
+    for T in teams:
+        rows = AL.get(BMAP.get(T["id"], ""), [])
+        rows = sorted(rows, key=lambda r: -val(r))
+        if rows:
+            alumni[T["id"]] = [[r[0].replace(" *", ""), r[3], r[4], r[5], round(r[6] / r[5], 1) if r[5] else 0, r[1], r[2]] for r in rows]   # name, first, last NBA season, games, ppg, draft yr, pick
+        T["proReal"] = round(sum(min(1, r[5] / 400) for r in rows if r[4] >= 2012), 2)
+    print("alumni: teams with NBA players", len(alumni))
+
+# ---- Gar's Scouting Report 2027 big board, used for the NBA Draft order ----
+board = []
+bj = os.path.join(HERE, "..", "..", "data", "board.js")
+if os.path.exists(bj):
+    txt = open(bj).read(); txt = txt[txt.index("{"):txt.rindex("}") + 1]
+    for b in json.loads(txt)["BOARD"]:
+        board.append([b["rank"], b["name"], b.get("team", ""), b.get("tier", ""), b.get("age") or 0, b.get("pos", "")])
+print("board prospects", len(board))
+
 out = dict(pulled="2026-12-23", tmpl=TMPL, future=future, confs={k: v[0] for k, v in CONF.items()}, cstr={k: v[1] for k, v in CONF.items()},
-           teams=[{k: T[k] for k in ("id", "conf", "loc", "nick", "ab", "sh", "c1", "c2", "w", "l", "mov", "coach", "str", "nil", "nilsrc", "tier", "pres", "fac", "titles", "cs")} for T in teams],
+           teams=[{k: T[k] for k in ("id", "conf", "loc", "nick", "ab", "sh", "c1", "c2", "w", "l", "mov", "coach", "str", "nil", "nilsrc", "tier", "pres", "fac", "titles", "cs", "state", "city", "hist", "proReal")} for T in teams], sched=sched, dates=dates, alumni=alumni, board=board,
            players=players, recruits=recruits)
 dst = os.path.join(HERE, "..", "..", "cbb-gm", "data.js")
 os.makedirs(os.path.dirname(dst), exist_ok=True)

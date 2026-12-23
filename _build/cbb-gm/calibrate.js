@@ -42,5 +42,5 @@ function run(K,SD,trials){
   return {err, rows, c1, f1};
 }
 let best=null;
-for(const K of [1]) for(const SD of [11]){ const r=run(K,SD,150); if(!best||r.err<best.err) best={K,SD,...r}; console.log(K,SD,'err',r.err.toFixed(4),'1seed title',r.c1.toFixed(2),'FF',r.f1.toFixed(2)); }
+for(const K of [1]) for(const SD of [10.4]){ const r=run(K,SD,150); if(!best||r.err<best.err) best={K,SD,...r}; console.log(K,SD,'err',r.err.toFixed(4),'1seed title',r.c1.toFixed(2),'FF',r.f1.toFixed(2)); }
 console.log('BEST',best.K,best.SD); const fin=run(best.K,best.SD,600); fin.rows.forEach(x=>console.log(' ',x)); console.log('  1 seed titles',fin.c1.toFixed(3),'(hist .65)  1 seeds in FF',fin.f1.toFixed(3),'(hist ~.41)');

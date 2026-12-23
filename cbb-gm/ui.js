@@ -7,7 +7,7 @@ const app=$("#app");
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const G=()=>C.G;
 let tab="home", sortKey=null, sortDir=-1, teamFilter="all", rFilter={pos:"",q:"",show:"open"}, pickConf="all", pickQ="";
-const PH={pre:"Preseason",reg:"Regular season",ctour:"Conference tournaments",sel:"Selection Sunday",or:"Opening Round",ncaa:"NCAA Tournament",post:"Season over",portal:"Transfer portal"};
+const PH={pre:"Preseason",reg:"Regular season",ctour:"Conference tournaments",sel:"Selection Sunday",or:"Opening Round",ncaa:"NCAA Tournament",post:"Season over",draft:"NBA Draft",portal:"Transfer portal"};
 const ATTR=C.AT;
 
 /* ---------- helpers ---------- */
@@ -65,15 +65,16 @@ function tcolD(t){ let c=t.c1; if(lum(c)>0.85) c=t.c2&&lum(t.c2)<0.85?t.c2:"#333
 /* ---------- main ---------- */
 function advLabel(){
   const g=G();
-  return {pre:"Sim to end of season",reg:"Sim to end of season",ctour:"Play conference tournaments",sel:"Selection Sunday",or:"Play Opening Round",ncaa:(g.ncaa&&g.ncaa.rounds.length<6?"Play "+["Round of 64","Round of 32","Sweet 16","Elite Eight","Final Four","Title game"][g.ncaa.rounds.length]:"Next"),post:"Start offseason",portal:"Close portal, start season"}[g.phase];
+  const ctr=g.ctour?Math.max(...Object.values(g.ctour).map(x=>x.rounds.length))+1:1;
+  return {pre:"Sim to end of season",reg:"Sim to end of season",ctour:"Conference tournaments: round "+ctr,sel:"Selection Sunday",or:"Play Opening Round",ncaa:(g.ncaa&&g.ncaa.rounds.length<6?"Play "+["Round of 64","Round of 32","Sweet 16","Elite Eight","Final Four","Title game"][g.ncaa.rounds.length]:"Next"),post:"Run the NBA Draft",draft:"Start offseason",portal:"Close portal, start season"}[g.phase];
 }
 function render(){
   const g=G(); const U=g.teams[g.user];
-  const tabs=[["home","Home"],["roster","Roster"],["sched","Schedule"],["rank","Rankings"],["conf","Conference"],["recruit","Recruiting"],["portal","Portal"],["nil","NIL"],["bracket","Bracket"],["teams","Teams"],["program","Program"],["hist","History"]];
+  const tabs=[["home","Home"],["roster","Roster"],["sched","Schedule"],["rank","Rankings"],["conf","Conference"],["recruit","Recruiting"],["portal","Portal"],["nil","NIL"],["bracket","Bracket"],["draft","Draft"],["teams","Teams"],["program","Program"],["hist","History"]];
   app.innerHTML=`<div class="bar">
     <span class="chip" style="background:${tcol(U)};font-size:16px;padding:6px 8px">${esc(U.ab)}</span>
     <span class="tm">${esc(rank(U.id))}${esc(U.sh)}</span><span class="rec">${rec(U)} (${U.rec.cw}-${U.rec.cl} ${esc(D.confs[U.conf])})</span>
-    <span class="ph">${g.year-1}-${String(g.year).slice(2)} · ${PH[g.phase]}${g.phase==="reg"?" · day "+g.day+"/"+g.sched.length:""}</span><span class="sp"></span>
+    <span class="ph">${g.year-1}-${String(g.year).slice(2)} · ${PH[g.phase]}${g.phase==="reg"||g.phase==="pre"?" · "+fmtDate(g.dates[Math.min(g.day,g.dates.length-1)]):""}</span><span class="sp"></span>
     ${g.phase==="pre"||g.phase==="reg"?`<button class="b sm" id="sd">Sim day</button><button class="b sm" id="sw">Sim week</button>`:""}
     <button class="b red sm" id="adv">${esc(advLabel())}</button></div>
   <nav class="tabs" role="tablist">${tabs.map(([k,v])=>`<button class="tab" role="tab" aria-selected="${tab===k}" data-tab="${k}">${v}</button>`).join("")}</nav>
@@ -82,11 +83,14 @@ function render(){
   const busy=fn=>async()=>{ document.body.style.cursor="wait"; await new Promise(r=>setTimeout(r,20)); fn(); document.body.style.cursor=""; render(); };
   if($("#sd")) $("#sd").onclick=busy(()=>{C.simDay(); C.save();});
   if($("#sw")) $("#sw").onclick=busy(()=>C.simWeek());
-  $("#adv").onclick=busy(()=>{ const was=g.phase; C.advance(); if(was==="sel"||was==="or"||was==="ncaa") tab="bracket"; if(was==="post") tab="portal"; });
-  ({home,roster,sched,rank:rankings,conf,recruit,portal,nil,bracket,teams,program,hist})[tab]();
+  $("#adv").onclick=busy(()=>{ const was=g.phase; C.advance(); if(was==="reg"||was==="pre"||was==="ctour") tab="conf"; if(was==="sel"||was==="or"||was==="ncaa") tab="bracket"; if(was==="post") tab="draft"; if(was==="draft") tab="portal"; });
+  ({home,roster,sched,rank:rankings,conf,recruit,portal,nil,bracket,draft,teams,program,hist})[tab]();
   wire();
 }
+function fmtDate(d){ if(!d) return ""; const [y,m,dd]=d.split("-"); return ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m-1]+" "+(+dd)+", "+y; }
+function score(id,us,them,mineFirst){ if(!id||us==null) return ""; return `<button class="lnk" data-box="${id}">${us>them?"<b>W</b> ":"L "}${us}-${them}</button>`; }
 function wire(){
+  app.querySelectorAll("[data-box]").forEach(b=>b.onclick=()=>boxModal(b.dataset.box));
   app.querySelectorAll("[data-team]").forEach(b=>b.onclick=()=>teamModal(b.dataset.team));
   app.querySelectorAll("[data-player]").forEach(b=>b.onclick=()=>playerModal(b.dataset.player));
 }
@@ -109,7 +113,7 @@ function home(){
    ${g.job.last?`<p class="small muted">Last season: ${g.job.last.map(x=>(x.ok?"✓ ":"✗ ")+esc(x.t)).join(" · ")}</p>`:""}
    ${g.job.offers&&g.job.offers.length&&g.phase==="portal"?`<div class="flag">Schools interested in you: ${g.job.offers.map(t=>chip(t)+" "+tlink(t)+` <button class="b sm" data-take="${t}">Take job</button>`).join(" ")}</div>`:""}
    <h2>Next up</h2>${next?`<p>${next.h===U.id?"vs":"at"} ${chip(next.h===U.id?next.a:next.h)} ${tlink(next.h===U.id?next.a:next.h)} ${next.conf?'<span class="muted small">conference</span>':""}</p>`:`<p class="muted">${esc(PH[g.phase])}. Use the red button to move on.</p>`}
-   <h2>Last games</h2>${last.length?`<div class="tw"><table class="t">${last.map(x=>`<tr><td>${x.us>x.them?"<b>W</b>":"L"}</td><td>${x.home>0?"vs":x.home<0?"at":"N"} ${tlink(x.o)}</td><td class="n">${x.us}-${x.them}</td><td class="muted small">${esc(x.tag)}</td></tr>`).join("")}</table></div>`:'<p class="muted">No games yet.</p>'}
+   <h2>Last games</h2>${last.length?`<div class="tw"><table class="t">${last.map(x=>`<tr><td>${x.us>x.them?"<b>W</b>":"L"}</td><td>${x.home>0?"vs":x.home<0?"at":"N"} ${tlink(x.o)}</td><td class="n">${score(x.id,x.us,x.them)}</td><td class="muted small">${esc(x.tag)}</td></tr>`).join("")}</table></div>`:'<p class="muted">No games yet.</p>'}
    ${inj.length?`<h2>Injuries</h2><div class="tw"><table class="t">${inj.map(P=>`<tr><td>${plink(P)}</td><td>${esc(P.injType||"")}</td><td class="n">${P.inj>=60?"Season":P.inj+" g"}</td></tr>`).join("")}</table></div>`:""}
   </div><div><h2>News</h2><ul class="news">${g.news.slice(0,18).map(n=>`<li>${esc(n.s)}</li>`).join("")}</ul>
    ${g.saveErr?'<div class="flag">Your browser would not save the game. It will reset if you leave.</div>':""}
@@ -145,40 +149,57 @@ function sortable(rows, cols, keyfn){
 }
 function wireSort(fn){ V().querySelectorAll("[data-sort]").forEach(th=>th.onclick=()=>{ const k=+th.dataset.sort; if(sortKey===k) sortDir*=-1; else {sortKey=k; sortDir=-1;} fn(); wire(); }); }
 
+function potLetter(p){ return p>=90?"A+":p>=86?"A":p>=82?"A-":p>=78?"B+":p>=74?"B":p>=70?"B-":p>=66?"C+":p>=62?"C":p>=58?"C-":"D"; }
+function potCell(P,mine){ if(!mine&&P.cls==="FR") return "?"; return `<span title="Potential ${P.pot}" style="display:inline-flex;align-items:center;gap:4px"><b style="min-width:20px">${potLetter(P.pot)}</b><span class="meter" style="width:44px"><i style="width:${Math.max(0,Math.min(100,(P.pot-40)*1.7))}%;background:#0E0E0E"></i></span></span>`; }
+function leaveCell(P){ const o=C.leaveOdds(P); const pc=Math.round(o.total*100); const why=[o.grad?"Graduating "+Math.round(o.grad*100)+"%":"",o.nba>0.02?"NBA Draft "+Math.round(o.nba*100)+"%":"",o.portal>0.02?"Transfer "+Math.round(o.portal*100)+"%":""].filter(Boolean).join(", ");
+  return `<span title="${esc(why)}" style="display:inline-flex;align-items:center;gap:4px"><span class="meter" style="width:50px"><i style="width:${pc}%;background:${pc>=60?"#D71920":pc>=30?"#b8860b":"#2e7d32"}"></i></span><span class="small">${pc}%</span></span>`; }
 function rosterTable(T, mine){
   const ps=C.depth(T);
   const rot=C.rotation(T); const mm={}; rot.forEach(x=>mm[x.p.id]=x);
-  const cols=[["OVR",P=>ovrc(P.ovr),""],["Player",P=>plink(P)+(P.inj?' <span class="est">'+esc(P.injType||"INJ")+" "+(P.inj>=60?"OUT":P.inj)+'</span>':""),""],["#",P=>esc(P.j),"n"],["Pos",P=>P.pos,""],["Archetype",P=>esc(C.archetype(P)),"small"],["Cl",P=>P.cls,""],["Ht",P=>ht(P.h),"n"],["Dev",P=>mine||P.cls!=="FR"?C.DEV[P.dev||0]:"?",""],["Role",P=>mm[P.id]?(mm[P.id].st?"Starter":"Bench")+" "+Math.round(mm[P.id].m):"DNP","small"],["Fatigue",P=>Math.round(P.fat||0),"n"],["GP",P=>P.st.gp,"n"],["MIN",P=>pg(P,"min"),"n"],["PTS",P=>pg(P,"pts"),"n"],["REB",P=>pg(P,"reb"),"n"],["AST",P=>pg(P,"ast"),"n"],["FG%",P=>pct(P.st.fgm,P.st.fga),"n"],["3P%",P=>pct(P.st.tpm,P.st.tpa),"n"],["NIL",P=>C.money(P.nil||0),"n"]];
+  const cols=[["OVR",P=>ovrc(P.ovr),""],["Player",P=>plink(P)+(P.inj?' <span class="est">'+esc(P.injType||"INJ")+" "+(P.inj>=60?"OUT":P.inj)+'</span>':""),""],["#",P=>esc(P.j),"n"],["Pos",P=>P.pos,""],["Archetype",P=>esc(C.archetype(P)),"small"],["Cl",P=>P.cls,""],["Ht",P=>ht(P.h),"n"],["POT",P=>potCell(P,mine),""],["Dev",P=>mine||P.cls!=="FR"?C.DEV[P.dev||0]:"?",""],["Leave odds",P=>leaveCell(P),""],["Role",P=>mm[P.id]?(mm[P.id].st?"Starter":"Bench")+" "+Math.round(mm[P.id].m):"DNP","small"],["Fatigue",P=>Math.round(P.fat||0),"n"],["GP",P=>P.st.gp,"n"],["MIN",P=>pg(P,"min"),"n"],["PTS",P=>pg(P,"pts"),"n"],["REB",P=>pg(P,"reb"),"n"],["AST",P=>pg(P,"ast"),"n"],["FG%",P=>pct(P.st.fgm,P.st.fga),"n"],["3P%",P=>pct(P.st.tpm,P.st.tpa),"n"],["NIL",P=>C.money(P.nil||0),"n"]];
   if(mine) cols.push(["",P=>`<button class="b sm" data-rel="${P.id}">Release</button>`,""]);
-  const kf=(P,k)=>[P.ovr,P.n,+P.j,P.pos,C.archetype(P),P.cls,P.h,P.dev,mm[P.id]?mm[P.id].m:0,P.fat||0,P.st.gp,P.st.min/(P.st.gp||1),P.st.pts/(P.st.gp||1),P.st.reb/(P.st.gp||1),P.st.ast/(P.st.gp||1),P.st.fgm/(P.st.fga||1),P.st.tpm/(P.st.tpa||1),P.nil,0][k];
+  const kf=(P,k)=>[P.ovr,P.n,+P.j,P.pos,C.archetype(P),P.cls,P.h,P.pot,P.dev,C.leaveOdds(P).total,mm[P.id]?mm[P.id].m:0,P.fat||0,P.st.gp,P.st.min/(P.st.gp||1),P.st.pts/(P.st.gp||1),P.st.reb/(P.st.gp||1),P.st.ast/(P.st.gp||1),P.st.fgm/(P.st.fga||1),P.st.tpm/(P.st.tpa||1),P.nil,0][k];
   return sortable(ps, cols, kf);
 }
 function roster(){
   const g=G(), U=g.teams[g.user];
   const draw=()=>{ V().innerHTML=`<div class="row" style="justify-content:space-between"><h2 style="flex:1">${esc(U.loc)} ${esc(U.nick)} roster</h2><div class="row">${jersey(U,"1",false)}${jersey(U,"1",true)}</div></div>
    <p class="small muted">Coach: ${esc(U.coach)}. The auto rotation starts two guards, a big and two wings when the talent is close, then plays the bench 22, 17, 12, 7 and 3 minutes. Heavy minutes add fatigue, which raises injury risk and lowers the team rating. Rosters max out at 15.</p>
-   <div class="row" style="margin:8px 0"><button class="b sm" id="rotEdit">Set rotation</button>${g.rot&&g.rot.on?'<span class="est">CUSTOM ROTATION ON</span> <button class="b sm" id="rotOff">Back to auto</button>':""}</div>
+   ${gamePlan(U)}
+   <div class="row" style="margin:8px 0"><button class="b sm" id="rotEdit">Depth chart</button>${g.depth?'<span class="est">YOUR DEPTH CHART</span>':'<span class="small muted">Auto rotation</span>'}</div>
    ${rosterTable(U,true)}`; wireSort(draw);
    V().querySelectorAll("[data-rel]").forEach(b=>b.onclick=()=>{ const P=G().players[b.dataset.rel]; if(!confirm("Release "+P.n+"? This can't be undone.")) return; toast(C.release(P.id)); C.save(); render(); });
+   V().querySelectorAll("[data-tac]").forEach(sel=>sel.onchange=()=>{ C.setTac(sel.dataset.tac, sel.value); toast("Game plan saved."); });
    $("#rotEdit").onclick=rotEditor; if($("#rotOff")) $("#rotOff").onclick=()=>{ C.setRotation(false); render(); }; };
   draw();
 }
-function rotEditor(){
-  const g=G(), U=g.teams[g.user]; const rot=C.rotation(U); const mm={}; rot.forEach(x=>mm[x.p.id]=x);
-  const ps=C.depth(U);
-  modal(`<h2>Rotation</h2><p class="small">Pick 5 starters and set minutes. Minutes are scaled to 200 a game, so they only need to be roughly right. Injured players are skipped.</p>
-   <div class="tw"><table class="t"><thead><tr><th>Start</th><th>Player</th><th>Pos</th><th>OVR</th><th class="n">Minutes</th></tr></thead><tbody>${ps.map(P=>`<tr><td><input type="checkbox" data-st="${P.id}" ${mm[P.id]&&mm[P.id].st?"checked":""} ${P.inj?"disabled":""}></td><td>${esc(P.n)}${P.inj?" (inj)":""}</td><td>${P.pos}</td><td>${P.ovr}</td><td class="n"><input type="number" min="0" max="40" style="width:70px" data-mn="${P.id}" value="${mm[P.id]?Math.round(mm[P.id].m):0}"></td></tr>`).join("")}</tbody></table></div>
-   <p><button class="b red" id="rotSave">Save rotation</button> <span id="rotMsg" class="small muted"></span></p>`);
-  $("#rotSave").onclick=()=>{ const st=[...document.querySelectorAll("[data-st]:checked")].map(x=>x.dataset.st); if(st.length!==5){ $("#rotMsg").textContent="Pick exactly 5 starters."; return; }
-    const mn={}; document.querySelectorAll("[data-mn]").forEach(x=>mn[x.dataset.mn]=Math.max(0,Math.min(40,+x.value||0)));
-    C.setRotation(true, st, mn); document.querySelector(".modal").remove(); toast("Rotation saved."); render(); };
+function gamePlan(U){
+  const t=C.tacOf(U), s=C.aiTactics(U), p=C.teamProfile(U);
+  const opt={pace:[["slow","Slow"],["normal","Normal"],["fast","Fast"]],off:[["balanced","Balanced"],["inside","Attack inside"],["three","Bomb threes"]],def:[["man","Man"],["zone","Zone"],["press","Full-court press"]],reb:[["balanced","Balanced"],["crash","Crash the glass"],["getback","Get back"]]};
+  const lab={pace:"Pace",off:"Offense",def:"Defense",reb:"Boards"};
+  return `<h3>Game plan</h3><p class="small muted">Your staff suggests: ${esc(Object.keys(lab).map(k=>opt[k].find(o=>o[0]===s[k])[1]).join(", "))}. Slowing down cuts the number of possessions, which helps an underdog. Threes and zone, inside and man, and pressing weak ball handlers pay off when they fit your roster. The press and a fast pace tire players faster. Rotation shooting ${Math.round(p.three)} three, ${Math.round(p.close)} close, ${Math.round(p.handle)} handle, ${Math.round(p.perd)} perimeter D.</p>
+  <div class="grid g4">${Object.keys(lab).map(k=>`<div><div class="small muted">${lab[k]}</div><select data-tac="${k}">${opt[k].map(o=>`<option value="${o[0]}" ${t[k]===o[0]?"selected":""}>${o[1]}</option>`).join("")}</select></div>`).join("")}</div>`;
 }
-
+function rotEditor(){
+  const g=G(), U=g.teams[g.user]; const dc=g.depth||C.autoDepth(U); const ps=C.depth(U); const rot=C.rotation(U); const mm={}; rot.forEach(x=>mm[x.p.id]=x);
+  const sel=(pos,lvl)=>`<select data-dc="${pos}|${lvl}"><option value="">-</option>${ps.map(P=>`<option value="${P.id}" ${(dc[pos]||[])[lvl]===P.id?"selected":""}>${esc(P.n)} (${P.pos} ${P.ovr}${P.inj?", inj":""})</option>`).join("")}</select>`;
+  modal(`<h2>Depth chart</h2><p class="small">Set a starter, second string and third string at every position, like NBA 2K. Starters play about 30 minutes, then the bench goes second string first. You can also set minutes; they're scaled to 200 a game. An injured player is skipped and the next man at that spot moves up.</p>
+   <div class="tw"><table class="t"><thead><tr><th></th>${C.POS.map(p=>`<th>${p}</th>`).join("")}</tr></thead><tbody>${["Starter","Second","Third"].map((l,lvl)=>`<tr><td><b>${l}</b></td>${C.POS.map(p=>`<td>${sel(p,lvl)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+   <h3>Minutes</h3><div class="grid g4">${ps.map(P=>`<label class="small">${esc(P.n)}<br><input type="number" min="0" max="40" style="width:80px" data-mn="${P.id}" value="${mm[P.id]?Math.round(mm[P.id].m):0}"></label>`).join("")}</div>
+   <p style="margin-top:12px"><button class="b red" id="dcSave">Save depth chart</button> <button class="b" id="dcAuto">Reset to auto</button> <span id="rotMsg" class="small muted"></span></p>`);
+  $("#dcSave").onclick=()=>{ const out={PG:[],SG:[],SF:[],PF:[],C:[]}; document.querySelectorAll("[data-dc]").forEach(s=>{ const [p,l]=s.dataset.dc.split("|"); out[p][+l]=s.value||null; });
+    const st=C.POS.map(p=>out[p][0]).filter(Boolean); if(new Set(st).size!==st.length||st.length<5){ $("#rotMsg").textContent="Pick five different starters."; return; }
+    const mn={}; document.querySelectorAll("[data-mn]").forEach(x=>mn[x.dataset.mn]=Math.max(0,Math.min(40,+x.value||0)));
+    C.setDepth(out, mn); document.querySelector(".modal").remove(); toast("Depth chart saved."); render(); };
+  $("#dcAuto").onclick=()=>{ C.setDepth(null,{}); document.querySelector(".modal").remove(); toast("Back to the auto rotation."); render(); };
+}
 function sched(){
   const g=G(), U=g.teams[g.user];
   const rows=[]; g.sched.forEach((day,d)=>{ const x=day.find(q=>q.h===U.id||q.a===U.id); if(x) rows.push([d,x]); });
-  V().innerHTML=`<h2>${g.year-1}-${String(g.year).slice(2)} schedule</h2><div class="tw"><table class="t"><thead><tr><th>Day</th><th>Opponent</th><th></th><th class="n">Result</th></tr></thead><tbody>${rows.map(([d,x])=>{ const home=x.h===U.id, o=home?x.a:x.h; const us=home?x.hs:x.as, th=home?x.as:x.hs;
-    return `<tr><td class="n">${d+1}</td><td>${home?"vs":"at"} ${chip(o)} ${rank(o)}${tlink(o)} <span class="muted small">${G().teams[o].rec.w}-${G().teams[o].rec.l}</span></td><td class="small muted">${x.conf?"Conf":""}</td><td class="n">${x.done?(us>th?"<b>W</b> ":"L ")+us+"-"+th:""}</td></tr>`; }).join("")}</tbody></table></div>`;
+  V().innerHTML=`<h2>${g.year-1}-${String(g.year).slice(2)} schedule</h2><p class="small muted">${g.year===2027?"The real 2026-27 schedule from ESPN (games against non-Division I schools are left out).":"Future schedules don't exist yet, so this season reuses the 2026-27 matchups with home and away flipped."} Click a result for the box score.</p>
+  <div class="tw"><table class="t"><thead><tr><th>Date</th><th>Opponent</th><th></th><th class="n">Result</th></tr></thead><tbody>${rows.map(([d,x])=>{ const home=x.h===U.id, o=home?x.a:x.h; const us=home?x.hs:x.as, th=home?x.as:x.hs;
+    return `<tr><td>${fmtDate(g.dates[d])}</td><td>${x.neutral?"vs (N)":home?"vs":"at"} ${chip(o)} ${rank(o)}${tlink(o)} <span class="muted small">${G().teams[o].rec.w}-${G().teams[o].rec.l}</span></td><td class="small muted">${x.conf?"Conf":""}</td><td class="n">${x.done?score(x.id,us,th):""}</td></tr>`; }).join("")}
+  ${(U.games||[]).filter(x=>x.y===g.year&&x.tag).map(x=>`<tr><td class="small muted">Postseason</td><td>${x.home>0?"vs":x.home<0?"at":"vs (N)"} ${chip(x.o)} ${tlink(x.o)}</td><td class="small muted">${esc(x.tag)}</td><td class="n">${score(x.id,x.us,x.them)}</td></tr>`).join("")}</tbody></table></div>`;
 }
 function rankings(){
   const g=G(); const top=C.poll(); const R=C.power();
@@ -187,18 +208,36 @@ function rankings(){
   <div><h2>Power ratings (NET style)</h2><p class="small muted">Margin of victory adjusted for opponent and site. This is what the selection committee uses here.</p><div class="tw" style="max-height:640px"><table class="t">${net.map((id,i)=>`<tr><td class="n">${i+1}</td><td>${chip(id)} ${tlink(id)}</td><td class="n">${rec(g.teams[id])}</td><td class="n">${R[id]>0?"+":""}${R[id].toFixed(1)}</td></tr>`).join("")}</table></div></div></div>`;
 }
 let confSel=null;
+function confBracket(ct){
+  const seed={}; ct.field.forEach((t,i)=>seed[t]=i+1);
+  const names=n=>{ const left=ct.rounds.length; return n; };
+  return `<h3>${ct.champ?"Tournament champion: "+chip(ct.champ)+" "+tlink(ct.champ)+" (automatic bid)":"Conference tournament"}</h3>
+  <div class="brk" style="grid-template-columns:repeat(${Math.max(1,ct.rounds.length+(ct.champ?0:1))},minmax(0,1fr))">${ct.rounds.map((rr,i)=>`<div><div class="small muted hd">Round ${i+1}</div>${rr.map(x=>`<div class="bg"><div class="${x.hs>x.as?"w":"l"}"><span class="sd">${seed[x.h]}</span>${chip(x.h)} ${tlink(x.h)}<span class="sc"><button class="lnk" data-box="${x.id}">${x.hs}</button></span></div><div class="${x.as>x.hs?"w":"l"}"><span class="sd">${seed[x.a]}</span>${chip(x.a)} ${tlink(x.a)}<span class="sc"><button class="lnk" data-box="${x.id}">${x.as}</button></span></div></div>`).join("")}</div>`).join("")}
+  ${ct.champ?"":`<div><div class="small muted hd">Still alive</div>${ct.alive.map(t=>`<div class="small">${seed[t]} ${chip(t)} ${tlink(t)}</div>`).join("")}</div>`}</div>`;
+}
 function conf(){
   const g=G(); confSel=confSel||g.teams[g.user].conf;
   const L=C.confStandings(confSel);
   const ct=g.ctour&&g.ctour[confSel];
   V().innerHTML=`<div class="row"><h2 style="flex:1">${esc(D.confs[confSel])}</h2><select id="cs" aria-label="Conference">${Object.entries(D.confs).map(([k,v])=>`<option value="${k}" ${k===confSel?"selected":""}>${esc(v)}</option>`).join("")}</select></div>
-  ${ct?`<p><b>Tournament champion:</b> ${chip(ct.champ)} ${tlink(ct.champ)} (automatic bid)</p>`:""}
+  ${ct?confBracket(ct):""}
   <div class="tw"><table class="t"><thead><tr><th>#</th><th>Team</th><th class="n">Conf</th><th class="n">Overall</th><th class="n">PPG</th><th class="n">Opp</th><th>Coach</th><th class="n">NIL</th></tr></thead><tbody>${L.map((T,i)=>{ const gp=Math.max(1,T.rec.w+T.rec.l); return `<tr><td class="n">${i+1}</td><td>${chip(T.id)} ${tlink(T.id)}</td><td class="n">${T.rec.cw}-${T.rec.cl}</td><td class="n">${rec(T)}</td><td class="n">${(T.rec.pf/gp).toFixed(1)}</td><td class="n">${(T.rec.pa/gp).toFixed(1)}</td><td>${esc(T.coach)}</td><td class="n">${C.money(T.nil)}</td></tr>`; }).join("")}</tbody></table></div>`;
   $("#cs").onchange=e=>{confSel=e.target.value; conf(); wire();};
 }
 
 /* ---------- recruiting ---------- */
-let rYear=null;
+let rYear=null, rView="players", rHistYear=null;
+function recruitTeams(){
+  const g=G(); const yrs=Object.keys(g.classHist||{}).map(Number).sort((a,b)=>b-a);
+  const y=rHistYear||g.year;
+  const rows = y===g.year? C.classRankings().slice(0,100).map(x=>[x.t,x.pts,x.n,x.avg,x.top]) : (g.classHist[y]||[]);
+  V().innerHTML=`<div class="row"><h2 style="flex:1">Team class rankings</h2><button class="b sm" id="rBack">Back to recruits</button></div>
+  <div class="row" style="margin:8px 0">${[g.year].concat(yrs).map(yy=>`<button class="b sm ${yy===y?"red":""}" data-hy="${yy}">${yy}${yy===g.year?" (live)":""}</button>`).join(" ")}</div>
+  <p class="small muted">Scored like 247Sports' team rankings: every commit's rating counts, but each one counts a bit less than the one before it, so a deep class and a top-heavy class can both rank high. Uses Gar's Front Office ratings.</p>
+  <div class="tw"><table class="t"><thead><tr><th class="n">Rk</th><th>Team</th><th class="n">Points</th><th class="n">Commits</th><th class="n">Avg rating</th><th>Top commit</th></tr></thead><tbody>${rows.map((x,i)=>`<tr${x[0]===g.user?' style="font-weight:700"':""}><td class="n">${i+1}</td><td>${chip(x[0])} ${tlink(x[0])}</td><td class="n">${x[1]}</td><td class="n">${x[2]}</td><td class="n">${x[3]}</td><td>${esc(x[4]||"")}</td></tr>`).join("")||'<tr><td colspan="6" class="muted">No commits yet.</td></tr>'}</tbody></table></div>`;
+  $("#rBack").onclick=()=>{ rView="players"; recruit(); wire(); };
+  V().querySelectorAll("[data-hy]").forEach(b=>b.onclick=()=>{ rHistYear=+b.dataset.hy; recruitTeams(); wire(); });
+}
 function recruit(){
   const g=G(), U=g.teams[g.user];
   const years=[g.year].concat(Object.keys(g.future).map(Number).sort());
@@ -214,7 +253,9 @@ function recruit(){
   const shown=list.slice(0,150);
   const needs=["PG","SG","SF","PF","C"].map(p=>p+" "+C.needAt(U,p)).join(" · ");
   const gem=r=>r.scouted>=2?(r.tru-r.ovr>=4?' <span class="est" style="color:#0a7d32">GEM</span>':r.tru-r.ovr<=-4?' <span class="est" style="color:#D71920">BUST</span>':""):"";
-  V().innerHTML=`<div class="row"><h2 style="flex:1">Recruiting</h2>${years.map(y=>`<button class="b sm ${y===rYear?"red":""}" data-yr="${y}">Class of ${y}${y===g.year?" (now)":""}</button>`).join(" ")}</div>
+  if(rView==="teams"){ recruitTeams(); return; }
+  V().innerHTML=`<div class="row"><h2 style="flex:1">Recruiting</h2>${years.map(y=>`<button class="b sm ${y===rYear?"red":""}" data-yr="${y}">Class of ${y}${y===g.year?" (now)":""}</button>`).join(" ")} <button class="b sm" id="rTeams">Team class rankings</button></div>
+   <p class="small muted">Costs: Scout 10 points, Contact 15, Call 25, Visit 60 points plus one of your 5 official visits. NIL offers cost money from next year's budget, not points. In-state recruits lean toward home schools, and a recruit who lists "Close to home" leans even harder. ${U.state?"You recruit from "+U.state+".":""}</p>
    <div class="grid g4"><div class="card"><div class="hd">Recruiting points</div><div class="big">${g.rp}</div><div class="small muted">Refill every 2 game days</div></div>
    <div class="card"><div class="hd">Official visits left</div><div class="big">${5-g.visits}</div><div class="small muted">A visit also reveals his true rating and dev trait</div></div>
    <div class="card"><div class="hd">Next year's NIL space</div><div class="big">${C.money(Math.max(0,C.nextSpace(U)))}</div><div class="small muted">Budget minus returning players and pledges</div></div>
@@ -229,12 +270,13 @@ function recruit(){
    <div class="tw"><table class="t"><thead><tr><th class="n">Rk</th><th>Recruit</th><th>Pos</th><th class="n">Ht</th><th>From</th><th class="n">GFO</th><th class="n">Ask</th><th>Wants</th><th>Stage</th><th>Leaders</th><th class="n">You</th><th></th></tr></thead><tbody>
    ${shown.map(r=>{ const lead=C.interestRank(r).slice(0,3); const mine=r.interest[g.user]||0; const rng=r.scouted>=2||r.visit? r.tru : r.scouted? (r.ovr-3)+"-"+(r.ovr+3) : r.rk<=100&&r.real? r.ovr : (r.ovr-5)+"-"+(r.ovr+5);
      const db=r.db>=0&&C.dealbreakerFails(U,r); const st=active?C.stage(r):"Future";
-     return `<tr><td class="n">${r.rk}</td><td><b>${esc(r.n)}</b>${r.real?' <span class="est">REAL</span>':""}${gem(r)}${r.visit?' <span class="est">'+C.DEV[r.dev]+'</span>':""}</td><td>${r.pos}</td><td class="n">${ht(r.h)}</td><td>${esc(r.st)}</td><td class="n">${rng}</td><td class="n">${C.money(r.ask)}</td>
+     return `<tr><td class="n">${r.rk}</td><td><b>${esc(r.n)}</b>${r.real?' <span class="est">REAL</span>':""}${gem(r)}${r.visit?' <span class="est">'+C.DEV[r.dev]+'</span>':""}</td><td>${r.pos}</td><td class="n">${ht(r.h)}</td><td>${esc(r.st)}${U.state&&r.st===U.state?' <span class="est" style="color:#2e7d32">IN-STATE</span>':""}</td><td class="n">${rng}</td><td class="n">${C.money(r.ask)}</td>
      <td class="small">${esc(C.PRI[r.pri[0]])}${r.db>=0?' <span class="est" style="'+(db?"color:#D71920":"")+'">DEALBREAKER</span>':""}<br><span class="muted">${esc(C.PRI[r.pri[1]])}</span></td>
      <td class="small">${st==="Verbal"||st==="Signed"?st+" "+chip(r.commit):st}</td>
      <td class="small">${lead.map(([t])=>chip(t)).join(" ")}</td><td class="n">${mine?mine.toFixed(0):""}${r.offer?" · "+C.money(r.offer):""}</td>
-     <td>${closed||r.stat==="signed"||r.commit===g.user?"":`<button class="b sm" data-ra="scout" data-r="${r.id}">Scout</button> <button class="b sm" data-ra="contact" data-r="${r.id}">Contact</button> <button class="b sm" data-ra="call" data-r="${r.id}">Call</button>${active?` <button class="b sm" data-ra="visit" data-r="${r.id}">Visit</button> <button class="b sm red" data-ra="offer" data-r="${r.id}">NIL</button>`:""}`}</td></tr>`; }).join("")}</tbody></table></div>`;
+     <td>${closed||r.stat==="signed"||r.commit===g.user?"":`<button class="b sm" data-ra="scout" data-r="${r.id}" title="10 recruiting points">Scout · 10</button> <button class="b sm" data-ra="contact" data-r="${r.id}" title="15 recruiting points">Contact · 15</button> <button class="b sm" data-ra="call" data-r="${r.id}" title="25 recruiting points">Call · 25</button>${active?` <button class="b sm" data-ra="visit" data-r="${r.id}" title="60 recruiting points and 1 of 5 official visits">Visit · 60</button> <button class="b sm red" data-ra="offer" data-r="${r.id}" title="NIL money from next year's budget, no points">NIL · ${C.money(r.ask)}</button>`:""}`}</td></tr>`; }).join("")}</tbody></table></div>`;
   $("#rs").value=rFilter.show;
+  $("#rTeams").onclick=()=>{ rView="teams"; recruit(); wire(); };
   $("#autoRec").onchange=e=>{ C.setAuto(e.target.checked); toast(e.target.checked?"Staff auto-recruiting is on.":"Staff auto-recruiting is off."); };
   V().querySelectorAll("[data-yr]").forEach(b=>b.onclick=()=>{ rYear=+b.dataset.yr; recruit(); wire(); });
   $("#rs").onchange=e=>{rFilter.show=e.target.value; recruit(); wire();};
@@ -252,10 +294,12 @@ function recruit(){
 function portal(){
   const g=G(), U=g.teams[g.user];
   const list=g.portal.map(id=>g.players[id]).filter(P=>P&&!P.tid).sort((a,b)=>b.ovr-a.ovr);
+  const sp=C.space(U), full=U.roster.length>=15;
   V().innerHTML=`<h2>Transfer portal</h2>
-  ${g.phase!=="portal"?'<p class="muted">The portal opens after the national championship. Players with low minutes or low NIL pay are the most likely to leave.</p>':`<p>Roster ${U.roster.length}/15 · NIL space ${C.money(Math.max(0,C.space(U)))}. Make an offer: a player takes it if your NIL money, prestige and playing time beat his other options. Closing the portal lets every other team sign who is left.</p>`}
-  <div class="tw"><table class="t"><thead><tr><th>OVR</th><th>Player</th><th>Pos</th><th>Cl</th><th>From</th><th class="n">PPG</th><th class="n">Ask</th><th></th></tr></thead><tbody>${list.slice(0,200).map(P=>`<tr><td>${ovrc(P.ovr)}</td><td>${plink(P)}</td><td>${P.pos}</td><td>${P.cls}</td><td>${chip(P.from)} ${tlink(P.from)}</td><td class="n">${P.car.length?(P.car[P.car.length-1].pts/Math.max(1,P.car[P.car.length-1].gp)).toFixed(1):"-"}</td><td class="n">${C.money(P.ask||0)}</td><td>${g.phase==="portal"?`<button class="b sm red" data-po="${P.id}">Offer</button>`:""}</td></tr>`).join("")||'<tr><td colspan="8" class="muted">Nobody in the portal right now.</td></tr>'}</tbody></table></div>`;
-  V().querySelectorAll("[data-po]").forEach(b=>b.onclick=()=>{ const P=g.players[b.dataset.po]; const v=prompt("NIL offer for "+P.n+" in $ millions (asking about "+(P.ask||0).toFixed(2)+")", (P.ask||0).toFixed(2)); if(v===null) return; toast(C.portalOffer(P.id, parseFloat(v))); C.save(); render(); });
+  ${g.phase!=="portal"?'<p class="muted">The portal opens after the NBA Draft. Players with low minutes or low NIL pay are the most likely to leave. Every other school waits until you close the portal, so you get first crack.</p>':`<div class="grid g4"><div class="card"><div class="hd">Roster</div><div class="big">${U.roster.length}/15</div>${full?'<div class="small" style="color:#D71920">Full. Release someone on the Roster tab to sign a transfer.</div>':""}</div><div class="card"><div class="hd">NIL space</div><div class="big">${C.money(Math.max(0,sp))}</div>${sp<=0?'<div class="small" style="color:#D71920">No room. Lower someone\'s pay on the NIL tab.</div>':""}</div><div class="card"><div class="hd">In the portal</div><div class="big">${list.length}</div></div><div class="card"><div class="hd">How it works</div><div class="small">The meter is his chance to take an offer at his asking price. Paying more, having playing time at his spot, prestige and his home state all help. Each time he says no, it gets a little harder.</div></div></div>`}
+  <div class="tw"><table class="t"><thead><tr><th>OVR</th><th>Player</th><th>Pos</th><th>Cl</th><th>POT</th><th>From</th><th>Home</th><th class="n">PPG</th><th class="n">Ask</th><th>Chance at ask</th><th></th></tr></thead><tbody>${list.slice(0,250).map(P=>{ const o=Math.round(C.portalOdds(P,P.ask||0)*100); const last=P.car.length?P.car[P.car.length-1]:null;
+    return `<tr><td>${ovrc(P.ovr)}</td><td>${plink(P)}</td><td>${P.pos}</td><td>${P.cls}</td><td>${potCell(P,true)}</td><td>${chip(P.from)} ${tlink(P.from)}</td><td class="small">${esc(P.home||"")}</td><td class="n">${last&&last.gp?(last.pts/last.gp).toFixed(1):"-"}</td><td class="n">${C.money(P.ask||0)}</td><td><span class="meter" style="width:60px;display:inline-block"><i style="width:${o}%"></i></span> <span class="small">${o}%</span></td><td>${g.phase==="portal"?`<button class="b sm red" data-po="${P.id}">Offer</button>`:""}</td></tr>`; }).join("")||'<tr><td colspan="11" class="muted">Nobody in the portal right now.</td></tr>'}</tbody></table></div>`;
+  V().querySelectorAll("[data-po]").forEach(b=>b.onclick=()=>{ const P=g.players[b.dataset.po]; const v=prompt("NIL offer for "+P.n+" in $ millions. He's asking about "+(P.ask||0).toFixed(2)+". Your space: "+Math.max(0,C.space(U)).toFixed(2), (P.ask||0).toFixed(2)); if(v===null) return; toast(C.portalOffer(P.id, parseFloat(v))); C.save(); render(); });
 }
 
 /* ---------- NIL ---------- */
@@ -277,7 +321,7 @@ function bracket(){
   const g=G(), N=g.ncaa;
   if(!N){ V().innerHTML=`<h2>NCAA Tournament</h2><p>76 teams starting in 2027: every conference champion plus at-large picks. The 12 lowest-seeded automatic qualifiers and the 12 lowest-seeded at-large teams play 12 Opening Round games. The 12 winners join the 52 other teams in the 64-team bracket.</p><p class="muted">The field is picked on Selection Sunday, after the conference tournaments.</p>${g.history.length?'<p>Last champion: '+tlink(g.history[g.history.length-1].champ)+'</p>':""}`; return; }
   const res={}; N.rounds.forEach((rd,k)=>rd.games.forEach(x=>{ res[k+"|"+x.a+"|"+x.b]=x; }));
-  const game=(k,a,b)=>{ const x=res[k+"|"+a+"|"+b]; const row=(t,s,w)=>`<div class="${x?(w?"w":"l"):""}"><span class="sd">${N.seedOf[t]||""}</span>${chip(t)} ${tlink(t)}<span class="sc">${x?s:""}</span></div>`;
+  const game=(k,a,b)=>{ const x=res[k+"|"+a+"|"+b]; const row=(t,s,w)=>`<div class="${x?(w?"w":"l"):""}"><span class="sd">${N.seedOf[t]||""}</span>${chip(t)} ${tlink(t)}<span class="sc">${x?(x.id?`<button class="lnk" data-box="${x.id}">${s}</button>`:s):""}</span></div>`;
     return `<div class="bg">${row(a,x&&x.as,x&&x.as>x.bs)}${row(b,x&&x.bs,x&&x.bs>x.as)}</div>`; };
   const regionHTML=ri=>{ if(!N.r64) return N.regions[ri].map((sl,line)=>sl?`<div class="small">${line}: ${sl.t?tlink(sl.t):"Opening Round: "+tlink(sl.or.h)+" / "+tlink(sl.or.a)}</div>`:"").join("");
     let out=`<div class="small muted hd">Round of 64</div>`; const e=N.r64[ri]; for(let i=0;i<16;i+=2) out+=game(0,e[i],e[i+1]);
@@ -287,12 +331,14 @@ function bracket(){
   const fin=N.rounds[5]? N.rounds[5].games.map(x=>game(5,x.a,x.b)).join(""):"";
   V().innerHTML=`<div class="row"><h2 style="flex:1">${g.year} NCAA Tournament</h2><button class="b red sm" id="shareB">Download bracket graphic</button></div>
    ${N.champ?`<p class="big">${chip(N.champ)} ${esc(G().teams[N.champ].sh)} national champions</p>`:""}
+   <div id="brkImg" style="margin:10px 0;overflow-x:auto"></div>
    ${N.odds?oddsTable(N):""}
    <h3>Opening Round</h3><div class="grid g4">${N.orGames.map(x=>{ const r={as:x.hs,bs:x.as}; return `<div class="bg"><div class="${x.w?(x.w===x.h?"w":"l"):""}"><span class="sd">${N.seedOf[x.h]}</span>${chip(x.h)} ${tlink(x.h)}<span class="sc">${x.w?x.hs:""}</span></div><div class="${x.w?(x.w===x.a?"w":"l"):""}"><span class="sd">${N.seedOf[x.a]}</span>${chip(x.a)} ${tlink(x.a)}<span class="sc">${x.w?x.as:""}</span></div><div class="small muted">${x.kind==="AQ"?"Automatic qualifiers":"At-large"} · for a ${N.seedOf[x.h]} seed</div></div>`; }).join("")}</div>
    ${ff||fin?`<h3>Final Four</h3><div class="grid g3"><div>${ff}</div><div>${fin}</div></div>`:""}
    <div class="brk">${N.names.map((nm,ri)=>`<div><h3>${nm}</h3>${regionHTML(ri)}</div>`).join("")}</div>
    <p class="small muted">The NCAA has not said exactly which seed lines Opening Round winners fill. Here, at-large winners fill spots on the 11 and 12 lines and automatic-qualifier winners fill the 15 and 16 lines.</p>`;
   $("#shareB").onclick=()=>shareBracket();
+  const cv=drawBracket(); cv.style.width="100%"; cv.style.minWidth="900px"; cv.style.height="auto"; $("#brkImg").appendChild(cv);
 }
 
 function oddsTable(N){
@@ -303,8 +349,11 @@ function oddsTable(N){
   <div class="tw"><table class="t"><thead><tr><th>Seed</th><th>Team</th><th class="n">R32</th><th class="n">Sweet 16</th><th class="n">Elite 8</th><th class="n">Final 4</th><th class="n">Title game</th><th class="n">Champ</th></tr></thead><tbody>${top.map(i=>`<tr${i===g.user?' style="font-weight:700"':""}><td class="n">${N.seedOf[i]}</td><td>${chip(i)} ${tlink(i)}</td>${N.odds[i].slice(1).map(x=>`<td class="n">${p(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 /* bracket share graphic, 1600x1000, brand black and red */
-function shareBracket(){
-  const g=G(), N=g.ncaa; const W=1600,H=1050;
+function shareBracket(){ const c=drawBracket(); const a=document.createElement("a"); a.download="cbb-gm-bracket-"+G().year+".png"; a.href=c.toDataURL("image/png"); a.click(); }
+/* the bracket drawn like the real one: two regions on each side flowing to the Final Four in the middle,
+   with the Opening Round games along the bottom */
+function drawBracket(){
+  const g=G(), N=g.ncaa; const W=1600,H=1180;
   const c=document.createElement("canvas"); c.width=W; c.height=H; const x=c.getContext("2d");
   const font=(w,s)=>`italic ${w} ${s}px "GFO Cond","Barlow Condensed","Arial Narrow",sans-serif`;
   x.fillStyle="#0E0E0E"; x.fillRect(0,0,W,H);
@@ -312,7 +361,7 @@ function shareBracket(){
   x.fillStyle="#fff"; x.font=font(800,58); x.textBaseline="middle"; x.fillText((g.year)+" NCAA TOURNAMENT",40,52);
   x.font=font(700,26); x.fillStyle="#8A8D91"; x.textAlign="right"; x.fillText("CBB GM · GAR'S FRONT OFFICE",W-40,52); x.textAlign="left";
   const team=id=>G().teams[id];
-  const box=(id,X,Y,w,win,score)=>{ const T=team(id); if(!T) return; x.fillStyle=win?"#1E1E21":"#151517"; x.fillRect(X,Y,w,26); x.fillStyle=tcol(T); x.fillRect(X,Y,6,26);
+  const box=(id,X,Y,w,win,score)=>{ const T=team(id); if(!T){ if(String(id).startsWith("OR:")){ x.fillStyle="#151517"; x.fillRect(X,Y,w,26); x.fillStyle="#9A9DA2"; x.font=font(600,16); x.textAlign="left"; x.fillText("OPENING ROUND WINNER",X+10,Y+14); } return; } x.fillStyle=win?"#1E1E21":"#151517"; x.fillRect(X,Y,w,26); x.fillStyle=tcol(T); x.fillRect(X,Y,6,26);
     x.fillStyle=win?"#fff":"#9A9DA2"; const label=(N.seedOf[id]||"")+" "+T.sh.toUpperCase(); let fs=19; x.font=font(win?800:600,fs); while(x.measureText(label).width>w-46&&fs>12){ fs--; x.font=font(win?800:600,fs); } x.fillText(label,X+10,Y+14);
     if(score!=null){ x.textAlign="right"; x.font="600 14px 'IBM Plex Mono',monospace"; x.fillText(score,X+w-6,Y+14); x.textAlign="left"; } };
   const colW=140, regH=404;
@@ -321,8 +370,7 @@ function shareBracket(){
     const left=ri<2, top=ri%2===0;
     const ox=left?30:W-30-colW, oy=top?146:612, dir=left?1:-1;
     x.fillStyle="#D71920"; x.font=font(800,22); x.textAlign=left?"left":"right"; x.fillText(nm.toUpperCase(), left?ox:ox+colW, oy-18); x.textAlign="left";
-    if(!N.r64) return;
-    let ent=N.r64[ri];
+    let ent=N.r64? N.r64[ri] : C.ORDER.map(l=>{ const sl=N.regions[ri][l]; return sl.t||("OR:"+sl.or.slot); });
     for(let k=0;k<4;k++){
       const n=ent.length, X=ox+dir*k*(colW+12), gap=regH/(n/2);
       for(let i=0;i<n;i+=2){
@@ -340,8 +388,19 @@ function shareBracket(){
   if(N.rounds[5]){ const q=N.rounds[5].games[0]; box(q.a,cx+5,505,150,q.as>q.bs,q.as); box(q.b,cx+5,531,150,q.bs>q.as,q.bs); }
   x.textAlign="center";
   if(N.champ){ const T=team(N.champ); x.fillStyle=tcol(T); x.fillRect(cx-210,630,420,90); x.fillStyle="#fff"; x.font=font(700,22); x.fillText("NATIONAL CHAMPION",cx,654); x.font=font(800,46); x.fillText(T.sh.toUpperCase(),cx,694); }
-  x.fillStyle="#8A8D91"; x.font="500 15px 'IBM Plex Mono',monospace"; x.fillText("76-team field · simulated in CBB GM · zachigarland.github.io/gsr-draft-lab/cbb-gm",cx,H-16);
-  const a=document.createElement("a"); a.download="cbb-gm-bracket-"+g.year+".png"; a.href=c.toDataURL("image/png"); a.click();
+  // Opening Round along the bottom
+  x.textAlign="left"; x.fillStyle="#D71920"; x.font=font(800,22); x.fillText("OPENING ROUND",30,1048);
+  N.orGames.forEach((q,i)=>{ const X=30+(i%6)*258+(i>=6?0:0), Y=i<6?1062:1062+56; box(q.h,X,Y,124,q.w===q.h,q.w?q.hs:null); box(q.a,X+128,Y,124,q.w===q.a,q.w?q.as:null); });
+  x.textAlign="center"; x.fillStyle="#8A8D91"; x.font="500 15px 'IBM Plex Mono',monospace"; x.fillText("76-team field · simulated in CBB GM · zachigarland.github.io/gsr-draft-lab/cbb-gm",cx,H-12);
+  return c;
+}
+
+/* ---------- NBA Draft ---------- */
+function draft(){
+  const g=G(), Dr=g.draft;
+  if(!Dr){ V().innerHTML=`<h2>NBA Draft</h2><p>Two rounds, 60 picks, right after the national championship. In 2027 the order follows the Gar's Scouting Report big board, with some team-to-team variance. Later years rank players by rating, potential, age and dev trait, with a few international picks mixed in. Drafted players leave your roster. Underclassmen who aren't picked come back.</p>`; return; }
+  V().innerHTML=`<h2>${Dr.y} NBA Draft</h2><p class="small muted">${Dr.y===2027?"Order built from the Gar's Scouting Report 2027 big board.":"Order built from draft scores."} NBA team order is random (no lottery is simulated).</p>
+  <div class="grid g2">${[1,2].map(rd=>`<div><h3>Round ${rd}</h3><div class="tw"><table class="t"><thead><tr><th class="n">Pick</th><th>Team</th><th>Player</th><th>From</th><th class="n">Board</th></tr></thead><tbody>${Dr.picks.filter(p=>p.rd===rd).map(p=>`<tr${p.school===g.user?' style="font-weight:700"':""}><td class="n">${p.pk}</td><td>${p.nba}</td><td>${p.pid&&g.players[p.pid]?plink(g.players[p.pid]):esc(p.name)}</td><td>${p.school?chip(p.school)+" "+tlink(p.school):esc(p.other||"")}</td><td class="n">${p.rank<=200?p.rank:""}</td></tr>`).join("")}</tbody></table></div></div>`).join("")}</div>`;
 }
 
 /* ---------- teams ---------- */
@@ -373,7 +432,28 @@ function hist(){
 function modal(html){ const m=document.createElement("div"); m.className="modal"; m.innerHTML=`<div class="box" role="dialog" aria-modal="true"><button class="b sm x">Close</button>${html}</div>`; m.onclick=e=>{ if(e.target===m) m.remove(); }; m.querySelector(".x").onclick=()=>m.remove(); document.body.appendChild(m);
   m.querySelectorAll("[data-team]").forEach(b=>b.onclick=()=>{m.remove(); teamModal(b.dataset.team);});
   m.querySelectorAll("[data-player]").forEach(b=>b.onclick=()=>{m.remove(); playerModal(b.dataset.player);});
+  m.querySelectorAll("[data-box]").forEach(b=>b.onclick=()=>{m.remove(); boxModal(b.dataset.box);});
   const onk=e=>{ if(e.key==="Escape"){ m.remove(); document.removeEventListener("keydown",onk);} }; document.addEventListener("keydown",onk); m.querySelector(".x").focus(); }
+function progHist(T){
+  const h=(D.teams.find(t=>t.id===T.id)||{}).hist; if(!h) return '<p class="small muted">No program history on file.</p>';
+  const [fy,w,l,ap,rc,ct,ncaa,ff,ti]=h;
+  return `<h3>Program history</h3><div class="grid g4" style="grid-template-columns:repeat(8,minmax(0,1fr))">${[["Since",fy],["All-time",w+"-"+l],["NCAA trips",ncaa],["Final Fours",ff],["Titles",ti],["Reg. season conf titles",rc],["Conf tourney titles",ct],["Final AP top 25",ap]].map(([k,v])=>`<div class="card"><div class="hd">${k}</div><div style="font:800 22px var(--display);font-style:italic">${v}</div></div>`).join("")}</div>
+   <p class="small muted">Real history through 2025-26 (Sports Reference). Sim seasons add: ${T.apps} NCAA trips, ${T.ff} Final Fours.</p>`;
+}
+function alumniHTML(T){
+  const al=(D.alumni||{})[T.id]||[]; const sim=T.drafted||[];
+  if(!al.length&&!sim.length) return `<h3>NBA alumni</h3><p class="small muted">No NBA players on file for ${esc(T.sh)}.</p>`;
+  return `<h3>NBA alumni (${al.length})</h3><p class="small muted">Everyone from ${esc(T.sh)} who played in the NBA or ABA (Basketball Reference), best to worst by a career score built from games, points, rebounds, assists, steals and blocks. This feeds the Pro potential grade recruits see.</p>
+  ${sim.length?`<p class="small"><b>Drafted in your dynasty:</b> ${sim.map(d=>esc(d[1])+" ("+d[0]+", No. "+d[3]+" "+d[4]+")").join(", ")}</p>`:""}
+  <div class="tw" style="max-height:360px"><table class="t"><thead><tr><th class="n">#</th><th>Player</th><th>NBA years</th><th class="n">G</th><th class="n">PPG</th><th>Draft</th></tr></thead><tbody>${al.map((a,i)=>`<tr><td class="n">${i+1}</td><td>${esc(a[0])}</td><td>${a[1]}-${a[2]}</td><td class="n">${a[3]}</td><td class="n">${a[4]}</td><td class="small">${a[5]?a[5]+(a[6]?", No. "+a[6]:""):"Undrafted"}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function boxModal(id){
+  const g=G(), b=(g.box||{})[id]; if(!b){ toast("That box score isn't saved anymore."); return; }
+  const side=(tid,rows,pts)=>{ const T=g.teams[tid]; const tot=rows.reduce((a,r)=>r.map((v,i)=>i<5?0:(a[i]||0)+v),[]);
+    return `<h3>${chip(tid)} ${esc(T?T.sh:"")} ${pts}</h3><div class="tw"><table class="t"><thead><tr><th>Player</th><th>Pos</th><th class="n">MIN</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th><th class="n">STL</th><th class="n">BLK</th><th class="n">TO</th><th class="n">FG</th><th class="n">3PT</th><th class="n">FT</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${g.players[r[0]]?plink(g.players[r[0]]):esc(r[1])}${r[3]?"":' <span class="muted small">bench</span>'}</td><td>${r[2]}</td><td class="n">${r[4]}</td><td class="n"><b>${r[5]}</b></td><td class="n">${r[6]}</td><td class="n">${r[7]}</td><td class="n">${r[8]}</td><td class="n">${r[9]}</td><td class="n">${r[10]}</td><td class="n">${r[11]}-${r[12]}</td><td class="n">${r[13]}-${r[14]}</td><td class="n">${r[15]}-${r[16]}</td></tr>`).join("")}
+    <tr style="font-weight:700"><td>Team</td><td></td><td></td><td class="n">${tot[5]||0}</td><td class="n">${tot[6]||0}</td><td class="n">${tot[7]||0}</td><td class="n">${tot[8]||0}</td><td class="n">${tot[9]||0}</td><td class="n">${tot[10]||0}</td><td class="n">${tot[11]||0}-${tot[12]||0}</td><td class="n">${tot[13]||0}-${tot[14]||0}</td><td class="n">${tot[15]||0}-${tot[16]||0}</td></tr></tbody></table></div>`; };
+  modal(`<div class="kick">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div><h2>${esc(g.teams[b.a]?g.teams[b.a].sh:"")} ${b.as} at ${esc(g.teams[b.h]?g.teams[b.h].sh:"")} ${b.hs}</h2>${side(b.a,b.pa,b.as)}${side(b.h,b.ph,b.hs)}`);
+}
 function teamModal(id){
   const g=G(), T=g.teams[id];
   const real=T.real;
@@ -381,7 +461,10 @@ function teamModal(id){
    <p>${rec(T)} this sim season · Real 2026-27 so far: ${real.w}-${real.l} (margin ${real.mov>0?"+":""}${real.mov})</p>
    <p>Coach <b>${esc(T.coach)}</b> (${T.cs}) · NIL ${C.money(T.nil)} <span class="est">${esc(T.nilsrc)}</span> · Prestige ${T.pres} · Facilities ${T.fac} · Titles ${T.titles} · Tournament trips (sim) ${T.apps}</p>
    <p class="row"><span class="sw" style="background:${T.c1}"></span> ${esc(T.c1)} <span class="sw" style="background:${T.c2}"></span> ${esc(T.c2)}</p></div>
-   <div class="row">${jersey(T,"0",false)}${jersey(T,"0",true)}</div></div>${rosterTable(T,id===g.user)}`);
+   <div class="row">${jersey(T,"0",false)}${jersey(T,"0",true)}</div></div>
+   ${progHist(T)}
+   <h3>Roster</h3>${rosterTable(T,id===g.user)}
+   ${alumniHTML(T)}`);
 }
 function playerModal(id){
   const g=G(), P=g.players[id]; const T=g.teams[P.tid]||g.teams[P.from];

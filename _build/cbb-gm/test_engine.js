@@ -28,14 +28,16 @@ for(let s=0;s<N;s++){
   const seen={}; let dup=0; T.forEach(t=>t.roster.forEach(id=>{ if(seen[id]) dup++; seen[id]=1; if(g.players[id].tid!==t.id) dup+=100; }));
   chk(n.field.length===76,'field '+n.field.length); chk(new Set(n.r64.flat()).size===64,'r64'); chk(dup===0,'dup roster');
   chk(+per('pts')>62&&+per('pts')<82,'ppg '+per('pts'));
+  C.advance(); const dr=g.draft; console.log(' draft: #1',dr.picks[0].name,C.tn(dr.picks[0].school)||dr.picks[0].other,'| college picks',dr.picks.filter(x=>x.pid).length,'| user drafted',dr.picks.filter(x=>x.school===g.user).length);
   C.advance();
   const ovr=Object.values(g.players).filter(p=>p.tid).map(p=>p.ovr).sort((a,b)=>b-a);
   const devs=[0,0,0,0]; Object.values(g.players).filter(p=>p.tid).forEach(p=>devs[p.dev||0]++);
   console.log(' offseason: rosters',Math.min(...T.map(t=>t.roster.length))+'-'+Math.max(...T.map(t=>t.roster.length)),'ovr top',ovr.slice(0,3).join(','),'median',ovr[Math.floor(ovr.length/2)],'dev N/I/S/E',devs.join('/'),'classes',g.year+':'+g.recruits.length,Object.keys(g.future).join(','),'awards POY',g.awards.slice(-1)[0].names[g.awards.slice(-1)[0].poy][0]);
   chk(Object.keys(g.future).length===3,'future classes '+Object.keys(g.future));
   console.log(' goals last',JSON.stringify((g.job.last||[]).map(x=>[x.t,x.ok])),'classRank',g.history.slice(-1)[0].cr);
+  const u2=g.teams[g.user]; console.log(' portal phase: user roster',u2.roster.length,'space',C.space(u2).toFixed(2),'portal size',g.portal.length,'odds top5 at ask',g.portal.slice(0,5).map(id=>C.portalOdds(g.players[id],g.players[id].ask).toFixed(2)).join(','));
   if(g.job.fired){ console.log(' FIRED, taking',C.tn(g.job.offers[0])); C.takeJob(g.job.offers[0]); }
-  C.advance(); await C.save(); console.log(' save KB',Math.round(store.cbbgmSave2.length/1024));
+  C.advance(); await C.save(); console.log(' save KB',Math.round(store.cbbgmSave3.length/1024));
 }
 console.log('\nFAILS:',fails.length?fails:'none');
 })();
