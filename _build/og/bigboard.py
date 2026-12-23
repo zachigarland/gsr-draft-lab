@@ -14,6 +14,7 @@ from datetime import datetime
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
+BASE = None
 ROOT = Path(__file__).resolve().parents[2]
 FONTS = Path(__file__).resolve().parent / "fonts"
 TIERS = {"S": "All-Star / starter", "A": "Starter / rotational piece", "B": "Rotational piece",
@@ -44,7 +45,13 @@ def main():
     ap.add_argument("--dark", action="store_true")
     ap.add_argument("--n", type=int, default=30)
     ap.add_argument("--out")
+    ap.add_argument("--base", help="history.json path and date, e.g. ../work/history.json:2026-12-13. Arrows compare to that board instead of prev_rank")
     a = ap.parse_args()
+    global BASE
+    BASE = None
+    if a.base:
+        hp, key = a.base.rsplit(":", 1)
+        BASE = json.load(open(hp))[key]
     dark = a.dark
     C = dict(bg="#0E0E0E" if dark else "#FFFFFF", fg="#F2F2F3" if dark else "#111111",
              sub="#A3A6AB" if dark else "#5F6368", row="#18181A" if dark else "#F5F5F6",
@@ -119,7 +126,7 @@ def main():
             T(x + 96, y + 32, name, nf, C["fg"])
             sub = " · ".join(v for v in [p.get("pos"), p.get("team"), p.get("cls")] if v)
             T(x + 96, y + 55, sub, cond_sb(20), C["sub"])
-            pr = p.get("prev_rank")
+            pr = BASE.get(p["name"], {}).get("rank") if BASE is not None else p.get("prev_rank")
             if isinstance(pr, int) and pr != p["rank"]:
                 diff = pr - p["rank"]
                 txt = f"▲{diff}" if diff > 0 else f"▼{-diff}"
