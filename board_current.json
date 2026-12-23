@@ -12099,6 +12099,164 @@
  {
   "rank": 80,
   "tier": "F",
+  "name": "Jasiah Jervis",
+  "team": "Michigan State",
+  "cls": "Fr",
+  "pos": "SG",
+  "ht": "6'4\"",
+  "wt": "",
+  "age": 19.4,
+  "age_est": true,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "note": "6-4 freshman at Michigan State. A bench scorer.",
+  "swing": "Inside-the-arc scoring.",
+  "boom": "Austin Rivers",
+  "proj": "Pat Connaughton",
+  "bust": "Kendrick Nunn",
+  "stats": "Freshman. Stats above are his 2026-27 season.",
+  "outlets": 1,
+  "consensus": 97.0,
+  "delta": 17.0,
+  "depth": "Bench guard.",
+  "prev": "",
+  "outlook": "Added in the Dec 12 update from the TPM consensus board.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/"
+  ],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 21: 9.1 pts, 3.1 reb, 1.3 ast, 0.5 blk, 38.3 FG%, 38.3% from three (23-60), 53.2 TS% (12 GP, 23.9 min).",
+  "move": "Up 12 in the Dec 22 update (was No. 92). New on the board since the Dec 6 board.",
+  "sl": {
+   "g": 12,
+   "pts": 9.1,
+   "reb": 3.1,
+   "ast": 1.3,
+   "blk": 0.5,
+   "stl": 0.7,
+   "fg": 38.3,
+   "ft": 73.7,
+   "tp": 38.3,
+   "lg": "NCAA"
+  },
+  "tpm": 97,
+  "ret": true,
+  "adv": {
+   "g": 12,
+   "mp": 23.9,
+   "gsc": 6.0,
+   "tov": 1.3,
+   "ts": 53.2,
+   "efg": 50.5,
+   "tpar": 63.8,
+   "ftr": 20.2,
+   "ato": 1.0,
+   "tpa": 60,
+   "tpm": 23,
+   "fta": 19,
+   "p36pts": 13.7,
+   "p36reb": 4.6,
+   "p36ast": 2.0,
+   "p36stl": 1.0,
+   "p36blk": 0.8,
+   "p36to": 2.0
+  },
+  "sw": {
+   "all": [
+    [
+     "Blocks (per 36)",
+     94
+    ],
+    [
+     "3-point volume (3PA rate)",
+     90
+    ],
+    [
+     "Turnovers (per 36)",
+     69
+    ],
+    [
+     "3-point %",
+     63
+    ],
+    [
+     "Rebounding (per 36)",
+     47
+    ],
+    [
+     "Free throw %",
+     20
+    ],
+    [
+     "Scoring (pts per 36)",
+     15
+    ],
+    [
+     "True shooting %",
+     13
+    ],
+    [
+     "Steals (per 36)",
+     11
+    ],
+    [
+     "Assist to turnover",
+     8
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     6
+    ],
+    [
+     "Passing (ast per 36)",
+     5
+    ]
+   ],
+   "grp": "guards",
+   "n": 63,
+   "str": [
+    [
+     "Blocks (per 36)",
+     94
+    ],
+    [
+     "3-point volume (3PA rate)",
+     90
+    ]
+   ],
+   "weak": [
+    [
+     "Passing (ast per 36)",
+     5
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     6
+    ],
+    [
+     "Assist to turnover",
+     8
+    ],
+    [
+     "Steals (per 36)",
+     11
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 81,
+  "tier": "F",
   "name": "Sayon Keita",
   "team": "North Carolina",
   "cls": "Fr",
@@ -12118,7 +12276,7 @@
   "stats": "2025-26 FC Barcelona (U18, Spain): 9.0 PPG, 8.5 RPG, 2.5 BPG in 18 mpg. 7'1\", 205 with a reported 7'5\" to 7'7\" wingspan.",
   "outlets": 3,
   "consensus": 42.3,
-  "delta": -37.7,
+  "delta": -38.7,
   "depth": "Projected starting C. Cleared a visa hurdle. CBS lists Cameron Fens as a reserve and says Keita should start or be the first big off the bench.",
   "prev": "2025-26 FC Barcelona (U18, Spain): 9.0 PPG, 8.5 RPG, 2.5 BPG in 18 mpg. 7'1\", 205 with a reported 7'5\" to 7'7\" wingspan.",
   "outlook": "CBS: may be the better long-term option at center, how good he is as a freshman shapes UNC's ceiling.",
@@ -12261,7 +12419,7 @@
   "stats": "Previously at Tulsa and Memphis.",
   "outlets": 1,
   "consensus": 99.0,
-  "delta": 18.0,
+  "delta": 17.0,
   "prev": "",
   "src": [],
   "tk": null,
@@ -12301,7 +12459,7 @@
   "boom": "MarShon Brooks",
   "proj": "Javon Freeman-Liberty",
   "bust": "J.P. Macura",
-  "rank": 81,
+  "rank": 82,
   "tier": "F",
   "adv": {
    "g": 10,
@@ -12416,7 +12574,7 @@
   }
  },
  {
-  "rank": 82,
+  "rank": 83,
   "tier": "F",
   "name": "Baye Ndongo",
   "team": "Pittsburgh",
@@ -12438,7 +12596,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 2,
   "consensus": 83.5,
-  "delta": 1.5,
+  "delta": 0.5,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from X scouting chatter.",
@@ -12575,7 +12733,7 @@
   }
  },
  {
-  "rank": 83,
+  "rank": 84,
   "tier": "F",
   "name": "Klark Reithauser",
   "team": "Chalon (France)",
@@ -12596,7 +12754,7 @@
   "stats": "2025-26 (Chalon U21, France): 18.6 PPG, 7.0 RPG, 2.5 APG, 2.0 SPG, 1.5 TOV, 44.4 FG%, 37.4% from three (68-182), 74.4 FT% in 26 games (RealGM). About 57.6 TS% by my math.",
   "outlets": 3,
   "consensus": 53.7,
-  "delta": -29.3,
+  "delta": -30.3,
   "depth": "Out with a thigh hematoma since September. When healthy he is a young wing behind veterans on a Chalon team that is unbeaten at home. Grandison holds his roster spot until Dec 30.",
   "prev": "2025-26 French U21 (Espoirs ELITE), 26 GP: 18.6 pts, 7.0 reb, 2.5 ast, 2.0 stl, 44.4 FG%, 37.4% from three on 7.0 attempts, 74.4 FT%. Career high 37 at Boulazac (Apr 11, 2026). NextGen EuroLeague (Belgrade): 16.3 pts, 5.5 reb, 2 ast in about 20 minutes vs Efes, Zvezda, Maccabi and Partizan juniors, All-Star Five. Pro: 3 Jeep Elite games (3.1 min, 0 pts) and 1 French Cup game (6 pts, 2-4 from three). 2024-25: 4 U21 games, 3.3 pts. Played the 2025 U19 World Cup for Switzerland (1.0 steal a game) when the Swiss beat France in the Round of 16.",
   "outlook": "B/R No. 38 (Sept). Swiss outlets (watson.ch) call him the next Swiss player in line for the NBA after Sefolosha, Capela and Kyshawn George, all Chalon products. Picked Chalon's pro contract over NCAA interest that included BYU, Nebraska, Texas and South Carolina.",
@@ -12625,7 +12783,7 @@
   "ret": true
  },
  {
-  "rank": 84,
+  "rank": 85,
   "tier": "F",
   "name": "Lucas Toukam",
   "team": "Northern Arizona",
@@ -12779,7 +12937,7 @@
   }
  },
  {
-  "rank": 85,
+  "rank": 86,
   "tier": "F",
   "name": "Miikka Muurinen",
   "team": "Arkansas",
@@ -12800,7 +12958,7 @@
   "stats": "2025-26 Partizan: 8 ABA games, 4.1 PPG, 2.9 RPG in about 12 mpg, 42.4 FG%. 6 EuroLeague games (11 total minutes). 2026 Nike Hoop Summit: started, 10 pts, 8 reb, 2 stl.",
   "outlets": 4,
   "consensus": 45.8,
-  "delta": -39.2,
+  "delta": -40.2,
   "depth": "Cleared by the NCAA on Sept 24. Starting-caliber stretch four. Debut: Red-White scrimmage Oct 2, Pro Day Oct 4, exhibitions vs Gonzaga (Oct 24) and Memphis (Oct 28).",
   "prev": "2025-26 Partizan: 8 ABA games, 4.1 PPG, 2.9 RPG in about 12 mpg, 42.4 FG%. 6 EuroLeague games (11 total minutes). 2026 Nike Hoop Summit: started, 10 pts, 8 reb, 2 stl.",
   "outlook": "Hogs on SI: 7-0 stretch forward who can shoot, attack the rim, and switch 1 through 5. Brazile's production is the floor. Eligibility still pending per the article.",
@@ -12939,7 +13097,7 @@
   }
  },
  {
-  "rank": 86,
+  "rank": 87,
   "tier": "F",
   "name": "Ivan Juric",
   "team": "Penn State",
@@ -13094,7 +13252,7 @@
   }
  },
  {
-  "rank": 87,
+  "rank": 88,
   "tier": "F",
   "name": "Darius Ratliff",
   "team": "USC",
@@ -13116,7 +13274,7 @@
   "stats": "Freshman. Stats above are his 2026-27 season.",
   "outlets": 1,
   "consensus": 103.0,
-  "delta": 16.0,
+  "delta": 15.0,
   "depth": "Bench big.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -13253,7 +13411,7 @@
   }
  },
  {
-  "rank": 88,
+  "rank": 89,
   "tier": "F",
   "name": "Keyshawn Hall",
   "team": "St. John's",
@@ -13406,7 +13564,7 @@
   }
  },
  {
-  "rank": 89,
+  "rank": 90,
   "tier": "F",
   "name": "Gavin Placide",
   "team": "Wake Forest",
@@ -13428,7 +13586,7 @@
   "stats": "Freshman. First college season.",
   "outlets": 3,
   "consensus": 65.7,
-  "delta": -23.3,
+  "delta": -24.3,
   "depth": "Starter.",
   "prev": "Freshman. First college season.",
   "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
@@ -13553,7 +13711,7 @@
   }
  },
  {
-  "rank": 90,
+  "rank": 91,
   "tier": "F",
   "name": "JJ Andrews",
   "team": "Arkansas",
@@ -13574,7 +13732,7 @@
   "stats": "Bahamas tour (4-0, started all four): 16 pts and 3 stl, 17 pts and 6 reb, 15 pts and 13 reb, then 24 pts on 10-13 FG with 6 reb and 6 ast. About 18 PPG. 2025 Nike EYBL MVP: 21.9 PPG, 7.2 RPG, 3.1 APG.",
   "outlets": 3,
   "consensus": 31.7,
-  "delta": -58.3,
+  "delta": -59.3,
   "depth": "Started all four Bahamas games, but CBS (Sept 2026) projects him as a second-unit wing. Muurinen's clearance takes away the extra frontcourt minutes CBS mentioned.",
   "prev": "Bahamas tour (4-0, started all four): 16 pts and 3 stl, 17 pts and 6 reb, 15 pts and 13 reb, then 24 pts on 10-13 FG with 6 reb and 6 ast. About 18 PPG. 2025 Nike EYBL MVP: 21.9 PPG, 7.2 RPG, 3.1 APG.",
   "outlook": "Hogs on SI: most physically gifted player on the roster at 6-6, 230, a mismatch driving the paint. CBS: should add scoring off the bench.",
@@ -13718,7 +13876,7 @@
   }
  },
  {
-  "rank": 91,
+  "rank": 92,
   "tier": "F",
   "name": "Sam Lewis",
   "team": "Virginia",
@@ -13740,7 +13898,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 4,
   "consensus": 77.5,
-  "delta": -13.5,
+  "delta": -14.5,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
@@ -13875,164 +14033,6 @@
     [
      "Rebounding (per 36)",
      10
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 92,
-  "tier": "F",
-  "name": "Jasiah Jervis",
-  "team": "Michigan State",
-  "cls": "Fr",
-  "pos": "SG",
-  "ht": "6'4\"",
-  "wt": "",
-  "age": 19.4,
-  "age_est": true,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "6-4 freshman at Michigan State. A bench scorer.",
-  "swing": "Inside-the-arc scoring.",
-  "boom": "Austin Rivers",
-  "proj": "Pat Connaughton",
-  "bust": "Kendrick Nunn",
-  "stats": "Freshman. Stats above are his 2026-27 season.",
-  "outlets": 1,
-  "consensus": 97.0,
-  "delta": 5.0,
-  "depth": "Bench guard.",
-  "prev": "",
-  "outlook": "Added in the Dec 12 update from the TPM consensus board.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 21: 9.1 pts, 3.1 reb, 1.3 ast, 0.5 blk, 38.3 FG%, 38.3% from three (23-60), 53.2 TS% (12 GP, 23.9 min).",
-  "move": "New on the board since the Dec 6 board.",
-  "sl": {
-   "g": 12,
-   "pts": 9.1,
-   "reb": 3.1,
-   "ast": 1.3,
-   "blk": 0.5,
-   "stl": 0.7,
-   "fg": 38.3,
-   "ft": 73.7,
-   "tp": 38.3,
-   "lg": "NCAA"
-  },
-  "tpm": 97,
-  "ret": true,
-  "adv": {
-   "g": 12,
-   "mp": 23.9,
-   "gsc": 6.0,
-   "tov": 1.3,
-   "ts": 53.2,
-   "efg": 50.5,
-   "tpar": 63.8,
-   "ftr": 20.2,
-   "ato": 1.0,
-   "tpa": 60,
-   "tpm": 23,
-   "fta": 19,
-   "p36pts": 13.7,
-   "p36reb": 4.6,
-   "p36ast": 2.0,
-   "p36stl": 1.0,
-   "p36blk": 0.8,
-   "p36to": 2.0
-  },
-  "sw": {
-   "all": [
-    [
-     "Blocks (per 36)",
-     94
-    ],
-    [
-     "3-point volume (3PA rate)",
-     90
-    ],
-    [
-     "Turnovers (per 36)",
-     69
-    ],
-    [
-     "3-point %",
-     63
-    ],
-    [
-     "Rebounding (per 36)",
-     47
-    ],
-    [
-     "Free throw %",
-     20
-    ],
-    [
-     "Scoring (pts per 36)",
-     15
-    ],
-    [
-     "True shooting %",
-     13
-    ],
-    [
-     "Steals (per 36)",
-     11
-    ],
-    [
-     "Assist to turnover",
-     8
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     6
-    ],
-    [
-     "Passing (ast per 36)",
-     5
-    ]
-   ],
-   "grp": "guards",
-   "n": 63,
-   "str": [
-    [
-     "Blocks (per 36)",
-     94
-    ],
-    [
-     "3-point volume (3PA rate)",
-     90
-    ]
-   ],
-   "weak": [
-    [
-     "Passing (ast per 36)",
-     5
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     6
-    ],
-    [
-     "Assist to turnover",
-     8
-    ],
-    [
-     "Steals (per 36)",
-     11
     ]
    ],
    "small": false
