@@ -205,21 +205,6 @@
     "sim": 77.0
    },
    {
-    "name": "Jaylen Brown",
-    "college": "California",
-    "season": 2016,
-    "ht": "6'6\"",
-    "age": 19.7,
-    "line": "14.6 pts, 5.2 reb, 2.0 ast, 53 TS%",
-    "pick": 3,
-    "nba_g": 840,
-    "nba_ppg": 19.9,
-    "nba_mpg": 31.3,
-    "best_ppg": 27.6,
-    "tier": "Star",
-    "sim": 77.0
-   },
-   {
     "name": "Kevin Hervey",
     "college": "UT Arlington",
     "season": 2016,
@@ -233,6 +218,21 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 77.0
+   },
+   {
+    "name": "Jaylen Brown",
+    "college": "California",
+    "season": 2016,
+    "ht": "6'6\"",
+    "age": 19.7,
+    "line": "14.6 pts, 5.2 reb, 2.0 ast, 53 TS%",
+    "pick": 3,
+    "nba_g": 840,
+    "nba_ppg": 19.9,
+    "nba_mpg": 31.3,
+    "best_ppg": 27.6,
+    "tier": "Star",
+    "sim": 76.0
    },
    {
     "name": "Stanley Johnson",
@@ -373,21 +373,6 @@
     "sim": 82.0
    },
    {
-    "name": "Terrence Shannon Jr.",
-    "college": "Texas Tech",
-    "season": 2021,
-    "ht": "6'6\"",
-    "age": 20.9,
-    "line": "12.9 pts, 4.0 reb, 1.4 ast, 56 TS%",
-    "pick": null,
-    "nba_g": 112,
-    "nba_ppg": 6.9,
-    "nba_mpg": 14.2,
-    "best_ppg": 6.7,
-    "tier": "Early career",
-    "sim": 81.0
-   },
-   {
     "name": "Allonzo Trier",
     "college": "Arizona",
     "season": 2016,
@@ -400,6 +385,21 @@
     "nba_mpg": 20.0,
     "best_ppg": 10.9,
     "tier": "Bench",
+    "sim": 81.0
+   },
+   {
+    "name": "Terrence Shannon Jr.",
+    "college": "Texas Tech",
+    "season": 2021,
+    "ht": "6'6\"",
+    "age": 20.9,
+    "line": "12.9 pts, 4.0 reb, 1.4 ast, 56 TS%",
+    "pick": null,
+    "nba_g": 112,
+    "nba_ppg": 6.9,
+    "nba_mpg": 14.2,
+    "best_ppg": 6.7,
+    "tier": "Early career",
     "sim": 81.0
    },
    {
@@ -469,7 +469,7 @@
     "nba_mpg": 2.5,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 62.0
+    "sim": 61.0
    },
    {
     "name": "Christian Koloko",
@@ -484,7 +484,7 @@
     "nba_mpg": 12.4,
     "best_ppg": 3.1,
     "tier": "Bench",
-    "sim": 61.0
+    "sim": 60.0
    },
    {
     "name": "N'Faly Dante",
@@ -506,9 +506,9 @@
  "Jason Crowe Jr.": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "19.3 pts, 2.9 reb, 3.0 ast, 58 TS%",
-  "games": 13,
-  "mpg": 30.6,
+  "season_line": "18.6 pts, 3.0 reb, 3.3 ast, 57 TS%",
+  "games": 14,
+  "mpg": 30.5,
   "comps": [
    {
     "name": "Jaylen Nowell",
@@ -523,7 +523,22 @@
     "nba_mpg": 17.0,
     "best_ppg": 10.3,
     "tier": "Bench",
-    "sim": 82.0
+    "sim": 83.0
+   },
+   {
+    "name": "Keyonte George",
+    "college": "Baylor",
+    "season": 2023,
+    "ht": "6'4\"",
+    "age": 19.6,
+    "line": "15.3 pts, 4.2 reb, 2.8 ast, 53 TS%",
+    "pick": null,
+    "nba_g": 218,
+    "nba_ppg": 17.5,
+    "nba_mpg": 30.4,
+    "best_ppg": 23.6,
+    "tier": "Star",
+    "sim": 83.0
    },
    {
     "name": "Anthony Edwards",
@@ -538,7 +553,22 @@
     "nba_mpg": 35.0,
     "best_ppg": 27.2,
     "tier": "Star",
-    "sim": 81.0
+    "sim": 83.0
+   },
+   {
+    "name": "Coby White",
+    "college": "North Carolina",
+    "season": 2019,
+    "ht": "6'4\"",
+    "age": 19.4,
+    "line": "16.1 pts, 3.5 reb, 4.1 ast, 56 TS%",
+    "pick": 7,
+    "nba_g": 496,
+    "nba_ppg": 15.4,
+    "nba_mpg": 29.1,
+    "best_ppg": 20.3,
+    "tier": "Starter",
+    "sim": 82.0
    },
    {
     "name": "AJ Green",
@@ -554,45 +584,15 @@
     "best_ppg": 10.4,
     "tier": "Rotation",
     "sim": 81.0
-   },
-   {
-    "name": "Keyonte George",
-    "college": "Baylor",
-    "season": 2023,
-    "ht": "6'4\"",
-    "age": 19.6,
-    "line": "15.3 pts, 4.2 reb, 2.8 ast, 53 TS%",
-    "pick": null,
-    "nba_g": 218,
-    "nba_ppg": 17.5,
-    "nba_mpg": 30.4,
-    "best_ppg": 23.6,
-    "tier": "Star",
-    "sim": 81.0
-   },
-   {
-    "name": "Malik Monk",
-    "college": "Kentucky",
-    "season": 2017,
-    "ht": "6'3\"",
-    "age": 19.4,
-    "line": "19.8 pts, 2.5 reb, 2.3 ast, 59 TS%",
-    "pick": 11,
-    "nba_g": 610,
-    "nba_ppg": 12.3,
-    "nba_mpg": 22.7,
-    "best_ppg": 17.2,
-    "tier": "Starter",
-    "sim": 80.0
    }
   ]
  },
  "Bruce Branch III": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "13.8 pts, 6.0 reb, 2.7 ast, 50 TS%",
-  "games": 13,
-  "mpg": 27.2,
+  "season_line": "13.4 pts, 6.1 reb, 2.6 ast, 49 TS%",
+  "games": 14,
+  "mpg": 26.9,
   "comps": [
    {
     "name": "Jeremy Sochan",
@@ -607,21 +607,6 @@
     "nba_mpg": 23.5,
     "best_ppg": 11.6,
     "tier": "Rotation",
-    "sim": 75.0
-   },
-   {
-    "name": "Jaylen Brown",
-    "college": "California",
-    "season": 2016,
-    "ht": "6'6\"",
-    "age": 19.7,
-    "line": "14.6 pts, 5.2 reb, 2.0 ast, 53 TS%",
-    "pick": 3,
-    "nba_g": 840,
-    "nba_ppg": 19.9,
-    "nba_mpg": 31.3,
-    "best_ppg": 27.6,
-    "tier": "Star",
     "sim": 75.0
    },
    {
@@ -640,34 +625,49 @@
     "sim": 75.0
    },
    {
-    "name": "Troy Brown Jr.",
-    "college": "Oregon",
-    "season": 2018,
-    "ht": "6'7\"",
-    "age": 18.9,
-    "line": "11.3 pts, 6.2 reb, 3.2 ast, 54 TS%",
-    "pick": 15,
-    "nba_g": 371,
-    "nba_ppg": 6.0,
-    "nba_mpg": 18.8,
-    "best_ppg": 10.4,
-    "tier": "Rotation",
+    "name": "Jaylen Brown",
+    "college": "California",
+    "season": 2016,
+    "ht": "6'6\"",
+    "age": 19.7,
+    "line": "14.6 pts, 5.2 reb, 2.0 ast, 53 TS%",
+    "pick": 3,
+    "nba_g": 840,
+    "nba_ppg": 19.9,
+    "nba_mpg": 31.3,
+    "best_ppg": 27.6,
+    "tier": "Star",
     "sim": 74.0
    },
    {
-    "name": "CJ Elleby",
-    "college": "Washington State",
-    "season": 2019,
-    "ht": "6'6\"",
-    "age": 19.0,
-    "line": "14.7 pts, 7.1 reb, 3.0 ast, 54 TS%",
-    "pick": 46,
-    "nba_g": 90,
-    "nba_ppg": 4.5,
-    "nba_mpg": 15.2,
-    "best_ppg": 5.8,
+    "name": "Trendon Watford",
+    "college": "LSU",
+    "season": 2020,
+    "ht": "6'8\"",
+    "age": 19.6,
+    "line": "13.6 pts, 7.2 reb, 1.7 ast, 56 TS%",
+    "pick": null,
+    "nba_g": 284,
+    "nba_ppg": 7.5,
+    "nba_mpg": 17.2,
+    "best_ppg": 10.5,
     "tier": "Bench",
-    "sim": 74.0
+    "sim": 73.0
+   },
+   {
+    "name": "Talen Horton-Tucker",
+    "college": "Iowa State",
+    "season": 2019,
+    "ht": "6'4\"",
+    "age": 18.6,
+    "line": "11.8 pts, 4.9 reb, 2.3 ast, 49 TS%",
+    "pick": 46,
+    "nba_g": 312,
+    "nba_ppg": 9.2,
+    "nba_mpg": 19.3,
+    "best_ppg": 10.7,
+    "tier": "Rotation",
+    "sim": 73.0
    }
   ]
  },
@@ -758,9 +758,9 @@
  "Luigi Suigo": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "13.8 pts, 8.3 reb, 2.3 ast, 64 TS%",
-  "games": 11,
-  "mpg": 27.3,
+  "season_line": "13.3 pts, 8.1 reb, 2.2 ast, 64 TS%",
+  "games": 12,
+  "mpg": 27.0,
   "comps": [
    {
     "name": "Neemias Queta",
@@ -775,21 +775,6 @@
     "nba_mpg": 18.1,
     "best_ppg": 10.1,
     "tier": "Rotation",
-    "sim": 73.0
-   },
-   {
-    "name": "Donovan Clingan",
-    "college": "UConn",
-    "season": 2024,
-    "ht": "7'2\"",
-    "age": 20.3,
-    "line": "13.0 pts, 7.4 reb, 1.5 ast, 65 TS%",
-    "pick": null,
-    "nba_g": 171,
-    "nba_ppg": 9.6,
-    "nba_mpg": 24.1,
-    "best_ppg": 11.7,
-    "tier": "Early career",
     "sim": 72.0
    },
    {
@@ -805,22 +790,7 @@
     "nba_mpg": 22.0,
     "best_ppg": 11.1,
     "tier": "Early career",
-    "sim": 72.0
-   },
-   {
-    "name": "Stephen Zimmerman",
-    "college": "UNLV",
-    "season": 2016,
-    "ht": "7'0\"",
-    "age": 19.8,
-    "line": "10.5 pts, 8.7 reb, 0.8 ast, 53 TS%",
-    "pick": 41,
-    "nba_g": 19,
-    "nba_ppg": 1.2,
-    "nba_mpg": 5.8,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 69.0
+    "sim": 71.0
    },
    {
     "name": "Santi Aldama",
@@ -835,6 +805,36 @@
     "nba_mpg": 23.1,
     "best_ppg": 14.0,
     "tier": "Rotation",
+    "sim": 70.0
+   },
+   {
+    "name": "Stephen Zimmerman",
+    "college": "UNLV",
+    "season": 2016,
+    "ht": "7'0\"",
+    "age": 19.8,
+    "line": "10.5 pts, 8.7 reb, 0.8 ast, 53 TS%",
+    "pick": 41,
+    "nba_g": 19,
+    "nba_ppg": 1.2,
+    "nba_mpg": 5.8,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 70.0
+   },
+   {
+    "name": "Donovan Clingan",
+    "college": "UConn",
+    "season": 2024,
+    "ht": "7'2\"",
+    "age": 20.3,
+    "line": "13.0 pts, 7.4 reb, 1.5 ast, 65 TS%",
+    "pick": null,
+    "nba_g": 171,
+    "nba_ppg": 9.6,
+    "nba_mpg": 24.1,
+    "best_ppg": 11.7,
+    "tier": "Early career",
     "sim": 69.0
    }
   ]
@@ -910,18 +910,18 @@
     "sim": 81.0
    },
    {
-    "name": "Elijah Hughes",
-    "college": "Syracuse",
-    "season": 2019,
+    "name": "Jerome Robinson",
+    "college": "Boston College",
+    "season": 2018,
     "ht": "6'5\"",
     "age": 21.3,
-    "line": "13.7 pts, 4.3 reb, 1.5 ast, 57 TS%",
-    "pick": 39,
-    "nba_g": 54,
-    "nba_ppg": 2.9,
-    "nba_mpg": 9.3,
-    "best_ppg": null,
-    "tier": "Fringe",
+    "line": "20.7 pts, 3.6 reb, 3.3 ast, 61 TS%",
+    "pick": 13,
+    "nba_g": 138,
+    "nba_ppg": 4.1,
+    "nba_mpg": 12.5,
+    "best_ppg": 5.1,
+    "tier": "Bench",
     "sim": 80.0
    }
   ]
@@ -1030,7 +1030,7 @@
     "nba_mpg": 3.5,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 79.0
+    "sim": 78.0
    },
    {
     "name": "Jalen Williams",
@@ -1063,21 +1063,6 @@
     "sim": 77.0
    },
    {
-    "name": "Colby Jones",
-    "college": "Xavier",
-    "season": 2023,
-    "ht": "6'6\"",
-    "age": 21.1,
-    "line": "15.0 pts, 5.7 reb, 4.4 ast, 58 TS%",
-    "pick": null,
-    "nba_g": 68,
-    "nba_ppg": 3.3,
-    "nba_mpg": 10.5,
-    "best_ppg": null,
-    "tier": "Bench",
-    "sim": 76.0
-   },
-   {
     "name": "Pelle Larsson",
     "college": "Arizona",
     "season": 2023,
@@ -1090,6 +1075,21 @@
     "nba_mpg": 21.9,
     "best_ppg": 11.4,
     "tier": "Early career",
+    "sim": 76.0
+   },
+   {
+    "name": "Colby Jones",
+    "college": "Xavier",
+    "season": 2023,
+    "ht": "6'6\"",
+    "age": 21.1,
+    "line": "15.0 pts, 5.7 reb, 4.4 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 68,
+    "nba_ppg": 3.3,
+    "nba_mpg": 10.5,
+    "best_ppg": null,
+    "tier": "Bench",
     "sim": 76.0
    }
   ]
@@ -1144,7 +1144,7 @@
     "nba_mpg": 6.7,
     "best_ppg": 3.3,
     "tier": "Early career",
-    "sim": 71.0
+    "sim": 70.0
    },
    {
     "name": "Terrence Shannon Jr.",
@@ -1159,7 +1159,7 @@
     "nba_mpg": 14.2,
     "best_ppg": 6.7,
     "tier": "Early career",
-    "sim": 70.0
+    "sim": 69.0
    },
    {
     "name": "Garrison Mathews",
@@ -1306,21 +1306,6 @@
     "sim": 79.0
    },
    {
-    "name": "Miles Norris",
-    "college": "UC Santa Barbara",
-    "season": 2023,
-    "ht": "6'7\"",
-    "age": 23.2,
-    "line": "14.1 pts, 6.1 reb, 1.2 ast, 61 TS%",
-    "pick": null,
-    "nba_g": 3,
-    "nba_ppg": 2.3,
-    "nba_mpg": 11.7,
-    "best_ppg": null,
-    "tier": "Early career",
-    "sim": 76.0
-   },
-   {
     "name": "Tristan da Silva",
     "college": "Colorado",
     "season": 2024,
@@ -1332,6 +1317,21 @@
     "nba_ppg": 8.8,
     "nba_mpg": 23.2,
     "best_ppg": 9.3,
+    "tier": "Early career",
+    "sim": 76.0
+   },
+   {
+    "name": "Miles Norris",
+    "college": "UC Santa Barbara",
+    "season": 2023,
+    "ht": "6'7\"",
+    "age": 23.2,
+    "line": "14.1 pts, 6.1 reb, 1.2 ast, 61 TS%",
+    "pick": null,
+    "nba_g": 3,
+    "nba_ppg": 2.3,
+    "nba_mpg": 11.7,
+    "best_ppg": null,
     "tier": "Early career",
     "sim": 76.0
    },
@@ -1355,9 +1355,9 @@
  "Billy Richmond III": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "15.3 pts, 5.2 reb, 3.3 ast, 63 TS%",
-  "games": 12,
-  "mpg": 31.2,
+  "season_line": "15.2 pts, 5.0 reb, 3.5 ast, 63 TS%",
+  "games": 13,
+  "mpg": 31.0,
   "comps": [
    {
     "name": "Christian Braun",
@@ -1372,7 +1372,7 @@
     "nba_mpg": 24.9,
     "best_ppg": 15.0,
     "tier": "Starter",
-    "sim": 84.0
+    "sim": 82.0
    },
    {
     "name": "Taze Moore",
@@ -1402,7 +1402,7 @@
     "nba_mpg": 10.5,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 82.0
+    "sim": 81.0
    },
    {
     "name": "Jacob Evans",
@@ -1486,7 +1486,7 @@
     "nba_mpg": 20.1,
     "best_ppg": 8.6,
     "tier": "Rotation",
-    "sim": 78.0
+    "sim": 77.0
    },
    {
     "name": "CJ Elleby",
@@ -1585,7 +1585,7 @@
     "nba_mpg": 10.5,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 70.0
+    "sim": 69.0
    },
    {
     "name": "A.J. Lawson",
@@ -1627,21 +1627,6 @@
     "sim": 70.0
    },
    {
-    "name": "Branden Carlson",
-    "college": "Utah",
-    "season": 2020,
-    "ht": "7'0\"",
-    "age": 21.0,
-    "line": "7.0 pts, 3.9 reb, 0.8 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 88,
-    "nba_ppg": 4.5,
-    "nba_mpg": 9.9,
-    "best_ppg": 5.8,
-    "tier": "Early career",
-    "sim": 64.0
-   },
-   {
     "name": "Drew Eubanks",
     "college": "Oregon State",
     "season": 2018,
@@ -1654,6 +1639,21 @@
     "nba_mpg": 15.1,
     "best_ppg": 7.7,
     "tier": "Bench",
+    "sim": 64.0
+   },
+   {
+    "name": "Branden Carlson",
+    "college": "Utah",
+    "season": 2020,
+    "ht": "7'0\"",
+    "age": 21.0,
+    "line": "7.0 pts, 3.9 reb, 0.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 88,
+    "nba_ppg": 4.5,
+    "nba_mpg": 9.9,
+    "best_ppg": 5.8,
+    "tier": "Early career",
     "sim": 64.0
    },
    {
@@ -1672,18 +1672,18 @@
     "sim": 64.0
    },
    {
-    "name": "Oso Ighodaro",
-    "college": "Marquette",
-    "season": 2024,
-    "ht": "6'11\"",
-    "age": 21.9,
-    "line": "13.4 pts, 6.9 reb, 2.9 ast, 60 TS%",
-    "pick": null,
-    "nba_g": 166,
-    "nba_ppg": 5.7,
-    "nba_mpg": 20.9,
-    "best_ppg": 6.5,
-    "tier": "Early career",
+    "name": "Neemias Queta",
+    "college": "Utah State",
+    "season": 2020,
+    "ht": "7'0\"",
+    "age": 21.0,
+    "line": "13.0 pts, 7.8 reb, 1.9 ast, 66 TS%",
+    "pick": 39,
+    "nba_g": 217,
+    "nba_ppg": 7.3,
+    "nba_mpg": 18.1,
+    "best_ppg": 10.1,
+    "tier": "Rotation",
     "sim": 63.0
    }
   ]
@@ -1753,7 +1753,7 @@
     "nba_mpg": 13.0,
     "best_ppg": 5.6,
     "tier": "Bench",
-    "sim": 77.0
+    "sim": 76.0
    },
    {
     "name": "Johnny Furphy",
@@ -1775,9 +1775,9 @@
  "Michael Ruzic": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "11.9 pts, 7.1 reb, 1.5 ast, 76 TS%",
-  "games": 12,
-  "mpg": 23.2,
+  "season_line": "12.1 pts, 7.1 reb, 1.4 ast, 75 TS%",
+  "games": 13,
+  "mpg": 23.1,
   "comps": [
    {
     "name": "Deandre Ayton",
@@ -1807,7 +1807,7 @@
     "nba_mpg": 22.0,
     "best_ppg": 11.1,
     "tier": "Early career",
-    "sim": 77.0
+    "sim": 80.0
    },
    {
     "name": "Karl-Anthony Towns",
@@ -1822,22 +1822,22 @@
     "nba_mpg": 33.5,
     "best_ppg": 25.1,
     "tier": "Star",
-    "sim": 76.0
+    "sim": 75.0
    },
    {
-    "name": "Evan Mobley",
-    "college": "USC",
-    "season": 2021,
-    "ht": "6'11\"",
-    "age": 20.0,
-    "line": "16.4 pts, 8.7 reb, 2.4 ast, 63 TS%",
-    "pick": 3,
-    "nba_g": 392,
-    "nba_ppg": 16.6,
-    "nba_mpg": 32.6,
-    "best_ppg": 18.2,
+    "name": "Wendell Carter Jr.",
+    "college": "Duke",
+    "season": 2018,
+    "ht": "6'10\"",
+    "age": 19.2,
+    "line": "13.5 pts, 9.1 reb, 2.0 ast, 64 TS%",
+    "pick": 7,
+    "nba_g": 502,
+    "nba_ppg": 11.9,
+    "nba_mpg": 27.9,
+    "best_ppg": 15.2,
     "tier": "Starter",
-    "sim": 75.0
+    "sim": 74.0
    },
    {
     "name": "Jakob Poeltl",
@@ -1876,7 +1876,7 @@
     "nba_mpg": 7.7,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 79.0
+    "sim": 78.0
    },
    {
     "name": "Jock Landale",
@@ -1891,7 +1891,7 @@
     "nba_mpg": 15.1,
     "best_ppg": 10.6,
     "tier": "Bench",
-    "sim": 72.0
+    "sim": 71.0
    },
    {
     "name": "Olivier Sarr",
@@ -1936,7 +1936,7 @@
     "nba_mpg": 8.4,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 67.0
+    "sim": 66.0
    }
   ]
  },
@@ -1961,6 +1961,36 @@
     "best_ppg": 9.0,
     "tier": "Rotation",
     "sim": 74.0
+   },
+   {
+    "name": "Wade Baldwin IV",
+    "college": "Vanderbilt",
+    "season": 2015,
+    "ht": "6'4\"",
+    "age": 19.2,
+    "line": "9.4 pts, 4.1 reb, 4.4 ast, 60 TS%",
+    "pick": 17,
+    "nba_g": 62,
+    "nba_ppg": 2.9,
+    "nba_mpg": 9.9,
+    "best_ppg": null,
+    "tier": "Bench",
+    "sim": 73.0
+   },
+   {
+    "name": "Joel Ayayi",
+    "college": "Gonzaga",
+    "season": 2020,
+    "ht": "6'4\"",
+    "age": 20.3,
+    "line": "10.6 pts, 6.3 reb, 3.2 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 7,
+    "nba_ppg": 0.3,
+    "nba_mpg": 2.9,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 73.0
    },
    {
     "name": "Austin Reaves",
@@ -1991,45 +2021,15 @@
     "best_ppg": 12.4,
     "tier": "Rotation",
     "sim": 73.0
-   },
-   {
-    "name": "Joel Ayayi",
-    "college": "Gonzaga",
-    "season": 2020,
-    "ht": "6'4\"",
-    "age": 20.3,
-    "line": "10.6 pts, 6.3 reb, 3.2 ast, 60 TS%",
-    "pick": null,
-    "nba_g": 7,
-    "nba_ppg": 0.3,
-    "nba_mpg": 2.9,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 73.0
-   },
-   {
-    "name": "Wade Baldwin IV",
-    "college": "Vanderbilt",
-    "season": 2015,
-    "ht": "6'4\"",
-    "age": 19.2,
-    "line": "9.4 pts, 4.1 reb, 4.4 ast, 60 TS%",
-    "pick": 17,
-    "nba_g": 62,
-    "nba_ppg": 2.9,
-    "nba_mpg": 9.9,
-    "best_ppg": null,
-    "tier": "Bench",
-    "sim": 73.0
    }
   ]
  },
  "Davion Thompson": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "11.3 pts, 2.3 reb, 6.1 ast, 66 TS%",
-  "games": 12,
-  "mpg": 28.8,
+  "season_line": "11.6 pts, 2.4 reb, 6.3 ast, 65 TS%",
+  "games": 13,
+  "mpg": 29.3,
   "comps": [
    {
     "name": "Jon Leuer",
@@ -2128,7 +2128,7 @@
     "nba_mpg": 27.0,
     "best_ppg": 20.5,
     "tier": "Starter",
-    "sim": 89.0
+    "sim": 88.0
    },
    {
     "name": "Shake Milton",
@@ -2176,18 +2176,18 @@
     "sim": 84.0
    },
    {
-    "name": "MJ Walker",
-    "college": "Florida State",
+    "name": "Lonnie Walker IV",
+    "college": "Miami",
     "season": 2018,
-    "ht": "6'5\"",
-    "age": 20.2,
-    "line": "7.0 pts, 1.7 reb, 1.1 ast, 51 TS%",
-    "pick": null,
-    "nba_g": 2,
-    "nba_ppg": 0.0,
-    "nba_mpg": 4.5,
-    "best_ppg": null,
-    "tier": "Fringe",
+    "ht": "6'4\"",
+    "age": 19.5,
+    "line": "11.5 pts, 2.6 reb, 1.9 ast, 53 TS%",
+    "pick": 18,
+    "nba_g": 359,
+    "nba_ppg": 9.8,
+    "nba_mpg": 20.2,
+    "best_ppg": 12.1,
+    "tier": "Rotation",
     "sim": 83.0
    }
   ]
@@ -2195,8 +2195,8 @@
  "Toni Bryant": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "10.4 pts, 4.6 reb, 1.1 ast, 72 TS%",
-  "games": 13,
+  "season_line": "10.6 pts, 4.4 reb, 1.1 ast, 73 TS%",
+  "games": 14,
   "mpg": 26.1,
   "comps": [
    {
@@ -2212,7 +2212,7 @@
     "nba_mpg": 19.7,
     "best_ppg": 7.4,
     "tier": "Bench",
-    "sim": 76.0
+    "sim": 77.0
    },
    {
     "name": "Tyler Lydon",
@@ -2245,21 +2245,6 @@
     "sim": 73.0
    },
    {
-    "name": "Kai Jones",
-    "college": "Texas",
-    "season": 2020,
-    "ht": "6'11\"",
-    "age": 19.4,
-    "line": "3.6 pts, 3.2 reb, 0.4 ast, 57 TS%",
-    "pick": 19,
-    "nba_g": 107,
-    "nba_ppg": 3.5,
-    "nba_mpg": 10.1,
-    "best_ppg": 5.0,
-    "tier": "Bench",
-    "sim": 72.0
-   },
-   {
     "name": "Drew Eubanks",
     "college": "Oregon State",
     "season": 2016,
@@ -2272,6 +2257,21 @@
     "nba_mpg": 15.1,
     "best_ppg": 7.7,
     "tier": "Bench",
+    "sim": 73.0
+   },
+   {
+    "name": "Oso Ighodaro",
+    "college": "Marquette",
+    "season": 2022,
+    "ht": "6'11\"",
+    "age": 19.9,
+    "line": "5.5 pts, 3.3 reb, 0.9 ast, 70 TS%",
+    "pick": null,
+    "nba_g": 166,
+    "nba_ppg": 5.7,
+    "nba_mpg": 20.9,
+    "best_ppg": 6.5,
+    "tier": "Early career",
     "sim": 72.0
    }
   ]
@@ -2279,9 +2279,9 @@
  "Malachi Moreno": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "15.8 pts, 9.0 reb, 3.5 ast, 69 TS%",
-  "games": 11,
-  "mpg": 29.5,
+  "season_line": "16.3 pts, 9.8 reb, 3.2 ast, 69 TS%",
+  "games": 12,
+  "mpg": 29.4,
   "comps": [
    {
     "name": "Jakob Poeltl",
@@ -2296,22 +2296,7 @@
     "nba_mpg": 22.4,
     "best_ppg": 14.5,
     "tier": "Rotation",
-    "sim": 80.0
-   },
-   {
-    "name": "Kyle Filipowski",
-    "college": "Duke",
-    "season": 2024,
-    "ht": "6'11\"",
-    "age": 20.6,
-    "line": "16.4 pts, 8.3 reb, 2.8 ast, 58 TS%",
-    "pick": null,
-    "nba_g": 164,
-    "nba_ppg": 10.0,
-    "nba_mpg": 21.2,
-    "best_ppg": 11.4,
-    "tier": "Early career",
-    "sim": 78.0
+    "sim": 81.0
    },
    {
     "name": "Neemias Queta",
@@ -2326,6 +2311,36 @@
     "nba_mpg": 18.1,
     "best_ppg": 10.1,
     "tier": "Rotation",
+    "sim": 76.0
+   },
+   {
+    "name": "Kyle Filipowski",
+    "college": "Duke",
+    "season": 2024,
+    "ht": "6'11\"",
+    "age": 20.6,
+    "line": "16.4 pts, 8.3 reb, 2.8 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 164,
+    "nba_ppg": 10.0,
+    "nba_mpg": 21.2,
+    "best_ppg": 11.4,
+    "tier": "Early career",
+    "sim": 76.0
+   },
+   {
+    "name": "Deandre Ayton",
+    "college": "Arizona",
+    "season": 2018,
+    "ht": "7'0\"",
+    "age": 19.9,
+    "line": "20.1 pts, 11.6 reb, 1.6 ast, 66 TS%",
+    "pick": 1,
+    "nba_g": 547,
+    "nba_ppg": 15.2,
+    "nba_mpg": 29.9,
+    "best_ppg": 17.4,
+    "tier": "Starter",
     "sim": 75.0
    },
    {
@@ -2342,21 +2357,6 @@
     "best_ppg": 18.2,
     "tier": "Starter",
     "sim": 75.0
-   },
-   {
-    "name": "Deandre Ayton",
-    "college": "Arizona",
-    "season": 2018,
-    "ht": "7'0\"",
-    "age": 19.9,
-    "line": "20.1 pts, 11.6 reb, 1.6 ast, 66 TS%",
-    "pick": 1,
-    "nba_g": 547,
-    "nba_ppg": 15.2,
-    "nba_mpg": 29.9,
-    "best_ppg": 17.4,
-    "tier": "Starter",
-    "sim": 73.0
    }
   ]
  },
@@ -2367,21 +2367,6 @@
   "games": 13,
   "mpg": 27.9,
   "comps": [
-   {
-    "name": "Brandon Ingram",
-    "college": "Duke",
-    "season": 2016,
-    "ht": "6'8\"",
-    "age": 18.8,
-    "line": "17.6 pts, 6.8 reb, 2.0 ast, 56 TS%",
-    "pick": 2,
-    "nba_g": 601,
-    "nba_ppg": 19.6,
-    "nba_mpg": 33.0,
-    "best_ppg": 24.8,
-    "tier": "Star",
-    "sim": 77.0
-   },
    {
     "name": "AJ Griffin",
     "college": "Duke",
@@ -2395,6 +2380,21 @@
     "nba_mpg": 17.0,
     "best_ppg": 8.9,
     "tier": "Bench",
+    "sim": 77.0
+   },
+   {
+    "name": "Brandon Ingram",
+    "college": "Duke",
+    "season": 2016,
+    "ht": "6'8\"",
+    "age": 18.8,
+    "line": "17.6 pts, 6.8 reb, 2.0 ast, 56 TS%",
+    "pick": 2,
+    "nba_g": 601,
+    "nba_ppg": 19.6,
+    "nba_mpg": 33.0,
+    "best_ppg": 24.8,
+    "tier": "Star",
     "sim": 77.0
    },
    {
@@ -2509,7 +2509,7 @@
     "nba_mpg": 33.8,
     "best_ppg": 28.1,
     "tier": "Star",
-    "sim": 73.0
+    "sim": 72.0
    },
    {
     "name": "Jose Alvarado",
@@ -2524,7 +2524,7 @@
     "nba_mpg": 19.1,
     "best_ppg": 10.3,
     "tier": "Rotation",
-    "sim": 73.0
+    "sim": 72.0
    }
   ]
  },
@@ -2608,7 +2608,7 @@
     "nba_mpg": 2.0,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 79.0
+    "sim": 80.0
    }
   ]
  },
@@ -2783,9 +2783,9 @@
  "Adonis Ratliff": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "9.1 pts, 4.0 reb, 1.1 ast, 63 TS%",
-  "games": 13,
-  "mpg": 17.8,
+  "season_line": "9.1 pts, 4.6 reb, 1.1 ast, 58 TS%",
+  "games": 14,
+  "mpg": 18.7,
   "comps": [
    {
     "name": "Jonathan Isaac",
@@ -2800,37 +2800,7 @@
     "nba_mpg": 19.0,
     "best_ppg": 9.3,
     "tier": "Rotation",
-    "sim": 78.0
-   },
-   {
-    "name": "Taylor Hendricks",
-    "college": "UCF",
-    "season": 2023,
-    "ht": "6'9\"",
-    "age": 19.6,
-    "line": "15.1 pts, 7.0 reb, 1.4 ast, 59 TS%",
-    "pick": null,
-    "nba_g": 119,
-    "nba_ppg": 7.5,
-    "nba_mpg": 19.7,
-    "best_ppg": 7.4,
-    "tier": "Bench",
-    "sim": 77.0
-   },
-   {
-    "name": "Tyler Lydon",
-    "college": "Syracuse",
-    "season": 2016,
-    "ht": "6'10\"",
-    "age": 20.2,
-    "line": "10.1 pts, 6.3 reb, 1.1 ast, 61 TS%",
-    "pick": 24,
-    "nba_g": 25,
-    "nba_ppg": 0.9,
-    "nba_mpg": 3.9,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 77.0
+    "sim": 81.0
    },
    {
     "name": "Jontay Porter",
@@ -2845,22 +2815,52 @@
     "nba_mpg": 11.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 77.0
+    "sim": 78.0
    },
    {
-    "name": "Thomas Bryant",
-    "college": "Indiana",
-    "season": 2017,
+    "name": "JT Thor",
+    "college": "Auburn",
+    "season": 2021,
     "ht": "6'9\"",
-    "age": 19.9,
-    "line": "12.5 pts, 6.6 reb, 1.4 ast, 61 TS%",
-    "pick": 42,
-    "nba_g": 438,
-    "nba_ppg": 8.1,
-    "nba_mpg": 16.2,
-    "best_ppg": 13.2,
+    "age": 18.8,
+    "line": "9.4 pts, 5.0 reb, 0.9 ast, 55 TS%",
+    "pick": 37,
+    "nba_g": 184,
+    "nba_ppg": 3.3,
+    "nba_mpg": 12.2,
+    "best_ppg": 3.8,
     "tier": "Bench",
+    "sim": 76.0
+   },
+   {
+    "name": "Tyler Lydon",
+    "college": "Syracuse",
+    "season": 2016,
+    "ht": "6'10\"",
+    "age": 20.2,
+    "line": "10.1 pts, 6.3 reb, 1.1 ast, 61 TS%",
+    "pick": 24,
+    "nba_g": 25,
+    "nba_ppg": 0.9,
+    "nba_mpg": 3.9,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 75.0
+   },
+   {
+    "name": "Taylor Hendricks",
+    "college": "UCF",
+    "season": 2023,
+    "ht": "6'9\"",
+    "age": 19.6,
+    "line": "15.1 pts, 7.0 reb, 1.4 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 119,
+    "nba_ppg": 7.5,
+    "nba_mpg": 19.7,
+    "best_ppg": 7.4,
+    "tier": "Bench",
+    "sim": 74.0
    }
   ]
  },
@@ -2884,7 +2884,7 @@
     "nba_mpg": 2.8,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 77.0
+    "sim": 76.0
    },
    {
     "name": "Tremont Waters",
@@ -2951,10 +2951,25 @@
  "Christian Collins": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "7.9 pts, 4.3 reb, 1.2 ast, 60 TS%",
-  "games": 10,
-  "mpg": 20.4,
+  "season_line": "7.8 pts, 4.5 reb, 1.2 ast, 57 TS%",
+  "games": 11,
+  "mpg": 20.6,
   "comps": [
+   {
+    "name": "Vic Law",
+    "college": "Northwestern",
+    "season": 2015,
+    "ht": "6'7\"",
+    "age": 19.5,
+    "line": "7.0 pts, 4.8 reb, 1.3 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 9,
+    "nba_ppg": 2.0,
+    "nba_mpg": 7.4,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 81.0
+   },
    {
     "name": "Isaiah Crawford",
     "college": "Louisiana Tech",
@@ -2971,19 +2986,34 @@
     "sim": 80.0
    },
    {
-    "name": "Thomas Bryant",
-    "college": "Indiana",
-    "season": 2017,
-    "ht": "6'9\"",
-    "age": 19.9,
-    "line": "12.5 pts, 6.6 reb, 1.4 ast, 61 TS%",
-    "pick": 42,
-    "nba_g": 438,
-    "nba_ppg": 8.1,
-    "nba_mpg": 16.2,
-    "best_ppg": 13.2,
-    "tier": "Bench",
+    "name": "Chuma Okeke",
+    "college": "Auburn",
+    "season": 2018,
+    "ht": "6'7\"",
+    "age": 19.8,
+    "line": "7.5 pts, 5.8 reb, 1.1 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 202,
+    "nba_ppg": 6.2,
+    "nba_mpg": 20.1,
+    "best_ppg": 8.6,
+    "tier": "Rotation",
     "sim": 80.0
+   },
+   {
+    "name": "Trendon Watford",
+    "college": "LSU",
+    "season": 2020,
+    "ht": "6'8\"",
+    "age": 19.6,
+    "line": "13.6 pts, 7.2 reb, 1.7 ast, 56 TS%",
+    "pick": null,
+    "nba_g": 284,
+    "nba_ppg": 7.5,
+    "nba_mpg": 17.2,
+    "best_ppg": 10.5,
+    "tier": "Bench",
+    "sim": 79.0
    },
    {
     "name": "Robert Woodard II",
@@ -2996,36 +3026,6 @@
     "nba_g": 25,
     "nba_ppg": 1.1,
     "nba_mpg": 3.5,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 79.0
-   },
-   {
-    "name": "Kessler Edwards",
-    "college": "Pepperdine",
-    "season": 2020,
-    "ht": "6'8\"",
-    "age": 19.9,
-    "line": "13.8 pts, 7.5 reb, 1.3 ast, 61 TS%",
-    "pick": 44,
-    "nba_g": 176,
-    "nba_ppg": 3.7,
-    "nba_mpg": 13.0,
-    "best_ppg": 5.6,
-    "tier": "Bench",
-    "sim": 79.0
-   },
-   {
-    "name": "Vic Law",
-    "college": "Northwestern",
-    "season": 2015,
-    "ht": "6'7\"",
-    "age": 19.5,
-    "line": "7.0 pts, 4.8 reb, 1.3 ast, 51 TS%",
-    "pick": null,
-    "nba_g": 9,
-    "nba_ppg": 2.0,
-    "nba_mpg": 7.4,
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 79.0
@@ -3102,10 +3102,10 @@
    {
     "name": "Nathan Knight",
     "college": "William & Mary",
-    "season": 2018,
+    "season": 2019,
     "ht": "6'8\"",
-    "age": 20.8,
-    "line": "18.5 pts, 7.3 reb, 2.2 ast, 65 TS%",
+    "age": 21.8,
+    "line": "21.0 pts, 8.6 reb, 3.5 ast, 64 TS%",
     "pick": null,
     "nba_g": 116,
     "nba_ppg": 3.5,
@@ -3203,9 +3203,9 @@
  "Jordan Scott": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "10.5 pts, 5.4 reb, 2.1 ast, 60 TS%",
-  "games": 11,
-  "mpg": 27.4,
+  "season_line": "11.3 pts, 5.1 reb, 2.2 ast, 64 TS%",
+  "games": 12,
+  "mpg": 27.2,
   "comps": [
    {
     "name": "Miles Norris",
@@ -3220,37 +3220,7 @@
     "nba_mpg": 11.7,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 84.0
-   },
-   {
-    "name": "Keita Bates-Diop",
-    "college": "Ohio State",
-    "season": 2016,
-    "ht": "6'8\"",
-    "age": 20.4,
-    "line": "11.6 pts, 6.4 reb, 1.1 ast, 55 TS%",
-    "pick": 48,
-    "nba_g": 287,
-    "nba_ppg": 5.9,
-    "nba_mpg": 16.1,
-    "best_ppg": 9.8,
-    "tier": "Bench",
-    "sim": 82.0
-   },
-   {
-    "name": "Jalen Slawson",
-    "college": "Furman",
-    "season": 2020,
-    "ht": "6'7\"",
-    "age": 20.7,
-    "line": "6.9 pts, 5.1 reb, 1.5 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 42,
-    "nba_ppg": 4.4,
-    "nba_mpg": 14.6,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 81.0
+    "sim": 83.0
    },
    {
     "name": "Dylan Windler",
@@ -3268,19 +3238,49 @@
     "sim": 81.0
    },
    {
-    "name": "Jarace Walker",
-    "college": "Houston",
-    "season": 2023,
-    "ht": "6'7\"",
-    "age": 19.8,
-    "line": "11.2 pts, 6.8 reb, 1.8 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 223,
-    "nba_ppg": 7.2,
-    "nba_mpg": 17.8,
-    "best_ppg": 11.6,
+    "name": "Kessler Edwards",
+    "college": "Pepperdine",
+    "season": 2020,
+    "ht": "6'8\"",
+    "age": 19.9,
+    "line": "13.8 pts, 7.5 reb, 1.3 ast, 61 TS%",
+    "pick": 44,
+    "nba_g": 176,
+    "nba_ppg": 3.7,
+    "nba_mpg": 13.0,
+    "best_ppg": 5.6,
     "tier": "Bench",
     "sim": 80.0
+   },
+   {
+    "name": "Devin Vassell",
+    "college": "Florida State",
+    "season": 2020,
+    "ht": "6'5\"",
+    "age": 19.8,
+    "line": "12.7 pts, 5.1 reb, 1.6 ast, 59 TS%",
+    "pick": 11,
+    "nba_g": 414,
+    "nba_ppg": 14.0,
+    "nba_mpg": 28.8,
+    "best_ppg": 19.5,
+    "tier": "Starter",
+    "sim": 79.0
+   },
+   {
+    "name": "Isaiah Livers",
+    "college": "Michigan",
+    "season": 2019,
+    "ht": "6'6\"",
+    "age": 20.9,
+    "line": "7.9 pts, 3.9 reb, 0.7 ast, 64 TS%",
+    "pick": 42,
+    "nba_g": 130,
+    "nba_ppg": 5.0,
+    "nba_mpg": 18.5,
+    "best_ppg": 6.7,
+    "tier": "Bench",
+    "sim": 78.0
    }
   ]
  },
@@ -3376,21 +3376,6 @@
   "mpg": 32.1,
   "comps": [
    {
-    "name": "Damion Baugh",
-    "college": "TCU",
-    "season": 2023,
-    "ht": "6'4\"",
-    "age": 22.9,
-    "line": "12.6 pts, 4.7 reb, 5.8 ast, 53 TS%",
-    "pick": null,
-    "nba_g": 15,
-    "nba_ppg": 7.3,
-    "nba_mpg": 24.7,
-    "best_ppg": null,
-    "tier": "Early career",
-    "sim": 83.0
-   },
-   {
     "name": "Reece Beekman",
     "college": "Virginia",
     "season": 2024,
@@ -3401,6 +3386,21 @@
     "nba_g": 36,
     "nba_ppg": 2.6,
     "nba_mpg": 13.2,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 83.0
+   },
+   {
+    "name": "Damion Baugh",
+    "college": "TCU",
+    "season": 2023,
+    "ht": "6'4\"",
+    "age": 22.9,
+    "line": "12.6 pts, 4.7 reb, 5.8 ast, 53 TS%",
+    "pick": null,
+    "nba_g": 15,
+    "nba_ppg": 7.3,
+    "nba_mpg": 24.7,
     "best_ppg": null,
     "tier": "Early career",
     "sim": 83.0
@@ -3532,16 +3532,16 @@
     "nba_mpg": 18.3,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 74.0
+    "sim": 73.0
    }
   ]
  },
  "Jeremy Fears Jr.": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "16.6 pts, 2.8 reb, 9.3 ast, 70 TS%",
-  "games": 12,
-  "mpg": 30.1,
+  "season_line": "16.4 pts, 2.6 reb, 9.4 ast, 70 TS%",
+  "games": 13,
+  "mpg": 29.8,
   "comps": [
    {
     "name": "Cassius Winston",
@@ -3556,7 +3556,7 @@
     "nba_mpg": 4.9,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 62.0
+    "sim": 63.0
    },
    {
     "name": "Tyler Kolek",
@@ -3571,7 +3571,7 @@
     "nba_mpg": 10.1,
     "best_ppg": 4.6,
     "tier": "Early career",
-    "sim": 60.0
+    "sim": 63.0
    },
    {
     "name": "Justin Robinson",
@@ -3586,7 +3586,7 @@
     "nba_mpg": 10.2,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 59.0
+    "sim": 60.0
    },
    {
     "name": "Jaylen Adams",
@@ -3604,18 +3604,18 @@
     "sim": 57.0
    },
    {
-    "name": "Jared Harper",
-    "college": "Auburn",
-    "season": 2018,
+    "name": "Yuri Collins",
+    "college": "Saint Louis",
+    "season": 2023,
     "ht": "6'0\"",
-    "age": 20.8,
-    "line": "13.2 pts, 2.4 reb, 5.4 ast, 57 TS%",
+    "age": 22.3,
+    "line": "11.2 pts, 3.3 reb, 10.1 ast, 52 TS%",
     "pick": null,
-    "nba_g": 16,
-    "nba_ppg": 2.6,
-    "nba_mpg": 4.1,
+    "nba_g": 2,
+    "nba_ppg": 1.0,
+    "nba_mpg": 8.0,
     "best_ppg": null,
-    "tier": "Fringe",
+    "tier": "Early career",
     "sim": 56.0
    }
   ]
@@ -3685,7 +3685,7 @@
     "nba_mpg": 7.7,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 71.0
+    "sim": 70.0
    },
    {
     "name": "Jericho Sims",
@@ -3727,21 +3727,6 @@
     "sim": 71.0
    },
    {
-    "name": "Isaiah Mobley",
-    "college": "USC",
-    "season": 2022,
-    "ht": "6'8\"",
-    "age": 22.7,
-    "line": "14.2 pts, 8.3 reb, 3.3 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 22,
-    "nba_ppg": 2.7,
-    "nba_mpg": 7.9,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 70.0
-   },
-   {
     "name": "Tosan Evbuomwan",
     "college": "Princeton",
     "season": 2023,
@@ -3752,6 +3737,21 @@
     "nba_g": 50,
     "nba_ppg": 7.4,
     "nba_mpg": 20.8,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 69.0
+   },
+   {
+    "name": "Isaiah Mobley",
+    "college": "USC",
+    "season": 2022,
+    "ht": "6'8\"",
+    "age": 22.7,
+    "line": "14.2 pts, 8.3 reb, 3.3 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 22,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.9,
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 69.0
@@ -3875,9 +3875,9 @@
  "Milan Momcilovic": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "14.8 pts, 4.2 reb, 1.9 ast, 62 TS%",
-  "games": 12,
-  "mpg": 33.9,
+  "season_line": "14.8 pts, 4.2 reb, 2.2 ast, 61 TS%",
+  "games": 13,
+  "mpg": 34.2,
   "comps": [
    {
     "name": "Alex Ducas",
@@ -3922,22 +3922,7 @@
     "nba_mpg": 8.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 83.0
-   },
-   {
-    "name": "Sean McDermott",
-    "college": "Butler",
-    "season": 2019,
-    "ht": "6'6\"",
-    "age": 22.6,
-    "line": "9.5 pts, 3.9 reb, 0.5 ast, 61 TS%",
-    "pick": null,
-    "nba_g": 18,
-    "nba_ppg": 2.2,
-    "nba_mpg": 8.8,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 80.0
+    "sim": 82.0
    },
    {
     "name": "Aleem Ford",
@@ -3953,15 +3938,30 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 80.0
+   },
+   {
+    "name": "Sean McDermott",
+    "college": "Butler",
+    "season": 2019,
+    "ht": "6'6\"",
+    "age": 22.6,
+    "line": "9.5 pts, 3.9 reb, 0.5 ast, 61 TS%",
+    "pick": null,
+    "nba_g": 18,
+    "nba_ppg": 2.2,
+    "nba_mpg": 8.8,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 80.0
    }
   ]
  },
  "Anthony Thompson": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "5.5 pts, 3.6 reb, 0.3 ast, 47 TS%",
-  "games": 13,
-  "mpg": 17.7,
+  "season_line": "6.0 pts, 3.9 reb, 0.3 ast, 49 TS%",
+  "games": 14,
+  "mpg": 18.4,
   "comps": [
    {
     "name": "Kevin Hervey",
@@ -3979,21 +3979,6 @@
     "sim": 80.0
    },
    {
-    "name": "Micah Potter",
-    "college": "Ohio State",
-    "season": 2017,
-    "ht": "6'9\"",
-    "age": 19.2,
-    "line": "4.1 pts, 3.1 reb, 0.3 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 123,
-    "nba_ppg": 6.1,
-    "nba_mpg": 16.1,
-    "best_ppg": 9.7,
-    "tier": "Bench",
-    "sim": 80.0
-   },
-   {
     "name": "Kessler Edwards",
     "college": "Pepperdine",
     "season": 2019,
@@ -4006,22 +3991,7 @@
     "nba_mpg": 13.0,
     "best_ppg": 5.6,
     "tier": "Bench",
-    "sim": 78.0
-   },
-   {
-    "name": "Dean Wade",
-    "college": "Kansas State",
-    "season": 2016,
-    "ht": "6'9\"",
-    "age": 19.6,
-    "line": "9.7 pts, 5.0 reb, 1.1 ast, 52 TS%",
-    "pick": null,
-    "nba_g": 389,
-    "nba_ppg": 5.1,
-    "nba_mpg": 20.2,
-    "best_ppg": 6.0,
-    "tier": "Rotation",
-    "sim": 76.0
+    "sim": 80.0
    },
    {
     "name": "Franz Wagner",
@@ -4036,7 +4006,37 @@
     "nba_mpg": 32.5,
     "best_ppg": 24.1,
     "tier": "Star",
-    "sim": 76.0
+    "sim": 79.0
+   },
+   {
+    "name": "Micah Potter",
+    "college": "Ohio State",
+    "season": 2017,
+    "ht": "6'9\"",
+    "age": 19.2,
+    "line": "4.1 pts, 3.1 reb, 0.3 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 123,
+    "nba_ppg": 6.1,
+    "nba_mpg": 16.1,
+    "best_ppg": 9.7,
+    "tier": "Bench",
+    "sim": 78.0
+   },
+   {
+    "name": "Vic Law",
+    "college": "Northwestern",
+    "season": 2015,
+    "ht": "6'7\"",
+    "age": 19.5,
+    "line": "7.0 pts, 4.8 reb, 1.3 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 9,
+    "nba_ppg": 2.0,
+    "nba_mpg": 7.4,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 75.0
    }
   ]
  },
@@ -4105,7 +4105,7 @@
     "nba_mpg": 17.0,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 76.0
+    "sim": 75.0
    },
    {
     "name": "Isaiah Roby",
@@ -4204,7 +4204,7 @@
     "nba_mpg": 27.2,
     "best_ppg": 17.7,
     "tier": "Starter",
-    "sim": 78.0
+    "sim": 77.0
    }
   ]
  },
@@ -4246,21 +4246,6 @@
     "sim": 81.0
    },
    {
-    "name": "Oshae Brissett",
-    "college": "Syracuse",
-    "season": 2019,
-    "ht": "6'7\"",
-    "age": 21.0,
-    "line": "12.4 pts, 7.5 reb, 1.8 ast, 48 TS%",
-    "pick": null,
-    "nba_g": 242,
-    "nba_ppg": 6.4,
-    "nba_mpg": 17.1,
-    "best_ppg": 9.1,
-    "tier": "Bench",
-    "sim": 80.0
-   },
-   {
     "name": "Kevin McCullar Jr.",
     "college": "Texas Tech",
     "season": 2022,
@@ -4276,18 +4261,33 @@
     "sim": 80.0
    },
    {
-    "name": "Braxton Key",
-    "college": "Alabama",
-    "season": 2018,
-    "ht": "6'8\"",
-    "age": 21.4,
-    "line": "7.0 pts, 5.3 reb, 1.8 ast, 50 TS%",
+    "name": "Oshae Brissett",
+    "college": "Syracuse",
+    "season": 2019,
+    "ht": "6'7\"",
+    "age": 21.0,
+    "line": "12.4 pts, 7.5 reb, 1.8 ast, 48 TS%",
     "pick": null,
-    "nba_g": 41,
-    "nba_ppg": 2.7,
-    "nba_mpg": 7.3,
-    "best_ppg": null,
-    "tier": "Fringe",
+    "nba_g": 242,
+    "nba_ppg": 6.4,
+    "nba_mpg": 17.1,
+    "best_ppg": 9.1,
+    "tier": "Bench",
+    "sim": 80.0
+   },
+   {
+    "name": "Trendon Watford",
+    "college": "LSU",
+    "season": 2021,
+    "ht": "6'8\"",
+    "age": 20.6,
+    "line": "16.3 pts, 7.4 reb, 2.9 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 284,
+    "nba_ppg": 7.5,
+    "nba_mpg": 17.2,
+    "best_ppg": 10.5,
+    "tier": "Bench",
     "sim": 78.0
    }
   ]
@@ -4864,7 +4864,7 @@
     "nba_mpg": 19.6,
     "best_ppg": 8.8,
     "tier": "Rotation",
-    "sim": 75.0
+    "sim": 74.0
    },
    {
     "name": "Talen Horton-Tucker",
@@ -5032,7 +5032,7 @@
     "nba_mpg": 17.0,
     "best_ppg": 10.3,
     "tier": "Bench",
-    "sim": 77.0
+    "sim": 76.0
    },
    {
     "name": "Kevin Porter Jr.",
@@ -5173,6 +5173,21 @@
     "sim": 71.0
    },
    {
+    "name": "Kel'el Ware",
+    "college": "Oregon",
+    "season": 2023,
+    "ht": "7'0\"",
+    "age": 19.2,
+    "line": "6.6 pts, 4.1 reb, 0.5 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 170,
+    "nba_ppg": 10.1,
+    "nba_mpg": 22.0,
+    "best_ppg": 11.1,
+    "tier": "Early career",
+    "sim": 71.0
+   },
+   {
     "name": "Chimezie Metu",
     "college": "USC",
     "season": 2016,
@@ -5188,21 +5203,6 @@
     "sim": 71.0
    },
    {
-    "name": "Kel'el Ware",
-    "college": "Oregon",
-    "season": 2023,
-    "ht": "7'0\"",
-    "age": 19.2,
-    "line": "6.6 pts, 4.1 reb, 0.5 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 170,
-    "nba_ppg": 10.1,
-    "nba_mpg": 22.0,
-    "best_ppg": 11.1,
-    "tier": "Early career",
-    "sim": 71.0
-   },
-   {
     "name": "Mo Bamba",
     "college": "Texas",
     "season": 2018,
@@ -5215,7 +5215,7 @@
     "nba_mpg": 16.8,
     "best_ppg": 10.6,
     "tier": "Bench",
-    "sim": 70.0
+    "sim": 71.0
    }
   ]
  },
@@ -5226,6 +5226,21 @@
   "games": 13,
   "mpg": 13.5,
   "comps": [
+   {
+    "name": "Kel'el Ware",
+    "college": "Oregon",
+    "season": 2023,
+    "ht": "7'0\"",
+    "age": 19.2,
+    "line": "6.6 pts, 4.1 reb, 0.5 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 170,
+    "nba_ppg": 10.1,
+    "nba_mpg": 22.0,
+    "best_ppg": 11.1,
+    "tier": "Early career",
+    "sim": 70.0
+   },
    {
     "name": "John Butler Jr.",
     "college": "Florida State",
@@ -5239,21 +5254,6 @@
     "nba_mpg": 11.7,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 69.0
-   },
-   {
-    "name": "Kel'el Ware",
-    "college": "Oregon",
-    "season": 2023,
-    "ht": "7'0\"",
-    "age": 19.2,
-    "line": "6.6 pts, 4.1 reb, 0.5 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 170,
-    "nba_ppg": 10.1,
-    "nba_mpg": 22.0,
-    "best_ppg": 11.1,
-    "tier": "Early career",
     "sim": 69.0
    },
    {
@@ -5306,9 +5306,9 @@
  "Paul McNeil": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "19.7 pts, 4.8 reb, 2.3 ast, 67 TS%",
-  "games": 13,
-  "mpg": 33.7,
+  "season_line": "20.4 pts, 4.9 reb, 2.4 ast, 68 TS%",
+  "games": 14,
+  "mpg": 33.6,
   "comps": [
    {
     "name": "Luke Kennard",
@@ -5356,21 +5356,6 @@
     "sim": 81.0
    },
    {
-    "name": "Tyler Hall",
-    "college": "Montana State",
-    "season": 2018,
-    "ht": "6'5\"",
-    "age": 21.2,
-    "line": "17.5 pts, 3.7 reb, 2.8 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 1,
-    "nba_ppg": 0.0,
-    "nba_mpg": 2.0,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 80.0
-   },
-   {
     "name": "Tyler Dorsey",
     "college": "Oregon",
     "season": 2017,
@@ -5384,31 +5369,31 @@
     "best_ppg": 7.2,
     "tier": "Bench",
     "sim": 80.0
+   },
+   {
+    "name": "Tyler Hall",
+    "college": "Montana State",
+    "season": 2018,
+    "ht": "6'5\"",
+    "age": 21.2,
+    "line": "17.5 pts, 3.7 reb, 2.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 1,
+    "nba_ppg": 0.0,
+    "nba_mpg": 2.0,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 79.0
    }
   ]
  },
  "John Mobley Jr.": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "20.8 pts, 2.5 reb, 5.4 ast, 71 TS%",
-  "games": 13,
-  "mpg": 33.1,
+  "season_line": "19.9 pts, 2.3 reb, 5.3 ast, 70 TS%",
+  "games": 14,
+  "mpg": 32.6,
   "comps": [
-   {
-    "name": "Jalen Brunson",
-    "college": "Villanova",
-    "season": 2018,
-    "ht": "6'2\"",
-    "age": 21.8,
-    "line": "18.9 pts, 3.0 reb, 4.6 ast, 64 TS%",
-    "pick": 33,
-    "nba_g": 673,
-    "nba_ppg": 20.2,
-    "nba_mpg": 30.8,
-    "best_ppg": 29.1,
-    "tier": "Star",
-    "sim": 84.0
-   },
    {
     "name": "Jalen Crutcher",
     "college": "Dayton",
@@ -5422,6 +5407,21 @@
     "nba_mpg": 3.0,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 85.0
+   },
+   {
+    "name": "Jalen Brunson",
+    "college": "Villanova",
+    "season": 2018,
+    "ht": "6'2\"",
+    "age": 21.8,
+    "line": "18.9 pts, 3.0 reb, 4.6 ast, 64 TS%",
+    "pick": 33,
+    "nba_g": 673,
+    "nba_ppg": 20.2,
+    "nba_mpg": 30.8,
+    "best_ppg": 29.1,
+    "tier": "Star",
     "sim": 84.0
    },
    {
@@ -5455,18 +5455,18 @@
     "sim": 77.0
    },
    {
-    "name": "Grayson Allen",
-    "college": "Duke",
-    "season": 2016,
-    "ht": "6'3\"",
-    "age": 20.7,
-    "line": "21.4 pts, 4.5 reb, 3.5 ast, 62 TS%",
-    "pick": 21,
-    "nba_g": 497,
-    "nba_ppg": 11.1,
-    "nba_mpg": 25.7,
-    "best_ppg": 16.2,
-    "tier": "Starter",
+    "name": "Landry Shamet",
+    "college": "Wichita State",
+    "season": 2018,
+    "ht": "6'5\"",
+    "age": 21.3,
+    "line": "14.9 pts, 3.2 reb, 5.2 ast, 66 TS%",
+    "pick": 26,
+    "nba_g": 553,
+    "nba_ppg": 8.0,
+    "nba_mpg": 20.9,
+    "best_ppg": 9.0,
+    "tier": "Rotation",
     "sim": 76.0
    }
   ]
@@ -5581,6 +5581,21 @@
     "sim": 83.0
    },
    {
+    "name": "Miles Bridges",
+    "college": "Michigan State",
+    "season": 2017,
+    "ht": "6'7\"",
+    "age": 19.3,
+    "line": "16.9 pts, 8.3 reb, 2.1 ast, 58 TS%",
+    "pick": 12,
+    "nba_g": 525,
+    "nba_ppg": 15.8,
+    "nba_mpg": 30.8,
+    "best_ppg": 21.0,
+    "tier": "Starter",
+    "sim": 76.0
+   },
+   {
     "name": "Isaiah Crawford",
     "college": "Louisiana Tech",
     "season": 2021,
@@ -5611,21 +5626,6 @@
     "sim": 76.0
    },
    {
-    "name": "Miles Bridges",
-    "college": "Michigan State",
-    "season": 2017,
-    "ht": "6'7\"",
-    "age": 19.3,
-    "line": "16.9 pts, 8.3 reb, 2.1 ast, 58 TS%",
-    "pick": 12,
-    "nba_g": 525,
-    "nba_ppg": 15.8,
-    "nba_mpg": 30.8,
-    "best_ppg": 21.0,
-    "tier": "Starter",
-    "sim": 76.0
-   },
-   {
     "name": "Dexter Dennis",
     "college": "Wichita State",
     "season": 2019,
@@ -5638,16 +5638,16 @@
     "nba_mpg": 7.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 76.0
+    "sim": 75.0
    }
   ]
  },
  "Marcus Johnson": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "14.1 pts, 2.6 reb, 2.4 ast, 58 TS%",
-  "games": 11,
-  "mpg": 27.7,
+  "season_line": "14.6 pts, 2.8 reb, 2.5 ast, 60 TS%",
+  "games": 12,
+  "mpg": 27.5,
   "comps": [
    {
     "name": "Frank Jackson",
@@ -5662,22 +5662,37 @@
     "nba_mpg": 18.1,
     "best_ppg": 10.6,
     "tier": "Rotation",
-    "sim": 82.0
+    "sim": 81.0
    },
    {
-    "name": "Nick Smith Jr.",
-    "college": "Arkansas",
-    "season": 2023,
-    "ht": "6'2\"",
-    "age": 19.2,
-    "line": "12.5 pts, 1.6 reb, 1.7 ast, 48 TS%",
+    "name": "Devon Dotson",
+    "college": "Kansas",
+    "season": 2019,
+    "ht": "6'1\"",
+    "age": 19.9,
+    "line": "12.3 pts, 3.7 reb, 3.5 ast, 60 TS%",
     "pick": null,
-    "nba_g": 146,
-    "nba_ppg": 7.5,
-    "nba_mpg": 17.0,
-    "best_ppg": 9.8,
-    "tier": "Bench",
-    "sim": 80.0
+    "nba_g": 28,
+    "nba_ppg": 2.0,
+    "nba_mpg": 6.7,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 79.0
+   },
+   {
+    "name": "Jahmi'us Ramsey",
+    "college": "Texas Tech",
+    "season": 2020,
+    "ht": "6'3\"",
+    "age": 19.0,
+    "line": "15.0 pts, 4.0 reb, 2.2 ast, 55 TS%",
+    "pick": 43,
+    "nba_g": 39,
+    "nba_ppg": 3.8,
+    "nba_mpg": 8.9,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 78.0
    },
    {
     "name": "Miles McBride",
@@ -5692,22 +5707,7 @@
     "nba_mpg": 18.8,
     "best_ppg": 10.0,
     "tier": "Rotation",
-    "sim": 80.0
-   },
-   {
-    "name": "Tyrese Maxey",
-    "college": "Kentucky",
-    "season": 2020,
-    "ht": "6'2\"",
-    "age": 19.6,
-    "line": "14.0 pts, 4.3 reb, 3.2 ast, 54 TS%",
-    "pick": 21,
-    "nba_g": 466,
-    "nba_ppg": 21.0,
-    "nba_mpg": 33.3,
-    "best_ppg": 26.9,
-    "tier": "Star",
-    "sim": 79.0
+    "sim": 78.0
    },
    {
     "name": "Saben Lee",
@@ -5722,7 +5722,7 @@
     "nba_mpg": 14.5,
     "best_ppg": 5.6,
     "tier": "Bench",
-    "sim": 79.0
+    "sim": 78.0
    }
   ]
  },
@@ -5962,18 +5962,18 @@
     "sim": 75.0
    },
    {
-    "name": "Ivan Rabb",
-    "college": "California",
-    "season": 2016,
+    "name": "Drew Timme",
+    "college": "Gonzaga",
+    "season": 2020,
     "ht": "6'10\"",
-    "age": 19.4,
-    "line": "12.5 pts, 8.4 reb, 0.9 ast, 64 TS%",
-    "pick": 35,
-    "nba_g": 84,
-    "nba_ppg": 5.8,
-    "nba_mpg": 14.8,
-    "best_ppg": 5.8,
-    "tier": "Bench",
+    "age": 19.8,
+    "line": "9.8 pts, 5.4 reb, 1.3 ast, 64 TS%",
+    "pick": null,
+    "nba_g": 35,
+    "nba_ppg": 5.7,
+    "nba_mpg": 14.0,
+    "best_ppg": null,
+    "tier": "Early career",
     "sim": 73.0
    }
   ]
@@ -6152,9 +6152,9 @@
  "Jasiah Jervis": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "9.1 pts, 3.1 reb, 1.3 ast, 53 TS%",
-  "games": 12,
-  "mpg": 23.9,
+  "season_line": "9.5 pts, 2.9 reb, 1.5 ast, 55 TS%",
+  "games": 13,
+  "mpg": 23.6,
   "comps": [
    {
     "name": "Lonnie Walker IV",
@@ -6184,6 +6184,21 @@
     "nba_mpg": 23.4,
     "best_ppg": 20.3,
     "tier": "Starter",
+    "sim": 86.0
+   },
+   {
+    "name": "Malik Newman",
+    "college": "Mississippi State",
+    "season": 2016,
+    "ht": "6'3\"",
+    "age": 19.3,
+    "line": "11.1 pts, 2.7 reb, 2.1 ast, 53 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 5.0,
+    "nba_mpg": 6.0,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 85.0
    },
    {
@@ -6202,21 +6217,6 @@
     "sim": 84.0
    },
    {
-    "name": "Joshua Primo",
-    "college": "Alabama",
-    "season": 2021,
-    "ht": "6'4\"",
-    "age": 18.5,
-    "line": "8.1 pts, 3.4 reb, 0.8 ast, 57 TS%",
-    "pick": 12,
-    "nba_g": 57,
-    "nba_ppg": 5.6,
-    "nba_mpg": 18.9,
-    "best_ppg": 5.6,
-    "tier": "Fringe",
-    "sim": 83.0
-   },
-   {
     "name": "Buddy Boeheim",
     "college": "Syracuse",
     "season": 2019,
@@ -6229,7 +6229,7 @@
     "nba_mpg": 7.9,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 83.0
+    "sim": 84.0
    }
   ]
  },
@@ -6254,21 +6254,6 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 83.0
-   },
-   {
-    "name": "Mouhamed Gueye",
-    "college": "Washington State",
-    "season": 2022,
-    "ht": "6'11\"",
-    "age": 19.6,
-    "line": "7.4 pts, 5.2 reb, 0.5 ast, 51 TS%",
-    "pick": null,
-    "nba_g": 125,
-    "nba_ppg": 4.7,
-    "nba_mpg": 15.0,
-    "best_ppg": 4.2,
-    "tier": "Bench",
-    "sim": 77.0
    },
    {
     "name": "Chimezie Metu",
@@ -6297,6 +6282,21 @@
     "nba_ppg": 3.5,
     "nba_mpg": 10.1,
     "best_ppg": 5.0,
+    "tier": "Bench",
+    "sim": 77.0
+   },
+   {
+    "name": "Mouhamed Gueye",
+    "college": "Washington State",
+    "season": 2022,
+    "ht": "6'11\"",
+    "age": 19.6,
+    "line": "7.4 pts, 5.2 reb, 0.5 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 125,
+    "nba_ppg": 4.7,
+    "nba_mpg": 15.0,
+    "best_ppg": 4.2,
     "tier": "Bench",
     "sim": 77.0
    },
@@ -6451,7 +6451,7 @@
     "nba_mpg": 30.6,
     "best_ppg": 13.0,
     "tier": "Rotation",
-    "sim": 77.0
+    "sim": 76.0
    },
    {
     "name": "Jamal Cain",
@@ -6508,7 +6508,7 @@
     "nba_mpg": 17.2,
     "best_ppg": 10.5,
     "tier": "Bench",
-    "sim": 84.0
+    "sim": 83.0
    },
    {
     "name": "Rui Hachimura",
@@ -6575,9 +6575,9 @@
  "Miikka Muurinen": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "7.9 pts, 3.9 reb, 1.0 ast, 52 TS%",
-  "games": 12,
-  "mpg": 18.2,
+  "season_line": "7.4 pts, 3.9 reb, 1.0 ast, 52 TS%",
+  "games": 13,
+  "mpg": 17.5,
   "comps": [
    {
     "name": "Jaden McDaniels",
@@ -6592,7 +6592,7 @@
     "nba_mpg": 29.6,
     "best_ppg": 15.1,
     "tier": "Starter",
-    "sim": 75.0
+    "sim": 74.0
    },
    {
     "name": "Orlando Robinson",
@@ -6625,21 +6625,6 @@
     "sim": 71.0
    },
    {
-    "name": "Ziaire Williams",
-    "college": "Stanford",
-    "season": 2021,
-    "ht": "6'9\"",
-    "age": 19.8,
-    "line": "10.7 pts, 4.5 reb, 2.2 ast, 48 TS%",
-    "pick": 10,
-    "nba_g": 298,
-    "nba_ppg": 8.6,
-    "nba_mpg": 21.3,
-    "best_ppg": 10.2,
-    "tier": "Rotation",
-    "sim": 71.0
-   },
-   {
     "name": "Kyle Filipowski",
     "college": "Duke",
     "season": 2023,
@@ -6652,7 +6637,22 @@
     "nba_mpg": 21.2,
     "best_ppg": 11.4,
     "tier": "Early career",
-    "sim": 71.0
+    "sim": 70.0
+   },
+   {
+    "name": "Ziaire Williams",
+    "college": "Stanford",
+    "season": 2021,
+    "ht": "6'9\"",
+    "age": 19.8,
+    "line": "10.7 pts, 4.5 reb, 2.2 ast, 48 TS%",
+    "pick": 10,
+    "nba_g": 298,
+    "nba_ppg": 8.6,
+    "nba_mpg": 21.3,
+    "best_ppg": 10.2,
+    "tier": "Rotation",
+    "sim": 70.0
    }
   ]
  },
@@ -6676,7 +6676,7 @@
     "nba_mpg": 30.6,
     "best_ppg": 20.0,
     "tier": "Starter",
-    "sim": 70.0
+    "sim": 69.0
    },
    {
     "name": "Jakob Poeltl",
@@ -6694,21 +6694,6 @@
     "sim": 68.0
    },
    {
-    "name": "Ivan Rabb",
-    "college": "California",
-    "season": 2017,
-    "ht": "6'10\"",
-    "age": 20.4,
-    "line": "14.0 pts, 10.5 reb, 1.5 ast, 55 TS%",
-    "pick": 35,
-    "nba_g": 84,
-    "nba_ppg": 5.8,
-    "nba_mpg": 14.8,
-    "best_ppg": 5.8,
-    "tier": "Bench",
-    "sim": 67.0
-   },
-   {
     "name": "Olivier Sarr",
     "college": "Wake Forest",
     "season": 2020,
@@ -6722,6 +6707,21 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 67.0
+   },
+   {
+    "name": "Ivan Rabb",
+    "college": "California",
+    "season": 2017,
+    "ht": "6'10\"",
+    "age": 20.4,
+    "line": "14.0 pts, 10.5 reb, 1.5 ast, 55 TS%",
+    "pick": 35,
+    "nba_g": 84,
+    "nba_ppg": 5.8,
+    "nba_mpg": 14.8,
+    "best_ppg": 5.8,
+    "tier": "Bench",
+    "sim": 66.0
    },
    {
     "name": "Filip Petrusev",
@@ -6740,11 +6740,95 @@
    }
   ]
  },
+ "Joe Philon III": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "7.4 pts, 4.2 reb, 0.7 ast, 67 TS%",
+  "games": 13,
+  "mpg": 20.6,
+  "comps": [
+   {
+    "name": "OG Anunoby",
+    "college": "Indiana",
+    "season": 2016,
+    "ht": "6'7\"",
+    "age": 18.9,
+    "line": "4.9 pts, 2.6 reb, 0.5 ast, 61 TS%",
+    "pick": 23,
+    "nba_g": 650,
+    "nba_ppg": 13.6,
+    "nba_mpg": 31.1,
+    "best_ppg": 17.7,
+    "tier": "Starter",
+    "sim": 79.0
+   },
+   {
+    "name": "Ray Spalding",
+    "college": "Louisville",
+    "season": 2016,
+    "ht": "6'9\"",
+    "age": 19.3,
+    "line": "5.6 pts, 4.3 reb, 0.5 ast, 56 TS%",
+    "pick": 56,
+    "nba_g": 16,
+    "nba_ppg": 3.6,
+    "nba_mpg": 10.4,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 76.0
+   },
+   {
+    "name": "Kevin McCullar Jr.",
+    "college": "Texas Tech",
+    "season": 2020,
+    "ht": "6'6\"",
+    "age": 19.3,
+    "line": "6.0 pts, 3.2 reb, 0.7 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 23,
+    "nba_ppg": 2.4,
+    "nba_mpg": 8.0,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 74.0
+   },
+   {
+    "name": "Killian Tillie",
+    "college": "Gonzaga",
+    "season": 2017,
+    "ht": "6'9\"",
+    "age": 19.3,
+    "line": "4.2 pts, 3.2 reb, 0.6 ast, 63 TS%",
+    "pick": null,
+    "nba_g": 53,
+    "nba_ppg": 3.3,
+    "nba_mpg": 12.1,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 72.0
+   },
+   {
+    "name": "Jamal Cain",
+    "college": "Marquette",
+    "season": 2018,
+    "ht": "6'7\"",
+    "age": 19.3,
+    "line": "4.6 pts, 3.4 reb, 0.6 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 140,
+    "nba_ppg": 5.2,
+    "nba_mpg": 13.4,
+    "best_ppg": 5.7,
+    "tier": "Bench",
+    "sim": 70.0
+   }
+  ]
+ },
  "Darius Ratliff": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "7.0 pts, 4.7 reb, 0.9 ast, 63 TS%",
-  "games": 13,
+  "season_line": "7.2 pts, 4.7 reb, 0.9 ast, 64 TS%",
+  "games": 14,
   "mpg": 19.5,
   "comps": [
    {
@@ -6763,6 +6847,21 @@
     "sim": 74.0
    },
    {
+    "name": "Jonathan Isaac",
+    "college": "Florida State",
+    "season": 2017,
+    "ht": "6'10\"",
+    "age": 19.7,
+    "line": "12.0 pts, 7.8 reb, 1.2 ast, 62 TS%",
+    "pick": 6,
+    "nba_g": 343,
+    "nba_ppg": 6.8,
+    "nba_mpg": 19.0,
+    "best_ppg": 9.3,
+    "tier": "Rotation",
+    "sim": 74.0
+   },
+   {
     "name": "Tyler Lydon",
     "college": "Syracuse",
     "season": 2016,
@@ -6778,19 +6877,19 @@
     "sim": 73.0
    },
    {
-    "name": "Jonathan Isaac",
-    "college": "Florida State",
-    "season": 2017,
+    "name": "Jontay Porter",
+    "college": "Missouri",
+    "season": 2018,
     "ht": "6'10\"",
-    "age": 19.7,
-    "line": "12.0 pts, 7.8 reb, 1.2 ast, 62 TS%",
-    "pick": 6,
-    "nba_g": 343,
-    "nba_ppg": 6.8,
-    "nba_mpg": 19.0,
-    "best_ppg": 9.3,
-    "tier": "Rotation",
-    "sim": 72.0
+    "age": 18.6,
+    "line": "9.9 pts, 6.8 reb, 2.2 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 36,
+    "nba_ppg": 3.8,
+    "nba_mpg": 11.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 71.0
    },
    {
     "name": "Kai Jones",
@@ -6805,22 +6904,7 @@
     "nba_mpg": 10.1,
     "best_ppg": 5.0,
     "tier": "Bench",
-    "sim": 71.0
-   },
-   {
-    "name": "Jontay Porter",
-    "college": "Missouri",
-    "season": 2018,
-    "ht": "6'10\"",
-    "age": 18.6,
-    "line": "9.9 pts, 6.8 reb, 2.2 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 36,
-    "nba_ppg": 3.8,
-    "nba_mpg": 11.5,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 69.0
+    "sim": 70.0
    }
   ]
  },
@@ -6911,9 +6995,9 @@
  "Gavin Placide": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "15.1 pts, 7.9 reb, 1.4 ast, 61 TS%",
-  "games": 13,
-  "mpg": 30.2,
+  "season_line": "15.1 pts, 8.1 reb, 1.4 ast, 62 TS%",
+  "games": 14,
+  "mpg": 30.4,
   "comps": [
    {
     "name": "Drew Timme",
@@ -6928,20 +7012,35 @@
     "nba_mpg": 14.0,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 80.0
+    "sim": 82.0
    },
    {
-    "name": "Mouhamed Gueye",
-    "college": "Washington State",
-    "season": 2022,
-    "ht": "6'11\"",
-    "age": 19.6,
-    "line": "7.4 pts, 5.2 reb, 0.5 ast, 51 TS%",
+    "name": "Ivan Rabb",
+    "college": "California",
+    "season": 2016,
+    "ht": "6'10\"",
+    "age": 19.4,
+    "line": "12.5 pts, 8.4 reb, 0.9 ast, 64 TS%",
+    "pick": 35,
+    "nba_g": 84,
+    "nba_ppg": 5.8,
+    "nba_mpg": 14.8,
+    "best_ppg": 5.8,
+    "tier": "Bench",
+    "sim": 81.0
+   },
+   {
+    "name": "Orlando Robinson",
+    "college": "Fresno State",
+    "season": 2020,
+    "ht": "6'10\"",
+    "age": 20.0,
+    "line": "12.2 pts, 6.6 reb, 1.6 ast, 57 TS%",
     "pick": null,
-    "nba_g": 125,
-    "nba_ppg": 4.7,
-    "nba_mpg": 15.0,
-    "best_ppg": 4.2,
+    "nba_g": 116,
+    "nba_ppg": 4.5,
+    "nba_mpg": 13.2,
+    "best_ppg": 6.9,
     "tier": "Bench",
     "sim": 79.0
    },
@@ -6961,32 +7060,17 @@
     "sim": 79.0
    },
    {
-    "name": "Justin Patton",
-    "college": "Creighton",
-    "season": 2017,
-    "ht": "6'11\"",
-    "age": 20.0,
-    "line": "12.9 pts, 6.2 reb, 1.2 ast, 68 TS%",
-    "pick": 16,
-    "nba_g": 22,
-    "nba_ppg": 3.9,
-    "nba_mpg": 13.4,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 79.0
-   },
-   {
-    "name": "Ivan Rabb",
-    "college": "California",
-    "season": 2016,
+    "name": "Luka Garza",
+    "college": "Iowa",
+    "season": 2018,
     "ht": "6'10\"",
-    "age": 19.4,
-    "line": "12.5 pts, 8.4 reb, 0.9 ast, 64 TS%",
-    "pick": 35,
-    "nba_g": 84,
-    "nba_ppg": 5.8,
-    "nba_mpg": 14.8,
-    "best_ppg": 5.8,
+    "age": 19.5,
+    "line": "12.1 pts, 6.4 reb, 1.1 ast, 62 TS%",
+    "pick": 52,
+    "nba_g": 230,
+    "nba_ppg": 5.9,
+    "nba_mpg": 10.7,
+    "best_ppg": 7.7,
     "tier": "Bench",
     "sim": 79.0
    }
@@ -6995,25 +7079,10 @@
  "JJ Andrews": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "4.9 pts, 4.6 reb, 0.9 ast, 55 TS%",
-  "games": 12,
-  "mpg": 20.6,
+  "season_line": "4.7 pts, 4.8 reb, 0.8 ast, 54 TS%",
+  "games": 13,
+  "mpg": 20.8,
   "comps": [
-   {
-    "name": "Jordan Walsh",
-    "college": "Arkansas",
-    "season": 2023,
-    "ht": "6'6\"",
-    "age": 19.3,
-    "line": "7.1 pts, 3.9 reb, 0.9 ast, 52 TS%",
-    "pick": null,
-    "nba_g": 161,
-    "nba_ppg": 3.5,
-    "nba_mpg": 13.0,
-    "best_ppg": 5.0,
-    "tier": "Bench",
-    "sim": 84.0
-   },
    {
     "name": "Chris Livingston",
     "college": "Kentucky",
@@ -7027,21 +7096,21 @@
     "nba_mpg": 4.8,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 83.0
+    "sim": 84.0
    },
    {
-    "name": "Jaime Jaquez Jr.",
-    "college": "UCLA",
-    "season": 2020,
+    "name": "Jordan Walsh",
+    "college": "Arkansas",
+    "season": 2023,
     "ht": "6'6\"",
     "age": 19.3,
-    "line": "8.9 pts, 4.8 reb, 1.4 ast, 56 TS%",
+    "line": "7.1 pts, 3.9 reb, 0.9 ast, 52 TS%",
     "pick": null,
-    "nba_g": 247,
-    "nba_ppg": 12.2,
-    "nba_mpg": 25.9,
-    "best_ppg": 15.3,
-    "tier": "Starter",
+    "nba_g": 161,
+    "nba_ppg": 3.5,
+    "nba_mpg": 13.0,
+    "best_ppg": 5.0,
+    "tier": "Bench",
     "sim": 83.0
    },
    {
@@ -7058,6 +7127,21 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 82.0
+   },
+   {
+    "name": "Jaime Jaquez Jr.",
+    "college": "UCLA",
+    "season": 2020,
+    "ht": "6'6\"",
+    "age": 19.3,
+    "line": "8.9 pts, 4.8 reb, 1.4 ast, 56 TS%",
+    "pick": null,
+    "nba_g": 247,
+    "nba_ppg": 12.2,
+    "nba_mpg": 25.9,
+    "best_ppg": 15.3,
+    "tier": "Starter",
+    "sim": 81.0
    },
    {
     "name": "Keyontae Johnson",
@@ -7084,21 +7168,6 @@
   "mpg": 28.1,
   "comps": [
    {
-    "name": "Tristan da Silva",
-    "college": "Colorado",
-    "season": 2024,
-    "ht": "6'8\"",
-    "age": 23.1,
-    "line": "16.0 pts, 5.1 reb, 2.4 ast, 61 TS%",
-    "pick": null,
-    "nba_g": 180,
-    "nba_ppg": 8.8,
-    "nba_mpg": 23.2,
-    "best_ppg": 9.3,
-    "tier": "Early career",
-    "sim": 83.0
-   },
-   {
     "name": "Robert Franks",
     "college": "Washington State",
     "season": 2019,
@@ -7111,6 +7180,21 @@
     "nba_mpg": 14.4,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 83.0
+   },
+   {
+    "name": "Tristan da Silva",
+    "college": "Colorado",
+    "season": 2024,
+    "ht": "6'8\"",
+    "age": 23.1,
+    "line": "16.0 pts, 5.1 reb, 2.4 ast, 61 TS%",
+    "pick": null,
+    "nba_g": 180,
+    "nba_ppg": 8.8,
+    "nba_mpg": 23.2,
+    "best_ppg": 9.3,
+    "tier": "Early career",
     "sim": 83.0
    },
    {
@@ -7163,9 +7247,9 @@
  "Nasir Meyer": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "18.6 pts, 6.6 reb, 4.4 ast, 61 TS%",
-  "games": 13,
-  "mpg": 31.6,
+  "season_line": "18.4 pts, 6.4 reb, 4.3 ast, 61 TS%",
+  "games": 14,
+  "mpg": 31.9,
   "comps": [
    {
     "name": "Dillon Brooks",
@@ -7183,21 +7267,6 @@
     "sim": 85.0
    },
    {
-    "name": "Jarrett Culver",
-    "college": "Texas Tech",
-    "season": 2019,
-    "ht": "6'6\"",
-    "age": 20.3,
-    "line": "18.5 pts, 6.4 reb, 3.7 ast, 55 TS%",
-    "pick": 6,
-    "nba_g": 147,
-    "nba_ppg": 6.4,
-    "nba_mpg": 17.1,
-    "best_ppg": 9.2,
-    "tier": "Bench",
-    "sim": 83.0
-   },
-   {
     "name": "Colby Jones",
     "college": "Xavier",
     "season": 2023,
@@ -7210,7 +7279,7 @@
     "nba_mpg": 10.5,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 82.0
+    "sim": 83.0
    },
    {
     "name": "Justin James",
@@ -7225,7 +7294,7 @@
     "nba_mpg": 8.3,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 82.0
+    "sim": 83.0
    },
    {
     "name": "Maxwell Lewis",
@@ -7241,6 +7310,21 @@
     "best_ppg": null,
     "tier": "Bench",
     "sim": 82.0
+   },
+   {
+    "name": "Jarrett Culver",
+    "college": "Texas Tech",
+    "season": 2019,
+    "ht": "6'6\"",
+    "age": 20.3,
+    "line": "18.5 pts, 6.4 reb, 3.7 ast, 55 TS%",
+    "pick": 6,
+    "nba_g": 147,
+    "nba_ppg": 6.4,
+    "nba_mpg": 17.1,
+    "best_ppg": 9.2,
+    "tier": "Bench",
+    "sim": 81.0
    }
   ]
  },
@@ -7396,17 +7480,17 @@
     "sim": 68.0
    },
    {
-    "name": "Jerome Robinson",
-    "college": "Boston College",
-    "season": 2017,
-    "ht": "6'5\"",
-    "age": 20.3,
-    "line": "18.7 pts, 3.9 reb, 3.4 ast, 52 TS%",
-    "pick": 13,
-    "nba_g": 138,
-    "nba_ppg": 4.1,
-    "nba_mpg": 12.5,
-    "best_ppg": 5.1,
+    "name": "Saben Lee",
+    "college": "Vanderbilt",
+    "season": 2020,
+    "ht": "6'2\"",
+    "age": 21.0,
+    "line": "18.6 pts, 3.5 reb, 4.2 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 134,
+    "nba_ppg": 5.2,
+    "nba_mpg": 14.5,
+    "best_ppg": 5.6,
     "tier": "Bench",
     "sim": 67.0
    }
@@ -7419,6 +7503,21 @@
   "games": 13,
   "mpg": 31.8,
   "comps": [
+   {
+    "name": "Tyler Hall",
+    "college": "Montana State",
+    "season": 2018,
+    "ht": "6'5\"",
+    "age": 21.2,
+    "line": "17.5 pts, 3.7 reb, 2.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 1,
+    "nba_ppg": 0.0,
+    "nba_mpg": 2.0,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 85.0
+   },
    {
     "name": "Ty-Shon Alexander",
     "college": "Creighton",
@@ -7447,21 +7546,6 @@
     "nba_mpg": 15.2,
     "best_ppg": 7.5,
     "tier": "Bench",
-    "sim": 85.0
-   },
-   {
-    "name": "Tyler Hall",
-    "college": "Montana State",
-    "season": 2018,
-    "ht": "6'5\"",
-    "age": 21.2,
-    "line": "17.5 pts, 3.7 reb, 2.8 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 1,
-    "nba_ppg": 0.0,
-    "nba_mpg": 2.0,
-    "best_ppg": null,
-    "tier": "Fringe",
     "sim": 85.0
    },
    {
@@ -7531,7 +7615,7 @@
     "nba_mpg": 5.7,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 74.0
+    "sim": 73.0
    },
    {
     "name": "Garrison Mathews",
@@ -7660,7 +7744,7 @@
     "nba_mpg": 18.4,
     "best_ppg": 11.5,
     "tier": "Rotation",
-    "sim": 79.0
+    "sim": 78.0
    }
   ]
  },
@@ -7702,21 +7786,6 @@
     "sim": 68.0
    },
    {
-    "name": "Franz Wagner",
-    "college": "Michigan",
-    "season": 2021,
-    "ht": "6'10\"",
-    "age": 19.8,
-    "line": "12.4 pts, 6.4 reb, 2.9 ast, 59 TS%",
-    "pick": 8,
-    "nba_g": 362,
-    "nba_ppg": 19.6,
-    "nba_mpg": 32.5,
-    "best_ppg": 24.1,
-    "tier": "Star",
-    "sim": 68.0
-   },
-   {
     "name": "Vincent Edwards",
     "college": "Purdue",
     "season": 2017,
@@ -7729,6 +7798,21 @@
     "nba_mpg": 8.0,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 68.0
+   },
+   {
+    "name": "Franz Wagner",
+    "college": "Michigan",
+    "season": 2021,
+    "ht": "6'10\"",
+    "age": 19.8,
+    "line": "12.4 pts, 6.4 reb, 2.9 ast, 59 TS%",
+    "pick": 8,
+    "nba_g": 362,
+    "nba_ppg": 19.6,
+    "nba_mpg": 32.5,
+    "best_ppg": 24.1,
+    "tier": "Star",
     "sim": 68.0
    },
    {
@@ -7751,9 +7835,9 @@
  "Abdou Toure": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "5.5 pts, 1.9 reb, 0.8 ast, 56 TS%",
-  "games": 12,
-  "mpg": 11.8,
+  "season_line": "6.3 pts, 2.2 reb, 0.8 ast, 58 TS%",
+  "games": 13,
+  "mpg": 13.1,
   "comps": [
    {
     "name": "Romeo Langford",
@@ -7768,7 +7852,52 @@
     "nba_mpg": 16.3,
     "best_ppg": 7.1,
     "tier": "Bench",
-    "sim": 83.0
+    "sim": 84.0
+   },
+   {
+    "name": "Stanley Umude",
+    "college": "South Dakota",
+    "season": 2019,
+    "ht": "6'6\"",
+    "age": 20.2,
+    "line": "14.4 pts, 5.5 reb, 1.4 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 49,
+    "nba_ppg": 3.0,
+    "nba_mpg": 8.2,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 82.0
+   },
+   {
+    "name": "Terrence Shannon Jr.",
+    "college": "Texas Tech",
+    "season": 2020,
+    "ht": "6'6\"",
+    "age": 19.9,
+    "line": "9.8 pts, 4.1 reb, 1.0 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 112,
+    "nba_ppg": 6.9,
+    "nba_mpg": 14.2,
+    "best_ppg": 6.7,
+    "tier": "Early career",
+    "sim": 82.0
+   },
+   {
+    "name": "Ron Harper Jr.",
+    "college": "Rutgers",
+    "season": 2020,
+    "ht": "6'5\"",
+    "age": 20.2,
+    "line": "12.1 pts, 5.8 reb, 1.0 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 58,
+    "nba_ppg": 3.3,
+    "nba_mpg": 8.9,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 81.0
    },
    {
     "name": "Lamar Stevens",
@@ -7783,51 +7912,6 @@
     "nba_mpg": 15.2,
     "best_ppg": 6.1,
     "tier": "Bench",
-    "sim": 82.0
-   },
-   {
-    "name": "Robert Franks",
-    "college": "Washington State",
-    "season": 2017,
-    "ht": "6'7\"",
-    "age": 20.5,
-    "line": "6.3 pts, 3.3 reb, 0.8 ast, 53 TS%",
-    "pick": null,
-    "nba_g": 7,
-    "nba_ppg": 6.1,
-    "nba_mpg": 14.4,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 82.0
-   },
-   {
-    "name": "Deng Adel",
-    "college": "Louisville",
-    "season": 2017,
-    "ht": "6'7\"",
-    "age": 20.4,
-    "line": "12.1 pts, 4.5 reb, 2.1 ast, 53 TS%",
-    "pick": null,
-    "nba_g": 18,
-    "nba_ppg": 1.8,
-    "nba_mpg": 10.9,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 82.0
-   },
-   {
-    "name": "Dillon Brooks",
-    "college": "Oregon",
-    "season": 2015,
-    "ht": "6'7\"",
-    "age": 19.4,
-    "line": "11.5 pts, 4.9 reb, 1.8 ast, 55 TS%",
-    "pick": 45,
-    "nba_g": 605,
-    "nba_ppg": 14.9,
-    "nba_mpg": 29.7,
-    "best_ppg": 20.5,
-    "tier": "Starter",
     "sim": 81.0
    }
   ]
@@ -7835,9 +7919,9 @@
  "Jalen Haynes": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "23.0 pts, 3.2 reb, 5.1 ast, 66 TS%",
-  "games": 12,
-  "mpg": 31.9,
+  "season_line": "23.0 pts, 3.2 reb, 5.0 ast, 64 TS%",
+  "games": 13,
+  "mpg": 32.3,
   "comps": [
    {
     "name": "Collin Sexton",
@@ -7852,6 +7936,51 @@
     "nba_mpg": 28.6,
     "best_ppg": 24.3,
     "tier": "Star",
+    "sim": 77.0
+   },
+   {
+    "name": "Grayson Allen",
+    "college": "Duke",
+    "season": 2016,
+    "ht": "6'3\"",
+    "age": 20.7,
+    "line": "21.4 pts, 4.5 reb, 3.5 ast, 62 TS%",
+    "pick": 21,
+    "nba_g": 497,
+    "nba_ppg": 11.1,
+    "nba_mpg": 25.7,
+    "best_ppg": 16.2,
+    "tier": "Starter",
+    "sim": 76.0
+   },
+   {
+    "name": "Scotty Pippen Jr.",
+    "college": "Vanderbilt",
+    "season": 2021,
+    "ht": "6'2\"",
+    "age": 20.6,
+    "line": "20.8 pts, 2.9 reb, 4.9 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 127,
+    "nba_ppg": 10.3,
+    "nba_mpg": 21.4,
+    "best_ppg": 10.3,
+    "tier": "Bench",
+    "sim": 76.0
+   },
+   {
+    "name": "Jaden Ivey",
+    "college": "Purdue",
+    "season": 2022,
+    "ht": "6'3\"",
+    "age": 20.4,
+    "line": "17.3 pts, 4.9 reb, 3.1 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 218,
+    "nba_ppg": 14.8,
+    "nba_mpg": 27.9,
+    "best_ppg": 16.3,
+    "tier": "Starter",
     "sim": 76.0
    },
    {
@@ -7867,52 +7996,7 @@
     "nba_mpg": 9.9,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 75.0
-   },
-   {
-    "name": "Grayson Allen",
-    "college": "Duke",
-    "season": 2016,
-    "ht": "6'3\"",
-    "age": 20.7,
-    "line": "21.4 pts, 4.5 reb, 3.5 ast, 62 TS%",
-    "pick": 21,
-    "nba_g": 497,
-    "nba_ppg": 11.1,
-    "nba_mpg": 25.7,
-    "best_ppg": 16.2,
-    "tier": "Starter",
-    "sim": 75.0
-   },
-   {
-    "name": "Jaden Ivey",
-    "college": "Purdue",
-    "season": 2022,
-    "ht": "6'3\"",
-    "age": 20.4,
-    "line": "17.3 pts, 4.9 reb, 3.1 ast, 59 TS%",
-    "pick": null,
-    "nba_g": 218,
-    "nba_ppg": 14.8,
-    "nba_mpg": 27.9,
-    "best_ppg": 16.3,
-    "tier": "Starter",
-    "sim": 75.0
-   },
-   {
-    "name": "Scotty Pippen Jr.",
-    "college": "Vanderbilt",
-    "season": 2021,
-    "ht": "6'2\"",
-    "age": 20.6,
-    "line": "20.8 pts, 2.9 reb, 4.9 ast, 58 TS%",
-    "pick": null,
-    "nba_g": 127,
-    "nba_ppg": 10.3,
-    "nba_mpg": 21.4,
-    "best_ppg": 10.3,
-    "tier": "Bench",
-    "sim": 75.0
+    "sim": 76.0
    }
   ]
  },
@@ -8087,6 +8171,90 @@
    }
   ]
  },
+ "Jakub Szumert": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "8.6 pts, 5.1 reb, 1.1 ast, 63 TS%",
+  "games": 14,
+  "mpg": 21.0,
+  "comps": [
+   {
+    "name": "Thomas Bryant",
+    "college": "Indiana",
+    "season": 2017,
+    "ht": "6'9\"",
+    "age": 19.9,
+    "line": "12.5 pts, 6.6 reb, 1.4 ast, 61 TS%",
+    "pick": 42,
+    "nba_g": 438,
+    "nba_ppg": 8.1,
+    "nba_mpg": 16.2,
+    "best_ppg": 13.2,
+    "tier": "Bench",
+    "sim": 79.0
+   },
+   {
+    "name": "P.J. Washington",
+    "college": "Kentucky",
+    "season": 2019,
+    "ht": "6'7\"",
+    "age": 20.8,
+    "line": "15.2 pts, 7.5 reb, 1.8 ast, 60 TS%",
+    "pick": 12,
+    "nba_g": 490,
+    "nba_ppg": 13.2,
+    "nba_mpg": 30.8,
+    "best_ppg": 15.7,
+    "tier": "Starter",
+    "sim": 79.0
+   },
+   {
+    "name": "Cameron McGriff",
+    "college": "Oklahoma State",
+    "season": 2018,
+    "ht": "6'7\"",
+    "age": 20.7,
+    "line": "8.4 pts, 5.4 reb, 1.0 ast, 62 TS%",
+    "pick": null,
+    "nba_g": 3,
+    "nba_ppg": 4.7,
+    "nba_mpg": 15.7,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 79.0
+   },
+   {
+    "name": "Jackson Rowe",
+    "college": "Cal State Fullerton",
+    "season": 2017,
+    "ht": "6'6\"",
+    "age": 20.5,
+    "line": "10.4 pts, 7.2 reb, 1.9 ast, 63 TS%",
+    "pick": null,
+    "nba_g": 6,
+    "nba_ppg": 3.7,
+    "nba_mpg": 8.5,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 78.0
+   },
+   {
+    "name": "Feron Hunt",
+    "college": "SMU",
+    "season": 2020,
+    "ht": "6'8\"",
+    "age": 21.0,
+    "line": "11.0 pts, 6.7 reb, 1.0 ast, 62 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 4.5,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 77.0
+   }
+  ]
+ },
  "Jayden Ross": {
   "status": "ok",
   "season": "2026-27",
@@ -8206,7 +8374,7 @@
     "nba_mpg": 7.3,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 78.0
+    "sim": 77.0
    },
    {
     "name": "Jules Bernard",
@@ -8347,21 +8515,6 @@
   "mpg": 31.7,
   "comps": [
    {
-    "name": "Xavier Moon",
-    "college": "Morehead State",
-    "season": 2017,
-    "ht": "6'0\"",
-    "age": 22.5,
-    "line": "16.1 pts, 3.6 reb, 4.8 ast, 58 TS%",
-    "pick": null,
-    "nba_g": 28,
-    "nba_ppg": 3.5,
-    "nba_mpg": 9.9,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 78.0
-   },
-   {
     "name": "Isaiah Stevens",
     "college": "Colorado State",
     "season": 2023,
@@ -8377,18 +8530,18 @@
     "sim": 78.0
    },
    {
-    "name": "Collin Gillespie",
-    "college": "Villanova",
-    "season": 2021,
-    "ht": "6'1\"",
-    "age": 22.0,
-    "line": "13.9 pts, 3.2 reb, 4.6 ast, 58 TS%",
+    "name": "Xavier Moon",
+    "college": "Morehead State",
+    "season": 2017,
+    "ht": "6'0\"",
+    "age": 22.5,
+    "line": "16.1 pts, 3.6 reb, 4.8 ast, 58 TS%",
     "pick": null,
-    "nba_g": 162,
-    "nba_ppg": 9.5,
-    "nba_mpg": 22.3,
-    "best_ppg": 12.3,
-    "tier": "Bench",
+    "nba_g": 28,
+    "nba_ppg": 3.5,
+    "nba_mpg": 9.9,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 78.0
    },
    {
@@ -8404,6 +8557,21 @@
     "nba_mpg": 10.5,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 78.0
+   },
+   {
+    "name": "Collin Gillespie",
+    "college": "Villanova",
+    "season": 2021,
+    "ht": "6'1\"",
+    "age": 22.0,
+    "line": "13.9 pts, 3.2 reb, 4.6 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 162,
+    "nba_ppg": 9.5,
+    "nba_mpg": 22.3,
+    "best_ppg": 12.3,
+    "tier": "Bench",
     "sim": 78.0
    },
    {
@@ -8488,7 +8656,7 @@
     "nba_mpg": 6.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 70.0
+    "sim": 69.0
    },
    {
     "name": "Chris Silva",
@@ -8542,7 +8710,7 @@
     "nba_mpg": 12.7,
     "best_ppg": 3.9,
     "tier": "Early career",
-    "sim": 69.0
+    "sim": 68.0
    },
    {
     "name": "John Konchar",
@@ -8587,7 +8755,7 @@
     "nba_mpg": 19.5,
     "best_ppg": 8.3,
     "tier": "Rotation",
-    "sim": 65.0
+    "sim": 64.0
    }
   ]
  },
@@ -8656,7 +8824,7 @@
     "nba_mpg": 3.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 80.0
+    "sim": 79.0
    },
    {
     "name": "N'Faly Dante",
@@ -8740,7 +8908,7 @@
     "nba_mpg": 17.7,
     "best_ppg": 7.5,
     "tier": "Bench",
-    "sim": 78.0
+    "sim": 77.0
    },
    {
     "name": "Jalen McDaniels",
@@ -8797,6 +8965,21 @@
     "sim": 68.0
    },
    {
+    "name": "Tristan da Silva",
+    "college": "Colorado",
+    "season": 2022,
+    "ht": "6'8\"",
+    "age": 21.1,
+    "line": "9.4 pts, 3.5 reb, 2.0 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 180,
+    "nba_ppg": 8.8,
+    "nba_mpg": 23.2,
+    "best_ppg": 9.3,
+    "tier": "Early career",
+    "sim": 67.0
+   },
+   {
     "name": "Cole Swider",
     "college": "Villanova",
     "season": 2021,
@@ -8824,21 +9007,6 @@
     "nba_mpg": 13.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 67.0
-   },
-   {
-    "name": "Tristan da Silva",
-    "college": "Colorado",
-    "season": 2022,
-    "ht": "6'8\"",
-    "age": 21.1,
-    "line": "9.4 pts, 3.5 reb, 2.0 ast, 59 TS%",
-    "pick": null,
-    "nba_g": 180,
-    "nba_ppg": 8.8,
-    "nba_mpg": 23.2,
-    "best_ppg": 9.3,
-    "tier": "Early career",
     "sim": 66.0
    }
   ]
@@ -8866,21 +9034,6 @@
     "sim": 81.0
    },
    {
-    "name": "KJ Simpson",
-    "college": "Colorado",
-    "season": 2023,
-    "ht": "6'1\"",
-    "age": 20.9,
-    "line": "15.9 pts, 4.3 reb, 3.8 ast, 50 TS%",
-    "pick": null,
-    "nba_g": 56,
-    "nba_ppg": 6.7,
-    "nba_mpg": 19.7,
-    "best_ppg": null,
-    "tier": "Early career",
-    "sim": 80.0
-   },
-   {
     "name": "Tre Jones",
     "college": "Duke",
     "season": 2020,
@@ -8893,6 +9046,21 @@
     "nba_mpg": 22.5,
     "best_ppg": 14.1,
     "tier": "Rotation",
+    "sim": 80.0
+   },
+   {
+    "name": "KJ Simpson",
+    "college": "Colorado",
+    "season": 2023,
+    "ht": "6'1\"",
+    "age": 20.9,
+    "line": "15.9 pts, 4.3 reb, 3.8 ast, 50 TS%",
+    "pick": null,
+    "nba_g": 56,
+    "nba_ppg": 6.7,
+    "nba_mpg": 19.7,
+    "best_ppg": null,
+    "tier": "Early career",
     "sim": 80.0
    },
    {
@@ -9182,25 +9350,10 @@
  "Mantas Juzenas": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "18.4 pts, 7.5 reb, 3.2 ast, 60 TS%",
-  "games": 14,
-  "mpg": 35.8,
+  "season_line": "18.7 pts, 7.3 reb, 3.3 ast, 61 TS%",
+  "games": 15,
+  "mpg": 35.6,
   "comps": [
-   {
-    "name": "Joe Wieskamp",
-    "college": "Iowa",
-    "season": 2020,
-    "ht": "6'6\"",
-    "age": 20.8,
-    "line": "14.0 pts, 6.1 reb, 1.6 ast, 56 TS%",
-    "pick": 41,
-    "nba_g": 38,
-    "nba_ppg": 1.8,
-    "nba_mpg": 6.7,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 85.0
-   },
    {
     "name": "Miles Bridges",
     "college": "Michigan State",
@@ -9214,22 +9367,22 @@
     "nba_mpg": 30.8,
     "best_ppg": 21.0,
     "tier": "Starter",
-    "sim": 84.0
+    "sim": 85.0
    },
    {
-    "name": "Julian Strawther",
-    "college": "Gonzaga",
-    "season": 2023,
+    "name": "Joe Wieskamp",
+    "college": "Iowa",
+    "season": 2020,
     "ht": "6'6\"",
-    "age": 21.2,
-    "line": "15.2 pts, 6.2 reb, 1.3 ast, 61 TS%",
-    "pick": null,
-    "nba_g": 189,
-    "nba_ppg": 6.9,
-    "nba_mpg": 15.8,
-    "best_ppg": 8.5,
-    "tier": "Bench",
-    "sim": 83.0
+    "age": 20.8,
+    "line": "14.0 pts, 6.1 reb, 1.6 ast, 56 TS%",
+    "pick": 41,
+    "nba_g": 38,
+    "nba_ppg": 1.8,
+    "nba_mpg": 6.7,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 84.0
    },
    {
     "name": "Bennedict Mathurin",
@@ -9244,6 +9397,21 @@
     "nba_mpg": 27.2,
     "best_ppg": 17.7,
     "tier": "Starter",
+    "sim": 83.0
+   },
+   {
+    "name": "Julian Strawther",
+    "college": "Gonzaga",
+    "season": 2023,
+    "ht": "6'6\"",
+    "age": 21.2,
+    "line": "15.2 pts, 6.2 reb, 1.3 ast, 61 TS%",
+    "pick": null,
+    "nba_g": 189,
+    "nba_ppg": 6.9,
+    "nba_mpg": 15.8,
+    "best_ppg": 8.5,
+    "tier": "Bench",
     "sim": 82.0
    },
    {
@@ -9350,9 +9518,9 @@
  "Sebastian Rancik": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "21.0 pts, 6.0 reb, 2.3 ast, 67 TS%",
-  "games": 13,
-  "mpg": 31.2,
+  "season_line": "21.6 pts, 6.4 reb, 2.2 ast, 67 TS%",
+  "games": 14,
+  "mpg": 31.5,
   "comps": [
    {
     "name": "Rui Hachimura",
@@ -9367,7 +9535,7 @@
     "nba_mpg": 28.2,
     "best_ppg": 13.9,
     "tier": "Starter",
-    "sim": 79.0
+    "sim": 78.0
    },
    {
     "name": "Ben Bentil",
@@ -9382,22 +9550,22 @@
     "nba_mpg": 3.3,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 78.0
+    "sim": 77.0
    },
    {
     "name": "Robert Franks",
     "college": "Washington State",
-    "season": 2018,
+    "season": 2019,
     "ht": "6'7\"",
-    "age": 21.5,
-    "line": "17.4 pts, 6.6 reb, 1.9 ast, 62 TS%",
+    "age": 22.5,
+    "line": "21.6 pts, 7.2 reb, 2.6 ast, 63 TS%",
     "pick": null,
     "nba_g": 7,
     "nba_ppg": 6.1,
     "nba_mpg": 14.4,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 76.0
+    "sim": 75.0
    },
    {
     "name": "Jordan Nwora",
@@ -9415,28 +9583,28 @@
     "sim": 75.0
    },
    {
-    "name": "Orlando Robinson",
-    "college": "Fresno State",
-    "season": 2022,
-    "ht": "6'10\"",
-    "age": 22.0,
-    "line": "19.4 pts, 8.4 reb, 2.9 ast, 57 TS%",
+    "name": "Garrison Mathews",
+    "college": "Lipscomb",
+    "season": 2018,
+    "ht": "6'6\"",
+    "age": 21.7,
+    "line": "21.7 pts, 5.5 reb, 1.8 ast, 63 TS%",
     "pick": null,
-    "nba_g": 116,
-    "nba_ppg": 4.5,
-    "nba_mpg": 13.2,
-    "best_ppg": 6.9,
+    "nba_g": 331,
+    "nba_ppg": 6.4,
+    "nba_mpg": 17.3,
+    "best_ppg": 10.0,
     "tier": "Bench",
-    "sim": 75.0
+    "sim": 74.0
    }
   ]
  },
  "KJ Lewis": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "9.2 pts, 4.2 reb, 2.1 ast, 56 TS%",
-  "games": 13,
-  "mpg": 24.7,
+  "season_line": "10.1 pts, 3.9 reb, 2.4 ast, 59 TS%",
+  "games": 14,
+  "mpg": 25.6,
   "comps": [
    {
     "name": "Jon Leuer",
@@ -9550,7 +9718,7 @@
     "nba_mpg": 10.1,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 77.0
+    "sim": 76.0
    },
    {
     "name": "Xavier Tillman",
@@ -9580,21 +9748,21 @@
     "nba_mpg": 25.7,
     "best_ppg": 12.5,
     "tier": "Rotation",
-    "sim": 74.0
+    "sim": 73.0
    },
    {
-    "name": "Orlando Robinson",
-    "college": "Fresno State",
-    "season": 2020,
-    "ht": "6'10\"",
-    "age": 20.0,
-    "line": "12.2 pts, 6.6 reb, 1.6 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 116,
-    "nba_ppg": 4.5,
-    "nba_mpg": 13.2,
-    "best_ppg": 6.9,
-    "tier": "Bench",
+    "name": "Grant Williams",
+    "college": "Tennessee",
+    "season": 2019,
+    "ht": "6'7\"",
+    "age": 20.6,
+    "line": "18.8 pts, 7.5 reb, 3.2 ast, 66 TS%",
+    "pick": 22,
+    "nba_g": 485,
+    "nba_ppg": 7.0,
+    "nba_mpg": 22.1,
+    "best_ppg": 10.3,
+    "tier": "Rotation",
     "sim": 73.0
    }
   ]
@@ -9602,9 +9770,9 @@
  "Magoon Gwath": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "10.8 pts, 5.0 reb, 0.6 ast, 68 TS%",
-  "games": 12,
-  "mpg": 19.3,
+  "season_line": "10.6 pts, 4.8 reb, 0.5 ast, 68 TS%",
+  "games": 13,
+  "mpg": 19.1,
   "comps": [
    {
     "name": "Jay Huff",
@@ -9634,37 +9802,22 @@
     "nba_mpg": 2.5,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 77.0
+    "sim": 76.0
    },
    {
-    "name": "Liam Robbins",
-    "college": "Minnesota",
-    "season": 2021,
+    "name": "Branden Carlson",
+    "college": "Utah",
+    "season": 2022,
     "ht": "7'0\"",
-    "age": 22.0,
-    "line": "11.7 pts, 6.6 reb, 1.1 ast, 54 TS%",
+    "age": 23.0,
+    "line": "13.6 pts, 6.0 reb, 1.1 ast, 58 TS%",
     "pick": null,
-    "nba_g": 13,
-    "nba_ppg": 0.7,
-    "nba_mpg": 4.5,
-    "best_ppg": null,
+    "nba_g": 88,
+    "nba_ppg": 4.5,
+    "nba_mpg": 9.9,
+    "best_ppg": 5.8,
     "tier": "Early career",
     "sim": 74.0
-   },
-   {
-    "name": "Christian Koloko",
-    "college": "Arizona",
-    "season": 2022,
-    "ht": "6'11\"",
-    "age": 22.0,
-    "line": "12.6 pts, 7.3 reb, 1.4 ast, 67 TS%",
-    "pick": null,
-    "nba_g": 121,
-    "nba_ppg": 2.9,
-    "nba_mpg": 12.4,
-    "best_ppg": 3.1,
-    "tier": "Bench",
-    "sim": 73.0
    },
    {
     "name": "Jaime Echenique",
@@ -9679,7 +9832,22 @@
     "nba_mpg": 3.0,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 72.0
+    "sim": 74.0
+   },
+   {
+    "name": "Jon Teske",
+    "college": "Michigan",
+    "season": 2020,
+    "ht": "7'1\"",
+    "age": 23.1,
+    "line": "11.6 pts, 6.7 reb, 1.1 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 3,
+    "nba_ppg": 0.0,
+    "nba_mpg": 2.7,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 73.0
    }
   ]
  },
@@ -9733,7 +9901,7 @@
     "nba_mpg": 10.2,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 79.0
+    "sim": 78.0
    },
    {
     "name": "Trendon Watford",
@@ -9787,7 +9955,7 @@
     "nba_mpg": 16.3,
     "best_ppg": 7.1,
     "tier": "Bench",
-    "sim": 87.0
+    "sim": 86.0
    },
    {
     "name": "David Roddy",
@@ -9854,8 +10022,8 @@
  "Xavier Edmonds": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "14.2 pts, 7.9 reb, 1.8 ast, 60 TS%",
-  "games": 12,
+  "season_line": "14.2 pts, 7.7 reb, 1.9 ast, 60 TS%",
+  "games": 13,
   "mpg": 24.0,
   "comps": [
    {
@@ -9871,7 +10039,7 @@
     "nba_mpg": 6.1,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 79.0
+    "sim": 80.0
    },
    {
     "name": "Pascal Siakam",
@@ -9886,7 +10054,7 @@
     "nba_mpg": 31.5,
     "best_ppg": 24.2,
     "tier": "Star",
-    "sim": 79.0
+    "sim": 78.0
    },
    {
     "name": "Xavier Cooks",
@@ -9901,6 +10069,21 @@
     "nba_mpg": 12.6,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 77.0
+   },
+   {
+    "name": "Toumani Camara",
+    "college": "Dayton",
+    "season": 2023,
+    "ht": "6'7\"",
+    "age": 23.1,
+    "line": "13.9 pts, 8.6 reb, 1.7 ast, 62 TS%",
+    "pick": null,
+    "nba_g": 257,
+    "nba_ppg": 10.9,
+    "nba_mpg": 30.6,
+    "best_ppg": 13.0,
+    "tier": "Rotation",
     "sim": 76.0
    },
    {
@@ -9917,21 +10100,6 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 75.0
-   },
-   {
-    "name": "Toumani Camara",
-    "college": "Dayton",
-    "season": 2023,
-    "ht": "6'7\"",
-    "age": 23.1,
-    "line": "13.9 pts, 8.6 reb, 1.7 ast, 62 TS%",
-    "pick": null,
-    "nba_g": 257,
-    "nba_ppg": 10.9,
-    "nba_mpg": 30.6,
-    "best_ppg": 13.0,
-    "tier": "Rotation",
-    "sim": 74.0
    }
   ]
  },
@@ -10084,7 +10252,7 @@
     "nba_mpg": 14.9,
     "best_ppg": 9.5,
     "tier": "Bench",
-    "sim": 72.0
+    "sim": 73.0
    },
    {
     "name": "Angel Delgado",
@@ -10099,7 +10267,7 @@
     "nba_mpg": 7.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 72.0
+    "sim": 71.0
    }
   ]
  },
@@ -10123,7 +10291,7 @@
     "nba_mpg": 6.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 80.0
+    "sim": 79.0
    },
    {
     "name": "Mamadi Diakite",
@@ -10193,10 +10361,25 @@
  "Rakim Chaney": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "15.6 pts, 4.2 reb, 3.8 ast, 54 TS%",
-  "games": 12,
-  "mpg": 32.7,
+  "season_line": "15.2 pts, 4.3 reb, 3.9 ast, 54 TS%",
+  "games": 13,
+  "mpg": 32.4,
   "comps": [
+   {
+    "name": "TyTy Washington Jr.",
+    "college": "Kentucky",
+    "season": 2022,
+    "ht": "6'3\"",
+    "age": 20.6,
+    "line": "12.5 pts, 3.5 reb, 3.9 ast, 53 TS%",
+    "pick": null,
+    "nba_g": 72,
+    "nba_ppg": 3.0,
+    "nba_mpg": 9.6,
+    "best_ppg": null,
+    "tier": "Bench",
+    "sim": 84.0
+   },
    {
     "name": "Miles McBride",
     "college": "West Virginia",
@@ -10213,33 +10396,18 @@
     "sim": 84.0
    },
    {
-    "name": "Donovan Mitchell",
-    "college": "Louisville",
+    "name": "Bruce Brown",
+    "college": "Miami",
     "season": 2017,
-    "ht": "6'2\"",
-    "age": 20.8,
-    "line": "15.6 pts, 4.9 reb, 2.7 ast, 54 TS%",
-    "pick": 13,
-    "nba_g": 721,
-    "nba_ppg": 25.2,
-    "nba_mpg": 33.8,
-    "best_ppg": 28.1,
-    "tier": "Star",
-    "sim": 84.0
-   },
-   {
-    "name": "TyTy Washington Jr.",
-    "college": "Kentucky",
-    "season": 2022,
-    "ht": "6'3\"",
-    "age": 20.6,
-    "line": "12.5 pts, 3.5 reb, 3.9 ast, 53 TS%",
-    "pick": null,
-    "nba_g": 72,
-    "nba_ppg": 3.0,
-    "nba_mpg": 9.6,
-    "best_ppg": null,
-    "tier": "Bench",
+    "ht": "6'4\"",
+    "age": 20.9,
+    "line": "11.8 pts, 5.6 reb, 3.2 ast, 57 TS%",
+    "pick": 42,
+    "nba_g": 587,
+    "nba_ppg": 8.8,
+    "nba_mpg": 24.8,
+    "best_ppg": 11.6,
+    "tier": "Rotation",
     "sim": 84.0
    },
    {
@@ -10258,18 +10426,18 @@
     "sim": 83.0
    },
    {
-    "name": "Bruce Brown",
-    "college": "Miami",
-    "season": 2017,
+    "name": "David Duke Jr.",
+    "college": "Providence",
+    "season": 2020,
     "ht": "6'4\"",
-    "age": 20.9,
-    "line": "11.8 pts, 5.6 reb, 3.2 ast, 57 TS%",
-    "pick": 42,
-    "nba_g": 587,
-    "nba_ppg": 8.8,
-    "nba_mpg": 24.8,
-    "best_ppg": 11.6,
-    "tier": "Rotation",
+    "age": 20.7,
+    "line": "12.0 pts, 4.2 reb, 3.1 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 56,
+    "nba_ppg": 4.2,
+    "nba_mpg": 11.8,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 83.0
    }
   ]
@@ -10281,21 +10449,6 @@
   "games": 11,
   "mpg": 28.0,
   "comps": [
-   {
-    "name": "Daniss Jenkins",
-    "college": "Iona",
-    "season": 2023,
-    "ht": "6'4\"",
-    "age": 21.9,
-    "line": "15.6 pts, 4.4 reb, 4.9 ast, 52 TS%",
-    "pick": null,
-    "nba_g": 112,
-    "nba_ppg": 9.6,
-    "nba_mpg": 21.5,
-    "best_ppg": 9.3,
-    "tier": "Early career",
-    "sim": 81.0
-   },
    {
     "name": "Ayo Dosunmu",
     "college": "Illinois",
@@ -10312,6 +10465,21 @@
     "sim": 81.0
    },
    {
+    "name": "Daniss Jenkins",
+    "college": "Iona",
+    "season": 2023,
+    "ht": "6'4\"",
+    "age": 21.9,
+    "line": "15.6 pts, 4.4 reb, 4.9 ast, 52 TS%",
+    "pick": null,
+    "nba_g": 112,
+    "nba_ppg": 9.6,
+    "nba_mpg": 21.5,
+    "best_ppg": 9.3,
+    "tier": "Early career",
+    "sim": 81.0
+   },
+   {
     "name": "Jalen Williams",
     "college": "Santa Clara",
     "season": 2022,
@@ -10324,7 +10492,7 @@
     "nba_mpg": 31.3,
     "best_ppg": 21.3,
     "tier": "Starter",
-    "sim": 80.0
+    "sim": 79.0
    },
    {
     "name": "Jarron Cumberland",
@@ -10361,9 +10529,9 @@
  "Miles Byrd": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "8.2 pts, 4.5 reb, 2.2 ast, 45 TS%",
-  "games": 13,
-  "mpg": 28.8,
+  "season_line": "7.6 pts, 4.3 reb, 2.1 ast, 44 TS%",
+  "games": 14,
+  "mpg": 28.1,
   "comps": [
    {
     "name": "Matisse Thybulle",
@@ -10411,21 +10579,6 @@
     "sim": 69.0
    },
    {
-    "name": "Kevin McCullar Jr.",
-    "college": "Kansas",
-    "season": 2023,
-    "ht": "6'6\"",
-    "age": 22.3,
-    "line": "10.7 pts, 7.0 reb, 2.4 ast, 55 TS%",
-    "pick": null,
-    "nba_g": 23,
-    "nba_ppg": 2.4,
-    "nba_mpg": 8.0,
-    "best_ppg": null,
-    "tier": "Early career",
-    "sim": 63.0
-   },
-   {
     "name": "Taze Moore",
     "college": "Cal State Bakersfield",
     "season": 2019,
@@ -10438,6 +10591,21 @@
     "nba_mpg": 10.0,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 62.0
+   },
+   {
+    "name": "Kevin McCullar Jr.",
+    "college": "Kansas",
+    "season": 2023,
+    "ht": "6'6\"",
+    "age": 22.3,
+    "line": "10.7 pts, 7.0 reb, 2.4 ast, 55 TS%",
+    "pick": null,
+    "nba_g": 23,
+    "nba_ppg": 2.4,
+    "nba_mpg": 8.0,
+    "best_ppg": null,
+    "tier": "Early career",
     "sim": 62.0
    }
   ]
@@ -10477,7 +10645,7 @@
     "nba_mpg": 12.1,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 70.0
+    "sim": 69.0
    },
    {
     "name": "Desmond Bane",
@@ -10507,21 +10675,21 @@
     "nba_mpg": 17.5,
     "best_ppg": 10.4,
     "tier": "Bench",
-    "sim": 69.0
+    "sim": 68.0
    },
    {
-    "name": "Maxwell Lewis",
-    "college": "Pepperdine",
-    "season": 2023,
+    "name": "Robert Franks",
+    "college": "Washington State",
+    "season": 2018,
     "ht": "6'7\"",
-    "age": 20.9,
-    "line": "17.1 pts, 5.7 reb, 2.8 ast, 57 TS%",
+    "age": 21.5,
+    "line": "17.4 pts, 6.6 reb, 1.9 ast, 62 TS%",
     "pick": null,
-    "nba_g": 62,
-    "nba_ppg": 2.0,
-    "nba_mpg": 6.9,
+    "nba_g": 7,
+    "nba_ppg": 6.1,
+    "nba_mpg": 14.4,
     "best_ppg": null,
-    "tier": "Bench",
+    "tier": "Fringe",
     "sim": 68.0
    }
   ]
@@ -10576,7 +10744,7 @@
     "nba_mpg": 8.3,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 81.0
+    "sim": 82.0
    },
    {
     "name": "Cameron McGriff",
@@ -10613,10 +10781,25 @@
  "Darren Harris": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "13.0 pts, 3.2 reb, 1.5 ast, 65 TS%",
-  "games": 13,
-  "mpg": 28.2,
+  "season_line": "14.9 pts, 3.5 reb, 1.6 ast, 66 TS%",
+  "games": 14,
+  "mpg": 28.7,
   "comps": [
+   {
+    "name": "Jordan Hawkins",
+    "college": "UConn",
+    "season": 2023,
+    "ht": "6'5\"",
+    "age": 21.2,
+    "line": "16.2 pts, 3.8 reb, 1.3 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 188,
+    "nba_ppg": 7.8,
+    "nba_mpg": 17.8,
+    "best_ppg": 10.8,
+    "tier": "Bench",
+    "sim": 80.0
+   },
    {
     "name": "Allonzo Trier",
     "college": "Arizona",
@@ -10630,7 +10813,7 @@
     "nba_mpg": 20.0,
     "best_ppg": 10.9,
     "tier": "Bench",
-    "sim": 77.0
+    "sim": 79.0
    },
    {
     "name": "Tyler Dorsey",
@@ -10645,52 +10828,37 @@
     "nba_mpg": 15.7,
     "best_ppg": 7.2,
     "tier": "Bench",
-    "sim": 77.0
+    "sim": 79.0
    },
    {
-    "name": "Jordan Hawkins",
-    "college": "UConn",
-    "season": 2023,
+    "name": "Luke Kennard",
+    "college": "Duke",
+    "season": 2017,
     "ht": "6'5\"",
-    "age": 21.2,
-    "line": "16.2 pts, 3.8 reb, 1.3 ast, 59 TS%",
-    "pick": null,
-    "nba_g": 188,
-    "nba_ppg": 7.8,
-    "nba_mpg": 17.8,
-    "best_ppg": 10.8,
-    "tier": "Bench",
-    "sim": 76.0
+    "age": 21.0,
+    "line": "19.5 pts, 5.1 reb, 2.5 ast, 64 TS%",
+    "pick": 12,
+    "nba_g": 596,
+    "nba_ppg": 9.5,
+    "nba_mpg": 22.9,
+    "best_ppg": 11.9,
+    "tier": "Rotation",
+    "sim": 78.0
    },
    {
-    "name": "Andrew Funk",
-    "college": "Bucknell",
-    "season": 2021,
+    "name": "Nate Darling",
+    "college": "Delaware",
+    "season": 2020,
     "ht": "6'5\"",
     "age": 21.8,
-    "line": "12.9 pts, 4.2 reb, 1.5 ast, 55 TS%",
+    "line": "21.0 pts, 3.9 reb, 2.8 ast, 60 TS%",
     "pick": null,
-    "nba_g": 5,
-    "nba_ppg": 0.0,
-    "nba_mpg": 2.4,
+    "nba_g": 7,
+    "nba_ppg": 1.3,
+    "nba_mpg": 3.7,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 75.0
-   },
-   {
-    "name": "Dalton Knecht",
-    "college": "Northern Colorado",
-    "season": 2022,
-    "ht": "6'6\"",
-    "age": 21.2,
-    "line": "8.9 pts, 3.6 reb, 0.9 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 144,
-    "nba_ppg": 6.7,
-    "nba_mpg": 14.6,
-    "best_ppg": 8.9,
-    "tier": "Early career",
-    "sim": 75.0
+    "sim": 77.0
    }
   ]
  },
@@ -11033,9 +11201,9 @@
  "Amare Bynum": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "15.5 pts, 5.6 reb, 1.4 ast, 61 TS%",
-  "games": 13,
-  "mpg": 31.8,
+  "season_line": "16.1 pts, 5.5 reb, 1.4 ast, 62 TS%",
+  "games": 14,
+  "mpg": 31.6,
   "comps": [
    {
     "name": "Lamar Stevens",
@@ -11068,19 +11236,19 @@
     "sim": 82.0
    },
    {
-    "name": "Robert Franks",
-    "college": "Washington State",
-    "season": 2017,
-    "ht": "6'7\"",
-    "age": 20.5,
-    "line": "6.3 pts, 3.3 reb, 0.8 ast, 53 TS%",
+    "name": "Feron Hunt",
+    "college": "SMU",
+    "season": 2020,
+    "ht": "6'8\"",
+    "age": 21.0,
+    "line": "11.0 pts, 6.7 reb, 1.0 ast, 62 TS%",
     "pick": null,
-    "nba_g": 7,
-    "nba_ppg": 6.1,
-    "nba_mpg": 14.4,
+    "nba_g": 2,
+    "nba_ppg": 0.0,
+    "nba_mpg": 4.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 81.0
+    "sim": 80.0
    },
    {
     "name": "De'Andre Hunter",
@@ -11095,21 +11263,21 @@
     "nba_mpg": 29.8,
     "best_ppg": 16.3,
     "tier": "Starter",
-    "sim": 81.0
+    "sim": 80.0
    },
    {
-    "name": "Keita Bates-Diop",
-    "college": "Ohio State",
-    "season": 2016,
+    "name": "PJ Hall",
+    "college": "Clemson",
+    "season": 2022,
     "ht": "6'8\"",
-    "age": 20.4,
-    "line": "11.6 pts, 6.4 reb, 1.1 ast, 55 TS%",
-    "pick": 48,
-    "nba_g": 287,
-    "nba_ppg": 5.9,
-    "nba_mpg": 16.1,
-    "best_ppg": 9.8,
-    "tier": "Bench",
+    "age": 20.3,
+    "line": "15.5 pts, 5.8 reb, 1.6 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 38,
+    "nba_ppg": 3.1,
+    "nba_mpg": 7.7,
+    "best_ppg": null,
+    "tier": "Early career",
     "sim": 80.0
    }
   ]
@@ -11179,7 +11347,7 @@
     "nba_mpg": 12.4,
     "best_ppg": 3.1,
     "tier": "Bench",
-    "sim": 78.0
+    "sim": 79.0
    },
    {
     "name": "Marques Bolden",
@@ -11221,21 +11389,6 @@
     "sim": 81.0
    },
    {
-    "name": "Seth Lundy",
-    "college": "Penn State",
-    "season": 2022,
-    "ht": "6'4\"",
-    "age": 22.2,
-    "line": "11.9 pts, 4.9 reb, 0.7 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 9,
-    "nba_ppg": 1.6,
-    "nba_mpg": 5.8,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 81.0
-   },
-   {
     "name": "Eric Paschall",
     "college": "Villanova",
     "season": 2019,
@@ -11248,6 +11401,21 @@
     "nba_mpg": 19.2,
     "best_ppg": 14.1,
     "tier": "Bench",
+    "sim": 81.0
+   },
+   {
+    "name": "Seth Lundy",
+    "college": "Penn State",
+    "season": 2022,
+    "ht": "6'4\"",
+    "age": 22.2,
+    "line": "11.9 pts, 4.9 reb, 0.7 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 9,
+    "nba_ppg": 1.6,
+    "nba_mpg": 5.8,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 81.0
    },
    {
@@ -11332,7 +11500,7 @@
     "nba_mpg": 8.7,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 76.0
+    "sim": 75.0
    },
    {
     "name": "Jordan Walsh",
@@ -11369,25 +11537,10 @@
  "Coen Carr": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "8.9 pts, 4.6 reb, 1.3 ast, 55 TS%",
-  "games": 11,
-  "mpg": 24.3,
+  "season_line": "8.8 pts, 4.6 reb, 1.6 ast, 55 TS%",
+  "games": 12,
+  "mpg": 24.0,
   "comps": [
-   {
-    "name": "Yves Pons",
-    "college": "Tennessee",
-    "season": 2021,
-    "ht": "6'6\"",
-    "age": 22.1,
-    "line": "8.7 pts, 5.3 reb, 0.7 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 11,
-    "nba_ppg": 1.2,
-    "nba_mpg": 6.4,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 79.0
-   },
    {
     "name": "Emanuel Miller",
     "college": "TCU",
@@ -11404,6 +11557,21 @@
     "sim": 79.0
    },
    {
+    "name": "Yves Pons",
+    "college": "Tennessee",
+    "season": 2021,
+    "ht": "6'6\"",
+    "age": 22.1,
+    "line": "8.7 pts, 5.3 reb, 0.7 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 11,
+    "nba_ppg": 1.2,
+    "nba_mpg": 6.4,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 78.0
+   },
+   {
     "name": "Stanley Umude",
     "college": "Arkansas",
     "season": 2022,
@@ -11416,7 +11584,22 @@
     "nba_mpg": 8.2,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 79.0
+    "sim": 77.0
+   },
+   {
+    "name": "Gary Clark",
+    "college": "Cincinnati",
+    "season": 2017,
+    "ht": "6'6\"",
+    "age": 22.6,
+    "line": "10.8 pts, 7.9 reb, 2.1 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 177,
+    "nba_ppg": 3.2,
+    "nba_mpg": 13.5,
+    "best_ppg": 4.1,
+    "tier": "Bench",
+    "sim": 76.0
    },
    {
     "name": "Daeqwon Plowden",
@@ -11431,22 +11614,7 @@
     "nba_mpg": 20.5,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 78.0
-   },
-   {
-    "name": "Jermaine Samuels Jr.",
-    "college": "Villanova",
-    "season": 2022,
-    "ht": "6'7\"",
-    "age": 23.6,
-    "line": "11.1 pts, 6.5 reb, 1.4 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 13,
-    "nba_ppg": 1.5,
-    "nba_mpg": 4.5,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 77.0
+    "sim": 76.0
    }
   ]
  },
@@ -11599,21 +11767,21 @@
     "nba_mpg": 10.1,
     "best_ppg": 4.6,
     "tier": "Early career",
-    "sim": 72.0
+    "sim": 73.0
    },
    {
-    "name": "Damion Baugh",
-    "college": "TCU",
-    "season": 2023,
-    "ht": "6'4\"",
-    "age": 22.9,
-    "line": "12.6 pts, 4.7 reb, 5.8 ast, 53 TS%",
+    "name": "Jordan McLaughlin",
+    "college": "USC",
+    "season": 2018,
+    "ht": "6'0\"",
+    "age": 22.2,
+    "line": "12.8 pts, 3.7 reb, 7.8 ast, 57 TS%",
     "pick": null,
-    "nba_g": 15,
-    "nba_ppg": 7.3,
-    "nba_mpg": 24.7,
-    "best_ppg": null,
-    "tier": "Early career",
+    "nba_g": 371,
+    "nba_ppg": 3.6,
+    "nba_mpg": 12.6,
+    "best_ppg": 5.0,
+    "tier": "Bench",
     "sim": 72.0
    }
   ]
@@ -11621,9 +11789,9 @@
  "Nolan Winter": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "9.6 pts, 7.0 reb, 1.5 ast, 51 TS%",
-  "games": 12,
-  "mpg": 26.4,
+  "season_line": "9.9 pts, 6.9 reb, 1.5 ast, 52 TS%",
+  "games": 13,
+  "mpg": 25.8,
   "comps": [
    {
     "name": "Mouhamed Gueye",
@@ -11671,21 +11839,6 @@
     "sim": 73.0
    },
    {
-    "name": "Nae'Qwan Tomlin",
-    "college": "Kansas State",
-    "season": 2023,
-    "ht": "6'8\"",
-    "age": 22.5,
-    "line": "10.4 pts, 5.9 reb, 1.2 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 75,
-    "nba_ppg": 5.6,
-    "nba_mpg": 14.5,
-    "best_ppg": 5.5,
-    "tier": "Early career",
-    "sim": 73.0
-   },
-   {
     "name": "Jeremiah Robinson-Earl",
     "college": "Villanova",
     "season": 2021,
@@ -11698,7 +11851,22 @@
     "nba_mpg": 17.7,
     "best_ppg": 7.5,
     "tier": "Bench",
-    "sim": 72.0
+    "sim": 73.0
+   },
+   {
+    "name": "Oso Ighodaro",
+    "college": "Marquette",
+    "season": 2024,
+    "ht": "6'11\"",
+    "age": 21.9,
+    "line": "13.4 pts, 6.9 reb, 2.9 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 166,
+    "nba_ppg": 5.7,
+    "nba_mpg": 20.9,
+    "best_ppg": 6.5,
+    "tier": "Early career",
+    "sim": 73.0
    }
   ]
  },
@@ -11792,8 +11960,8 @@
  "Money Williams": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "15.9 pts, 4.6 reb, 3.9 ast, 54 TS%",
-  "games": 10,
+  "season_line": "15.9 pts, 4.6 reb, 3.9 ast, 53 TS%",
+  "games": 11,
   "mpg": 34.7,
   "comps": [
    {
@@ -11809,7 +11977,22 @@
     "nba_mpg": 7.5,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 83.0
+    "sim": 82.0
+   },
+   {
+    "name": "Lindy Waters III",
+    "college": "Oklahoma State",
+    "season": 2020,
+    "ht": "6'5\"",
+    "age": 22.9,
+    "line": "10.5 pts, 4.2 reb, 2.4 ast, 50 TS%",
+    "pick": null,
+    "nba_g": 208,
+    "nba_ppg": 4.4,
+    "nba_mpg": 11.6,
+    "best_ppg": 5.1,
+    "tier": "Bench",
+    "sim": 82.0
    },
    {
     "name": "Austin Reaves",
@@ -11827,21 +12010,6 @@
     "sim": 82.0
    },
    {
-    "name": "Lindy Waters III",
-    "college": "Oklahoma State",
-    "season": 2020,
-    "ht": "6'5\"",
-    "age": 22.9,
-    "line": "10.5 pts, 4.2 reb, 2.4 ast, 50 TS%",
-    "pick": null,
-    "nba_g": 208,
-    "nba_ppg": 4.4,
-    "nba_mpg": 11.6,
-    "best_ppg": 5.1,
-    "tier": "Bench",
-    "sim": 81.0
-   },
-   {
     "name": "Marcus Garrett",
     "college": "Kansas",
     "season": 2021,
@@ -11854,21 +12022,21 @@
     "nba_mpg": 12.9,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 80.0
+    "sim": 81.0
    },
    {
-    "name": "Isaiah Wong",
-    "college": "Miami",
-    "season": 2023,
-    "ht": "6'4\"",
-    "age": 22.4,
-    "line": "16.2 pts, 4.3 reb, 3.2 ast, 59 TS%",
+    "name": "Keaton Wallace",
+    "college": "UTSA",
+    "season": 2021,
+    "ht": "6'3\"",
+    "age": 22.3,
+    "line": "16.8 pts, 5.5 reb, 3.4 ast, 53 TS%",
     "pick": null,
-    "nba_g": 22,
-    "nba_ppg": 5.5,
-    "nba_mpg": 12.3,
-    "best_ppg": null,
-    "tier": "Fringe",
+    "nba_g": 86,
+    "nba_ppg": 4.2,
+    "nba_mpg": 12.2,
+    "best_ppg": 3.5,
+    "tier": "Early career",
     "sim": 79.0
    }
   ]
@@ -11876,40 +12044,10 @@
  "Robert Wright III": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "20.3 pts, 2.9 reb, 5.0 ast, 54 TS%",
-  "games": 9,
-  "mpg": 30.2,
+  "season_line": "20.1 pts, 2.7 reb, 5.3 ast, 55 TS%",
+  "games": 10,
+  "mpg": 30.0,
   "comps": [
-   {
-    "name": "KJ Simpson",
-    "college": "Colorado",
-    "season": 2023,
-    "ht": "6'1\"",
-    "age": 20.9,
-    "line": "15.9 pts, 4.3 reb, 3.8 ast, 50 TS%",
-    "pick": null,
-    "nba_g": 56,
-    "nba_ppg": 6.7,
-    "nba_mpg": 19.7,
-    "best_ppg": null,
-    "tier": "Early career",
-    "sim": 80.0
-   },
-   {
-    "name": "Mac McClung",
-    "college": "Georgetown",
-    "season": 2020,
-    "ht": "6'2\"",
-    "age": 21.5,
-    "line": "15.7 pts, 3.1 reb, 2.4 ast, 51 TS%",
-    "pick": null,
-    "nba_g": 17,
-    "nba_ppg": 5.9,
-    "nba_mpg": 12.4,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 79.0
-   },
    {
     "name": "Devon Dotson",
     "college": "Kansas",
@@ -11923,7 +12061,7 @@
     "nba_mpg": 6.7,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 78.0
+    "sim": 79.0
    },
    {
     "name": "Shamorie Ponds",
@@ -11938,22 +12076,52 @@
     "nba_mpg": 2.8,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 78.0
+   },
+   {
+    "name": "KJ Simpson",
+    "college": "Colorado",
+    "season": 2023,
+    "ht": "6'1\"",
+    "age": 20.9,
+    "line": "15.9 pts, 4.3 reb, 3.8 ast, 50 TS%",
+    "pick": null,
+    "nba_g": 56,
+    "nba_ppg": 6.7,
+    "nba_mpg": 19.7,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 78.0
+   },
+   {
+    "name": "Mac McClung",
+    "college": "Georgetown",
+    "season": 2020,
+    "ht": "6'2\"",
+    "age": 21.5,
+    "line": "15.7 pts, 3.1 reb, 2.4 ast, 51 TS%",
+    "pick": null,
+    "nba_g": 17,
+    "nba_ppg": 5.9,
+    "nba_mpg": 12.4,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 77.0
    },
    {
-    "name": "Carlik Jones",
-    "college": "Radford",
-    "season": 2019,
-    "ht": "6'0\"",
-    "age": 21.5,
-    "line": "15.7 pts, 5.2 reb, 5.8 ast, 54 TS%",
+    "name": "RayJ Dennis",
+    "college": "Toledo",
+    "season": 2023,
+    "ht": "6'2\"",
+    "age": 22.2,
+    "line": "19.5 pts, 4.3 reb, 5.8 ast, 57 TS%",
     "pick": null,
-    "nba_g": 12,
-    "nba_ppg": 2.0,
-    "nba_mpg": 6.6,
+    "nba_g": 33,
+    "nba_ppg": 3.8,
+    "nba_mpg": 9.8,
     "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 76.0
+    "tier": "Early career",
+    "sim": 77.0
    }
   ]
  },
@@ -11980,21 +12148,6 @@
     "sim": 79.0
    },
    {
-    "name": "Isaiah Mobley",
-    "college": "USC",
-    "season": 2022,
-    "ht": "6'8\"",
-    "age": 22.7,
-    "line": "14.2 pts, 8.3 reb, 3.3 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 22,
-    "nba_ppg": 2.7,
-    "nba_mpg": 7.9,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 78.0
-   },
-   {
     "name": "Dean Wade",
     "college": "Kansas State",
     "season": 2019,
@@ -12007,6 +12160,21 @@
     "nba_mpg": 20.2,
     "best_ppg": 6.0,
     "tier": "Rotation",
+    "sim": 78.0
+   },
+   {
+    "name": "Isaiah Mobley",
+    "college": "USC",
+    "season": 2022,
+    "ht": "6'8\"",
+    "age": 22.7,
+    "line": "14.2 pts, 8.3 reb, 3.3 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 22,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.9,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 78.0
    },
    {
@@ -12044,8 +12212,8 @@
  "Darius Bivins": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "10.9 pts, 3.1 reb, 3.9 ast, 58 TS%",
-  "games": 14,
+  "season_line": "11.1 pts, 3.3 reb, 3.7 ast, 59 TS%",
+  "games": 15,
   "mpg": 26.7,
   "comps": [
    {
@@ -12061,22 +12229,7 @@
     "nba_mpg": 12.6,
     "best_ppg": 5.0,
     "tier": "Bench",
-    "sim": 80.0
-   },
-   {
-    "name": "Shamorie Ponds",
-    "college": "St. John's",
-    "season": 2017,
-    "ht": "6'0\"",
-    "age": 19.0,
-    "line": "17.4 pts, 4.4 reb, 3.1 ast, 58 TS%",
-    "pick": null,
-    "nba_g": 4,
-    "nba_ppg": 2.2,
-    "nba_mpg": 2.8,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 78.0
+    "sim": 81.0
    },
    {
     "name": "Jahmir Young",
@@ -12091,22 +12244,22 @@
     "nba_mpg": 4.6,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 78.0
+    "sim": 81.0
    },
    {
-    "name": "Cason Wallace",
-    "college": "Kentucky",
-    "season": 2023,
-    "ht": "6'3\"",
-    "age": 19.6,
-    "line": "11.7 pts, 3.7 reb, 4.2 ast, 55 TS%",
+    "name": "Shamorie Ponds",
+    "college": "St. John's",
+    "season": 2017,
+    "ht": "6'0\"",
+    "age": 19.0,
+    "line": "17.4 pts, 4.4 reb, 3.1 ast, 58 TS%",
     "pick": null,
-    "nba_g": 279,
-    "nba_ppg": 7.6,
-    "nba_mpg": 24.3,
-    "best_ppg": 8.6,
-    "tier": "Rotation",
-    "sim": 77.0
+    "nba_g": 4,
+    "nba_ppg": 2.2,
+    "nba_mpg": 2.8,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 80.0
    },
    {
     "name": "Jose Alvarado",
@@ -12121,16 +12274,31 @@
     "nba_mpg": 19.1,
     "best_ppg": 10.3,
     "tier": "Rotation",
-    "sim": 77.0
+    "sim": 79.0
+   },
+   {
+    "name": "Devon Dotson",
+    "college": "Kansas",
+    "season": 2019,
+    "ht": "6'1\"",
+    "age": 19.9,
+    "line": "12.3 pts, 3.7 reb, 3.5 ast, 60 TS%",
+    "pick": null,
+    "nba_g": 28,
+    "nba_ppg": 2.0,
+    "nba_mpg": 6.7,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 79.0
    }
   ]
  },
  "Thomas Dowd": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "6.2 pts, 7.4 reb, 1.4 ast, 62 TS%",
-  "games": 12,
-  "mpg": 25.2,
+  "season_line": "6.2 pts, 7.5 reb, 1.3 ast, 61 TS%",
+  "games": 13,
+  "mpg": 25.0,
   "comps": [
    {
     "name": "Kenrich Williams",
@@ -12145,7 +12313,22 @@
     "nba_mpg": 18.6,
     "best_ppg": 8.0,
     "tier": "Rotation",
-    "sim": 76.0
+    "sim": 77.0
+   },
+   {
+    "name": "Braxton Key",
+    "college": "Virginia",
+    "season": 2019,
+    "ht": "6'8\"",
+    "age": 22.4,
+    "line": "5.7 pts, 5.3 reb, 1.0 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 41,
+    "nba_ppg": 2.7,
+    "nba_mpg": 7.3,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 73.0
    },
    {
     "name": "Devin Robinson",
@@ -12163,21 +12346,6 @@
     "sim": 72.0
    },
    {
-    "name": "Braxton Key",
-    "college": "Virginia",
-    "season": 2019,
-    "ht": "6'8\"",
-    "age": 22.4,
-    "line": "5.7 pts, 5.3 reb, 1.0 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 41,
-    "nba_ppg": 2.7,
-    "nba_mpg": 7.3,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 71.0
-   },
-   {
     "name": "Emanuel Miller",
     "college": "TCU",
     "season": 2023,
@@ -12190,7 +12358,7 @@
     "nba_mpg": 5.2,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 71.0
+    "sim": 72.0
    },
    {
     "name": "Jamal Cain",
@@ -12205,16 +12373,16 @@
     "nba_mpg": 13.4,
     "best_ppg": 5.7,
     "tier": "Bench",
-    "sim": 69.0
+    "sim": 70.0
    }
   ]
  },
  "Roko Prkacin": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "11.7 pts, 6.4 reb, 1.9 ast, 68 TS%",
-  "games": 13,
-  "mpg": 25.2,
+  "season_line": "12.0 pts, 6.4 reb, 1.9 ast, 67 TS%",
+  "games": 14,
+  "mpg": 25.6,
   "comps": [
    {
     "name": "Trendon Watford",
@@ -12229,7 +12397,7 @@
     "nba_mpg": 17.2,
     "best_ppg": 10.5,
     "tier": "Bench",
-    "sim": 81.0
+    "sim": 82.0
    },
    {
     "name": "Tyler Cook",
@@ -12244,7 +12412,7 @@
     "nba_mpg": 10.8,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 80.0
+    "sim": 82.0
    },
    {
     "name": "Timmy Allen",
@@ -12259,7 +12427,7 @@
     "nba_mpg": 24.8,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 78.0
+    "sim": 79.0
    },
    {
     "name": "Kendall Brown",
@@ -12274,7 +12442,7 @@
     "nba_mpg": 4.4,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 77.0
+    "sim": 78.0
    },
    {
     "name": "Jake LaRavia",
@@ -12289,7 +12457,7 @@
     "nba_mpg": 21.4,
     "best_ppg": 7.8,
     "tier": "Rotation",
-    "sim": 76.0
+    "sim": 77.0
    }
   ]
  },
@@ -12467,9 +12635,9 @@
  "Jaden Toombs": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "11.5 pts, 6.9 reb, 2.6 ast, 63 TS%",
-  "games": 13,
-  "mpg": 24.9,
+  "season_line": "11.7 pts, 7.1 reb, 2.5 ast, 63 TS%",
+  "games": 14,
+  "mpg": 25.0,
   "comps": [
    {
     "name": "Kyle Filipowski",
@@ -12499,37 +12667,22 @@
     "nba_mpg": 23.1,
     "best_ppg": 13.4,
     "tier": "Rotation",
-    "sim": 74.0
+    "sim": 77.0
    },
    {
-    "name": "Paolo Banchero",
-    "college": "Duke",
-    "season": 2022,
-    "ht": "6'10\"",
-    "age": 19.6,
-    "line": "17.2 pts, 7.8 reb, 3.2 ast, 56 TS%",
-    "pick": null,
-    "nba_g": 295,
-    "nba_ppg": 22.6,
-    "nba_mpg": 34.7,
-    "best_ppg": 26.1,
-    "tier": "Star",
-    "sim": 72.0
-   },
-   {
-    "name": "Trendon Watford",
-    "college": "LSU",
-    "season": 2021,
-    "ht": "6'8\"",
-    "age": 20.6,
-    "line": "16.3 pts, 7.4 reb, 2.9 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 284,
-    "nba_ppg": 7.5,
-    "nba_mpg": 17.2,
-    "best_ppg": 10.5,
-    "tier": "Bench",
-    "sim": 72.0
+    "name": "Ray Spalding",
+    "college": "Louisville",
+    "season": 2018,
+    "ht": "6'9\"",
+    "age": 21.3,
+    "line": "12.3 pts, 8.7 reb, 1.3 ast, 57 TS%",
+    "pick": 56,
+    "nba_g": 16,
+    "nba_ppg": 3.6,
+    "nba_mpg": 10.4,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 73.0
    },
    {
     "name": "Jalen McDaniels",
@@ -12544,6 +12697,21 @@
     "nba_mpg": 18.1,
     "best_ppg": 8.8,
     "tier": "Rotation",
+    "sim": 72.0
+   },
+   {
+    "name": "Mouhamed Gueye",
+    "college": "Washington State",
+    "season": 2023,
+    "ht": "6'11\"",
+    "age": 20.6,
+    "line": "14.3 pts, 8.4 reb, 1.9 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 125,
+    "nba_ppg": 4.7,
+    "nba_mpg": 15.0,
+    "best_ppg": 4.2,
+    "tier": "Bench",
     "sim": 72.0
    }
   ]
@@ -12719,9 +12887,9 @@
  "Zayden High": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "15.6 pts, 7.3 reb, 2.3 ast, 69 TS%",
-  "games": 13,
-  "mpg": 25.5,
+  "season_line": "15.5 pts, 7.2 reb, 2.1 ast, 68 TS%",
+  "games": 14,
+  "mpg": 25.6,
   "comps": [
    {
     "name": "Orlando Robinson",
@@ -12736,7 +12904,7 @@
     "nba_mpg": 13.2,
     "best_ppg": 6.9,
     "tier": "Bench",
-    "sim": 78.0
+    "sim": 79.0
    },
    {
     "name": "Chimezie Metu",
@@ -12751,7 +12919,7 @@
     "nba_mpg": 13.7,
     "best_ppg": 8.9,
     "tier": "Bench",
-    "sim": 75.0
+    "sim": 77.0
    },
    {
     "name": "Adama Sanogo",
@@ -12766,37 +12934,37 @@
     "nba_mpg": 7.3,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 77.0
+   },
+   {
+    "name": "Jalen McDaniels",
+    "college": "San Diego State",
+    "season": 2019,
+    "ht": "6'9\"",
+    "age": 21.4,
+    "line": "15.9 pts, 8.3 reb, 2.1 ast, 53 TS%",
+    "pick": 52,
+    "nba_g": 259,
+    "nba_ppg": 6.7,
+    "nba_mpg": 18.1,
+    "best_ppg": 8.8,
+    "tier": "Rotation",
     "sim": 75.0
    },
    {
-    "name": "Xavier Cooks",
-    "college": "Winthrop",
-    "season": 2017,
-    "ht": "6'8\"",
-    "age": 21.8,
-    "line": "16.5 pts, 9.1 reb, 2.8 ast, 57 TS%",
+    "name": "Kyle Filipowski",
+    "college": "Duke",
+    "season": 2024,
+    "ht": "6'11\"",
+    "age": 20.6,
+    "line": "16.4 pts, 8.3 reb, 2.8 ast, 58 TS%",
     "pick": null,
-    "nba_g": 10,
-    "nba_ppg": 3.8,
-    "nba_mpg": 12.6,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 74.0
-   },
-   {
-    "name": "Reggie Perry",
-    "college": "Mississippi State",
-    "season": 2020,
-    "ht": "6'9\"",
-    "age": 20.3,
-    "line": "17.4 pts, 10.1 reb, 2.3 ast, 60 TS%",
-    "pick": 57,
-    "nba_g": 41,
-    "nba_ppg": 4.5,
-    "nba_mpg": 10.1,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 74.0
+    "nba_g": 164,
+    "nba_ppg": 10.0,
+    "nba_mpg": 21.2,
+    "best_ppg": 11.4,
+    "tier": "Early career",
+    "sim": 75.0
    }
   ]
  },
@@ -13036,18 +13204,18 @@
     "sim": 79.0
    },
    {
-    "name": "Toumani Camara",
-    "college": "Georgia",
-    "season": 2021,
+    "name": "P.J. Washington",
+    "college": "Kentucky",
+    "season": 2019,
     "ht": "6'7\"",
-    "age": 21.1,
-    "line": "12.8 pts, 7.7 reb, 1.6 ast, 55 TS%",
-    "pick": null,
-    "nba_g": 257,
-    "nba_ppg": 10.9,
-    "nba_mpg": 30.6,
-    "best_ppg": 13.0,
-    "tier": "Rotation",
+    "age": 20.8,
+    "line": "15.2 pts, 7.5 reb, 1.8 ast, 60 TS%",
+    "pick": 12,
+    "nba_g": 490,
+    "nba_ppg": 13.2,
+    "nba_mpg": 30.8,
+    "best_ppg": 15.7,
+    "tier": "Starter",
     "sim": 79.0
    }
   ]
@@ -13310,9 +13478,9 @@
  "Bryson Tiller": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "13.2 pts, 7.0 reb, 1.1 ast, 57 TS%",
-  "games": 13,
-  "mpg": 26.6,
+  "season_line": "13.4 pts, 7.4 reb, 1.1 ast, 59 TS%",
+  "games": 14,
+  "mpg": 26.8,
   "comps": [
    {
     "name": "Chimezie Metu",
@@ -13327,21 +13495,36 @@
     "nba_mpg": 13.7,
     "best_ppg": 8.9,
     "tier": "Bench",
-    "sim": 81.0
+    "sim": 80.0
    },
    {
-    "name": "Henry Ellenson",
-    "college": "Marquette",
-    "season": 2016,
+    "name": "Drew Eubanks",
+    "college": "Oregon State",
+    "season": 2017,
     "ht": "6'10\"",
-    "age": 19.4,
-    "line": "17.0 pts, 9.7 reb, 1.8 ast, 54 TS%",
-    "pick": 18,
-    "nba_g": 81,
-    "nba_ppg": 4.2,
-    "nba_mpg": 9.7,
-    "best_ppg": null,
+    "age": 20.4,
+    "line": "14.5 pts, 8.3 reb, 1.2 ast, 62 TS%",
+    "pick": null,
+    "nba_g": 430,
+    "nba_ppg": 5.6,
+    "nba_mpg": 15.1,
+    "best_ppg": 7.7,
     "tier": "Bench",
+    "sim": 80.0
+   },
+   {
+    "name": "Santi Aldama",
+    "college": "Loyola Maryland",
+    "season": 2021,
+    "ht": "7'0\"",
+    "age": 20.5,
+    "line": "21.2 pts, 10.1 reb, 2.3 ast, 60 TS%",
+    "pick": 30,
+    "nba_g": 301,
+    "nba_ppg": 10.3,
+    "nba_mpg": 23.1,
+    "best_ppg": 14.0,
+    "tier": "Rotation",
     "sim": 78.0
    },
    {
@@ -13360,33 +13543,18 @@
     "sim": 78.0
    },
    {
-    "name": "Drew Eubanks",
-    "college": "Oregon State",
-    "season": 2017,
-    "ht": "6'10\"",
-    "age": 20.4,
-    "line": "14.5 pts, 8.3 reb, 1.2 ast, 62 TS%",
-    "pick": null,
-    "nba_g": 430,
-    "nba_ppg": 5.6,
-    "nba_mpg": 15.1,
-    "best_ppg": 7.7,
-    "tier": "Bench",
-    "sim": 77.0
-   },
-   {
-    "name": "Nic Claxton",
-    "college": "Georgia",
-    "season": 2019,
-    "ht": "6'11\"",
-    "age": 20.2,
-    "line": "13.0 pts, 8.6 reb, 1.8 ast, 54 TS%",
-    "pick": 31,
-    "nba_g": 410,
-    "nba_ppg": 10.3,
-    "nba_mpg": 25.7,
-    "best_ppg": 12.5,
-    "tier": "Rotation",
+    "name": "Stephen Zimmerman",
+    "college": "UNLV",
+    "season": 2016,
+    "ht": "7'0\"",
+    "age": 19.8,
+    "line": "10.5 pts, 8.7 reb, 0.8 ast, 53 TS%",
+    "pick": 41,
+    "nba_g": 19,
+    "nba_ppg": 1.2,
+    "nba_mpg": 5.8,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 77.0
    }
   ]
@@ -13459,19 +13627,19 @@
     "sim": 72.0
    },
    {
-    "name": "Xavier Cooks",
-    "college": "Winthrop",
-    "season": 2015,
-    "ht": "6'8\"",
-    "age": 19.8,
-    "line": "7.8 pts, 6.1 reb, 1.5 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 10,
-    "nba_ppg": 3.8,
-    "nba_mpg": 12.6,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 72.0
+    "name": "Ivan Rabb",
+    "college": "California",
+    "season": 2017,
+    "ht": "6'10\"",
+    "age": 20.4,
+    "line": "14.0 pts, 10.5 reb, 1.5 ast, 55 TS%",
+    "pick": 35,
+    "nba_g": 84,
+    "nba_ppg": 5.8,
+    "nba_mpg": 14.8,
+    "best_ppg": 5.8,
+    "tier": "Bench",
+    "sim": 71.0
    }
   ]
  },
@@ -13528,21 +13696,6 @@
     "sim": 75.0
    },
    {
-    "name": "Tyler Kolek",
-    "college": "Marquette",
-    "season": 2022,
-    "ht": "6'2\"",
-    "age": 21.2,
-    "line": "6.7 pts, 3.7 reb, 5.9 ast, 44 TS%",
-    "pick": null,
-    "nba_g": 132,
-    "nba_ppg": 3.5,
-    "nba_mpg": 10.1,
-    "best_ppg": 4.6,
-    "tier": "Early career",
-    "sim": 74.0
-   },
-   {
     "name": "Zavier Simpson",
     "college": "Michigan",
     "season": 2019,
@@ -13555,6 +13708,21 @@
     "nba_mpg": 30.6,
     "best_ppg": null,
     "tier": "Fringe",
+    "sim": 74.0
+   },
+   {
+    "name": "Tyler Kolek",
+    "college": "Marquette",
+    "season": 2022,
+    "ht": "6'2\"",
+    "age": 21.2,
+    "line": "6.7 pts, 3.7 reb, 5.9 ast, 44 TS%",
+    "pick": null,
+    "nba_g": 132,
+    "nba_ppg": 3.5,
+    "nba_mpg": 10.1,
+    "best_ppg": 4.6,
+    "tier": "Early career",
     "sim": 74.0
    }
   ]
@@ -13646,9 +13814,9 @@
  "Julius Price": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "16.3 pts, 3.2 reb, 2.5 ast, 59 TS%",
-  "games": 13,
-  "mpg": 33.3,
+  "season_line": "16.1 pts, 3.1 reb, 2.4 ast, 60 TS%",
+  "games": 14,
+  "mpg": 32.9,
   "comps": [
    {
     "name": "Frank Jackson",
@@ -13663,22 +13831,7 @@
     "nba_mpg": 18.1,
     "best_ppg": 10.6,
     "tier": "Rotation",
-    "sim": 86.0
-   },
-   {
-    "name": "Tyrese Maxey",
-    "college": "Kentucky",
-    "season": 2020,
-    "ht": "6'2\"",
-    "age": 19.6,
-    "line": "14.0 pts, 4.3 reb, 3.2 ast, 54 TS%",
-    "pick": 21,
-    "nba_g": 466,
-    "nba_ppg": 21.0,
-    "nba_mpg": 33.3,
-    "best_ppg": 26.9,
-    "tier": "Star",
-    "sim": 85.0
+    "sim": 87.0
    },
    {
     "name": "Malaki Branham",
@@ -13693,7 +13846,22 @@
     "nba_mpg": 18.1,
     "best_ppg": 10.2,
     "tier": "Rotation",
-    "sim": 83.0
+    "sim": 85.0
+   },
+   {
+    "name": "Tyrese Maxey",
+    "college": "Kentucky",
+    "season": 2020,
+    "ht": "6'2\"",
+    "age": 19.6,
+    "line": "14.0 pts, 4.3 reb, 3.2 ast, 54 TS%",
+    "pick": 21,
+    "nba_g": 466,
+    "nba_ppg": 21.0,
+    "nba_mpg": 33.3,
+    "best_ppg": 26.9,
+    "tier": "Star",
+    "sim": 84.0
    },
    {
     "name": "Malik Newman",
@@ -13711,18 +13879,18 @@
     "sim": 81.0
    },
    {
-    "name": "AJ Green",
-    "college": "Northern Iowa",
-    "season": 2019,
-    "ht": "6'4\"",
-    "age": 19.7,
-    "line": "15.0 pts, 3.0 reb, 2.3 ast, 53 TS%",
-    "pick": null,
-    "nba_g": 271,
-    "nba_ppg": 7.2,
-    "nba_mpg": 20.1,
-    "best_ppg": 10.4,
-    "tier": "Rotation",
+    "name": "Malik Monk",
+    "college": "Kentucky",
+    "season": 2017,
+    "ht": "6'3\"",
+    "age": 19.4,
+    "line": "19.8 pts, 2.5 reb, 2.3 ast, 59 TS%",
+    "pick": 11,
+    "nba_g": 610,
+    "nba_ppg": 12.3,
+    "nba_mpg": 22.7,
+    "best_ppg": 17.2,
+    "tier": "Starter",
     "sim": 81.0
    }
   ]
@@ -13819,21 +13987,6 @@
   "mpg": 25.5,
   "comps": [
    {
-    "name": "Jordan Walsh",
-    "college": "Arkansas",
-    "season": 2023,
-    "ht": "6'6\"",
-    "age": 19.3,
-    "line": "7.1 pts, 3.9 reb, 0.9 ast, 52 TS%",
-    "pick": null,
-    "nba_g": 161,
-    "nba_ppg": 3.5,
-    "nba_mpg": 13.0,
-    "best_ppg": 5.0,
-    "tier": "Bench",
-    "sim": 77.0
-   },
-   {
     "name": "Jaime Jaquez Jr.",
     "college": "UCLA",
     "season": 2020,
@@ -13846,7 +13999,22 @@
     "nba_mpg": 25.9,
     "best_ppg": 15.3,
     "tier": "Starter",
-    "sim": 77.0
+    "sim": 76.0
+   },
+   {
+    "name": "Jordan Walsh",
+    "college": "Arkansas",
+    "season": 2023,
+    "ht": "6'6\"",
+    "age": 19.3,
+    "line": "7.1 pts, 3.9 reb, 0.9 ast, 52 TS%",
+    "pick": null,
+    "nba_g": 161,
+    "nba_ppg": 3.5,
+    "nba_mpg": 13.0,
+    "best_ppg": 5.0,
+    "tier": "Bench",
+    "sim": 76.0
    },
    {
     "name": "Matisse Thybulle",
@@ -13930,7 +14098,7 @@
     "nba_mpg": 5.7,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 79.0
+    "sim": 80.0
    },
    {
     "name": "Sandro Mamukelashvili",
@@ -14017,18 +14185,18 @@
     "sim": 77.0
    },
    {
-    "name": "Bronny James",
-    "college": "USC",
-    "season": 2024,
-    "ht": "6'2\"",
-    "age": 19.7,
-    "line": "4.8 pts, 2.8 reb, 2.1 ast, 48 TS%",
+    "name": "Ashton Hagans",
+    "college": "Kentucky",
+    "season": 2019,
+    "ht": "6'3\"",
+    "age": 20.0,
+    "line": "7.7 pts, 2.6 reb, 4.3 ast, 56 TS%",
     "pick": null,
-    "nba_g": 85,
-    "nba_ppg": 2.4,
-    "nba_mpg": 7.3,
-    "best_ppg": 2.7,
-    "tier": "Early career",
+    "nba_g": 21,
+    "nba_ppg": 3.8,
+    "nba_mpg": 15.2,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 76.0
    },
    {
@@ -14047,18 +14215,18 @@
     "sim": 76.0
    },
    {
-    "name": "Ashton Hagans",
-    "college": "Kentucky",
-    "season": 2019,
-    "ht": "6'3\"",
-    "age": 20.0,
-    "line": "7.7 pts, 2.6 reb, 4.3 ast, 56 TS%",
+    "name": "Bronny James",
+    "college": "USC",
+    "season": 2024,
+    "ht": "6'2\"",
+    "age": 19.7,
+    "line": "4.8 pts, 2.8 reb, 2.1 ast, 48 TS%",
     "pick": null,
-    "nba_g": 21,
-    "nba_ppg": 3.8,
-    "nba_mpg": 15.2,
-    "best_ppg": null,
-    "tier": "Fringe",
+    "nba_g": 85,
+    "nba_ppg": 2.4,
+    "nba_mpg": 7.3,
+    "best_ppg": 2.7,
+    "tier": "Early career",
     "sim": 76.0
    }
   ]
@@ -14066,9 +14234,9 @@
  "Taylen Kinney": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "6.6 pts, 2.5 reb, 4.5 ast, 45 TS%",
-  "games": 12,
-  "mpg": 26.8,
+  "season_line": "6.9 pts, 2.4 reb, 4.5 ast, 47 TS%",
+  "games": 13,
+  "mpg": 26.7,
   "comps": [
    {
     "name": "Zyon Pullin",
@@ -14083,22 +14251,7 @@
     "nba_mpg": 6.3,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 81.0
-   },
-   {
-    "name": "Jordan Bone",
-    "college": "Tennessee",
-    "season": 2017,
-    "ht": "6'2\"",
-    "age": 19.6,
-    "line": "7.2 pts, 1.7 reb, 2.9 ast, 46 TS%",
-    "pick": 57,
-    "nba_g": 24,
-    "nba_ppg": 2.8,
-    "nba_mpg": 10.5,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 81.0
+    "sim": 80.0
    },
    {
     "name": "Andrew Nembhard",
@@ -14113,6 +14266,21 @@
     "nba_mpg": 29.0,
     "best_ppg": 16.9,
     "tier": "Starter",
+    "sim": 80.0
+   },
+   {
+    "name": "Jordan Bone",
+    "college": "Tennessee",
+    "season": 2017,
+    "ht": "6'2\"",
+    "age": 19.6,
+    "line": "7.2 pts, 1.7 reb, 2.9 ast, 46 TS%",
+    "pick": 57,
+    "nba_g": 24,
+    "nba_ppg": 2.8,
+    "nba_mpg": 10.5,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 80.0
    },
    {
@@ -14131,19 +14299,19 @@
     "sim": 79.0
    },
    {
-    "name": "Jason Preston",
-    "college": "Ohio",
-    "season": 2019,
-    "ht": "6'3\"",
-    "age": 19.9,
-    "line": "6.0 pts, 3.6 reb, 3.4 ast, 50 TS%",
-    "pick": 33,
-    "nba_g": 22,
-    "nba_ppg": 2.4,
-    "nba_mpg": 8.9,
+    "name": "Justin Robinson",
+    "college": "Virginia Tech",
+    "season": 2017,
+    "ht": "6'1\"",
+    "age": 19.7,
+    "line": "10.4 pts, 3.0 reb, 4.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 43,
+    "nba_ppg": 2.6,
+    "nba_mpg": 10.2,
     "best_ppg": null,
     "tier": "Fringe",
-    "sim": 77.0
+    "sim": 78.0
    }
   ]
  },
@@ -14227,32 +14395,17 @@
     "nba_mpg": 22.9,
     "best_ppg": 15.2,
     "tier": "Starter",
-    "sim": 81.0
+    "sim": 80.0
    }
   ]
  },
  "Jacob Cofie": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "6.2 pts, 4.8 reb, 1.9 ast, 55 TS%",
-  "games": 13,
+  "season_line": "6.1 pts, 4.7 reb, 2.1 ast, 55 TS%",
+  "games": 14,
   "mpg": 21.9,
   "comps": [
-   {
-    "name": "Mouhamadou Gueye",
-    "college": "Stony Brook",
-    "season": 2020,
-    "ht": "6'9\"",
-    "age": 22.0,
-    "line": "7.0 pts, 6.4 reb, 1.5 ast, 52 TS%",
-    "pick": null,
-    "nba_g": 13,
-    "nba_ppg": 3.2,
-    "nba_mpg": 12.6,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 78.0
-   },
    {
     "name": "Isaiah Roby",
     "college": "Nebraska",
@@ -14269,6 +14422,21 @@
     "sim": 78.0
    },
    {
+    "name": "Mouhamadou Gueye",
+    "college": "Stony Brook",
+    "season": 2020,
+    "ht": "6'9\"",
+    "age": 22.0,
+    "line": "7.0 pts, 6.4 reb, 1.5 ast, 52 TS%",
+    "pick": null,
+    "nba_g": 13,
+    "nba_ppg": 3.2,
+    "nba_mpg": 12.6,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 76.0
+   },
+   {
     "name": "Trey Jemison III",
     "college": "UAB",
     "season": 2021,
@@ -14281,7 +14449,7 @@
     "nba_mpg": 14.0,
     "best_ppg": null,
     "tier": "Bench",
-    "sim": 76.0
+    "sim": 74.0
    },
    {
     "name": "Branden Carlson",
@@ -14296,21 +14464,21 @@
     "nba_mpg": 9.9,
     "best_ppg": 5.8,
     "tier": "Early career",
-    "sim": 75.0
+    "sim": 73.0
    },
    {
-    "name": "Duop Reath",
-    "college": "LSU",
-    "season": 2017,
-    "ht": "6'9\"",
-    "age": 21.0,
-    "line": "12.0 pts, 6.2 reb, 0.8 ast, 54 TS%",
+    "name": "Javin DeLaurier",
+    "college": "Duke",
+    "season": 2020,
+    "ht": "6'10\"",
+    "age": 22.2,
+    "line": "3.5 pts, 3.5 reb, 0.5 ast, 60 TS%",
     "pick": null,
-    "nba_g": 152,
-    "nba_ppg": 6.1,
-    "nba_mpg": 13.0,
-    "best_ppg": 9.1,
-    "tier": "Bench",
+    "nba_g": 1,
+    "nba_ppg": 0.0,
+    "nba_mpg": 3.0,
+    "best_ppg": null,
+    "tier": "Fringe",
     "sim": 72.0
    }
   ]
@@ -14318,9 +14486,9 @@
  "Kam Taylor": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "12.4 pts, 3.2 reb, 2.6 ast, 57 TS%",
-  "games": 13,
-  "mpg": 29.2,
+  "season_line": "13.0 pts, 3.1 reb, 2.5 ast, 57 TS%",
+  "games": 14,
+  "mpg": 29.3,
   "comps": [
    {
     "name": "Ricky Council IV",
@@ -14335,7 +14503,7 @@
     "nba_mpg": 14.8,
     "best_ppg": 7.3,
     "tier": "Bench",
-    "sim": 83.0
+    "sim": 85.0
    },
    {
     "name": "Amir Coffey",
@@ -14383,27 +14551,27 @@
     "sim": 79.0
    },
    {
-    "name": "Tristan da Silva",
-    "college": "Colorado",
-    "season": 2022,
-    "ht": "6'8\"",
-    "age": 21.1,
-    "line": "9.4 pts, 3.5 reb, 2.0 ast, 59 TS%",
+    "name": "Ade Murkey",
+    "college": "Denver",
+    "season": 2019,
+    "ht": "6'5\"",
+    "age": 21.4,
+    "line": "11.3 pts, 3.6 reb, 2.1 ast, 56 TS%",
     "pick": null,
-    "nba_g": 180,
-    "nba_ppg": 8.8,
-    "nba_mpg": 23.2,
-    "best_ppg": 9.3,
-    "tier": "Early career",
-    "sim": 79.0
+    "nba_g": 1,
+    "nba_ppg": 0.0,
+    "nba_mpg": 1.0,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 78.0
    }
   ]
  },
  "Tahaad Pettiford": {
   "status": "ok",
   "season": "2026-27",
-  "season_line": "13.8 pts, 2.5 reb, 4.0 ast, 51 TS%",
-  "games": 12,
+  "season_line": "14.2 pts, 2.5 reb, 3.8 ast, 53 TS%",
+  "games": 13,
   "mpg": 23.2,
   "comps": [
    {
@@ -14419,22 +14587,7 @@
     "nba_mpg": 19.7,
     "best_ppg": null,
     "tier": "Early career",
-    "sim": 85.0
-   },
-   {
-    "name": "Carlik Jones",
-    "college": "Radford",
-    "season": 2019,
-    "ht": "6'0\"",
-    "age": 21.5,
-    "line": "15.7 pts, 5.2 reb, 5.8 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 12,
-    "nba_ppg": 2.0,
-    "nba_mpg": 6.6,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 80.0
+    "sim": 83.0
    },
    {
     "name": "Collin Gillespie",
@@ -14449,36 +14602,51 @@
     "nba_mpg": 22.3,
     "best_ppg": 12.3,
     "tier": "Bench",
-    "sim": 79.0
+    "sim": 80.0
    },
    {
-    "name": "Tre Jones",
-    "college": "Duke",
+    "name": "Saben Lee",
+    "college": "Vanderbilt",
     "season": 2020,
-    "ht": "6'1\"",
-    "age": 20.5,
-    "line": "16.2 pts, 4.2 reb, 6.4 ast, 53 TS%",
-    "pick": 41,
-    "nba_g": 383,
-    "nba_ppg": 9.5,
-    "nba_mpg": 22.5,
-    "best_ppg": 14.1,
-    "tier": "Rotation",
-    "sim": 79.0
-   },
-   {
-    "name": "Ky Bowman",
-    "college": "Boston College",
-    "season": 2018,
     "ht": "6'2\"",
     "age": 21.0,
-    "line": "17.6 pts, 6.8 reb, 4.7 ast, 54 TS%",
+    "line": "18.6 pts, 3.5 reb, 4.2 ast, 59 TS%",
     "pick": null,
-    "nba_g": 45,
-    "nba_ppg": 7.4,
-    "nba_mpg": 22.6,
-    "best_ppg": 7.4,
-    "tier": "Fringe",
+    "nba_g": 134,
+    "nba_ppg": 5.2,
+    "nba_mpg": 14.5,
+    "best_ppg": 5.6,
+    "tier": "Bench",
+    "sim": 79.0
+   },
+   {
+    "name": "Jamaree Bouyea",
+    "college": "San Francisco",
+    "season": 2021,
+    "ht": "6'2\"",
+    "age": 22.0,
+    "line": "17.3 pts, 3.7 reb, 3.7 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 76,
+    "nba_ppg": 4.5,
+    "nba_mpg": 12.1,
+    "best_ppg": 5.4,
+    "tier": "Bench",
+    "sim": 79.0
+   },
+   {
+    "name": "RayJ Dennis",
+    "college": "Toledo",
+    "season": 2023,
+    "ht": "6'2\"",
+    "age": 22.2,
+    "line": "19.5 pts, 4.3 reb, 5.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 33,
+    "nba_ppg": 3.8,
+    "nba_mpg": 9.8,
+    "best_ppg": null,
+    "tier": "Early career",
     "sim": 78.0
    }
   ]
@@ -14524,16 +14692,16 @@
     "sim": 85.0
    },
    {
-    "name": "Trayvon Palmer",
-    "college": "Chicago State",
-    "season": 2017,
-    "ht": "6'6\"",
-    "age": 22.6,
-    "line": "15.1 pts, 9.4 reb, 1.5 ast, 54 TS%",
-    "pick": null,
-    "nba_g": 1,
-    "nba_ppg": 0.0,
-    "nba_mpg": 17.0,
+    "name": "Jarrell Brantley",
+    "college": "Charleston",
+    "season": 2018,
+    "ht": "6'5\"",
+    "age": 22.0,
+    "line": "17.2 pts, 7.1 reb, 1.7 ast, 60 TS%",
+    "pick": 50,
+    "nba_g": 45,
+    "nba_ppg": 2.5,
+    "nba_mpg": 6.5,
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 84.0
@@ -14554,16 +14722,16 @@
     "sim": 84.0
    },
    {
-    "name": "Jarrell Brantley",
-    "college": "Charleston",
-    "season": 2018,
-    "ht": "6'5\"",
-    "age": 22.0,
-    "line": "17.2 pts, 7.1 reb, 1.7 ast, 60 TS%",
-    "pick": 50,
-    "nba_g": 45,
-    "nba_ppg": 2.5,
-    "nba_mpg": 6.5,
+    "name": "Trayvon Palmer",
+    "college": "Chicago State",
+    "season": 2017,
+    "ht": "6'6\"",
+    "age": 22.6,
+    "line": "15.1 pts, 9.4 reb, 1.5 ast, 54 TS%",
+    "pick": null,
+    "nba_g": 1,
+    "nba_ppg": 0.0,
+    "nba_mpg": 17.0,
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 84.0
