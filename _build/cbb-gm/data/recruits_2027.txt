@@ -1,0 +1,100 @@
+1|Beckham Black|PG|TX|6-3|TEXAS C
+2|Demarcus Henry|SF|CA|6-7|N CAROLINA S
+3|C.J. Rosser|PF|NC|6-9|N CAROLINA S
+4|Cayden Daughtry|PG|FL|5-11|ARKANSAS S
+5|A.J. Williams|SF|GA|6-6|GEORGIA C
+6|Lewis Uvwo|C|FL|6-10|PROVIDENCE S
+7|Asa Montgomery|SF|GA|6-6|DUKE S
+8|Cherif Millogo|C|CA|7-5|KENTUCKY S
+9|NaVorro Bowman Jr.|PG|CA|6-4|UCONN S
+10|Adan Diggs|SG|AZ|6-4|ARIZONA S
+11|Jordan Page|SF|NC|6-6|UCONN S
+12|Darius Wabbington|C|AZ|6-11|INDIANA S
+13|Reese Alston|PG|TX|6-2|LSU S
+14|King Gibson|SG|NC|6-5|LSU S
+15|Nasir Anderson|PG|GA|6-4|-
+16|Zion Green|PF|PA|6-9|ALABAMA S
+17|Isaiah Hill|C|IN|7-0|PURDUE S
+18|Xavier Young|C|TX|6-9|LSU S
+19|Moussa Kamissoko|PF|NY|6-8|SYRACUSE S
+20|Kager Knueppel|PF|WI|6-10|DUKE S
+21|Malachi Jordan|SF|TN|6-5|ST. JOHN'S S
+22|Ahmed Nur|PF|MN|6-8|OLE MISS S
+23|Jarvis Hayes|SG|GA|6-5|GEORGIA S
+24|Chase Lumpkin|SG|GA|6-5|ALABAMA S
+25|Antonio Pemberton|PG|MA|6-1|MICHIGAN ST S
+26|Ahmad Hudson|PF|LA|6-7|LSU C
+27|Dooney Johnson|PG|WI|6-5|GONZAGA C
+28|Chase Branham|SG|MO|6-4|INDIANA S
+29|Jalen Davis|SG|WA|6-2|GONZAGA C
+30|Kevin Savage|PG|GA|5-11|PURDUE S
+31|Ryan Hampton|SF|TX|6-6|KENTUCKY S
+32|Dawson Battie|PF|TX|6-9|NEBRASKA S
+33|Paul Osaruyi|C|AZ|6-9|MISS. ST C
+34|Scottie Adkinson|SG|MO|6-4|MISSOURI S
+35|Jakyi Miles|PG|AZ|6-4|ARIZONA ST S
+36|Devin Cleveland|SG|IL|6-3|MISSOURI S
+37|Oneal Delancy|PG|FL|6-3|HOUSTON S
+38|Micah Gordon|PG|NJ|5-11|CREIGHTON S
+39|Dylan Jones|SF|TN|6-7|TEXAS A&M S
+40|Kam Mercer|SF|OH|6-5|CINCINNATI S
+41|Aaron Britt|PG|FL|6-0|TEXAS TECH S
+42|RJ Moore|SF|NC|6-7|RUTGERS S
+43|J'Lon Lyons|PG|MD|6-2|BUTLER S
+44|Tyrone Jamison|PG|LA|6-2|BAYLOR S
+45|Darrell Davis|PG|OH|5-11|HOUSTON S
+46|Jahari Miller|SG|IN|6-3|-
+47|Isaiah Santos|SF|TX|6-5|MINNESOTA S
+48|Josh Leonard|SF|SC|6-6|UCF C
+49|Jaxson Davis|PG|IL|6-0|OHIO STATE S
+50|Kamsi Awaka|C|NJ|6-9|FLORIDA S
+51|Jaydn Jenkins|C|PA|6-9|MICHIGAN ST S
+52|Brandon Woodard|PF|MD|6-7|RUTGERS S
+53|Carson Crawford|SF|FL|6-7|ARIZONA ST S
+54|Josiah Harrington|SF|IA|6-6|IOWA STATE S
+55|Javion Tyndale|PG||5-9|SETON HALL S
+56|Lyris Robinson|SG|AZ|6-4|W VIRGINIA C
+57|Derek Daniels|C|DC|6-7|HOUSTON S
+58|Payton Jones|PG|TX|6-3|MARYLAND S
+59|Justin Wise|SG|GA|6-4|GEORGIA S
+60|Jeremy Jenkins|PF|FL|6-9|GEORGIA TECH S
+61|Quinton Kitt|SF|IL|6-6|ILLINOIS S
+62|Howard Williams|SF|IL|6-6|ARIZONA ST S
+63|Abdul-Malik Olajuwon|SG|TX|6-4|SMU S
+64|Tyran Frazier|PF|MO|6-10|VIRGINIA TECH S
+65|Lucai Anderson|SG|TX|6-3|MICHIGAN S
+66|Mahamadou Diop|C|CA|6-10|SAN DIEGO ST S
+67|Yohane Kabongo|C|FL|6-9|ALABAMA S
+68|Joshua Tyson|PG|IN|6-2|CINCINNATI S
+69|King Rachal|SF|CA|6-7|UTAH STATE S
+70|Munir Greig|SF|NV|6-5|UTAH S
+71|Ferlandes Wright|PF|KY|6-7|LOUISVILLE S
+72|Markus Kerr|SF|FL|6-5|XAVIER S
+73|Marcus Curry Jr.|SF|GA|6-5|GEORGE MASON S
+74|Marri Wesley|SF|FL|6-5|GEORGETOWN S
+75|Gene Roebuck|SF|CA|6-4|CALIFORNIA S
+76|Henry Robinson|SF|FL|6-7|JACKSONVILLE S
+77|Jimmy McKinney|SG|MO|6-1|SAINT LOUIS S
+78|Jalen White|PF|AZ|6-7|MISS. ST S
+79|Donovan Davis|PF|WI|6-7|IOWA STATE S
+80|Kamari Whyte|SG|VT|6-3|GEORGIA TECH S
+81|Jason Gardner|PG|IN|6-1|AUBURN S
+82|Jeremiah Profit|SF|CA|6-5|NRTHWESTRN S
+83|Geren Holmes|SG|NC|6-5|VCU S
+84|Josiah Nance|SG|CA|6-5|SMU S
+85|King Kendrick|PG|NC|6-0|S FLORIDA C
+86|Kellen Brewer|SG|LA|6-6|UC SANTA BARBARA S
+87|Keaundre Morris|SG|WA|6-1|ST MARY'S S
+88|Terrence Jones|PG|MD|6-0|AUSTIN PEAY S
+89|Josh Rivera|SF|NY|6-7|USC S
+90|Jayon Connor|PF|NC|6-7|WAKE FOREST S
+91|Charles Chienggan Pur|C|OH|6-9|KENT STATE S
+92|Triston Hawthorne|PF|MS|6-7|HOUSTON S
+93|Patrick Otey|SG|CT|6-4|DUQUESNE S
+94|Corey Dixon|PG|MD|6-1|-
+95|Jamaal McKnight|PG|MD|6-0|UTAH S
+96|Declan Griffiths|SF|CT|6-7|VANDERBILT S
+97|Keller Daugherty|PF|MO|6-10|IOWA S
+98|K'Nard Callendar|PF|FL|6-8|-
+99|Frashad Tisby|SF|GA|6-6|S CAROLINA S
+100|Deuce McDuffie|SF|WI|6-6|UCF S
