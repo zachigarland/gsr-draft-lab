@@ -5,7 +5,7 @@ Usage: python3 players_build.py <out_root> "<Nov 25, 2026>" <2026-11-25>
 import json, os, re, sys, html, unicodedata
 W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
-V = '20261219d'
+V = '20261223a'
 TIERNAME = {'S': 'Tier S', 'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
 TIERDESC = {'S': 'All-Star / starter', 'A': 'Starter / rotational piece', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
@@ -225,6 +225,25 @@ def xpost(p, url):
     t += " Full report:"
     return 'https://x.com/intent/post?text=' + quote(t[:250]) + '&url=' + quote(url)
 
+def changelog_html(p, H, iso=None):
+    """Dated list of every rank change, from history.json snapshots plus today's board."""
+    import datetime as _dt
+    snaps = [(d, H[d].get(p['name'], {}).get('rank')) for d in sorted(H)]
+    if iso and (not snaps or snaps[-1][0] != iso): snaps.append((iso, p['rank']))
+    elif snaps: snaps[-1] = (snaps[-1][0], p['rank'])
+    rows, prev = [], None
+    for d, r in snaps:
+        if r is None: continue
+        lab = _dt.date.fromisoformat(d).strftime('%b %-d, %Y')
+        if prev is None: rows.append((lab, f'No. {r} on the first saved board' if d == min(H) else f'Added at No. {r}', ''))
+        elif r != prev:
+            ch = prev - r
+            rows.append((lab, f'No. {prev} to No. {r}', ('up' if ch > 0 else 'down') + f' {abs(ch)}'))
+        prev = r
+    if not rows: return ''
+    li = ''.join(f'<tr><td>{esc(a)}</td><td>{esc(b)}</td><td class="num {"up" if c.startswith("up") else "dn" if c else ""}">{esc(c.capitalize())}</td></tr>' for a, b, c in reversed(rows))
+    return '<h4>Change log</h4><div class="tbl"><table class="t"><thead><tr><th>Date</th><th>Move</th><th class="num">Change</th></tr></thead><tbody>' + li + '</tbody></table></div>'
+
 def player_page(p, ctx):
     R, TEAMS, E, LG, txt = ctx['R'], ctx['TEAMS'], ctx['E'], ctx['LG'], ctx['txt']
     r = R.get(p['name'], {})
@@ -284,7 +303,8 @@ def player_page(p, ctx):
       <div><span>Likely</span><b>{esc(p.get("proj", ""))}</b></div><div><span>Floor</span><b>{esc(p.get("bust", ""))}</b></div></div>
       {f"<p>{esc(r.get('why_comp'))}</p>" if r.get('why_comp') else ""}</section>''')
     out.append(stat_comps_html(p['name'], ctx.get('SC', {})))
-    if mv: out.append(f'<section class="sec"><h2>Board movement</h2><p>{esc(mv)}</p>' + CB.rank_svg(p['name'], ctx.get('HIST', {})) + '<p class="small">How his rank has changed across recent board updates.</p></section>')
+    cl = changelog_html(p, ctx.get('HIST', {}), ctx.get('iso'))
+    if mv or cl: out.append(f'<section class="sec"><h2>Board movement</h2>' + (f'<p>{esc(mv)}</p>' if mv else '') + CB.rank_svg(p['name'], ctx.get('HIST', {})) + '<p class="small">How his rank has changed across recent board updates.</p>' + cl + '</section>')
     # outlets
     rows = ''.join(f'<tr><td>{n}</td><td class="num">{esc(p[k])}</td></tr>' for k, n in OUTLETS if isinstance(p.get(k), (int, float)))
     out.append('<section class="sec"><h2>Where the outlets have him</h2>' + (

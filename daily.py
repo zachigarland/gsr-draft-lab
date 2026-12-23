@@ -67,10 +67,14 @@ print((_r.stdout or _r.stderr).strip().splitlines()[-1:] )
 # player pages, players index and sitemap (static HTML for Google)
 import players_build
 players_build.build(W + 'site', today_txt, today_iso)
+# prospect games page (schedule + last 7 days of box lines)
+_r = subprocess.run([sys.executable, W + 'statcomps/games_build.py', W + 'site'], capture_output=True, text=True)
+print((_r.stdout or _r.stderr).strip().splitlines()[-1:])
 MAIN = '/home/claude/gsr-draft-lab/'
 if os.path.isdir(MAIN + '.git'):
     shutil.copytree(W + 'site/players', MAIN + 'players', dirs_exist_ok=True)
     shutil.copytree(W + 'site/stats', MAIN + 'stats', dirs_exist_ok=True)
+    shutil.copytree(W + 'site/games', MAIN + 'games', dirs_exist_ok=True)
     shutil.copytree(W + 'site/data', MAIN + 'data', dirs_exist_ok=True)
     shutil.copy(W + 'site/sitemap.xml', MAIN + 'sitemap.xml')
     subprocess.run(['git', '-C', MAIN, 'add', 'players', 'stats', 'data', 'sitemap.xml'], check=False)
