@@ -54,7 +54,7 @@ run([sys.executable, W + 'statcomps/similar_seasons.py', '1', '400'])
 run([sys.executable, W + 'statcomps/write_similar_xlsx.py'])
 
 # 5. show what changed
-print(run(['git', '-C', MAIN, 'add', '-A', 'index.html', 'players', 'stats', 'data', 'sitemap.xml', 'tools/rosters.json']))
+print(run(['git', '-C', MAIN, 'add', '-A', 'index.html', 'players', 'stats', 'games', 'data', 'sitemap.xml', 'tools/rosters.json']))
 print('site files changed:', run(['git', '-C', MAIN, 'diff', '--cached', '--shortstat']).strip())
 
 if not PUBLISH:

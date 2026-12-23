@@ -2839,5 +2839,139 @@
   "why_comp": "Williams is the ceiling: a high-energy forward who does a bit of everything. Wilson is the likely outcome: a productive college forward who fights for an NBA spot. Samuels is the floor: a college forward who only gets a short NBA look.",
   "outlets": "Not on the outlet boards I track yet.",
   "why": "Energy and tools on a loaded Duke team. Needs a bigger role."
+ },
+ "Tyrin Jones": {
+  "badges": [
+   "Shot blocker",
+   "Long",
+   "Young"
+  ],
+  "off": "Rim runner who scores on cuts and putbacks.",
+  "def": "Blocks shots and gets steals at 6-10.",
+  "str": "Real defensive playmaking with blocks and steals.",
+  "weak": "Thin frame, no jumper yet, and shaky free throws.",
+  "swing": "Strength and a jumper. At 200 pounds he has to fill out, and he needs a shot to play the 4.",
+  "why_comp": "Isaac is the ceiling: a long forward who defends all over the floor. Boucher is the likely outcome: a thin big who blocks shots and plays with energy. Jones is the floor: a long athlete whose skills never caught up.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Defensive tools you can't teach."
+ },
+ "Tristan Reed": {
+  "badges": [
+   "Rebounder",
+   "Shot blocker",
+   "Young"
+  ],
+  "off": "Rim runner and offensive rebounder.",
+  "def": "Blocks shots and holds the paint.",
+  "str": "Rebounds and blocks shots at a high rate as a freshman.",
+  "weak": "No jumper and limited passing.",
+  "swing": "Skill. He has to add touch and a little passing to be more than a backup big.",
+  "why_comp": "Gafford is the ceiling: a rim running, shot blocking center. Diabate is the likely outcome: a backup big who wins on the glass. Cockburn is the floor: a strong college big who never finds an NBA role.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Productive young big. Needs another year."
+ },
+ "Qayden Samuels": {
+  "badges": [
+   "Strong wing",
+   "Gets to the line",
+   "Young"
+  ],
+  "off": "Downhill wing who attacks closeouts and draws fouls.",
+  "def": "Strong wing who can guard bigger players.",
+  "str": "NBA body already and gets to the line.",
+  "weak": "Shooting from three is not there yet.",
+  "swing": "The jumper. He has to make threes to play on the wing in the NBA.",
+  "why_comp": "Tate is the ceiling: a strong wing who does the dirty work. Green is the likely outcome: an athletic wing who sticks on energy. Hall is the floor: a big college wing who only gets a short NBA look.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Strong young wing on a good team."
+ },
+ "Jake West": {
+  "badges": [
+   "Lead guard",
+   "Passer",
+   "Free throws"
+  ],
+  "off": "Pick and roll point guard who scores and sets up others.",
+  "def": "Undersized guard defender.",
+  "str": "Runs a Big Ten offense with real assist numbers and good free throws.",
+  "weak": "Efficiency from three and size on defense.",
+  "swing": "Efficiency and defense. He has to score more efficiently and hold up on the ball.",
+  "why_comp": "Jones is the ceiling: a smart point guard who runs a team. Butler is the likely outcome: a scoring guard who fights for a backup role. Ramsey is the floor: a college scorer who never sticks.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Real point guard production as a sophomore."
+ },
+ "Mouhamed Sylla": {
+  "badges": [
+   "Finisher",
+   "Shot blocker",
+   "Young"
+  ],
+  "off": "Lob catcher and finisher around the rim.",
+  "def": "Blocks shots in short minutes.",
+  "str": "Finishes everything near the rim and blocks shots.",
+  "weak": "Small role and no range.",
+  "swing": "Rebounding and strength. He has to hold position against bigger centers.",
+  "why_comp": "Robinson is the ceiling: a lob and rebound center who protects the rim. Diakite is the likely outcome: a backup big who finishes and blocks shots. Ballo is the floor: a productive college big who never finds an NBA role.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Efficient young big with rim protection."
+ },
+ "Blake Harper": {
+  "badges": [
+   "Scorer",
+   "Gets to the line",
+   "Strong wing"
+  ],
+  "off": "Strong scoring wing who lives at the free throw line.",
+  "def": "Strong body, few steals or blocks.",
+  "str": "Scores efficiently and gets to the line at a very high rate.",
+  "weak": "Not many defensive plays, and A-10 competition.",
+  "swing": "Shooting and level of competition. He has to show it holds up against better teams.",
+  "why_comp": "Johnson is the ceiling: a strong scoring wing who gets to the rim. Brown is the likely outcome: a strong 6'7\" forward who fights for a role. Freeman-Liberty is the floor: a big college scorer who only gets a short NBA look.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Real scoring production at 6-7."
+ },
+ "Jaylen Petty": {
+  "badges": [
+   "Shooter",
+   "Small guard"
+  ],
+  "off": "Scoring guard who shoots off the catch and the dribble.",
+  "def": "Small guard on defense.",
+  "str": "Shoots it well from three and the line.",
+  "weak": "Size, strength and playmaking.",
+  "swing": "Size. At 6-1 and 175 pounds he has to prove he can defend.",
+  "why_comp": "Pritchard is the ceiling: a small guard who becomes a real rotation shooter. McLaughlin is the likely outcome: a small guard who hangs on as a backup. Abmas is the floor: a college scorer who never sticks.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Shooting gets a small guard a look."
+ },
+ "Donovan Dent": {
+  "badges": [
+   "Passer",
+   "Steals",
+   "Older"
+  ],
+  "off": "Pick and roll point guard who creates for others.",
+  "def": "Active hands, gets steals.",
+  "str": "Elite assist numbers and steals.",
+  "weak": "Shooting from three and the line, and his age.",
+  "swing": "The jumper. He has to make threes and free throws for his passing to translate.",
+  "why_comp": "McConnell is the ceiling: a passing guard who sticks on effort. Pickett is the likely outcome: an older college point guard who fights for a backup spot. Davis is the floor: a big college guard who only gets a short NBA look.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Elite passing, but age and shooting cap him."
+ },
+ "Ben Hammond": {
+  "badges": [
+   "Steals",
+   "Shooter",
+   "Small guard"
+  ],
+  "off": "Scoring guard who shoots it from three.",
+  "def": "Pesky on-ball defender who gets steals.",
+  "str": "Steals, shooting and scoring all show up.",
+  "weak": "He is 5-11 and 170 pounds.",
+  "swing": "Size. At 5-11 he has to be elite at something to stick.",
+  "why_comp": "Mitchell is the ceiling: a small guard who defends and makes plays. Alvarado is the likely outcome: an undersized guard who wins with pressure defense. Nowell is the floor: a college star guard who doesn't stick.",
+  "outlets": "Not on the outlet boards I track yet.",
+  "why": "Production is real, size is the question."
  }
 }
