@@ -62,7 +62,7 @@ const STATES="TX TX TX TX CA CA CA CA FL FL FL FL GA GA GA NC NC NC IL IL OH OH 
 /* ---------- setup ---------- */
 function newGame(tid){
   SEED = (Date.now() % 1000000) + 7;
-  G = {v:VERSION, autoRec:1, year:2027, user:tid, phase:"pre", day:0, teams:{}, players:{}, nextPid:1, recruits:[], future:{}, news:[], history:[], polls:[], ncaa:null, ctour:null, sched:[], portal:[], board:[], visits:0, rp:0, practice:"normal", awards:[], job:{sec:70, goals:[], fired:0, offers:[]}, coachPres:0};
+  G = {v:VERSION, autoRec:1, year:2027, user:tid, phase:"pre", day:0, teams:{}, players:{}, nextPid:1, recruits:[], future:{}, news:[], history:[], polls:[], ncaa:null, ctour:null, sched:[], portal:[], board:[], visits:0, rp:0, practice:"normal", awards:[], bud:budNew(), job:{sec:70, goals:[], fired:0, offers:[]}, coachPres:0};
   for(const t of D.teams){
     G.teams[t.id] = {id:t.id, conf:t.conf, loc:t.loc, nick:t.nick, ab:t.ab, sh:t.sh, c1:t.c1, c2:t.c2, coach:t.coach, cs:t.cs,
       pres:t.pres, fac:t.fac, nilBase:t.nil, nil:t.nil, nilsrc:t.nilsrc, tier:t.tier, titles:t.titles, ff:0, apps:0, pros:0,
@@ -112,7 +112,9 @@ function mkRecruit(o){
   const tru = clamp(Math.round(o.ovr + gauss()*(o.real?2.5:3.8)), 35, 90);
   const dev = rnd() < 0.01+Math.max(0,o.ovr-68)*0.018 ? 3 : rnd() < 0.08+Math.max(0,o.ovr-60)*0.012 ? 2 : rnd()<0.3 ? 1 : 0;
   const p1=rint(0,8); let p2=rint(0,8); if(p2===p1) p2=(p1+3)%9;
-  return {id:"r"+(G.nextPid++), n:o.n, pos:o.pos, st:o.st||pick(STATES), h, ovr:o.ovr, tru, pot:Math.max(o.pot, tru+4), dev, rk:o.rk, real:!!o.real, yr:o.yr,
+  // about 7% of generated recruits are international prospects (College Hoops 2K8 had overseas recruiting)
+  let st=o.st, ctry=null; if(!st){ if(!o.real&&rnd()<0.07){ st="INTL"; ctry=pick(["Australia","Canada","France","Serbia","Nigeria","Senegal","Spain","Lithuania","Germany","Cameroon","Latvia","Turkey","Greece","Brazil","Finland","Croatia"]); } else st=pick(STATES); }
+  return {id:"r"+(G.nextPid++), n:o.n, pos:o.pos, st, ctry, h, ovr:o.ovr, tru, pot:Math.max(o.pot, tru+4), dev, rk:o.rk, real:!!o.real, yr:o.yr,
     stat:o.stat||"open", commit:o.commit||null, interest:{}, scouted:0, offer:0, visit:0, ask:marketValue(o.ovr)*(0.8+rnd()*0.4),
     pri:[p1,p2], db: rnd()<0.3? p1 : -1};
 }
@@ -265,7 +267,7 @@ function simGame(g, neutral){
   const pm=({slow:0.92,normal:1,fast:1.08}[th.pace]+{slow:0.92,normal:1,fast:1.08}[ta.pace])/2;   // possessions this game
   const pace = 68*pm + gauss()*4;
   let margin = ((eh-ea) + planEdge(H,A_) - planEdge(A_,H))*pm + (neutral?0:HOME) + gauss()*SD_GAME*Math.sqrt(pm);
-  const base = pace*1.06 + (eh+ea)*0.25;
+  const base = pace*1.06 + (eh+ea)*0.08 + 1.5;   // two good teams don't score more: good defenses cancel good offenses
   let hs = Math.round(base + margin/2 + gauss()*3), as = Math.round(base - margin/2 + gauss()*3);
   if(hs===as){ if(rnd()<.5+((eh-ea)*.02)) hs+=rint(1,6); else as+=rint(1,6); }
   g.hs=hs; g.as=as; g.done=1;
@@ -283,7 +285,8 @@ function simGame(g, neutral){
 function box(T, pts, tac, opp){
   tac=tac||TAC_DEF; opp=opp||TAC_DEF;
   const r = rotation(T);
-  let use = r.map(x=>Math.pow(x.p.ovr/60,3)*x.m*(0.55+x.p.a[A.close]/300+x.p.a[A.three]/300+x.p.a[A.handle]/400));
+  const PU={PG:0.98,SG:1,SF:1.05,PF:1,C:0.98};   // usage by position, tuned to D1 top-scorer mix
+  let use = r.map(x=>Math.pow(x.p.ovr/60,3)*x.m*PU[x.p.pos]*(0.55+x.p.a[A.close]/300+x.p.a[A.three]/300+x.p.a[A.mid]/500));
   let tot = use.reduce((a,b)=>a+b,0)||1;
   use = use.map(u=>Math.min(u,tot*0.27)); tot = use.reduce((a,b)=>a+b,0)||1;
   const rows=[];
@@ -308,7 +311,6 @@ function box(T, pts, tac, opp){
     s.tpm+=tpm; s.tpa+=tpa; s.fgm+=tpm+fgm2; s.fga+=tpa+fga2; s.ftm+=ftm; s.fta+=fta;
     s.pts+=tpm*3+fgm2*2+ftm;
     s.reb+=Math.max(0,Math.round(m/40*(0.6+p.a[A.oreb]/40+0.8+p.a[A.dreb]/14)*1.08*(tac.reb==="crash"?1.05:1)+gauss()));
-    s.ast+=Math.max(0,Math.round(m/40*(p.a[A.pass]-25)/11.5+gauss()*.8));
     s.stl+=Math.max(0,Math.round(m/40*(0.12+p.a[A.stl]/52)+gauss()*.5));
     s.blk+=Math.max(0,Math.round(m/40*Math.max(0,(p.a[A.blk]-30)/22)+gauss()*.4));
     s.tov+=Math.max(0,Math.round(m/40*(1.0+(p.a[A.pass]+(100-p.a[A.handle]))/80)*(opp.def==="press"?1.15:1)+gauss()*.6));
@@ -317,6 +319,10 @@ function box(T, pts, tac, opp){
     const b1=[s.pts,s.reb,s.ast,s.stl,s.blk,s.tov,s.fgm,s.fga,s.tpm,s.tpa,s.ftm,s.fta];
     rows.push([p.id,p.n,p.pos,x.st?1:0,Math.round(m),...b1.map((v,k)=>v-b0[k])]);
   });
+  // assists: about 53% of made shots are assisted, and the best passers get most of them
+  const fgmT=rows.reduce((a,r)=>a+r[11],0); let astT=Math.max(0,Math.round(fgmT*0.53+gauss()*1.5));
+  const aw=rows.map(r=>{ const p=G.players[r[0]]; return r[4]*Math.pow(Math.max(5,p.a[A.pass]-22),2.0); }); const awT=aw.reduce((a,b)=>a+b,0)||1;
+  rows.forEach((r,i)=>{ const v=Math.max(0,Math.round(astT*aw[i]/awT+gauss()*0.6)); r[7]=v; G.players[r[0]].st.ast+=v; });
   // make the box score add up to the final score: the difference goes to free throws (or twos) of the top scorers
   let diff=pts-rows.reduce((a,r)=>a+r[5],0);
   for(let k=0;diff!==0&&k<120&&rows.length;k++){
@@ -412,7 +418,7 @@ function letter(x){ const L=[[0.93,"A+"],[0.85,"A"],[0.77,"A-"],[0.69,"B+"],[0.6
 function dealbreakerFails(T,R){ return R.db>=0 && grades(T,R)[R.db] < 0.52; }
 
 /* ---------- recruiting ---------- */
-function rpWeekly(){ const T=G.teams[G.user]; return Math.round(40 + T.cs/2 + T.fac/4); }
+function rpWeekly(){ const T=G.teams[G.user]; return Math.round(40 + T.cs/2 + T.fac/4 + 8*((G.bud&&G.bud.rec)||0)); }
 function needAt(T,pos){
   const r=T.roster.map(id=>G.players[id]).filter(p=>!(p.cls==="SR"||p.cls==="GR"));
   const c=r.filter(p=>p.pos===pos).length + T.commits.filter(x=>x.pos===pos).length;
@@ -742,6 +748,11 @@ function setGoals(){
   goals.push({k:"conf",v:tgt,t:"Finish top "+tgt+" in the "+D.confs[T.conf]});
   const cg=Math.max(5,Math.round(120-pr*1.1));
   goals.push({k:"class",v:cg,t:"Sign a top "+cg+" recruiting class"});
+  // program identity (College Football 27 idea): what this school's fans expect to see
+  const id=T.tac||TAC_DEF;
+  if(id.pace==="fast"||id.off==="three"){ const v=Math.round(72+pr/12); goals.push({k:"ppg",v,t:"Score "+v+"+ points a game"}); }
+  else if(id.pace==="slow"||id.def!=="man"){ const v=Math.round(73-pr/12); goals.push({k:"opp",v,t:"Allow "+v+" or fewer points a game"}); }
+  else { const v=Math.round(7+pr/18); goals.push({k:"home",v,t:"Win "+v+"+ home games"}); }
   G.job.goals=goals;
 }
 const RORDER=["Missed","Opening Round","Round of 64","Round of 32","Sweet 16","Elite Eight","Final Four","Runner-up","Champion"];
@@ -755,19 +766,46 @@ function gradeGoals(){
     if(g.k==="wins") ok=T.rec.w>=g.v;
     if(g.k==="conf") ok=pos<=g.v;
     if(g.k==="class") ok=cr<=g.v;
+    const gp=(T.rec.w+T.rec.l)||1;
+    if(g.k==="ppg") ok=T.rec.pf/gp>=g.v;
+    if(g.k==="opp") ok=T.rec.pa/gp<=g.v;
+    if(g.k==="home") ok=(T.games||[]).filter(x=>x.y===G.year&&x.home===1&&x.us>x.them).length>=g.v;
     return {...g, ok};
   });
-  const met=out.filter(x=>x.ok).length;
-  G.job.sec=clamp(G.job.sec + [-22,-8,6,14][met] + (res==="Champion"?20:0), 0, 100);
-  G.coachPres=clamp(G.coachPres + (met-1.5)*3 + (RORDER.indexOf(res)-2), -20, 30);
+  const met=out.filter(x=>x.ok).length, n=out.length;
+  const sc=met/n;   // share of goals met
+  G.job.sec=clamp(G.job.sec + Math.round(-22+sc*36) + (res==="Champion"?20:0), 0, 100);
+  G.coachPres=clamp(G.coachPres + (sc-0.5)*9 + (RORDER.indexOf(res)-2), -20, 30);
   G.job.last=out;
-  addNews("AD review: you met "+met+" of 3 goals. Job security "+G.job.sec+"/100.");
-  const cp=T.pres + G.coachPres + (met-1)*5;
+  // program budget points for next year (College Football 27 Dynasty Points idea)
+  const earn=Math.round(10+met*6+Math.max(0,RORDER.indexOf(res))*3+T.pres/10);
+  G.bud=G.bud||budNew(); G.bud.pts+=earn;
+  addNews("AD review: you met "+met+" of "+n+" goals. Job security "+G.job.sec+"/100. The AD gave you "+earn+" budget points.");
+  const cp=T.pres + G.coachPres + (sc*3-1)*5;
   G.job.offers = Object.values(G.teams).filter(t=>t.id!==G.user && t.pres<=cp+4 && t.pres>=cp-25 && rnd()<0.04).slice(0,5).map(t=>t.id);
   if(G.job.sec<=15){ G.job.fired=1; G.job.offers = Object.values(G.teams).filter(t=>t.pres<=T.pres-8 && t.pres>=T.pres-35).sort(()=>rnd()-.5).slice(0,5).map(t=>t.id); addNews("You were fired. Pick a new job from the schools that called."); }
 }
+/* ---------- program budget ---------- */
+function budNew(){ return {pts:25, rec:0, dev:0, nil:0, clinic:0}; }
+const BUD={
+  fac:{t:"Facilities upgrade", d:"+3 facilities rating. Recruits and player growth both use it.", cost:b=>12+Math.floor(G.teams[G.user].fac/8), max:()=>G.teams[G.user].fac>=99},
+  rec:{t:"Recruiting staff", d:"+8 recruiting points every week per level (max 5).", cost:b=>10*(b.rec+1), max:b=>b.rec>=5},
+  dev:{t:"Player development staff", d:"Your players grow a bit more each offseason (max 5).", cost:b=>10*(b.dev+1), max:b=>b.dev>=5},
+  nil:{t:"NIL collective drive", d:"+$600K to your yearly NIL budget for good.", cost:b=>15*(b.nil+1), max:b=>b.nil>=6},
+  clinic:{t:"Coaching clinic", d:"+2 coach prestige, which recruits and transfers weigh.", cost:b=>8+4*b.clinic, max:b=>G.coachPres>=30}
+};
+function budBuy(k){
+  G.bud=G.bud||budNew(); const b=G.bud, x=BUD[k]; if(!x) return "Unknown.";
+  if(x.max(b)) return "That's maxed out."; const c=x.cost(b); if(b.pts<c) return "You need "+c+" points. You have "+b.pts+".";
+  b.pts-=c; const T=G.teams[G.user];
+  if(k==="fac") T.fac=Math.min(99,T.fac+3);
+  else if(k==="nil"){ b.nil++; T.nilBase=+(T.nilBase+0.6).toFixed(2); T.nil=+(T.nil+0.6).toFixed(2); }
+  else if(k==="clinic"){ b.clinic++; G.coachPres=Math.min(30,G.coachPres+2); }
+  else b[k]++;
+  gradeCache=null; save(); return x.t+" done. "+b.pts+" points left.";
+}
 function takeJob(tid){
-  const old=G.user; G.user=tid; G.job.fired=0; G.job.sec=60; G.job.offers=[]; G.board=[]; G.rot=null; gradeCache=null;
+  const old=G.user; G.user=tid; G.bud=Object.assign(budNew(),{pts:G.bud?G.bud.pts:25}); G.job.fired=0; G.job.sec=60; G.job.offers=[]; G.board=[]; G.rot=null; gradeCache=null;
   addNews("You left "+tn(old)+" and took the "+tn(tid)+" job."); setGoals(); save();
 }
 
@@ -778,7 +816,7 @@ function offseason(){
   const ut=G.teams[us];
   awards();
   gradeGoals();
-  G.history.push({y:G.year, team:us, w:ut.rec.w, l:ut.rec.l, cw:ut.rec.cw, cl:ut.rec.cl, ncaa:userRoundReached(us), seed:G.ncaa&&G.ncaa.seedOf[us]||null, champ:G.ncaa&&G.ncaa.champ, conf:G.ctour&&G.ctour[ut.conf].champ===us, goals:(G.job.last||[]).filter(x=>x.ok).length, cr:classRank(us)});
+  G.history.push({y:G.year, team:us, w:ut.rec.w, l:ut.rec.l, cw:ut.rec.cw, cl:ut.rec.cl, ncaa:userRoundReached(us), seed:G.ncaa&&G.ncaa.seedOf[us]||null, champ:G.ncaa&&G.ncaa.champ, conf:G.ctour&&G.ctour[ut.conf].champ===us, goals:(G.job.last||[]).filter(x=>x.ok).length, gn:(G.job.last||[]).length||3, cr:classRank(us)});
   for(const T of Object.values(G.teams)){
     const res=userRoundReached(T.id);
     const bump={Champion:6,"Runner-up":4,"Final Four":3,"Elite Eight":2,"Sweet 16":1.5,"Round of 32":1,"Round of 64":0.5,"Opening Round":0.2,Missed:-0.6}[res]||0;
@@ -815,7 +853,7 @@ function offseason(){
     const i=CLASSES.indexOf(P.cls);
     const room=P.pot-P.ovr;
     const T=G.teams[P.tid||P.from]||{fac:50};
-    const xp = P.xp? clamp((P.xp-40)/40,-0.5,0.6) : 0;
+    const xp = (P.xp? clamp((P.xp-40)/40,-0.5,0.6) : 0) + (P.tid===us&&G.bud? G.bud.dev*0.35 : 0);
     const g = Math.round(room*(0.27+rnd()*0.22)*DEVMULT[P.dev||0] + gauss()*1.5 + ({FR:3,SO:2,JR:1}[P.cls]||0.5) + (T.fac-50)/60 + xp);
     P.ovr=clamp(P.ovr+g,30,97); P.pot=Math.max(P.ovr,P.pot-rint(0,2));
     const t=D.tmpl[P.pos];
@@ -865,7 +903,7 @@ function removeFromTeam(P){ const T=G.teams[P.tid]; if(T) T.roster=T.roster.filt
 function recruitToPlayer(r){
   const id="p"+(G.nextPid++);
   const ovr=Math.max(35,r.tru-rint(1,4));
-  const P={id, tid:null, n:r.n, pos:r.pos, j:String(rint(0,55)), h:r.h, w:Math.round(175+(r.h-74)*7+rnd()*15), cls:"FR", home:r.st, ovr, pot:r.pot, dev:r.dev, a:genAttrs(r.pos,r.h,ovr), st:blankStats(), car:[], nil:0, inj:0, fat:0, rec:r.rk};
+  const P={id, tid:null, n:r.n, pos:r.pos, j:String(rint(0,55)), h:r.h, w:Math.round(175+(r.h-74)*7+rnd()*15), cls:"FR", home:r.ctry||r.st, ovr, pot:r.pot, dev:r.dev, a:genAttrs(r.pos,r.h,ovr), st:blankStats(), car:[], nil:0, inj:0, fat:0, rec:r.rk};
   G.players[id]=P; return P;
 }
 function walkOn(T){
@@ -1080,7 +1118,7 @@ async function idbSet(k,v){ try{ const db=await idb(); await new Promise((res,re
 async function idbGet(k){ try{ const db=await idb(); const v=await new Promise((res,rej)=>{ const r=db.transaction("s").objectStore("s").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); if(v) return v; }catch(e){} try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function tune(curve,sd){ if(curve) EMC=curve; if(sd) SD_GAME=sd; emCache=null; }
 
-window.CBB = {get G(){return G;}, setDepth, autoDepth, POS, leaveOdds, classRankings, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
+window.CBB = {get G(){return G;}, budBuy, BUD, budNew, setDepth, autoDepth, POS, leaveOdds, classRankings, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
   power, poll, confStandings, teamRating, depth, space, nextSpace, payroll, money, tn, marketValue, playerValue, interestRank, userRoundReached, ORDER,
   appeal, needAt, em, grades, letter, stage, inList, dealbreakerFails, archetype, badges, classRank, tourneyOdds, winP, findRecruit, tune,
   setPractice:(p)=>{ G.practice=p; save(); }, setTac:(k,v)=>{ G.tac=Object.assign({},TAC_DEF,G.tac||{}); G.tac[k]=v; save(); }, tacOf, teamProfile, aiTactics:(T)=>aiTactics(T,G.tacTbl), planEdge, setAuto:(v)=>{ G.autoRec=v?1:0; assignSuitors(); save(); }};

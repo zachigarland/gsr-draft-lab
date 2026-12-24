@@ -132,6 +132,9 @@ function program(){
   const names=C.PRI;
   V().innerHTML=`<h2>${esc(U.sh)} program grades</h2><p class="small muted">Recruits weigh these when they pick a school. Each recruit has two priorities, and some have a dealbreaker: if your grade there is below B-, he won't consider you. Playing time is judged per recruit by who is ahead of him at his position. Grades rank you against all 365 schools.</p>
   <div class="grid g4">${names.map((n,i)=>`<div class="card"><div class="hd">${esc(n)}</div><div class="big">${i===0?"Varies":C.letter(gr[i])}</div></div>`).join("")}</div>
+  <h2>Program budget <span class="muted" style="font-size:18px">${(g.bud||C.budNew()).pts} points</span></h2><p class="small muted">The AD gives you points after each season: more for goals met, tournament wins and prestige. Spend them on the program. Staff upgrades stay with the school if you leave.</p>
+  <div class="grid g4">${Object.entries(C.BUD).map(([k,x])=>{ const b=g.bud||C.budNew(); const lvl=k==="fac"?"Rating "+U.fac:k==="clinic"?"Coach prestige "+(g.coachPres>0?"+":"")+Math.round(g.coachPres):"Level "+b[k]; const mx=x.max(b); const c=x.cost(b);
+    return `<div class="card"><div class="hd">${esc(x.t)}</div><div class="small">${esc(x.d)}</div><div class="small" style="margin:6px 0"><b>${lvl}</b></div><button class="b sm ${!mx&&b.pts>=c?"red":""}" data-bud="${k}" ${mx||b.pts<c?"disabled":""}>${mx?"Maxed":"Buy · "+c+" pts"}</button></div>`; }).join("")}</div>
   <h2>Practice plan</h2><p class="small muted">Full practice builds more offseason growth but adds wear and tear and injury risk. Light practice does the opposite.</p>
   <div class="row">${["light","normal","full"].map(p=>`<button class="b ${g.practice===p?"red":""}" data-prac="${p}">${p}</button>`).join("")}</div>
   <h2>Trophy room</h2><div class="grid g4">
@@ -139,6 +142,7 @@ function program(){
    <div class="card"><div class="hd">Final Fours (sim)</div><div class="big">${U.ff}</div></div>
    <div class="card"><div class="hd">NCAA trips (sim)</div><div class="big">${U.apps}</div></div>
    <div class="card"><div class="hd">NBA departures (sim)</div><div class="big">${U.pros}</div></div></div>`;
+  V().querySelectorAll("[data-bud]").forEach(b=>b.onclick=()=>{ toast(C.budBuy(b.dataset.bud)); render(); });
   V().querySelectorAll("[data-prac]").forEach(b=>b.onclick=()=>{ C.setPractice(b.dataset.prac); render(); });
 }
 function findNext(id){ const g=G(); for(let d=g.day; d<g.sched.length; d++){ const x=g.sched[d].find(q=>q.h===id||q.a===id); if(x) return x; } return null; }
@@ -256,7 +260,7 @@ function recruit(){
   if(rView==="teams"){ recruitTeams(); return; }
   V().innerHTML=`<div class="row"><h2 style="flex:1">Recruiting</h2>${years.map(y=>`<button class="b sm ${y===rYear?"red":""}" data-yr="${y}">Class of ${y}${y===g.year?" (now)":""}</button>`).join(" ")} <button class="b sm" id="rTeams">Team class rankings</button></div>
    <p class="small muted">Costs: Scout 10 points, Contact 15, Call 25, Visit 60 points plus one of your 5 official visits. NIL offers cost money from next year's budget, not points. In-state recruits lean toward home schools, and a recruit who lists "Close to home" leans even harder. ${U.state?"You recruit from "+U.state+".":""}</p>
-   <div class="grid g4"><div class="card"><div class="hd">Recruiting points</div><div class="big">${g.rp}</div><div class="small muted">Refill every 2 game days</div></div>
+   <div class="grid g4"><div class="card"><div class="hd">Recruiting points</div><div class="big">${g.rp}</div><div class="small muted">Refills every 7 days</div></div>
    <div class="card"><div class="hd">Official visits left</div><div class="big">${5-g.visits}</div><div class="small muted">A visit also reveals his true rating and dev trait</div></div>
    <div class="card"><div class="hd">Next year's NIL space</div><div class="big">${C.money(Math.max(0,C.nextSpace(U)))}</div><div class="small muted">Budget minus returning players and pledges</div></div>
    <div class="card"><div class="hd">Commits · class rank</div><div class="big">${U.commits.length} · #${C.classRank(U.id)}</div><div class="small muted">Need: ${needs}</div></div></div>
@@ -270,7 +274,7 @@ function recruit(){
    <div class="tw"><table class="t"><thead><tr><th class="n">Rk</th><th>Recruit</th><th>Pos</th><th class="n">Ht</th><th>From</th><th class="n">GFO</th><th class="n">Ask</th><th>Wants</th><th>Stage</th><th>Leaders</th><th class="n">You</th><th></th></tr></thead><tbody>
    ${shown.map(r=>{ const lead=C.interestRank(r).slice(0,3); const mine=r.interest[g.user]||0; const rng=r.scouted>=2||r.visit? r.tru : r.scouted? (r.ovr-3)+"-"+(r.ovr+3) : r.rk<=100&&r.real? r.ovr : (r.ovr-5)+"-"+(r.ovr+5);
      const db=r.db>=0&&C.dealbreakerFails(U,r); const st=active?C.stage(r):"Future";
-     return `<tr><td class="n">${r.rk}</td><td><b>${esc(r.n)}</b>${r.real?' <span class="est">REAL</span>':""}${gem(r)}${r.visit?' <span class="est">'+C.DEV[r.dev]+'</span>':""}</td><td>${r.pos}</td><td class="n">${ht(r.h)}</td><td>${esc(r.st)}${U.state&&r.st===U.state?' <span class="est" style="color:#2e7d32">IN-STATE</span>':""}</td><td class="n">${rng}</td><td class="n">${C.money(r.ask)}</td>
+     return `<tr><td class="n">${r.rk}</td><td><b>${esc(r.n)}</b>${r.real?' <span class="est">REAL</span>':""}${gem(r)}${r.visit?' <span class="est">'+C.DEV[r.dev]+'</span>':""}</td><td>${r.pos}</td><td class="n">${ht(r.h)}</td><td>${esc(r.ctry||r.st)}${U.state&&r.st===U.state?' <span class="est" style="color:#2e7d32">IN-STATE</span>':""}</td><td class="n">${rng}</td><td class="n">${C.money(r.ask)}</td>
      <td class="small">${esc(C.PRI[r.pri[0]])}${r.db>=0?' <span class="est" style="'+(db?"color:#D71920":"")+'">DEALBREAKER</span>':""}<br><span class="muted">${esc(C.PRI[r.pri[1]])}</span></td>
      <td class="small">${st==="Verbal"||st==="Signed"?st+" "+chip(r.commit):st}</td>
      <td class="small">${lead.map(([t])=>chip(t)).join(" ")}</td><td class="n">${mine?mine.toFixed(0):""}${r.offer?" · "+C.money(r.offer):""}</td>
@@ -435,7 +439,7 @@ function teams(){
 }
 function hist(){
   const g=G();
-  V().innerHTML=`<h2>Your seasons</h2>${g.history.length?`<div class="tw"><table class="t"><thead><tr><th>Season</th><th>Team</th><th class="n">Record</th><th class="n">Conf</th><th>NCAA</th><th class="n">Goals met</th><th class="n">Class rank</th><th>Champion</th></tr></thead><tbody>${g.history.slice().reverse().map(h=>`<tr><td>${h.y-1}-${String(h.y).slice(2)}</td><td>${tlink(h.team)}</td><td class="n">${h.w}-${h.l}</td><td class="n">${h.cw}-${h.cl}${h.conf?" (tourney champ)":""}</td><td>${esc(h.ncaa)}${h.seed?" ("+h.seed+" seed)":""}</td><td class="n">${h.goals!=null?h.goals+"/3":""}</td><td class="n">${h.cr||""}</td><td>${h.champ?tlink(h.champ):""}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Finish a season to start your history.</p>'}
+  V().innerHTML=`<h2>Your seasons</h2>${g.history.length?`<div class="tw"><table class="t"><thead><tr><th>Season</th><th>Team</th><th class="n">Record</th><th class="n">Conf</th><th>NCAA</th><th class="n">Goals met</th><th class="n">Class rank</th><th>Champion</th></tr></thead><tbody>${g.history.slice().reverse().map(h=>`<tr><td>${h.y-1}-${String(h.y).slice(2)}</td><td>${tlink(h.team)}</td><td class="n">${h.w}-${h.l}</td><td class="n">${h.cw}-${h.cl}${h.conf?" (tourney champ)":""}</td><td>${esc(h.ncaa)}${h.seed?" ("+h.seed+" seed)":""}</td><td class="n">${h.goals!=null?h.goals+"/"+(h.gn||3):""}</td><td class="n">${h.cr||""}</td><td>${h.champ?tlink(h.champ):""}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Finish a season to start your history.</p>'}
   ${g.awards.length?`<h2>Awards</h2><div class="tw"><table class="t"><thead><tr><th>Season</th><th>Player of the Year</th><th>Freshman of the Year</th><th>First-team All-America</th></tr></thead><tbody>${g.awards.slice().reverse().map(a=>{ const n=id=>a.names&&a.names[id]?esc(a.names[id][0])+" ("+esc(G().teams[a.names[id][1]]?G().teams[a.names[id][1]].sh:"")+", "+a.names[id][3]+" ppg)":""; return `<tr><td>${a.y}</td><td>${n(a.poy)}</td><td>${n(a.froy)}</td><td class="small">${a.aa1.map(n).join("<br>")}</td></tr>`; }).join("")}</tbody></table></div>`:""}
   <h2>About the data</h2><div class="small" style="max-width:820px;line-height:1.6">
   <p><b>Rosters, coaches, 2026-27 stats, team colors:</b> ESPN, pulled ${D.pulled}. All 365 Division I teams and ${D.players.length.toLocaleString()} players.</p>

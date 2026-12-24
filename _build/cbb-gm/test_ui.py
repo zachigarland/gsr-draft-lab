@@ -49,7 +49,10 @@ try:
       pg.click('[data-tab="portal"]'); offers=pg.locator("[data-po]")
       if offers.count(): offers.nth(min(5,offers.count()-1)).click(); pg.wait_for_timeout(150)
       print("season",s,pg.evaluate("CBB.G.year"), "| hist:", pg.evaluate("CBB.G.history.slice(-1)[0]"))
-      if s==0: pg.screenshot(path="/tmp/cbb_portal.png")
+      if s==0:
+        pg.screenshot(path="/tmp/cbb_portal.png")
+        pg.click('[data-tab="program"]'); pg.locator("[data-bud]:not([disabled])").first.click(); pg.wait_for_timeout(150); pg.screenshot(path="/tmp/cbb_program.png", full_page=True)
+        pg.click('[data-tab="portal"]')
       while pg.evaluate("CBB.G.phase")=="portal":
         pg.click("#adv"); pg.wait_for_timeout(300)
         if s==0 and pg.evaluate("CBB.prd")==2: pg.screenshot(path="/tmp/cbb_portal3.png")
