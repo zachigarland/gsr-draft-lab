@@ -543,6 +543,7 @@ function render(){
     if(typeof afterRender3==='function') afterRender3();
     if(typeof afterRender4==='function') afterRender4();
     if(typeof afterRender5==='function') afterRender5();
+    (window.AFTER_RENDER_HOOKS||[]).forEach(f=>{ try{ f(); }catch(e){ console.warn('render hook', e); } });
     bindFlowModal();
   }catch(err){ console.error('render failed', err); showCrashScreen(err); }
 }

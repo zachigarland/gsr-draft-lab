@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="../tools/shell.js?v=20261224a" defer></script>
+<script src="../tools/shell.js?v=20261223a" defer></script>
 <script src="../tools/tools.js?v=20261221a" defer></script>
 <style>
 /* ---- NBA GM on the Gar's Front Office brand: red, black, grey, white.
@@ -1797,7 +1797,7 @@ function simulateGame(home, away){
   if(STATE.seasonYear>1 && Math.abs(margin)>7) margin = Math.sign(margin)*(7 + (Math.abs(margin)-7)*0.4);
   margin += homeCourt;
   const gauss = () => { let u=0,v=0; while(!u) u=Math.random(); while(!v) v=Math.random(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
-  const baseScore = 114 + randInt(-6,6);
+  const baseScore = 112.5 + ((STATE.settings||{}).scoring||0) + randInt(-6,6);
   let hScore = Math.round(baseScore + margin/2 + gauss()*8.5);
   let aScore = Math.round(baseScore - margin/2 + gauss()*8.5);
   hScore = clamp(hScore, 78, 145); aScore = clamp(aScore, 78, 145);
@@ -1892,7 +1892,7 @@ function simulateGame(home, away){
   function planBox(teamKey){
     const gp = STATE.gameplan && STATE.gameplan[teamKey];
     if(teamKey!==STATE.userTeam || !gp || !gp.on) return null;
-    const ros = rosterOf(teamKey).filter(p=>!(p.injuryWeeks>0) && (gp.min[p.uid]||0)>0);
+    const ros = rosterOf(teamKey).filter(p=>!(p.injuryWeeks>0) && (gp.min[p.uid]||0)>0 && !(typeof unavailable==='function' && unavailable(p)));
     if(ros.length<5) return null;
     let mins = ros.map(p=>gp.min[p.uid]*noise(0.92,1.08)); const ms = sum(mins)||1;
     mins = mins.map(m=>clamp(Math.round(m*240/ms), 1, 48));
@@ -1900,6 +1900,20 @@ function simulateGame(home, away){
   }
   const hBox = planBox(home) || [...boxFor(H.roster, 240 - hDeep.minTotal), ...hDeep.box];
   const aBox = planBox(away) || [...boxFor(A.roster, 240 - aDeep.minTotal), ...aDeep.box];
+  function reconcileBox(box, score){
+    const live = box.filter(l=>!l.dnp && l.min>0); if(!live.length) return;
+    let diff = score - sum(live, l=>l.pts), guard = 0;
+    const byId = {}; live.forEach(l=>{ byId[l.uid] = STATE.players.find(p=>p.uid===l.uid); });
+    const bump = (l, f, d) => { l[f] += d; const s = byId[l.uid] && byId[l.uid].seasonStats; if(s) s[f] += d; };
+    while(Math.abs(diff)>=2 && guard++<80){
+      if(diff>0){ const l = weightedChoice(live, x=>x.fga+1); bump(l,'fg',1); if(l.fg>l.fga) bump(l,'fga',1); bump(l,'pts',2); diff -= 2; }
+      else { const c = live.filter(x=>x.fg - x.fg3 > 0); if(!c.length) break; const l = weightedChoice(c, x=>x.fg-x.fg3); bump(l,'fg',-1); bump(l,'pts',-2); diff += 2; }
+    }
+    if(diff===1){ const l = weightedChoice(live, x=>x.fta+1); bump(l,'ft',1); if(l.ft>l.fta) bump(l,'fta',1); bump(l,'pts',1); }
+    else if(diff===-1){ const c = live.filter(x=>x.ft>0); if(c.length){ const l = c[0]; bump(l,'ft',-1); bump(l,'pts',-1); } }
+  }
+  reconcileBox(hBox, hScore); reconcileBox(aBox, aScore);
+  if(typeof trackHigh==='function') hBox.concat(aBox).forEach(l=>{ if(l.dnp || !l.min) return; const pl = STATE.players.find(x=>x.uid===l.uid); if(pl) trackHigh(pl, l); });
 
   // injury chance, scaled by age/stamina, with real severity tiers
   function maybeInjure(rotation){
@@ -1910,7 +1924,7 @@ function simulateGame(home, away){
       const staminaRisk = clamp(1.5 - (real.stamina||60)/100, 0.55, 1.3);
       const medLevel = (real.team && STATE.frontOffice[real.team]) ? STATE.frontOffice[real.team].medical : 0;
       const medicalFactor = 1 - medLevel*0.08; // stronger medical staff cuts injury risk
-      const baseChance = 0.0032 * ageRisk * staminaRisk * medicalFactor;
+      const baseChance = 0.0032 * ageRisk * staminaRisk * medicalFactor * (typeof injuryRiskMult==='function' ? injuryRiskMult(real) : 1);
       if(Math.random()<baseChance){
         inflictInjury(real, ageRisk);
       }
@@ -3317,11 +3331,13 @@ function computeSeasonAwards(){
   const qualified = STATE.players.filter(qualifiedForLeaders);
   if(!qualified.length) return null;
 
-  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5)); }
+  function awardStreak(key, uidv){ let n = 0; const h = STATE.awardsHistory||[]; for(let i=h.length-1; i>=0 && h[i][key]===uidv; i--) n++; return n; }
+  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5))*(1 - 0.045*Math.min(awardStreak('mvp', p.uid), 4)); }
   const mvpBoard = qualified.slice().sort((a,b)=> mvpScore(b) - mvpScore(a));
   const mvp = mvpBoard[0]||null;
 
-  const dpoy = qualified.slice().sort((a,b)=>awardsDefComposite(b)-awardsDefComposite(a))[0]||null;
+  const dpoyScore = p => awardsDefComposite(p)*(1 - 0.035*Math.min(awardStreak('dpoy', p.uid), 4));
+  const dpoy = qualified.slice().sort((a,b)=>dpoyScore(b)-dpoyScore(a))[0]||null;
 
   const roy = qualified.filter(p=>p.yos===0).slice().sort((a,b)=>awardsComposite(b)-awardsComposite(a))[0]||null;
 
@@ -3692,11 +3708,11 @@ function renderDraft(){
   const width = scoutRangeWidth(scoutLevel);
   const scouted = p => {
     const v = ovr2k(p);
-    if(width<=2) return ratingSpan(v);
+    if(width<=2 || (typeof isScouted==='function' && isScouted(p))) return ratingSpan(v) + (typeof isScouted==='function' && isScouted(p) && width>2 ? ' <span class="tiny" title="Scouted"></span>' : '');
     const h = Math.round(width/2);
     return `<span class="muted mono">${clamp(v-h,25,99)}-${clamp(v+h,25,99)}</span>`;
   };
-  const potCell = p => `<span class="badge" title="Potential${width>6?' (rough read: more scouting budget sharpens it)':''}">${width>6?'~':''}${potGrade(pot2k(p))}</span>`;
+  const potCell = p => { const rough = width>6 && !(typeof isScouted==='function' && isScouted(p)); return `<span class="badge" title="Potential${rough?' (rough read: scout him or raise the scouting budget)':''}">${rough?'~':''}${potGrade(pot2k(p))}</span>`; };
   const via = s => { const r = slotOwner(s); return r.forfeited ? '' : (r.owner!==s.orig ? ` <span class="tiny muted">via ${teamInfo(s.orig).abbr}</span>` : ''); };
   const clock = d.done
     ? `<div class="gm-clock done"><b>The ${year} Draft is complete.</b> <span>Review the picks, then continue to free agency.</span></div>`
@@ -3916,7 +3932,7 @@ function rolloverToNextSeason(){
       if(p.seasonsHistory.length>25) p.seasonsHistory.shift();
     }
     p.seasonStats = emptySeasonStats();
-    p.yos = (p.yos||0) + 1;
+    if(p.draft_year !== 2026 + STATE.seasonYear) p.yos = (p.yos||0) + 1;
     const devLevel = p.team && STATE.frontOffice[p.team] ? STATE.frontOffice[p.team].development : 0;
     progressPlayer(p, devLevel);
     if(p.team && p.newDeal){ delete p.newDeal; }
@@ -6083,6 +6099,7 @@ function render(){
     if(typeof afterRender3==='function') afterRender3();
     if(typeof afterRender4==='function') afterRender4();
     if(typeof afterRender5==='function') afterRender5();
+    (window.AFTER_RENDER_HOOKS||[]).forEach(f=>{ try{ f(); }catch(e){ console.warn('render hook', e); } });
     bindFlowModal();
   }catch(err){ console.error('render failed', err); showCrashScreen(err); }
 }
@@ -7787,6 +7804,918 @@ function afterRender5(){
   const run = document.getElementById('btnExpRun'); if(run) run.onclick = runExpansionDraft;
   document.querySelectorAll('.main [data-player]').forEach(e=>{ if(!e.onclick) e.onclick = ev=>{ ev.preventDefault(); VIEWPLAYER = e.dataset.player; render(); }; });
 }
+/* ============================== LEAGUE LAYER 6 (Dec 24, 2026) ==============================
+   - League backup: download a league as a file and load it back (saves otherwise live in one browser).
+   - Second-apron rules: the first-round pick seven drafts out is frozen while a team is over the
+     second apron, and after three straight second-apron seasons that pick drops to the end of round 1.
+     Teams over the first apron can't sign bought-out players who earned more than the non-taxpayer MLE.
+   - Stepien rule: no trade can leave a team without a first-round pick in back-to-back future drafts.
+   - Trade exceptions: a team over the cap that sends out more salary than it takes back gets an
+     exception for the difference, good for a year, to absorb salary later without matching.
+   - Awards use the 65-game rule (MVP, DPOY, Sixth Man, Most Improved, All-NBA, All-Defense). */
+window.AFTER_RENDER_HOOKS = window.AFTER_RENDER_HOOKS || [];
+
+/* ---------- league backup ---------- */
+function safeFileName(s){ return String(s||'league').replace(/[^\p{L}\p{N} ._-]+/gu, '').replace(/\s+/g,' ').trim().slice(0,60) || 'league'; }
+function downloadLeague(){
+  if(!STATE) return;
+  saveGameNow();
+  const data = JSON.stringify({app:'gfo-nbagm', version:1, exported:new Date().toISOString(), state:STATE});
+  const blob = new Blob([data], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `${safeFileName(STATE.leagueName || teamName(STATE.userTeam))} ${STATE.seasonLabel}.json`;
+  document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  STATE.lastBackup = Date.now(); saveGame();
+  showToast('League downloaded. Keep the file somewhere safe.');
+}
+async function importLeagueFile(file){
+  try{
+    const text = await file.text();
+    const obj = JSON.parse(text);
+    const s = obj && obj.app==='gfo-nbagm' ? obj.state : obj;
+    if(!s || !Array.isArray(s.teams) || !Array.isArray(s.players) || !s.userTeam) throw new Error('not a league file');
+    if(s.slotId && slotIndex().some(x=>x.id===s.slotId)){ s.slotId = null; s.leagueName = (s.leagueName || 'League') + ' (copy)'; }
+    STATE = s; normalizeLoadedState(); restoreCBA();
+    await saveGameNow();
+    BOOT_ERROR = null; NAV = 'dashboard'; render();
+    showToast(`Loaded ${STATE.leagueName || 'your league'}.`);
+  }catch(e){ console.warn(e); BOOT_ERROR = "That file isn't an NBA GM league, or it's damaged."; render(); }
+}
+const __start6 = window.renderStartScreen;
+window.renderStartScreen = function(){
+  return __start6.apply(this, arguments).replace('<div class="card">\n      <h3 style="margin-top:0">New league</h3>',
+    `<div class="card"><h3 style="margin-top:0">Load a league file</h3><p class="small">Leagues are saved in this browser. To move one to another computer or keep a backup, use "Download league" inside the game, then load the file here.</p>
+      <input type="file" id="leagueFile" accept=".json,application/json" aria-label="League file"></div>
+    <div class="card">\n      <h3 style="margin-top:0">New league</h3>`);
+};
+const __startH6 = window.attachStartHandlers;
+window.attachStartHandlers = function(){
+  __startH6.apply(this, arguments);
+  const f = document.getElementById('leagueFile'); if(f) f.onchange = ()=>{ if(f.files && f.files[0]) importLeagueFile(f.files[0]); };
+};
+AFTER_RENDER_HOOKS.push(function backupButton(){
+  if(!STATE) return;
+  const quit = document.getElementById('btnQuit');
+  if(quit && !document.getElementById('btnBackup')){
+    quit.insertAdjacentHTML('beforebegin', `<button class="small" id="btnBackup" style="margin:2px 8px 4px">Download league</button>`);
+    document.getElementById('btnBackup').onclick = downloadLeague;
+  }
+  // a gentle reminder once a season
+  if(NAV==='dashboard' && !VIEWPLAYER && STATE.phase==='offseason' && (!STATE.lastBackup || Date.now()-STATE.lastBackup > 7*864e5)){
+    const tb = document.querySelector('.main .topbar');
+    if(tb && !document.getElementById('backupNudge')){ tb.insertAdjacentHTML('afterend', `<div class="card" id="backupNudge"><b>Back up your league.</b> It's only saved in this browser. <button class="small" id="btnBackup2">Download league</button></div>`); document.getElementById('btnBackup2').onclick = downloadLeague; }
+  }
+});
+
+/* ---------- second apron: frozen picks and the end-of-round penalty ---------- */
+function absDraftYear(pk){ return 2026 + STATE.seasonYear + pk.year - 1; }
+function markFrozenPicks(){
+  const fr = STATE.frozenPicks || {};
+  STATE.teams.forEach(t=>t.picks.forEach(pk=>{
+    const f = (fr[pk.from]||[]).find(x=>x.year===absDraftYear(pk));
+    pk.frozen = !!(f && pk.round===1 && t.key===pk.from);
+    if(f && f.toEnd && pk.round===1) pk.toEnd = true;
+  }));
+}
+function apronSeasonEnd(){
+  STATE.frozenPicks ||= {}; STATE.apron2Seasons ||= {};
+  STATE.teams.forEach(t=>{
+    const over = teamSalaryTotal(t.key) > CBA.APRON2;
+    const hist = STATE.apron2Seasons[t.key] ||= [];
+    if(over && !hist.includes(STATE.seasonYear)) hist.push(STATE.seasonYear);
+    if(!over) return;
+    const y = 2026 + STATE.seasonYear + 7, streak = [0,1,2].every(k=>hist.includes(STATE.seasonYear-k));
+    const list = STATE.frozenPicks[t.key] ||= [];
+    if(!list.some(x=>x.year===y)) list.push({year:y, toEnd:streak});
+    if(t.key===STATE.userTeam) logNews(`You finished over the second apron: your ${y} first-round pick is frozen and can't be traded${streak ? ', and after three straight seasons it drops to the end of the first round' : ''}.`);
+  });
+  markFrozenPicks();
+}
+const __tradeable6 = window.tradeablePicks;
+window.tradeablePicks = function(teamObj){ return __tradeable6.apply(this, arguments).filter(pk=>!pk.frozen && !(pk.round===1 && stepienBreaks(teamObj.key, [pk.id], []))); };
+const __pickLabel6 = window.pickLabelUI;
+window.pickLabelUI = function(pk, tk){ return __pickLabel6.apply(this, arguments) + (pk.frozen ? ` <span class="badge" title="Over the second apron: can't be traded">FROZEN</span>` : '') + (pk.toEnd ? ` <span class="badge" title="Three straight seasons over the second apron">END OF ROUND</span>` : ''); };
+const __cdo6 = window.computeDraftOrder;
+window.computeDraftOrder = function(){
+  let order = __cdo6.apply(this, arguments);
+  // a team penalized for repeat second-apron seasons drafts last in round 1 with its own pick
+  const pen = [...new Set(STATE.teams.flatMap(x=>x.picks).filter(pk=>pk.year===1 && pk.round===1 && pk.toEnd).map(pk=>pk.from))];
+  if(Array.isArray(order) && pen.length){ const n = STATE.teams.length; pen.forEach(k=>{ const i = order.indexOf(k); if(i>=0 && i<n){ order.splice(i,1); order.splice(n-1,0,k); } }); }
+  return order;
+};
+
+/* ---------- Stepien rule ---------- */
+function stepienGaps(tk, removeIds, add){
+  const t = STATE.teams.find(x=>x.key===tk); if(!t) return 0;
+  const years = STATE.teams.flatMap(x=>x.picks.map(p=>p.year));
+  if(!years.length) return 0;
+  const lo = Math.min(...years), hi = Math.max(...years), has = {};
+  t.picks.filter(p=>p.round===1 && !removeIds.includes(p.id)).concat((add||[]).filter(p=>p.round===1)).forEach(p=>has[p.year] = true);
+  let gaps = 0; for(let y=lo; y<hi; y++) if(!has[y] && !has[y+1]) gaps++;
+  return gaps;
+}
+function stepienBreaks(tk, removeIds, add){ return removeIds.length>0 && stepienGaps(tk, removeIds, add) > stepienGaps(tk, [], []); }
+
+/* ---------- trade exceptions ---------- */
+function clockNow(){ const ph = {regular:STATE.day, playoffs:180, offseason:200, draft:210, freeagency:220, resigning:220}[STATE.phase] ?? 0; return STATE.seasonYear*400 + ph; }
+function teamTPEs(tk){ STATE.tpe ||= {}; const now = clockNow(); STATE.tpe[tk] = (STATE.tpe[tk]||[]).filter(e=>now - e.t < 400 && e.amt > 0); return STATE.tpe[tk]; }
+function bestTPE(tk){ return teamTPEs(tk).slice().sort((a,b)=>b.amt-a.amt)[0] || null; }
+const __legal6 = window.tradeLegality;
+window.tradeLegality = function(tk, out, inc){
+  const r = __legal6.apply(this, arguments);
+  if(r.legal) return r;
+  const ctx = tradeContext(tk), salaryR = salaryMatchReasons(ctx.sal, out, inc), other = r.reasons.filter(x=>!salaryR.includes(x));
+  if(other.length || !salaryR.length) return r;
+  const net = sum(inc.filter(p=>!p.two_way), p=>p.salary) - sum(out.filter(p=>!p.two_way), p=>p.salary);
+  const e = bestTPE(tk);
+  if(e && net>0 && net <= e.amt + 250000 && r.projected < CBA.APRON1){ return {...r, legal:true, reasons:[], tpe:e.id, tpeUse:net}; }
+  return r;
+};
+function applyTradeExceptions(moves){
+  // moves: {team: {out:[players], in:[players]}}
+  Object.entries(moves).forEach(([tk, m])=>{
+    const outS = sum(m.out.filter(p=>!p.two_way), p=>p.salary), inS = sum(m.in.filter(p=>!p.two_way), p=>p.salary);
+    if(m.usedTPE){ const e = teamTPEs(tk).find(x=>x.id===m.usedTPE); if(e) e.amt -= Math.max(0, inS - outS); }
+    else if(outS > inS && teamSalaryTotal(tk) > CBA.CAP && outS - inS >= 1e6){
+      const biggest = Math.max(...m.out.map(p=>p.salary), 0);
+      const amt = Math.min(outS - inS, biggest);
+      teamTPEs(tk).push({id:uid(), amt, t:clockNow(), from:(m.out.find(p=>p.salary===biggest)||{}).name||''});
+      if(tk===STATE.userTeam) logNews(`You created a ${fmtM(amt)} trade exception. It lasts a year.`);
+    }
+  });
+}
+const __exec6 = window.executeTrade;
+window.executeTrade = function(teamA, teamB, sendFromA, sendFromB, picksFromA, picksFromB){
+  const la = tradeLegality(teamA, sendFromA||[], sendFromB||[]), lb = tradeLegality(teamB, sendFromB||[], sendFromA||[]);
+  const moves = {[teamA]:{out:(sendFromA||[]).slice(), in:(sendFromB||[]).slice(), usedTPE:la.tpe}, [teamB]:{out:(sendFromB||[]).slice(), in:(sendFromA||[]).slice(), usedTPE:lb.tpe}};
+  const r = __exec6.apply(this, arguments);
+  applyTradeExceptions(moves);
+  return r;
+};
+const __t3exec6 = window.t3Execute;
+window.t3Execute = function(){
+  const before = STATE.tradeVersion, A = t3Assets(), moves = {};
+  TRADE3.teams.forEach(tk=>{ const out = A.filter(a=>a.from===tk && a.p).map(a=>a.p), inn = A.filter(a=>a.to===tk && a.p).map(a=>a.p); moves[tk] = {out, in:inn, usedTPE:tradeLegality(tk, out, inn).tpe}; });
+  const outPicks = {}; A.filter(a=>a.pk).forEach(a=>(outPicks[a.from] ||= []).push(a.pk.id));
+  const inPicks = {}; A.filter(a=>a.pk).forEach(a=>(inPicks[a.to] ||= []).push(a.pk));
+  const bad = TRADE3.teams.find(tk=>stepienBreaks(tk, outPicks[tk]||[], inPicks[tk]||[]));
+  if(bad){ showToast(`${teamName(bad)} can't be left without a first-round pick in back-to-back drafts (Stepien rule).`); return; }
+  if(A.some(a=>a.pk && a.pk.frozen)){ showToast('A frozen pick (second apron) can\'t be traded.'); return; }
+  const r = __t3exec6.apply(this, arguments);
+  if(STATE.tradeVersion !== before) applyTradeExceptions(moves);
+  return r;
+};
+AFTER_RENDER_HOOKS.push(function tradeRulesUI(){
+  if(!STATE || VIEWPLAYER) return;
+  document.querySelectorAll('[data-pickid]').forEach(cb=>{
+    const pk = STATE.teams.flatMap(t=>t.picks).find(x=>x.id===cb.dataset.pickid);
+    if(pk && pk.frozen && !cb.checked){ cb.disabled = true; cb.title = 'Frozen: over the second apron'; }
+  });
+  if(NAV==='trade' && typeof TRADE_UI!=='undefined'){
+    const btn = document.getElementById('btnExecuteTrade'); if(!btn) return;
+    const tA = STATE.userTeam, tB = TRADE_UI.teamB;
+    const allP = STATE.teams.flatMap(t=>t.picks);
+    const pa = allP.filter(p=>(TRADE_UI.picksA||[]).includes(p.id)), pb = allP.filter(p=>(TRADE_UI.picksB||[]).includes(p.id));
+    let msg = '';
+    if(pa.concat(pb).some(p=>p.frozen)) msg = 'A frozen pick (second apron) can\'t be traded.';
+    else if(stepienBreaks(tA, pa.map(p=>p.id), pb)) msg = 'Stepien rule: this would leave you without a first-round pick in back-to-back drafts.';
+    else if(tB && stepienBreaks(tB, pb.map(p=>p.id), pa)) msg = `Stepien rule: this would leave ${teamName(tB)} without a first-round pick in back-to-back drafts.`;
+    if(msg){ btn.disabled = true; btn.insertAdjacentHTML('afterend', `<div class="small" style="color:var(--gm-bad);margin-top:6px">${esc(msg)}</div>`); }
+    const e = bestTPE(tA);
+    if(e && !document.getElementById('tpeNote')) btn.insertAdjacentHTML('beforebegin', `<div class="tiny muted" id="tpeNote" style="margin-bottom:6px">Your trade exception: ${fmtM(e.amt)} (absorbs salary without matching while you stay under the first apron).</div>`);
+  }
+  if(NAV==='capsheet'){
+    const list = teamTPEs(STATE.userTeam), fr = (STATE.frozenPicks||{})[STATE.userTeam]||[], ap = (STATE.apron2Seasons||{})[STATE.userTeam]||[];
+    const tb = document.querySelector('.main .topbar');
+    if(tb && !document.getElementById('apronCard')) tb.insertAdjacentHTML('afterend', `<div class="card" id="apronCard"><h3 style="margin-top:0">Exceptions and apron history</h3>
+      <p class="small">${list.length ? 'Trade exceptions: ' + list.map(e=>`<b>${fmtM(e.amt)}</b>${e.from?` (from ${esc(e.from)})`:''}`).join(', ') + '. Each lasts a year from the trade and absorbs salary without matching while you stay under the first apron.' : 'No trade exceptions. You get one when you send out more salary than you take back while over the cap.'}</p>
+      <p class="small">Seasons over the second apron: ${ap.length ? ap.map(y=>`${2025+y}-${String((2026+y)%100).padStart(2,'0')}`).join(', ') : 'none'}. ${fr.length ? 'Frozen first-round picks: ' + fr.map(f=>`${f.year}${f.toEnd?' (moves to the end of round 1)':''}`).join(', ') + '.' : ''}</p></div>`);
+  }
+});
+
+/* ---------- buyout rule for apron teams ---------- */
+const __runBuyouts6 = window.runBuyouts;
+window.runBuyouts = function(){
+  STATE.players.forEach(p=>{ if(p.team && p.team!==STATE.userTeam) p._preBuyout = p.salary; });
+  const r = __runBuyouts6.apply(this, arguments);
+  STATE.players.forEach(p=>{ if(p.buyoutFA===STATE.seasonYear && p._preBuyout) p.preBuyoutSalary = p._preBuyout; delete p._preBuyout; });
+  return r;
+};
+function buyoutBlocked(p, tk){ return p.preBuyoutSalary > CBA.NTMLE && p.buyoutFA===STATE.seasonYear && teamSalaryTotal(tk) > CBA.APRON1; }
+window.buyoutSignings = function(){
+  STATE.players.filter(p=>!p.team && p.buyoutFA===STATE.seasonYear).forEach(p=>{
+    if(Math.random() > 0.3) return;
+    const teams = STATE.teams.map(t=>t.key).filter(k=>k!==STATE.userTeam && standardCount(k)<15 && ['contending','competitive'].includes(teamIdentity(k).tier) && !buyoutBlocked(p,k));
+    if(!teams.length) return;
+    const tk = teams.sort((a,b)=>faFitScore(p,b)-faFitScore(p,a))[0];
+    signFreeAgent(p, tk, minSalary(p.yos||0), 1); delete p.buyoutFA;
+  });
+};
+const __routes6 = window.signingRoutes;
+window.signingRoutes = function(p){
+  const r = __routes6.apply(this, arguments);
+  if(buyoutBlocked(p, STATE.userTeam)) r.routes.forEach(x=>{ x.ok = false; x.why = 'Over the first apron: you can\'t sign a bought-out player who was making more than the non-taxpayer mid-level.'; });
+  return r;
+};
+
+/* ---------- awards: the 65-game rule ---------- */
+const __awards6 = window.computeSeasonAwards;
+window.computeSeasonAwards = function(){
+  const keep = window.qualifiedForLeaders;
+  const gp = teamGamesPlayedSoFar();
+  window.qualifiedForLeaders = p => p.team && (p.seasonStats.g >= Math.round(gp*65/82) || (p.yos===0 && p.seasonStats.g >= Math.round(gp*0.58)));
+  try{ return __awards6.apply(this, arguments); } finally { window.qualifiedForLeaders = keep; if(!(STATE.apronDone ||= {})[STATE.seasonYear]){ STATE.apronDone[STATE.seasonYear] = true; apronSeasonEnd(); } }
+};
+
+/* ---------- season hooks ---------- */
+const __roll6 = window.rolloverToNextSeason;
+window.rolloverToNextSeason = function(){ const r = __roll6.apply(this, arguments); markFrozenPicks(); return r; };
+/* ============================== LEAGUE LAYER 7 (Dec 24, 2026) ==============================
+   - Two-way contracts: 50 NBA games a season, no playoffs, convert to a standard deal, sign young
+     free agents to two-way deals. G League assignments for young players, which helps them develop.
+   - Live game view: watch your game unfold as a play-by-play replay of the real box score.
+   - Game highs and league single-game records.
+   - Trade history page, and Compare Players. */
+window.AFTER_RENDER_HOOKS = window.AFTER_RENDER_HOOKS || [];
+const TWO_WAY_GAMES = 50, TWO_WAY_SAL = 678882;
+
+/* ---------- availability in games ---------- */
+let SIM_FILTER = false;
+function unavailable(p){
+  if(p.gleague) return true;
+  if(p.two_way && STATE.phase==='playoffs') return true;
+  if(p.two_way && STATE.phase==='regular' && (p.seasonStats ? p.seasonStats.g : 0) >= TWO_WAY_GAMES) return true;
+  return false;
+}
+const __ero7 = window.effectiveRosterOrder;
+window.effectiveRosterOrder = function(tk, roster){ const r = __ero7.apply(this, arguments); return SIM_FILTER ? r.filter(p=>!unavailable(p)) : r; };
+const __simGame7 = window.simulateGame;
+window.simulateGame = function(){ SIM_FILTER = true; try{ return __simGame7.apply(this, arguments); } finally { SIM_FILTER = false; } };
+const __simDay7 = window.simulateDay;
+window.simulateDay = function(){
+  const r = __simDay7.apply(this, arguments);
+  if(STATE && STATE.phase==='regular') STATE.players.forEach(p=>{ if(p.team && (p.gleague || p.two_way)) p.glDays = (p.glDays||0) + 1; });
+  return r;
+};
+const __offOvr7 = window.offseasonOvrChange;
+window.offseasonOvrChange = function(p){
+  let d = __offOvr7.apply(this, arguments);
+  if(p.age<=23 && (p.glDays||0)>=20) d += rnd(Math.min(p.glDays/60, 1.2));   // real reps in the G League help young players
+  return d;
+};
+const __roll7 = window.rolloverToNextSeason;
+window.rolloverToNextSeason = function(){ const r = __roll7.apply(this, arguments); STATE.players.forEach(p=>{ delete p.glDays; delete p.gleague; }); return r; };
+function twoWayCount(tk){ return rosterOf(tk).filter(p=>p.two_way).length; }
+function convertTwoWay(p){
+  if(standardCount(p.team) >= 15){ showToast('Your roster has 15 standard contracts. Open a spot first.'); return; }
+  p.two_way = false; p.salary = minSalary(p.yos||0); p.years_remaining = Math.max(1, p.years_remaining||1); delete p.gleague;
+  logNews(`You converted ${p.name} to a standard contract.`); saveGame(); render();
+}
+function signTwoWay(p){
+  const tk = STATE.userTeam;
+  if(twoWayCount(tk) >= 3){ showToast('You already have 3 two-way players.'); return; }
+  if((p.yos||0) > 3){ showToast('Two-way deals are for players with 3 or fewer seasons.'); return; }
+  if(faDemand(p) > minSalary(p.yos||0)*1.1){ showToast(`${p.name} wants a standard contract.`); return; }
+  signFreeAgent(p, tk, TWO_WAY_SAL, 1); p.two_way = true;
+  logNews(`You signed ${p.name} to a two-way contract.`); saveGame(); render();
+}
+function toggleGLeague(p){
+  if(STATE.phase!=='regular'){ showToast('G League assignments are during the regular season.'); return; }
+  p.gleague = !p.gleague; logNews(p.gleague ? `You sent ${p.name} to the G League.` : `You recalled ${p.name} from the G League.`); saveGame(); render();
+}
+function devCard(){
+  const tk = STATE.userTeam, ro = rosterOf(tk);
+  const tw = ro.filter(p=>p.two_way), gl = ro.filter(p=>p.gleague && !p.two_way), young = ro.filter(p=>!p.two_way && !p.gleague && p.age<=24);
+  return `<div class="card"><h3 style="margin-top:0">Two-way and G League</h3>
+    <p class="small">Two-way players can play ${TWO_WAY_GAMES} NBA games and can't play in the playoffs. Convert one to a standard deal to lift that. Young players sent to the G League skip NBA games and grow faster for it.</p>
+    <div class="tablewrap"><table><thead><tr><th>Player</th><th>Age</th><th>OVR</th><th>Status</th><th></th></tr></thead><tbody>
+    ${tw.map(p=>`<tr><td class="click" data-player="${p.uid}">${esc(p.name)}</td><td>${p.age}</td><td>${ratingSpan(ovr2k(p))}</td><td class="small">Two-way: ${(p.seasonStats||{}).g||0}/${TWO_WAY_GAMES} games${p.gleague?' · in G League':''}</td>
+      <td class="right"><button class="small" data-convert="${p.uid}">Convert</button> <button class="small" data-gl="${p.uid}">${p.gleague?'Recall':'G League'}</button></td></tr>`).join('')}
+    ${gl.concat(young).map(p=>`<tr><td class="click" data-player="${p.uid}">${esc(p.name)}</td><td>${p.age}</td><td>${ratingSpan(ovr2k(p))}</td><td class="small">${p.gleague?`In the G League (${p.glDays||0} days)`:'With the team'}</td>
+      <td class="right"><button class="small" data-gl="${p.uid}">${p.gleague?'Recall':'Send to G League'}</button></td></tr>`).join('')}
+    </tbody></table></div><p class="tiny muted">Two-way slots used: ${tw.length} of 3.</p></div>`;
+}
+
+/* ---------- game highs and records ---------- */
+function trackHigh(p, line){
+  const s = p.seasonStats;
+  ['pts','reb','ast'].forEach(k=>{ const hk = 'hi' + k[0].toUpperCase() + k.slice(1); if((line[k]||0) > (s[hk]||0)) s[hk] = line[k]; });
+  const ch = p.careerHigh ||= {};
+  ['pts','reb','ast'].forEach(k=>{ if((line[k]||0) > ((ch[k]||{}).v||0)) ch[k] = {v:line[k], season:STATE.seasonLabel, team:p.team}; });
+  const rec = STATE.records ||= {};
+  ['pts','reb','ast','fg3'].forEach(k=>{ if((line[k]||0) > ((rec[k]||{}).v||0)) rec[k] = {v:line[k], uid:p.uid, name:p.name, team:p.team, season:STATE.seasonLabel}; });
+}
+function recordsCard(){
+  const rec = STATE.records||{}, lab = {pts:'Points', reb:'Rebounds', ast:'Assists', fg3:'Threes made'};
+  const hi = k => STATE.players.filter(p=>p.seasonStats && p.seasonStats['hi'+k]).sort((a,b)=>b.seasonStats['hi'+k]-a.seasonStats['hi'+k]).slice(0,5);
+  return `<div class="grid cols-2"><div class="card"><h3 style="margin-top:0">Season highs (single game)</h3>
+      ${['Pts','Reb','Ast'].map(k=>`<div class="small"><b>${k==='Pts'?'Points':k==='Reb'?'Rebounds':'Assists'}:</b> ${hi(k).map(p=>`<span class="click" data-player="${p.uid}">${esc(p.name)}</span> ${p.seasonStats['hi'+k]}`).join(', ') || '-'}</div>`).join('')}</div>
+    <div class="card"><h3 style="margin-top:0">League records in this league</h3>${Object.keys(lab).map(k=>rec[k]?`<div class="small"><b>${lab[k]}:</b> ${rec[k].v} by <span class="click" data-player="${rec[k].uid}">${esc(rec[k].name)}</span> (${teamInfo(rec[k].team)?teamInfo(rec[k].team).abbr:''}, ${rec[k].season})</div>`:'').join('') || '<p class="small muted">Records start with the first game.</p>'}</div></div>`;
+}
+
+/* ---------- live game view ---------- */
+let LIVE = null;
+function buildPBP(g){
+  const ev = [];
+  const side = (box, team) => box.filter(l=>!l.dnp && l.min>0).forEach(l=>{
+    const make = (pts, n) => { for(let i=0;i<n;i++) ev.push({team, pts, uid:l.uid, name:l.name, kind:pts===3?'3':'2'}); };
+    make(3, l.fg3); make(2, l.fg - l.fg3);
+    for(let i=0;i<l.ft;i++) ev.push({team, pts:1, uid:l.uid, name:l.name, kind:'ft'});
+    for(let i=0;i<Math.max(0, l.fga - l.fg);i++) ev.push({team, pts:0, uid:l.uid, name:l.name, kind:'miss'});
+  });
+  side(g.hBox, g.home); side(g.aBox, g.away);
+  ev.forEach(e=>e.t = Math.random()*2880);
+  ev.sort((a,b)=>a.t-b.t);
+  // free throws come in pairs at the same moment
+  for(let i=1;i<ev.length;i++) if(ev[i].kind==='ft' && ev[i-1].kind==='ft' && ev[i].uid===ev[i-1].uid) ev[i].t = ev[i-1].t;
+  const assisters = (box, team) => box.filter(l=>!l.dnp && l.ast>0);
+  let h = 0, a = 0;
+  ev.forEach(e=>{
+    if(e.team===g.home) h += e.pts; else a += e.pts;
+    e.h = h; e.a = a; e.q = Math.min(4, Math.floor(e.t/720)+1);
+    if(e.pts>=2 && Math.random()<0.6){ const pool = assisters(e.team===g.home?g.hBox:g.aBox).filter(l=>l.uid!==e.uid); if(pool.length) e.ast = weightedChoice(pool, l=>l.ast).name; }
+    if(e.kind==='miss' && Math.random()<0.75){ const box = Math.random()<0.73 ? (e.team===g.home?g.aBox:g.hBox) : (e.team===g.home?g.hBox:g.aBox); const pool = box.filter(l=>!l.dnp && l.reb>0); if(pool.length) e.reb = weightedChoice(pool, l=>l.reb).name; }
+  });
+  return ev;
+}
+function clockLabel(t){ const left = 720 - (t % 720); const m = Math.floor(left/60), s = Math.floor(left%60); return `${m}:${String(s).padStart(2,'0')}`; }
+function startLive(g){
+  if(LIVE && LIVE.timer) clearInterval(LIVE.timer);
+  LIVE = {g, ev:buildPBP(g), idx:0, speed:1, timer:null};
+  NAV = 'live'; VIEWPLAYER = null; VIEWBOX = null; render();
+  setLiveSpeed(1);
+}
+function setLiveSpeed(s){
+  if(!LIVE) return; LIVE.speed = s;
+  if(LIVE.timer) clearInterval(LIVE.timer);
+  if(s===0){ LIVE.idx = LIVE.ev.length; renderLiveInPlace(); return; }
+  LIVE.timer = setInterval(()=>{ if(!LIVE || NAV!=='live'){ clearInterval(LIVE && LIVE.timer); return; } LIVE.idx = Math.min(LIVE.ev.length, LIVE.idx + s); renderLiveInPlace(); if(LIVE.idx>=LIVE.ev.length) clearInterval(LIVE.timer); }, 400);
+}
+function renderLiveInPlace(){ const el = document.getElementById('liveWrap'); if(el) el.outerHTML = liveInner(); bindLive(); }
+function liveInner(){
+  const L = LIVE, g = L.g, shown = L.ev.slice(0, L.idx), last = shown[shown.length-1] || {h:0, a:0, q:1, t:0};
+  const done = L.idx >= L.ev.length;
+  const qs = [1,2,3,4].map(q=>{ const inQ = shown.filter(e=>e.q===q); const prev = shown.filter(e=>e.q<q).slice(-1)[0] || {h:0,a:0}; const end = inQ.slice(-1)[0]; return end ? [end.h-prev.h, end.a-prev.a] : ['','']; });
+  const line = e => {
+    const who = `<b>${esc(e.name)}</b>`, tm = teamInfo(e.team).abbr;
+    const txt = e.kind==='3' ? `${who} hits a three` : e.kind==='2' ? `${who} scores` : e.kind==='ft' ? `${who} makes a free throw` : `${who} misses${e.reb?`, rebound ${esc(e.reb)}`:''}`;
+    return `<div class="logline small"><span class="mono muted">Q${e.q} ${clockLabel(e.t)}</span> ${teamCrest(e.team,14)} ${tm}: ${txt}${e.ast?` (assist ${esc(e.ast)})`:''} <span class="mono">${e.pts?`${teamInfo(g.away).abbr} ${e.a} - ${e.h} ${teamInfo(g.home).abbr}`:''}</span></div>`;
+  };
+  return `<div id="liveWrap"><div class="card"><div class="flexrow" style="gap:18px;align-items:center;justify-content:center">
+      <div style="text-align:center">${teamCrest(g.away,40)}<div><b>${teamInfo(g.away).abbr}</b></div></div>
+      <div style="font-size:2.4em;font-weight:700" class="mono">${last.a} - ${last.h}</div>
+      <div style="text-align:center">${teamCrest(g.home,40)}<div><b>${teamInfo(g.home).abbr}</b></div></div></div>
+      <p style="text-align:center" class="small">${done ? '<b>Final</b>' : `Q${last.q} · ${clockLabel(last.t)}`}</p>
+      <div class="tablewrap"><table style="max-width:420px;margin:0 auto"><thead><tr><th></th><th class="num">Q1</th><th class="num">Q2</th><th class="num">Q3</th><th class="num">Q4</th><th class="num">T</th></tr></thead>
+        <tbody><tr><td>${teamInfo(g.away).abbr}</td>${qs.map(q=>`<td class="num">${q[1]}</td>`).join('')}<td class="num"><b>${last.a}</b></td></tr><tr><td>${teamInfo(g.home).abbr}</td>${qs.map(q=>`<td class="num">${q[0]}</td>`).join('')}<td class="num"><b>${last.h}</b></td></tr></tbody></table></div>
+      <div class="flexrow" style="gap:6px;justify-content:center;margin-top:8px">${done ? `<button class="primary" id="liveBox">Box score</button> <button id="liveDone">Back to dashboard</button>` : `<button class="small ${L.speed===1?'primary':''}" data-lspeed="1">Normal</button><button class="small ${L.speed===4?'primary':''}" data-lspeed="4">Fast</button><button class="small" data-lspeed="0">Skip to final</button>`}</div></div>
+    <div class="card"><h3 style="margin-top:0">Play-by-play</h3>${shown.slice(-40).reverse().map(line).join('') || '<p class="muted small">Tip-off.</p>'}</div></div>`;
+}
+function renderLive(){
+  if(!LIVE){ const g = (STATE.userBoxScores||[]).slice(-1)[0]; if(!g) return `<div class="card"><h3>Live game</h3><p>Play a game first.</p></div>`; LIVE = {g, ev:buildPBP(g), idx:buildPBP(g).length, speed:0}; }
+  return liveInner();
+}
+function bindLive(){
+  document.querySelectorAll('[data-lspeed]').forEach(b=>b.onclick=()=>setLiveSpeed(+b.dataset.lspeed));
+  const bx = document.getElementById('liveBox'); if(bx) bx.onclick = ()=>{ const g = LIVE.g; VIEWBOX = Object.assign({label:`${teamInfo(g.away).abbr} at ${teamInfo(g.home).abbr}`}, g); render(); };
+  const dn = document.getElementById('liveDone'); if(dn) dn.onclick = ()=>{ NAV = 'dashboard'; render(); };
+}
+function watchNextGame(){
+  const n = (STATE.userBoxScores||[]).length;
+  playNextGame();
+  const g = (STATE.userBoxScores||[]).slice(-1)[0];
+  if((STATE.userBoxScores||[]).length > n && g) startLive(g);
+}
+
+/* ---------- trade history ---------- */
+function logTrade(sides){
+  (STATE.tradeLog ||= []).unshift({id:uid(), season:STATE.seasonLabel, day:STATE.phase==='regular'?STATE.day:null, phase:STATE.phase, sides});
+  STATE.tradeLog = STATE.tradeLog.slice(0, 300);
+}
+function assetRec(x){ return x.uid && x.name && x.pos ? {kind:'p', uid:x.uid, name:x.name, ovr:ovr2k(x), age:x.age} : {kind:'k', label:`${2026+STATE.seasonYear+x.year-1} R${x.round} (${teamInfo(x.from).abbr})`, id:x.id}; }
+const __exec7 = window.executeTrade;
+window.executeTrade = function(teamA, teamB, sendFromA, sendFromB, picksFromA, picksFromB){
+  const sides = {[teamA]:{got:[...(sendFromB||[]), ...(picksFromB||[])].map(assetRec)}, [teamB]:{got:[...(sendFromA||[]), ...(picksFromA||[])].map(assetRec)}};
+  const r = __exec7.apply(this, arguments);
+  logTrade(sides);
+  return r;
+};
+const __t3exec7 = window.t3Execute;
+window.t3Execute = function(){
+  const before = STATE.tradeVersion, A = t3Assets(), sides = {};
+  TRADE3.teams.forEach(tk=>sides[tk] = {got: A.filter(a=>a.to===tk).map(a=>assetRec(a.p || a.pk))});
+  const r = __t3exec7.apply(this, arguments);
+  if(STATE.tradeVersion !== before) logTrade(sides);
+  return r;
+};
+function sinceValue(rec, tk){
+  if(rec.kind!=='p') { const pk = STATE.players.find(p=>p.draftedVia===rec.id); return pk ? playerTradeValue(pk) : 0; }
+  const p = findPlayerAnywhere(rec.uid); if(!p) return 0;
+  return playerTradeValue(p) * (p.team===tk ? 1 : 0.6);
+}
+function renderTradeLog(){
+  const log = STATE.tradeLog || [];
+  const mine = TRADELOG_MINE;
+  const list = log.filter(t=>!mine || Object.keys(t.sides).includes(STATE.userTeam));
+  return `<div class="card"><div class="flexrow"><h3 style="margin:0">Trade history</h3><span class="spacer"></span><button class="small ${mine?'primary':''}" id="tlMine">${mine?'Showing your trades':'Show only your trades'}</button></div>
+    <p class="small">Every trade in this league. "Value now" is what each side's haul is worth today: current ratings, age and contract, counting players who've since moved on at a discount.</p></div>
+    ${list.length ? list.slice(0,80).map(t=>{ const keys = Object.keys(t.sides), vals = keys.map(k=>t.sides[k].got.reduce((s,x)=>s+sinceValue(x,k),0)); const best = vals.indexOf(Math.max(...vals));
+      return `<div class="card"><div class="small muted">${t.season}${t.day?` · day ${t.day}`:` · ${t.phase}`}</div><div class="grid cols-${keys.length}">${keys.map((k,i)=>`<div><b>${teamCrest(k,18)} ${teamName(k)}</b> ${keys.length>1 && vals[i]>0 && i===best ? '<span class="badge" style="color:var(--gm-good);border-color:var(--gm-good)">WINNING IT</span>' : ''}
+        <div class="small">Got: ${t.sides[k].got.map(x=>x.kind==='p'?`<span class="click" data-player="${x.uid}">${esc(x.name)}</span> <span class="muted">(${x.ovr} then${findPlayerAnywhere(x.uid)?`, ${ovr2k(findPlayerAnywhere(x.uid))} now`:''})</span>`:esc(x.label)).join(', ') || 'nothing'}</div>
+        <div class="tiny muted">Value now: ${vals[i].toFixed(1)}</div></div>`).join('')}</div></div>`; }).join('') : '<div class="card"><p class="muted">No trades yet.</p></div>'}`;
+}
+let TRADELOG_MINE = false;
+
+/* ---------- compare players ---------- */
+let COMPARE = [];
+function addCompare(uidv){ if(!COMPARE.includes(uidv)){ COMPARE.push(uidv); if(COMPARE.length>3) COMPARE.shift(); } NAV = 'compare'; VIEWPLAYER = null; render(); }
+function perGame(s, k){ return s && s.g ? (s[k]/s.g) : 0; }
+function careerTotals(p){ const t = {g:0, pts:0, reb:0, ast:0, min:0}; (p.seasonsHistory||[]).concat(p.seasonStats?[p.seasonStats]:[]).forEach(s=>{ ['g','pts','reb','ast','min'].forEach(k=>t[k] += s[k]||0); }); return t; }
+function renderCompare(){
+  const ps = COMPARE.map(u=>findPlayerAnywhere(u)).filter(Boolean);
+  const opts = STATE.players.filter(p=>!p.retired && (p.team || p.isProspect)).sort((a,b)=>b.ovr-a.ovr).slice(0,450);
+  const pick = `<select id="cmpAdd" aria-label="Add a player"><option value="">Add a player...</option>${opts.map(p=>`<option value="${p.uid}">${esc(p.name)} (${p.team?teamInfo(p.team).abbr:'FA'}, ${ovr2k(p)})</option>`).join('')}</select>`;
+  if(!ps.length) return `<div class="card"><h3>Compare players</h3><p class="small">Pick up to three players, or use "Compare" on any player page.</p>${pick}</div>`;
+  const row = (label, f) => `<tr><td class="muted small">${label}</td>${ps.map(p=>`<td>${f(p)}</td>`).join('')}</tr>`;
+  const best = (f) => { const v = ps.map(f); const m = Math.max(...v); const fmt = x => Number.isInteger(x) ? x : x.toFixed(1); return p => { const x = f(p); return x===m && ps.length>1 ? `<b style="color:var(--gm-good)">${fmt(x)}</b>` : fmt(x); }; };
+  const attr = (a) => best(p=>{ try { return map2k(a, p[a]); } catch(e){ return p[a]; } });
+  return `<div class="card"><div class="flexrow"><h3 style="margin:0">Compare players</h3><span class="spacer"></span>${pick} <button class="small" id="cmpClear">Clear</button></div>
+    <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th></th>${ps.map(p=>`<th>${playerAvatar(p,28)} <span class="click" data-player="${p.uid}">${esc(p.name)}</span> <button class="small" data-cmprm="${p.uid}" aria-label="Remove">×</button></th>`).join('')}</tr></thead><tbody>
+    ${row('Team', p=>p.team ? `${teamCrest(p.team,16)} ${teamInfo(p.team).abbr}` : (p.isProspect?'Prospect':'Free agent'))}
+    ${row('Age · Pos', p=>`${p.age} · ${p.pos}`)}
+    ${row('Overall', best(p=>ovr2k(p)))}
+    ${row('Potential', p=>p.age<27 ? potGrade(pot2k(p)) : '-')}
+    ${row('Archetype', p=>typeof archetype==='function' ? archetype(p) : '')}
+    ${row('Contract', p=>p.team ? `${fmtM(p.salary)} · ${p.years_remaining} yr${p.years_remaining===1?'':'s'}` : '-')}
+    ${row('PPG this season', best(p=>perGame(p.seasonStats,'pts')))}
+    ${row('RPG this season', best(p=>perGame(p.seasonStats,'reb')))}
+    ${row('APG this season', best(p=>perGame(p.seasonStats,'ast')))}
+    ${row('Career PPG', best(p=>perGame(careerTotals(p),'pts')))}
+    ${row('Career games', p=>careerTotals(p).g)}
+    ${row('3PT', attr('three'))}${row('Finishing', attr('finish'))}${row('Passing', attr('pass_'))}${row('Perimeter D', attr('perim_d'))}${row('Interior D', attr('int_d'))}${row('Rebounding', attr('reb_def'))}${row('Speed', attr('speed'))}
+    ${row('Badges', p=>playerScoutingTags(p).map(t=>esc(t.label)).join(', ') || '-')}
+    ${row('Awards', p=>{ const a = p.awards||{}; const parts = []; if(a.mvp) parts.push(`${a.mvp}x MVP`); if(a.dpoy) parts.push(`${a.dpoy}x DPOY`); if((a.allNBA||[]).length) parts.push(`${a.allNBA.length}x All-NBA`); return parts.join(', ') || '-'; })}
+    </tbody></table></div></div>`;
+}
+
+/* ---------- pages, buttons, hooks ---------- */
+const __renderPage7 = window.renderPage;
+window.renderPage = function(){
+  if(!VIEWPLAYER && !VIEWBOX){
+    if(NAV==='live') return renderLive();
+    if(NAV==='tradelog') return renderTradeLog();
+    if(NAV==='compare') return renderCompare();
+  }
+  return __renderPage7.apply(this, arguments);
+};
+const __simCtl7 = window.renderSimControls;
+window.renderSimControls = function(){
+  let h = __simCtl7.apply(this, arguments);
+  if(STATE.phase==='regular' && regularSeasonRemaining()) h = h.replace('<button class="primary" id="btnPlayNext">Play Next Game</button>', '<button class="primary" id="btnPlayNext">Play Next Game</button><button id="btnWatchNext">Watch Next Game</button>');
+  return h;
+};
+AFTER_RENDER_HOOKS.push(function layer7(){
+  if(!STATE) return;
+  const nav = document.querySelector('.sidebar');
+  const add = (re, id, label, nv) => { if(!nav || document.getElementById(id)) return; const it = [...nav.querySelectorAll('.navbtn')].find(n=>re.test(n.textContent)); if(!it) return;
+    it.insertAdjacentHTML('afterend', `<div class="navbtn ${NAV===nv?'active':''}" id="${id}">${label}</div>`); document.getElementById(id).onclick = ()=>{ NAV = nv; VIEWPLAYER = null; VIEWBOX = null; SIDEBAR_OPEN = false; render(); }; };
+  add(/^Multi-Team Trade/, 'navTL', 'Trade History', 'tradelog');
+  add(/^Leaders/, 'navCmp', 'Compare Players', 'compare');
+  const w = document.getElementById('btnWatchNext'); if(w) w.onclick = ()=>{ if(userRosterShort()){ rosterShortNotice(); return; } watchNextGame(); };
+  if(NAV==='live' && !VIEWPLAYER && !VIEWBOX) bindLive();
+  if(NAV==='roster' && !VIEWPLAYER && !VIEWBOX && (!VIEWTEAM || VIEWTEAM===STATE.userTeam)){
+    const anchor = document.querySelector('.main .card:last-of-type');
+    if(anchor && !document.getElementById('devCardMark')){ anchor.insertAdjacentHTML('afterend', `<span id="devCardMark"></span>` + devCard()); }
+  }
+  if(NAV==='leaders' && !VIEWPLAYER){ const tb = document.querySelector('.main .topbar'); if(tb && !document.getElementById('recMark')) tb.insertAdjacentHTML('afterend', `<span id="recMark"></span>` + recordsCard()); }
+  if(NAV==='tradelog'){ const b = document.getElementById('tlMine'); if(b) b.onclick = ()=>{ TRADELOG_MINE = !TRADELOG_MINE; render(); }; }
+  if(NAV==='compare'){
+    const s = document.getElementById('cmpAdd'); if(s) s.onchange = ()=>{ if(s.value) addCompare(s.value); };
+    const c = document.getElementById('cmpClear'); if(c) c.onclick = ()=>{ COMPARE = []; render(); };
+    document.querySelectorAll('[data-cmprm]').forEach(b=>b.onclick = e=>{ e.stopPropagation(); COMPARE = COMPARE.filter(u=>u!==b.dataset.cmprm); render(); });
+  }
+  document.querySelectorAll('[data-convert]').forEach(b=>b.onclick=()=>{ const p = STATE.players.find(x=>x.uid===b.dataset.convert); if(p) convertTwoWay(p); });
+  document.querySelectorAll('[data-gl]').forEach(b=>b.onclick=()=>{ const p = STATE.players.find(x=>x.uid===b.dataset.gl); if(p) toggleGLeague(p); });
+  document.querySelectorAll('[data-twoway]').forEach(b=>b.onclick=()=>{ const p = STATE.players.find(x=>x.uid===b.dataset.twoway); if(p) signTwoWay(p); });
+  // player page: compare, career highs, two-way and G League controls
+  if(VIEWPLAYER){
+    const p = findPlayerAnywhere(VIEWPLAYER), cards = [...document.querySelectorAll('.main .card')];
+    if(p && cards.length && !document.getElementById('p7Mark')){
+      const ch = p.careerHigh||{};
+      const mineCtl = p.team===STATE.userTeam ? `${p.two_way ? `<button class="small" data-convert="${p.uid}">Convert to standard contract</button> <span class="tiny muted">${(p.seasonStats||{}).g||0}/${TWO_WAY_GAMES} two-way games</span>` : ''}
+        ${p.age<=25 && STATE.phase==='regular' ? ` <button class="small" data-gl="${p.uid}">${p.gleague?'Recall from G League':'Send to G League'}</button>` : ''}` : '';
+      cards[0].insertAdjacentHTML('afterend', `<span id="p7Mark"></span><div class="card"><div class="flexrow" style="gap:8px;flex-wrap:wrap"><button class="small" id="p7cmp">Compare</button> ${mineCtl}</div>
+        ${ch.pts ? `<p class="small" style="margin-top:8px"><b>Career highs:</b> ${ch.pts.v} points (${ch.pts.season}) · ${(ch.reb||{}).v||0} rebounds · ${(ch.ast||{}).v||0} assists</p>` : ''}</div>`);
+      document.getElementById('p7cmp').onclick = ()=>addCompare(p.uid);
+      document.querySelectorAll('[data-convert]').forEach(b=>b.onclick=()=>convertTwoWay(p));
+      document.querySelectorAll('[data-gl]').forEach(b=>b.onclick=()=>toggleGLeague(p));
+    }
+  }
+  // free agents: a two-way option for young players
+  if(NAV==='freeagency' && !VIEWPLAYER){
+    document.querySelectorAll('.main tr').forEach(tr=>{
+      const link = tr.querySelector('[data-player]'); if(!link || tr.querySelector('[data-twoway]')) return;
+      const p = STATE.players.find(x=>x.uid===link.dataset.player); if(!p || p.team || (p.yos||0)>3 || p.isProspect) return;
+      const last = tr.lastElementChild; if(last) last.insertAdjacentHTML('beforeend', ` <button class="small" data-twoway="${p.uid}" title="Two-way contract (${TWO_WAY_GAMES} NBA games)">Two-way</button>`);
+    });
+    document.querySelectorAll('[data-twoway]').forEach(b=>b.onclick=()=>{ const p = STATE.players.find(x=>x.uid===b.dataset.twoway); if(p) signTwoWay(p); });
+  }
+  document.querySelectorAll('.main [data-player]').forEach(e=>{ if(!e.onclick) e.onclick = ev=>{ ev.preventDefault(); VIEWPLAYER = e.dataset.player; render(); }; });
+});
+
+/* ---------- draft scouting during the season, pre-draft workouts, CPU mock draft ---------- */
+function scoutState(){ return STATE.scout ||= {pts:4, done:{}, workouts:0}; }
+function prospectKey(p){ return (p.gsr && p.gsr.id) || p.id || p.name; }
+function isScouted(p){ return !!scoutState().done[prospectKey(p)] || !!scoutState().done[p.name]; }
+function upcomingProspects(){
+  const year = 2026 + STATE.seasonYear;
+  if(year===2027 && typeof GSR_BOARD!=='undefined' && GSR_BOARD) return GSR_BOARD.slice(0,60).map(b=>({key:b.id, name:b.name, pos:b.pos, rank:b.rank, school:b.school||b.college||'', age:b.age}));
+  const list = (typeof REAL_DRAFT_PROSPECTS!=='undefined' && REAL_DRAFT_PROSPECTS[String(year)]) || [];
+  return list.slice(0,60).map((b,i)=>({key:b.name, name:b.name, pos:b.pos, rank:i+1, school:b.college||'', age:b.age}));
+}
+function scoutProspect(key, name){
+  const s = scoutState(); if(s.pts<1){ showToast('No scouting points left. You get more each week of the season.'); return; }
+  s.pts--; s.done[key] = true; if(name) s.done[name] = true; saveGame(); render();
+}
+function projectedMock(){
+  const teams = STATE.teams.slice().sort((a,b)=>winPct(a)-winPct(b)).map(t=>t.key);
+  const pros = upcomingProspects(); if(!pros.length) return [];
+  const pool = pros.slice(), out = [];
+  teams.slice(0,14).forEach((orig,i)=>{
+    const pk = STATE.teams.flatMap(t=>t.picks.map(p=>({p, owner:t.key}))).find(x=>x.p.year===1 && x.p.round===1 && x.p.from===orig);
+    const owner = pk ? pk.owner : orig;
+    const counts = positionCounts(owner);
+    const choice = pool.slice(0,6).map(b=>({b, s:-b.rank + positionNeedScore(counts, b.pos)*1.2 + Math.random()*1.5})).sort((x,y)=>y.s-x.s)[0];
+    if(!choice) return;
+    pool.splice(pool.indexOf(choice.b),1);
+    out.push({slot:i+1, owner, orig, b:choice.b});
+  });
+  return out;
+}
+function scoutingCard(){
+  const s = scoutState(), pros = upcomingProspects(), year = 2026 + STATE.seasonYear;
+  if(!pros.length) return '';
+  const lvl = (STATE.frontOffice[STATE.userTeam]||{}).scouting || 0;
+  const mock = STATE.phase==='regular' || STATE.phase==='offseason' ? projectedMock() : [];
+  return `<div class="grid cols-2"><div class="card"><h3 style="margin-top:0">Scouting · ${year} class</h3>
+      <p class="small">Scouting points: <b>${s.pts}</b>. You earn ${1+Math.floor(lvl/2)} a week during the season (more with a bigger scouting budget) and 6 for pre-draft workouts after the playoffs. A scouted prospect shows his exact rating and potential in the Draft Room.</p>
+      <div class="tablewrap" style="max-height:420px;overflow:auto"><table><thead><tr><th class="num">Rk</th><th>Prospect</th><th>Pos</th><th></th></tr></thead><tbody>
+      ${pros.map(b=>`<tr><td class="num">${b.rank}</td><td>${esc(b.name)} <span class="tiny muted">${esc(b.school||'')}</span></td><td>${b.pos||''}</td><td class="right">${s.done[b.key]||s.done[b.name] ? '<span class="small" style="color:var(--gm-good)">Scouted</span>' : `<button class="small" data-scout="${esc(b.key)}" data-sname="${esc(b.name)}" ${s.pts<1?'disabled':''}>Scout</button>`}</td></tr>`).join('')}
+      </tbody></table></div></div>
+    ${mock.length ? `<div class="card"><h3 style="margin-top:0">Mock draft: what the league's scouts expect</h3><p class="small">Lottery order by today's standings, before the lottery is drawn.</p>
+      ${mock.map(m=>`<div class="small">${m.slot}. ${teamCrest(m.owner,16)} ${teamInfo(m.owner).abbr}${m.owner!==m.orig?` <span class="tiny muted">via ${teamInfo(m.orig).abbr}</span>`:''}: <b>${esc(m.b.name)}</b> <span class="tiny muted">${m.b.pos||''}</span></div>`).join('')}</div>` : ''}</div>`;
+}
+const __simDay7b = window.simulateDay;
+window.simulateDay = function(){
+  const r = __simDay7b.apply(this, arguments);
+  if(STATE && STATE.phase==='regular' && STATE.day % 7 === 0){ const lvl = (STATE.frontOffice[STATE.userTeam]||{}).scouting || 0; scoutState().pts += 1 + Math.floor(lvl/2); }
+  return r;
+};
+const __goOff7 = window.advancePlayoffRound;
+window.advancePlayoffRound = function(){
+  const r = __goOff7.apply(this, arguments);
+  const s = scoutState();
+  if(STATE.playoffs && STATE.playoffs.champion && s.workouts !== STATE.seasonYear){ s.workouts = STATE.seasonYear; s.pts += 6; logNews('Pre-draft workouts: you have 6 extra scouting points before the draft.'); }
+  return r;
+};
+const __roll7b = window.rolloverToNextSeason;
+window.rolloverToNextSeason = function(){ const r = __roll7b.apply(this, arguments); const s = scoutState(); s.done = {}; s.pts = Math.min(s.pts, 6); return r; };
+AFTER_RENDER_HOOKS.push(function scoutingUI(){
+  if(!STATE || VIEWPLAYER || VIEWBOX) return;
+  if(NAV==='draft' && STATE.phase!=='draft'){ const tb = document.querySelector('.main .topbar'); if(tb && !document.getElementById('scMark')){ const last = document.querySelector('.main .card:last-of-type'); (last||tb).insertAdjacentHTML('afterend', `<span id="scMark"></span>` + scoutingCard()); } }
+  document.querySelectorAll('[data-scout]').forEach(b=>b.onclick=()=>scoutProspect(b.dataset.scout, b.dataset.sname));
+});
+/* ============================== LEAGUE LAYER 8 (Dec 24, 2026) ==============================
+   - Training focus for each of your players and team practice intensity.
+   - Injuries: re-injury risk, injury history, load management on back-to-backs (CPU teams rest
+     older stars too).
+   - Legacy: jersey numbers, retired jerseys, achievements, an end-of-season message from
+     ownership, and job offers from other teams if you're fired.
+   - League settings: progression speed, injury rate, trade difficulty, scoring level, and
+     switching teams.
+   - Start from today: a new league can begin from the real standings through Dec. 23, 2026. */
+window.AFTER_RENDER_HOOKS = window.AFTER_RENDER_HOOKS || [];
+
+/* ---------- settings ---------- */
+function settings(){ STATE.settings ||= {prog:1, injury:1, trade:1, scoring:0}; return STATE.settings; }
+const __accept8 = window.tradeAcceptMin;
+window.tradeAcceptMin = function(){ return __accept8.apply(this, arguments) * (STATE ? settings().trade : 1); };
+
+/* ---------- training and practice ---------- */
+const TRAIN_FOCUS = {balanced:{label:'Balanced', attrs:[]}, shooting:{label:'Shooting', attrs:['three','ft']}, finishing:{label:'Finishing', attrs:['finish','vertical']},
+  playmaking:{label:'Playmaking', attrs:['pass_','handle']}, defense:{label:'Defense', attrs:['perim_d','int_d']}, rebounding:{label:'Rebounding', attrs:['reb_def','reb_off']}, conditioning:{label:'Strength and conditioning', attrs:['stamina','strength','speed']}};
+const PRACTICE = {light:{label:'Light', grow:-0.4, inj:0.8}, normal:{label:'Normal', grow:0, inj:1}, intense:{label:'Intense', grow:0.6, inj:1.2}};
+function practiceOf(tk){ return PRACTICE[(STATE.practice||{})[tk] || 'normal']; }
+function applyTraining(){
+  STATE.players.forEach(p=>{
+    if(!p.team || p.retired) return;
+    const f = TRAIN_FOCUS[p.trainFocus];
+    if(f && f.attrs.length){ const g = p.age<=24 ? 2 : p.age<=28 ? 1.2 : 0.6; f.attrs.forEach(a=>{ p[a] = clamp((p[a]||50) + rnd(g), 25, 99); }); if(p.age<=25 && Math.random()<0.35) applyOvrDelta(p, 1); }
+    const pr = practiceOf(p.team); if(p.age<=25 && pr.grow) { const d = rnd(Math.abs(pr.grow)) * Math.sign(pr.grow); if(d) applyOvrDelta(p, d); }
+  });
+}
+const __offOvr8 = window.offseasonOvrChange;
+window.offseasonOvrChange = function(p){ const d = __offOvr8.apply(this, arguments); return d>0 ? Math.round(d * settings().prog) : d; };
+
+/* ---------- injuries ---------- */
+function injuryRiskMult(p){
+  let m = settings().injury * (p.team ? practiceOf(p.team).inj : 1);
+  if(p.loadMgmt) m *= 0.75;
+  const last = (p.injuryHistory||[]).slice(-1)[0];
+  if(last && STATE.seasonYear - last.y <= 1) m *= 1.25;
+  return m;
+}
+const __inflict8 = window.inflictInjury;
+window.inflictInjury = function(real, ageRisk){
+  const last = (real.injuryHistory||[]).slice(-1)[0];
+  const keep = window.pickInjuryType;
+  if(last && STATE.seasonYear - last.y <= 1 && Math.random() < 0.3){ const same = INJURY_TYPES.find(t=>t.name===last.name); if(same) window.pickInjuryType = ()=>same; }
+  try{ __inflict8.apply(this, arguments); } finally { window.pickInjuryType = keep; }
+  (real.injuryHistory ||= []).push({name:real.injuryType, y:STATE.seasonYear, season:STATE.seasonLabel, weeks:real.injuryWeeks});
+  if(real.injuryHistory.length > 12) real.injuryHistory.shift();
+};
+// load management: a resting player sits the second night of a back-to-back
+let SIM_DAY = 0;
+const __unavail8 = window.unavailable;
+window.unavailable = function(p){
+  if(__unavail8.apply(this, arguments)) return true;
+  if(STATE.phase!=='regular' || !p.team) return false;
+  const rest = p.loadMgmt || (p.team!==STATE.userTeam && p.age>=33 && ovr2k(p)>=82);
+  return !!(rest && (STATE.lastGameDay||{})[p.team] === SIM_DAY - 1);
+};
+const __simDay8 = window.simulateDay;
+window.simulateDay = function(){
+  SIM_DAY = STATE.day + 1;
+  const r = __simDay8.apply(this, arguments);
+  if(STATE && STATE.phase==='regular'){ STATE.lastGameDay ||= {}; STATE.schedule.forEach(g=>{ if(g.played && g.day===STATE.day){ STATE.lastGameDay[g.home] = g.day; STATE.lastGameDay[g.away] = g.day; } }); }
+  return r;
+};
+
+/* ---------- legacy: jerseys, retired numbers, achievements, owner message, new jobs ---------- */
+function assignJerseys(){
+  STATE.teams.forEach(t=>{
+    const ro = rosterOf(t.key), used = new Set(ro.map(p=>p.jersey).filter(x=>x!=null)), retired = new Set(((STATE.retiredJerseys||{})[t.key]||[]).map(r=>r.num));
+    ro.forEach(p=>{ if(p.jersey==null || retired.has(p.jersey)){ let n, g = 0; do { n = Math.random()<0.6 ? randInt(0,35) : randInt(0,99); } while((used.has(n) || retired.has(n)) && g++<200); p.jersey = n; used.add(n); } });
+  });
+}
+function seasonsWithTeam(p, tk){ return (p.seasonsHistory||[]).filter(s=>s.team===tk && s.g>=20).length; }
+function retireJersey(uidv){
+  const p = findPlayerAnywhere(uidv), tk = STATE.userTeam; if(!p) return;
+  const list = (STATE.retiredJerseys ||= {})[tk] ||= [];
+  if(list.some(r=>r.num===p.jersey)) return;
+  list.push({num:p.jersey, name:p.name, uid:p.uid, season:STATE.seasonLabel});
+  logNews(`The ${teamName(tk)} retire No. ${p.jersey} for ${p.name}.`); saveGame(); render();
+}
+const ACHIEVEMENTS = [
+  {id:'title', label:'Champions', desc:'Win the NBA title.'},
+  {id:'cup', label:'Cup winners', desc:'Win the NBA Cup.'},
+  {id:'sixty', label:'Sixty', desc:'Win 60 games in a season.'},
+  {id:'first', label:'Instant impact', desc:'Win the title in your first season.'},
+  {id:'mvp', label:'MVP factory', desc:'Have a player win MVP.'},
+  {id:'roy', label:'Rookie scale', desc:'Have the Rookie of the Year.'},
+  {id:'streak5', label:'Perennial', desc:'Make the playoffs five years in a row.'},
+  {id:'frugal', label:'Moneyball', desc:'Win a title under the luxury tax.'},
+  {id:'big3', label:'Big 3', desc:'Have three 88+ players at once.'},
+  {id:'turnaround', label:'Turnaround', desc:'Go from under 30 wins to the playoffs the next season.'},
+  {id:'dynasty', label:'Dynasty', desc:'Win three titles.'},
+  {id:'expansion', label:'New kids', desc:'Make the playoffs with an expansion team.'},
+];
+function earn(id){ STATE.achievements ||= {}; if(STATE.achievements[id]) return; STATE.achievements[id] = STATE.seasonLabel; const a = ACHIEVEMENTS.find(x=>x.id===id); if(a){ logNews(`Achievement unlocked: ${a.label}. ${a.desc}`); cupToast && cupToast(`Achievement: ${a.label}`); } }
+function madePlayoffs(tk){ const p = STATE.playoffs; if(!p) return false; return (p.history||[]).concat([{east:p.east, west:p.west}]).some(r=>[...(r.east||[]),...(r.west||[])].some(s=>s && (s.a===tk||s.b===tk))); }
+function checkSeasonAchievements(){
+  const tk = STATE.userTeam, t = STATE.teams.find(x=>x.key===tk), p = STATE.playoffs;
+  const hist = STATE.userSeasons ||= [];
+  const po = madePlayoffs(tk), champ = p && p.champion===tk;
+  hist.push({y:STATE.seasonYear, wins:t.wins, po, champ, team:tk});
+  if(champ) earn('title');
+  if(t.wins>=60) earn('sixty');
+  if(champ && hist.filter(h=>h.team===tk).length===1) earn('first');
+  if(champ && teamSalaryTotal(tk) < CBA.TAX) earn('frugal');
+  if(hist.filter(h=>h.champ).length>=3) earn('dynasty');
+  const last5 = hist.slice(-5); if(last5.length===5 && last5.every(h=>h.po)) earn('streak5');
+  const prev = hist[hist.length-2]; if(prev && prev.wins<30 && po) earn('turnaround');
+  if(po && STATE.expansion && STATE.expansion.teams && STATE.expansion.teams.some(x=>x.key===tk)) earn('expansion');
+  const a = (STATE.awardsHistory||[]).slice(-1)[0]; const mine = u => { const pl = findPlayerAnywhere(u); return pl && pl.team===tk; };
+  if(a && a.mvp && mine(a.mvp)) earn('mvp'); if(a && a.roy && mine(a.roy)) earn('roy');
+  if(STATE.cup && STATE.cup.champion===tk) earn('cup');
+}
+function ownerMessage(){
+  const tk = STATE.userTeam, t = STATE.teams.find(x=>x.key===tk), seat = STATE.gmSeat || {}, exp = seat.expectedWins || 41;
+  const p = STATE.playoffs, champ = p && p.champion===tk, po = madePlayoffs(tk), sal = teamSalaryTotal(tk);
+  const lines = [];
+  lines.push(champ ? 'You brought a championship to this city. That is the job, and you did it.' : t.wins >= exp + 6 ? `We expected about ${exp} wins and you gave us ${t.wins}. Strong work.` : t.wins >= exp - 3 ? `${t.wins} wins is about what we expected (${exp}).` : `We expected about ${exp} wins. ${t.wins} is not good enough.`);
+  lines.push(po ? (champ ? '' : 'Making the playoffs keeps the building full.') : 'Missing the playoffs hurts the business and the fans notice.');
+  lines.push(sal > CBA.APRON2 ? 'Our payroll is over the second apron. The tax bill and the rules that come with it are a real cost, so it had better be worth it.' : sal > CBA.TAX ? 'We paid the luxury tax this year. I will sign off on that for a contender.' : 'You kept us under the tax. I appreciate the discipline.');
+  lines.push(seat.confidence >= 70 ? 'You have my full confidence.' : seat.confidence >= 40 ? 'I expect progress next season.' : 'Your job is on the line next season.');
+  return lines.filter(Boolean).join(' ');
+}
+const __adv8 = window.advancePlayoffRound;
+window.advancePlayoffRound = function(){
+  const before = STATE.playoffs && STATE.playoffs.champion;
+  const r = __adv8.apply(this, arguments);
+  if(!before && STATE.playoffs && STATE.playoffs.champion && STATE.ownerMsgSeason !== STATE.seasonYear){
+    STATE.ownerMsgSeason = STATE.seasonYear;
+    checkSeasonAchievements();
+    STATE.ownerMsg = {season:STATE.seasonLabel, text:ownerMessage()};
+    logNews(`A message from ownership: ${STATE.ownerMsg.text}`);
+  }
+  return r;
+};
+window.renderFiredScreen = function(){
+  const seat = STATE.gmSeat;
+  const offers = STATE.jobOffers ||= STATE.teams.filter(t=>t.key!==STATE.userTeam).sort((a,b)=>winPct(a)-winPct(b)).slice(0,6).map(t=>t.key).sort(()=>Math.random()-0.5).slice(0,3);
+  return `<div style="max-width:620px;margin:60px auto;padding:0 20px" class="card">
+    <h1 style="margin-top:0">You've been fired</h1>
+    <p class="muted">Ownership of the ${teamName(STATE.userTeam)} moved on after ${seat.seasonsAsGM} season(s). Other teams want to talk.</p>
+    ${offers.map(k=>{ const t = STATE.teams.find(x=>x.key===k); return `<div class="logline flexrow" style="gap:10px;align-items:center">${teamCrest(k,28)} <b style="flex:1">${teamName(k)}</b> <span class="small muted">${t.wins}-${t.losses}</span> <button class="small primary" data-takejob="${k}">Take the job</button></div>`; }).join('')}
+    <p style="margin-top:14px"><button id="btnAcknowledgeFired">Start a new franchise instead</button></p></div>`;
+};
+window.attachFiredHandlers = function(){
+  const b = document.getElementById('btnAcknowledgeFired'); if(b) b.onclick = ()=>{ deleteSave(); STATE = null; render(); };
+  document.querySelectorAll('[data-takejob]').forEach(x=>x.onclick = ()=>{
+    const old = STATE.userTeam, k = x.dataset.takejob;
+    (STATE.gmHistory ||= []).push({team:old, seasons:STATE.gmSeat.seasonsAsGM, until:STATE.seasonLabel});
+    STATE.userTeam = k; STATE.gmSeat = {confidence:60, seasonsAsGM:0, expectedWins:expectedWinsFor(k), fired:false}; delete STATE.jobOffers;
+    logNews(`You were hired as GM of the ${teamName(k)}.`); NAV = 'dashboard'; saveGame(); render();
+  });
+};
+
+/* ---------- start from today ---------- */
+const REAL_STANDINGS_1223 = {BOS:[22,8],MIA:[20,10],PHI:[19,11],ATL:[18,11],DET:[17,13],ORL:[15,14],NYK:[15,15],CLE:[14,17],CHI:[13,17],IND:[13,17],TOR:[12,18],CHO:[11,18],BRK:[11,19],WAS:[11,20],MIL:[5,27],
+  SAS:[26,6],LAL:[23,7],HOU:[22,8],MIN:[21,10],MEM:[21,11],DAL:[18,11],DEN:[16,12],POR:[17,13],OKC:[16,14],GSW:[15,15],PHO:[15,15],UTA:[8,23],NOP:[8,24],LAC:[6,23],SAC:[4,25]};
+const TODAY_DAY = 65;   // games through Dec. 23
+function applyToday(){
+  const real = {}; Object.entries(REAL_STANDINGS_1223).forEach(([k,v])=>real[teamKeyFix(k)] = v);
+  // play exactly each team's real number of games so far; any other early game moves later in the season
+  const quota = {}; STATE.teams.forEach(t=>{ const r = real[t.key] || [15,15]; quota[t.key] = r[0]+r[1]; });
+  const past = [];
+  STATE.schedule.filter(g=>g.day<=TODAY_DAY).sort((a,b)=>a.day-b.day).forEach(g=>{
+    if(quota[g.home]>0 && quota[g.away]>0){ quota[g.home]--; quota[g.away]--; past.push(g); return; }
+    const free = d => d!==ALL_STAR_DAY && !STATE.schedule.some(y=>y!==g && y.day===d && [y.home,y.away].some(k=>k===g.home||k===g.away));
+    let d = TODAY_DAY + 1; while(!free(d) && d<260) d++; g.day = d;
+  });
+  // teams still short of their real games: pull forward a later meeting between two such teams
+  STATE.schedule.filter(g=>g.day>TODAY_DAY && !g.played).forEach(g=>{ if(quota[g.home]>0 && quota[g.away]>0){ quota[g.home]--; quota[g.away]--; g.day = TODAY_DAY; past.push(g); } });
+  STATE.schedule.sort((a,b)=>a.day-b.day);
+  const left = {}, need = {}, w = {}, l = {};
+  STATE.teams.forEach(t=>{ left[t.key] = past.filter(g=>g.home===t.key||g.away===t.key).length; const r = real[t.key] || [15,15]; need[t.key] = Math.round(r[0]/(r[0]+r[1]) * left[t.key]); w[t.key] = 0; l[t.key] = 0; });
+  const order = past.slice(); shuffleArr(order);
+  order.forEach(g=>{
+    const rh = (need[g.home]-w[g.home]) / Math.max(1,left[g.home]), ra = (need[g.away]-w[g.away]) / Math.max(1,left[g.away]);
+    const homeWins = rh===ra ? Math.random()<0.55 : rh>ra;
+    const win = homeWins ? g.home : g.away, lose = homeWins ? g.away : g.home;
+    w[win]++; l[lose]++; left[g.home]--; left[g.away]--;
+    const base = 112 + randInt(-8,8), m = randInt(2,18);
+    g.played = true; g.result = {hScore: homeWins ? base + Math.ceil(m/2) : base - Math.floor(m/2), aScore: homeWins ? base - Math.floor(m/2) : base + Math.ceil(m/2), winner:win};
+  });
+  // flip results until every team's wins match its real record (as closely as the games allow)
+  for(let pass=0; pass<400; pass++){
+    let flipped = false;
+    for(const g of past){ const win = g.result.winner, lose = win===g.home ? g.away : g.home;
+      if(w[win] > need[win] && w[lose] < need[lose]){ w[win]--; l[win]++; w[lose]++; l[lose]--; const hs = g.result.hScore; g.result.hScore = g.result.aScore; g.result.aScore = hs; g.result.winner = lose; flipped = true; } }
+    if(!flipped) break;
+  }
+  // two-step fix through a third team when the two teams that are off never met
+  const flip = g => { const win = g.result.winner, lose = win===g.home ? g.away : g.home; w[win]--; l[win]++; w[lose]++; l[lose]--; const hs = g.result.hScore; g.result.hScore = g.result.aScore; g.result.aScore = hs; g.result.winner = lose; };
+  for(let pass=0; pass<60; pass++){
+    const over = STATE.teams.map(t=>t.key).find(k=>w[k]>need[k]), under = STATE.teams.map(t=>t.key).find(k=>w[k]<need[k]);
+    if(!over || !under) break;
+    const g1s = past.filter(g=>g.result.winner===over), g2s = past.filter(g=>(g.home===under||g.away===under) && g.result.winner!==under);
+    let done = false;
+    for(const g1 of g1s){ const c = g1.home===over ? g1.away : g1.home; const g2 = g2s.find(g=>g.result.winner===c); if(g2){ flip(g1); flip(g2); done = true; break; } }
+    if(!done) break;
+  }
+  STATE.teams.forEach(t=>{ t.wins = w[t.key]; t.losses = l[t.key];
+    const recent = past.filter(g=>g.home===t.key||g.away===t.key).sort((a,b)=>b.day-a.day).slice(0,10).map(g=>g.result.winner===t.key?'W':'L');
+    t.lastTen = recent.slice().reverse(); let s = 0; for(const x of recent){ if(x===recent[0]) s++; else break; } t.streak = recent[0]==='W' ? s : -s; });
+  STATE.day = TODAY_DAY;
+  // real stat lines so far, scaled to the games each team has played here
+  STATE.players.forEach(p=>{
+    const r = p.real2627; if(!p.team || !r || !r.gp || !r.mpg) return;
+    const t = STATE.teams.find(x=>x.key===p.team), tg = t.wins + t.losses, rt = real[p.team] ? real[p.team][0]+real[p.team][1] : tg;
+    const g = Math.min(tg, Math.round(r.gp * tg / Math.max(1, rt))); if(!g) return;
+    const s = p.seasonStats, per = (x36) => Math.round((x36||0) * r.mpg/36 * g);
+    s.g = g; s.min = Math.round(r.mpg*g); s.pts = per(r.pts36); s.reb = per(r.reb36); s.ast = per(r.ast36);
+    s.fga = Math.round(s.pts/1.17); s.fg3a = Math.round(s.fga*(0.15 + (p.three/99)*0.4)); s.fg3 = Math.round(s.fg3a*0.36);
+    s.fg = Math.round(s.fga*0.47); s.ft = Math.max(0, s.pts - (2*s.fg + s.fg3)); s.fta = Math.round(s.ft/0.78);
+    s.stl = Math.round(p.perim_d/55 * r.mpg/36 * g * 0.9); s.blk = Math.round(p.int_d/55 * r.mpg/36 * g * 0.6); s.tov = Math.round((s.ast*0.4 + s.fga*0.08));
+  });
+  // the seeded lines cover most but not every player, so scale each team's points to its game scores
+  STATE.teams.forEach(t=>{
+    const scored = past.filter(g=>g.home===t.key||g.away===t.key).reduce((s,g)=>s + (g.home===t.key ? g.result.hScore : g.result.aScore), 0);
+    const ro = rosterOf(t.key).filter(p=>p.seasonStats && p.seasonStats.g), seeded = ro.reduce((s,p)=>s+p.seasonStats.pts, 0);
+    if(!seeded || !scored) return;
+    // the missing points belong to players with no real line (injured or rarely used); give them modest lines
+    let missing = scored - seeded;
+    const rest = rosterOf(t.key).filter(p=>!(p.seasonStats && p.seasonStats.g) && !p.two_way).sort((a,b)=>b.ovr-a.ovr).slice(0,4);
+    const tg = t.wins + t.losses;
+    if(missing>0 && rest.length){
+      const wsum = rest.reduce((s,p)=>s+p.ovr,0);
+      rest.forEach(p=>{ const s = p.seasonStats, pts = Math.round(missing * p.ovr/wsum), g = Math.max(1, Math.round(tg*0.55));
+        s.g = g; s.min = Math.round(g*Math.min(24, 6 + pts/g)); s.pts = pts; s.reb = Math.round(g*2.5); s.ast = Math.round(g*1.2);
+        s.fga = Math.round(pts/1.15); s.fg = Math.round(s.fga*0.46); s.fg3a = Math.round(s.fga*0.35); s.fg3 = Math.round(s.fg3a*0.35); s.ft = Math.max(0, pts - (2*s.fg + s.fg3)); s.fta = Math.round(s.ft/0.75); s.stl = Math.round(g*0.6); s.blk = Math.round(g*0.3); s.tov = Math.round(g*0.9); });
+    } else {
+      const f = clamp(scored/seeded, 0.92, 1.08);
+      ro.forEach(p=>['pts','fg','fga','fg3','fg3a','ft','fta'].forEach(k=>p.seasonStats[k] = Math.round(p.seasonStats[k]*f)));
+    }
+  });
+  // the real 2026 NBA Cup is already decided: Boston beat San Antonio 94-84, Tatum MVP
+  if(STATE.cup){
+    const tat = STATE.players.find(p=>p.name==='Jayson Tatum');
+    STATE.cup.champion = 'BOS'; STATE.cup.ko = {seeds:{East:[],West:[]}, qf:[], sf:[], final:{home:'BOS', away:'SAS', hs:94, as:84, winner:'BOS'}, real:false};
+    STATE.cup.mvp = tat ? tat.uid : null; STATE.cup.realNote = true;
+    (STATE.cupHistory ||= []).push({season:'2026-27', champ:'BOS', runner:'SAS', score:'94-84', mvp:'Jayson Tatum'});
+  }
+  STATE.fromToday = true;
+  logNews('League started from the real standings through Dec. 23, 2026. Records match each team\'s real win percentage; games played can differ by a game or two.');
+}
+function seedCupHistory(){
+  if(STATE.cupHistory && STATE.cupHistory.some(h=>h.real)) return;
+  STATE.cupHistory = [{season:'2023-24', champ:'LAL', runner:'IND', score:'', mvp:'LeBron James', real:true}, {season:'2024-25', champ:'MIL', runner:'OKC', score:'97-81', mvp:'Giannis Antetokounmpo', real:true},
+    {season:'2025-26', champ:'NYK', runner:'SAS', score:'124-113', mvp:'Jalen Brunson', real:true}].concat(STATE.cupHistory||[]);
+}
+const __newGame8 = window.newGame;
+window.newGame = function(){
+  const r = __newGame8.apply(this, arguments);
+  settings(); seedCupHistory(); assignJerseys();
+  if(typeof START_UI!=='undefined' && START_UI.fromToday) applyToday();
+  return r;
+};
+const __roll8 = window.rolloverToNextSeason;
+window.rolloverToNextSeason = function(){ const r = __roll8.apply(this, arguments); applyTraining(); assignJerseys(); return r; };
+const __start8 = window.renderStartScreen;
+window.renderStartScreen = function(){
+  return __start8.apply(this, arguments).replace('<button class="primary" id="btnNewGame">Start league</button>',
+    `<label class="small" style="display:block;margin:0 0 12px"><input type="checkbox" id="fromToday" ${START_UI.fromToday?'checked':''}> <b>Start from today</b>: real standings through Dec. 23, 2026, with real stats so far and the real NBA Cup result</label>
+     <button class="primary" id="btnNewGame">Start league</button>`);
+};
+const __startH8 = window.attachStartHandlers;
+window.attachStartHandlers = function(){ __startH8.apply(this, arguments); const c = document.getElementById('fromToday'); if(c) c.onchange = ()=>{ START_UI.fromToday = c.checked; }; };
+
+/* ---------- pages ---------- */
+function renderSettings(){
+  const s = settings();
+  const slider = (k, label, min, max, step, fmt, note) => `<tr><td><b>${label}</b><div class="tiny muted">${note}</div></td><td><input type="range" data-set="${k}" min="${min}" max="${max}" step="${step}" value="${s[k]}" style="width:220px;accent-color:#D71920" aria-label="${label}"></td><td class="mono" data-setv="${k}">${fmt(s[k])}</td></tr>`;
+  const pct = v => `${Math.round(v*100)}%`;
+  return `<div class="card"><h3>League settings</h3><p class="small">Tune the league to taste. Changes apply right away. The defaults match the real NBA as closely as the game can.</p>
+    <div class="tablewrap"><table><tbody>
+    ${slider('prog','Player progression',0.5,1.5,0.05,pct,'How fast young players improve.')}
+    ${slider('injury','Injury rate',0,2,0.1,pct,'0% turns injuries off.')}
+    ${slider('trade','Trade difficulty',0.8,1.4,0.02,pct,'How much more CPU teams need to get back to say yes.')}
+    ${slider('scoring','Scoring level',-8,8,1,v=>(v>0?'+':'')+v+' pts','Points per team per game vs the real 2026-27 average (112.6).')}
+    </tbody></table></div><button class="small" id="setReset">Reset to defaults</button></div>
+    <div class="card"><h3>Switch teams</h3><p class="small">Take over another team in this league. The CPU runs your old team from here on.</p>
+      <select id="switchTeam" aria-label="Team">${TEAMS.slice().sort((a,b)=>a.city.localeCompare(b.city)).map(t=>`<option value="${t.key}" ${t.key===STATE.userTeam?'selected':''}>${t.city} ${t.name}</option>`).join('')}</select> <button class="small primary" id="switchGo">Switch</button></div>`;
+}
+function legacyCards(){
+  const tk = STATE.userTeam, ach = STATE.achievements||{}, ret = (STATE.retiredJerseys||{})[tk]||[];
+  const cands = STATE.players.filter(p=>seasonsWithTeam(p,tk)>=5 && (p.retired || p.team!==tk || seasonsWithTeam(p,tk)>=8) && !ret.some(r=>r.uid===p.uid)).slice(0,8);
+  return `<div class="grid cols-2"><div class="card"><h3 style="margin-top:0">Achievements (${Object.keys(ach).length}/${ACHIEVEMENTS.length})</h3>
+      ${ACHIEVEMENTS.map(a=>`<div class="small" style="opacity:${ach[a.id]?1:0.5}">${ach[a.id]?'':'·'} <b>${a.label}</b>: ${a.desc}${ach[a.id]?` <span class="muted">(${ach[a.id]})</span>`:''}</div>`).join('')}</div>
+    <div class="card"><h3 style="margin-top:0">Retired numbers</h3>${ret.length ? ret.map(r=>`<div class="small"><b>No. ${r.num}</b> ${esc(r.name)} <span class="muted">(${r.season})</span></div>`).join('') : '<p class="small muted">None yet.</p>'}
+      ${cands.length ? `<p class="small" style="margin-top:8px">Eligible (5+ seasons with you):</p>${cands.map(p=>`<div class="small">${esc(p.name)} No. ${p.jersey ?? '-'} <button class="small" data-retire="${p.uid}">Retire his number</button></div>`).join('')}` : ''}
+      ${STATE.ownerMsg ? `<p class="small" style="margin-top:10px"><b>Ownership, ${STATE.ownerMsg.season}:</b> ${esc(STATE.ownerMsg.text)}</p>` : ''}</div></div>`;
+}
+function practiceCard(){
+  const cur = (STATE.practice||{})[STATE.userTeam] || 'normal';
+  return `<div class="card"><h3 style="margin-top:0">Practice intensity</h3><div class="flexrow" style="gap:6px">${Object.entries(PRACTICE).map(([k,v])=>`<button class="small ${k===cur?'primary':''}" data-practice="${k}">${v.label}</button>`).join('')}</div>
+    <p class="tiny muted">Intense practice helps players 25 and under develop but raises injury risk about 20%. Light practice does the opposite.</p></div>`;
+}
+const __renderPage8 = window.renderPage;
+window.renderPage = function(){ if(!VIEWPLAYER && !VIEWBOX && NAV==='settings') return renderSettings(); return __renderPage8.apply(this, arguments); };
+const __renderCup8 = window.renderCup;
+window.renderCup = function(){ const h = __renderCup8.apply(this, arguments); return STATE.cup && STATE.cup.realNote ? h.replace('<div class="grid cols-3">', '<div class="card"><p class="small">This league started after the real 2026 Cup, so the champion is real. Group tables here are simulated.</p></div><div class="grid cols-3">') : h; };
+AFTER_RENDER_HOOKS.push(function layer8(){
+  if(!STATE) return;
+  const nav = document.querySelector('.sidebar');
+  if(nav && !document.getElementById('navSet')){ const it = [...nav.querySelectorAll('.navbtn')].find(n=>/^Customize League/.test(n.textContent)); if(it){ it.insertAdjacentHTML('afterend', `<div class="navbtn ${NAV==='settings'?'active':''}" id="navSet">League Settings</div>`); document.getElementById('navSet').onclick = ()=>{ NAV='settings'; VIEWPLAYER=null; VIEWBOX=null; SIDEBAR_OPEN=false; render(); }; } }
+  if(NAV==='settings' && !VIEWPLAYER){
+    document.querySelectorAll('[data-set]').forEach(r=>{ r.oninput = ()=>{ settings()[r.dataset.set] = +r.value; const v = document.querySelector(`[data-setv="${r.dataset.set}"]`); if(v) v.textContent = r.dataset.set==='scoring' ? ((+r.value>0?'+':'')+r.value+' pts') : Math.round(r.value*100)+'%'; }; r.onchange = ()=>saveGame(); });
+    const rs = document.getElementById('setReset'); if(rs) rs.onclick = ()=>{ STATE.settings = {prog:1, injury:1, trade:1, scoring:0}; saveGame(); render(); };
+    const sw = document.getElementById('switchGo'); if(sw) sw.onclick = ()=>{ const k = document.getElementById('switchTeam').value; if(k===STATE.userTeam) return; (STATE.gmHistory ||= []).push({team:STATE.userTeam, seasons:(STATE.gmSeat||{}).seasonsAsGM||0, until:STATE.seasonLabel, switched:true});
+      STATE.userTeam = k; VIEWTEAM = k; STATE.gmSeat = {confidence:65, seasonsAsGM:0, expectedWins:expectedWinsFor(k), fired:false}; STATE.tradeVersion = (STATE.tradeVersion||0)+1; logNews(`You took over the ${teamName(k)}.`); NAV = 'dashboard'; saveGame(); render(); };
+  }
+  if(NAV==='frontoffice' && !VIEWPLAYER){ const last = document.querySelector('.main .card:last-of-type'); if(last && !document.getElementById('legMark')) last.insertAdjacentHTML('afterend', `<span id="legMark"></span>` + legacyCards()); }
+  document.querySelectorAll('[data-retire]').forEach(b=>b.onclick=()=>retireJersey(b.dataset.retire));
+  if(NAV==='gameplan' && !VIEWPLAYER){ const first = document.querySelector('.main .grid'); if(first && !document.getElementById('prMark')) first.insertAdjacentHTML('beforebegin', `<span id="prMark"></span>` + practiceCard()); }
+  document.querySelectorAll('[data-practice]').forEach(b=>b.onclick=()=>{ (STATE.practice ||= {})[STATE.userTeam] = b.dataset.practice; saveGame(); render(); });
+  if(VIEWPLAYER){
+    const p = findPlayerAnywhere(VIEWPLAYER), mark = document.getElementById('p7Mark');
+    if(p && mark && !document.getElementById('p8Mark')){
+      const hist = (p.injuryHistory||[]).slice(-4).reverse();
+      const mine = p.team===STATE.userTeam;
+      mark.nextElementSibling.insertAdjacentHTML('beforeend', `<span id="p8Mark"></span>
+        ${p.jersey!=null ? `<p class="small" style="margin-top:8px"><b>No. ${p.jersey}</b></p>` : ''}
+        ${mine ? `<p class="small"><label>Training focus: <select id="trainSel" aria-label="Training focus">${Object.entries(TRAIN_FOCUS).map(([k,v])=>`<option value="${k}" ${(p.trainFocus||'balanced')===k?'selected':''}>${v.label}</option>`).join('')}</select></label>
+          <label style="margin-left:12px"><input type="checkbox" id="loadSel" ${p.loadMgmt?'checked':''}> Rest on back-to-backs</label></p>
+          <p class="tiny muted">Training focus adds growth to those skills each offseason (most for players 24 and under). Resting on back-to-backs cuts injury risk about 25%.</p>` : ''}
+        ${hist.length ? `<p class="small"><b>Injury history:</b> ${hist.map(h=>`${esc(h.name)} (${h.season}, ${h.weeks} wk)`).join(', ')}</p>` : ''}`);
+      const ts = document.getElementById('trainSel'); if(ts) ts.onchange = ()=>{ p.trainFocus = ts.value; saveGame(); };
+      const ls = document.getElementById('loadSel'); if(ls) ls.onchange = ()=>{ p.loadMgmt = ls.checked; saveGame(); };
+    }
+  }
+});
 
 /* ---------- BOOT ---------- */
 (function boot(){

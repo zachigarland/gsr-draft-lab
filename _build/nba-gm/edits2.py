@@ -571,7 +571,7 @@ rep("""      ${playerAvatar(p,20)} ${p.name} <span class="muted small">${p.pos} 
 _i = doc.index("""    ${(()=>{ const tags = playerScoutingTags(p); if(!tags.length) return ''; return `<div class="muted small" style="margin-top:10px">Scouting tags</div>""")
 _j = doc.index("})()}", _i) + len("})()}")
 doc = doc[:_i] + doc[_j:]
-rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + """
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + """
 /* ---------- BOOT ---------- */""")
 # after year one, stacked teams stop running away: margins past 8 points count half (keeps wins near the real 15-68 range)
 rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  let margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR;
@@ -593,3 +593,48 @@ rep("""  if(tier==='tanking' && games>=10 && recordPct>0.30) tier = 'rebuilding'
   const floor = best>=93 ? 'competitive' : best>=89 ? 'retooling' : null;   // Denver with Jokic is not a tank job
   if(floor && ORDER.indexOf(tier) < ORDER.indexOf(floor) && !(games>=30 && recordPct<0.35)) tier = floor;
   return Object.assign({tier, score}, TEAM_IDENTITY_LABELS[tier]);""")
+
+# ---------- Dec 24 pass 8 (batch 1) ----------
+# box scores now add up to the final score: the gap goes into made baskets (and a free throw for an odd point)
+rep("""  const aBox = planBox(away) || [...boxFor(A.roster, 240 - aDeep.minTotal), ...aDeep.box];
+""", """  const aBox = planBox(away) || [...boxFor(A.roster, 240 - aDeep.minTotal), ...aDeep.box];
+  function reconcileBox(box, score){
+    const live = box.filter(l=>!l.dnp && l.min>0); if(!live.length) return;
+    let diff = score - sum(live, l=>l.pts), guard = 0;
+    const byId = {}; live.forEach(l=>{ byId[l.uid] = STATE.players.find(p=>p.uid===l.uid); });
+    const bump = (l, f, d) => { l[f] += d; const s = byId[l.uid] && byId[l.uid].seasonStats; if(s) s[f] += d; };
+    while(Math.abs(diff)>=2 && guard++<80){
+      if(diff>0){ const l = weightedChoice(live, x=>x.fga+1); bump(l,'fg',1); if(l.fg>l.fga) bump(l,'fga',1); bump(l,'pts',2); diff -= 2; }
+      else { const c = live.filter(x=>x.fg - x.fg3 > 0); if(!c.length) break; const l = weightedChoice(c, x=>x.fg-x.fg3); bump(l,'fg',-1); bump(l,'pts',-2); diff += 2; }
+    }
+    if(diff===1){ const l = weightedChoice(live, x=>x.fta+1); bump(l,'ft',1); if(l.ft>l.fta) bump(l,'fta',1); bump(l,'pts',1); }
+    else if(diff===-1){ const c = live.filter(x=>x.ft>0); if(c.length){ const l = c[0]; bump(l,'ft',-1); bump(l,'pts',-1); } }
+  }
+  reconcileBox(hBox, hScore); reconcileBox(aBox, aScore);
+""")
+# league scoring matches the real 2026-27 average (112.6 points a game, Basketball Reference, Dec 24)
+rep("const baseScore = 114 + randInt(-6,6);", "const baseScore = 112.5 + randInt(-6,6);")
+# players drafted this summer haven't played a season yet, so their years of service stay at 0
+rep("    p.yos = (p.yos||0) + 1;\n    const devLevel", "    if(p.draft_year !== 2026 + STATE.seasonYear) p.yos = (p.yos||0) + 1;\n    const devLevel")
+# voter fatigue: voters look for a new story after a player wins an award in back-to-back years
+rep("  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5)); }",
+    """  function awardStreak(key, uidv){ let n = 0; const h = STATE.awardsHistory||[]; for(let i=h.length-1; i>=0 && h[i][key]===uidv; i--) n++; return n; }
+  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5))*(1 - 0.045*Math.min(awardStreak('mvp', p.uid), 4)); }""")
+rep("  const dpoy = qualified.slice().sort((a,b)=>awardsDefComposite(b)-awardsDefComposite(a))[0]||null;",
+    "  const dpoyScore = p => awardsDefComposite(p)*(1 - 0.035*Math.min(awardStreak('dpoy', p.uid), 4));\n  const dpoy = qualified.slice().sort((a,b)=>dpoyScore(b)-dpoyScore(a))[0]||null;")
+# season and career highs, league records (after the box is reconciled to the final score)
+rep("  reconcileBox(hBox, hScore); reconcileBox(aBox, aScore);\n", """  reconcileBox(hBox, hScore); reconcileBox(aBox, aScore);
+  if(typeof trackHigh==='function') hBox.concat(aBox).forEach(l=>{ if(l.dnp || !l.min) return; const pl = STATE.players.find(x=>x.uid===l.uid); if(pl) trackHigh(pl, l); });
+""")
+# G League players and two-way players past their 50 games don't play under a set gameplan either
+rep("    const ros = rosterOf(teamKey).filter(p=>!(p.injuryWeeks>0) && (gp.min[p.uid]||0)>0);\n    if(ros.length<5) return null;",
+    "    const ros = rosterOf(teamKey).filter(p=>!(p.injuryWeeks>0) && (gp.min[p.uid]||0)>0 && !(typeof unavailable==='function' && unavailable(p)));\n    if(ros.length<5) return null;")
+# the draft room shows exact ratings for prospects you scouted
+rep("  const scouted = p => {\n    const v = ovr2k(p);\n    if(width<=2) return ratingSpan(v);", "  const scouted = p => {\n    const v = ovr2k(p);\n    if(width<=2 || (typeof isScouted==='function' && isScouted(p))) return ratingSpan(v) + (typeof isScouted==='function' && isScouted(p) && width>2 ? ' <span class=\"tiny\" title=\"Scouted\">✓</span>' : '');")
+rep("  const potCell = p => `<span class=\"badge\" title=\"Potential${width>6?' (rough read: more scouting budget sharpens it)':''}\">${width>6?'~':''}${potGrade(pot2k(p))}</span>`;",
+    "  const potCell = p => { const rough = width>6 && !(typeof isScouted==='function' && isScouted(p)); return `<span class=\"badge\" title=\"Potential${rough?' (rough read: scout him or raise the scouting budget)':''}\">${rough?'~':''}${potGrade(pot2k(p))}</span>`; };")
+
+# injury risk follows practice intensity, load management, recent injuries and the league setting
+rep("const baseChance = 0.0032 * ageRisk * staminaRisk * medicalFactor;", "const baseChance = 0.0032 * ageRisk * staminaRisk * medicalFactor * (typeof injuryRiskMult==='function' ? injuryRiskMult(real) : 1);")
+# scoring level setting
+rep("const baseScore = 112.5 + randInt(-6,6);", "const baseScore = 112.5 + ((STATE.settings||{}).scoring||0) + randInt(-6,6);")
