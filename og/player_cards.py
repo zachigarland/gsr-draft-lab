@@ -5,7 +5,7 @@ W = '/home/claude/work/'; MAIN = '/home/claude/gsr-draft-lab/'
 sys.path.insert(0, W); import ringer_patch, players_build as PB, charts_build as CB
 TEAMS = ringer_patch.TEAMS
 FONTS = '/tmp/claude-0/og/node_modules/@fontsource'
-DATE = sys.argv[1] if len(sys.argv) > 1 else ''
+DATE = next((a for a in sys.argv[1:] if not a.startswith('--')), '') or ''
 e = lambda s: html.escape(str(s if s is not None else ''))
 TC = PB.TIERCOL; TN = PB.TIERDESC
 b = json.load(open(W + 'board_current.json'))
@@ -50,7 +50,17 @@ def card(p):
 <div class="ft"><span>GAR'S SCOUTING REPORT · @GarsFrontOffice</span><span>2027 BIG BOARD · {e(DATE.upper())}</span></div></body></html>"""
 tmp = '/tmp/claude-0/og/cards'; os.makedirs(tmp, exist_ok=True)
 jobs = []
+# --changed: only redo cards whose rank, tier, comps, tags or note changed, plus missing cards (keeps the repo small)
+CHANGED = '--changed' in sys.argv
+STATE = W + 'og/cards_state.json'
+try: state = json.load(open(STATE))
+except Exception: state = {}
+key = lambda p: json.dumps([p['rank'], p['tier'], p.get('boom'), p.get('proj'), p.get('bust'), bool(p.get('inj')), bool(p.get('ret')), p.get('pos'), p.get('team')])
+newstate = {}
 for p in b:
+    newstate[p['name']] = key(p)
+    if CHANGED and state.get(p['name']) == key(p) and os.path.exists(f"{MAIN}players/{PB.slug(p['name'])}/card.jpg"):
+        continue
     sl = PB.slug(p['name']); hp = f'{tmp}/{sl}.html'; open(hp, 'w').write(card(p))
     os.makedirs(f'{MAIN}players/{sl}', exist_ok=True); jobs.append([hp, f'{MAIN}players/{sl}/card.jpg'])
 json.dump(jobs, open(f'{tmp}/jobs.json', 'w'))
@@ -59,3 +69,4 @@ for(const [h,o] of jobs){{await p.goto('file://'+h);await p.evaluate(()=>documen
 open(f'{tmp}/run.js', 'w').write(js)
 r = subprocess.run(['node', f'{tmp}/run.js'], capture_output=True, text=True, cwd='/tmp/claude-0/og')
 print((r.stdout + r.stderr).strip()[-300:])
+if r.returncode == 0: json.dump(newstate, open(STATE, 'w'))
