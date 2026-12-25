@@ -1,6 +1,6 @@
 S = {
 'Marcus Johnson': "Owen Jury keeps calling him a first-round pick and one of the craftiest downhill guards in the class. He scored 28 against Maryland.",
-'Lincoln Williams': "Draftstack wrote in November that Illinois has two extremely talented freshman guards, not just Coleman. @HoopHound5 says he has the tools to be a steady contributor for the Illini.",
+'Lincoln Williams': "Draftstack wrote in November that Illinois has two extremely talented freshman guards: Coleman and Williams. @HoopHound5 says he has the tools to be a steady contributor for the Illini.",
 'Jon Mekonnen': "@Scouting_Col called him a winner who was awesome on both ends in South Dakota State's upset at Kansas State, and says he's beyond high on him. He's a 6-8 transfer from Colorado State.",
 'Aiden Sherrell': "@EDemirNBA says his physicality is almost unstoppable at this level and drives his NBA case. @jamontheboards likes him as a mobile stretch big who finishes plays and blocks shots.",
 'Arafan Diane': "Finkelstein thinks his size, length, soft hands, inside-out skill and power will intrigue NBA teams once Kelvin Sampson gives him more minutes. @nbanerdd likes his touch and his presence in the paint.",

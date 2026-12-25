@@ -14,6 +14,11 @@ for n,fx in FIX.items():
         R[n][k]=v
         if k in V.get(n,{}): V[n][k]=v
 for n,v in json.load(open(W+'research/inj_updates_dec25.json')).items(): P[n]['inj']=v
+for n,fx in json.load(open(W+'research/age_fixes.json')).items():
+    for k,v in fx['board'].items(): P[n][k]=v
+    for k,v in fx['report'].items():
+        R[n][k]=v
+        if k in V.get(n,{}): V[n][k]=v
 sz=json.load(open(W+'research/szumert_fix.json'))
 for k,v in sz['board'].items(): P['Jakub Szumert'][k]=v
 for k,v in sz['report'].items():
