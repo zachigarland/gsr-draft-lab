@@ -886,11 +886,6 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/jake-west/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/tre-singleton/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -1001,11 +996,6 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://zachigarland.github.io/gsr-draft-lab/players/zvonimir-ivisic/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/anthony-robinson-ii/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -1057,6 +1047,11 @@
   </url>
   <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/nolan-winter/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/jake-west/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -1157,6 +1152,11 @@
   </url>
   <url>
     <loc>https://zachigarland.github.io/gsr-draft-lab/players/swann-penda/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://zachigarland.github.io/gsr-draft-lab/players/zvonimir-ivisic/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
   </url>
