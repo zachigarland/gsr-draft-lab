@@ -20,7 +20,7 @@ const GAMES=31;
 const AT=["Close shot","Mid-range","Three-point","Free throw","Passing","Ball handle","Perimeter D","Interior D","Steal","Block","Off. rebound","Def. rebound","Speed","Strength","Stamina"];
 const A={close:0,mid:1,three:2,ft:3,pass:4,handle:5,perd:6,intd:7,stl:8,blk:9,oreb:10,dreb:11,spd:12,str:13,sta:14};
 const DEV=["Normal","Impact","Star","Elite"];
-const DEVMULT=[0.8,1.0,1.25,1.55];
+const DEVMULT=((typeof process!=="undefined"&&process.env&&process.env.DEVM)||"0.8,1.0,1.25,1.55").split(",").map(Number);
 function genAttrs(pos,h,ovr){
   const t=D.tmpl[pos]||D.tmpl.SF;
   return t.map((v,i)=>{
@@ -75,17 +75,18 @@ function newGame(tid, diff){
     G.teams[p.t].roster.push(id);
   });
   for(const T of Object.values(G.teams)) payroll(T, true);
-  G.lgA0=leagueAttr(); G.lgA=G.lgA0.slice();
+  G.lgA0=leagueAttr(); G.lgA=G.lgA0.slice(); G.salt=Math.floor(rnd()*1e9);
   G.recruits = [];
   for(const r of D.recruits){
-    const R=mkRecruit({n:r.n, pos:r.pos, st:r.st, h:r.h, ovr:r.ovr, pot:r.pot, rk:r.rk, real:true, stat:r.t?r.stat:"open", commit:r.t||null, yr:2027});
-    if(R.commit){ R.interest[R.commit]=70; G.teams[R.commit].commits.push({id:R.id,pos:R.pos}); R.deal=+(R.ask*0.9).toFixed(3); G.teams[R.commit].pledged=(G.teams[R.commit].pledged||0)+R.deal; }
+    const ro=Math.round(recOvr(r.rk));   // real recruits get the same rating for their rank as generated ones
+    const R=mkRecruit({n:r.n, pos:r.pos, st:r.st, h:r.h, ovr:ro, pot:r.pot+ro-r.ovr, rk:r.rk, real:true, stat:r.t?r.stat:"open", commit:r.t||null, yr:2027});
+    if(R.commit){ R.interest[R.commit]=70; G.teams[R.commit].commits.push({id:R.id,pos:R.pos,ovr:R.ovr}); R.deal=+(R.ask*0.9).toFixed(3); G.teams[R.commit].pledged=(G.teams[R.commit].pledged||0)+R.deal; }
     G.recruits.push(R);
   }
   genClass(G.recruits, 1500, 101, 2027); addJuco(G.recruits, 2027);
   for(const yr of [2028,2029,2030]){
     const L=[];
-    for(const r of ((D.future||{})[yr]||[])) L.push(mkRecruit({n:r.n,pos:r.pos,st:r.st,h:r.h,ovr:r.ovr,pot:r.pot,rk:r.rk,real:true,yr}));
+    for(const r of ((D.future||{})[yr]||[])){ const ro=Math.round(recOvr(r.rk)); L.push(mkRecruit({n:r.n,pos:r.pos,st:r.st,h:r.h,ovr:ro,pot:r.pot+ro-r.ovr,rk:r.rk,real:true,yr})); }
     genClass(L, 1600-L.length, L.length+1, yr);
     G.future[yr]=L;
   }
@@ -111,13 +112,14 @@ const REG={}; for(const k in REGION) REGION[k].split(" ").forEach(x=>REG[x]=k);
 function homeFit(T,R){ if(!T.state||!R.st) return 0.35; if(T.state===R.st) return 1; return REG[T.state]&&REG[T.state]===REG[R.st]?0.65:0.2; }
 function mkRecruit(o){
   const h = o.h || (o.pos==="C"?82:o.pos==="PF"?80:o.pos==="SF"?78:o.pos==="SG"?76:74);
-  const tru = clamp(Math.round(o.ovr + gauss()*(o.real?2.5:3.8)), 35, 90);
+  // rankings miss more the deeper you go: some low-ranked recruits turn out much better (or worse) than their rank
+  const tru = clamp(Math.round(o.ovr + gauss()*(o.real?2.5:o.rk<=100?3.8:o.rk<=400?5:6.5)), 35, 96);
   const dev = rnd() < 0.015+Math.max(0,o.ovr-66)*0.02 ? 3 : rnd() < 0.09+Math.max(0,o.ovr-60)*0.013 ? 2 : rnd()<0.3 ? 1 : 0;
   const p1=rint(0,8); let p2=rint(0,8); if(p2===p1) p2=(p1+3)%9;
   // about 7% of generated recruits are international prospects (College Hoops 2K8 had overseas recruiting)
   let st=o.st, ctry=null; if(!st){ if(!o.real&&rnd()<0.07){ st="INTL"; ctry=pick(["Australia","Canada","France","Serbia","Nigeria","Senegal","Spain","Lithuania","Germany","Cameroon","Latvia","Turkey","Greece","Brazil","Finland","Croatia"]); } else st=pick(STATES); }
   return {id:"r"+(G.nextPid++), n:o.n, pos:o.pos, st, ctry, h, ovr:o.ovr, tru, pot:Math.max(o.pot, tru+4), dev, rk:o.rk, real:!!o.real, yr:o.yr,
-    stat:o.stat||"open", commit:o.commit||null, interest:{}, scouted:0, offer:0, visit:0, ask:marketValue(o.ovr)*(0.8+rnd()*0.4),
+    stat:o.stat||"open", commit:o.commit||null, interest:{}, scouted:0, offer:0, visit:0, ask:marketValue(Math.min(o.ovr,89))*(0.8+rnd()*0.4),
     pri:[p1,p2], db: rnd()<0.3? p1 : -1, juco:o.juco?1:0};
 }
 /* junior college transfers (College Hoops 2K8 let you recruit JUCO players): older, ready sooner, lower ceiling, 2 years left */
@@ -129,12 +131,14 @@ function addJuco(L, yr, n){
 }
 /* recruit rating by class rank: No. 1 about 88, No. 10 about 80, No. 100 about 72, No. 1,000 about 60.
    Tuned so the league's talent level holds steady over a long dynasty (backtest: the 60th-best player stays in the mid 80s). */
-function recOvr(rk){ return rk<=100 ? 88-8*Math.log10(rk) : 72-12*Math.log10(rk/100); }
-function recRank(ovr){ return ovr>=72 ? Math.pow(10,(88-ovr)/8) : 100*Math.pow(10,(72-ovr)/12); }
+// real 2026-27 freshmen by class rank (ESPN rosters and stats), +1 because a signee loses 0 to 3 points of rating when he arrives
+const RECT=[[1,94],[2,90],[3,88],[5,86],[10,82],[20,80],[30,78],[50,74],[100,70],[200,66],[300,63],[500,59],[800,53],[1000,51],[1200,48],[1600,44],[3000,38]];
+function recOvr(rk){ rk=Math.max(1,rk); for(let i=1;i<RECT.length;i++){ const [r0,o0]=RECT[i-1],[r1,o1]=RECT[i]; if(rk<=r1){ const f=(Math.log(rk)-Math.log(r0))/(Math.log(r1)-Math.log(r0)); return o0+(o1-o0)*f; } } return RECT[RECT.length-1][1]; }
+function recRank(ovr){ if(ovr>=RECT[0][1]) return 1; for(let i=1;i<RECT.length;i++){ const [r0,o0]=RECT[i-1],[r1,o1]=RECT[i]; if(ovr>=o1){ const f=(o0-ovr)/(o0-o1); return Math.exp(Math.log(r0)+(Math.log(r1)-Math.log(r0))*f); } } return RECT[RECT.length-1][0]; }
 function genClass(L, n, startRank, yr){
   for(let i=0;i<n;i++){
     const rk=startRank+i;
-    const ovr = clamp(Math.round(recOvr(rk) + gauss()*1.5), 46, 88);
+    const ovr = clamp(Math.round(recOvr(rk) + gauss()*1.5), 36, 95);
     const pot = clamp(ovr + rint(8,20), ovr, 96);
     L.push(mkRecruit({n:pick(FN)+" "+pick(LN), pos:pick(POS), ovr, pot, rk, yr}));
   }
@@ -225,8 +229,8 @@ function makeSchedule(){
    margin = rating gap * K + home court + noise. K and SD are tuned so the NCAA Tournament seed results
    match 1985-2026 history (_build/cbb-gm/calibrate.js). */
 let REBP=+((typeof process!=="undefined"&&process.env&&process.env.REBP)||1.3), STLP=+((typeof process!=="undefined"&&process.env&&process.env.STLP)||2.1), BLKP=+((typeof process!=="undefined"&&process.env&&process.env.BLKP)||2.1);
-let USEP=+((typeof process!=="undefined"&&process.env&&process.env.USEP)||4), UCAP=+((typeof process!=="undefined"&&process.env&&process.env.UCAP)||0.33);
-let GROWA=+((typeof process!=="undefined"&&process.env&&process.env.GROWA)||0.24), GROWB=+((typeof process!=="undefined"&&process.env&&process.env.GROWB)||0.18);
+let USEP=+((typeof process!=="undefined"&&process.env&&process.env.USEP)||3.5), UCAP=+((typeof process!=="undefined"&&process.env&&process.env.UCAP)||0.30);
+let GROWA=+((typeof process!=="undefined"&&process.env&&process.env.GROWA)||0.16), GROWB=+((typeof process!=="undefined"&&process.env&&process.env.GROWB)||0.12), GROWC=+((typeof process!=="undefined"&&process.env&&process.env.GROWC)||1);
 let HOME=3.2, SD_GAME=10.4, SD_REG=11.2, TIE_PULL=+((typeof process!=="undefined"&&process.env&&process.env.TIE_PULL)||0.25);   // regular season: real 2026-27 results fit 11-12 best (backtest_real.js); the postseason keeps the 10.4 calibrated to seed history
 /* team strength in points per game vs an average D1 team, set from where a team's rating ranks that day.
    The curve follows the usual spread of adjusted efficiency margins in D1 (best team about +34, No. 50 about +14,
@@ -459,8 +463,11 @@ function grades(T, R){
 }
 function proScore(T){ return (T.proReal||0) + (T.pros||0)*0.8; }
 function playTime(T,R){
-  const ahead = T.roster.map(id=>G.players[id]).filter(p=>p.pos===R.pos && p.cls!=="SR" && p.cls!=="GR" && p.ovr>=R.ovr-4).length;
-  return clamp(1-ahead*0.28-(T.commits.filter(c=>c.pos===R.pos).length)*0.2,0,1);
+  const back=T.roster.map(id=>G.players[id]).filter(p=>p.cls!=="SR" && p.cls!=="GR");
+  const ahead = back.filter(p=>p.pos===R.pos && p.ovr>=R.ovr-4).length;
+  // shots and touches: other players as good as him, coming back or signed, at any spot (real top recruits spread out: ESPN 2027 top 25 went to 17 schools)
+  const stars = back.filter(p=>p.pos!==R.pos && p.ovr>=R.ovr-2).length + T.commits.filter(c=>c.pos!==R.pos && (c.ovr||0)>=R.ovr-2).length;
+  return clamp(1-ahead*0.28-(T.commits.filter(c=>c.pos===R.pos).length)*0.2-stars*0.12,0,1);
 }
 function letter(x){ const L=[[0.93,"A+"],[0.85,"A"],[0.77,"A-"],[0.69,"B+"],[0.6,"B"],[0.52,"B-"],[0.44,"C+"],[0.36,"C"],[0.28,"C-"],[0.18,"D"],[0,"F"]]; return L.find(l=>x>=l[0])[1]; }
 function dealbreakerFails(T,R){ return R.db>=0 && grades(T,R)[R.db] < 0.52; }
@@ -472,13 +479,16 @@ function needAt(T,pos){
   const c=r.filter(p=>p.pos===pos).length + T.commits.filter(x=>x.pos===pos).length;
   return clamp(3-c,0,3);
 }
+let AFF=+((typeof process!=="undefined"&&process.env&&process.env.AFF)||24), APR=+((typeof process!=="undefined"&&process.env&&process.env.APR)||0.3);
+function affinity(tid, rid){ let h=2166136261; const k=tid+"|"+rid; for(let i=0;i<k.length;i++){ h^=k.charCodeAt(i); h=Math.imul(h,16777619)>>>0; } return ((h%2001)/1000-1)*AFF; }
 function appeal(T, R, offer){
   if(dealbreakerFails(T,R)) return 0;
   const gr=grades(T,R);
   const nilScore = offer? 26*Math.min(1.6, offer/R.ask) : 0;
-  let s = T.pres*0.30 + T.fac*0.12 + nilScore + gr[0]*14 + (T.pres-(R.ovr-30))*0.3;
+  let s = T.pres*0.30 + T.fac*0.12 + nilScore + gr[0]*14 + (T.pres-(R.ovr-30))*APR;
   s += gr[R.pri[0]]*18 + gr[R.pri[1]]*9;
   s += homeFit(T,R)*10;   // every recruit leans toward home a little
+  s += affinity(T.id,R.id);   // relationships, family ties, a coach he clicks with: the reasons recruits spread out (ESPN 2027 top 100: 67 schools)
   if(R.pri[0]===1) s += nilScore*0.4;
   return Math.max(0,s);
 }
@@ -486,7 +496,11 @@ function teamLevel(T){ return teamRating(T)+3; }
 /* spots for next year: seniors leave, players rated 85+ usually turn pro, and about one player a year transfers */
 function openSpots(T){
   const ret=T.roster.filter(id=>{const p=G.players[id]; return p.cls!=="SR"&&p.cls!=="GR"&&p.ovr<85;}).length;
-  return clamp(Math.min(16-ret, 5)-T.commits.length,0,5);   // most rosters are built in the portal now: high school classes run 2-5
+  return clamp(Math.min(16-ret, classCap(T))-T.commits.length,0,5);   // most rosters are built in the portal now: high school classes run 2-5
+}
+// the 12 most prestigious programs keep high school classes to 4 and fill the rest from the portal, so top recruits spread out
+let eliteKey=-1, eliteIds=null;
+function classCap(T){ if(eliteKey!==G.year||!eliteIds){ eliteKey=G.year; eliteIds=new Set(Object.values(G.teams).sort((a,b)=>b.pres-a.pres).slice(0,12).map(t=>t.id)); } return eliteIds.has(T.id)?4:5;
 }
 /* suitors: a recruit's rank in his class maps to a range of team ranks (No. 1 recruit: the top few programs;
    No. 1,000: low-majors), with closer ranks more likely. Six suitors each. */
@@ -495,10 +509,14 @@ function assignSuitors(){
   const n=ranked.length;
   for(const r of G.recruits){
     if(r.stat==="signed") continue;
-    const tr=Math.max(1, r.rk*365/1500*0.85);
+    // recruit rank to team rank: below the top 300 it is proportional; above it the curve flattens, so top-100 recruits spread over about 70 schools (ESPN 2027 class: 67)
+    const tr=r.rk>=300 ? r.rk*365/1500*0.85 : 3+59*Math.pow(r.rk/300,0.6);
     const pool=[];
-    ranked.forEach((x,i)=>{ const d=Math.log((i+1)/tr); if(d>-0.9&&d<1.2) pool.push([x[0], Math.exp(-d*d/0.18)]); });
+    const wd=r.rk<=300?0.45:0.18, lo=r.rk<=300?-1.6:-0.9, hi=r.rk<=300?1.6:1.2;   // top-300 recruits draw a wider range of schools
+    ranked.forEach((x,i)=>{ const d=Math.log((i+1)/tr); if(d>lo&&d<hi) pool.push([x[0], Math.exp(-d*d/wd)]); });
     if(pool.length<4) ranked.slice(Math.max(0,Math.round(tr)-4), Math.round(tr)+4).forEach(x=>pool.push([x[0],1]));
+    // top recruits hear from schools across the country, not only the few at the very top
+    if(r.rk<=120){ const wide=Math.round(14+r.rk*0.4); ranked.slice(0,wide).forEach((x,i)=>{ if(!pool.some(p=>p[0]===x[0])) pool.push([x[0], 0.3/Math.sqrt(1+i*0.5)]); }); }
     r.suit=[];
     const ns=r.rk<=60?10:r.rk<=200?8:6;   // the best recruits draw more schools
     for(let k=0;k<ns&&pool.length;k++){ let tot=pool.reduce((a,x)=>a+x[1],0), x=rnd()*tot, i=0; for(;i<pool.length-1;i++){ x-=pool[i][1]; if(x<=0) break; } r.suit.push(pool.splice(i,1)[0][0]); }
@@ -555,7 +573,7 @@ function commitTo(r, tid, flip, from){
   const T=G.teams[tid]; r.stat="committed"; r.commit=tid;
   const amt = tid===G.user ? r.offer : ((r.ai&&r.ai[tid])||Math.min(r.ask*0.6, Math.max(0,nextSpace(T)*0.3)));
   r.deal=+(amt||0).toFixed(3); T.pledged=(T.pledged||0)+r.deal;
-  T.commits.push({id:r.id,pos:r.pos});
+  T.commits.push({id:r.id,pos:r.pos,ovr:r.ovr});
   if(tid===G.user) addNews((flip?"FLIP: ":"")+r.n+" ("+r.pos+", GFO "+r.ovr+") committed to you"+(r.deal?" for "+money(r.deal):"")+".");
   else if(from===G.user) addNews(r.n+" flipped from you to "+tn(tid)+".");
   else {
@@ -645,7 +663,14 @@ function confRound(){
 }
 
 /* ---------- NCAA tournament, 76 teams ---------- */
-function selScore(i,R){ const r=G.teams[i].rec; const g=Math.max(1,r.w+r.l); const wp=r.w/g; return R[i] + (wp-0.5)*4 - Math.max(0,0.56-wp)*45; }   // the committee almost never takes a team near .500
+// the committee does not see true strength: its seed list misses by a few points either way (a fixed draw per team and season)
+let SELNZ=+((typeof process!=="undefined"&&process.env&&process.env.SELNZ)||3);   // calibrate.js: 3 points puts 12 seeds at about 33% against 5s (1985-2026: 35%), 1 seeds still win about 61% of titles
+function hashU(k){ let h=2166136261; for(let i=0;i<k.length;i++){ h^=k.charCodeAt(i); h=Math.imul(h,16777619)>>>0; } return (h+0.5)/4294967296; }
+// it knows the best teams well (no miss for the top 8 by power), and misses more on teams it sees less of (full size from about the 38th team down)
+const RK_CACHE=new WeakMap();
+function powerRank(R){ let m=RK_CACHE.get(R); if(!m){ m={}; Object.keys(R).sort((a,b)=>R[b]-R[a]).forEach((id,i)=>m[id]=i+1); RK_CACHE.set(R,m); } return m; }
+function selNoise(i,R){ const f=clamp(((powerRank(R)[i]||365)-8)/30,0,1); if(!f) return 0; const k=i+"|"+G.year+"|"+(G.salt||0), u=hashU(k+"a"), v=hashU(k+"b"); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)*SELNZ*f; }
+function selScore(i,R){ const r=G.teams[i].rec; const g=Math.max(1,r.w+r.l); const wp=r.w/g; return R[i] + (wp-0.5)*4 - Math.max(0,0.56-wp)*45 + selNoise(i,R); }   // the committee almost never takes a team near .500
 const ORDER=[1,16,8,9,5,12,4,13,6,11,3,14,7,10,2,15];
 /* the committee's field: automatic bids plus the best at-large teams, the 12 lowest of each kind in the Opening Round */
 function buildField(aq, R){
@@ -767,7 +792,8 @@ function userRoundReached(tid){
    Later years rank players by a draft score (rating, potential, age, dev trait), plus a few international picks. */
 const NBA=["ATL","BOS","BKN","CHA","CHI","CLE","DAL","DEN","DET","GSW","HOU","IND","LAC","LAL","MEM","MIA","MIL","MIN","NOP","NYK","OKC","ORL","PHI","PHX","POR","SAC","SAS","TOR","UTA","WAS"];
 const CAGE={FR:19,SO:20,JR:21,SR:22,GR:23};
-function dscore(P){ return P.ovr + (P.pot-P.ovr)*0.45 - ((CAGE[P.cls]||21)-19)*1.3 + (P.dev||0)*1.5; }
+let DSR=+((typeof process!=="undefined"&&process.env&&process.env.DSR)||0.25), DSA=+((typeof process!=="undefined"&&process.env&&process.env.DSA)||1.0);
+function dscore(P){ return P.ovr + (P.pot-P.ovr)*DSR - ((CAGE[P.cls]||21)-19)*DSA + (P.dev||0)*1.5; }
 function nrm(x){ return String(x).toLowerCase().replace(/[^a-z]/g,"").replace(/(jr|sr|ii|iii|iv)$/,""); }
 function draftBoard(){
   const ps=Object.values(G.players).filter(p=>p.tid);
@@ -1033,7 +1059,7 @@ function offseason(){
     const room=P.pot-P.ovr;
     const T=G.teams[P.tid||P.from]||{fac:50};
     const xp = (P.xp? clamp((P.xp-40)/40,-0.5,0.6) : 0) + (P.tid===us&&G.bud? G.bud.dev*0.35 : 0) + (P.tid===us? DF().grow : 0);
-    const g = Math.round(room*(GROWA+rnd()*GROWB)*DEVMULT[P.dev||0] + gauss()*1.5 + ({FR:2,SO:1.5,JR:0.8}[P.cls]||0.3) + (T.fac-50)/60 + xp);
+    const g = Math.round(room*(GROWA+rnd()*GROWB)*DEVMULT[P.dev||0] + gauss()*1.5 + ({FR:2,SO:1.5,JR:0.8}[P.cls]||0.3)*GROWC + (T.fac-50)/60 + xp);
     P.ovr=clamp(P.ovr+g,30,97); P.pot=Math.max(P.ovr,P.pot-rint(0,2));
     const t=D.tmpl[P.pos];
     P.a=P.a.map((v,k)=>clamp(v+Math.round(g*(0.5+(t[k]-45)/60)+gauss()*1.5),25,99));
@@ -1041,13 +1067,15 @@ function offseason(){
     P.car.push({y:G.year, t:P.tid||P.from, ...P.st}); P.st=blankStats(); P.inj=0; P.injType=null; P.keep=0; P.fat=0; P.xp=0;
   }
   const cls=G.recruits;
+  // signing day: recruits still open go to the next school on their list with room in its class (classes top out at 6, so the very top programs can't take every leftover star)
+  const ccount={}; for(const r of cls) if(r.stat!=="open"&&r.commit) ccount[r.commit]=(ccount[r.commit]||0)+1;
   for(const r of cls){
     if(r.stat==="open"||!r.commit){
       const opts=interestRank(r).map(e=>e[0]).concat(r.suit||[]).filter(t=>t!==G.user||G.autoRec);
-      const fits=t=>{ const X=G.teams[t]; if(!X) return false; if(X.roster.length<15) return true; const w=depth(X); const low=w[w.length-1]; return low && low.ovr < r.ovr-6; };   // signees join the roster as they sign
+      const fits=t=>{ const X=G.teams[t]; if(!X) return false; if((ccount[t]||0)>=classCap(X)+1) return false; if(X.roster.length<15) return true; const w=depth(X); const low=w[w.length-1]; return low && low.ovr < r.ovr-6; };   // signees join the roster as they sign
       let dest=opts.find(fits);
       if(!dest){ const lv=Object.values(G.teams).filter(t=>(t.id!==G.user||G.autoRec)&&Math.abs(teamLevel(t)-r.ovr-2)<8); for(let k=0;k<20&&lv.length&&!dest;k++){ const t=pick(lv); if(fits(t.id)) dest=t.id; } }
-      if(!dest) continue; commitTo(r, dest);
+      if(!dest) continue; commitTo(r, dest); ccount[dest]=(ccount[dest]||0)+1;
     }
     const TT=G.teams[r.commit]; TT.signed=(TT.signed||0)+1;
     // make room for signees the way every program does; with staff auto-recruiting off, your roster waits for you until the portal closes
