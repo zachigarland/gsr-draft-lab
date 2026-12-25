@@ -8,17 +8,17 @@
 <meta property="og:url" content="https://zachigarland.github.io/gsr-draft-lab/">
 <meta property="og:title" content="Gar's Scouting Report: 2027 Big Board, December Update">
 <meta property="og:description" content="210 prospects re-ranked with 2026-27 stats through Dec 23, plus a report card on the 2026 board. @GarsFrontOffice">
-<meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/og-dec15.png">
+<meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/og-board.png?v=20261224">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@GarsFrontOffice">
 <meta name="twitter:title" content="Gar's Scouting Report: 2027 Big Board, December Update">
 <meta name="twitter:description" content="210 prospects re-ranked with 2026-27 stats through Dec 23, plus a report card on the 2026 board.">
-<meta name="twitter:image" content="https://zachigarland.github.io/gsr-draft-lab/og-dec15.png">
+<meta name="twitter:image" content="https://zachigarland.github.io/gsr-draft-lab/og-board.png?v=20261224">
 <title>2027 NBA Draft Big Board and Rankings (Dec 24, 2026) | Gar's Scouting Report</title>
 <meta name="description" content="2027 NBA Draft big board: 210 prospects ranked with 2026-27 stats, heights, international players and NBA comps. Top 5: Quentin Coleman, Caleb Holt, Tyran Stokes, Ivan Kharchenkov, Motiejus Krivas. Updated Dec 24, 2026 by Gar's Scouting Report (@GarsFrontOffice).">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/">
 <meta name="robots" content="index, follow">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "2027 NBA Draft Big Board (Dec 24, 2026)", "description": "210 prospects for the 2027 NBA Draft ranked with stats, heights and comps.", "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"}, "publisher": {"@type": "Organization", "name": "Gar's Scouting Report"}, "datePublished": "2026-09-10", "dateModified": "2026-12-24", "image": "https://zachigarland.github.io/gsr-draft-lab/og-dec15.png", "mainEntityOfPage": "https://zachigarland.github.io/gsr-draft-lab/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "2027 NBA Draft Big Board (Dec 24, 2026)", "description": "210 prospects for the 2027 NBA Draft ranked with stats, heights and comps.", "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"}, "publisher": {"@type": "Organization", "name": "Gar's Scouting Report"}, "datePublished": "2026-09-10", "dateModified": "2026-12-24", "image": "https://zachigarland.github.io/gsr-draft-lab/og-board.png?v=20261224", "mainEntityOfPage": "https://zachigarland.github.io/gsr-draft-lab/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -196,7 +196,7 @@ a{color:var(--blue)}
 .toast{background:var(--navy)!important;color:#fff!important}
 </style>
 <style id="gsr-shell-fix">.slhead{top:var(--gsr-hd,0px)!important}</style>
-<script src="tools/shell.js?v=20261223a" defer></script>
+<script src="tools/shell.js?v=20261223b" defer></script>
 <style>
 /* masthead band */
 .mast{position:relative;overflow:hidden;margin-top:14px;padding:26px 24px 22px;border:0;border-radius:14px;
@@ -508,10 +508,11 @@ function report(p){
 
 function renderBoard(){
   const q=state.q.toLowerCase();
-  const list=BOARD.filter(p=>state.tiers.has(p.tier) && (!state.pos || posGroup(p.pos)===state.pos) && (!state.cls || p.cls===state.cls) && (!state.ret || (state.ret==="ret")===!!p.ret) && (!q || (p.name+" "+p.team).toLowerCase().includes(q)));
-  let h="", cur=null;
+  let list=BOARD.filter(p=>state.tiers.has(p.tier) && (!state.pos || posGroup(p.pos)===state.pos) && (!state.cls || p.cls===state.cls) && (!state.ret || (state.ret==="ret")===!!p.ret) && (!q || (p.name+" "+p.team).toLowerCase().includes(q)));
+  if(state.gap){ list=list.filter(p=>p.consensus!=null && (p.outlets||0)>=2); list.sort((a,b)=>state.gap==="hi"?((b.consensus-b.rank)-(a.consensus-a.rank)):((a.consensus-a.rank)-(b.consensus-b.rank))); }
+  let h=state.gap?`<p class="note" style="margin:6px 0 10px">${state.gap==="hi"?"Players I rank higher than the outlet consensus, biggest gap first.":"Players I rank lower than the outlet consensus, biggest gap first."} Only players ranked by at least two outlets. The number on the right is the gap.</p>`:"", cur=null;
   list.forEach(p=>{
-    if(p.tier!==cur){ cur=p.tier; h+=`<div class="tierhead" style="--tc:${TCOL[cur]}"><span class="dot" style="background:${TCOL[cur]}"></span><h3>${cur==="W"?"Watchlist":"Tier "+cur}</h3><span>${TIERS[cur]}</span></div>`; }
+    if(!state.gap && p.tier!==cur){ cur=p.tier; h+=`<div class="tierhead" style="--tc:${TCOL[cur]}"><span class="dot" style="background:${TCOL[cur]}"></span><h3>${cur==="W"?"Watchlist":"Tier "+cur}</h3><span>${TIERS[cur]}</span></div>`; }
     const open=state.open.has(p.rank);
     h+=`<div class="row ${open?"open":""}" data-r="${p.rank}" style="--tc:${TCOL[p.tier]||"transparent"}">
       <button aria-expanded="${open}"><span class="rk">${p.rank}</span>
