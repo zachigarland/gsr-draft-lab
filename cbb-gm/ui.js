@@ -72,6 +72,7 @@ function tcolD(t){ let c=t.c1; if(lum(c)>0.85) c=t.c2&&lum(t.c2)<0.85?t.c2:"#333
 function advLabel(){
   const g=G();
   const ctr=g.ctour?Math.max(...Object.values(g.ctour).map(x=>x.rounds.length))+1:1;
+  const pn=(g.phase==="or"||g.phase==="ncaa")&&C.userPostNext(); if(pn) return "Play "+pn;
   return {pre:"Sim to end of season",reg:"Sim to end of season",ctour:"Conference tournaments: round "+ctr,sel:"Selection Sunday",or:"Play Opening Round",ncaa:(g.ncaa&&g.ncaa.rounds.length<6?"Play "+["Round of 64","Round of 32","Sweet 16","Elite Eight","Final Four","Title game"][g.ncaa.rounds.length]:"Next"),post:"Run the NBA Draft",draft:"Start offseason",portal:(C.prd<C.PROUNDS-1?"End portal round "+(C.prd+1)+" of "+C.PROUNDS:"Final round, start season")}[g.phase];
 }
 function render(){
@@ -105,6 +106,12 @@ function wire(){
 }
 const V=()=>$("#view");
 
+function postCard(g){
+  const us=g.user, res=C.postResult(us); if(!res) return "";
+  const E=g.nit&&g.nit.field.includes(us)?g.nit:g.crown, nit=E===g.nit;
+  const st=E.champ?(E.champ===us?"Champions!":res.replace(/^(NIT|Crown) /,"Out in the ")):E.rounds.length?"Still alive":"First game "+(nit?(E.seedOf[us]<=2?"in the second round (bye)":"on March 16 or 17"):"April 1 in Las Vegas");
+  return `<div class="card" style="margin:12px 0"><div class="hd">${nit?"NIT":"College Basketball Crown"}</div><div class="row" style="align-items:center"><div style="flex:1"><b>No. ${E.seedOf[us]} seed</b>${nit?" in the "+esc(E.names[E.quads.findIndex(q=>q.includes(us))])+" quadrant":""}. ${esc(st)}.</div>${C.canDeclinePost()?`<button class="b sm" id="declB">Decline the bid</button>`:""}<button class="b sm" data-tab="bracket">See the bracket</button></div></div>`;
+}
 function home(){
   const g=G(), U=g.teams[g.user];
   if(g.job.fired){ jobScreen(true); return; }
@@ -117,11 +124,12 @@ function home(){
    <div class="card"><div class="hd">Team rating</div><div class="big">${r.toFixed(1)}</div><div class="small muted">Strength ${C.em(U.id)>0?"+":""}${C.em(U.id).toFixed(1)} pts vs avg D1</div></div>
    <div class="card"><div class="hd">NIL space</div><div class="big">${C.money(Math.max(0,C.space(U)))}</div><div class="small muted">Budget ${C.money(C.budgetOf(U))} <span class="est">${U.nilsrc==="est."?"EST.":esc(U.nilsrc)}</span>${g.diff&&g.diff!=="medium"?` <span class="est">${esc(C.DF().t)}</span>`:""}</div></div>
    <div class="card"><div class="hd">Job security</div><div class="big">${g.job.sec}</div><div class="meter" style="margin-top:6px"><i style="width:${g.job.sec}%"></i></div><div class="small muted" style="margin-top:4px">${esc(C.DF().t)} difficulty</div></div></div>
+  ${postCard(g)}
   ${!g.history.length&&g.phase==="pre"&&g.day===0?`<div class="card" style="margin:12px 0"><div class="hd">Getting started</div><ol class="small" style="margin:6px 0 0 18px;line-height:1.7">
     <li><b>Roster:</b> set your depth chart and game plan, or leave them on auto. A player who hasn't played yet can be redshirted to save a year.</li>
     <li><b>Recruiting:</b> scout, call and visit the class of ${g.year}, and offer NIL money. Your staff recruits for you if you leave auto-recruiting on.</li>
     <li><b>Season:</b> sim a day, a week or the whole season, or play your next game live. The Stats tab has the national leaders, team stats and the award races.</li>
-    <li><b>March:</b> conference tournament round by round, then Selection Sunday and the 76-team NCAA Tournament.</li>
+    <li><b>March:</b> conference tournament round by round, then Selection Sunday and the 76-team NCAA Tournament. Miss it and you can still make the 24-team NIT or the 8-team College Basketball Crown in Las Vegas.</li>
     <li><b>Offseason:</b> NBA Draft, then the transfer portal, where every school bids NIL money at once. Spend your AD's budget points on the Program tab.</li></ol></div>`:""}
   <div class="grid g2"><div>
    <h2>Athletic director goals</h2>${g.job.goals.length?`<ul class="news">${g.job.goals.map(x=>`<li>${esc(x.t)}</li>`).join("")}</ul><p class="small muted">Set against what this roster should do on this schedule.</p>`:'<p class="muted small">The AD sets this season\'s goals when the transfer portal closes and your roster is set.</p>'}
@@ -135,6 +143,8 @@ function home(){
    <p class="small muted" style="margin-top:14px"><button class="b sm" id="newg">New game</button> Saved in this browser${g.saveKB?" ("+g.saveKB+" KB)":""}.</p></div></div>`;
   $("#newg").onclick=()=>{ if(confirm("Start over? This deletes your save.")){ C.reset(); pickScreen(); } };
   V().querySelectorAll("[data-take]").forEach(b=>b.onclick=()=>{ if(confirm("Leave for "+G().teams[b.dataset.take].sh+"?")){ C.takeJob(b.dataset.take); render(); } });
+  if($("#declB")) $("#declB").onclick=()=>{ if(!confirm("Decline the bid? The next team in line takes your place.")) return; const r=C.declinePost(); if(r) toast(r); render(); };
+  V().querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{ tab=b.dataset.tab; sortKey=null; render(); });
 }
 function jobScreen(){
   const g=G();
@@ -412,7 +422,7 @@ function nil(){
 /* ---------- bracket ---------- */
 function bracket(){
   const g=G(), N=g.ncaa;
-  if(!N){ V().innerHTML=`<h2>NCAA Tournament</h2><p>76 teams starting in 2027: every conference champion plus at-large picks. The 12 lowest-seeded automatic qualifiers and the 12 lowest-seeded at-large teams play 12 Opening Round games. The 12 winners join the 52 other teams in the 64-team bracket.</p><p class="muted">The field is picked on Selection Sunday, after the conference tournaments.</p>${g.history.length?'<p>Last champion: '+tlink(g.history[g.history.length-1].champ)+'</p>':""}${bracketology()}`; return; }
+  if(!N){ V().innerHTML=`<h2>NCAA Tournament</h2><p>76 teams starting in 2027: every conference champion plus at-large picks. The 12 lowest-seeded automatic qualifiers and the 12 lowest-seeded at-large teams play 12 Opening Round games. The 12 winners join the 52 other teams in the 64-team bracket.</p><p class="muted">The field is picked on Selection Sunday, after the conference tournaments.</p>${g.history.length?'<p>Last champion: '+tlink(g.history[g.history.length-1].champ)+'</p>':""}${bracketology()}<h2>NIT and College Basketball Crown</h2><p>Teams that miss the NCAA field can still play on. The NIT takes 24 teams, with the NCAA's First Four Out as its No. 1 seeds and the title game in Detroit on April 4. The College Basketball Crown takes eight teams to Las Vegas, April 1 to 4: the top two from the Big Ten, Big 12 and Big East that missed the field, plus two wild cards. Both fields come out on Selection Sunday.</p>`; return; }
   const res={}; N.rounds.forEach((rd,k)=>rd.games.forEach(x=>{ res[k+"|"+x.a+"|"+x.b]=x; }));
   const game=(k,a,b)=>{ const x=res[k+"|"+a+"|"+b]; const row=(t,s,w)=>`<div class="${x?(w?"w":"l"):""}"><span class="sd">${N.seedOf[t]||""}</span>${chip(t)} ${tlink(t)}<span class="sc">${x?(x.id?`<button class="lnk" data-box="${x.id}">${s}</button>`:s):""}</span></div>`;
     return `<div class="bg">${row(a,x&&x.as,x&&x.as>x.bs)}${row(b,x&&x.bs,x&&x.bs>x.as)}</div>`; };
@@ -429,11 +439,36 @@ function bracket(){
    <h3>Opening Round</h3><div class="grid g4">${N.orGames.map(x=>{ const r={as:x.hs,bs:x.as}; return `<div class="bg"><div class="${x.w?(x.w===x.h?"w":"l"):""}"><span class="sd">${N.seedOf[x.h]}</span>${chip(x.h)} ${tlink(x.h)}<span class="sc">${x.w?x.hs:""}</span></div><div class="${x.w?(x.w===x.a?"w":"l"):""}"><span class="sd">${N.seedOf[x.a]}</span>${chip(x.a)} ${tlink(x.a)}<span class="sc">${x.w?x.as:""}</span></div><div class="small muted">${x.kind==="AQ"?"Automatic qualifiers":"At-large"} · for a ${N.seedOf[x.h]} seed</div></div>`; }).join("")}</div>
    ${ff||fin?`<h3>Final Four</h3><div class="grid g3"><div>${ff}</div><div>${fin}</div></div>`:""}
    <div class="brk">${N.names.map((nm,ri)=>`<div><h3>${nm}</h3>${regionHTML(ri)}</div>`).join("")}</div>
-   <p class="small muted">The NCAA has not said exactly which seed lines Opening Round winners fill. Here, at-large winners fill spots on the 11 and 12 lines and automatic-qualifier winners fill the 15 and 16 lines.</p>`;
+   <p class="small muted">The NCAA has not said exactly which seed lines Opening Round winners fill. Here, at-large winners fill spots on the 11 and 12 lines and automatic-qualifier winners fill the 15 and 16 lines.</p>
+   ${postBrackets(g)}`;
   $("#shareB").onclick=()=>shareBracket();
   const cv=drawBracket(); cv.style.width="100%"; cv.style.minWidth="900px"; cv.style.height="auto"; $("#brkImg").appendChild(cv);
 }
 
+function postBrackets(g){
+  const N=g.nit, Cr=g.crown; if(!N&&!Cr) return "";
+  const gm=(E,x)=>{ const row=(t,sc,w)=>`<div class="${x.w?(w?"w":"l"):""}"><span class="sd">${E.seedOf[t]||""}</span>${chip(t)} ${tlink(t)}<span class="sc">${x.w?(x.id?`<button class="lnk" data-box="${x.id}">${sc}</button>`:sc):""}</span></div>`;
+    return `<div class="bg">${row(x.a,x.as,x.w===x.a)}${row(x.b,x.bs,x.w===x.b)}</div>`; };
+  let h="";
+  if(N){
+    const quad=qi=>{ const Q=N.quads[qi];
+      let o=`<h3>${esc(N.names[qi])} quadrant</h3><div class="small muted hd">First round</div>`+(N.rounds[0]?N.rounds[0].games.slice(qi*2,qi*2+2):[[Q[4],Q[5]],[Q[3],Q[6]]].map(([a,b])=>({a,b,w:null}))).map(x=>gm(N,x)).join("");
+      o+=`<div class="small muted hd">Second round</div>`+(N.rounds[1]?N.rounds[1].games.slice(qi*2,qi*2+2).map(x=>gm(N,x)).join(""):`<div class="small">${tlink(Q[1])} and ${tlink(Q[2])} have byes</div>`);
+      if(N.rounds[2]) o+=`<div class="small muted hd">Quarterfinal</div>`+gm(N,N.rounds[2].games[qi]);
+      return o; };
+    h+=`<h2>NIT</h2><p class="small muted">24 teams. The NCAA's First Four Out are the No. 1 seeds, the top 10 conferences get exempt bids (two for the ACC and SEC), regular-season champions ranked in the top 125 get in automatically, and the rest are at-large picks. The top eight seeds skip the first round. Games are on campus at the better seed through the semifinals on March 30, and the title game is April 4 at Detroit Mercy.</p>`;
+    if(N.champ) h+=`<p class="big">${chip(N.champ)} ${esc(g.teams[N.champ].sh)} NIT champions</p>`;
+    h+=`<div class="brk">${[0,1,2,3].map(qi=>`<div>${quad(qi)}</div>`).join("")}</div>`;
+    if(N.rounds[3]) h+=`<h3>Semifinals and championship</h3><div class="grid g3"><div>${N.rounds[3].games.map(x=>gm(N,x)).join("")}</div><div>${N.rounds[4]?gm(N,N.rounds[4].games[0]):""}</div></div>`;
+  }
+  if(Cr){
+    const qf=Cr.rounds[0]?Cr.rounds[0].games:[[0,7],[3,4],[1,6],[2,5]].map(([i,j])=>({a:Cr.field[i],b:Cr.field[j],w:null}));
+    h+=`<h2>College Basketball Crown</h2><p class="small muted">Eight teams in Las Vegas, April 1 to 4: the top two teams from the Big Ten, Big 12 and Big East that missed the NCAA field, plus two wild cards. Teams from those three leagues play here or stay home, unless they are among the NCAA's First Four Out, who go to the NIT as No. 1 seeds.</p>`;
+    if(Cr.champ) h+=`<p class="big">${chip(Cr.champ)} ${esc(g.teams[Cr.champ].sh)} Crown champions</p>`;
+    h+=`<div class="grid g3"><div><div class="small muted hd">Quarterfinals, April 1</div>${qf.map(x=>gm(Cr,x)).join("")}</div><div><div class="small muted hd">Semifinals, April 2</div>${Cr.rounds[1]?Cr.rounds[1].games.map(x=>gm(Cr,x)).join(""):""}</div><div><div class="small muted hd">Final, April 4</div>${Cr.rounds[2]?gm(Cr,Cr.rounds[2].games[0]):""}</div></div>`;
+  }
+  return h;
+}
 function oddsTable(N){
   const g=G(); const ids=N.field.slice().sort((a,b)=>N.odds[b][6]-N.odds[a][6]);
   const top=ids.slice(0,16); if(N.field.includes(g.user)&&!top.includes(g.user)) top.push(g.user);
@@ -514,7 +549,7 @@ function hist(){
   const ach=g.ach||{};
   V().innerHTML=`<h2>Coach achievements <span class="muted" style="font-size:18px">${Object.keys(ach).length} of ${Object.keys(C.ACH).length}</span></h2>${g.career?'<p class="small muted">Career mode: you started at a bottom-of-the-conference school.</p>':""}
   <div class="grid g4" style="margin-bottom:14px">${Object.entries(C.ACH).map(([k,t])=>`<div class="card" style="${ach[k]?"border-left:4px solid #D71920":"opacity:.55"}"><div class="small"><b>${esc(t)}</b></div><div class="small muted">${ach[k]?"Done in "+(ach[k]-1)+"-"+String(ach[k]).slice(2):"Not yet"}</div></div>`).join("")}</div>
-  <h2>Your seasons</h2>${g.history.length?`<div class="tw"><table class="t"><thead><tr><th>Season</th><th>Team</th><th class="n">Record</th><th class="n">Conf</th><th>NCAA</th><th class="n">Goals met</th><th class="n">Class rank</th><th>Level</th><th>Champion</th></tr></thead><tbody>${g.history.slice().reverse().map(h=>`<tr><td>${h.y-1}-${String(h.y).slice(2)}</td><td>${tlink(h.team)}</td><td class="n">${h.w}-${h.l}</td><td class="n">${h.cw}-${h.cl}${h.conf?" (tourney champ)":""}</td><td>${esc(h.ncaa)}${h.seed?" ("+h.seed+" seed)":""}</td><td class="n">${h.goals!=null?h.goals+"/"+(h.gn||3):""}</td><td class="n">${h.cr||""}</td><td class="small">${h.diff?esc((C.DIFF[h.diff]||{}).t||""):""}</td><td>${h.champ?tlink(h.champ):""}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Finish a season to start your history.</p>'}
+  <h2>Your seasons</h2>${g.history.length?`<div class="tw"><table class="t"><thead><tr><th>Season</th><th>Team</th><th class="n">Record</th><th class="n">Conf</th><th>Postseason</th><th class="n">Goals met</th><th class="n">Class rank</th><th>Level</th><th>Champion</th></tr></thead><tbody>${g.history.slice().reverse().map(h=>`<tr><td>${h.y-1}-${String(h.y).slice(2)}</td><td>${tlink(h.team)}</td><td class="n">${h.w}-${h.l}</td><td class="n">${h.cw}-${h.cl}${h.conf?" (tourney champ)":""}</td><td>${h.ncaa&&h.ncaa!=="Missed"?esc(h.ncaa)+(h.seed?" ("+h.seed+" seed)":""):h.post?esc(h.post):"Missed"}</td><td class="n">${h.goals!=null?h.goals+"/"+(h.gn||3):""}</td><td class="n">${h.cr||""}</td><td class="small">${h.diff?esc((C.DIFF[h.diff]||{}).t||""):""}</td><td>${h.champ?tlink(h.champ):""}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Finish a season to start your history.</p>'}
   ${g.awards.length?`<h2>Awards</h2><div class="tw"><table class="t"><thead><tr><th>Season</th><th>Player of the Year</th><th>Freshman of the Year</th><th>First-team All-America</th></tr></thead><tbody>${g.awards.slice().reverse().map(a=>{ const n=id=>a.names&&a.names[id]?esc(a.names[id][0])+" ("+esc(G().teams[a.names[id][1]]?G().teams[a.names[id][1]].sh:"")+", "+a.names[id][3]+" ppg)":""; return `<tr><td>${a.y}</td><td>${n(a.poy)}</td><td>${n(a.froy)}</td><td class="small">${a.aa1.map(n).join("<br>")}</td></tr>`; }).join("")}</tbody></table></div>`:""}
   <h2>About the data</h2><div class="small" style="max-width:820px;line-height:1.6">
   <p><b>Rosters, coaches, 2026-27 stats, team colors:</b> ESPN, pulled ${D.pulled}. All 365 Division I teams and ${D.players.length.toLocaleString()} players.</p>
@@ -528,6 +563,7 @@ function hist(){
   <p><b>Difficulty:</b> Easy and Hard change only your program: recruiting pull, transfer pull, NIL budget, recruiting points, AD patience, player growth and retention, and a small edge in your games (about +2 points on Easy, -2.5 on Hard). The other 364 schools play the same game on every level, so the national results stay realistic. Backtested over 300+ simulated seasons at seven schools from Kentucky to Chicago State, with your staff running the program: Medium matches how the computer does with the same school, Easy wins about 3 more games a season, Hard about 2 to 3 fewer. AD goals are set against what your roster should do on your schedule, so a normal year meets a little over half of them. Computer-run schools meet each kind of goal 55-60% of the time.</p>
   <p><b>Backtests against real results:</b> on the 2,228 Division I games played this season through Dec 22, the game's model wins and loses at the same rates as the real teams (home teams 74.5% vs 74.2% real, one-possession and blowout rates within a point or two). Across full simulated seasons: about 6% of games go to overtime (about 6% in real life since 1993, per ESPN), No. 1 seeds win about 40% of conference tournaments (41% since 2010), the national champion wins about 80-85% of its games (85% since 2010), about a third of players enter the transfer portal each spring (35-40% in 2025 and 2026), statistical leaders land near real ones (about 24 ppg, 11.5 rpg, 8 apg, 3 spg, 3 bpg; 2025-26 leaders: 25.5, 11.8, 9.4, 3.0, 3.3), about 30 players average 20+ points (about 30 in 2025-26), and 2 to 6 freshmen finish among the top 100 scorers (8 so far this season). In the NCAA Tournament, 12 seeds beat 5 seeds about 33-35% of the time (35% since 1985) and 1 seeds win about 60% of titles (65%). The committee seeds the top 8 teams by strength and misses by a few points on everyone below them, the way real seed lists do.</p>
   <p><b>Recruits:</b> a recruit's rating comes from his class rank and matches real 2026-27 freshmen at the same rank (No. 1 about 94, No. 100 about 70, No. 1,000 about 51). Rankings miss more the deeper you go, so some low-ranked recruits turn into real players. Top recruits spread out like real ones: the top 10 go to about 8 schools and the top 25 to about 16 (ESPN's 2027 class: 9 and 17). The 12 most prestigious programs keep high school classes to 4 and fill the rest from the portal.</p>
+  <p><b>NIT and College Basketball Crown:</b> the NIT follows the 2027 format the NCAA announced on Oct 1, 2026: 24 teams, the NCAA's First Four Out as No. 1 seeds, exempt bids for the top 10 conferences (two for the ACC and SEC), automatic bids for regular-season champions ranked in the top 125, at-large picks for the rest, campus sites through the March 30 semifinals and the title game April 4 at Detroit Mercy. The NCAA didn't give dates for the first three rounds, so the game uses the 2026 pattern (March 16-17, 20-21 and 23-24). Conference strength stands in for KenPom's league rankings and the game's power rating stands in for the NIT's averaged metrics. The College Basketball Crown (FOX Sports and AEG) runs April 1-4, 2027 in Las Vegas with eight teams: the top two non-NCAA teams from the Big Ten, Big 12 and Big East plus two wild cards, which the game takes from the ACC and SEC as in 2026. Real teams sometimes turn down these bids. In the game, only you can.</p>
   <p><b>Calendar:</b> 2026-27 game dates are ESPN's. Postseason dates follow the NCAA's 2027 schedule (Selection Sunday March 14, Opening Round March 16-17, Final Four April 3 and 5 in Detroit); later years use the same weekdays. The transfer portal runs on the NCAA's 15-day window that opens the day after the title game, with its three-day dead period.</p>
   <p><b>NBA GM link:</b> each simulated NBA Draft is saved in your browser, and NBA GM uses that class when its season reaches the same draft. 2027 uses the Gar's Scouting Report big board in both games.</p>
   <p><b>Prestige, facilities, coach ratings:</b> our estimates. National title counts are hand entered through Michigan's 2026 title.</p></div>`;

@@ -733,6 +733,7 @@ function selection(){
   G.ncaa={field, aq:[...aqSet], orGames:orGames.map(g=>({h:g.h,a:g.a,kind:g.kind,slot:g.slot,w:null,hs:0,as:0})), regions, names:["East","West","South","Midwest"], rounds:[], champ:null, seedOf:{}};
   regions.forEach(r=>r.forEach((sl,line)=>{ if(!sl) return; if(sl.t) G.ncaa.seedOf[sl.t]=line; else { G.ncaa.seedOf[sl.or.h]=line; G.ncaa.seedOf[sl.or.a]=line; } }));
   for(const t of field){ G.teams[t].apps++; }
+  postFields(R, F);
   const us=G.user;
   if(field.includes(us)) addNews("Selection Sunday: you are in as a No. "+G.ncaa.seedOf[us]+" seed"+(orSet.has(us)?" in the Opening Round.":"."));
   else addNews("Selection Sunday: you missed the 76-team field.");
@@ -1020,11 +1021,12 @@ function budBuy(k){
 /* coach achievements (March Madness 08 had recruiting and alumni challenges, 2K8 had legacy goals) */
 const ACH={win20:"Win 20 games in a season", dance:"Make the NCAA Tournament", s16:"Reach the Sweet 16", f4:"Reach the Final Four", title:"Win the national title", conf:"Win a conference tournament",
   top25:"Sign a top-25 recruit", intl:"Sign an international prospect", juco:"Sign a JUCO transfer", class10:"Sign a top-10 class", rd1:"Have a player drafted in the first round", top5:"Have a top-5 NBA Draft pick",
-  w100:"Win 100 games as a head coach", newjob:"Get hired by another school", portal4:"Land 4 transfers in one portal"};
+  w100:"Win 100 games as a head coach", newjob:"Get hired by another school", portal4:"Land 4 transfers in one portal", nit:"Win the NIT", crown:"Win the College Basketball Crown"};
 function achCheck(){
   G.ach=G.ach||{}; const a=G.ach, y=G.year, H=G.history||[]; const set=k=>{ if(!a[k]){ a[k]=y; addNews("Achievement: "+ACH[k]+"."); } };
   const last=H[H.length-1];
   if(last&&last.y===y){ const ri=RORDER.indexOf(last.ncaa); if(last.w>=20) set("win20"); if(ri>=1) set("dance"); if(ri>=RORDER.indexOf("Sweet 16")) set("s16"); if(ri>=RORDER.indexOf("Final Four")) set("f4"); if(last.ncaa==="Champion") set("title"); if(last.conf) set("conf"); if(last.cr&&last.cr<=10) set("class10"); }
+  if(last&&last.y===y){ if(last.post==="NIT champion") set("nit"); if(last.post==="Crown champion") set("crown"); }
   if(H.reduce((s,h)=>s+h.w,0)>=100) set("w100");
   if(new Set(H.map(h=>h.team)).size>1) set("newjob");
   const rh=G.recHist&&G.recHist[y]; if(rh){ if(rh.signed.some(r=>r.rk<=25&&!r.juco)) set("top25"); if(rh.signed.some(r=>r.st&&r.st.length>2)) set("intl"); if(rh.signed.some(r=>r.juco)) set("juco"); }
@@ -1043,7 +1045,7 @@ function offseason(){
   const ut=G.teams[us];
   awards();
   gradeGoals();
-  G.history.push({y:G.year, team:us, w:ut.rec.w, l:ut.rec.l, cw:ut.rec.cw, cl:ut.rec.cl, ncaa:userRoundReached(us), seed:G.ncaa&&G.ncaa.seedOf[us]||null, champ:G.ncaa&&G.ncaa.champ, conf:G.ctour&&G.ctour[ut.conf].champ===us, goals:(G.job.last||[]).filter(x=>x.ok).length, gn:(G.job.last||[]).length||3, cr:classRank(us), diff:G.diff||"medium"});
+  G.history.push({y:G.year, team:us, w:ut.rec.w, l:ut.rec.l, cw:ut.rec.cw, cl:ut.rec.cl, ncaa:userRoundReached(us), post:postResult(us), seed:G.ncaa&&G.ncaa.seedOf[us]||null, champ:G.ncaa&&G.ncaa.champ, conf:G.ctour&&G.ctour[ut.conf].champ===us, goals:(G.job.last||[]).filter(x=>x.ok).length, gn:(G.job.last||[]).length||3, cr:classRank(us), diff:G.diff||"medium"});
   for(const T of Object.values(G.teams)){
     const res=userRoundReached(T.id);
     const bump={Champion:6,"Runner-up":4,"Final Four":3,"Elite Eight":2,"Sweet 16":1.5,"Round of 32":1,"Round of 64":0.5,"Opening Round":0.2,Missed:-0.6}[res]||0;
@@ -1140,7 +1142,7 @@ function offseason(){
   if(G.recruits.length<1500) genClass(G.recruits,1500-G.recruits.length,G.recruits.length+1,G.year);
   addJuco(G.recruits, G.year);
   assignSuitors();
-  makeSchedule(); G.phase="portal"; G.prd=0; G.pvis=3; G.portalN=0; lowerTransfers(260); G.portal.forEach(id=>portalInit(G.players[id])); aiBids(); G.ncaa=null; G.ctour=null; G.visits=0; G.rp=rpWeekly(); G.polls=[];
+  makeSchedule(); G.phase="portal"; G.prd=0; G.pvis=3; G.portalN=0; lowerTransfers(260); G.portal.forEach(id=>portalInit(G.players[id])); aiBids(); G.ncaa=null; G.nit=null; G.crown=null; G.ctour=null; G.visits=0; G.rp=rpWeekly(); G.polls=[];
   const live=new Set(G.recruits.map(r=>r.id)); Object.values(G.future).forEach(L2=>L2.forEach(r=>live.add(r.id))); G.board=G.board.filter(id=>live.has(id));
   G.job.goals=[];   // the AD sets this season's goals when the portal closes and the roster is set
   log.forEach(addNews); G.year--; achCheck(); G.year++;
@@ -1369,12 +1371,110 @@ function simDay(){
   if(G.day>=G.sched.length) G.phase="ctour";
   return true;
 }
+/* ---------- NIT and College Basketball Crown ----------
+   2027 NIT (NCAA, Oct 1 2026): 24 teams, down from 32 now that the NCAA field is 76. The NCAA's First Four Out are the No. 1 seeds.
+   Exempt bids go to the top 10 conferences (one each, two for the ACC and SEC), automatic bids to regular-season champions ranked
+   125th or better, the rest are at-large. Eight first-round games, the top eight seeds wait in the second round, campus sites
+   through the semifinals (March 30), title game April 4 at Detroit Mercy. College Basketball Crown (FOX Sports and AEG): eight
+   teams in Las Vegas, April 1-4, the top two non-NCAA teams from the Big Ten, Big 12 and Big East plus two wild cards. Those
+   three leagues' teams go to the Crown, so their NIT exempt bids go unused (no Big East or Big Ten school took one in 2026). */
+const NIT_RD=["NIT First Round","NIT Second Round","NIT Quarterfinals","NIT Semifinals","NIT Championship"];
+const CROWN_RD=["Crown Quarterfinals","Crown Semifinals","Crown Championship"];
+const NIT_OFF=[[2,3],[6,7],[9,10],[16,16],[21,21]], CROWN_OFF=[[18,18],[19,19],[21,21]];   // days after Selection Sunday
+const CROWN_CONFS=["big10","big12","bige"];
+function postFields(R, F){
+  const inN=new Set(F.field), sc=i=>selScore(i,R), pr=powerRank(R);
+  const wp=i=>{ const r=G.teams[i].rec; return r.w/Math.max(1,r.w+r.l); };
+  const avail=Object.keys(G.teams).filter(i=>!inN.has(i)&&wp(i)>=0.5);   // NCAA postseason events take teams at .500 or better
+  const ffo=(F.out||[]).filter(i=>!inN.has(i)).slice(0,4), used=new Set(ffo);
+  const best=(L,n)=>L.filter(i=>!used.has(i)).sort((a,b)=>sc(b)-sc(a)).slice(0,Math.max(0,n));
+  const crown=[];
+  for(const c of CROWN_CONFS) best(avail.filter(i=>G.teams[i].conf===c),2).forEach(i=>{ crown.push(i); used.add(i); });
+  best(avail.filter(i=>G.teams[i].conf==="acc"||G.teams[i].conf==="sec"),8-crown.length).forEach(i=>{ crown.push(i); used.add(i); });   // 2026's wild cards: Oklahoma and Stanford
+  const nit=ffo.slice(), exempt=new Set();
+  const top10=Object.keys(D.confs).sort((a,b)=>(D.cstr[b]||0)-(D.cstr[a]||0)).slice(0,10).filter(c=>!CROWN_CONFS.includes(c));
+  for(const c of top10) best(avail.filter(i=>G.teams[i].conf===c),(c==="acc"||c==="sec")?2:1).forEach(i=>{ nit.push(i); used.add(i); exempt.add(i); });
+  for(const c of Object.keys(D.confs)){ const st=confStandings(c), ch=st[0]&&st[0].id; if(ch&&!inN.has(ch)&&!used.has(ch)&&wp(ch)>=0.5&&(pr[ch]||999)<=125&&nit.length<24){ nit.push(ch); used.add(ch); } }
+  best(avail.filter(i=>!CROWN_CONFS.includes(G.teams[i].conf)),24-nit.length).forEach(i=>{ nit.push(i); used.add(i); });   // Big Ten, Big 12 and Big East teams play in the Crown or stay home (none of them took an NIT bid in 2026)
+  const rest=nit.filter(i=>!ffo.includes(i)).sort((a,b)=>sc(b)-sc(a));
+  for(let k=12;k<rest.length;k++) if(exempt.has(rest[k])){ let j=11; while(j>=0&&exempt.has(rest[j])) j--; if(j>=0){ const t=rest[j]; rest[j]=rest[k]; rest[k]=t; } }   // exempt teams host their first game
+  const order=ffo.concat(rest), quads=[[],[],[],[]], seedOf={};
+  order.forEach((t,i)=>{ const line=Math.floor(i/4)+1, k=i%4, q=line%2?k:3-k; quads[q][line]=t; seedOf[t]=line; });
+  G.nit=order.length>=24?{field:order, seedOf, quads, exempt:[...exempt], names:quads.map(q=>G.teams[q[1]].sh), rounds:[], champ:null}:null;
+  const cs=crown.slice().sort((a,b)=>sc(b)-sc(a)), cseed={}; cs.forEach((t,i)=>cseed[t]=i+1);
+  G.crown=cs.length===8?{field:cs, seedOf:cseed, rounds:[], champ:null}:null;
+  const us=G.user;
+  if(G.nit&&G.nit.field.includes(us)) addNews("You're in the NIT as a No. "+G.nit.seedOf[us]+" seed"+(seedOf[us]<=2?", with a first-round bye":"")+". You can decline the bid on the Home tab before the first round.");
+  else if(G.crown&&G.crown.field.includes(us)) addNews("You're in the College Basketball Crown in Las Vegas as the No. "+cseed[us]+" seed. You can decline the bid on the Home tab before the first round.");
+}
+function nitMatchups(k){ const N=G.nit, W=(r,i)=>N.rounds[r].games[i].w;
+  if(k===0) return N.quads.flatMap(q=>[[q[4],q[5]],[q[3],q[6]]]);
+  if(k===1) return N.quads.flatMap((q,qi)=>[[q[1],W(0,qi*2)],[q[2],W(0,qi*2+1)]]);
+  if(k===2) return [0,1,2,3].map(qi=>[W(1,qi*2),W(1,qi*2+1)]);
+  if(k===3) return [[W(2,0),W(2,3)],[W(2,1),W(2,2)]];
+  return [[W(3,0),W(3,1)]]; }
+function crownMatchups(k){ const Cr=G.crown, s=Cr.field, W=(r,i)=>Cr.rounds[r].games[i].w;
+  if(k===0) return [[s[0],s[7]],[s[3],s[4]],[s[1],s[6]],[s[2],s[5]]];
+  if(k===1) return [[W(0,0),W(0,1)],[W(0,2),W(0,3)]];
+  return [[W(1,0),W(1,1)]]; }
+function playPostRound(ev){
+  const E=ev==="nit"?G.nit:G.crown; if(!E||E.champ) return;
+  const k=E.rounds.length, names=ev==="nit"?NIT_RD:CROWN_RD, off=(ev==="nit"?NIT_OFF:CROWN_OFF)[k], S=selSunday(G.year);
+  setPostDate(isoPlus(S,off[0]),isoPlus(S,off[1]));
+  const rd={name:names[k], games:[]}, last=k===names.length-1;
+  for(const [x,y] of (ev==="nit"?nitMatchups(k):crownMatchups(k))){
+    const xf=E.seedOf[x]<E.seedOf[y]||(E.seedOf[x]===E.seedOf[y]&&E.field.indexOf(x)<E.field.indexOf(y)), hi=xf?x:y, lo=xf?y:x;
+    const g=simGame({h:hi,a:lo,conf:0,tag:names[k]}, ev==="crown"||last);   // NIT games are on campus until the title game in Detroit
+    rd.games.push({a:hi,b:lo,as:g.hs,bs:g.as,w:g.hs>g.as?hi:lo,id:g.id});
+  }
+  E.rounds.push(rd);
+  const us=G.user, mine=rd.games.find(x=>x.a===us||x.b===us);
+  if(mine) addNews((mine.w===us?"You beat ":"You lost to ")+G.teams[mine.w===us?(mine.a===us?mine.b:mine.a):mine.w].sh+" "+Math.max(mine.as,mine.bs)+"-"+Math.min(mine.as,mine.bs)+" in the "+names[k]+".");
+  if(last){ E.champ=rd.games[0].w; const ru=rd.games[0].w===rd.games[0].a?rd.games[0].b:rd.games[0].a;
+    addNews(G.teams[E.champ].sh+(ev==="nit"?" won the NIT, beating "+G.teams[ru].sh+" at Detroit Mercy.":" won the College Basketball Crown in Las Vegas, beating "+G.teams[ru].sh+".")); }
+}
+// which NIT and Crown rounds are played along with each NCAA step: Opening Round, then NCAA round index
+const POST_AT={or:[["nit",0]], 1:[["nit",1]], 2:[["nit",2]], 4:[["nit",3],["crown",0],["crown",1]], 5:[["nit",4],["crown",2]]};
+function postDue(key){ return (POST_AT[key]||[]).filter(([ev,k])=>{ const E=ev==="nit"?G.nit:G.crown; return E&&!E.champ&&E.rounds.length===k; }); }
+function userInPost(ev,k){ const E=ev==="nit"?G.nit:G.crown; if(!E||E.rounds.length!==k) return false; return (ev==="nit"?nitMatchups(k):crownMatchups(k)).some(m=>m.includes(G.user)); }
+// plays the NIT and Crown rounds due before this NCAA step; stops after one of your games if more of your games come later in the same step, so each one can be watched live
+function playPostAt(key){
+  for(const [ev,k] of (POST_AT[key]||[])){
+    const E=ev==="nit"?G.nit:G.crown; if(!E||E.champ||E.rounds.length!==k) continue;
+    const mine=userInPost(ev,k); playPostRound(ev);
+    if(mine&&(POST_AT[key]||[]).some(([e2,k2])=>userInPost(e2,k2))) return false;
+  }
+  return true;
+}
+function userPostNext(){ const key=G.phase==="or"?"or":(G.phase==="ncaa"&&G.ncaa?G.ncaa.rounds.length:null); if(key==null) return null; for(const [ev,k] of postDue(key)) if(userInPost(ev,k)) return (ev==="nit"?NIT_RD:CROWN_RD)[k]; return null; }
+function postResult(tid){
+  for(const [E,lab,nm] of [[G.nit,"NIT",["first round","second round","quarterfinals","semifinals","runner-up"]],[G.crown,"Crown",["quarterfinals","semifinals","runner-up"]]]){
+    if(!E||!E.field.includes(tid)) continue; if(E.champ===tid) return lab+" champion";
+    let last=-1; E.rounds.forEach((rd,k)=>{ if(rd.games.some(x=>x.a===tid||x.b===tid)) last=k; });
+    return last<0?lab:lab+" "+nm[last];
+  }
+  return null;
+}
+function canDeclinePost(){ const us=G.user; for(const E of [G.nit,G.crown]) if(E&&E.field.includes(us)&&!E.rounds.length) return true; return false; }
+function declinePost(){
+  const us=G.user;
+  for(const ev of ["nit","crown"]){ const E=ev==="nit"?G.nit:G.crown; if(!E||!E.field.includes(us)||E.rounds.length) continue;
+    const R=power(), wp=i=>{ const r=G.teams[i].rec; return r.w/Math.max(1,r.w+r.l); };
+    const taken=new Set([...(G.ncaa?G.ncaa.field:[]),...(G.nit?G.nit.field:[]),...(G.crown?G.crown.field:[])]);
+    const sub=Object.keys(G.teams).filter(i=>!taken.has(i)&&wp(i)>=0.5&&(ev==="nit"||CROWN_CONFS.includes(G.teams[i].conf)||G.teams[i].conf==="acc"||G.teams[i].conf==="sec")).sort((a,b)=>selScore(b,R)-selScore(a,R))[0];
+    if(!sub) return "No team is left to take your place.";
+    E.field[E.field.indexOf(us)]=sub; E.seedOf[sub]=E.seedOf[us]; delete E.seedOf[us];
+    if(E.quads) E.quads.forEach(q=>q.forEach((t,l)=>{ if(t===us) q[l]=sub; })); if(E.names) E.names=E.quads.map(q=>G.teams[q[1]].sh);
+    addNews("You declined the "+(ev==="nit"?"NIT":"College Basketball Crown")+" bid. "+G.teams[sub].sh+" takes your place."); save(); return "";
+  }
+  return "You don't have a bid to decline.";
+}
 function advance(){
   if(G.phase==="pre"||G.phase==="reg"){ while(simDay()){} }
   else if(G.phase==="ctour"){ if(confRound()) G.phase="sel"; }
   else if(G.phase==="sel"){ selection(); G.phase="or"; }
-  else if(G.phase==="or"){ playOpeningRound(); G.phase="ncaa"; }
-  else if(G.phase==="ncaa"){ playRound(); if(G.ncaa.champ) G.phase="post"; }
+  else if(G.phase==="or"){ if(playPostAt("or")){ playOpeningRound(); G.phase="ncaa"; } }
+  else if(G.phase==="ncaa"){ if(playPostAt(G.ncaa.rounds.length)){ playRound(); if(G.ncaa.champ) G.phase="post"; } }
   else if(G.phase==="post"){ runDraft(); G.phase="draft"; }
   else if(G.phase==="draft"){ offseason(); }
   else if(G.phase==="portal"){ if(G.job.fired) return; if((G.prd||0)<PROUNDS-1){ portalRound(); } else { closePortal(); G.phase="pre"; addNews("Portal closed. Preseason begins."); } }
@@ -1387,8 +1487,8 @@ function userHasNext(){
   const post=(G.teams[G.user].games||[]).filter(x=>x.y===G.year&&x.tag);
   const lostConf=post.some(x=>/tournament/.test(x.tag)&&x.us<x.them), lostN=post.some(x=>!/tournament/.test(x.tag)&&x.us<x.them);
   if(G.phase==="ctour") return !lostConf && (!G.ctour || !!(G.ctour[G.teams[G.user].conf]&&G.ctour[G.teams[G.user].conf].alive.includes(G.user)));
-  if(G.phase==="or") return !!(G.ncaa&&G.ncaa.orGames.some(q=>q.h===G.user||q.a===G.user));
-  if(G.phase==="ncaa") return !!(G.ncaa&&JSON.stringify(G.ncaa.field).includes('"'+G.user+'"')) && !lostN;
+  if(G.phase==="or") return !!(G.ncaa&&G.ncaa.orGames.some(q=>q.h===G.user||q.a===G.user)) || postDue("or").some(([e,k])=>userInPost(e,k));
+  if(G.phase==="ncaa") return (!!(G.ncaa&&JSON.stringify(G.ncaa.field).includes('"'+G.user+'"')) && !lostN) || postDue(G.ncaa.rounds.length).some(([e,k])=>userInPost(e,k));
   return false;
 }
 function playToNextGame(){
@@ -1447,7 +1547,7 @@ async function idbSet(k,v){ try{ const db=await idb(); await new Promise((res,re
 async function idbGet(k){ try{ const db=await idb(); const v=await new Promise((res,rej)=>{ const r=db.transaction("s").objectStore("s").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); if(v) return v; }catch(e){} try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function tune(curve,sd){ if(curve) EMC=curve; if(sd) SD_GAME=sd; emCache=null; }
 
-window.CBB = {awardRace, awardScore, redshirt, canRedshirt, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
+window.CBB = {awardRace, awardScore, redshirt, canRedshirt, userPostNext, postResult, declinePost, canDeclinePost, nitMatchups, crownMatchups, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
   power, poll, confStandings, teamRating, depth, space, nextSpace, payroll, money, tn, marketValue, playerValue, interestRank, userRoundReached, ORDER,
   appeal, needAt, em, grades, letter, stage, inList, dealbreakerFails, archetype, badges, classRank, tourneyOdds, winP, findRecruit, tune,
   setPractice:(p)=>{ G.practice=p; save(); }, setTac:(k,v)=>{ G.tac=Object.assign({},tacOf(G.teams[G.user])); G.tac[k]=v; save(); }, staffPlan:()=>{ G.tac=null; save(); }, tacOf, teamProfile, aiTactics:(T)=>aiTactics(T,G.tacTbl), planEdge, setAuto:(v)=>{ G.autoRec=v?1:0; assignSuitors(); save(); }};
