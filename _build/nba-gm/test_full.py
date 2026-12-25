@@ -61,8 +61,8 @@ def run(diff, b):
             u = ev(f"(()=>{{ const p = {js}; return p ? p.uid : null; }})()")
             if u: ev(f"VIEWPLAYER='{u}'; render()"); scan(f"{tag}/player")
         ev("VIEWPLAYER=null; render()")
-        bx = ev("(()=>{ const g = STATE.schedule.filter(g=>g.played && g.result && g.result.box).slice(-1)[0]; return g ? g.id : null; })()")
-        if bx: ev(f"VIEWBOX='{bx}'; render()"); scan(f"{tag}/boxscore"); ev("VIEWBOX=null; render()")
+        ev("NAV='dashboard'; VIEWPLAYER=null; render()")
+        if ev("(()=>{ const b = document.querySelector('[data-boxid]'); if(b){ b.click(); return !!VIEWBOX; } return false; })()"): scan(f"{tag}/boxscore"); ev("VIEWBOX=null; render()")
         return len(names)
     def user_wins():
         return ev(f"(t=>t.wins+'-'+t.losses)(STATE.teams.find(t=>t.key===STATE.userTeam))")
