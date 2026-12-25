@@ -247,7 +247,7 @@ window.newGame = function(){
   const r = __newGame12.apply(this, arguments);
   if(STATE){
     // the roster data kept 2025-26 rookie-scale flags: the 2022 class and anyone with an extension already signed are on second contracts
-    STATE.players.forEach(p=>{ if(p.rookie_scale && ((p.yos||0) >= 4 || (p.yos||0) + (p.years_remaining||0) > 4)) p.rookie_scale = false; });
+    fixRookieFlags(); STATE.fix11 = 1;
     taxYears('BOS');
     // teams can carry three two-way players; the data guesses a few extra, so the lowest-rated extras go to free agency
     STATE.teams.forEach(t=>{ const tw = rosterOf(t.key).filter(p=>p.two_way).sort((a,b)=>b.ovr-a.ovr); tw.slice(3).forEach(p=>{ p.team = null; p.two_way = false; p.lastTeam = t.key; p.salary = minSalary(p.yos||0); p.years_remaining = 0; }); });
@@ -383,3 +383,53 @@ window.rolloverToNextSeason = function(){
   try { STATE.lastDumps = cpuSalaryDumps(); fadeRivalries(); trimRetired(); } catch(e){ console.warn('offseason cleanup', e); }
   return r;
 };
+
+// Bird rights raises: re-signing your own free agent allows raises of up to 8% a year (5% for everyone else)
+const __sign12c = window.signFreeAgent;
+window.signFreeAgent = function(p, tk, salary, years){
+  const bird = p && tk && !p.team && (years||1) > 1 && offerRoute(tk, p, salary).kind === 'bird';
+  const r = __sign12c.apply(this, arguments);
+  if(bird && p.team === tk){ p.ladderR = Array.from({length: years-1}, (_, k)=>Math.round(Math.pow(1.08, k+1)*10000)/10000); p.ladderSal = p.salary; }
+  return r;
+};
+
+// CPU teams keep a good share of their own free agents before the market opens (about half of real free agents
+// re-sign where they played). Without this, most CPU free agents hit an open market with too little cap room and
+// MLE money to go around, and players worth $20M+ were signing for the minimum.
+function cpuReSignOwn(){
+  if(!STATE || STATE.phase!=='freeagency') return 0;
+  let n = 0;
+  withTiers(()=>{
+    STATE.teams.map(t=>t.key).filter(k=>!isHuman(k)).forEach(tk=>{
+      freeAgentPool().filter(p=>p.lastTeam===tk && !p.retired && !p.two_way && !activeRFA(p) && !(p.age>=36 && ovr2k(p)<80))
+        .sort((a,b)=>ovr2k(b)-ovr2k(a)).forEach(p=>{
+          if(standardCount(tk) >= 14) return;
+          const ask = Math.round(faDemand(p, tk)/50000)*50000, rank = slotRank(tk, p);
+          if(ask <= minSalary(p.yos||0)*1.05) return;   // minimum guys go to the market
+          const r = offerRoute(tk, p, ask); if(!r.ok || r.kind!=='bird' || !cpuTaxOK(tk, p, ask)) return;
+          const want = rank <= 3 ? 0.8 : rank <= 6 ? 0.6 : rank <= 9 ? 0.35 : 0.15;
+          const stay = clamp(want + ((p.morale ?? 60) - 60)/200 - (isMaxFA(p) ? 0.25 : 0), 0.05, 0.9);
+          if(Math.random() > stay) return;
+          const maxY = typeof rules==='function' ? rules().maxYears : 5;
+          const years = Math.min(p.age<=26 ? randInt(3,5) : p.age<=30 ? randInt(3,4) : p.age<=33 ? randInt(2,3) : randInt(1,2), maxY);
+          // teams pay a premium to keep their own: over the cap they can't replace him in free agency
+          const prem = rank <= 6 ? 1.05 + Math.random()*0.12 : 1 + Math.random()*0.08;
+          signFreeAgent(p, tk, Math.min(Math.round(ask*prem/50000)*50000, maxSalaryFor(p, tk)), years);
+          if(p.team===tk) n++;
+        });
+    });
+  });
+  if(n) logNews(`${n} free agents re-signed with their own teams before the market opened.`);
+  return n;
+}
+const __beginFA12c = window.beginFreeAgency;
+window.beginFreeAgency = function(){ const r = __beginFA12c.apply(this, arguments); try { STATE.lastReSigned = cpuReSignOwn(); } catch(e){ console.warn('re-sign pass', e); } return r; };
+
+// Toasts used to clear with a full redraw 3-4 seconds later, which could wipe whatever you had open by then
+// (a signing window, a half-typed offer). Now the toast just disappears.
+function hideToast(){ TOAST = null; document.querySelectorAll('.toast').forEach(t=>t.remove()); }
+window.showToast = function(msg){ TOAST = msg; render(); setTimeout(()=>{ if(TOAST===msg) hideToast(); }, 3200); };
+
+// older saves: clear the stale rookie-scale flags once (same rule as new leagues)
+function fixRookieFlags(){ STATE.players.forEach(p=>{ if(p.rookie_scale && ((p.yos||0) >= 4 || (p.yos||0) + (p.years_remaining||0) > 4)) p.rookie_scale = false; }); }
+(window.AFTER_RENDER_HOOKS ||= []).push(()=>{ if(STATE && STATE.players && !STATE.fix11){ STATE.fix11 = 1; fixRookieFlags(); } });

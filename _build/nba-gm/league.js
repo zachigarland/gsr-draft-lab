@@ -375,7 +375,7 @@ function offerExtension(p, years){
   const cur = p.years_remaining||1, base = p.salary||ask;
   const ratios = [];
   for(let y=1; y<cur; y++) ratios.push(projectedSalary(p, y)/base);
-  for(let k=0; k<years; k++) ratios.push(ask*Math.pow(1.05,k)/base);
+  for(let k=0; k<years; k++) ratios.push(ask*Math.pow(1.08,k)/base);   // extensions carry Bird raises (up to 8% a year)
   p.ladderR = ratios.map(r=>Math.round(r*10000)/10000); p.ladderSal = p.salary;
   p.years_remaining = cur + years;
   p.options = (p.options||[]).filter(o=>o.y<cur);

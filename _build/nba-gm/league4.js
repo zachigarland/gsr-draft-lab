@@ -118,7 +118,7 @@ function cupTick(){
     if(f.winner===STATE.userTeam){ cupToast('You won the NBA Cup.'); rosterOf(STATE.userTeam).forEach(p=>p.morale = clamp((p.morale??70)+5,0,100)); }
   }
 }
-function cupToast(msg){ TOAST = msg; setTimeout(()=>{ if(TOAST===msg){ TOAST = null; render(); } }, 4000); }
+function cupToast(msg){ TOAST = msg; setTimeout(()=>{ if(TOAST===msg) hideToast(); }, 4000); }
 function renderCup(){
   const c = STATE.cup;
   const hist = (STATE.cupHistory||[]).slice().reverse();

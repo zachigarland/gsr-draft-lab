@@ -105,16 +105,21 @@ def update_players(players):
     # Dec 25, 2026: players waived and signed elsewhere show their old contract under both teams on the
     # league contracts page, so the rule above treated them as traded. Their new deals come from the
     # Basketball Reference team pages (LAC, POR, PHI); the rest are worked out from BBRef team totals.
-    FIXES = {"Bradley Beal": ("LAC", 6424800, 1, ""), "Damian Lillard": ("POR", 13398800, 2, "1p"),
-             "Kentavious Caldwell-Pope": ("PHI", 2449421, 1, ""), "Klay Thompson": ("MIA", 5560000, 1, ""),
-             "Kevin Porter Jr.": ("ORL", 2422000, 1, "")}
-    for name, (team, sal, yrs, opt) in FIXES.items():
+    # Dec 25, 2026: players waived and signed elsewhere show their old contract under both teams on the
+    # league contracts page, so the rule above treated them as traded. Their new deals and the old teams'
+    # dead money come from the Basketball Reference team contract pages (Dec 25).
+    FIXES = {"Bradley Beal": ("LAC", 6424800, 1, "", None), "Damian Lillard": ("POR", 13398800, 2, "1p", None),
+             "Kentavious Caldwell-Pope": ("PHI", 2449421, 1, "", None), "Klay Thompson": ("MIA", 5600000, 2, "", 5880000),
+             "Kevin Porter Jr.": ("ORL", 2431769, 2, "", 3450720), "Olivier-Maxence Prosper": ("MEM", 2497812, 1, "", None)}
+    for name, (team, sal, yrs, opt, nxt) in FIXES.items():
         p = by.get(nz(name))
         if p and p.get("team") == team:
             p["salary"] = sal; p["years_remaining"] = yrs; p["options"] = parse_opts(opt); report.setdefault("fixed", []).append(name)
+            p.pop("ladderR", None); p.pop("ladderSal", None)
+            if nxt: p["ladderR"] = [round(nxt/sal, 4)]; p["ladderSal"] = sal
     dead += [{"team": t, "name": n, "sal": a, "yrs": y} for t, n, a, y in [
-        ("PHO", "Bradley Beal", 19400000, 4), ("MIL", "Damian Lillard", 22500000, 4), ("MEM", "Kentavious Caldwell-Pope", 19000000, 1),
-        ("DAL", "Klay Thompson", 9700000, 1), ("MIL", "Kevin Porter Jr.", 6800000, 1)]]
+        ("PHO", "Bradley Beal", 19383010, 4), ("MIL", "Damian Lillard", 22516603, 4), ("MEM", "Kentavious Caldwell-Pope", 17744971, 1),
+        ("DAL", "Klay Thompson", 7660317, 1), ("MIL", "Kevin Porter Jr.", 5390700, 1), ("DAL", "Olivier-Maxence Prosper", 1002360, 2)]]
     dead_money = [{"team": r["team"], "name": r["name"], "amount": r["sal"], "years": max(1, r["yrs"])}
                   for r in dead if r["sal"] > 0]
     return players, dead_money, report

@@ -107,7 +107,7 @@ function playNextGame(){
   if(g && g.result && rec()!==before){
     const home = g.home===STATE.userTeam, us = home ? g.result.hScore : g.result.aScore, them = home ? g.result.aScore : g.result.hScore;
     const opp = home ? g.away : g.home;
-    TOAST = `${us>them?'W':'L'} ${us}-${them} ${home?'vs':'at'} ${teamInfo(opp).abbr}`; setTimeout(()=>{ TOAST=null; render(); }, 3500);
+    TOAST = `${us>them?'W':'L'} ${us}-${them} ${home?'vs':'at'} ${teamInfo(opp).abbr}`; const tmsg = TOAST; setTimeout(()=>{ if(TOAST===tmsg) hideToast(); }, 3500);
   }
   saveGame(); render();
 }
@@ -269,7 +269,10 @@ function cpuMakeOffers(){
     if(!pick) return;
     const d = faDemand(pick, tk), r = offerRoute(tk, pick, d);
     const pay = teamSalaryTotal(tk), bump = pay < CBA.FLOOR ? 1.15 : (CBA.CAP - pay) > CBA.CAP*0.25 ? 1.06 : 1;   // they'd pay the floor shortfall anyway
-    const salary = r.kind==='min' ? minSalary(pick.yos||0) : Math.round(d*bump*(0.95+Math.random()*0.15)/50000)*50000;
+    // bidding war: a team that wants a player others already bid on tops the best offer, up to a quarter over his ask
+    const rival = Math.max(0, ...faOffers(pick.uid).filter(o=>o.team!==tk).map(o=>o.salary));
+    const top = Math.min(d*1.25, typeof maxSalaryFor==='function' ? maxSalaryFor(pick, tk) : Infinity);
+    const salary = r.kind==='min' ? minSalary(pick.yos||0) : Math.round(Math.min(top, Math.max(d*bump*(0.95+Math.random()*0.15), rival ? rival*(1.02+Math.random()*0.06) : 0))/50000)*50000;
     const r2 = offerRoute(tk, pick, salary);
     if(!r2.ok) return;
     const maxY = typeof rules==='function' ? rules().maxYears : 5;   // 5 years only when re-signing with Bird rights

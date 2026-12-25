@@ -45,7 +45,7 @@ def run(diff, b):
             if ev("!!document.querySelector('#flowModalBg')") and not sel.startswith('[data-flowbtn') and not sel.startswith('[data-signroute') and not ev(f"!!document.querySelector('#flowModalBg {sel.split(',')[0]}')"): clr()
             pg.click(sel, timeout=5000); pg.wait_for_timeout(60); return True
         except Exception as e:
-            flag(f"{tag}: click {sel} failed {str(e)[:80]} | modal: " + str(ev("JSON.stringify({t:(document.querySelector('#flowTitle')||{}).textContent||null, fe:STATE && STATE.flowEvent && STATE.flowEvent.title, body:((document.querySelector('#flowModalBg')||{}).innerText||'').slice(0,200)})"))); return False
+            flag(f"{tag}: click {sel} failed {str(e)[:900]} | flowlog: " + str(ev("JSON.stringify((window.__flowLog||[]).slice(-6))")) + " | modal: " + str(ev("JSON.stringify({t:(document.querySelector('#flowTitle')||{}).textContent||null, fe:STATE && STATE.flowEvent && STATE.flowEvent.title, body:((document.querySelector('#flowModalBg')||{}).innerText||'').slice(0,200)})"))); return False
     def crawl(tag):
         clr()
         n = ev("document.querySelectorAll('.navbtn').length")
@@ -97,6 +97,7 @@ def run(diff, b):
     if pr: pr.click()
     scan("gameplan")
     # trade through the target finder and the trade machine
+    ev("window.__flowLog=[]; if(!window.__rfw){ window.__rfw=1; const __rf = window.renderFlowModal; window.renderFlowModal = function(){ const h = __rf.apply(this, arguments); if(h){ window.__flowLog.push({t: STATE.flowEvent && STATE.flowEvent.title, day: STATE.day, nav: NAV, at: Date.now()%100000, stack: (new Error().stack||'').split('\\n').slice(2,7).join(' | ')}); if(window.__flowLog.length>30) window.__flowLog.shift(); } return h; }; }")
     ev("NAV='tradefinder'; render()")
     tgt = ev("""(()=>{ const c = STATE.players.filter(p=>p.team && p.team!==STATE.userTeam && !p.two_way && ovr2k(p)>=72 && ovr2k(p)<=78).sort((a,b)=>a.salary-b.salary); for(const p of c.slice(0,25)){ if(findTradesForTarget(p.uid).length) return p.uid; } return null; })()""")
     traded = False

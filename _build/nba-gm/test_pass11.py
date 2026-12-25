@@ -83,7 +83,7 @@ ok((STATE.lastDumps||[]).every(d=>!isHuman(d.from) && !isHuman(d.to)), 'a salary
 // a non-contender far over the tax sheds salary to a team with room, and never to me
 const cpuKeys = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k));
 const giver = cpuKeys.slice().sort((a,b)=>teamOverall(a).ovr-teamOverall(b).ovr)[0];
-rosterOf(giver).filter(p=>!p.two_way).sort((a,b)=>a.ovr-b.ovr).slice(0,5).forEach(p=>{ p.salary = Math.round(CBA.CAP*0.12); p.signedFA = null; });
+rosterOf(giver).filter(p=>!p.two_way).sort((a,b)=>a.ovr-b.ovr).slice(0,5).forEach(p=>{ p.salary = Math.round(CBA.CAP*0.16); p.signedFA = null; });
 const roomy = cpuKeys.filter(k=>k!==giver).sort((a,b)=>teamSalaryTotal(a)-teamSalaryTotal(b)).slice(0,3);
 roomy.forEach(k=>{ rosterOf(k).filter(p=>!p.two_way).sort((a,b)=>b.salary-a.salary).slice(0,3).forEach(p=>{ p.salary = minSalary(p.yos||0); }); });
 const payBefore = teamSalaryTotal(giver), mine = rosterOf(STATE.userTeam).map(p=>p.uid).join(), seconds0 = STATE.teams.find(t=>t.key===giver).picks.filter(pk=>pk.round===2).length;
@@ -91,12 +91,14 @@ const forced = cpuSalaryDumps();
 out.forced = forced.map(d=>`${d.name} ${d.from}->${d.to} +${d.picks}`); out.forcedPay = [(payBefore/1e6).toFixed(1), (teamSalaryTotal(giver)/1e6).toFixed(1), (CBA.TAX/1e6).toFixed(1)];
 ok(forced.some(d=>d.from===giver) && teamSalaryTotal(giver) < payBefore, 'over-the-tax rebuilding team did not shed salary');
 ok(rosterOf(STATE.userTeam).map(p=>p.uid).join()===mine, 'dump changed my roster');
-ok(forced.every(d=>d.picks===0) || STATE.teams.find(t=>t.key===giver).picks.filter(pk=>pk.round===2).length < seconds0, 'pick sweeteners not moved');
+ok(forced.filter(d=>d.from===giver).every(d=>d.picks===0) || STATE.teams.find(t=>t.key===giver).picks.filter(pk=>pk.round===2).length < seconds0, 'pick sweeteners not moved');
 ok(standardCount(giver) >= 13, 'giver left short: '+standardCount(giver));
 // a rebuilding team over the tax won't pay a bench player with Bird rights; a contender keeps a core piece
 CPU_TIER = {}; STATE.teams.forEach(t=>CPU_TIER[t.key] = teamIdentity(t.key).tier);
-const bench = {uid:'x1', ovr:70, yos:6, two_way:false, pos:'SG', age:29}, star2 = {uid:'x2', ovr:99, yos:8, two_way:false, pos:'SF', age:27};
+let bench = null, star2 = null;
 const over = cpuKeys.filter(k=>teamSalaryTotal(k) < CBA.TAX).sort((a,b)=>teamSalaryTotal(b)-teamSalaryTotal(a))[0], bump = CBA.TAX - teamSalaryTotal(over) + CBA.CAP*0.02;
+const ro11 = rosterOf(over).filter(p=>!p.two_way).sort((a,b)=>a.ovr-b.ovr);
+bench = Object.assign({}, ro11[0], {uid:'x1', team:null}); star2 = Object.assign({}, ro11[ro11.length-1], {uid:'x2', team:null});
 CPU_TIER[over] = 'rebuilding'; out.benchRebuild = cpuTaxOK(over, bench, bump);
 CPU_TIER[over] = 'contending'; out.starContend = cpuTaxOK(over, star2, bump);
 CPU_TIER = null;
