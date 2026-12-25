@@ -15,7 +15,7 @@ try:
     pg.goto("http://localhost:8765/cbb-gm/"); pg.wait_for_selector(".tcard")
     pg.fill("#pq","Ohio State"); pg.click(".tcard"); pg.wait_for_selector(".bar")
     pg.screenshot(path="/tmp/cbb_home.png")
-    for tab in ["roster","sched","rank","conf","recruit","portal","nil","bracket","draft","teams","program","hist","home"]:
+    for tab in ["roster","sched","rank","stats","conf","recruit","portal","nil","bracket","draft","teams","program","hist","home"]:
       pg.click(f'[data-tab="{tab}"]'); pg.wait_for_timeout(150)
     # recruiting actions on first recruits
     pg.click('[data-tab="recruit"]')

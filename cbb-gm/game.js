@@ -80,7 +80,7 @@ function newGame(tid, diff){
   for(const r of D.recruits){
     const ro=Math.round(recOvr(r.rk));   // real recruits get the same rating for their rank as generated ones
     const R=mkRecruit({n:r.n, pos:r.pos, st:r.st, h:r.h, ovr:ro, pot:r.pot+ro-r.ovr, rk:r.rk, real:true, stat:r.t?r.stat:"open", commit:r.t||null, yr:2027});
-    if(R.commit){ R.interest[R.commit]=70; G.teams[R.commit].commits.push({id:R.id,pos:R.pos,ovr:R.ovr}); R.deal=+(R.ask*0.9).toFixed(3); G.teams[R.commit].pledged=(G.teams[R.commit].pledged||0)+R.deal; }
+    if(R.commit){ R.interest[R.commit]=70; G.teams[R.commit].commits.push({id:R.id,pos:R.pos,ovr:R.ovr,rk:R.rk}); R.deal=+(R.ask*0.9).toFixed(3); G.teams[R.commit].pledged=(G.teams[R.commit].pledged||0)+R.deal; }
     G.recruits.push(R);
   }
   genClass(G.recruits, 1500, 101, 2027); addJuco(G.recruits, 2027);
@@ -162,7 +162,26 @@ function nextSpace(T){
 }
 
 /* ---------- rotation and minutes ---------- */
-function healthy(T){ return T.roster.map(id=>G.players[id]).filter(p=>!p.inj); }
+function healthy(T){ const ps=T.roster.map(id=>G.players[id]).filter(p=>!p.inj); const av=ps.filter(p=>!p.rs); return av.length>=8?av:ps; }   // injured and redshirting players don't play (a team down to 7 burns its redshirts)
+/* redshirts: a player who has not played this season can sit it out, keep his year of eligibility and grow a little extra (once a career) */
+function canRedshirt(P){ const T=G.teams[P.tid]; return !!T && (G.phase==="pre"||G.phase==="reg") && !P.st.gp && !P.rsUsed && P.cls!=="GR"; }
+function redshirt(pid, on){
+  const P=G.players[pid]; if(!P||P.tid!==G.user) return "Not your player.";
+  if(!on){ if(!P.rs) return ""; if(P.st.gp) return "He has already played this season."; P.rs=0; return ""; }
+  if(!canRedshirt(P)) return P.rsUsed?"He has already used his redshirt year.":P.st.gp?"He has already played this season, so it's too late to redshirt him.":"Redshirts are set before or during the regular season.";
+  const T=G.teams[G.user]; const rsN=T.roster.filter(id=>G.players[id]&&G.players[id].rs).length;
+  if(rsN>=3) return "Most programs redshirt at most 3 players a year.";
+  if(healthy(T).length<=9) return "You need at least 9 players available to play.";
+  P.rs=1; return "";
+}
+function aiRedshirts(){
+  for(const T of Object.values(G.teams)){
+    if(T.id===G.user||T.roster.length<14) continue;
+    const ps=T.roster.map(id=>G.players[id]).filter(Boolean).sort((a,b)=>b.ovr-a.ovr);
+    const c=ps.slice(11).filter(p=>p.cls==="FR"&&!p.rsUsed&&p.pot-p.ovr>=8);
+    if(c.length&&rnd()<0.3) pick(c).rs=1;
+  }
+}
 function depth(T){ return T.roster.map(id=>G.players[id]).sort((a,b)=>(a.inj?1:0)-(b.inj?1:0) || b.ovr-a.ovr); }
 const GUARD=p=>p.pos==="PG"||p.pos==="SG", WING=p=>p.pos==="SG"||p.pos==="SF"||p.pos==="PF", BIG=p=>p.pos==="C"||p.pos==="PF";
 function rotation(T){
@@ -171,7 +190,7 @@ function rotation(T){
   const user = T.id===G.user && G.rot && G.rot.on;
   let starters=[];
   if(T.id===G.user && G.depth){
-    const ok=id=>{ const p=G.players[id]; return p&&p.tid===T.id&&!p.inj; };
+    const ok=id=>{ const p=G.players[id]; return p&&p.tid===T.id&&!p.inj&&!p.rs; };
     const used=new Set();
     for(const pos of POS){ const c=(G.depth[pos]||[]).find(id=>ok(id)&&!used.has(id)); if(c){ used.add(c); starters.push(G.players[c]); } }
     const benchOrder=[];
@@ -334,7 +353,7 @@ function box(T, pts, tac, opp, ot){
   r.forEach((x,i)=>{
     const p=x.p, s=p.st; const m=Math.max(0,x.m*fm+gauss()*2.5); if(m<=0.5) return; const pa=AA(p);
     const b0=[s.pts,s.reb,s.ast,s.stl,s.blk,s.tov,s.fgm,s.fga,s.tpm,s.tpa,s.ftm,s.fta];
-    s.gp++; if(x.st) s.gs++; s.min+=m;
+    s.gp++; if(x.st) s.gs++; s.min+=m; if(p.rs) p.rs=0;   // playing in a game uses up the redshirt
     const tf=(tac.def==="press"?1.35:1)*(tac.pace==="fast"?1.15:tac.pace==="slow"?0.9:1)*(tac.reb==="crash"?1.08:1);
     p.fat=clamp((p.fat||0)+Math.max(0,m-28)*0.6*(1.15-p.a[A.sta]/400)*tf+(tf>1.1?m*0.05:0),0,100);   // wear and tear
     const sh = pts*use[i]/tot;
@@ -510,7 +529,7 @@ function assignSuitors(){
   for(const r of G.recruits){
     if(r.stat==="signed") continue;
     // recruit rank to team rank: below the top 300 it is proportional; above it the curve flattens, so top-100 recruits spread over about 70 schools (ESPN 2027 class: 67)
-    const tr=r.rk>=300 ? r.rk*365/1500*0.85 : 3+59*Math.pow(r.rk/300,0.6);
+    const tr=r.rk>=300 ? r.rk*365/1500*0.85 : 5+57*Math.pow(r.rk/300,0.45);
     const pool=[];
     const wd=r.rk<=300?0.45:0.18, lo=r.rk<=300?-1.6:-0.9, hi=r.rk<=300?1.6:1.2;   // top-300 recruits draw a wider range of schools
     ranked.forEach((x,i)=>{ const d=Math.log((i+1)/tr); if(d>lo&&d<hi) pool.push([x[0], Math.exp(-d*d/wd)]); });
@@ -549,7 +568,7 @@ function weeklyRecruiting(){
       if(!inList(r,tid)) continue;
       if(tid===G.user){ if(!G.autoRec) continue; if(G.board.includes(r.id)) continue; }
       const aiOffer = nextSpace(t)>r.ask*0.5 ? r.ask*(0.7+rnd()*0.5) : 0;
-      r.interest[tid]=(r.interest[tid]||0)+appeal(t,r,aiOffer)*(r.rk<=150?0.06:0.05)*(0.7+rnd()*0.6)*(tid===G.user?DF().rec:1);
+      r.interest[tid]=(r.interest[tid]||0)+appeal(t,r,aiOffer)*(r.rk<=150?0.06:0.05)*(0.7+rnd()*0.6)*(tid===G.user?DF().rec:staffFocus(t,r));
       if(aiOffer){ r.ai=r.ai||{}; r.ai[tid]=aiOffer; }
     }
     if(G.board.includes(r.id) && inList(r,G.user)) r.interest[G.user]=(r.interest[G.user]||0)+appeal(user,r,r.offer)*0.035*(0.8+rnd()*0.4)*DF().rec;
@@ -569,11 +588,14 @@ function weeklyRecruiting(){
     }
   }
 }
+// a staff that already has two or three top-100 commits moves its time to other targets (ESPN 2027: no school has more than 4 of the top 100)
+function topCommits(T){ return T.commits.filter(c=>(c.rk||999)<=100).length; }
+function staffFocus(T,r){ return r.rk<=100 ? [1,0.85,0.6,0.35,0.2][Math.min(4,topCommits(T))] : 1; }
 function commitTo(r, tid, flip, from){
   const T=G.teams[tid]; r.stat="committed"; r.commit=tid;
   const amt = tid===G.user ? r.offer : ((r.ai&&r.ai[tid])||Math.min(r.ask*0.6, Math.max(0,nextSpace(T)*0.3)));
   r.deal=+(amt||0).toFixed(3); T.pledged=(T.pledged||0)+r.deal;
-  T.commits.push({id:r.id,pos:r.pos,ovr:r.ovr});
+  T.commits.push({id:r.id,pos:r.pos,ovr:r.ovr,rk:r.rk});
   if(tid===G.user) addNews((flip?"FLIP: ":"")+r.n+" ("+r.pos+", GFO "+r.ovr+") committed to you"+(r.deal?" for "+money(r.deal):"")+".");
   else if(from===G.user) addNews(r.n+" flipped from you to "+tn(tid)+".");
   else {
@@ -867,9 +889,16 @@ function classRankings(list){
 }
 
 /* ---------- awards ---------- */
+function awardScore(p){ const s=p.st, g=Math.max(1,s.gp); const T=G.teams[p.tid]; return (s.pts+1.2*s.reb+1.5*s.ast+2*s.stl+2*s.blk-s.tov-0.4*(s.fga-s.fgm))/g + (T.rec.str||0)*0.25 + T.rec.w/Math.max(1,T.rec.w+T.rec.l)*6; }
+// the award races as they stand today: same score as the season awards, among players in at least half of their team's games
+function awardRace(n){
+  const ps=Object.values(G.players).filter(p=>{ if(!p.tid||!p.st.gp) return false; const T=G.teams[p.tid]; return p.st.gp>=Math.max(1,Math.floor((T.rec.w+T.rec.l)*0.5)); });
+  ps.sort((a,b)=>awardScore(b)-awardScore(a));
+  return {poy:ps.slice(0,n||10), froy:ps.filter(p=>p.cls==="FR").slice(0,Math.max(5,Math.round((n||10)/2)))};
+}
 function awards(){
   const ps=Object.values(G.players).filter(p=>p.tid&&p.st.gp>=15);
-  const score=p=>{ const s=p.st, g=s.gp; const T=G.teams[p.tid]; return (s.pts+1.2*s.reb+1.5*s.ast+2*s.stl+2*s.blk-s.tov-0.4*(s.fga-s.fgm))/g + (T.rec.str||0)*0.25 + T.rec.w/Math.max(1,T.rec.w+T.rec.l)*6; };
+  const score=awardScore;
   ps.sort((a,b)=>score(b)-score(a));
   const fr=ps.filter(p=>p.cls==="FR");
   const aw={y:G.year, poy:ps[0]&&ps[0].id, aa1:ps.slice(0,5).map(p=>p.id), aa2:ps.slice(5,10).map(p=>p.id), froy:fr[0]&&fr[0].id, names:{}};
@@ -1033,6 +1062,9 @@ function offseason(){
   const leaving=[];
   for(const P of Object.values(G.players)){
     if(!P.tid) continue;
+    // medical redshirt (NCAA rule): hurt for the rest of the year after playing in 30% of games or fewer
+    { const TT=G.teams[P.tid]; const tg=Math.max(1,TT.rec.w+TT.rec.l); if(!P.rs&&!P.rsUsed&&P.inj>=20&&P.st.gp<=tg*0.3&&P.cls!=="GR"){ P.rs=1; P.med=1; } }
+    if(P.rs) continue;   // a redshirt year keeps him in school
     if(P.cls==="GR" || (P.cls==="SR" && rnd()<0.92)) { leaving.push([P,"graduated"]); continue; }
   }
   for(const [P,why] of leaving){ if(why==="NBA Draft") G.teams[P.tid].pros++; if(P.tid===us) log.push(P.n+" ("+P.ovr+") "+(why==="NBA Draft"?"declared for the NBA Draft":"graduated")+"."); removeFromTeam(P); P.gone=why; }
@@ -1060,22 +1092,24 @@ function offseason(){
     const T=G.teams[P.tid||P.from]||{fac:50};
     const xp = (P.xp? clamp((P.xp-40)/40,-0.5,0.6) : 0) + (P.tid===us&&G.bud? G.bud.dev*0.35 : 0) + (P.tid===us? DF().grow : 0);
     const g = Math.round(room*(GROWA+rnd()*GROWB)*DEVMULT[P.dev||0] + gauss()*1.5 + ({FR:2,SO:1.5,JR:0.8}[P.cls]||0.3)*GROWC + (T.fac-50)/60 + xp);
-    P.ovr=clamp(P.ovr+g,30,97); P.pot=Math.max(P.ovr,P.pot-rint(0,2));
+    const o0=P.ovr; P.ovr=clamp(P.ovr+g,30,97); P.pot=Math.max(P.ovr,P.pot-rint(0,2));
     const t=D.tmpl[P.pos];
     P.a=P.a.map((v,k)=>clamp(v+Math.round(g*(0.5+(t[k]-45)/60)+gauss()*1.5),25,99));
-    P.cls=CLASSES[Math.min(4,i+1)];
+    if(P.rs){ P.rsUsed=1; if(P.tid===us) log.push(P.n+(P.med?" gets a medical redshirt and keeps his year.":" finished his redshirt year and keeps his eligibility.")); P.rs=0; P.med=0; P.ovr=clamp(P.ovr+1,30,97); }
+    else P.cls=CLASSES[Math.min(4,i+1)];
+    P.dOvr=P.ovr-o0;   // shown on the roster: how much he grew this offseason
     P.car.push({y:G.year, t:P.tid||P.from, ...P.st}); P.st=blankStats(); P.inj=0; P.injType=null; P.keep=0; P.fat=0; P.xp=0;
   }
   const cls=G.recruits;
   // signing day: recruits still open go to the next school on their list with room in its class (classes top out at 6, so the very top programs can't take every leftover star)
-  const ccount={}; for(const r of cls) if(r.stat!=="open"&&r.commit) ccount[r.commit]=(ccount[r.commit]||0)+1;
+  const ccount={}, tcount={}; for(const r of cls) if(r.stat!=="open"&&r.commit){ ccount[r.commit]=(ccount[r.commit]||0)+1; if(r.rk<=100) tcount[r.commit]=(tcount[r.commit]||0)+1; }
   for(const r of cls){
     if(r.stat==="open"||!r.commit){
       const opts=interestRank(r).map(e=>e[0]).concat(r.suit||[]).filter(t=>t!==G.user||G.autoRec);
-      const fits=t=>{ const X=G.teams[t]; if(!X) return false; if((ccount[t]||0)>=classCap(X)+1) return false; if(X.roster.length<15) return true; const w=depth(X); const low=w[w.length-1]; return low && low.ovr < r.ovr-6; };   // signees join the roster as they sign
+      const fits=t=>{ const X=G.teams[t]; if(!X) return false; if((ccount[t]||0)>=classCap(X)+1) return false; if(r.rk<=100 && (tcount[t]||0)>=3) return false; if(X.roster.length<15) return true; const w=depth(X); const low=w[w.length-1]; return low && low.ovr < r.ovr-6; };   // signees join the roster as they sign
       let dest=opts.find(fits);
       if(!dest){ const lv=Object.values(G.teams).filter(t=>(t.id!==G.user||G.autoRec)&&Math.abs(teamLevel(t)-r.ovr-2)<8); for(let k=0;k<20&&lv.length&&!dest;k++){ const t=pick(lv); if(fits(t.id)) dest=t.id; } }
-      if(!dest) continue; commitTo(r, dest); ccount[dest]=(ccount[dest]||0)+1;
+      if(!dest) continue; commitTo(r, dest); ccount[dest]=(ccount[dest]||0)+1; if(r.rk<=100) tcount[dest]=(tcount[dest]||0)+1;
     }
     const TT=G.teams[r.commit]; TT.signed=(TT.signed||0)+1;
     // make room for signees the way every program does; with staff auto-recruiting off, your roster waits for you until the portal closes
@@ -1135,7 +1169,7 @@ function closePortal(){
     payroll(T);
   }
   // game plans and depth charts are rebuilt for the new rosters
-  makeSchedule(); if(G.depth) G.depth=null;
+  makeSchedule(); if(G.depth) G.depth=null; aiRedshirts();
   if(!G.job.fired){ setGoals(); addNews("The AD set this season's goals: "+G.job.goals.map(x=>x.t).join(", ")+"."); }
 }
 function aiPortal(){
@@ -1413,7 +1447,7 @@ async function idbSet(k,v){ try{ const db=await idb(); await new Promise((res,re
 async function idbGet(k){ try{ const db=await idb(); const v=await new Promise((res,rej)=>{ const r=db.transaction("s").objectStore("s").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); if(v) return v; }catch(e){} try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function tune(curve,sd){ if(curve) EMC=curve; if(sd) SD_GAME=sd; emCache=null; }
 
-window.CBB = {get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
+window.CBB = {awardRace, awardScore, redshirt, canRedshirt, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
   power, poll, confStandings, teamRating, depth, space, nextSpace, payroll, money, tn, marketValue, playerValue, interestRank, userRoundReached, ORDER,
   appeal, needAt, em, grades, letter, stage, inList, dealbreakerFails, archetype, badges, classRank, tourneyOdds, winP, findRecruit, tune,
   setPractice:(p)=>{ G.practice=p; save(); }, setTac:(k,v)=>{ G.tac=Object.assign({},tacOf(G.teams[G.user])); G.tac[k]=v; save(); }, staffPlan:()=>{ G.tac=null; save(); }, tacOf, teamProfile, aiTactics:(T)=>aiTactics(T,G.tacTbl), planEdge, setAuto:(v)=>{ G.autoRec=v?1:0; assignSuitors(); save(); }};
