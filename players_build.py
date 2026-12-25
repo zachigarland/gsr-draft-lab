@@ -5,7 +5,7 @@ Usage: python3 players_build.py <out_root> "<Nov 25, 2026>" <2026-11-25>
 import json, os, re, sys, html, unicodedata
 W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
-V = '20261223a'
+V = '20261223b'
 TIERNAME = {'S': 'Tier S', 'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
 TIERDESC = {'S': 'All-Star / starter', 'A': 'Starter / rotational piece', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted / G League', 'F': 'Drafted / G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
@@ -127,7 +127,7 @@ def head(title, desc, url, depth, extra_ld, og=None):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{og or (SITE + 'og-dec15.png')}">
+<meta property="og:image" content="{og or (SITE + 'og-board.png')}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">

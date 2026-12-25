@@ -5,7 +5,7 @@ tools/teams.js in the browser from ESPN standings and stats.
 Usage: python3 teams_build.py <out_root>"""
 import json, os, sys, html
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
-V = '20261223a'
+V = '20261223b'
 esc = lambda s: html.escape(str(s), quote=True)
 
 NBA = {
@@ -128,7 +128,7 @@ def head(title, desc, url, depth, ld):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}og-dec15.png">
+<meta property="og:image" content="{SITE}og-board.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">

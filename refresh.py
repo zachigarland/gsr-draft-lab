@@ -52,9 +52,19 @@ shutil.copy(W + 'site/index.html', MAIN + 'index.html')
 run([sys.executable, W + 'statcomps/team_strength.py'])
 run([sys.executable, W + 'statcomps/similar_seasons.py', '1', '400'])
 run([sys.executable, W + 'statcomps/write_similar_xlsx.py'])
+# share cards for every player and the board link preview, then point every page at the new preview
+print(run([sys.executable, W + 'og/player_cards.py', today_txt])[-200:])
+print(run([sys.executable, W + 'og/board_og.py', today_txt])[-200:])
+print(run([sys.executable, W + 'statcomps/stock_build.py', today_txt])[-200:])
+import re as _re, glob as _glob
+_v = open(W + 'og_version.txt').read().strip()
+for _f in _glob.glob(MAIN + '**/*.html', recursive=True):
+    _s = open(_f, encoding='utf-8').read()
+    _n = _re.sub(r'og-(?:dec15|board)\.png(?:\?v=\d+)?', 'og-board.png?v=' + _v, _s)
+    if _n != _s: open(_f, 'w', encoding='utf-8').write(_n)
 
 # 5. show what changed
-print(run(['git', '-C', MAIN, 'add', '-A', 'index.html', 'players', 'stats', 'games', 'data', 'sitemap.xml', 'tools/rosters.json']))
+print(run(['git', '-C', MAIN, 'add', '-A', '.']))
 print('site files changed:', run(['git', '-C', MAIN, 'diff', '--cached', '--shortstat']).strip())
 
 if not PUBLISH:
@@ -64,7 +74,7 @@ if not PUBLISH:
 run(GIT + ['-C', MAIN, 'commit', '-qm', f'Stats through {thru_txt}'])
 run(['git', '-C', MAIN, '-c', 'push.negotiate=true', 'push', '-q'])
 run(['git', '-C', W, 'add', 'board_current.json', 'espn_current.json', 'espn_raw.txt', 'history.json',
-     'last_games.json', 'gamelogs.json', 'statcomps', 'refresh.py', 'reports_all.json'])
+     'last_games.json', 'gamelogs.json', 'statcomps', 'refresh.py', 'reports_all.json', 'og', 'gap_patch.py', 'build_site_daily.py', 'players_build.py', 'teams_build.py', 'seo_patch.py', 'tools_patch.py', 'og_version.txt'])
 run(GIT + ['-C', W, 'commit', '-qm', f'Refresh: stats through {thru_txt}'])
 run(['git', '-C', W, '-c', 'push.negotiate=true', 'push', '-q'])
 print('live: site and pipeline pushed')

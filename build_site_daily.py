@@ -90,9 +90,9 @@ sub('@GarsFrontOffice · Draft Lab v6 · up to date Nov 13, 2026', '@GarsFrontOf
 sub('Board date <b>Nov 13, 2026</b><br>Cross-checked vs <b>ESPN · B/R · FanSided (Nov)</b> and <b>CBS · NDR · Tankathon · HoopObsession (Sept)</b>',
     'Board date <b>'+TXT+'</b><br>Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b>, <b>NDR (Nov)</b> and <b>CBS · HoopObsession (Sept)</b>')
 sub('2026-27 college lines are ESPN team stats pages through Nov 13 (2 to 4 games), so treat them as flags, not samples.',
-    '2026-27 college lines are ESPN team stats pages through '+THRU+'. TS% is computed from ESPN shooting totals. Treat them as flags, not samples. NBA Draft Room ranks come from its Nov 11 first-round mock. Players it had inside 30 in September who fell out of that mock are left blank, and its September ranks past 30 are kept. ESPN ranks come from Jeremy Woo\'s early-December mock, B/R from Jonathan Wasserman\'s Dec 8 two-round mock, Tankathon from its current 60-pick mock, FanSided from Christopher Kline\'s early-December top 100.')
+    '2026-27 college lines are ESPN team stats pages through '+THRU+'. TS% is computed from ESPN shooting totals. Treat them as flags, not samples. NBA Draft Room ranks come from its Nov 11 first-round mock. Players it had inside 30 in September who fell out of that mock are left blank, and its September ranks past 30 are kept. ESPN ranks come from Jeremy Woo\'s Dec 17 top 100, B/R from Jonathan Wasserman\'s Dec 8 two-round mock, Tankathon from its current 60-pick mock, FanSided from Christopher Kline\'s Dec 18 mock.')
 sub('["NDR Sep",p.ndr]', '["NDR Dec",p.ndr]')
-sub('["CBS Sep",p.cbs]', '["CBS Nov",p.cbs]')
+h = h.replace('["CBS Sep",p.cbs]', '["CBS Dec",p.cbs]').replace('["CBS Nov",p.cbs]', '["CBS Dec",p.cbs]')
 sub('["ESPN Nov",p.espn]', '["ESPN Dec",p.espn]')
 sub('["B/R Nov",p.br]', '["B/R Dec",p.br]')
 sub('["TK Sep",p.tk]', '["TK Dec",p.tk]')
@@ -119,7 +119,7 @@ LESSONS = [
 i = h.index('const LESSONS = '); j = h.index(';\nconst TIERS', i)
 h = h[:i] + 'const LESSONS = ' + json.dumps(LESSONS, ensure_ascii=False) + h[j:]
 
-h = h.replace('/gsr-draft-lab/og.png', '/gsr-draft-lab/og-dec15.png')
+h = h.replace('/gsr-draft-lab/og.png', '/gsr-draft-lab/og-board.png').replace('/gsr-draft-lab/og-dec15.png', '/gsr-draft-lab/og-board.png')
 h = h.replace('re-ranked after the first two weeks of college hoops', 're-ranked with 2026-27 stats through '+THRU)
 import sys; sys.path.insert(0,'/home/claude/work'); import statrow_patch; statrow_patch.apply(h, sub)
 assert '—' not in re.sub(r'<script.*?</script>', '', h, flags=re.S) or True
@@ -134,6 +134,8 @@ if 'const TIERS = {A:"All-Star upside"' in h:
     sub('const TIERS = {A:"All-Star upside",B:"Starters / key rotation",C:"Rotation / bench",D:"End of bench / stash",W:"Watchlist"};',
         'const TIERS = {A:"All-Star / starter",B:"Starter / rotational piece",C:"Rotation player",D:"Bench / end of roster",F:"Another year in college",W:"Watchlist"};')
 
+import gap_patch
+h = gap_patch.apply(h)
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('ok', len(h), 'DB27', len(DB27))
 h = open('/home/claude/work/site/index.html').read()
@@ -181,9 +183,9 @@ h = h.replace('No. 1 on all seven outlets.', 'No. 1 or 2 on every outlet.')
 # sources footer
 _i = h.find('Sources (Nov):'); _j = h.find('Depth charts checked against', _i)
 if _i > 0 and _j > 0:
-    h = h[:_i] + ('Outlet sources (Dec): <a href="https://www.espn.com/nba/story/_/id/50596923" target="_blank" rel="noopener">ESPN mock (Woo, early Dec)</a> · '
+    h = h[:_i] + ('Outlet sources (Dec): <a href="https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects" target="_blank" rel="noopener">ESPN top 100 (Woo, Dec 17)</a> · '
         '<a href="https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions" target="_blank" rel="noopener">Bleacher Report mock (Wasserman, Dec 8)</a> · '
-        '<a href="https://sports.yahoo.com/nba/articles/2027-nba-draft-big-board-171513904.html" target="_blank" rel="noopener">FanSided top 100 (Kline, early Dec)</a> · '
+        '<a href="https://fansided.com/nba/2027-nba-mock-draft-clippers-cash-in-after-kawhi-trade-okc-reloads" target="_blank" rel="noopener">FanSided mock (Kline, Dec 18)</a> · '
         '<a href="https://www.tankathon.com/mock_draft" target="_blank" rel="noopener">Tankathon mock</a> · '
         '<a href="https://www.youtube.com/watch?v=ND4B6wvOf68" target="_blank" rel="noopener">Sam Vecenie top 100 (Game Theory, Dec 11)</a> · <a href="https://tawnyparkmetrics.com" target="_blank" rel="noopener">TPM consensus of 71 boards (Dec)</a> · '
         'Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room</a> (Nov 11), '
@@ -191,8 +193,8 @@ if _i > 0 and _j > 0:
         '<a href="https://hoopobsession.com/2027NBADraft.html" target="_blank" rel="noopener">HoopObsession</a> (Sept). '
         'Stats: <a href="https://www.espn.com/mens-college-basketball/team/stats/_/id/12" target="_blank" rel="noopener">ESPN team stats</a> and box scores, '
         '<a href="https://basketball.realgm.com/" target="_blank" rel="noopener">RealGM</a> for international players. ') + h[_j:]
-h = h.replace('NBA Draft Room ranks come from its Nov 11 first-round mock. Players it had inside 30 in September who fell out of that mock are left blank, and its September ranks past 30 are kept.', 'NBA Draft Room ranks come from its Dec 3 two-round mock, and CBS ranks from Adam Finkelstein\'s Nov 22 mock.')
-h = h.replace('Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room</a> (Nov 11), <a href="https://www.cbssports.com/nba/news/2027-nba-mock-draft-tyran-stokes-jordan-smith" target="_blank" rel="noopener">CBS Sports</a> and ', '<a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room mock (Dec 3)</a> · <a href="https://www.cbssports.com/nba/draft/mock-draft/expert/kyle-boone/" target="_blank" rel="noopener">CBS Sports mock (Finkelstein, Nov 22)</a>. Older: ')
+h = h.replace('NBA Draft Room ranks come from its Nov 11 first-round mock. Players it had inside 30 in September who fell out of that mock are left blank, and its September ranks past 30 are kept.', 'NBA Draft Room ranks come from its Dec 3 two-round mock, and CBS ranks from Adam Finkelstein\'s Dec 18 mock.')
+h = h.replace('Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room</a> (Nov 11), <a href="https://www.cbssports.com/nba/news/2027-nba-mock-draft-tyran-stokes-jordan-smith" target="_blank" rel="noopener">CBS Sports</a> and ', '<a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room mock (Dec 3)</a> · <a href="https://www.cbssports.com/nba/draft/mock-draft/" target="_blank" rel="noopener">CBS Sports mock (Finkelstein, Dec 18)</a>. Older: ')
 h = h.replace('Report written Nov 22 to 24. The row above has the live stat line.', 'Reports update as the board changes. The row above has the live stat line.')
 h = h.replace('How my 2026 board is holding up four weeks into the NBA season.', 'How my 2026 board was holding up as of Nov 23, four weeks into the NBA season.')
 # remove the summary strip (Dec 11, Zach)
@@ -209,8 +211,8 @@ h = h.replace('p.ho].filter(Boolean)', 'p.ho,p.sv,p.tpm].filter(Boolean)')
 h = h.replace('["HO",p.ho]]', '["HO",p.ho],["Vecenie",p.sv],["TPM",p.tpm]]')
 h = h.replace('["HO Sep",p.ho]]', '["HO Sep",p.ho],["SV Dec",p.sv],["TPM Dec",p.tpm]]')
 h = h.replace('["H",d.p.ho]]', '["H",d.p.ho],["V",d.p.sv],["P",d.p.tpm]]')
-h = h.replace('Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b>, <b>NDR (Nov)</b> and <b>CBS · HoopObsession (Sept)</b>', 'Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie · NBA Draft Room · TPM consensus (Dec)</b>, <b>CBS (Nov)</b> and <b>HoopObsession (Sept)</b>')
-h = h.replace("FanSided from Christopher Kline's early-December top 100.", "FanSided from Christopher Kline's early-December top 100, Vecenie from Sam Vecenie's Dec 11 top 100 on the Game Theory podcast, and TPM from Tawny Park Metrics' December consensus of 71 public boards.")
+h = h.replace('Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon (Dec)</b>, <b>NDR (Nov)</b> and <b>CBS · HoopObsession (Sept)</b>', 'Cross-checked vs <b>ESPN · B/R · FanSided · Tankathon · Vecenie · NBA Draft Room · TPM consensus (Dec)</b>, <b>CBS (Dec)</b> and <b>HoopObsession (Sept)</b>')
+h = h.replace("FanSided from Christopher Kline's Dec 18 mock.", "FanSided from Christopher Kline's Dec 18 mock, CBS from Adam Finkelstein's Dec 18 mock, Vecenie from Sam Vecenie's Dec 11 top 100 on the Game Theory podcast, and TPM from Tawny Park Metrics' December consensus of 71 public boards.")
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('v9 post ok', 'Nov 22' in h)
 

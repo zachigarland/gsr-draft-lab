@@ -106,10 +106,10 @@ page = f'''<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{SITE}games/"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{SITE}games/"><meta property="og:image" content="{SITE}og-dec15.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="{SITE}games/"><meta property="og:image" content="{SITE}og-board.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../tools/tools.css?v=20261219d"><script src="../tools/shell.js?v=20261223a" defer></script>
+<link rel="stylesheet" href="../tools/tools.css?v=20261219d"><script src="../tools/shell.js?v=20261223b" defer></script>
 <style>.t td.pl a,.t .small a{{font-weight:700;color:var(--fg);text-decoration:none}}.t .small a:hover,.t td.pl a:hover{{color:var(--accent)}}.t .small{{line-height:1.6}}h3{{margin:22px 0 8px}}</style>
 </head><body><div class="wrap">
 <div class="hero"><div class="kicker">2027 NBA Draft</div><h1>Prospect Games</h1>
