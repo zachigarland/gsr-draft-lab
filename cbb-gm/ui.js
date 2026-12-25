@@ -6,7 +6,7 @@ const $=s=>document.querySelector(s);
 const app=$("#app");
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const G=()=>C.G;
-let tab="home", sortKey=null, sortDir=-1, teamFilter="all", rFilter={pos:"",q:"",show:"open"}, pickConf="all", pickQ="", pickCareer=false;
+let tab="home", sortKey=null, sortDir=-1, teamFilter="all", rFilter={pos:"",q:"",show:"open"}, pickConf="all", pickQ="", pickCareer=false, pickDiff="medium";
 const PH={pre:"Preseason",reg:"Regular season",ctour:"Conference tournaments",sel:"Selection Sunday",or:"Opening Round",ncaa:"NCAA Tournament",post:"Season over",draft:"NBA Draft",portal:"Transfer portal"};
 const ATTR=C.AT;
 
@@ -48,11 +48,13 @@ function pickScreen(){
   if(pickCareer){ const bottom=new Set(); const by={}; D.teams.forEach(t=>(by[t.conf]=by[t.conf]||[]).push(t)); Object.values(by).forEach(L=>L.sort((a,b)=>a.pres-b.pres).slice(0,3).forEach(t=>bottom.add(t.id))); list=list.filter(t=>bottom.has(t.id)); }
   app.innerHTML=`<div class="kick">Gar's Front Office</div><h1>CBB GM</h1>
   <p class="muted" style="max-width:760px;font-size:17px">Pick any of the 365 Division I programs. Rosters, coaches and 2026-27 stats are real (ESPN, pulled ${D.pulled}). Recruit the real 2027 class, spend your NIL budget, work the transfer portal and chase a title in the new 76-team NCAA Tournament.</p>
+  <div class="row" style="margin:14px 0 6px;gap:6px" role="radiogroup" aria-label="Difficulty"><b class="small" style="margin-right:4px">Difficulty</b>${Object.entries(C.DIFF).map(([k,x])=>`<button class="b sm${pickDiff===k?" red":""}" role="radio" aria-checked="${pickDiff===k}" data-diff="${k}">${x.t}</button>`).join("")}</div>
+  <p class="small muted" style="max-width:760px;margin:0 0 8px">${esc(C.DIFF[pickDiff].d)} Only your program changes. You can switch later on the Program tab.</p>
   <div class="row" style="margin:14px 0">
     <select id="pc" aria-label="Conference"><option value="all">All conferences</option>${confs.map(([k,v])=>`<option value="${k}" ${k===pickConf?"selected":""}>${esc(v)}</option>`).join("")}</select>
     <input id="pq" placeholder="Search schools" value="${esc(pickQ)}" aria-label="Search schools">
     <label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="pcar" ${pickCareer?"checked":""}> Career mode (start at a bottom-3 school in its conference, like College Hoops 2K8's Career Legacy)</label>
-    <span class="muted small">${list.length} teams</span>
+    <span class="muted small">${list.length} team${list.length===1?"":"s"}</span>
   </div>
   <div class="pick">${list.map(t=>`<button class="tcard" data-start="${t.id}">
     <span class="chip" style="background:${tcolD(t)};font-size:15px;padding:6px 8px">${esc(t.ab)}</span>
@@ -60,8 +62,9 @@ function pickScreen(){
   <div class="flag" style="margin-top:20px">About the data: NIL budgets come from CBS Sports' Oct 2026 spending tiers where a school was tiered, and are estimates everywhere else (marked "est."). Player ratings are Gar's Front Office ratings built from 2026-27 box scores and level of competition. Recruits are ESPN's 2027 top 100 with our own ratings. Prestige, facilities and coach ratings are our estimates.</div>`;
   $("#pc").onchange=e=>{pickConf=e.target.value;pickScreen();};
   $("#pcar").onchange=e=>{pickCareer=e.target.checked;pickScreen();};
+  app.querySelectorAll("[data-diff]").forEach(b=>b.onclick=()=>{ pickDiff=b.dataset.diff; pickScreen(); });
   $("#pq").oninput=e=>{pickQ=e.target.value; const pos=e.target.selectionStart; pickScreen(); const q=$("#pq"); q.focus(); q.setSelectionRange(pos,pos);};
-  app.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{ const t=D.teams.find(x=>x.id===b.dataset.start); if(confirm("Take over "+t.loc+" "+t.nick+"?")){ C.newGame(t.id); if(pickCareer){ C.G.career=1; C.save(); } tab="home"; render(); }});
+  app.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{ const t=D.teams.find(x=>x.id===b.dataset.start); if(confirm("Take over "+t.loc+" "+t.nick+" on "+C.DIFF[pickDiff].t+"?")){ C.newGame(t.id, pickDiff); if(pickCareer){ C.G.career=1; C.save(); } tab="home"; render(); }});
 }
 function tcolD(t){ let c=t.c1; if(lum(c)>0.85) c=t.c2&&lum(t.c2)<0.85?t.c2:"#333"; return c; }
 
@@ -77,13 +80,14 @@ function render(){
   app.innerHTML=`<div class="bar">
     <span class="chip" style="background:${tcol(U)};font-size:16px;padding:6px 8px">${esc(U.ab)}</span>
     <span class="tm">${esc(rank(U.id))}${esc(U.sh)}</span><span class="rec">${rec(U)} (${U.rec.cw}-${U.rec.cl} ${esc(D.confs[U.conf])})</span>
-    <span class="ph">${g.year-1}-${String(g.year).slice(2)} · ${PH[g.phase]}${g.phase==="reg"||g.phase==="pre"?" · "+fmtDate(g.dates[Math.min(g.day,g.dates.length-1)]):""}</span><span class="sp"></span>
+    <span class="ph">${g.year-1}-${String(g.year).slice(2)} · ${PH[g.phase]}${C.phaseDate()?" · "+fmtDate(C.phaseDate()):""}</span><span class="sp"></span>
     ${g.phase==="pre"||g.phase==="reg"?`<button class="b sm" id="sd">Sim day</button><button class="b sm" id="sw">Sim week</button>`:""}
     ${C.userHasNext()?`<button class="b sm" id="watch">Play next game live</button>`:""}<button class="b red sm" id="adv">${esc(advLabel())}</button></div>
   <nav class="tabs" role="tablist">${tabs.map(([k,v])=>`<button class="tab" role="tab" aria-selected="${tab===k}" data-tab="${k}">${v}</button>`).join("")}</nav>
   <div id="view"></div>`;
   app.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab; sortKey=null; render();});
-  const busy=fn=>async()=>{ document.body.style.cursor="wait"; await new Promise(r=>setTimeout(r,20)); fn(); document.body.style.cursor=""; render(); };
+  const busy=fn=>async()=>{ document.body.style.cursor="wait"; const ov=document.createElement("div"); ov.className="simov"; ov.textContent="Simulating"; document.body.appendChild(ov);
+    await new Promise(r=>setTimeout(r,30)); try{ fn(); } finally { ov.remove(); document.body.style.cursor=""; } render(); };
   if($("#sd")) $("#sd").onclick=busy(()=>{C.simDay(); C.save();});
   if($("#sw")) $("#sw").onclick=busy(()=>C.simWeek());
   if($("#watch")) $("#watch").onclick=()=>watchNext();
@@ -110,13 +114,19 @@ function home(){
   V().innerHTML=`<div class="grid g4">
    <div class="card"><div class="hd">Record</div><div class="big">${rec(U)}</div><div class="small muted">Conf ${U.rec.cw}-${U.rec.cl}</div></div>
    <div class="card"><div class="hd">Team rating</div><div class="big">${r.toFixed(1)}</div><div class="small muted">Strength ${C.em(U.id)>0?"+":""}${C.em(U.id).toFixed(1)} pts vs avg D1</div></div>
-   <div class="card"><div class="hd">NIL space</div><div class="big">${C.money(Math.max(0,C.space(U)))}</div><div class="small muted">Budget ${C.money(U.nil)} <span class="est">${U.nilsrc==="est."?"EST.":esc(U.nilsrc)}</span></div></div>
-   <div class="card"><div class="hd">Job security</div><div class="big">${g.job.sec}</div><div class="meter" style="margin-top:6px"><i style="width:${g.job.sec}%"></i></div></div></div>
+   <div class="card"><div class="hd">NIL space</div><div class="big">${C.money(Math.max(0,C.space(U)))}</div><div class="small muted">Budget ${C.money(C.budgetOf(U))} <span class="est">${U.nilsrc==="est."?"EST.":esc(U.nilsrc)}</span>${g.diff&&g.diff!=="medium"?` <span class="est">${esc(C.DF().t)}</span>`:""}</div></div>
+   <div class="card"><div class="hd">Job security</div><div class="big">${g.job.sec}</div><div class="meter" style="margin-top:6px"><i style="width:${g.job.sec}%"></i></div><div class="small muted" style="margin-top:4px">${esc(C.DF().t)} difficulty</div></div></div>
+  ${!g.history.length&&g.phase==="pre"&&g.day===0?`<div class="card" style="margin:12px 0"><div class="hd">Getting started</div><ol class="small" style="margin:6px 0 0 18px;line-height:1.7">
+    <li><b>Roster:</b> set your depth chart and game plan, or leave them on auto.</li>
+    <li><b>Recruiting:</b> scout, call and visit the class of ${g.year}, and offer NIL money. Your staff recruits for you if you leave auto-recruiting on.</li>
+    <li><b>Season:</b> sim a day, a week or the whole season, or play your next game live.</li>
+    <li><b>March:</b> conference tournament round by round, then Selection Sunday and the 76-team NCAA Tournament.</li>
+    <li><b>Offseason:</b> NBA Draft, then the transfer portal, where every school bids NIL money at once. Spend your AD's budget points on the Program tab.</li></ol></div>`:""}
   <div class="grid g2"><div>
    <h2>Athletic director goals</h2><ul class="news">${g.job.goals.map(x=>`<li>${esc(x.t)}</li>`).join("")}</ul>
    ${g.job.last?`<p class="small muted">Last season: ${g.job.last.map(x=>(x.ok?"✓ ":"✗ ")+esc(x.t)).join(" · ")}</p>`:""}
    ${g.job.offers&&g.job.offers.length&&g.phase==="portal"?`<div class="flag">Schools interested in you: ${g.job.offers.map(t=>chip(t)+" "+tlink(t)+` <button class="b sm" data-take="${t}">Take job</button>`).join(" ")}</div>`:""}
-   <h2>Next up</h2>${next?`<p>${next.h===U.id?"vs":"at"} ${chip(next.h===U.id?next.a:next.h)} ${tlink(next.h===U.id?next.a:next.h)} ${next.conf?'<span class="muted small">conference</span>':""}</p>`:`<p class="muted">${esc(PH[g.phase])}. Use the red button to move on.</p>`}
+   <h2>Next up</h2>${next?`<p>${next.neutral?"vs (N)":next.h===U.id?"vs":"at"} ${chip(next.h===U.id?next.a:next.h)} ${tlink(next.h===U.id?next.a:next.h)} ${next.conf?'<span class="muted small">conference</span>':""} <span class="muted small">${esc(fmtDate(nextDate(next)))}</span></p>`:`<p class="muted">${esc(PH[g.phase])}. Use the red button to move on.</p>`}
    <h2>Last games</h2>${last.length?`<div class="tw"><table class="t">${last.map(x=>`<tr><td>${x.us>x.them?"<b>W</b>":"L"}</td><td>${x.home>0?"vs":x.home<0?"at":"N"} ${tlink(x.o)}</td><td class="n">${score(x.id,x.us,x.them)}</td><td class="muted small">${esc(x.tag)}</td></tr>`).join("")}</table></div>`:'<p class="muted">No games yet.</p>'}
    ${inj.length?`<h2>Injuries</h2><div class="tw"><table class="t">${inj.map(P=>`<tr><td>${plink(P)}</td><td>${esc(P.injType||"")}</td><td class="n">${P.inj>=60?"Season":P.inj+" g"}</td></tr>`).join("")}</table></div>`:""}
   </div><div><h2>News</h2><ul class="news">${g.news.slice(0,18).map(n=>`<li>${esc(n.s)}</li>`).join("")}</ul>
@@ -139,6 +149,8 @@ function program(){
   <h2>Program budget <span class="muted" style="font-size:18px">${(g.bud||C.budNew()).pts} points</span></h2><p class="small muted">The AD gives you points after each season: more for goals met, tournament wins and prestige. Spend them on the program. Staff upgrades stay with the school if you leave.</p>
   <div class="grid g4">${Object.entries(C.BUD).map(([k,x])=>{ const b=g.bud||C.budNew(); const lvl=k==="fac"?"Rating "+U.fac:k==="clinic"?"Coach prestige "+(g.coachPres>0?"+":"")+Math.round(g.coachPres):"Level "+b[k]; const mx=x.max(b); const c=x.cost(b);
     return `<div class="card"><div class="hd">${esc(x.t)}</div><div class="small">${esc(x.d)}</div><div class="small" style="margin:6px 0"><b>${lvl}</b></div><button class="b sm ${!mx&&b.pts>=c?"red":""}" data-bud="${k}" ${mx||b.pts<c?"disabled":""}>${mx?"Maxed":"Buy · "+c+" pts"}</button></div>`; }).join("")}</div>
+  <h2>Difficulty</h2><div class="row" style="gap:6px">${Object.entries(C.DIFF).map(([k,x])=>`<button class="b sm${(g.diff||"medium")===k?" red":""}" data-setdiff="${k}">${x.t}</button>`).join("")}</div>
+  <p class="small muted" style="max-width:820px">${esc(C.DF().d)} Only your program changes. You can switch any time, and your seasons table shows the level each season was played on.</p>
   <h2>Practice plan</h2><p class="small muted">Full practice builds more offseason growth but adds wear and tear and injury risk. Light practice does the opposite.</p>
   <div class="row">${["light","normal","full"].map(p=>`<button class="b ${g.practice===p?"red":""}" data-prac="${p}">${p}</button>`).join("")}</div>
   <h2>Trophy room</h2><div class="grid g4">
@@ -147,8 +159,10 @@ function program(){
    <div class="card"><div class="hd">NCAA trips (sim)</div><div class="big">${U.apps}</div></div>
    <div class="card"><div class="hd">NBA departures (sim)</div><div class="big">${U.pros}</div></div></div>`;
   V().querySelectorAll("[data-bud]").forEach(b=>b.onclick=()=>{ toast(C.budBuy(b.dataset.bud)); render(); });
+  V().querySelectorAll("[data-setdiff]").forEach(b=>b.onclick=()=>{ toast(C.setDiff(b.dataset.setdiff)); render(); });
   V().querySelectorAll("[data-prac]").forEach(b=>b.onclick=()=>{ C.setPractice(b.dataset.prac); render(); });
 }
+function nextDate(x){ const g=G(); for(let d=g.day; d<g.sched.length; d++) if(g.sched[d].includes(x)) return g.dates[Math.min(d,g.dates.length-1)]; return ""; }
 function findNext(id){ const g=G(); for(let d=g.day; d<g.sched.length; d++){ const x=g.sched[d].find(q=>q.h===id||q.a===id); if(x) return x; } return null; }
 
 function sortable(rows, cols, keyfn){
@@ -191,7 +205,7 @@ function gamePlan(U){
 function rotEditor(){
   const g=G(), U=g.teams[g.user]; const dc=g.depth||C.autoDepth(U); const ps=C.depth(U); const rot=C.rotation(U); const mm={}; rot.forEach(x=>mm[x.p.id]=x);
   const sel=(pos,lvl)=>`<select data-dc="${pos}|${lvl}"><option value="">-</option>${ps.map(P=>`<option value="${P.id}" ${(dc[pos]||[])[lvl]===P.id?"selected":""}>${esc(P.n)} (${P.pos} ${P.ovr}${P.inj?", inj":""})</option>`).join("")}</select>`;
-  modal(`<h2>Depth chart</h2><p class="small">Set a starter, second string and third string at every position, like NBA 2K. Starters play about 30 minutes, then the bench goes second string first. You can also set minutes; they're scaled to 200 a game. An injured player is skipped and the next man at that spot moves up.</p>
+  modal(`<h2>Depth chart</h2><p class="small">Set a starter, second string and third string at every position, like NBA 2K. Starters play about 30 minutes, then the bench goes second string first. You can also set minutes, which get scaled to 200 a game. An injured player is skipped and the next man at that spot moves up.</p>
    <div class="tw"><table class="t"><thead><tr><th></th>${C.POS.map(p=>`<th>${p}</th>`).join("")}</tr></thead><tbody>${["Starter","Second","Third"].map((l,lvl)=>`<tr><td><b>${l}</b></td>${C.POS.map(p=>`<td>${sel(p,lvl)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
    <h3>Minutes</h3><div class="grid g4">${ps.map(P=>`<label class="small">${esc(P.n)}<br><input type="number" min="0" max="40" style="width:80px" data-mn="${P.id}" value="${mm[P.id]?Math.round(mm[P.id].m):0}"></label>`).join("")}</div>
    <p style="margin-top:12px"><button class="b red" id="dcSave">Save depth chart</button> <button class="b" id="dcAuto">Reset to auto</button> <span id="rotMsg" class="small muted"></span></p>`);
@@ -269,9 +283,9 @@ function recruit(){
    <div class="card"><div class="hd">Official visits left</div><div class="big">${5-g.visits}</div><div class="small muted">A visit also reveals his true rating and dev trait</div></div>
    <div class="card"><div class="hd">Next year's NIL space</div><div class="big">${C.money(Math.max(0,C.nextSpace(U)))}</div><div class="small muted">Budget minus returning players and pledges</div></div>
    <div class="card"><div class="hd">Commits · class rank</div><div class="big">${U.commits.length} · #${C.classRank(U.id)}</div><div class="small muted">Need: ${needs}</div></div></div>
-   ${closed?'<div class="flag">Signing day has passed for this class. The next class opens when the new season starts.</div>':""}
+   ${closed?`<div class="flag">${g.phase==="portal"?"Recruiting for the class of "+g.year+" opens when the season starts. Work the transfer portal first. You can still scout and plan ahead.":"Signing day has passed for this class. The next class opens when the new season starts."}</div>`:""}
    ${!active?`<div class="flag">The class of ${rYear} can't sign yet. You can scout, contact and call now to build interest that carries over. NIL offers and official visits open in ${rYear-1}-${String(rYear).slice(2)}.</div>`:""}
-   <div class="flag"><label><input type="checkbox" id="autoRec" ${g.autoRec?"checked":""}> Staff auto-recruiting</label>: your staff recruits and works the portal for you like every other school does. Anyone you put on your board (by scouting, contacting, calling, visiting or offering) is yours to handle.</div>
+   <div class="flag"><label><input type="checkbox" id="autoRec" ${g.autoRec?"checked":""}> Staff auto-recruiting</label>: your staff recruits high school players for you the way every other school does, and signs leftover transfers for open spots when the portal closes. Anyone you put on your board (by scouting, contacting, calling, visiting or offering) is yours to handle.</div>
    <div class="row" style="margin:12px 0"><select id="rs"><option value="open">Not signed</option><option value="all">Everyone</option><option value="board">My board</option></select>
    <select id="rp"><option value="">All positions</option>${["PG","SG","SF","PF","C"].map(p=>`<option ${rFilter.pos===p?"selected":""}>${p}</option>`).join("")}</select>
    <input id="rq" placeholder="Search recruits" value="${esc(rFilter.q)}"><span class="small muted">${list.length} recruits${list.length>150?", showing 150":""}</span></div>
@@ -316,7 +330,7 @@ function portal(){
       +(b.length>3?`<div class="small muted">+${b.length-3} more${b.slice(3).some(x=>x.tid===g.user)?" (incl. you, No. "+(b.findIndex(x=>x.tid===g.user)+1)+")":""}</div>`:""); };
   V().innerHTML=`<h2>Transfer portal${live?` <span class="muted" style="font-size:18px">Round ${rd} of ${C.PROUNDS} · ${C.PDATES[rd-1]}</span>`:""}</h2>
   ${!live?'<p class="muted">The portal opens after the NBA Draft. Players with low minutes or low NIL pay are the most likely to leave.</p>':`<div class="grid g4">
-   <div class="card"><div class="hd">Roster</div><div class="big">${U.roster.length}/15</div><div class="small">${15-U.roster.length} open spot${15-U.roster.length===1?"":"s"}</div></div>
+   <div class="card"><div class="hd">Roster</div><div class="big">${U.roster.length}/15</div><div class="small">${U.roster.length>15?(U.roster.length-15)+" over the limit. Release players, or the lowest rated get cut when the portal closes.":(15-U.roster.length)+" open spot"+(15-U.roster.length===1?"":"s")}</div></div>
    <div class="card"><div class="hd">NIL space</div><div class="big">${C.money(Math.max(0,sp))}</div><div class="small">${C.money(load.amt)} tied up in ${load.n} offer${load.n===1?"":"s"}</div></div>
    <div class="card"><div class="hd">Official visits left</div><div class="big">${g.pvis||0}</div><div class="small">${C.prd<1?"Dead period until Apr 10. ":""}A visit is a big boost with that player.</div></div>
    <div class="card"><div class="hd">Signed this portal</div><div class="big">${signed.length}</div><div class="small">${signed.map(P=>esc(P.n)).join(", ")||"Nobody yet"}</div></div>
@@ -340,7 +354,8 @@ function nil(){
   const ps=C.depth(U).sort((a,b)=>(b.nil||0)-(a.nil||0));
   const top=Object.values(g.teams).sort((a,b)=>b.nil-a.nil).slice(0,40);
   V().innerHTML=`<div class="grid g2"><div><h2>Your NIL payroll</h2>
-   <p>Budget ${C.money(U.nil)} ${U.nilsrc==="est."?'<span class="est">EST.</span>':'<span class="est">'+esc(U.nilsrc)+'</span>'} · Payroll ${C.money(C.payroll(U))} · Pledged to recruits ${C.money(U.pledged||0)} · Space <b>${C.money(Math.max(0,C.space(U)))}</b></p>
+   <p>Budget ${C.money(C.budgetOf(U))}${g.diff&&g.diff!=="medium"?" ("+esc(C.DF().t)+" level, school budget "+C.money(U.nil)+")":""} ${U.nilsrc==="est."?'<span class="est">EST.</span>':'<span class="est">'+esc(U.nilsrc)+'</span>'} · Payroll ${C.money(C.payroll(U))} · Pledged to recruits ${C.money(U.pledged||0)} · Space <b>${C.money(Math.max(0,C.space(U)))}</b></p>
+   ${C.space(U)<0?`<div class="flag">You're ${C.money(-C.space(U))} over your NIL budget, so you can't give raises or new offers until money frees up. Seniors, transfers and draft picks leaving after the season clear their pay.</div>`:""}
    <p class="small muted">Underpaid players are more likely to enter the portal, so a raise helps keep someone. You can also promise up to ${C.MAXPROM} players a bigger role, which cuts their chance of leaving this offseason. If a promised player isn't in your top 7 next season, he gets much more likely to leave and your coach prestige drops.</p>
    <div class="tw"><table class="t"><thead><tr><th>OVR</th><th>Player</th><th>Cl</th><th class="n">NIL</th><th class="n">Value</th><th></th></tr></thead><tbody>${ps.map(P=>`<tr><td>${ovrc(P.ovr)}</td><td>${plink(P)}</td><td>${P.cls}</td><td class="n">${C.money(P.nil||0)}</td><td class="n">${C.money(C.playerValue(P))}</td><td><button class="b sm" data-raise="${P.id}">Pay</button> <button class="b sm${P.keep?" red":""}" data-keep="${P.id}">${P.keep?"Promised":"Promise role"}</button></td></tr>`).join("")}</tbody></table></div></div>
    <div><h2>Biggest budgets</h2><p class="small muted">CBS Sports tiers (Oct 2026) where reported. "est." means our estimate.</p><div class="tw" style="max-height:640px"><table class="t">${top.map((T,i)=>`<tr><td class="n">${i+1}</td><td>${chip(T.id)} ${tlink(T.id)}</td><td class="n">${C.money(T.nil)}</td><td class="small muted">${esc(T.nilsrc)}</td></tr>`).join("")}</table></div></div></div>`;
@@ -351,7 +366,7 @@ function nil(){
 /* ---------- bracket ---------- */
 function bracket(){
   const g=G(), N=g.ncaa;
-  if(!N){ V().innerHTML=`<h2>NCAA Tournament</h2><p>76 teams starting in 2027: every conference champion plus at-large picks. The 12 lowest-seeded automatic qualifiers and the 12 lowest-seeded at-large teams play 12 Opening Round games. The 12 winners join the 52 other teams in the 64-team bracket.</p><p class="muted">The field is picked on Selection Sunday, after the conference tournaments.</p>${g.history.length?'<p>Last champion: '+tlink(g.history[g.history.length-1].champ)+'</p>':""}`; return; }
+  if(!N){ V().innerHTML=`<h2>NCAA Tournament</h2><p>76 teams starting in 2027: every conference champion plus at-large picks. The 12 lowest-seeded automatic qualifiers and the 12 lowest-seeded at-large teams play 12 Opening Round games. The 12 winners join the 52 other teams in the 64-team bracket.</p><p class="muted">The field is picked on Selection Sunday, after the conference tournaments.</p>${g.history.length?'<p>Last champion: '+tlink(g.history[g.history.length-1].champ)+'</p>':""}${bracketology()}`; return; }
   const res={}; N.rounds.forEach((rd,k)=>rd.games.forEach(x=>{ res[k+"|"+x.a+"|"+x.b]=x; }));
   const game=(k,a,b)=>{ const x=res[k+"|"+a+"|"+b]; const row=(t,s,w)=>`<div class="${x?(w?"w":"l"):""}"><span class="sd">${N.seedOf[t]||""}</span>${chip(t)} ${tlink(t)}<span class="sc">${x?(x.id?`<button class="lnk" data-box="${x.id}">${s}</button>`:s):""}</span></div>`;
     return `<div class="bg">${row(a,x&&x.as,x&&x.as>x.bs)}${row(b,x&&x.bs,x&&x.bs>x.as)}</div>`; };
@@ -453,7 +468,7 @@ function hist(){
   const ach=g.ach||{};
   V().innerHTML=`<h2>Coach achievements <span class="muted" style="font-size:18px">${Object.keys(ach).length} of ${Object.keys(C.ACH).length}</span></h2>${g.career?'<p class="small muted">Career mode: you started at a bottom-of-the-conference school.</p>':""}
   <div class="grid g4" style="margin-bottom:14px">${Object.entries(C.ACH).map(([k,t])=>`<div class="card" style="${ach[k]?"border-left:4px solid #D71920":"opacity:.55"}"><div class="small"><b>${esc(t)}</b></div><div class="small muted">${ach[k]?"Done in "+(ach[k]-1)+"-"+String(ach[k]).slice(2):"Not yet"}</div></div>`).join("")}</div>
-  <h2>Your seasons</h2>${g.history.length?`<div class="tw"><table class="t"><thead><tr><th>Season</th><th>Team</th><th class="n">Record</th><th class="n">Conf</th><th>NCAA</th><th class="n">Goals met</th><th class="n">Class rank</th><th>Champion</th></tr></thead><tbody>${g.history.slice().reverse().map(h=>`<tr><td>${h.y-1}-${String(h.y).slice(2)}</td><td>${tlink(h.team)}</td><td class="n">${h.w}-${h.l}</td><td class="n">${h.cw}-${h.cl}${h.conf?" (tourney champ)":""}</td><td>${esc(h.ncaa)}${h.seed?" ("+h.seed+" seed)":""}</td><td class="n">${h.goals!=null?h.goals+"/"+(h.gn||3):""}</td><td class="n">${h.cr||""}</td><td>${h.champ?tlink(h.champ):""}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Finish a season to start your history.</p>'}
+  <h2>Your seasons</h2>${g.history.length?`<div class="tw"><table class="t"><thead><tr><th>Season</th><th>Team</th><th class="n">Record</th><th class="n">Conf</th><th>NCAA</th><th class="n">Goals met</th><th class="n">Class rank</th><th>Level</th><th>Champion</th></tr></thead><tbody>${g.history.slice().reverse().map(h=>`<tr><td>${h.y-1}-${String(h.y).slice(2)}</td><td>${tlink(h.team)}</td><td class="n">${h.w}-${h.l}</td><td class="n">${h.cw}-${h.cl}${h.conf?" (tourney champ)":""}</td><td>${esc(h.ncaa)}${h.seed?" ("+h.seed+" seed)":""}</td><td class="n">${h.goals!=null?h.goals+"/"+(h.gn||3):""}</td><td class="n">${h.cr||""}</td><td class="small">${h.diff?esc((C.DIFF[h.diff]||{}).t||""):""}</td><td>${h.champ?tlink(h.champ):""}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Finish a season to start your history.</p>'}
   ${g.awards.length?`<h2>Awards</h2><div class="tw"><table class="t"><thead><tr><th>Season</th><th>Player of the Year</th><th>Freshman of the Year</th><th>First-team All-America</th></tr></thead><tbody>${g.awards.slice().reverse().map(a=>{ const n=id=>a.names&&a.names[id]?esc(a.names[id][0])+" ("+esc(G().teams[a.names[id][1]]?G().teams[a.names[id][1]].sh:"")+", "+a.names[id][3]+" ppg)":""; return `<tr><td>${a.y}</td><td>${n(a.poy)}</td><td>${n(a.froy)}</td><td class="small">${a.aa1.map(n).join("<br>")}</td></tr>`; }).join("")}</tbody></table></div>`:""}
   <h2>About the data</h2><div class="small" style="max-width:820px;line-height:1.6">
   <p><b>Rosters, coaches, 2026-27 stats, team colors:</b> ESPN, pulled ${D.pulled}. All 365 Division I teams and ${D.players.length.toLocaleString()} players.</p>
@@ -463,6 +478,10 @@ function hist(){
   <p><b>NIL budgets:</b> CBS Sports (Matt Norlander and Isaac Trotter, Oct 2026) seven spending tiers for 82 high-major programs, set at the middle of each tier. Every other school is an estimate, marked "est." No school publishes its real number.</p>
   <p><b>Recruits:</b> ESPN's 2027 top 100, 2028 top 60 and 2029 top 25 as of ${D.pulled}, with our own ratings. The rest of each class, and the class of 2030, is generated.</p>
   <p><b>Ideas borrowed from EA Sports College Football 26 and 27:</b> recruit stages and verbal flips, dealbreakers and program grades, dynamic dev traits, wear and tear, practice plans, athletic director goals, job security and the coaching carousel.</p>
+  <p><b>Ideas borrowed from older college basketball games:</b> Career Legacy, JUCO and international recruiting, and a home crowd that matters (College Hoops 2K8); coach challenges (NCAA March Madness 08); player retention and decision-day reveals (Draft Day Sports: College Basketball).</p>
+  <p><b>Difficulty:</b> Easy and Hard change only your program: recruiting pull, transfer pull, NIL budget, recruiting points, AD patience, player growth and retention, and a small edge in your games (+2.5 points on Easy, -2 on Hard). The other 364 schools play the same game on every level, so the national results stay realistic.</p>
+  <p><b>Calendar:</b> 2026-27 game dates are ESPN's. Postseason dates follow the NCAA's 2027 schedule (Selection Sunday March 14, Opening Round March 16-17, Final Four April 3 and 5 in Detroit); later years use the same weekdays. The transfer portal runs on the NCAA's 15-day window that opens the day after the title game, with its three-day dead period.</p>
+  <p><b>NBA GM link:</b> each simulated NBA Draft is saved in your browser, and NBA GM uses that class when its season reaches the same draft. 2027 uses the Gar's Scouting Report big board in both games.</p>
   <p><b>Prestige, facilities, coach ratings:</b> our estimates. National title counts are hand entered through Michigan's 2026 title.</p></div>`;
 }
 
@@ -490,7 +509,7 @@ function boxModal(id){
   const side=(tid,rows,pts)=>{ const T=g.teams[tid]; const tot=rows.reduce((a,r)=>r.map((v,i)=>i<5?0:(a[i]||0)+v),[]);
     return `<h3>${chip(tid)} ${esc(T?T.sh:"")} ${pts}</h3><div class="tw"><table class="t"><thead><tr><th>Player</th><th>Pos</th><th class="n">MIN</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th><th class="n">STL</th><th class="n">BLK</th><th class="n">TO</th><th class="n">FG</th><th class="n">3PT</th><th class="n">FT</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${g.players[r[0]]?plink(g.players[r[0]]):esc(r[1])}${r[3]?"":' <span class="muted small">bench</span>'}</td><td>${r[2]}</td><td class="n">${r[4]}</td><td class="n"><b>${r[5]}</b></td><td class="n">${r[6]}</td><td class="n">${r[7]}</td><td class="n">${r[8]}</td><td class="n">${r[9]}</td><td class="n">${r[10]}</td><td class="n">${r[11]}-${r[12]}</td><td class="n">${r[13]}-${r[14]}</td><td class="n">${r[15]}-${r[16]}</td></tr>`).join("")}
     <tr style="font-weight:700"><td>Team</td><td></td><td></td><td class="n">${tot[5]||0}</td><td class="n">${tot[6]||0}</td><td class="n">${tot[7]||0}</td><td class="n">${tot[8]||0}</td><td class="n">${tot[9]||0}</td><td class="n">${tot[10]||0}</td><td class="n">${tot[11]||0}-${tot[12]||0}</td><td class="n">${tot[13]||0}-${tot[14]||0}</td><td class="n">${tot[15]||0}-${tot[16]||0}</td></tr></tbody></table></div>`; };
-  modal(`<div class="kick">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div><button class="b sm" id="bxReplay" style="float:right;margin-right:80px">Watch replay</button><h2>${esc(g.teams[b.a]?g.teams[b.a].sh:"")} ${b.as} at ${esc(g.teams[b.h]?g.teams[b.h].sh:"")} ${b.hs}</h2>${side(b.a,b.pa,b.as)}${side(b.h,b.ph,b.hs)}`);
+  modal(`<div class="kick">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div><button class="b sm" id="bxReplay" style="float:right;margin-right:80px">Watch replay</button><h2>${esc(g.teams[b.a]?g.teams[b.a].sh:"")} ${b.as} ${(b.nt!=null?b.nt:b.tag)?"vs":"at"} ${esc(g.teams[b.h]?g.teams[b.h].sh:"")} ${b.hs}</h2>${side(b.a,b.pa,b.as)}${side(b.h,b.ph,b.hs)}`);
   const rb=document.querySelector(".modal:last-child #bxReplay"); if(rb) rb.onclick=()=>{ rb.closest(".modal").remove(); liveView(id); };
 }
 function teamModal(id){
@@ -519,6 +538,17 @@ function playerModal(id){
    ${P.car.length?`<h3>Career (sim)</h3><div class="tw"><table class="t"><tr><th>Yr</th><th>Team</th><th class="n">GP</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th></tr>${P.car.map(c=>`<tr><td>${c.y}</td><td>${g.teams[c.t]?esc(g.teams[c.t].sh):""}</td><td class="n">${c.gp}</td><td class="n">${c.gp?(c.pts/c.gp).toFixed(1):"-"}</td><td class="n">${c.gp?(c.reb/c.gp).toFixed(1):"-"}</td><td class="n">${c.gp?(c.ast/c.gp).toFixed(1):"-"}</td></tr>`).join("")}</table></div>`:""}</div></div>`);
 }
 
+/* bracketology: the field if it were picked today */
+function bracketology(){
+  const g=G(); if(!(g.phase==="reg"||g.phase==="ctour"||g.phase==="sel") || g.day<14) return "";
+  const P=C.projectField(); const us=g.user; const s=P.seed[us];
+  const mine = s ? `You're projected as a No. ${s} seed${P.orSet.includes(us)?" in the Opening Round":""}${P.lastIn.includes(us)?" (one of the last four in)":""}${P.aq.includes(us)?" (as your conference's leader)":""}.` : P.out.includes(us) ? "You're one of the first four teams out." : "You're not in the projected field.";
+  const line=n=>P.field.filter(t=>P.seed[t]===n).map(t=>`${chip(t)} ${tlink(t)}`).join(" ");
+  return `<h2>Bracketology</h2><p class="small muted">The field if it were picked today, using the same rules as Selection Sunday. Conference leaders stand in for champions until the tournaments are over.</p>
+  <div class="flag" style="margin:8px 0"><b>${esc(mine)}</b></div>
+  <div class="tw"><table class="t"><tbody>${[1,2,3,4,5,6,7,8].map(n=>`<tr><td class="n" style="width:60px"><b>${n} seeds</b></td><td>${line(n)}</td></tr>`).join("")}</tbody></table></div>
+  <p class="small" style="margin-top:8px"><b>Last four in:</b> ${P.lastIn.map(t=>chip(t)+" "+tlink(t)).join(" · ")}<br><b>First four out:</b> ${P.out.map(t=>chip(t)+" "+tlink(t)).join(" · ")}</p>`;
+}
 /* ---------- live game: play-by-play rebuilt from the box score, so it always matches the final ---------- */
 function seeded(str){ let h=1779033703^str.length; for(let i=0;i<str.length;i++){ h=Math.imul(h^str.charCodeAt(i),3432918353); h=h<<13|h>>>19; } return ()=>{ h=Math.imul(h^h>>>16,2246822507); h=Math.imul(h^h>>>13,3266489909); h^=h>>>16; return (h>>>0)/4294967296; }; }
 function buildPBP(id){
@@ -569,7 +599,8 @@ function liveView(id){
    <div class="grid g2"><div><h3>Play by play</h3><div id="lvFeed" class="lvfeed"></div></div><div><h3>Leaders</h3><div id="lvLead"></div><h3>Team stats</h3><div id="lvStats"></div></div></div>`);
   const m=document.querySelector(".modal:last-child"); const box=m.querySelector(".box"); box.style.maxWidth="980px";
   let t=0, k=0, sp=1, paused=false, half=false; const N=P.ev.length;
-  const pre=(C.homeEdge?C.homeEdge(TH):3.2)*(b.tag?0:1);
+  const neutral = b.nt!=null ? !!b.nt : !!b.tag;
+  const pre = neutral ? 0 : C.homeEdge(TH);
   const Phi=x=>1/(1+Math.exp(-1.702*x));
   const stats={a:{}, h:{}};
   const draw=()=>{

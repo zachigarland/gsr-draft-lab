@@ -19,3 +19,10 @@
 - `data/cbb_recruits_future.json`: ESPN 2028 top 60 and 2029 top 25 (Dec 23). 2030 is generated; a new class is added 3 years out every offseason.
 - 15 attributes per player from stats (build_data.py TMPL and fine_pos), archetypes, badges, dev traits, rotation by position, injuries (NCAA ISP rates), fatigue, practice plans, AD goals, job security, firing and job offers, awards, staff auto-recruiting.
 - Save key `cbbgmSave2` (old v1 saves are ignored).
+
+## v3 (Dec 23-25, 2026)
+- Saves: gzip in IndexedDB (db `cbbgm`, store `s`, key `cbbgmSave3`), localStorage fallback. `migrate()` in game.js fills in fields added after a save was made, so v3 saves from any earlier build keep working.
+- Data added: real 2026-27 schedules (`data/cbb_schedules.json`, ESPN), program history (`data/cbb_history.json`, Sports Reference), NBA alumni (`data/cbb_nba_alumni.json` + `data/bref_map.json`, Basketball Reference), GSR 2027 big board for the draft.
+- Systems: live transfer portal with NIL bidding (5 rounds on the real Apr 7-21 window), promises, official visits, NBA Draft (2 rounds), conference tournaments and NCAA rounds one at a time with real 2027 dates, bracketology, live games rebuilt from box scores, recruiting history, achievements, career mode, JUCO and international recruits, home court by school, program budget, difficulty (DIFF in game.js: Easy and Hard change only the user's program).
+- NBA GM link: `exportDraft()` writes localStorage `gfoCBBDraft`; `_build/nba-gm/gsr_draft.js` `cbbClass()` reads it.
+- Tests: `test_engine.js` (seasons + realism), `test_long.js [seasons] [team] [difficulty]` (integrity checks after every phase on each difficulty), `test_recruit.js`, `test_portal.js`, `calibrate.js`, `test_ui.py` (Chromium run through every tab), `test_audit.py [team] [difficulty]` (every tab in every phase, dark mode, phone width, contact sheets in /tmp).
