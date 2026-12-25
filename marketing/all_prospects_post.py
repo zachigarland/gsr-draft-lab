@@ -6,6 +6,8 @@ import json, re, html, unicodedata
 W = '/home/claude/work/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
 board = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])
+REP = json.load(open(W + 'reports_all.json'))
+SEC = [('why', "Why he's here"), ('role', 'NBA role'), ('str', 'Strengths'), ('weak', 'Weaknesses'), ('improve', 'Needs to improve'), ('swing', 'Swing skill'), ('extra', 'Worth knowing')]
 
 def slug(s):
     s = unicodedata.normalize('NFD', s); s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
@@ -286,12 +288,12 @@ def stat_short(p):
     return s + f" in {gm[1]} games."
 
 TIERS = [
-    ('S', 1, 3, "The three players I'd take first."),
-    ('A', 4, 9, "The rest of my top 10 talent."),
-    ('B', 10, 14, "Lottery picks."),
-    ('C', 15, 31, "Roughly the rest of the first round."),
-    ('D', 32, 40, "The top of the second round. Every one of these players could go in the first."),
-    ('F', 41, 10**6, "Second-round picks and players to keep watching. Past 60, these are players I think can play their way into the draft."),
+    ('S', 1, 3, "Projected NBA outcome: All-Star or starter. These are the three players I'd take first."),
+    ('A', 4, 9, "Projected NBA outcome: starter or rotational piece."),
+    ('B', 10, 14, "Projected NBA outcome: rotational piece."),
+    ('C', 15, 31, "Projected NBA outcome: bench player."),
+    ('D', 32, 40, "Projected NBA outcome: end of the roster."),
+    ('F', 41, 10**6, "Projected NBA outcome: drafted, with time in the G League. Past 60, these are players I think can play their way into the draft."),
 ]
 
 e = lambda t: html.escape(t, quote=False)
@@ -306,7 +308,8 @@ INTRO = [
     ('p', "To start, here's my full 2027 NBA Draft big board. All 210 players are here, from No. 1 to No. 210, with a write-up and three NBA comps for each one."),
     ('p', "Stats are through the games on Dec 23. The live board on the site keeps updating as the season goes: " + f'<a href="{SITE}">{SITE.replace("https://", "")}</a>'),
     ('h2', "How to read it"),
-    ('p', "<strong>Tiers.</strong> S is 1 to 3. A is 4 to 9. B is 10 to 14. C is 15 to 31, roughly the rest of the first round. D is 32 to 40. F is 41 and below."),
+    ('p', "<strong>Tiers.</strong> Tiers are about the NBA player I think each prospect becomes, not where he gets picked. S (1 to 3) is an All-Star or starter. A (4 to 9) is a starter or rotational piece. B (10 to 14) is a rotational piece. C (15 to 31) is a bench player. D (32 to 40) is an end-of-roster player. F (41 and below) is a player who gets drafted and spends time in the G League."),
+    ('p', "<strong>Write-ups.</strong> Each player gets the same sections: why he's ranked where he is, his projected NBA role, his strengths and weaknesses, what he needs to improve and anything else worth knowing. The top 40 also get a swing skill, the one thing most likely to move him up or down."),
     ('p', "<strong>Comps.</strong> Every player gets three NBA comps: a ceiling, a likely outcome and a floor. They come from two places. The first is film. The second is a similar-seasons search I built. It takes every Division I season since 2006-07 with at least 400 minutes, keeps only players in the same class year and within 2 inches of height, and accounts for schedule strength. Then it ranks the closest matches on per-40 scoring, rebounding, passing, steals, blocks, turnovers and shooting. The search narrows the list. The film decides which of those players actually play like the prospect. A comp is about style and build. It doesn't mean I think a player turns into that exact player. From Tier F down, comps are listed as ceiling / likely / floor."),
     ('p', "<strong>Another year.</strong> This tag means I think a player should wait a year before entering the draft: go back to school, or play another season overseas. Some of them may be ready now, but with NIL money in college, I think another year is the better move for them. I still rank each one where I think his NBA value is."),
     ('p', "<strong>Outlets.</strong> I track where the major outlets rank every player. On the board you can sort by where I'm higher or lower than them, and that's where most of the write-ups below come from."),
@@ -326,8 +329,8 @@ def build():
         out_h.append(f'<{tag}>{txt}</{tag}>')
         plain = re.sub(r'<[^>]+>', '', txt).replace('&amp;', '&')
         out_m.append(('## ' if tag == 'h2' else '') + re.sub(r'<strong>(.*?)</strong>', r'**\1**', txt) if tag == 'p' else '## ' + plain)
-    missing = [p['name'] for p in board if p['name'] not in B]
-    extra = [n for n in B if n not in {p['name'] for p in board}]
+    missing = [p['name'] for p in board if not REP.get(p['name'], {}).get('role')]
+    extra = []
     for t, lo, hi, desc in TIERS:
         ps = [p for p in board if lo <= p['rank'] <= hi]
         if not ps: continue
@@ -336,24 +339,32 @@ def build():
         out_m += [f'## Tier {t}: {rng}', desc]
         for p in ps:
             url = f"{SITE}players/{slug(p['name'])}/"
-            blurb = B.get(p['name'], '')
-            inj = f" Injury: {p['inj']}." if p.get('inj') and t != 'F' else ''
+            r = REP.get(p['name'], {})
+            secs = [(lab, r[k]) for k, lab in SEC if r.get(k) and (t != 'F' or k != 'swing')]
+            inj = f"Injury: {p['inj']}." if p.get('inj') else ''
             if t != 'F':
                 st = stat_long(p)
-                comps = f"Comps: {p['boom']} (ceiling), {p['proj']} (likely), {p['bust']} (floor)."
+                comps = f"{p['boom']} (ceiling), {p['proj']} (likely), {p['bust']} (floor)."
                 out_h.append(f'<h3>{p["rank"]}. <a href="{url}">{e(p["name"])}</a></h3>')
                 out_h.append(f'<p>{e(info(p))}</p>')
-                out_h.append(f'<p>{e(blurb)}</p>')
-                if st: out_h.append(f'<p>{e(st)}</p>')
-                out_h.append(f'<p>{e(comps)}</p>')
-                out_m += [f"### {p['rank']}. {p['name']}", info(p), blurb] + ([st] if st else []) + [comps]
+                out_m += [f"### {p['rank']}. {p['name']}", info(p)]
+                for lab, txt in secs:
+                    out_h.append(f'<p><strong>{e(lab)}.</strong> {e(txt)}</p>'); out_m.append(f'**{lab}.** {txt}')
+                if inj: out_h.append(f'<p><strong>Injury.</strong> {e(p["inj"])}.</p>'); out_m.append(f"**Injury.** {p['inj']}.")
+                if st: out_h.append(f'<p><strong>Stats.</strong> {e(st)}</p>'); out_m.append(f'**Stats.** {st}')
+                out_h.append(f'<p><strong>Comps.</strong> {e(comps)}</p>'); out_m.append(f'**Comps.** {comps}')
             else:
                 st = stat_short(p)
-                comps = f"Comps: {p['boom']} / {p['proj']} / {p['bust']}."
+                comps = f"{p['boom']} / {p['proj']} / {p['bust']}."
                 tags = ', '.join(x for x in [p['cls'], p['pos'], p['ht'], 'Another year' if p.get('ret') else ''] if x)
-                body = ' '.join(x for x in [blurb, st or '', comps] if x)
-                out_h.append(f'<p><strong>{p["rank"]}. <a href="{url}">{e(p["name"])}</a></strong>, {e(p["team"])} ({e(tags)}). {e(body)}</p>')
-                out_m.append(f"**{p['rank']}. {p['name']}**, {p['team']} ({tags}). {body}")
+                parts_h = [f'<strong>{e(lab)}.</strong> {e(txt)}' for lab, txt in secs]
+                parts_m = [f'**{lab}.** {txt}' for lab, txt in secs]
+                if inj: parts_h.append(f'<strong>Injury.</strong> {e(p["inj"])}.'); parts_m.append(f"**Injury.** {p['inj']}.")
+                if st: parts_h.append(f'<strong>Stats.</strong> {e(st)}'); parts_m.append(f'**Stats.** {st}')
+                parts_h.append(f'<strong>Comps.</strong> {e(comps)}'); parts_m.append(f'**Comps.** {comps}')
+                out_h.append(f'<p><strong>{p["rank"]}. <a href="{url}">{e(p["name"])}</a></strong>, {e(p["team"])} ({e(tags)})</p>')
+                out_h.append('<p>' + ' '.join(parts_h) + '</p>')
+                out_m += [f"**{p['rank']}. {p['name']}**, {p['team']} ({tags})", ' '.join(parts_m)]
     for tag, txt in OUTRO:
         out_h.append(f'<{tag}>{txt}</{tag}>')
         out_m.append('## ' + txt if tag == 'h2' else re.sub(r'<a href="([^"]+)">(.*?)</a>', r'[\2](\1)', txt))
