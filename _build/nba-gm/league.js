@@ -270,7 +270,7 @@ function rosterShortNotice(){
 /* ---------- free agents all year: cap space, mid-level exception, minimum ---------- */
 function faDemand(p, tk){
   // difficulty changes only the price asked of your team; CPU teams see the market price
-  let ask = estimateFAAsk(p) * (tk && tk!==STATE.userTeam ? 1 : gameDiff().faAsk);
+  let ask = estimateFAAsk(p) * (tk && !isHuman(tk) ? 1 : gameDiff().faAsk);
   if(STATE.phase==='regular') ask *= Math.max(0.3, 1 - STATE.day/45);  // unsigned players come down fast once the season starts
   return Math.max(minSalary(p.yos||0), Math.round(ask/50000)*50000);
 }
@@ -459,7 +459,7 @@ function renderTeamStats(){
 /* ---------- CPU trade tags: stable, re-set only when a team's direction changes ---------- */
 function refreshTradeStatuses(){
   STATE.teams.forEach(t=>{
-    if(t.key===STATE.userTeam) return;
+    if(isHuman(t.key)) return;
     const tier = teamIdentity(t.key).tier;
     const roster = rosterOf(t.key).sort((a,b)=>playerTradeValue(b)-playerTradeValue(a));
     const sig = tier + ':' + roster.slice(0,3).map(p=>p.uid).join(',');

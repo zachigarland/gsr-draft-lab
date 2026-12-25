@@ -49,7 +49,7 @@ function chemTarget(tk){
   const mor = rot.length ? rot.reduce((s,p)=>s + (p.morale ?? 70), 0)/rot.length : 70;
   let v = 50 + (cont - 0.6)*40 + (mor - 70)*0.5;
   if(g>=5) v += (t.wins/g - 0.5)*30;
-  if(tk===STATE.userTeam) v += ((STATE.gmTrust ?? 50) - 50)*0.15;
+  if(isHuman(tk)) v += ((STATE.gmTrust ?? 50) - 50)*0.15;
   return clamp(v, 5, 98);
 }
 function updateChemistry(){
@@ -217,14 +217,14 @@ function runBuyouts(){
   STATE.buyouts ||= {};
   if(STATE.buyouts[STATE.seasonYear]) return;
   STATE.buyouts[STATE.seasonYear] = true;
-  const cands = STATE.players.filter(p=>p.team && p.team!==STATE.userTeam && !p.two_way && p.age>=29 && (p.years_remaining||0)===1 && ovr2k(p)>=72 && p.salary > 4e6
+  const cands = STATE.players.filter(p=>p.team && !isHuman(p.team) && !p.two_way && p.age>=29 && (p.years_remaining||0)===1 && ovr2k(p)>=72 && p.salary > 4e6
     && ['rebuilding','tanking'].includes(teamIdentity(p.team).tier)).sort((a,b)=>b.ovr-a.ovr).slice(0,6);
   cands.forEach(p=>{ const from = p.team; p._waivedFrom = from; waivePlayer(p, 85, false); p.buyoutFA = STATE.seasonYear; logNews(`Buyout: ${p.name} gives back part of his salary and leaves the ${teamName(from)}. Contenders will call.`); });
 }
 function buyoutSignings(){
   STATE.players.filter(p=>!p.team && p.buyoutFA===STATE.seasonYear).forEach(p=>{
     if(Math.random() > 0.3) return;
-    const teams = STATE.teams.map(t=>t.key).filter(k=>k!==STATE.userTeam && standardCount(k)<15 && ['contending','competitive'].includes(teamIdentity(k).tier));
+    const teams = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k) && standardCount(k)<15 && ['contending','competitive'].includes(teamIdentity(k).tier));
     if(!teams.length) return;
     const tk = teams.sort((a,b)=>faFitScore(p,b)-faFitScore(p,a))[0];
     signFreeAgent(p, tk, minSalary(p.yos||0), 1); delete p.buyoutFA;

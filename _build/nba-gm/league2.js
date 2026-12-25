@@ -122,7 +122,7 @@ function draftNextPick(){
   if(!STATE.draftLive) startLiveDraft();
   const s = currentSlot(); if(!s) return render();
   const owner = slotOwner(s).owner;
-  if(owner===STATE.userTeam){ showToast("You're on the clock."); return; }
+  if(isHuman(owner)){ if(owner!==STATE.userTeam) switchActive(owner, true); showToast("You're on the clock."); return; }
   const pick = cpuChooseProspect(owner);
   if(pick) makeDraftPick(pick.uid);
   NAV = 'draft'; VIEWPLAYER = null; saveGame(); render();
@@ -232,7 +232,7 @@ function faScore(p, offer){
   const better = rosterOf(offer.team).filter(x=>x.ovr>p.ovr && !x.two_way).length;
   s += better<5 ? 10 : better<8 ? 5 : -5;
   if(p.lastTeam===offer.team) s += p.faPersona==='loyal' ? 14 : 5;
-  if(offer.team===STATE.userTeam) s += gameDiff().faFit*0.6;
+  if(isHuman(offer.team)) s += gameDiff().faFit*0.6;
   p._faR ||= {}; if(p._faR[offer.team]==null) p._faR[offer.team] = Math.random()*6;
   return s + p._faR[offer.team];
 }
@@ -256,7 +256,7 @@ function faStartMarket(){
 function cpuMakeOffers(){
   const m = STATE.faMarket; if(!m) return;
   const pool = freeAgentPool().filter(p=>!p.retired).sort((a,b)=>b.ovr-a.ovr).slice(0,140);
-  const teams = STATE.teams.map(t=>t.key).filter(k=>k!==STATE.userTeam); shuffleArr(teams);
+  const teams = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k)); shuffleArr(teams);
   teams.forEach(tk=>{
     const mine = Object.values(m.offers).flat().filter(o=>o.team===tk);
     if(mine.length>=3 || standardCount(tk) + mine.length >= 15) return;
@@ -509,7 +509,7 @@ window.beginFreeAgency = function(){ const r = __beginFA0.apply(this, arguments)
 /* CPU rosters: 13 to 15 standard contracts, like the CBA asks */
 function enforceCpuRosters(){
   STATE.teams.forEach(t=>{
-    const tk = t.key; if(tk===STATE.userTeam) return;
+    const tk = t.key; if(isHuman(tk)) return;
     let g = 0;
     while(standardCount(tk) > 15 && g++ < 6){
       const cut = rosterOf(tk).filter(p=>!p.two_way).sort((a,b)=>(a.ovr - b.ovr) || (a.salary - b.salary))[0];

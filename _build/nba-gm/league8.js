@@ -10,7 +10,7 @@
 window.AFTER_RENDER_HOOKS = window.AFTER_RENDER_HOOKS || [];
 
 /* ---------- settings ---------- */
-function settings(){ STATE.settings ||= {prog:1, injury:1, trade:1, scoring:0}; return STATE.settings; }
+function settings(){ STATE.settings ||= {prog:1, injury:1, trade:1, scoring:0, pace:97.9}; if(STATE.settings.pace==null) STATE.settings.pace = 97.9; return STATE.settings; }
 const __accept8 = window.tradeAcceptMin;
 window.tradeAcceptMin = function(){ return __accept8.apply(this, arguments) * (STATE ? settings().trade : 1); };
 
@@ -53,7 +53,7 @@ const __unavail8 = window.unavailable;
 window.unavailable = function(p){
   if(__unavail8.apply(this, arguments)) return true;
   if(STATE.phase!=='regular' || !p.team) return false;
-  const rest = p.loadMgmt || (p.team!==STATE.userTeam && p.age>=33 && ovr2k(p)>=82);
+  const rest = p.loadMgmt || (!isHuman(p.team) && p.age>=33 && ovr2k(p)>=82);
   return !!(rest && (STATE.lastGameDay||{})[p.team] === SIM_DAY - 1);
 };
 const __simDay8 = window.simulateDay;
@@ -134,7 +134,7 @@ window.advancePlayoffRound = function(){
 };
 window.renderFiredScreen = function(){
   const seat = STATE.gmSeat;
-  const offers = STATE.jobOffers ||= STATE.teams.filter(t=>t.key!==STATE.userTeam).sort((a,b)=>winPct(a)-winPct(b)).slice(0,6).map(t=>t.key).sort(()=>Math.random()-0.5).slice(0, gameDiff().jobOffers||3);
+  const offers = STATE.jobOffers ||= STATE.teams.filter(t=>!isHuman(t.key)).sort((a,b)=>winPct(a)-winPct(b)).slice(0,6).map(t=>t.key).sort(()=>Math.random()-0.5).slice(0, gameDiff().jobOffers||3);
   return `<div style="max-width:620px;margin:60px auto;padding:0 20px" class="card">
     <h1 style="margin-top:0">You've been fired</h1>
     <p class="muted">Ownership of the ${teamName(STATE.userTeam)} moved on after ${seat.seasonsAsGM} season(s). Other teams want to talk.</p>
@@ -144,9 +144,9 @@ window.renderFiredScreen = function(){
 window.attachFiredHandlers = function(){
   const b = document.getElementById('btnAcknowledgeFired'); if(b) b.onclick = ()=>{ deleteSave(); STATE = null; render(); };
   document.querySelectorAll('[data-takejob]').forEach(x=>x.onclick = ()=>{
-    const old = STATE.userTeam, k = x.dataset.takejob;
+    const old = STATE.mainTeam || STATE.userTeam, k = x.dataset.takejob;
     (STATE.gmHistory ||= []).push({team:old, seasons:STATE.gmSeat.seasonsAsGM, until:STATE.seasonLabel});
-    STATE.userTeam = k; STATE.gmSeat = {confidence:seatStart(60), seasonsAsGM:0, expectedWins:seatExpected(k), fired:false}; delete STATE.jobOffers;
+    STATE.userTeam = k; afterNewJob(old, k); STATE.gmSeat = {confidence:seatStart(60), seasonsAsGM:0, expectedWins:seatExpected(k), fired:false}; delete STATE.jobOffers;
     logNews(`You were hired as GM of the ${teamName(k)}.`); NAV = 'dashboard'; saveGame(); render();
   });
 };
@@ -276,6 +276,7 @@ function renderSettings(){
     ${slider('injury','Injury rate',0,2,0.1,pct,'0% turns injuries off.')}
     ${slider('trade','Trade strictness',0.8,1.4,0.02,pct,'On top of your difficulty. 100% is normal for it.')}
     ${slider('scoring','Scoring level',-8,8,1,v=>(v>0?'+':'')+v+' pts','Points per team per game vs the real 2026-27 average (112.6).')}
+    ${slider('pace','Pace',92,104,0.5,v=>(+v).toFixed(1)+' poss.','Possessions per team per game. The real 2026-27 pace is 97.9. More possessions means more points, shots, rebounds and assists.')}
     </div><button class="small" id="setReset" style="margin-top:10px">Reset to defaults</button></div>
     <div class="card"><h3>Switch teams</h3><p class="small">Take over another team in this league. The CPU runs your old team from here on.</p>
       <select id="switchTeam" aria-label="Team">${TEAMS.slice().sort((a,b)=>a.city.localeCompare(b.city)).map(t=>`<option value="${t.key}" ${t.key===STATE.userTeam?'selected':''}>${t.city} ${t.name}</option>`).join('')}</select> <button class="small primary" id="switchGo">Switch</button></div>`;
@@ -304,9 +305,9 @@ AFTER_RENDER_HOOKS.push(function layer8(){
   if(nav && !document.getElementById('navSet')){ const it = [...nav.querySelectorAll('.navbtn')].find(n=>/^Customize League/.test(n.textContent)); if(it){ it.insertAdjacentHTML('afterend', `<div class="navbtn ${NAV==='settings'?'active':''}" id="navSet">League Settings</div>`); document.getElementById('navSet').onclick = ()=>{ NAV='settings'; VIEWPLAYER=null; VIEWBOX=null; SIDEBAR_OPEN=false; render(); }; } }
   if(NAV==='settings' && !VIEWPLAYER){
     document.querySelectorAll('[data-set]').forEach(r=>{ r.oninput = ()=>{ settings()[r.dataset.set] = +r.value; const v = document.querySelector(`[data-setv="${r.dataset.set}"]`); if(v) v.textContent = r.dataset.set==='scoring' ? ((+r.value>0?'+':'')+r.value+' pts') : Math.round(r.value*100)+'%'; }; r.onchange = ()=>saveGame(); });
-    const rs = document.getElementById('setReset'); if(rs) rs.onclick = ()=>{ STATE.settings = {prog:1, injury:1, trade:1, scoring:0}; saveGame(); render(); };
-    const sw = document.getElementById('switchGo'); if(sw) sw.onclick = ()=>{ const k = document.getElementById('switchTeam').value; if(k===STATE.userTeam) return; (STATE.gmHistory ||= []).push({team:STATE.userTeam, seasons:(STATE.gmSeat||{}).seasonsAsGM||0, until:STATE.seasonLabel, switched:true});
-      STATE.userTeam = k; VIEWTEAM = k; STATE.gmSeat = {confidence:seatStart(65), seasonsAsGM:0, expectedWins:seatExpected(k), fired:false}; STATE.tradeVersion = (STATE.tradeVersion||0)+1; logNews(`You took over the ${teamName(k)}.`); NAV = 'dashboard'; saveGame(); render(); };
+    const rs = document.getElementById('setReset'); if(rs) rs.onclick = ()=>{ STATE.settings = {prog:1, injury:1, trade:1, scoring:0, pace:97.9}; saveGame(); render(); };
+    const sw = document.getElementById('switchGo'); if(sw) sw.onclick = ()=>{ const k = document.getElementById('switchTeam').value; if(k===STATE.userTeam) return; const oldMain = STATE.mainTeam || STATE.userTeam; (STATE.gmHistory ||= []).push({team:oldMain, seasons:(STATE.gmSeat||{}).seasonsAsGM||0, until:STATE.seasonLabel, switched:true});
+      STATE.userTeam = k; VIEWTEAM = k; afterNewJob(oldMain, k); STATE.gmSeat = {confidence:seatStart(65), seasonsAsGM:0, expectedWins:seatExpected(k), fired:false}; STATE.tradeVersion = (STATE.tradeVersion||0)+1; logNews(`You took over the ${teamName(k)}.`); NAV = 'dashboard'; saveGame(); render(); };
   }
   if(NAV==='frontoffice' && !VIEWPLAYER){ const last = document.querySelector('.main .card:last-of-type'); if(last && !document.getElementById('legMark')) last.insertAdjacentHTML('afterend', `<span id="legMark"></span>` + legacyCards()); }
   document.querySelectorAll('[data-retire]').forEach(b=>b.onclick=()=>retireJersey(b.dataset.retire));

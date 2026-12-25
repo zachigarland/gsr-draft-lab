@@ -191,7 +191,7 @@ AFTER_RENDER_HOOKS.push(function tradeRulesUI(){
 /* ---------- buyout rule for apron teams ---------- */
 const __runBuyouts6 = window.runBuyouts;
 window.runBuyouts = function(){
-  STATE.players.forEach(p=>{ if(p.team && p.team!==STATE.userTeam) p._preBuyout = p.salary; });
+  STATE.players.forEach(p=>{ if(p.team && !isHuman(p.team)) p._preBuyout = p.salary; });
   const r = __runBuyouts6.apply(this, arguments);
   STATE.players.forEach(p=>{ if(p.buyoutFA===STATE.seasonYear && p._preBuyout) p.preBuyoutSalary = p._preBuyout; delete p._preBuyout; });
   return r;
@@ -200,7 +200,7 @@ function buyoutBlocked(p, tk){ return p.preBuyoutSalary > CBA.NTMLE && p.buyoutF
 window.buyoutSignings = function(){
   STATE.players.filter(p=>!p.team && p.buyoutFA===STATE.seasonYear).forEach(p=>{
     if(Math.random() > 0.3) return;
-    const teams = STATE.teams.map(t=>t.key).filter(k=>k!==STATE.userTeam && standardCount(k)<15 && ['contending','competitive'].includes(teamIdentity(k).tier) && !buyoutBlocked(p,k));
+    const teams = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k) && standardCount(k)<15 && ['contending','competitive'].includes(teamIdentity(k).tier) && !buyoutBlocked(p,k));
     if(!teams.length) return;
     const tk = teams.sort((a,b)=>faFitScore(p,b)-faFitScore(p,a))[0];
     signFreeAgent(p, tk, minSalary(p.yos||0), 1); delete p.buyoutFA;

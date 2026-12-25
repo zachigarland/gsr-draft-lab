@@ -158,7 +158,7 @@ rep("""  const backBtn = document.getElementById('btnBackFromProfile');""", """ 
 
 # ---------- rosters never drop below 14 ----------
 rep("""    // the real NBA requires at least 12 active players regardless of cap room — a cap-strapped""",
-    """    if(tk!==STATE.userTeam) fillRoster(tk);
+    """    if(!isHuman(tk)) fillRoster(tk);
     // the real NBA requires at least 12 active players regardless of cap room — a cap-strapped""")
 rep("""  STATE.gmSeat.expectedWins = expectedWinsFor(STATE.userTeam);
   STATE.ownerMandate = issueOwnerMandate();
@@ -358,7 +358,7 @@ rep("""  return {off, def, ovr:(off+def)/2, roster:rotation, fullOrder:byMin};""
   let strength = 0.7*wavg + 0.3*(top3.reduce((a,b)=>a+b,0)/Math.max(1,top3.length));
   strength += (moraleEffect + (coach ? ((coach.offense+coach.defense)/2-50)/50*1.2 : 0));
   strength += realFormAdj(teamKey, roster) / TEAM_PTS_PER_OVR;
-  if(teamKey===STATE.userTeam) strength += (gameDiff().simEdge||0);
+  if(isHuman(teamKey)) strength += (gameDiff().simEdge||0);
   return {off, def, ovr:strength, roster:rotation, fullOrder:byMin};""")
 rep("""function teamOverall(teamKey){""", """const TEAM_PTS_PER_OVR = 2.1;  // points of expected margin per point of team strength
 function realFormAdj(teamKey, roster){
@@ -479,7 +479,7 @@ rep("""      ${navItem('leaders','Leaders')}""", """      ${navItem('teamstats',
 rep("""    case 'leaders': return renderLeaders();""", """    case 'leaders': return renderLeaders();
     case 'teamstats': return renderTeamStats();""")
 # the front office no longer signs players for you: you get a prompt instead (see league.js)
-rep("""  while(rosterOf(tk).length < ROSTER_TARGET && guard++ < 15){""", """  while(tk!==STATE.userTeam && rosterOf(tk).length < ROSTER_TARGET && guard++ < 15){""")
+rep("""  while(rosterOf(tk).length < ROSTER_TARGET && guard++ < 15){""", """  while(!isHuman(tk) && rosterOf(tk).length < ROSTER_TARGET && guard++ < 15){""")
 # rookie-scale team options: real teams keep young players on cheap rookie deals
 rep("""      if(ask < next*0.7){""", """      if(ask < next*0.7 && !(p.rookie_scale && (p.age<=23 || ovr2k(p)>=70 || pot2k(p)>=78))){""")
 rep("""    const sendList = [...r.giveP.map(p=>p.name), ...r.giveK.map(pk=>pickLabelUI(pk,teamA))].join(', ')||'nothing';
@@ -547,7 +547,7 @@ rep("""  if(!STATE.draftOrder2) STATE.draftOrder2 = STATE.teams.slice().sort((a,
 rep("""  const hBox = [...boxFor(H.roster, 240 - hDeep.minTotal), ...hDeep.box];
   const aBox = [...boxFor(A.roster, 240 - aDeep.minTotal), ...aDeep.box];""", """  function planBox(teamKey){
     const gp = STATE.gameplan && STATE.gameplan[teamKey];
-    if(teamKey!==STATE.userTeam || !gp || !gp.on) return null;
+    if(!isHuman(teamKey) || !gp || !gp.on) return null;
     const ros = rosterOf(teamKey).filter(p=>!(p.injuryWeeks>0) && (gp.min[p.uid]||0)>0);
     if(ros.length<5) return null;
     let mins = ros.map(p=>gp.min[p.uid]*noise(0.92,1.08)); const ms = sum(mins)||1;
@@ -571,7 +571,7 @@ rep("""      ${playerAvatar(p,20)} ${p.name} <span class="muted small">${p.pos} 
 _i = doc.index("""    ${(()=>{ const tags = playerScoutingTags(p); if(!tags.length) return ''; return `<div class="muted small" style="margin-top:10px">Scouting tags</div>""")
 _j = doc.index("})()}", _i) + len("})()}")
 doc = doc[:_i] + doc[_j:]
-rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + """
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + (HERE / "league10.js").read_text() + (HERE / "league11.js").read_text() + """
 /* ---------- BOOT ---------- */""")
 # after year one, stacked teams stop running away: margins past 8 points count half (keeps wins near the real 15-68 range)
 rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  let margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR;
@@ -638,3 +638,15 @@ rep("  const potCell = p => `<span class=\"badge\" title=\"Potential${width>6?' 
 rep("const baseChance = 0.0032 * ageRisk * staminaRisk * medicalFactor;", "const baseChance = 0.0032 * ageRisk * staminaRisk * medicalFactor * (typeof injuryRiskMult==='function' ? injuryRiskMult(real) : 1);")
 # scoring level setting
 rep("const baseScore = 112.5 + randInt(-6,6);", "const baseScore = 112.5 + ((STATE.settings||{}).scoring||0) + randInt(-6,6);")
+
+# ---------- Dec 25 pass 10 ----------
+# CPU trades, CPU offers, CPU free agency and CPU coach changes leave every team you run alone
+rep("  const cpuTeams = TEAMS.map(t=>t.key).filter(k=>k!==STATE.userTeam);", "  const cpuTeams = TEAMS.map(t=>t.key).filter(k=>!isHuman(k));")
+rep("  const cpuTeams = TEAMS.map(t=>t.key).filter(k=>k!==STATE.userTeam && ", "  const cpuTeams = TEAMS.map(t=>t.key).filter(k=>!isHuman(k) && ")
+rep("  const order = STATE.teams.map(t=>t.key).filter(k=>k!==STATE.userTeam);\n  shuffleArr(order);", "  const order = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k));\n  shuffleArr(order);")
+rep("    if(t.key===STATE.userTeam) return;\n    let coach = STATE.teamCoach[t.key];", "    if(isHuman(t.key)) return;\n    let coach = STATE.teamCoach[t.key];")
+# pace: more possessions, more points; shot and rebound counts scale before the box is matched to the score
+rep("const baseScore = 112.5 + ((STATE.settings||{}).scoring||0) + randInt(-6,6);", "const baseScore = 112.5*(typeof paceF==='function' ? paceF() : 1) + ((STATE.settings||{}).scoring||0) + randInt(-6,6);")
+rep("  reconcileBox(hBox, hScore); reconcileBox(aBox, aScore);\n", "  if(typeof paceScaleBox==='function'){ paceScaleBox(hBox); paceScaleBox(aBox); }\n  reconcileBox(hBox, hScore); reconcileBox(aBox, aScore);\n")
+# personality: Laid Back players' moods swing less, Pat My Back players sink faster
+rep("  p.morale = clamp(Math.round(cur + (target-cur)*0.25), 0, 100);", "  p.morale = clamp(Math.round(cur + (target-cur)*0.25*(typeof moraleRate==='function' ? moraleRate(p, target-cur) : 1)), 0, 100);")

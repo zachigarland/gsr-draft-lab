@@ -228,7 +228,7 @@ function simDraftPicks(stopAtUser){
   const d = STATE.draftLive; let guard = 0;
   while(d && !d.done && guard++<200){
     const res = slotOwner(d.slots[d.idx]);
-    if(stopAtUser && res.owner===STATE.userTeam) break;
+    if(stopAtUser && (typeof isHuman==='function' ? isHuman(res.owner) : res.owner===STATE.userTeam)){ if(res.owner!==STATE.userTeam && typeof switchActive==='function') switchActive(res.owner, true); break; }
     const p = cpuChooseProspect(res.owner);
     if(!p){ d.done = true; break; }
     makeDraftPick(p.uid);

@@ -16,7 +16,7 @@ for(const d of ['easy','medium','hard']){
   ok(Math.abs(neutral - 1.1) < 1e-9 && nd===DIFFICULTY.medium, d+' CPU-to-CPU not neutral: '+neutral);
   ok(Math.abs(tradeAcceptMin() - D.tradeMin*1.4) < 1e-9, d+' slider not applied to user trades');
   STATE.settings.trade = 1;
-  const fa = freeAgentPool().filter(p=>!p.retired).sort((a,b)=>b.ovr-a.ovr)[0];
+  const fa = freeAgentPool().filter(p=>!p.retired).sort((a,b)=>faDemand(b,'BOS')-faDemand(a,'BOS'))[0];
   const mine = faDemand(fa), cpu = faDemand(fa, 'BOS');
   r.faUserVsCpu = (mine/cpu).toFixed(2);
   ok(Math.abs(mine/cpu - D.faAsk) < 0.03 || mine===minSalary(fa.yos||0), d+' FA ask ratio '+(mine/cpu));
@@ -51,8 +51,9 @@ STATE.playoffs = {champion:'CHI', round:5, east:[], west:[], history:[]}; STATE.
 checkSeasonAchievements(); ok(!STATE.achievements.hardtitle, 'Hard achievement after switching');
 STATE.diffSeasonMin = 2; checkSeasonAchievements(); ok(!!STATE.achievements.hardtitle, 'Hard achievement not earned');
 // weekly scouting points
-for(const d of ['easy','medium']){ newGame('CHI', {difficulty:d}); HELP_OPEN=false; const p0 = scoutState().pts; let g=0; while(STATE.day < 15 && g<40){ simulateDay(); g++; } out[d].scoutPts = scoutState().pts - p0; }
-ok(out.easy.scoutPts > out.medium.scoutPts, 'Easy scouting points '+out.easy.scoutPts+' vs '+out.medium.scoutPts);
+// weekly points: 1 + half the scouting level, +1 on Easy (the level now comes from the head scout, so compare against each league's own level)
+for(const d of ['easy','medium']){ newGame('CHI', {difficulty:d}); HELP_OPEN=false; const lvl = STATE.frontOffice.CHI.scouting||0, p0 = scoutState().pts; let g=0, weeks=0; while(STATE.day < 15 && g<40){ simulateDay(); g++; if(STATE.day%7===0) weeks++; }
+  out[d].scoutPts = scoutState().pts - p0; ok(out[d].scoutPts === weeks*(1 + Math.floor(lvl/2) + (DIFFICULTY[d].scoutPts||0)), d+' weekly scouting points '+out[d].scoutPts+' for level '+lvl+' over '+weeks+' weeks'); }
 // a season on each difficulty: the league around you is the same
 for(const d of ['easy','medium','hard']){
   newGame('NOP', {difficulty:d}); HELP_OPEN=false; let g=0; while(regularSeasonRemaining() && g<300){ simulateDay(); g++; }
