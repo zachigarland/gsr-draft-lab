@@ -171,8 +171,9 @@ POSW = {'PG': 'point guard', 'SG': 'guard', 'SF': 'wing', 'PF': 'forward', 'C': 
 def role(c, prospect):
     n = c['name']
     if n in ROLE: return ROLE[n]
-    pos = prospect['pos'].split('/')[0]; ht = prospect['ht']
-    w = f"a {ht} {POSW.get(pos, 'player')}"
+    # use the comp's own height, never the prospect's (fixed Dec 25; research/comp_lines.py writes the full fact-based lines)
+    pos = prospect['pos'].split('/')[0]; ht = c.get('ht') or ''
+    w = f"a {ht} {POSW.get(pos, 'player')}".replace('a  ', 'a ')
     g = c.get('nba_g') or 0
     t = 'shooter' if (c.get('nba_tp') or 0) >= 36 and (c.get('nba_tpa') or 0) >= 2 else ''
     if g < 60: return f"{w} who had a strong college career but only got a short NBA look"
