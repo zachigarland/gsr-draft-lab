@@ -300,6 +300,7 @@ def player_page(p, ctx):
         if r.get('improve'): out.append(f'<h4>What he needs to improve</h4><p>{esc(r["improve"])}</p>')
         out.append(f'<h4>Swing skill</h4><p>{esc(r.get("swing", ""))}</p>')
         if r.get('extra'): out.append(f'<h4>Worth knowing</h4><p>{esc(r["extra"])}</p>')
+        if r.get('scouts'): out.append(f'<h4>What others are saying</h4><p>{esc(r["scouts"])}</p>')
         out.append('</section>')
     out.append(f'<section class="sec" id="media" data-slug="{s}" hidden></section>')
     out.append(f'''<section class="sec"><h2>NBA comps</h2><div class="comps"><div><span>Ceiling</span><b>{esc(p.get("boom", ""))}</b></div>

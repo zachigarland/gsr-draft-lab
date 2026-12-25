@@ -432,35 +432,35 @@
     ],
     [
      "Scoring (pts per 36)",
-     82
+     83
     ],
     [
      "Getting to the line (FTA rate)",
-     81
+     79
     ],
     [
      "Passing (ast per 36)",
-     68
+     69
     ],
     [
      "Steals (per 36)",
-     58
+     59
     ],
     [
      "3-point %",
-     54
+     53
     ],
     [
      "Blocks (per 36)",
-     49
+     48
     ],
     [
      "3-point volume (3PA rate)",
-     35
+     36
     ],
     [
      "True shooting %",
-     30
+     29
     ],
     [
      "Free throw %",
@@ -468,15 +468,15 @@
     ],
     [
      "Assist to turnover",
-     11
+     12
     ],
     [
      "Turnovers (per 36)",
-     4
+     3
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Rebounding (per 36)",
@@ -484,21 +484,21 @@
     ],
     [
      "Scoring (pts per 36)",
-     82
+     83
     ],
     [
      "Getting to the line (FTA rate)",
-     81
+     79
     ]
    ],
    "weak": [
     [
      "Turnovers (per 36)",
-     4
+     3
     ],
     [
      "Assist to turnover",
-     11
+     12
     ],
     [
      "Free throw %",
@@ -506,7 +506,7 @@
     ],
     [
      "True shooting %",
-     30
+     29
     ]
    ],
    "small": false
@@ -595,15 +595,15 @@
    "all": [
     [
      "Passing (ast per 36)",
-     96
+     97
     ],
     [
      "Steals (per 36)",
-     89
+     90
     ],
     [
      "Scoring (pts per 36)",
-     82
+     83
     ],
     [
      "3-point %",
@@ -611,19 +611,19 @@
     ],
     [
      "Assist to turnover",
-     68
+     69
     ],
     [
      "Rebounding (per 36)",
-     67
+     66
     ],
     [
      "Getting to the line (FTA rate)",
-     63
+     62
     ],
     [
      "True shooting %",
-     54
+     53
     ],
     [
      "Free throw %",
@@ -631,7 +631,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     18
+     17
     ],
     [
      "Turnovers (per 36)",
@@ -643,19 +643,19 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Passing (ast per 36)",
-     96
+     97
     ],
     [
      "Steals (per 36)",
-     89
+     90
     ],
     [
      "Scoring (pts per 36)",
-     82
+     83
     ],
     [
      "3-point %",
@@ -673,7 +673,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     18
+     17
     ]
    ],
    "small": false
@@ -892,6 +892,7 @@
   "sv": 10,
   "tpm": 24,
   "ret": false,
+  "inj": "Shoulder injury, missed the Dec 22 game against Western Michigan. Musselman isn't sure when he'll be back.",
   "adv": {
    "g": 13,
    "mp": 31.5,
@@ -1250,36 +1251,36 @@
   "sw": {
    "all": [
     [
-     "Blocks (per 36)",
-     79
+     "Passing (ast per 36)",
+     78
     ],
     [
-     "Passing (ast per 36)",
-     77
+     "Blocks (per 36)",
+     78
     ],
     [
      "Rebounding (per 36)",
-     75
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     58
+     74
     ],
     [
      "Scoring (pts per 36)",
-     56
+     57
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     57
     ],
     [
      "3-point volume (3PA rate)",
-     54
+     55
     ],
     [
      "Steals (per 36)",
-     49
+     50
     ],
     [
      "Assist to turnover",
-     42
+     43
     ],
     [
      "Turnovers (per 36)",
@@ -1287,7 +1288,7 @@
     ],
     [
      "True shooting %",
-     11
+     10
     ],
     [
      "Free throw %",
@@ -1299,19 +1300,19 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
-     "Blocks (per 36)",
-     79
+     "Passing (ast per 36)",
+     78
     ],
     [
-     "Passing (ast per 36)",
-     77
+     "Blocks (per 36)",
+     78
     ],
     [
      "Rebounding (per 36)",
-     75
+     74
     ]
    ],
    "weak": [
@@ -1325,7 +1326,7 @@
     ],
     [
      "True shooting %",
-     11
+     10
     ],
     [
      "Turnovers (per 36)",
@@ -1997,31 +1998,31 @@
     ],
     [
      "Blocks (per 36)",
-     74
+     72
     ],
     [
      "Free throw %",
-     73
+     71
     ],
     [
      "3-point volume (3PA rate)",
-     51
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     44
+     52
     ],
     [
      "Assist to turnover",
-     44
+     45
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     43
     ],
     [
      "Turnovers (per 36)",
-     42
+     43
     ],
     [
      "Passing (ast per 36)",
-     37
+     38
     ],
     [
      "Scoring (pts per 36)",
@@ -2029,15 +2030,15 @@
     ],
     [
      "True shooting %",
-     23
+     22
     ],
     [
      "3-point %",
-     21
+     20
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Rebounding (per 36)",
@@ -2049,21 +2050,21 @@
     ],
     [
      "Blocks (per 36)",
-     74
+     72
     ],
     [
      "Free throw %",
-     73
+     71
     ]
    ],
    "weak": [
     [
      "3-point %",
-     21
+     20
     ],
     [
      "True shooting %",
-     23
+     22
     ],
     [
      "Scoring (pts per 36)",
@@ -2158,15 +2159,15 @@
     ],
     [
      "Assist to turnover",
-     96
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     89
+     97
     ],
     [
      "Free throw %",
-     87
+     88
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     88
     ],
     [
      "3-point volume (3PA rate)",
@@ -2174,27 +2175,27 @@
     ],
     [
      "Scoring (pts per 36)",
-     63
+     64
     ],
     [
      "3-point %",
-     60
+     59
     ],
     [
      "True shooting %",
-     56
+     55
     ],
     [
      "Rebounding (per 36)",
-     49
+     48
     ],
     [
      "Turnovers (per 36)",
-     35
+     36
     ],
     [
      "Blocks (per 36)",
-     32
+     31
     ],
     [
      "Steals (per 36)",
@@ -2202,7 +2203,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Passing (ast per 36)",
@@ -2210,15 +2211,15 @@
     ],
     [
      "Assist to turnover",
-     96
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     89
+     97
     ],
     [
      "Free throw %",
-     87
+     88
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     88
     ]
    ],
    "weak": [
@@ -2313,7 +2314,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     96
+     95
     ],
     [
      "Passing (ast per 36)",
@@ -2329,23 +2330,23 @@
     ],
     [
      "Free throw %",
-     75
+     73
     ],
     [
      "Blocks (per 36)",
-     49
+     48
     ],
     [
      "Rebounding (per 36)",
-     44
+     43
     ],
     [
      "Turnovers (per 36)",
-     42
+     43
     ],
     [
      "3-point %",
-     40
+     39
     ],
     [
      "3-point volume (3PA rate)",
@@ -2357,7 +2358,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Scoring (pts per 36)",
@@ -2365,7 +2366,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     96
+     95
     ],
     [
      "Passing (ast per 36)",
@@ -2476,47 +2477,47 @@
     ],
     [
      "Blocks (per 36)",
-     89
+     90
     ],
     [
      "Getting to the line (FTA rate)",
-     74
+     72
     ],
     [
      "Passing (ast per 36)",
-     63
+     64
     ],
     [
      "True shooting %",
-     60
+     59
     ],
     [
      "3-point %",
-     56
+     55
     ],
     [
      "Free throw %",
-     42
+     41
+    ],
+    [
+     "Assist to turnover",
+     14
     ],
     [
      "3-point volume (3PA rate)",
      12
     ],
     [
-     "Assist to turnover",
-     12
-    ],
-    [
      "Steals (per 36)",
-     11
+     10
     ],
     [
      "Turnovers (per 36)",
-     11
+     10
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Rebounding (per 36)",
@@ -2528,29 +2529,29 @@
     ],
     [
      "Blocks (per 36)",
-     89
+     90
     ],
     [
      "Getting to the line (FTA rate)",
-     74
+     72
     ]
    ],
    "weak": [
     [
      "Turnovers (per 36)",
-     11
+     10
     ],
     [
      "Steals (per 36)",
-     11
-    ],
-    [
-     "Assist to turnover",
-     12
+     10
     ],
     [
      "3-point volume (3PA rate)",
      12
+    ],
+    [
+     "Assist to turnover",
+     14
     ]
    ],
    "small": false
@@ -2699,7 +2700,7 @@
     ],
     [
      "True shooting %",
-     75
+     76
     ],
     [
      "Turnovers (per 36)",
@@ -2707,39 +2708,39 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     70
+     69
     ],
     [
      "3-point volume (3PA rate)",
-     65
+     66
     ],
     [
      "Free throw %",
-     60
+     59
     ],
     [
      "Rebounding (per 36)",
-     56
+     55
     ],
     [
      "Passing (ast per 36)",
-     46
+     47
+    ],
+    [
+     "Scoring (pts per 36)",
+     40
     ],
     [
      "Blocks (per 36)",
      40
     ],
     [
-     "Scoring (pts per 36)",
-     39
-    ],
-    [
      "Steals (per 36)",
-     11
+     10
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point %",
@@ -2751,7 +2752,7 @@
     ],
     [
      "True shooting %",
-     75
+     76
     ],
     [
      "Turnovers (per 36)",
@@ -2761,7 +2762,7 @@
    "weak": [
     [
      "Steals (per 36)",
-     11
+     10
     ]
    ],
    "small": false
@@ -2850,43 +2851,43 @@
    "all": [
     [
      "Assist to turnover",
-     89
+     90
     ],
     [
      "Passing (ast per 36)",
      88
     ],
     [
-     "Blocks (per 36)",
-     79
+     "Steals (per 36)",
+     78
     ],
     [
-     "Steals (per 36)",
-     77
+     "Blocks (per 36)",
+     78
     ],
     [
      "3-point %",
-     62
+     63
     ],
     [
      "True shooting %",
-     61
+     60
     ],
     [
      "Turnovers (per 36)",
-     56
+     57
     ],
     [
      "Scoring (pts per 36)",
-     54
+     55
     ],
     [
      "Free throw %",
-     47
+     46
     ],
     [
      "Getting to the line (FTA rate)",
-     23
+     22
     ],
     [
      "3-point volume (3PA rate)",
@@ -2894,33 +2895,33 @@
     ],
     [
      "Rebounding (per 36)",
-     18
+     17
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Assist to turnover",
-     89
+     90
     ],
     [
      "Passing (ast per 36)",
      88
     ],
     [
-     "Blocks (per 36)",
-     79
+     "Steals (per 36)",
+     78
     ],
     [
-     "Steals (per 36)",
-     77
+     "Blocks (per 36)",
+     78
     ]
    ],
    "weak": [
     [
      "Rebounding (per 36)",
-     18
+     17
     ],
     [
      "3-point volume (3PA rate)",
@@ -2928,7 +2929,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     23
+     22
     ]
    ],
    "small": false
@@ -3017,24 +3018,24 @@
      98
     ],
     [
-     "Blocks (per 36)",
-     86
-    ],
-    [
      "Turnovers (per 36)",
      86
     ],
     [
-     "Free throw %",
-     71
+     "Blocks (per 36)",
+     84
     ],
     [
-     "Rebounding (per 36)",
-     67
+     "Free throw %",
+     70
     ],
     [
      "3-point volume (3PA rate)",
      67
+    ],
+    [
+     "Rebounding (per 36)",
+     66
     ],
     [
      "Scoring (pts per 36)",
@@ -3042,15 +3043,15 @@
     ],
     [
      "Assist to turnover",
-     58
+     59
     ],
     [
      "3-point %",
-     38
+     37
     ],
     [
      "Getting to the line (FTA rate)",
-     35
+     34
     ],
     [
      "True shooting %",
@@ -3058,33 +3059,33 @@
     ],
     [
      "Passing (ast per 36)",
-     23
+     22
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Steals (per 36)",
      98
     ],
     [
-     "Blocks (per 36)",
-     86
-    ],
-    [
      "Turnovers (per 36)",
      86
     ],
     [
+     "Blocks (per 36)",
+     84
+    ],
+    [
      "Free throw %",
-     71
+     70
     ]
    ],
    "weak": [
     [
      "Passing (ast per 36)",
-     23
+     22
     ],
     [
      "True shooting %",
@@ -3566,12 +3567,12 @@
   "sw": {
    "all": [
     [
-     "Rebounding (per 36)",
-     75
+     "3-point %",
+     76
     ],
     [
-     "3-point %",
-     75
+     "Rebounding (per 36)",
+     74
     ],
     [
      "Assist to turnover",
@@ -3579,27 +3580,27 @@
     ],
     [
      "Turnovers (per 36)",
-     65
+     66
     ],
     [
      "3-point volume (3PA rate)",
-     63
+     64
     ],
     [
      "Passing (ast per 36)",
-     46
+     47
     ],
     [
      "Scoring (pts per 36)",
-     39
+     40
     ],
     [
      "True shooting %",
-     39
+     38
     ],
     [
      "Free throw %",
-     24
+     23
     ],
     [
      "Getting to the line (FTA rate)",
@@ -3607,7 +3608,7 @@
     ],
     [
      "Steals (per 36)",
-     11
+     10
     ],
     [
      "Blocks (per 36)",
@@ -3615,15 +3616,15 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
-     "Rebounding (per 36)",
-     75
+     "3-point %",
+     76
     ],
     [
-     "3-point %",
-     75
+     "Rebounding (per 36)",
+     74
     ]
    ],
    "weak": [
@@ -3633,7 +3634,7 @@
     ],
     [
      "Steals (per 36)",
-     11
+     10
     ],
     [
      "Getting to the line (FTA rate)",
@@ -3641,7 +3642,7 @@
     ],
     [
      "Free throw %",
-     24
+     23
     ]
    ],
    "small": false
@@ -5021,15 +5022,15 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     79
+     78
     ],
     [
      "Blocks (per 36)",
-     77
+     76
     ],
     [
      "Rebounding (per 36)",
-     67
+     66
     ],
     [
      "3-point volume (3PA rate)",
@@ -5037,7 +5038,7 @@
     ],
     [
      "Turnovers (per 36)",
-     39
+     40
     ],
     [
      "True shooting %",
@@ -5045,19 +5046,19 @@
     ],
     [
      "Passing (ast per 36)",
-     25
-    ],
-    [
-     "Steals (per 36)",
-     25
+     26
     ],
     [
      "Free throw %",
      25
     ],
     [
+     "Steals (per 36)",
+     24
+    ],
+    [
      "Assist to turnover",
-     23
+     24
     ],
     [
      "Scoring (pts per 36)",
@@ -5065,7 +5066,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point %",
@@ -5073,11 +5074,11 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     79
+     78
     ],
     [
      "Blocks (per 36)",
-     77
+     76
     ]
    ],
    "weak": [
@@ -5087,14 +5088,14 @@
     ],
     [
      "Assist to turnover",
-     23
-    ],
-    [
-     "Free throw %",
-     25
+     24
     ],
     [
      "Steals (per 36)",
+     24
+    ],
+    [
+     "Free throw %",
      25
     ]
    ],
@@ -5188,15 +5189,15 @@
     ],
     [
      "Assist to turnover",
-     75
+     76
     ],
     [
      "Turnovers (per 36)",
-     70
+     71
     ],
     [
      "3-point volume (3PA rate)",
-     68
+     69
     ],
     [
      "Scoring (pts per 36)",
@@ -5204,7 +5205,7 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     60
     ],
     [
      "Passing (ast per 36)",
@@ -5216,7 +5217,7 @@
     ],
     [
      "Rebounding (per 36)",
-     25
+     24
     ],
     [
      "Getting to the line (FTA rate)",
@@ -5228,7 +5229,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point %",
@@ -5240,11 +5241,11 @@
     ],
     [
      "Assist to turnover",
-     75
+     76
     ],
     [
      "Turnovers (per 36)",
-     70
+     71
     ]
    ],
    "weak": [
@@ -5258,7 +5259,7 @@
     ],
     [
      "Rebounding (per 36)",
-     25
+     24
     ]
    ],
    "small": false
@@ -5343,27 +5344,27 @@
    "all": [
     [
      "Scoring (pts per 36)",
-     96
+     97
     ],
     [
      "3-point volume (3PA rate)",
-     89
+     90
     ],
     [
      "Passing (ast per 36)",
-     82
+     83
     ],
     [
      "3-point %",
-     79
+     80
     ],
     [
      "Assist to turnover",
-     61
+     62
     ],
     [
      "True shooting %",
-     58
+     57
     ],
     [
      "Rebounding (per 36)",
@@ -5371,11 +5372,11 @@
     ],
     [
      "Turnovers (per 36)",
-     23
+     24
     ],
     [
      "Free throw %",
-     22
+     21
     ],
     [
      "Steals (per 36)",
@@ -5391,23 +5392,23 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Scoring (pts per 36)",
-     96
+     97
     ],
     [
      "3-point volume (3PA rate)",
-     89
+     90
     ],
     [
      "Passing (ast per 36)",
-     82
+     83
     ],
     [
      "3-point %",
-     79
+     80
     ]
    ],
    "weak": [
@@ -5425,7 +5426,7 @@
     ],
     [
      "Free throw %",
-     22
+     21
     ]
    ],
    "small": false
@@ -5507,7 +5508,7 @@
    "all": [
     [
      "Turnovers (per 36)",
-     96
+     97
     ],
     [
      "Blocks (per 36)",
@@ -5519,7 +5520,7 @@
     ],
     [
      "3-point %",
-     85
+     86
     ],
     [
      "3-point volume (3PA rate)",
@@ -5531,35 +5532,35 @@
     ],
     [
      "Passing (ast per 36)",
-     63
+     64
     ],
     [
      "Free throw %",
-     56
+     55
     ],
     [
      "Steals (per 36)",
-     49
+     50
     ],
     [
      "Rebounding (per 36)",
-     35
+     34
     ],
     [
      "Scoring (pts per 36)",
-     32
+     33
     ],
     [
      "Getting to the line (FTA rate)",
-     18
+     17
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Turnovers (per 36)",
-     96
+     97
     ],
     [
      "Blocks (per 36)",
@@ -5571,13 +5572,13 @@
     ],
     [
      "3-point %",
-     85
+     86
     ]
    ],
    "weak": [
     [
      "Getting to the line (FTA rate)",
-     18
+     17
     ]
    ],
    "small": false
@@ -5683,7 +5684,7 @@
     ],
     [
      "Passing (ast per 36)",
-     75
+     76
     ],
     [
      "3-point %",
@@ -5691,7 +5692,7 @@
     ],
     [
      "True shooting %",
-     63
+     64
     ],
     [
      "Steals (per 36)",
@@ -5707,11 +5708,11 @@
     ],
     [
      "Rebounding (per 36)",
-     11
+     10
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Free throw %",
@@ -5733,7 +5734,7 @@
    "weak": [
     [
      "Rebounding (per 36)",
-     11
+     10
     ],
     [
      "Getting to the line (FTA rate)",
@@ -7420,6 +7421,10 @@
      93
     ],
     [
+     "Free throw %",
+     86
+    ],
+    [
      "3-point volume (3PA rate)",
      86
     ],
@@ -7428,28 +7433,24 @@
      86
     ],
     [
-     "Free throw %",
-     85
-    ],
-    [
      "Steals (per 36)",
      60
     ],
     [
      "Getting to the line (FTA rate)",
-     51
+     50
     ],
     [
      "Assist to turnover",
-     26
+     28
     ],
     [
      "Passing (ast per 36)",
-     11
+     10
     ],
     [
      "Rebounding (per 36)",
-     4
+     3
     ],
     [
      "Blocks (per 36)",
@@ -7457,7 +7458,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point %",
@@ -7472,7 +7473,7 @@
      93
     ],
     [
-     "3-point volume (3PA rate)",
+     "Free throw %",
      86
     ]
    ],
@@ -7483,15 +7484,15 @@
     ],
     [
      "Rebounding (per 36)",
-     4
+     3
     ],
     [
      "Passing (ast per 36)",
-     11
+     10
     ],
     [
      "Assist to turnover",
-     26
+     28
     ]
    ],
    "small": false
@@ -7582,7 +7583,7 @@
    "all": [
     [
      "Rebounding (per 36)",
-     96
+     97
     ],
     [
      "3-point %",
@@ -7598,27 +7599,27 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     60
     ],
     [
      "Scoring (pts per 36)",
-     37
+     38
     ],
     [
      "True shooting %",
-     35
+     34
     ],
     [
      "Assist to turnover",
-     26
-    ],
-    [
-     "Passing (ast per 36)",
-     11
+     28
     ],
     [
      "Free throw %",
      11
+    ],
+    [
+     "Passing (ast per 36)",
+     10
     ],
     [
      "Getting to the line (FTA rate)",
@@ -7630,11 +7631,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Rebounding (per 36)",
-     96
+     97
     ],
     [
      "3-point %",
@@ -7659,11 +7660,11 @@
      9
     ],
     [
-     "Free throw %",
-     11
+     "Passing (ast per 36)",
+     10
     ],
     [
-     "Passing (ast per 36)",
+     "Free throw %",
      11
     ]
    ],
@@ -8914,11 +8915,11 @@
     ],
     [
      "Turnovers (per 36)",
-     65
+     66
     ],
     [
      "Rebounding (per 36)",
-     61
+     60
     ],
     [
      "Steals (per 36)",
@@ -8938,11 +8939,11 @@
     ],
     [
      "3-point %",
-     15
+     14
     ],
     [
      "True shooting %",
-     11
+     10
     ],
     [
      "Scoring (pts per 36)",
@@ -8958,7 +8959,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point volume (3PA rate)",
@@ -8980,7 +8981,7 @@
     ],
     [
      "True shooting %",
-     11
+     10
     ]
    ],
    "small": false
@@ -9390,7 +9391,7 @@
     ],
     [
      "Turnovers (per 36)",
-     96
+     97
     ],
     [
      "Passing (ast per 36)",
@@ -9398,23 +9399,23 @@
     ],
     [
      "Steals (per 36)",
-     75
+     76
     ],
     [
      "Getting to the line (FTA rate)",
-     58
+     57
     ],
     [
      "Scoring (pts per 36)",
-     47
-    ],
-    [
-     "Rebounding (per 36)",
-     42
+     48
     ],
     [
      "3-point volume (3PA rate)",
-     42
+     43
+    ],
+    [
+     "Rebounding (per 36)",
+     41
     ],
     [
      "Blocks (per 36)",
@@ -9434,7 +9435,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Assist to turnover",
@@ -9442,7 +9443,7 @@
     ],
     [
      "Turnovers (per 36)",
-     96
+     97
     ],
     [
      "Passing (ast per 36)",
@@ -9450,7 +9451,7 @@
     ],
     [
      "Steals (per 36)",
-     75
+     76
     ]
    ],
    "weak": [
@@ -9560,15 +9561,15 @@
     ],
     [
      "Passing (ast per 36)",
-     89
+     90
     ],
     [
      "Rebounding (per 36)",
-     82
+     81
     ],
     [
      "Steals (per 36)",
-     77
+     78
     ],
     [
      "Scoring (pts per 36)",
@@ -9576,19 +9577,19 @@
     ],
     [
      "Turnovers (per 36)",
-     70
+     71
     ],
     [
      "Free throw %",
-     55
+     54
     ],
     [
      "True shooting %",
-     49
+     48
     ],
     [
      "Getting to the line (FTA rate)",
-     42
+     41
     ],
     [
      "Blocks (per 36)",
@@ -9604,7 +9605,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Assist to turnover",
@@ -9612,15 +9613,15 @@
     ],
     [
      "Passing (ast per 36)",
-     89
+     90
     ],
     [
      "Rebounding (per 36)",
-     82
+     81
     ],
     [
      "Steals (per 36)",
-     77
+     78
     ]
    ],
    "weak": [
@@ -9889,27 +9890,27 @@
    "all": [
     [
      "Passing (ast per 36)",
-     89
+     90
     ],
     [
      "Assist to turnover",
-     75
+     76
     ],
     [
      "Blocks (per 36)",
-     61
+     60
     ],
     [
      "Getting to the line (FTA rate)",
-     61
+     60
     ],
     [
      "Steals (per 36)",
-     33
+     34
     ],
     [
      "Turnovers (per 36)",
-     28
+     29
     ],
     [
      "Scoring (pts per 36)",
@@ -9921,7 +9922,7 @@
     ],
     [
      "Rebounding (per 36)",
-     11
+     10
     ],
     [
      "True shooting %",
@@ -9937,15 +9938,15 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Passing (ast per 36)",
-     89
+     90
     ],
     [
      "Assist to turnover",
-     75
+     76
     ]
    ],
    "weak": [
@@ -9963,7 +9964,7 @@
     ],
     [
      "Rebounding (per 36)",
-     11
+     10
     ]
    ],
    "small": false
@@ -10052,7 +10053,7 @@
     ],
     [
      "Assist to turnover",
-     82
+     83
     ],
     [
      "Scoring (pts per 36)",
@@ -10060,43 +10061,43 @@
     ],
     [
      "3-point %",
-     62
+     63
     ],
     [
      "Blocks (per 36)",
-     61
+     60
     ],
     [
      "True shooting %",
-     53
+     52
     ],
     [
      "Free throw %",
-     53
+     52
     ],
     [
      "Rebounding (per 36)",
-     44
+     43
     ],
     [
      "Steals (per 36)",
-     39
+     40
     ],
     [
      "3-point volume (3PA rate)",
-     33
+     34
     ],
     [
      "Getting to the line (FTA rate)",
-     32
+     31
     ],
     [
      "Turnovers (per 36)",
-     23
+     24
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Passing (ast per 36)",
@@ -10104,7 +10105,7 @@
     ],
     [
      "Assist to turnover",
-     82
+     83
     ],
     [
      "Scoring (pts per 36)",
@@ -10114,7 +10115,7 @@
    "weak": [
     [
      "Turnovers (per 36)",
-     23
+     24
     ]
    ],
    "small": false
@@ -12095,27 +12096,27 @@
     ],
     [
      "Steals (per 36)",
-     89
+     90
     ],
     [
      "Rebounding (per 36)",
-     44
-    ],
-    [
-     "Scoring (pts per 36)",
-     30
+     43
     ],
     [
      "Passing (ast per 36)",
-     30
+     31
+    ],
+    [
+     "Scoring (pts per 36)",
+     29
     ],
     [
      "Getting to the line (FTA rate)",
-     25
+     24
     ],
     [
      "3-point volume (3PA rate)",
-     11
+     10
     ],
     [
      "Free throw %",
@@ -12123,7 +12124,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Assist to turnover",
@@ -12149,15 +12150,15 @@
     ],
     [
      "3-point volume (3PA rate)",
-     11
+     10
     ],
     [
      "Getting to the line (FTA rate)",
-     25
+     24
     ],
     [
-     "Passing (ast per 36)",
-     30
+     "Scoring (pts per 36)",
+     29
     ]
    ],
    "small": false
@@ -12253,7 +12254,7 @@
     ],
     [
      "Free throw %",
-     78
+     79
     ],
     [
      "True shooting %",
@@ -12261,19 +12262,19 @@
     ],
     [
      "Turnovers (per 36)",
-     56
+     57
     ],
     [
      "Getting to the line (FTA rate)",
-     54
+     53
     ],
     [
      "Steals (per 36)",
-     40
+     41
     ],
     [
      "3-point volume (3PA rate)",
-     30
+     29
     ],
     [
      "Blocks (per 36)",
@@ -12281,7 +12282,7 @@
     ],
     [
      "Passing (ast per 36)",
-     4
+     3
     ],
     [
      "Assist to turnover",
@@ -12289,7 +12290,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point %",
@@ -12305,7 +12306,7 @@
     ],
     [
      "Free throw %",
-     78
+     79
     ]
    ],
    "weak": [
@@ -12315,7 +12316,7 @@
     ],
     [
      "Passing (ast per 36)",
-     4
+     3
     ],
     [
      "Blocks (per 36)",
@@ -12323,7 +12324,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     30
+     29
     ]
    ],
    "small": false
@@ -14288,11 +14289,11 @@
    "all": [
     [
      "Steals (per 36)",
-     96
+     97
     ],
     [
      "Turnovers (per 36)",
-     96
+     97
     ],
     [
      "True shooting %",
@@ -14300,26 +14301,26 @@
     ],
     [
      "Blocks (per 36)",
-     79
+     78
     ],
     [
      "3-point %",
-     77
+     78
     ],
     [
      "Getting to the line (FTA rate)",
-     56
+     55
     ],
     [
      "Rebounding (per 36)",
-     51
-    ],
-    [
-     "3-point volume (3PA rate)",
-     26
+     50
     ],
     [
      "Assist to turnover",
+     28
+    ],
+    [
+     "3-point volume (3PA rate)",
      26
     ],
     [
@@ -14336,15 +14337,15 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Steals (per 36)",
-     96
+     97
     ],
     [
      "Turnovers (per 36)",
-     96
+     97
     ],
     [
      "True shooting %",
@@ -14352,7 +14353,7 @@
     ],
     [
      "Blocks (per 36)",
-     79
+     78
     ]
    ],
    "weak": [
@@ -14369,7 +14370,7 @@
      14
     ],
     [
-     "Assist to turnover",
+     "3-point volume (3PA rate)",
      26
     ]
    ],
@@ -14619,40 +14620,40 @@
      82
     ],
     [
+     "True shooting %",
+     71
+    ],
+    [
      "3-point %",
      71
     ],
     [
-     "True shooting %",
-     70
-    ],
-    [
      "Passing (ast per 36)",
-     68
+     69
     ],
     [
      "Getting to the line (FTA rate)",
-     67
+     66
     ],
     [
      "Rebounding (per 36)",
-     56
+     55
     ],
     [
      "Assist to turnover",
-     46
+     47
     ],
     [
      "3-point volume (3PA rate)",
-     39
+     40
     ],
     [
      "Blocks (per 36)",
-     37
+     36
     ],
     [
      "Turnovers (per 36)",
-     28
+     29
     ],
     [
      "Steals (per 36)",
@@ -14660,7 +14661,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Scoring (pts per 36)",
@@ -14671,12 +14672,12 @@
      82
     ],
     [
-     "3-point %",
+     "True shooting %",
      71
     ],
     [
-     "True shooting %",
-     70
+     "3-point %",
+     71
     ]
    ],
    "weak": [
@@ -14686,7 +14687,7 @@
     ],
     [
      "Turnovers (per 36)",
-     28
+     29
     ]
    ],
    "small": false
@@ -14920,34 +14921,34 @@
     ],
     [
      "Rebounding (per 36)",
-     81
+     79
     ],
     [
      "Free throw %",
-     75
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     51
+     73
     ],
     [
      "Steals (per 36)",
-     49
+     50
     ],
     [
-     "3-point %",
-     46
+     "Getting to the line (FTA rate)",
+     50
     ],
     [
      "3-point volume (3PA rate)",
-     46
+     47
     ],
     [
-     "Blocks (per 36)",
-     40
+     "3-point %",
+     45
     ],
     [
      "Assist to turnover",
+     41
+    ],
+    [
+     "Blocks (per 36)",
      40
     ],
     [
@@ -14964,7 +14965,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Turnovers (per 36)",
@@ -14972,11 +14973,11 @@
     ],
     [
      "Rebounding (per 36)",
-     81
+     79
     ],
     [
      "Free throw %",
-     75
+     73
     ]
    ],
    "weak": [
@@ -15079,11 +15080,11 @@
     ],
     [
      "3-point volume (3PA rate)",
-     75
+     76
     ],
     [
      "Scoring (pts per 36)",
-     70
+     71
     ],
     [
      "3-point %",
@@ -15091,7 +15092,7 @@
     ],
     [
      "True shooting %",
-     65
+     66
     ],
     [
      "Passing (ast per 36)",
@@ -15099,11 +15100,11 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     46
+     45
     ],
     [
      "Steals (per 36)",
-     40
+     41
     ],
     [
      "Blocks (per 36)",
@@ -15111,19 +15112,19 @@
     ],
     [
      "Rebounding (per 36)",
-     11
+     10
+    ],
+    [
+     "Assist to turnover",
+     7
     ],
     [
      "Turnovers (per 36)",
      7
-    ],
-    [
-     "Assist to turnover",
-     5
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Free throw %",
@@ -15131,25 +15132,25 @@
     ],
     [
      "3-point volume (3PA rate)",
-     75
+     76
     ],
     [
      "Scoring (pts per 36)",
-     70
+     71
     ]
    ],
    "weak": [
-    [
-     "Assist to turnover",
-     5
-    ],
     [
      "Turnovers (per 36)",
      7
     ],
     [
+     "Assist to turnover",
+     7
+    ],
+    [
      "Rebounding (per 36)",
-     11
+     10
     ]
    ],
    "small": false
@@ -15237,11 +15238,11 @@
     ],
     [
      "3-point %",
-     83
+     84
     ],
     [
      "True shooting %",
-     75
+     76
     ],
     [
      "Assist to turnover",
@@ -15249,15 +15250,15 @@
     ],
     [
      "Turnovers (per 36)",
-     70
+     71
     ],
     [
      "Scoring (pts per 36)",
-     65
+     66
     ],
     [
      "3-point volume (3PA rate)",
-     58
+     59
     ],
     [
      "Passing (ast per 36)",
@@ -15281,7 +15282,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Free throw %",
@@ -15289,11 +15290,11 @@
     ],
     [
      "3-point %",
-     83
+     84
     ],
     [
      "True shooting %",
-     75
+     76
     ],
     [
      "Assist to turnover",
@@ -15373,6 +15374,7 @@
   "bust": "Jarron Cumberland",
   "rank": 101,
   "tier": "F",
+  "inj": "Bone bruise in his knee, missed the Dec 22 game against Western Michigan. Musselman isn't sure when he'll be back.",
   "adv": {
    "g": 11,
    "mp": 33.6,
@@ -15572,23 +15574,23 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     84
+     83
     ],
     [
      "Assist to turnover",
-     54
+     55
     ],
     [
      "Steals (per 36)",
-     49
+     50
     ],
     [
      "3-point volume (3PA rate)",
-     49
+     50
     ],
     [
      "True shooting %",
-     46
+     45
     ],
     [
      "3-point %",
@@ -15600,7 +15602,7 @@
     ],
     [
      "Turnovers (per 36)",
-     18
+     17
     ],
     [
      "Blocks (per 36)",
@@ -15608,7 +15610,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Scoring (pts per 36)",
@@ -15624,7 +15626,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     84
+     83
     ]
    ],
    "weak": [
@@ -15634,7 +15636,7 @@
     ],
     [
      "Turnovers (per 36)",
-     18
+     17
     ],
     [
      "Rebounding (per 36)",
@@ -16196,31 +16198,31 @@
    "all": [
     [
      "Blocks (per 36)",
-     79
+     78
     ],
     [
      "Turnovers (per 36)",
-     65
+     66
     ],
     [
      "Free throw %",
-     56
+     55
     ],
     [
      "Scoring (pts per 36)",
-     51
+     52
+    ],
+    [
+     "Assist to turnover",
+     48
     ],
     [
      "Getting to the line (FTA rate)",
      47
     ],
     [
-     "Assist to turnover",
-     47
-    ],
-    [
      "True shooting %",
-     42
+     41
     ],
     [
      "3-point volume (3PA rate)",
@@ -16228,15 +16230,15 @@
     ],
     [
      "Passing (ast per 36)",
-     25
+     26
     ],
     [
      "Steals (per 36)",
-     25
+     24
     ],
     [
      "Rebounding (per 36)",
-     23
+     22
     ],
     [
      "3-point %",
@@ -16244,11 +16246,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Blocks (per 36)",
-     79
+     78
     ]
    ],
    "weak": [
@@ -16258,15 +16260,15 @@
     ],
     [
      "Rebounding (per 36)",
-     23
+     22
     ],
     [
      "Steals (per 36)",
-     25
+     24
     ],
     [
      "Passing (ast per 36)",
-     25
+     26
     ]
    ],
    "small": true
@@ -16666,40 +16668,152 @@
   "delta": null,
   "prev_rank": null,
   "name": "Jakub Szumert",
-  "team": "Zielona Gora (Poland)",
-  "cls": "Intl",
+  "team": "SMU",
+  "cls": "Fr",
   "pos": "SF/PF",
-  "ht": "6'8\"",
+  "ht": "6'9\"",
   "wt": "",
   "age": 21.0,
-  "note": "6-8 Polish forward. Already a rotation player in Poland's top league at 20, with real playoff minutes.",
+  "note": "6-9 freshman forward at SMU from Warsaw, Poland. Played pro ball in Poland's top league before college and scored 24 in his SMU debut.",
   "swing": "Shooting and lateral speed. He has to show he can guard NBA wings and space the floor as a 4.",
   "boom": "Jeremy Sochan",
   "proj": "Juancho Hernangomez",
   "bust": "Vlatko Cancar",
-  "stats": "2025-26 (Zielona Gora, Poland): 13.2 PPG, 6.5 RPG, 1.3 APG, 1.0 SPG in 25.4 minutes over 45 games, including 14 playoff games (13.6 PPG). 2026-27 club stats not checked yet.",
+  "stats": null,
   "outlets": 0,
   "depth": "Rotation forward for Zielona Gora.",
-  "prev": "2024-25: 2.4 pts in 12.4 min (20 games). 2023-24: 4.0 pts in 15.9 min (26 games). Poland senior national team.",
-  "outlook": "Added in the Dec 23 update after a follower asked. Productive pro at 20. Older than most of the class at 21, so the upside case is smaller.",
+  "prev": "2025-26 (Zastal Zielona Gora, Poland): 13.2 PPG, 6.5 RPG, 1.3 APG, 1.0 SPG in 25.4 minutes over 45 games, including 14 playoff games. 2024-25: 2.4 pts in 12.4 min (20 games). 2023-24: 4.0 pts in 15.9 min (26 games). Poland senior national team.",
+  "outlook": "Added in the Dec 23 update after a follower asked. Freshman at SMU after three pro seasons in Poland.",
   "src": [],
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": false,
   "sl": {
-   "g": 45,
-   "pts": 13.2,
-   "reb": 6.5,
-   "ast": 1.3,
-   "blk": null,
-   "stl": 1.0,
-   "fg": null,
-   "ft": null,
-   "tp": null,
-   "lg": "PLK 2025-26"
+   "g": 14,
+   "pts": 8.6,
+   "reb": 5.1,
+   "ast": 1.1,
+   "blk": 0.9,
+   "stl": 0.6,
+   "fg": 48.6,
+   "ft": 79.6,
+   "tp": 38.1,
+   "lg": "NCAA"
   },
   "rank": 110,
-  "tier": "F"
+  "tier": "F",
+  "early": "ESPN through Dec 23: 8.6 pts, 5.1 reb, 1.1 ast, 0.9 blk, 48.6 FG%, 38.1% from three (8-21), 63.2 TS% (14 GP, 21.0 min).",
+  "adv": {
+   "g": 14,
+   "mp": 21.0,
+   "gsc": 7.4,
+   "tov": 1.6,
+   "ts": 63.2,
+   "efg": 54.2,
+   "tpar": 29.2,
+   "ftr": 75.0,
+   "ato": 0.73,
+   "tpa": 21,
+   "tpm": 8,
+   "fta": 54,
+   "p36pts": 14.8,
+   "p36reb": 8.7,
+   "p36ast": 2.0,
+   "p36stl": 1.1,
+   "p36blk": 1.6,
+   "p36to": 2.7
+  },
+  "sw": {
+   "all": [
+    [
+     "Getting to the line (FTA rate)",
+     97
+    ],
+    [
+     "Blocks (per 36)",
+     86
+    ],
+    [
+     "Rebounding (per 36)",
+     84
+    ],
+    [
+     "Free throw %",
+     77
+    ],
+    [
+     "True shooting %",
+     60
+    ],
+    [
+     "3-point %",
+     59
+    ],
+    [
+     "Scoring (pts per 36)",
+     31
+    ],
+    [
+     "3-point volume (3PA rate)",
+     31
+    ],
+    [
+     "Passing (ast per 36)",
+     24
+    ],
+    [
+     "Steals (per 36)",
+     24
+    ],
+    [
+     "Turnovers (per 36)",
+     24
+    ],
+    [
+     "Assist to turnover",
+     5
+    ]
+   ],
+   "grp": "wings",
+   "n": 59,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     97
+    ],
+    [
+     "Blocks (per 36)",
+     86
+    ],
+    [
+     "Rebounding (per 36)",
+     84
+    ],
+    [
+     "Free throw %",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     5
+    ],
+    [
+     "Turnovers (per 36)",
+     24
+    ],
+    [
+     "Steals (per 36)",
+     24
+    ],
+    [
+     "Passing (ast per 36)",
+     24
+    ]
+   ],
+   "small": false
+  }
  },
  {
   "wt": "",
@@ -16776,11 +16890,11 @@
   "sw": {
    "all": [
     [
-     "Free throw %",
-     96
+     "Turnovers (per 36)",
+     97
     ],
     [
-     "Turnovers (per 36)",
+     "Free throw %",
      96
     ],
     [
@@ -16793,7 +16907,7 @@
     ],
     [
      "3-point %",
-     58
+     57
     ],
     [
      "Assist to turnover",
@@ -16825,14 +16939,14 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
-     "Free throw %",
-     96
+     "Turnovers (per 36)",
+     97
     ],
     [
-     "Turnovers (per 36)",
+     "Free throw %",
      96
     ],
     [
@@ -17268,11 +17382,11 @@
    "all": [
     [
      "Getting to the line (FTA rate)",
-     88
+     86
     ],
     [
      "3-point volume (3PA rate)",
-     82
+     83
     ],
     [
      "Steals (per 36)",
@@ -17280,35 +17394,35 @@
     ],
     [
      "Blocks (per 36)",
-     49
+     48
     ],
     [
      "True shooting %",
      47
     ],
     [
-     "Free throw %",
-     44
+     "Passing (ast per 36)",
+     43
     ],
     [
-     "Passing (ast per 36)",
-     42
+     "Free throw %",
+     43
     ],
     [
      "Assist to turnover",
-     37
+     38
     ],
     [
      "Turnovers (per 36)",
-     35
+     36
     ],
     [
      "3-point %",
-     19
+     18
     ],
     [
      "Scoring (pts per 36)",
-     18
+     17
     ],
     [
      "Rebounding (per 36)",
@@ -17316,15 +17430,15 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Getting to the line (FTA rate)",
-     88
+     86
     ],
     [
      "3-point volume (3PA rate)",
-     82
+     83
     ],
     [
      "Steals (per 36)",
@@ -17338,11 +17452,11 @@
     ],
     [
      "Scoring (pts per 36)",
-     18
+     17
     ],
     [
      "3-point %",
-     19
+     18
     ]
    ],
    "small": false
@@ -17433,19 +17547,19 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     68
+     67
     ],
     [
      "Assist to turnover",
-     63
+     64
     ],
     [
      "3-point volume (3PA rate)",
-     37
+     38
     ],
     [
      "Steals (per 36)",
-     25
+     24
     ],
     [
      "Scoring (pts per 36)",
@@ -17460,12 +17574,12 @@
      5
     ],
     [
-     "True shooting %",
+     "Free throw %",
      4
     ],
     [
-     "Free throw %",
-     4
+     "True shooting %",
+     3
     ],
     [
      "Turnovers (per 36)",
@@ -17473,7 +17587,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Passing (ast per 36)",
@@ -17486,11 +17600,11 @@
      2
     ],
     [
-     "Free throw %",
-     4
+     "True shooting %",
+     3
     ],
     [
-     "True shooting %",
+     "Free throw %",
      4
     ],
     [
@@ -19487,7 +19601,7 @@
     ],
     [
      "True shooting %",
-     89
+     90
     ],
     [
      "Assist to turnover",
@@ -19498,28 +19612,28 @@
      86
     ],
     [
-     "Getting to the line (FTA rate)",
-     74
-    ],
-    [
      "Passing (ast per 36)",
      72
     ],
     [
-     "Blocks (per 36)",
-     61
+     "Getting to the line (FTA rate)",
+     72
     ],
     [
      "Steals (per 36)",
      60
     ],
     [
+     "Blocks (per 36)",
+     60
+    ],
+    [
      "3-point volume (3PA rate)",
-     47
+     48
     ],
     [
      "Scoring (pts per 36)",
-     42
+     43
     ],
     [
      "Rebounding (per 36)",
@@ -19531,7 +19645,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point %",
@@ -19539,7 +19653,7 @@
     ],
     [
      "True shooting %",
-     89
+     90
     ],
     [
      "Assist to turnover",
@@ -20600,27 +20714,27 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     82
+     81
     ],
     [
      "Passing (ast per 36)",
-     61
+     62
     ],
     [
      "Rebounding (per 36)",
-     54
+     53
     ],
     [
      "Scoring (pts per 36)",
-     51
+     52
     ],
     [
      "Steals (per 36)",
-     49
+     50
     ],
     [
      "3-point %",
-     23
+     22
     ],
     [
      "True shooting %",
@@ -20628,7 +20742,7 @@
     ],
     [
      "Assist to turnover",
-     18
+     19
     ],
     [
      "Turnovers (per 36)",
@@ -20640,7 +20754,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point volume (3PA rate)",
@@ -20652,7 +20766,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     82
+     81
     ]
    ],
    "weak": [
@@ -20666,7 +20780,7 @@
     ],
     [
      "Assist to turnover",
-     18
+     19
     ],
     [
      "True shooting %",
@@ -20910,39 +21024,39 @@
    "all": [
     [
      "Scoring (pts per 36)",
-     68
+     69
     ],
     [
      "True shooting %",
-     68
+     69
     ],
     [
      "Getting to the line (FTA rate)",
-     65
-    ],
-    [
-     "Blocks (per 36)",
-     61
+     64
     ],
     [
      "Steals (per 36)",
      60
     ],
     [
+     "Blocks (per 36)",
+     60
+    ],
+    [
      "3-point %",
-     46
+     45
     ],
     [
      "Rebounding (per 36)",
-     39
+     38
     ],
     [
      "Passing (ast per 36)",
-     30
+     31
     ],
     [
      "Turnovers (per 36)",
-     28
+     29
     ],
     [
      "Free throw %",
@@ -20950,7 +21064,7 @@
     ],
     [
      "Assist to turnover",
-     12
+     14
     ],
     [
      "3-point volume (3PA rate)",
@@ -20958,7 +21072,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [],
    "weak": [
     [
@@ -20967,7 +21081,7 @@
     ],
     [
      "Assist to turnover",
-     12
+     14
     ],
     [
      "Free throw %",
@@ -20975,7 +21089,7 @@
     ],
     [
      "Turnovers (per 36)",
-     28
+     29
     ]
    ],
    "small": false
@@ -21380,7 +21494,7 @@
    "all": [
     [
      "True shooting %",
-     96
+     97
     ],
     [
      "Rebounding (per 36)",
@@ -21392,23 +21506,23 @@
     ],
     [
      "Steals (per 36)",
-     82
+     83
     ],
     [
      "Getting to the line (FTA rate)",
-     74
+     72
     ],
     [
      "Assist to turnover",
-     54
+     55
     ],
     [
      "Turnovers (per 36)",
-     46
+     47
     ],
     [
      "Passing (ast per 36)",
-     42
+     43
     ],
     [
      "Free throw %",
@@ -21424,11 +21538,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "True shooting %",
-     96
+     97
     ],
     [
      "Rebounding (per 36)",
@@ -21440,7 +21554,7 @@
     ],
     [
      "Steals (per 36)",
-     82
+     83
     ]
    ],
    "weak": [
@@ -21872,7 +21986,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     89
+     90
     ],
     [
      "Free throw %",
@@ -21884,7 +21998,7 @@
     ],
     [
      "3-point %",
-     81
+     82
     ],
     [
      "Passing (ast per 36)",
@@ -21892,15 +22006,15 @@
     ],
     [
      "Turnovers (per 36)",
-     65
+     66
     ],
     [
      "3-point volume (3PA rate)",
-     61
+     62
     ],
     [
      "Steals (per 36)",
-     25
+     24
     ],
     [
      "Rebounding (per 36)",
@@ -21912,7 +22026,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Getting to the line (FTA rate)",
@@ -21924,7 +22038,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     89
+     90
     ],
     [
      "Free throw %",
@@ -21942,7 +22056,7 @@
     ],
     [
      "Steals (per 36)",
-     25
+     24
     ]
    ],
    "small": false
@@ -22887,27 +23001,27 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     72
+     71
     ],
     [
      "Turnovers (per 36)",
-     56
+     57
     ],
     [
      "Blocks (per 36)",
-     49
+     48
     ],
     [
      "Free throw %",
-     31
+     30
     ],
     [
      "Assist to turnover",
-     26
+     28
     ],
     [
      "Passing (ast per 36)",
-     18
+     17
     ],
     [
      "3-point volume (3PA rate)",
@@ -22915,7 +23029,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Steals (per 36)",
@@ -22941,11 +23055,15 @@
     ],
     [
      "Passing (ast per 36)",
-     18
+     17
     ],
     [
      "Assist to turnover",
-     26
+     28
+    ],
+    [
+     "Free throw %",
+     30
     ]
    ],
    "small": false
@@ -23663,7 +23781,7 @@
     ],
     [
      "Blocks (per 36)",
-     89
+     90
     ],
     [
      "Free throw %",
@@ -23675,7 +23793,7 @@
     ],
     [
      "Assist to turnover",
-     25
+     26
     ],
     [
      "Turnovers (per 36)",
@@ -23687,15 +23805,15 @@
     ],
     [
      "Rebounding (per 36)",
-     11
+     10
     ],
     [
      "Scoring (pts per 36)",
-     4
+     3
     ],
     [
      "Getting to the line (FTA rate)",
-     4
+     3
     ],
     [
      "True shooting %",
@@ -23703,7 +23821,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Steals (per 36)",
@@ -23715,7 +23833,7 @@
     ],
     [
      "Blocks (per 36)",
-     89
+     90
     ],
     [
      "Free throw %",
@@ -23729,15 +23847,15 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     4
+     3
     ],
     [
      "Scoring (pts per 36)",
-     4
+     3
     ],
     [
      "Rebounding (per 36)",
-     11
+     10
     ]
    ],
    "small": false
@@ -23828,19 +23946,19 @@
     ],
     [
      "Scoring (pts per 36)",
-     70
+     71
     ],
     [
      "Passing (ast per 36)",
-     46
+     47
     ],
     [
      "Blocks (per 36)",
-     37
+     36
     ],
     [
      "Rebounding (per 36)",
-     18
+     17
     ],
     [
      "Steals (per 36)",
@@ -23848,7 +23966,7 @@
     ],
     [
      "Assist to turnover",
-     4
+     3
     ],
     [
      "Getting to the line (FTA rate)",
@@ -23860,7 +23978,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "True shooting %",
@@ -23872,7 +23990,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     70
+     71
     ]
    ],
    "weak": [
@@ -23886,7 +24004,7 @@
     ],
     [
      "Assist to turnover",
-     4
+     3
     ],
     [
      "Steals (per 36)",
@@ -23977,35 +24095,35 @@
    "all": [
     [
      "3-point volume (3PA rate)",
-     70
+     71
     ],
     [
      "Turnovers (per 36)",
-     56
+     57
     ],
     [
      "Rebounding (per 36)",
-     51
+     50
     ],
     [
      "Assist to turnover",
-     47
+     48
     ],
     [
      "Getting to the line (FTA rate)",
      40
     ],
     [
+     "Passing (ast per 36)",
+     31
+    ],
+    [
      "3-point %",
      31
     ],
     [
-     "Passing (ast per 36)",
-     30
-    ],
-    [
      "Scoring (pts per 36)",
-     25
+     24
     ],
     [
      "Steals (per 36)",
@@ -24025,11 +24143,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point volume (3PA rate)",
-     70
+     71
     ]
    ],
    "weak": [
@@ -24302,15 +24420,15 @@
     ],
     [
      "Assist to turnover",
-     70
+     71
     ],
     [
      "Turnovers (per 36)",
-     65
+     66
     ],
     [
      "Free throw %",
-     64
+     62
     ],
     [
      "Passing (ast per 36)",
@@ -24318,31 +24436,31 @@
     ],
     [
      "Scoring (pts per 36)",
-     49
+     50
     ],
     [
      "3-point volume (3PA rate)",
-     44
+     45
     ],
     [
      "Rebounding (per 36)",
-     37
+     36
     ],
     [
      "True shooting %",
-     37
+     36
     ],
     [
      "3-point %",
-     25
+     24
     ],
     [
      "Getting to the line (FTA rate)",
-     11
+     10
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Steals (per 36)",
@@ -24354,17 +24472,17 @@
     ],
     [
      "Assist to turnover",
-     70
+     71
     ]
    ],
    "weak": [
     [
      "Getting to the line (FTA rate)",
-     11
+     10
     ],
     [
      "3-point %",
-     25
+     24
     ]
    ],
    "small": false
@@ -24447,11 +24565,11 @@
   "sw": {
    "all": [
     [
-     "Getting to the line (FTA rate)",
-     95
+     "True shooting %",
+     93
     ],
     [
-     "True shooting %",
+     "Getting to the line (FTA rate)",
      93
     ],
     [
@@ -24460,50 +24578,50 @@
     ],
     [
      "Free throw %",
-     78
-    ],
-    [
-     "Blocks (per 36)",
-     74
+     79
     ],
     [
      "Steals (per 36)",
      72
     ],
     [
+     "Blocks (per 36)",
+     72
+    ],
+    [
      "Scoring (pts per 36)",
-     61
+     62
     ],
     [
      "Assist to turnover",
-     51
+     52
     ],
     [
      "3-point %",
-     46
+     45
     ],
     [
      "3-point volume (3PA rate)",
-     40
+     41
     ],
     [
      "Rebounding (per 36)",
-     30
+     29
     ],
     [
      "Passing (ast per 36)",
-     18
+     17
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
-     "Getting to the line (FTA rate)",
-     95
+     "True shooting %",
+     93
     ],
     [
-     "True shooting %",
+     "Getting to the line (FTA rate)",
      93
     ],
     [
@@ -24512,17 +24630,17 @@
     ],
     [
      "Free throw %",
-     78
+     79
     ]
    ],
    "weak": [
     [
      "Passing (ast per 36)",
-     18
+     17
     ],
     [
      "Rebounding (per 36)",
-     30
+     29
     ]
    ],
    "small": false
@@ -24778,7 +24896,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     77
+     78
     ],
     [
      "Assist to turnover",
@@ -24786,11 +24904,11 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     60
     ],
     [
      "Free throw %",
-     51
+     50
     ],
     [
      "3-point %",
@@ -24798,15 +24916,15 @@
     ],
     [
      "Steals (per 36)",
-     33
+     34
     ],
     [
      "Passing (ast per 36)",
-     30
+     31
     ],
     [
      "Scoring (pts per 36)",
-     11
+     10
     ],
     [
      "True shooting %",
@@ -24818,7 +24936,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Rebounding (per 36)",
@@ -24830,7 +24948,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     77
+     78
     ],
     [
      "Assist to turnover",
@@ -24848,11 +24966,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     11
-    ],
-    [
-     "Passing (ast per 36)",
-     30
+     10
     ]
    ],
    "small": false
@@ -25087,7 +25201,7 @@
     ],
     [
      "Turnovers (per 36)",
-     96
+     97
     ],
     [
      "Steals (per 36)",
@@ -25095,15 +25209,15 @@
     ],
     [
      "Rebounding (per 36)",
-     74
+     72
     ],
     [
      "Free throw %",
-     69
+     68
     ],
     [
      "Blocks (per 36)",
-     49
+     48
     ],
     [
      "True shooting %",
@@ -25111,11 +25225,11 @@
     ],
     [
      "Assist to turnover",
-     26
+     28
     ],
     [
      "3-point volume (3PA rate)",
-     25
+     24
     ],
     [
      "Scoring (pts per 36)",
@@ -25127,7 +25241,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Getting to the line (FTA rate)",
@@ -25135,7 +25249,7 @@
     ],
     [
      "Turnovers (per 36)",
-     96
+     97
     ],
     [
      "Steals (per 36)",
@@ -25143,7 +25257,7 @@
     ],
     [
      "Rebounding (per 36)",
-     74
+     72
     ]
    ],
    "weak": [
@@ -25157,11 +25271,11 @@
     ],
     [
      "3-point volume (3PA rate)",
-     25
+     24
     ],
     [
      "Assist to turnover",
-     26
+     28
     ]
    ],
    "small": false
@@ -25481,15 +25595,15 @@
    "all": [
     [
      "Blocks (per 36)",
-     88
+     86
     ],
     [
      "Steals (per 36)",
-     82
+     83
     ],
     [
      "Turnovers (per 36)",
-     56
+     57
     ],
     [
      "3-point volume (3PA rate)",
@@ -25497,19 +25611,19 @@
     ],
     [
      "True shooting %",
-     51
+     50
     ],
     [
      "Rebounding (per 36)",
-     30
+     29
     ],
     [
      "Assist to turnover",
-     26
+     28
     ],
     [
      "Passing (ast per 36)",
-     18
+     17
     ],
     [
      "Getting to the line (FTA rate)",
@@ -25521,15 +25635,15 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Blocks (per 36)",
-     88
+     86
     ],
     [
      "Steals (per 36)",
-     82
+     83
     ]
    ],
    "weak": [
@@ -25543,11 +25657,11 @@
     ],
     [
      "Passing (ast per 36)",
-     18
+     17
     ],
     [
      "Assist to turnover",
-     26
+     28
     ]
    ],
    "small": true
@@ -25636,31 +25750,31 @@
     ],
     [
      "Assist to turnover",
-     58
+     59
     ],
     [
      "Turnovers (per 36)",
-     56
+     57
     ],
     [
      "Free throw %",
-     49
+     48
     ],
     [
      "3-point %",
-     46
+     45
     ],
     [
      "Rebounding (per 36)",
-     39
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     39
+     38
     ],
     [
      "Passing (ast per 36)",
-     37
+     38
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     38
     ],
     [
      "True shooting %",
@@ -25668,7 +25782,7 @@
     ],
     [
      "Steals (per 36)",
-     25
+     24
     ],
     [
      "Scoring (pts per 36)",
@@ -25680,7 +25794,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Blocks (per 36)",
@@ -25698,7 +25812,7 @@
     ],
     [
      "Steals (per 36)",
-     25
+     24
     ],
     [
      "True shooting %",
@@ -27180,43 +27294,43 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     84
+     83
     ],
     [
      "Scoring (pts per 36)",
-     46
+     47
     ],
     [
      "Passing (ast per 36)",
-     46
+     47
     ],
     [
      "Steals (per 36)",
-     40
+     41
     ],
     [
      "Free throw %",
-     33
-    ],
-    [
-     "Blocks (per 36)",
      32
     ],
     [
+     "Blocks (per 36)",
+     31
+    ],
+    [
      "Turnovers (per 36)",
-     11
+     10
     ],
     [
      "Assist to turnover",
-     5
+     7
     ],
     [
      "3-point volume (3PA rate)",
-     4
+     3
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Rebounding (per 36)",
@@ -27228,21 +27342,21 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     84
+     83
     ]
    ],
    "weak": [
     [
      "3-point volume (3PA rate)",
-     4
+     3
     ],
     [
      "Assist to turnover",
-     5
+     7
     ],
     [
      "Turnovers (per 36)",
-     11
+     10
     ]
    ],
    "small": false
@@ -28354,15 +28468,15 @@
    "all": [
     [
      "Getting to the line (FTA rate)",
-     93
+     91
     ],
     [
      "True shooting %",
-     82
+     83
     ],
     [
      "Rebounding (per 36)",
-     75
+     74
     ],
     [
      "Passing (ast per 36)",
@@ -28374,23 +28488,23 @@
     ],
     [
      "3-point %",
-     44
+     43
     ],
     [
      "Free throw %",
-     40
+     39
     ],
     [
      "Scoring (pts per 36)",
-     33
+     34
     ],
     [
      "3-point volume (3PA rate)",
-     23
+     22
     ],
     [
      "Assist to turnover",
-     21
+     22
     ],
     [
      "Turnovers (per 36)",
@@ -28402,19 +28516,19 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Getting to the line (FTA rate)",
-     93
+     91
     ],
     [
      "True shooting %",
-     82
+     83
     ],
     [
      "Rebounding (per 36)",
-     75
+     74
     ]
    ],
    "weak": [
@@ -28428,11 +28542,11 @@
     ],
     [
      "Assist to turnover",
-     21
+     22
     ],
     [
      "3-point volume (3PA rate)",
-     23
+     22
     ]
    ],
    "small": false
@@ -28686,30 +28800,30 @@
     ],
     [
      "Free throw %",
-     62
+     61
     ],
     [
      "Rebounding (per 36)",
-     56
+     55
     ],
     [
      "Blocks (per 36)",
-     49
+     48
     ],
     [
      "Steals (per 36)",
-     40
+     41
     ],
     [
      "Scoring (pts per 36)",
-     35
-    ],
-    [
-     "3-point %",
-     17
+     36
     ],
     [
      "True shooting %",
+     16
+    ],
+    [
+     "3-point %",
      16
     ],
     [
@@ -28718,15 +28832,15 @@
     ],
     [
      "Assist to turnover",
-     9
+     10
     ],
     [
      "Passing (ast per 36)",
-     4
+     3
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point volume (3PA rate)",
@@ -28740,18 +28854,18 @@
    "weak": [
     [
      "Passing (ast per 36)",
-     4
+     3
     ],
     [
      "Assist to turnover",
-     9
+     10
     ],
     [
      "Getting to the line (FTA rate)",
      14
     ],
     [
-     "True shooting %",
+     "3-point %",
      16
     ]
    ],
@@ -30334,7 +30448,7 @@
    "all": [
     [
      "Steals (per 36)",
-     77
+     78
     ],
     [
      "Scoring (pts per 36)",
@@ -30346,11 +30460,11 @@
     ],
     [
      "Rebounding (per 36)",
-     61
+     60
     ],
     [
      "Getting to the line (FTA rate)",
-     49
+     48
     ],
     [
      "Free throw %",
@@ -30358,23 +30472,23 @@
     ],
     [
      "3-point %",
-     42
+     41
     ],
     [
      "Turnovers (per 36)",
-     39
+     40
     ],
     [
      "Passing (ast per 36)",
-     37
+     38
     ],
     [
      "Assist to turnover",
-     37
+     38
     ],
     [
      "True shooting %",
-     18
+     17
     ],
     [
      "Blocks (per 36)",
@@ -30382,11 +30496,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Steals (per 36)",
-     77
+     78
     ],
     [
      "Scoring (pts per 36)",
@@ -30404,7 +30518,7 @@
     ],
     [
      "True shooting %",
-     18
+     17
     ]
    ],
    "small": false
@@ -30812,7 +30926,7 @@
    "all": [
     [
      "Getting to the line (FTA rate)",
-     91
+     90
     ],
     [
      "Passing (ast per 36)",
@@ -30820,11 +30934,11 @@
     ],
     [
      "Assist to turnover",
-     65
+     66
     ],
     [
      "Rebounding (per 36)",
-     61
+     60
     ],
     [
      "Steals (per 36)",
@@ -30832,23 +30946,23 @@
     ],
     [
      "Scoring (pts per 36)",
-     44
+     45
     ],
     [
      "True shooting %",
-     44
+     43
     ],
     [
      "Turnovers (per 36)",
-     35
+     36
     ],
     [
      "Free throw %",
-     33
+     32
     ],
     [
      "Blocks (per 36)",
-     32
+     31
     ],
     [
      "3-point volume (3PA rate)",
@@ -30856,11 +30970,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Getting to the line (FTA rate)",
-     91
+     90
     ],
     [
      "Passing (ast per 36)",
@@ -30963,35 +31077,35 @@
     ],
     [
      "Passing (ast per 36)",
-     77
+     78
     ],
     [
      "Rebounding (per 36)",
-     67
+     66
     ],
     [
      "Turnovers (per 36)",
-     46
+     47
     ],
     [
      "Steals (per 36)",
-     40
+     41
     ],
     [
      "Getting to the line (FTA rate)",
-     37
+     36
     ],
     [
      "3-point volume (3PA rate)",
-     32
+     33
     ],
     [
      "True shooting %",
-     25
+     24
     ],
     [
      "Free throw %",
-     15
+     14
     ],
     [
      "Scoring (pts per 36)",
@@ -31003,7 +31117,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Blocks (per 36)",
@@ -31015,7 +31129,7 @@
     ],
     [
      "Passing (ast per 36)",
-     77
+     78
     ]
    ],
    "weak": [
@@ -31029,11 +31143,11 @@
     ],
     [
      "Free throw %",
-     15
+     14
     ],
     [
      "True shooting %",
-     25
+     24
     ]
    ],
    "small": false
@@ -31499,19 +31613,19 @@
    "all": [
     [
      "Rebounding (per 36)",
-     84
+     83
     ],
     [
      "Free throw %",
-     67
+     66
     ],
     [
      "Scoring (pts per 36)",
-     58
+     59
     ],
     [
      "3-point volume (3PA rate)",
-     56
+     57
     ],
     [
      "Blocks (per 36)",
@@ -31519,7 +31633,7 @@
     ],
     [
      "Steals (per 36)",
-     33
+     34
     ],
     [
      "3-point %",
@@ -31531,41 +31645,37 @@
     ],
     [
      "True shooting %",
-     32
+     31
     ],
     [
      "Turnovers (per 36)",
-     30
+     31
     ],
     [
      "Passing (ast per 36)",
-     25
+     26
     ],
     [
      "Assist to turnover",
-     18
+     19
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "Rebounding (per 36)",
-     84
+     83
     ]
    ],
    "weak": [
     [
      "Assist to turnover",
-     18
+     19
     ],
     [
      "Passing (ast per 36)",
-     25
-    ],
-    [
-     "Turnovers (per 36)",
-     30
+     26
     ]
    ],
    "small": false
@@ -31655,15 +31765,15 @@
     ],
     [
      "Free throw %",
-     65
+     64
     ],
     [
      "Blocks (per 36)",
-     49
+     48
     ],
     [
      "Getting to the line (FTA rate)",
-     30
+     29
     ],
     [
      "3-point %",
@@ -31671,7 +31781,7 @@
     ],
     [
      "Assist to turnover",
-     12
+     14
     ],
     [
      "Scoring (pts per 36)",
@@ -31695,7 +31805,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 58,
+   "n": 59,
    "str": [
     [
      "3-point volume (3PA rate)",

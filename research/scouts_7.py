@@ -1,0 +1,16 @@
+S = {
+'Babatunde Oladotun': "@TVC_Scouting's preseason report listed him at 6-10 and 195 pounds with a 7-1 wingspan. He came to Maryland as a top-10 recruit in ESPN's rankings.",
+'Nasir Meyer': "Owen Jury has pushed him all season as the best mid-major prospect in the class and a first-round pick, and calls him a 6-7 point forward. He scored 28 against Austin Peay.",
+'Isaiah Johnson': "Sam Vecenie loves him as a college point guard but wants him to stop over-penetrating and picking up his dribble. @Scouting_Col was early on him as a breakout player at Colorado, and @zachkifer15 calls him one of his favorite players in college basketball.",
+'Dash Daniels': "Woo says his three has improved and he has a sturdy frame and secondary playmaking, but his future depends on the shooting holding up. Wasserman sees more of a combo guard than a lead playmaker. @wilkomcv points out he rebounds like his brother Dyson did at the same stage but doesn't create as many defensive events.",
+'Dylan Mingo': "Draftstack noted early that few freshmen were more impactful than Mingo, who led all freshmen in BPM after three games. @bjpf_ likes his physical tools, lateral quickness and instincts on defense, but says the offense needs a lot of work.",
+'Paulius Murauskas': "Wasserman sees a balanced scorer who posts up, creates his own shot and has the touch to keep improving as a shooter. No Ceilings' Corey Tulaba flagged him before the season as a pure bucket-getter. @Scouting_Col calls him the complete package but isn't sure he's an NBA player.",
+'Christian Gibson': "Owen Jury keeps coming away impressed and pointed to his 26 points against Washington. @HoopHound5 calls him an advanced guard for mid-major basketball who processes the game well.",
+'Collin Chandler': "Wasserman says he's getting twice as many pick-and-roll reps as he did at Kentucky and thriving with his shotmaking and transition scoring. @HoopHound5 likes how he turns the corner off screens and finishes above the rim.",
+'Jalen Haynes': "KJ Scouting has called him a potential first-round pick and one of the best underclassmen in college basketball.",
+'Paul McNeil': "Wasserman points out he leads the country in threes per game and fits a specialist role off the ball. @ZScoreScout calls him and Pryce Sandfort the two best shooters in the draft. @Scouting_Col called him NC State's best pro prospect over the summer.",
+'Ivan Juric': "@Layup_Scouting has tracked the Croatian 7-footer since his freshman year, and @WCEHoops lists him among the 50 best rebounders in college basketball.",
+'John Mobley Jr.': "Wasserman has him 25th in his latest mock and compares him to Jared McCain because of his shotmaking. @drewxnorton says it's past time to talk about him as a real NBA prospect. He scored 32 against Kansas.",
+'J.P. Estrella': "Wasserman has him 58th in his latest mock: a 6-11 finisher with timing and touch around the rim, though his game is simple. @PAKA_FLOCKA calls him a good portal find for Michigan's two-big lineups.",
+'Pavle Backo': "@wilkomcv points to his post game, like his 18 points in 18 minutes against Dubai, and is still monitoring his progress.",
+}

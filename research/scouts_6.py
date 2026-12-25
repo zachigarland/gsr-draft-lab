@@ -1,0 +1,11 @@
+S = {
+'Rueben Chinyelu': "Wasserman sees second-round value as a defensive specialist who protects the rim but gives you little on offense. @zachkifer15 calls him a physical specimen who moves his feet well enough to stay in front on the perimeter.",
+'Alex Condon': "Finkelstein calls him a versatile, reliable decision-maker and a high-volume rebounder who isn't a guaranteed first-rounder. Sweeney sees a vertical big and one of Florida's best playmakers who could have a long career without big scoring numbers. Woo and Wasserman both say the jumper is the missing piece.",
+'Milan Momcilovic': "Wasserman points out he made 135 threes last season, one of the tallest players ever to do it, and projects him as an NBA specialist. @Scouting_Col calls him one of the best shooters in the world, with a release so high that his turnaround jumper is close to unguardable. He scored 26 with seven threes in a road win at Virginia.",
+'Anthony Thompson': "@sixringsofsteeI had him 11th on an early board as a skilled lefty with a 6-8 frame and a 7-3 wingspan, and @mcfNBA once called him his No. 1 prospect in the class because of his skill as a forward.",
+'Joseph Tugler': "Wasserman makes a strong case that he's the best defender in college basketball and sees value as a defensive specialist whose offense hasn't changed. Sweeney calls him one of the most impactful defenders in the country because of his length and instincts.",
+'Jake Hall': "@Scouting_Col calls him a first-round pick who can help an NBA team right away with his shooting and his shotmaking off the dribble. As a freshman he made 117 threes at 44%, and he led the country in scoring in late November.",
+'Davis Fogle': "Wasserman says he's creating more in twice the minutes, but his efficiency dropped as Gonzaga's top option. He calls him an awkward mover who still gets to his spots. @mcfNBA picked him as a breakout candidate because he can dribble, pass and defend at 6-7.",
+'Shelton Henderson': "Kline sees a powerful slasher with footwork, passing feel and stout perimeter defense, and says the three will decide his early impact. Woo agrees the shot is the weakness. @zachkifer15 and @mcfNBA both call him one of the most physically gifted players in college basketball.",
+'Tomislav Ivisic': "Woo had him 56th in his two-round mock in early December.",
+}
