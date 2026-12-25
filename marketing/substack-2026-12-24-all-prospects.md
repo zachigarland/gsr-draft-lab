@@ -406,7 +406,7 @@ Illinois · Sr · SF · 6'7" · draft-night age 22.9
 
 ### 16. Tim Ibukunoluwa
 
-Siena · Fr · SF/PF · 6'8" · draft-night age about 19.4 · Another year
+Siena · Fr · SF/PF · 6'8" · draft-night age 19.6 · Another year
 
 **Why he's here.** Ibukunoluwa is putting up scoring and rebounding numbers as a freshman that few players in the country can match. B/R and NBA Draft Room have him around 17th to 20th, and I'm close to them. His two games against strong opponents went well. The level of competition and a recent dip in his scoring are why I'm not higher.
 
@@ -546,7 +546,7 @@ Illinois · So · PF · 6'9" · draft-night age 21.5 · Another year
 
 **What others say.** Finkelstein sees a skilled, savvy forward with underrated size and a question mark on defense. Kline calls him a strong, creative post player and passer who has been a negative defender. Wasserman compares him to Danny Wolf and says he's been a versatile scorer since coming back.
 
-**Stats.** Through Dec 23 (4 games): 12.2 points, 3.8 rebounds and 3.5 assists in 21.5 minutes. 40.0% from three on 15 attempts and 62.9% true shooting.
+**Stats.** Through Dec 23 (4 games): 12.2 points, 3.8 rebounds and 3.8 assists in 21.5 minutes. 40.0% from three on 15 attempts and 62.9% true shooting.
 
 **Comps.** Boris Diaw (ceiling), Danny Wolf (likely), Georges Niang (floor).
 
@@ -696,7 +696,7 @@ Illinois · Fr · SG/PG · 6'4" · draft-night age 19.6 · Another year
 
 ### 28. Davion Thompson
 
-Arkansas · Fr · PG · 6'2" · Another year
+Arkansas · Fr · PG · 6'2" · draft-night age 18.6 · Another year
 
 **Why he's here.** Thompson is already one of the best pure point guards in the class, and he's doing it a year early. ESPN has him 30th, and I'm right there. He's shooting it well and taking care of the ball. His size and his free-throw shooting keep him from moving higher.
 
@@ -714,7 +714,7 @@ Arkansas · Fr · PG · 6'2" · Another year
 
 **What others say.** Owen Jury said in November that Thompson was already the best guard on Arkansas, after 20 points and 8 assists against Indiana.
 
-**Stats.** Through Dec 23 (13 games): 11.6 points, 2.4 rebounds and 6.3 assists in 29.3 minutes. 45.9% from three on 61 attempts and 64.7% true shooting.
+**Stats.** Through Dec 23 (13 games): 11.6 points, 2.4 rebounds and 6.4 assists in 29.3 minutes. 45.9% from three on 61 attempts and 64.7% true shooting.
 
 **Comps.** Brandon Knight (ceiling), Devonte' Graham (likely), Kendrick Nunn (floor).
 
@@ -744,7 +744,7 @@ North Carolina · So · SG · 6'5" · draft-night age 20.0 · Another year
 
 ### 30. Brady Koehler
 
-Notre Dame · So · PF/C · 6'10" · draft-night age about 20.4 · Another year
+Notre Dame · So · PF/C · 6'10" · draft-night age 20.8 · Another year
 
 **Why he's here.** Koehler is a 6-10 big who shoots on real volume, blocks shots and passes. ESPN and CBS have him in the low 20s. I'm at 30 because he needs strength, and his rebounding is low for his size. Bigs who space the floor and protect the rim are rare, and that's why he's in my first round.
 
@@ -796,7 +796,7 @@ Projected NBA outcome: end of the roster.
 
 ### 32. Toni Bryant
 
-Missouri · Fr · PF/C · 6'10" · draft-night age about 19.4 · Another year
+Missouri · Fr · PF/C · 6'10" · draft-night age 20.6 · Another year
 
 **Why he's here.** Bryant is an efficient, shot-blocking freshman big who has made some threes. The outlets mostly have him between 19th and 37th, and the TPM consensus has him 80th. I'm in that range. His rebounding is low for a 6-10 big, and that's the main reason he sits at the top of Tier D instead of in Tier C.
 
@@ -910,7 +910,7 @@ Michigan State · So · SF · 6'7" · draft-night age 20.4 · Another year
 
 **What others say.** Finkelstein calls him one of the best defenders in college basketball and a natural 3-and-D fit. Kline loves his weak-side defense and connective passing but says he's limited with the ball. Sweeney thought he was the most impressive defender on the floor against Duke. Wasserman compares him to Carter Bryant.
 
-**Stats.** Through Dec 23 (12 games): 11.3 points, 5.1 rebounds and 2.2 assists in 27.2 minutes, with 1.4 blocks. 42.6% from three on 54 attempts and 64.1% true shooting.
+**Stats.** Through Dec 23 (12 games): 11.3 points, 5.1 rebounds and 2.2 assists in 27.2 minutes, with 1.5 blocks. 42.6% from three on 54 attempts and 64.1% true shooting.
 
 **Comps.** Danny Green (ceiling), Spencer Jones (likely), Vic Law (floor).
 
@@ -988,7 +988,7 @@ UConn · So · C · 6'11" · draft-night age 20.2 · Another year
 
 ### 40. Jeremy Fears Jr.
 
-Michigan State · Jr · PG · 6'2" · draft-night age about 22.0 · Another year
+Michigan State · Jr · PG · 6'2" · draft-night age 22.2 · Another year
 
 **Why he's here.** Fears is one of the best point guards in college basketball, and he's on pace for a record assist rate. The outlets have him between 26th and 58th. I have him at the end of Tier D because of my translation check: big assist numbers from a 6-2 guard who isn't explosive don't always carry to the NBA.
 
@@ -1064,7 +1064,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **53. Mason Falslev**, Utah State (Sr, SG, 6'3")
 
-**Why he's here.** Falslev is one of the most productive guards in the country, and B/R has him 49th. I'm at 53 because he's 23, he's 6-3 and his three hasn't fallen. Productive four-year guards like him get summer league looks. **NBA role.** A second-round guard who scores, rebounds and makes plays. He fights for a two-way spot. **Strengths.** He scores at all three levels, rebounds like a forward and makes plays for others with craft. **Weaknesses.** He takes few threes and hasn't made them, he turns it over too much and he'll be 23 on draft night. **Needs to improve.** Make the three and show he can defend NBA guards. **Worth knowing.** He scored 39 against Winthrop. **Stats.** 21.8 pts, 6.9 reb, 5.1 ast, 1.8 stl, 32.0% from three (16-50), 63.4 TS% in 13 games. **Comps.** Norman Powell / Ben Uzoh / Isaiah Wong.
+**Why he's here.** Falslev is one of the most productive guards in the country, and B/R has him 49th. I'm at 53 because he's 25, he's 6-3 and his three hasn't fallen. Productive four-year guards like him get summer league looks. **NBA role.** A second-round guard who scores, rebounds and makes plays. He fights for a two-way spot. **Strengths.** He scores at all three levels, rebounds like a forward and makes plays for others with craft. **Weaknesses.** He takes few threes and hasn't made them, he turns it over too much and he'll be about 26 on draft night. **Needs to improve.** Make the three and show he can defend NBA guards. **Worth knowing.** He scored 39 against Winthrop. **Stats.** 21.8 pts, 6.9 reb, 5.1 ast, 1.8 stl, 32.0% from three (16-50), 63.4 TS% in 13 games. **Comps.** Norman Powell / Ben Uzoh / Isaiah Wong.
 
 **54. Rueben Chinyelu**, Florida (Sr, C, 6'10")
 
@@ -1088,7 +1088,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **59. Jake Hall**, New Mexico (So, SG, 6'4", Another year)
 
-**Why he's here.** Hall is one of the top scorers in the country, and he scores just as much against good teams. B/R has him 36th. I'm at 59 because he's a 6-4 scorer who doesn't pass or defend much yet. **NBA role.** A second-round bench scorer. Another year could push him higher. **Strengths.** He scores at all three levels, gets to the line a lot and stays efficient on big volume. **Weaknesses.** He rarely passes, creates few steals and has to prove he can defend. **Needs to improve.** Become a better passer and defender. **Worth knowing.** He scored 40 against Utah State. **Stats.** 25.6 pts, 3.7 reb, 2.4 ast, 36.9% from three (38-103), 64.8 TS% in 13 games. **Comps.** Will Barton / Quentin Grimes / Tyler Dorsey.
+**Why he's here.** Hall is one of the top scorers in the country, and he scores just as much against good teams. B/R has him 36th. I'm at 59 because he's a 6-4 scorer who doesn't pass or defend much yet. **NBA role.** A second-round bench scorer. Another year could push him higher. **Strengths.** He scores at all three levels, gets to the line a lot and stays efficient on big volume. **Weaknesses.** He rarely passes, creates few steals and has to prove he can defend. **Needs to improve.** Become a better passer and defender. **Worth knowing.** He scored 40 against Utah State. **Stats.** 25.6 pts, 3.8 reb, 2.4 ast, 36.5% from three (38-104), 64.5 TS% in 13 games. **Comps.** Will Barton / Quentin Grimes / Tyler Dorsey.
 
 **60. Davis Fogle**, Gonzaga (So, SF, 6'7", Another year)
 
@@ -1124,7 +1124,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **68. Paulius Murauskas**, Arizona State (Sr, PF, 6'8")
 
-**Why he's here.** Murauskas is one of the biggest scorers in the country, and B/R has him 45th. I'm lower because he's almost 24 and his three hasn't fallen. **NBA role.** A scoring forward who could stick as a backup four. **Strengths.** He scores in the post, off cuts and on his own, gets to the line and makes his free throws. **Weaknesses.** He hasn't made threes, and he doesn't defend at a high level. **Needs to improve.** Make the three a real part of his game. **Worth knowing.** He's from Lithuania, and B/R notes he's second in the nation in scoring. **Stats.** 25.3 pts, 9.8 reb, 3.0 ast, 26.2% from three (16-61), 61.2 TS% in 13 games. **Comps.** Kyle Singler / Jalen Jones / Cameron McGriff.
+**Why he's here.** Murauskas is one of the biggest scorers in the country, and B/R has him 45th. I'm lower because he's 23 and his three hasn't fallen. **NBA role.** A scoring forward who could stick as a backup four. **Strengths.** He scores in the post, off cuts and on his own, gets to the line and makes his free throws. **Weaknesses.** He hasn't made threes, and he doesn't defend at a high level. **Needs to improve.** Make the three a real part of his game. **Worth knowing.** He's from Lithuania, and B/R notes he's second in the nation in scoring. **Stats.** 25.3 pts, 9.8 reb, 3.0 ast, 26.2% from three (16-61), 61.2 TS% in 13 games. **Comps.** Kyle Singler / Jalen Jones / Cameron McGriff.
 
 **69. Christian Gibson**, Utah Tech (Fr, SG, 6'5", Another year)
 
@@ -1176,7 +1176,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **81. Arafan Diane**, Houston (Fr, C, 7'0", Another year)
 
-**Why he's here.** Diane has an enormous 7-0, 280-pound frame and passing flashes, and the TPM consensus has him 34th. I'm at 81 because he's playing limited minutes for Kelvin Sampson and hasn't produced much yet. The size is rare, so he stays on the board. **NBA role.** A developmental center who likely stays another year. **Strengths.** He finishes efficiently around the rim, sets big screens and has shown passing flashes. **Weaknesses.** He plays limited minutes, scores little and hasn't shown range. **Needs to improve.** Play with discipline on defense so Sampson trusts him with more minutes. **Worth knowing.** He was a McDonald's All-American. **Stats.** 5.3 pts, 3.2 reb, 0.6 ast, no threes, 71.0 TS% in 13 games. **Comps.** Steven Adams / Byron Mullens / Thomas Welsh.
+**Why he's here.** Diane has an enormous 7-0, 280-pound frame and passing flashes, and the TPM consensus has him 34th. I'm at 81 because he's playing limited minutes for Kelvin Sampson and hasn't produced much yet. The size is rare, so he stays on the board. **NBA role.** A developmental center who likely stays another year. **Strengths.** He finishes efficiently around the rim, sets big screens and has shown passing flashes. **Weaknesses.** He plays limited minutes, scores little and hasn't shown range. **Needs to improve.** Play with discipline on defense so Sampson trusts him with more minutes. **Worth knowing.** He was a McDonald's All-American. **Stats.** 5.3 pts, 3.1 reb, 0.6 ast, no threes, 71.0 TS% in 13 games. **Comps.** Steven Adams / Byron Mullens / Thomas Welsh.
 
 **82. Mantas Juzenas**, Saint Mary's (So, SG, 6'6", Another year)
 
@@ -1196,7 +1196,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **86. Larry Johnson**, McNeese (So, SG, 6'4", Another year)
 
-**Why he's here.** Johnson is one of the top scorers in the country, and Draft Twitter keeps pushing him. No outlet has him. NBA Draft Room sees him as a 2028 prospect, and I'm close to that. The scoring is real, but the range isn't there yet. **NBA role.** A scorer who likely needs another year, probably at a bigger school. **Strengths.** He scores at a huge rate, gets steals and takes care of the ball for his usage. **Weaknesses.** He takes few threes, and his free throws are shaky. **Needs to improve.** Extend his range so his scoring translates against NBA length. **Worth knowing.** He scored 39 at Northwestern State. **Stats.** 26.7 pts, 3.6 reb, 4.1 ast, 1.9 stl, 35.0% from three (21-60), 57.1 TS% in 12 games. **Comps.** Cameron Payne / RJ Hunter / Joe Chealey.
+**Why he's here.** Johnson is one of the top scorers in the country, and Draft Twitter keeps pushing him. No outlet has him. NBA Draft Room sees him as a 2028 prospect, and I'm close to that. The scoring is real, but the range isn't there yet. **NBA role.** A scorer who likely needs another year, probably at a bigger school. **Strengths.** He scores at a huge rate, gets steals and takes care of the ball for his usage. **Weaknesses.** He takes few threes, and his free throws are shaky. **Needs to improve.** Extend his range so his scoring translates against NBA length. **Worth knowing.** He scored 39 at Northwestern State. **Stats.** 26.8 pts, 3.6 reb, 4.1 ast, 1.9 stl, 35.0% from three (21-60), 57.1 TS% in 12 games. **Comps.** Cameron Payne / RJ Hunter / Joe Chealey.
 
 **87. Jasiah Jervis**, Michigan State (Fr, SG, 6'4", Another year)
 
@@ -1220,7 +1220,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **92. Lucas Toukam**, Northern Arizona (Fr, PF, 6'8", Another year)
 
-**Why he's here.** Toukam is a 6-8 freshman producing efficiently in the Big Sky at 19. No outlet has him yet. He scores inside, rebounds and gets to the line, and he held up in his games against strong opponents. The missing jumper and his frame are why he's in the 90s. **NBA role.** A developmental forward who likely needs another year or two. **Strengths.** He's a strong finisher who gets to the line a lot and rebounds well for his size. He scores efficiently for a freshman. **Weaknesses.** He hasn't made threes, he rarely passes and at 205 pounds he needs to fill out. **Needs to improve.** Build a reliable jumper and add strength to play the four against bigger players. **Worth knowing.** He's from Bafoussam, Cameroon, and scored 31 against Justice. **Stats.** 16.3 pts, 7.2 reb, 1.1 ast, 15.0% from three (3-20), 64.4 TS% in 13 games. **Comps.** Robert Covington / James Nunnally / Jameel Warney.
+**Why he's here.** Toukam is a 6-8 freshman producing efficiently in the Big Sky at 19. No outlet has him yet. He scores inside, rebounds and gets to the line, and he held up in his games against strong opponents. The missing jumper and his frame are why he's in the 90s. **NBA role.** A developmental forward who likely needs another year or two. **Strengths.** He's a strong finisher who gets to the line a lot and rebounds well for his size. He scores efficiently for a freshman. **Weaknesses.** He hasn't made threes, he rarely passes and at 205 pounds he needs to fill out. **Needs to improve.** Build a reliable jumper and add strength to play the four against bigger players. **Worth knowing.** He's from Bafoussam, Cameroon, and scored 31 against Justice. **Stats.** 16.3 pts, 7.1 reb, 1.1 ast, 15.0% from three (3-20), 64.4 TS% in 13 games. **Comps.** Robert Covington / James Nunnally / Jameel Warney.
 
 **93. Miikka Muurinen**, Arkansas (Fr, PF/C, 7'0", Another year)
 
@@ -1264,7 +1264,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **103. Josiah Lake II**, Oregon State (Sr, PG, 6'2")
 
-**Why he's here.** Lake is a very efficient lead guard who scores and creates, and FanSided had him 80th in early December. He's held up well against good teams. His size and age keep him in this range. **NBA role.** A backup point guard who spaces the floor and runs a second unit. **Strengths.** He shoots it well from three, gets to the line a lot and takes care of the ball. He finishes with touch for a guard. **Weaknesses.** He's 6-2 and 23, and he isn't a disruptive defender. **Needs to improve.** Show he can defend bigger guards and keep his efficiency up on more volume. **Stats.** 15.9 pts, 4.0 reb, 4.8 ast, 46.3% from three (25-54), 71.8 TS% in 15 games. **Comps.** Langston Galloway / Jordan Goodwin / Marcus Sasser.
+**Why he's here.** Lake is a very efficient lead guard who scores and creates, and FanSided had him 80th in early December. He's held up well against good teams. His size and age keep him in this range. **NBA role.** A backup point guard who spaces the floor and runs a second unit. **Strengths.** He shoots it well from three, gets to the line a lot and takes care of the ball. He finishes with touch for a guard. **Weaknesses.** He's 6-2 and 23, and he isn't a disruptive defender. **Needs to improve.** Show he can defend bigger guards and keep his efficiency up on more volume. **Stats.** 15.9 pts, 4.0 reb, 4.9 ast, 46.3% from three (25-54), 71.8 TS% in 15 games. **Comps.** Langston Galloway / Jordan Goodwin / Marcus Sasser.
 
 **104. Trevin Jirak**, Iowa (So, PF/C, 6'11", Another year)
 
@@ -1316,7 +1316,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **116. Dedan Thomas Jr.**, Houston (Sr, PG, 6'1")
 
-**Why he's here.** Thomas is a senior lead guard who has played his best against the best teams on Houston's schedule, including 30 at Florida. ESPN and Sam Vecenie both have him 63rd. I have him in the 110s because he's 6-1, he's almost 23 and he rarely shoots threes, which is a hard profile for a backup guard to win with in the NBA. **NBA role.** A backup point guard who runs a second unit, takes care of the ball and gets to the line. **Strengths.** He takes care of the ball and makes good reads. He gets to the line at a high rate for a guard, and his threes have gone in when he takes them. His numbers go up against good teams. **Weaknesses.** He's 6-1, he doesn't rebound and he takes very few threes. Small guards who don't shoot much from deep have a hard time staying on the floor in the playoffs. **Needs to improve.** Take more threes. If the volume goes up and the percentage holds, he can play off the ball next to a bigger guard. **Worth knowing.** He scored 30 at Florida on Nov. 18. He's a senior at Houston. **Stats.** 15.2 pts, 2.6 reb, 5.8 ast, 42.9% from three (9-21), 57.1 TS% in 13 games. **Comps.** Payton Pritchard / Chris Wright / London Perrantes.
+**Why he's here.** Thomas is a senior lead guard who has played his best against the best teams on Houston's schedule, including 30 at Florida. ESPN and Sam Vecenie both have him 63rd. I have him in the 110s because he's 6-1 and he rarely shoots threes, which is a hard profile for a backup guard to win with in the NBA. **NBA role.** A backup point guard who runs a second unit, takes care of the ball and gets to the line. **Strengths.** He takes care of the ball and makes good reads. He gets to the line at a high rate for a guard, and his threes have gone in when he takes them. His numbers go up against good teams. **Weaknesses.** He's 6-1, he doesn't rebound and he takes very few threes. Small guards who don't shoot much from deep have a hard time staying on the floor in the playoffs. **Needs to improve.** Take more threes. If the volume goes up and the percentage holds, he can play off the ball next to a bigger guard. **Worth knowing.** He scored 30 at Florida on Nov. 18. He's a senior at Houston. **Stats.** 15.2 pts, 2.6 reb, 5.8 ast, 42.9% from three (9-21), 57.1 TS% in 13 games. **Comps.** Payton Pritchard / Chris Wright / London Perrantes.
 
 **117. Pharrel Payne**, Maryland (Sr, PF/C, 6'9")
 
@@ -1344,7 +1344,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **123. Thijs De Ridder**, Virginia (So, PF, 6'9", Another year)
 
-**Why he's here.** De Ridder is a 6-9 forward who hits threes, gets steals and takes care of the ball. No outlet has him yet. His efficiency drops against good teams and his scoring has cooled lately, so he's in the 120s. **NBA role.** A stretch four who spaces the floor and plays team defense. **Strengths.** He shoots it well from three on real volume for a big. He gets steals at an elite rate for his size and rarely turns it over. **Weaknesses.** He rarely gets to the line or blocks shots. His efficiency has been low against good teams. **Needs to improve.** Score inside against size and draw more fouls, so he's more than a spot-up shooter. **Worth knowing.** He's from Antwerp, Belgium. He scored 24 against Drexel on Nov. 3. **Stats.** 14.2 pts, 7.3 reb, 2.3 ast, 40.4% from three (23-57), 59.9 TS% in 13 games. **Comps.** Bobby Portis / Jordan Nwora / Trey Thompkins.
+**Why he's here.** De Ridder is a 6-9 forward who hits threes, gets steals and takes care of the ball. No outlet has him yet. His efficiency drops against good teams and his scoring has cooled lately, so he's in the 120s. **NBA role.** A stretch four who spaces the floor and plays team defense. **Strengths.** He shoots it well from three on real volume for a big. He gets steals at an elite rate for his size and rarely turns it over. **Weaknesses.** He rarely gets to the line or blocks shots. His efficiency has been low against good teams. **Needs to improve.** Score inside against size and draw more fouls, so he's more than a spot-up shooter. **Worth knowing.** He's from Antwerp, Belgium, and played for the Antwerp Giants and Bilbao Basket before college. He scored 24 against Drexel on Nov. 3. **Stats.** 14.2 pts, 7.3 reb, 2.3 ast, 40.4% from three (23-57), 59.9 TS% in 13 games. **Comps.** Bobby Portis / Jordan Nwora / Trey Thompkins.
 
 **124. Alvaro Folgueiras**, Louisville (Sr, PF, 6'10")
 
@@ -1396,7 +1396,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **136. Magoon Gwath**, DePaul (Sr, C, 7'0")
 
-**Why he's here.** Gwath is a 7-footer who blocks shots and takes threes, and he's been efficient against good teams. The TPM consensus has him 151st. He's 23 and he rebounds little for his size, which keeps him in the 130s. **NBA role.** A backup center who protects the rim and can step out. **Strengths.** He blocks shots at an elite rate and scores efficiently, with real three-point volume for a center. He's been even more efficient against good teams. **Weaknesses.** He rebounds little for a 7-footer, rarely passes and turns it over. **Needs to improve.** Rebound his position and add strength. **Worth knowing.** He had 16 points against North Alabama on Dec. 1. He's a senior at DePaul. **Stats.** 10.6 pts, 4.8 reb, 0.5 ast, 2.0 blk, 35.5% from three (11-31), 67.6 TS% in 13 games. **Comps.** Tyler Zeller / Dexter Pittman / Jesse Edwards.
+**Why he's here.** Gwath is a 7-footer who blocks shots and takes threes, and he's been efficient against good teams. The TPM consensus has him 151st. He rebounds little for his size, which keeps him in the 130s. **NBA role.** A backup center who protects the rim and can step out. **Strengths.** He blocks shots at an elite rate and scores efficiently, with real three-point volume for a center. He's been even more efficient against good teams. **Weaknesses.** He rebounds little for a 7-footer, rarely passes and turns it over. **Needs to improve.** Rebound his position and add strength. **Worth knowing.** He had 16 points against North Alabama on Dec. 1. He's a senior at DePaul. **Stats.** 10.6 pts, 4.8 reb, 0.5 ast, 2.0 blk, 35.5% from three (11-31), 67.6 TS% in 13 games. **Comps.** Tyler Zeller / Dexter Pittman / Jesse Edwards.
 
 **137. Tre Singleton**, Iowa State (So, SF, 6'8", Another year)
 
@@ -1408,7 +1408,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **139. Mouhamed Sylla**, West Virginia (So, C, 6'10", Another year)
 
-**Why he's here.** Sylla is an efficient young big who finishes, rebounds and gets steals. No outlet has him yet. He scores little and doesn't pass, so he's a development bet in the 130s. **NBA role.** A developmental center who likely needs another year. **Strengths.** He finishes efficiently, rebounds well, gets steals for a big and rarely turns it over. He's been efficient against good teams. **Weaknesses.** He rarely passes, and he has no range. He doesn't create his own shot. **Needs to improve.** Become a passer on the short roll and add some touch from the free-throw line. **Worth knowing.** He scored 16 against Virginia Tech on Dec. 5. He's a sophomore at West Virginia. **Stats.** 8.4 pts, 5.6 reb, 0.4 ast, 33.3% from three (1-3), 67.0 TS% in 14 games. **Comps.** Mitchell Robinson / Mamadi Diakite / Oumar Ballo.
+**Why he's here.** Sylla is an efficient big who finishes, rebounds and gets steals. No outlet has him yet. He scores little and doesn't pass, so he's a development bet in the 130s. **NBA role.** A developmental center who likely needs another year. **Strengths.** He finishes efficiently, rebounds well, gets steals for a big and rarely turns it over. He's been efficient against good teams. **Weaknesses.** He rarely passes, and he has no range. He doesn't create his own shot. **Needs to improve.** Become a passer on the short roll and add some touch from the free-throw line. **Worth knowing.** He scored 16 against Virginia Tech on Dec. 5. He's a sophomore at West Virginia. **Stats.** 8.4 pts, 5.6 reb, 0.4 ast, 33.3% from three (1-3), 67.0 TS% in 14 games. **Comps.** Mitchell Robinson / Mamadi Diakite / Oumar Ballo.
 
 **140. Kellen Thames**, Saint Louis (Sr, SG/SF, 6'6")
 
@@ -1424,11 +1424,11 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **143. Blake Harper**, VCU (Jr, SF, 6'7", Another year)
 
-**Why he's here.** Harper is an efficient scorer who gets to the line a ton, and he's scored even more against good teams. No outlet has him yet. He's in the 140s because he doesn't rebound or defend at a high level for a wing. **NBA role.** A scoring wing off the bench. **Strengths.** He scores efficiently, draws fouls at an elite rate and makes his free throws. He's played his best against good teams. **Weaknesses.** He rebounds little for a 6-7 wing and rarely gets steals or blocks. **Needs to improve.** Defend and rebound. Scoring wings who don't defend have a hard time getting minutes. **Worth knowing.** He scored 33 at Mississippi State on Dec. 19. He's a junior at VCU. **Stats.** 19.2 pts, 4.5 reb, 2.7 ast, 41.9% from three (26-62), 67.0 TS% in 13 games. **Comps.** Keldon Johnson / Kobe Brown / Javon Freeman-Liberty.
+**Why he's here.** Harper is an efficient scorer who gets to the line a ton, and he's scored even more against good teams. No outlet has him yet. He's in the 140s because he doesn't rebound or defend at a high level for a wing. **NBA role.** A scoring wing off the bench. **Strengths.** He scores efficiently, draws fouls at an elite rate and makes his free throws. He's played his best against good teams. **Weaknesses.** He rebounds little for a 6-7 wing and rarely gets steals or blocks. **Needs to improve.** Defend and rebound. Scoring wings who don't defend have a hard time getting minutes. **Worth knowing.** He scored 33 at Mississippi State on Dec. 19. He's a junior at VCU. **Stats.** 19.2 pts, 4.5 reb, 2.7 ast, 41.9% from three (26-62), 66.7 TS% in 13 games. **Comps.** Keldon Johnson / Kobe Brown / Javon Freeman-Liberty.
 
 **144. Cayden Boozer**, Duke (So, PG, 6'4", Another year)
 
-**Why he's here.** Boozer is the best facilitator on Duke's roster, and the outlets have him between 58th and 78th. I'm lower because he scores little and rarely shoots threes, which caps a backup point guard. **NBA role.** A backup point guard who runs a second unit. **Strengths.** He passes well, takes care of the ball, rebounds for a guard and makes his free throws. He's been efficient against good teams. **Weaknesses.** He scores little, and he rarely takes threes. **Needs to improve.** Shoot more threes. His free-throw shooting says he can. **Worth knowing.** He's Cameron Boozer's twin brother. As a freshman at Duke he averaged 7.7 points and 3.0 assists. He scored 25 at Florida on Dec. 1. **Stats.** 9.8 pts, 4.1 reb, 4.4 ast, 35.0% from three (7-20), 61.0 TS% in 13 games. **Comps.** Andrew Nembhard / Lorenzo Brown / Javonte Smart.
+**Why he's here.** Boozer is the best facilitator on Duke's roster, and the outlets have him between 58th and 78th. I'm lower because he scores little and rarely shoots threes, which caps a backup point guard. **NBA role.** A backup point guard who runs a second unit. **Strengths.** He passes well, takes care of the ball, rebounds for a guard and makes his free throws. He's been efficient against good teams. **Weaknesses.** He scores little, and he rarely takes threes. **Needs to improve.** Shoot more threes. His free-throw shooting says he can. **Worth knowing.** He's Cameron Boozer's twin brother. As a freshman at Duke he averaged 7.7 points and 3.0 assists. He scored 25 at Florida on Dec. 1. **Stats.** 9.8 pts, 4.1 reb, 4.4 ast, 36.8% from three (7-19), 61.6 TS% in 13 games. **Comps.** Andrew Nembhard / Lorenzo Brown / Javonte Smart.
 
 **145. Jaylen Petty**, UCLA (So, PG/SG, 6'1", Another year)
 
@@ -1524,7 +1524,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **168. Coen Carr**, Michigan State (Sr, SF, 6'6")
 
-**Why he's here.** Carr is an elite athlete who blocks shots like few wings in the country. The outlets have him between 55th and 145th. I'm lower because he scores little, gets few steals and doesn't have a reliable jumper. **NBA role.** An athletic wing who could earn a two-way spot. **Strengths.** He blocks shots at an elite rate for a wing and finishes above the rim. He takes care of the ball. **Weaknesses.** He scores little, takes few threes and gets few steals. **Needs to improve.** Develop any kind of jump shot. NBA teams will play off him until he does. **Worth knowing.** He had 10 points and 12 rebounds against Drake on Dec. 5. He's a senior at Michigan State. **Stats.** 8.8 pts, 4.6 reb, 1.6 ast, 1.6 blk, 35.3% from three (6-17), 55.4 TS% in 12 games. **Comps.** Jeff Adrien / Keion Brooks Jr. / Taylor Griffin.
+**Why he's here.** Carr is an elite athlete who blocks shots like few wings in the country. The outlets have him between 55th and 145th. I'm lower because he scores little, gets few steals and doesn't have a reliable jumper. **NBA role.** An athletic wing who could earn a two-way spot. **Strengths.** He blocks shots at an elite rate for a wing and finishes above the rim. He takes care of the ball. **Weaknesses.** He scores little, takes few threes and gets few steals. **Needs to improve.** Develop any kind of jump shot. NBA teams will play off him until he does. **Worth knowing.** He had 10 points and 12 rebounds against Drake on Dec. 5. He's a senior at Michigan State. **Stats.** 8.8 pts, 4.6 reb, 1.6 ast, 1.5 blk, 35.3% from three (6-17), 55.4 TS% in 12 games. **Comps.** Jeff Adrien / Keion Brooks Jr. / Taylor Griffin.
 
 **169. Braden Huff**, Gonzaga (Sr, PF/C, 6'10")
 
@@ -1584,7 +1584,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **183. Dellquan Warren**, McNeese (Jr, PG, 6'2", Another year)
 
-**Why he's here.** Warren is an elite passer and defender for his level, and he barely scores. No outlet has him yet. He's on the board because of his passing and defense, and he needs another year to become a scoring threat. **NBA role.** A defensive point guard who has to score to stick. **Strengths.** He passes at an elite rate, gets steals and takes care of the ball. **Weaknesses.** He can't score efficiently, and he rarely gets to the line. **Needs to improve.** Find a way to score. Even a reliable floater would help. **Worth knowing.** He's from Erie, Pa., and transferred from Mississippi State. He had 12 assists against College of Biblical Studies on Nov. 9. **Stats.** 5.7 pts, 2.4 reb, 7.2 ast, 2.7 stl, 31.4% from three (11-35), 42.3 TS% in 13 games. **Comps.** Ramon Sessions / Andrew Goudelock / Quincy Olivari.
+**Why he's here.** Warren is an elite passer and defender for his level, and he barely scores. No outlet has him yet. He's on the board because of his passing and defense, and he needs another year to become a scoring threat. **NBA role.** A defensive point guard who has to score to stick. **Strengths.** He passes at an elite rate, gets steals and takes care of the ball. **Weaknesses.** He can't score efficiently, and he rarely gets to the line. **Needs to improve.** Find a way to score. Even a reliable floater would help. **Worth knowing.** He's from Erie, Pa., and transferred from Mississippi State. He had 12 assists against College of Biblical Studies on Nov. 9. **Stats.** 5.6 pts, 2.4 reb, 7.2 ast, 2.7 stl, 31.4% from three (11-35), 42.2 TS% in 13 games. **Comps.** Ramon Sessions / Andrew Goudelock / Quincy Olivari.
 
 **184. Chance Mallory**, Virginia (So, PG, 5'10", Another year)
 
@@ -1644,7 +1644,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **198. Julius Price**, Stanford (Fr, SG, 6'3", Another year)
 
-**Why he's here.** Price is a freshman scorer playing big minutes at Stanford, and he's scored more against good teams. No outlet has him yet. **NBA role.** A scoring guard prospect. **Strengths.** He scores, gets to the line and takes threes. **Weaknesses.** He rarely passes or gets steals. **Needs to improve.** Defend and make plays for others. **Worth knowing.** He scored 31 at Saint Louis on Nov. 26. He's a freshman at Stanford. **Stats.** 16.1 pts, 3.1 reb, 2.4 ast, 34.8% from three (23-66), 60.1 TS% in 14 games. **Comps.** Malik Beasley / Lester Quinones / Ty-Shon Alexander.
+**Why he's here.** Price is a freshman scorer playing big minutes at Stanford, and he's scored more against good teams. No outlet has him yet. **NBA role.** A scoring guard prospect. **Strengths.** He scores, gets to the line and takes threes. **Weaknesses.** He rarely passes or gets steals. **Needs to improve.** Defend and make plays for others. **Worth knowing.** He scored 31 at Saint Louis on Nov. 26. He was born and raised in Sweden before high school in California, and he's a freshman at Stanford. **Stats.** 16.1 pts, 3.1 reb, 2.4 ast, 34.8% from three (23-66), 60.1 TS% in 14 games. **Comps.** Malik Beasley / Lester Quinones / Ty-Shon Alexander.
 
 **199. Pace Prosser**, Siena (Jr, PG, 6'2", Another year)
 
@@ -1680,7 +1680,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **207. Tahaad Pettiford**, Auburn (Jr, PG, 6'1", Another year)
 
-**Why he's here.** Pettiford is an explosive scorer off Auburn's bench. The TPM consensus has him 159th. His efficiency drops against good teams, so he's near the bottom of my board. **NBA role.** A bench scorer at guard, likely in the G League first. **Strengths.** He scores, passes and blocks shots for a guard. **Weaknesses.** His efficiency is low, and he turns it over. **Needs to improve.** Take better shots and cut down the turnovers, so his scoring comes with efficiency. **Worth knowing.** He scored 26 against App State on Nov. 9. He's a junior at Auburn. **Stats.** 14.2 pts, 2.5 reb, 3.8 ast, 33.3% from three (18-54), 52.6 TS% in 13 games. **Comps.** Monte Morris / Justin Robinson / Sean Pedulla.
+**Why he's here.** Pettiford is an explosive scorer off Auburn's bench. The TPM consensus has him 159th. His efficiency drops against good teams, so he's near the bottom of my board. **NBA role.** A bench scorer at guard, likely in the G League first. **Strengths.** He scores, passes and blocks shots for a guard. **Weaknesses.** His efficiency is low, and he turns it over. **Needs to improve.** Take better shots and cut down the turnovers, so his scoring comes with efficiency. **Worth knowing.** He scored 26 against App State on Nov. 9. He's a junior at Auburn. **Stats.** 14.2 pts, 2.5 reb, 3.9 ast, 33.3% from three (18-54), 52.6 TS% in 13 games. **Comps.** Monte Morris / Justin Robinson / Sean Pedulla.
 
 **208. Mouhamed Faye**, Paris Basketball (France) (Intl, C, 6'10", Another year)
 
