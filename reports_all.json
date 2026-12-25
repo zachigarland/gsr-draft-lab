@@ -177,7 +177,7 @@
   "swing": "Whether the efficiency holds once Big Ten play starts.",
   "why_comp": "LaVine is the ceiling: an athletic scoring guard who shoots it from deep and gets to the rim. Martin is the likely outcome: a smooth scorer who lives at the line and shoots it well. Clarkson is the floor: a microwave bench scorer.",
   "outlets": "ESPN 9, B/R 5, FanSided 10, Tankathon 10, Vecenie 10, TPM 24, NDR 7, CBS 12. Consensus 10.9.",
-  "why": "Tools plus production. The outlets range from 7 to 58, so I'm betting on the version we're seeing now."
+  "why": "Tools plus production. The outlets have him between 5th and 24th, and I'm betting on the version we're seeing now."
  },
  "Stefan Joksimovic": {
   "badges": [
@@ -327,7 +327,7 @@
   "swing": "Whether his jump as a three-point shooter holds over a full season.",
   "why_comp": "Caldwell-Pope is the ceiling: a 3-and-D guard who won with good teams. Brooks is the likely outcome: a 6'5.25\" guard who bounced between the end of NBA benches and the G League. Reaves is the floor: a defensive guard who hustles.",
   "outlets": "ESPN 20, B/R 26, FanSided 13, Tankathon 19, Vecenie 17, TPM 21, NDR 33, CBS 26, HoopObsession 37. Consensus 23.6.",
-  "why": "His strength and athleticism are first-round level. His hot shooting start faded, and the outlets are split from 13 to 57."
+  "why": "His strength and athleticism are first-round level. His hot shooting start faded, and the outlets are split from 13 to 37."
  },
  "Tyler Tanner": {
   "badges": [
@@ -642,7 +642,7 @@
   "swing": "His jumper.",
   "why_comp": "Turner is the ceiling: a 6'7\" wing who handles, passes and rebounds. Miller is the likely outcome: a stretch forward off the bench. Baugh is the floor: a 6'5\" point guard who had a strong college career but only got a short NBA look.",
   "outlets": "ESPN 26, Tankathon 28, Vecenie 24, TPM 22, NDR 37, CBS 30, HoopObsession 14. Consensus 25.9.",
-  "why": "I need to see the efficiency before I buy ESPN's ranking."
+  "why": "I need to see the efficiency before I buy the outlets' ranking."
  },
  "Maximo Adams": {
   "badges": [
@@ -1149,7 +1149,7 @@
   "def": "Guards guards.",
   "str": "He scores, and he's playing pro minutes at 18. He won U18 EuroBasket silver with France.",
   "weak": "His pro production is modest, and he's still finding a role in Ulm's rotation.",
-  "swing": "Earning real BBL or EuroCup minutes.",
+  "swing": "Shooting and strength. His three has to get more consistent against pros.",
   "why_comp": "Poole is the ceiling: a scoring combo guard who can take over a game. Jerome is the likely outcome: a crafty combo guard who carved out a role. Ntilikina is the floor: a French guard who stuck around on his defense.",
   "outlets": "TPM 108, NDR 51. Consensus 79.5.",
   "why": "He's young, with a pro resume. He's here as a watchlist name."
@@ -1479,7 +1479,7 @@
   "def": "Rebounds well for a wing. Plays hard.",
   "str": "Rebounds and makes plays as a freshman wing.",
   "weak": "Has to prove the shot.",
-  "swing": "The three. The three.",
+  "swing": "The three.",
   "why_comp": "Hill is the ceiling: a defensive forward who plays a role. Goodwin is the likely outcome: an athletic guard who never found a jumper. Allen is the floor: a 6'6\" guard who had a strong college career but only got a short NBA look.",
   "outlets": "Not on the outlet boards I track yet.",
   "why": "Wings who rebound and pass as freshmen tend to translate."
@@ -1690,7 +1690,7 @@
   "swing": "Shooting consistency at his size.",
   "why_comp": "Dunn is the ceiling: an elite on-ball defender who has to find a way to score. Weber is the likely outcome: a 6'3\" guard who had a strong college career but only got a short NBA look. Reaves is the floor: a defensive guard who hustles.",
   "outlets": "TPM 133. Consensus 133.0.",
-  "why": "FanSided has him 58th."
+  "why": "FanSided had him 58th."
  },
  "Quinn Ellis": {
   "badges": [
@@ -1704,7 +1704,7 @@
   "swing": "Any kind of three-point shot.",
   "why_comp": "Caruso is the ceiling: a tough perimeter defender who makes winning plays. Murry is the likely outcome: a 6'5\" point guard who had a strong college career but only got a short NBA look. Caupain is the floor: a 6'5\" point guard who had a strong college career but only got a short NBA look.",
   "outlets": "Not on the outlet boards I track yet.",
-  "why": "FanSided has him 75th."
+  "why": "FanSided had him 75th."
  },
  "Elliot Cadeau": {
   "badges": [
@@ -1730,7 +1730,7 @@
   "swing": "Strength and staying on the floor.",
   "why_comp": "Zeller is the ceiling: a backup center who runs the floor. Pittman is the likely outcome: a 7'0\" center who had a strong college career but only got a short NBA look. Edwards is the floor: a 7'0\" center who had a strong college career but only got a short NBA look.",
   "outlets": "TPM 151. Consensus 151.0.",
-  "why": "FanSided has him 94th."
+  "why": "FanSided had him 94th."
  },
  "Josiah Lake II": {
   "badges": [
@@ -1744,7 +1744,7 @@
   "swing": "Size at the point.",
   "why_comp": "Galloway is the ceiling: a backup guard who shoots it and competes. Goodwin is the likely outcome: a strong guard who defends and rebounds. Sasser is the floor: a small scoring guard.",
   "outlets": "Not on the outlet boards I track yet.",
-  "why": "FanSided has him 80th."
+  "why": "FanSided had him 80th."
  },
  "Anthony Robinson II": {
   "badges": [
@@ -1757,7 +1757,7 @@
   "swing": "Shooting from three.",
   "why_comp": "Bazemore is the ceiling: a long, athletic wing defender. Baker is the likely outcome: a 6'3\" guard who bounced between the end of NBA benches and the G League. Martin is the floor: a 6'3\" guard who had a strong college career but only got a short NBA look.",
   "outlets": "TPM 148. Consensus 148.0.",
-  "why": "FanSided has him 91st."
+  "why": "FanSided had him 91st."
  },
  "Darius Ratliff": {
   "badges": [
@@ -1771,7 +1771,7 @@
   "swing": "Strength and rebounding.",
   "why_comp": "Jordan is the ceiling: an athletic center who rebounds, blocks shots and dunks. Holmgren is the likely outcome: a skinny 7-footer who blocks shots and shoots. Lively is the floor: a lob-catching, shot-blocking center.",
   "outlets": "TPM 103. Consensus 103.0.",
-  "why": "FanSided has him 41st. NBA Draft Room has him as a 2028 prospect."
+  "why": "FanSided had him 41st. NBA Draft Room has him as a 2028 prospect."
  },
  "Robert Wright III": {
   "badges": [
@@ -1785,7 +1785,7 @@
   "swing": "Size and defense.",
   "why_comp": "Pritchard is the ceiling: a small guard who shoots it and plays hard. Wright is the likely outcome: a 6'1\" point guard who had a strong college career but only got a short NBA look. Pedulla is the floor: a 6'1\" point guard who had a strong college career but only got a short NBA look.",
   "outlets": "ESPN 88, TPM 115. Consensus 101.5.",
-  "why": "FanSided has him 56th. ESPN had him 88th in November."
+  "why": "FanSided had him 56th. ESPN had him 88th in November."
  },
  "Tre Singleton": {
   "badges": [
@@ -1813,7 +1813,7 @@
   "swing": "Efficiency.",
   "why_comp": "Brewer is the ceiling: a long, active wing defender who runs the floor. Layman is the likely outcome: a 6'9\" wing who bounced between the end of NBA benches and the G League. Thompkins is the floor: a 6'9\" wing who had a strong college career but only got a short NBA look.",
   "outlets": "ESPN 89, TPM 106. Consensus 97.5.",
-  "why": "FanSided has him 99th. ESPN had him 90th."
+  "why": "FanSided had him 99th. ESPN had him 90th."
  },
  "Kayden Mingo": {
   "badges": [
@@ -1827,7 +1827,7 @@
   "swing": "Size and finishing.",
   "why_comp": "Pritchard is the ceiling: a small guard who shoots it and plays hard. Lewis is the likely outcome: a fast point guard. Pedulla is the floor: a 6'1\" point guard who had a strong college career but only got a short NBA look.",
   "outlets": "ESPN 57, Vecenie 57, TPM 64, NDR 46. Consensus 56.0.",
-  "why": "FanSided has him 48th. ESPN had him 91st."
+  "why": "FanSided had him 48th. ESPN had him 91st."
  },
  "Trevin Jirak": {
   "badges": [
@@ -1841,7 +1841,7 @@
   "swing": "Rebounding for a 6-11 big.",
   "why_comp": "Poeltl is the ceiling: a smart big who sets screens, rebounds and finishes. Jones is the likely outcome: an athletic, raw big. Wiltjer is the floor: a 6'11\" forward who had a strong college career but only got a short NBA look.",
   "outlets": "Vecenie 46, TPM 154. Consensus 100.0.",
-  "why": "FanSided has him 29th."
+  "why": "FanSided had him 29th."
  },
  "Mantas Juzenas": {
   "badges": [
@@ -1854,7 +1854,7 @@
   "swing": "Creating against athletes.",
   "why_comp": "Harris is the ceiling: an elite spot-up shooter. Kispert is the likely outcome: a sharpshooting wing. Brown is the floor: a 6'6\" guard who had a strong college career but only got a short NBA look.",
   "outlets": "Vecenie 51, TPM 152. Consensus 101.5.",
-  "why": "FanSided has him 82nd. NBA Draft Room has him as a 2029 prospect."
+  "why": "FanSided had him 82nd. NBA Draft Room has him as a 2029 prospect."
  },
  "Tahaad Pettiford": {
   "badges": [
@@ -1936,7 +1936,7 @@
   "swing": "Size and range.",
   "why_comp": "Patterson is the ceiling: a stretch big who did the little things. Samuels is the likely outcome: a 6'8\" forward who bounced between the end of NBA benches and the G League. Stokes is the floor: a 6'8\" forward who had a strong college career but only got a short NBA look.",
   "outlets": "Not on the outlet boards I track yet.",
-  "why": "FanSided has him 88th."
+  "why": "FanSided had him 88th."
  },
  "Chandler Bing": {
   "badges": [
@@ -1949,7 +1949,7 @@
   "swing": "Volume.",
   "why_comp": "Prince is the ceiling: a 3-and-D forward. Reed is the likely outcome: a 6'6\" guard who bounced between the end of NBA benches and the G League. Johnson is the floor: a 6'6\" guard who had a strong college career but only got a short NBA look.",
   "outlets": "Vecenie 93. Consensus 93.0.",
-  "why": "FanSided has him 77th."
+  "why": "FanSided had him 77th."
  },
  "Darius Bivins": {
   "badges": [
@@ -1963,7 +1963,7 @@
   "swing": "Size.",
   "why_comp": "Pritchard is the ceiling: a small guard who shoots it and plays hard. Edwards is the likely outcome: a 6'0\" point guard who bounced between the end of NBA benches and the G League. Sears is the floor: a 6'0\" point guard who had a strong college career but only got a short NBA look.",
   "outlets": "Not on the outlet boards I track yet.",
-  "why": "FanSided has him 79th. NBA Draft Room has him as a 2029 prospect."
+  "why": "FanSided had him 79th. NBA Draft Room has him as a 2029 prospect."
  },
  "Jalen Haralson": {
   "badges": [
@@ -2045,7 +2045,7 @@
   "swing": "Range and free throws.",
   "why_comp": "Booker is the ceiling: a tough, undersized big who rebounds. Poythress is the likely outcome: a 6'9\" forward who had a strong college career but only got a short NBA look. Oduro is the floor: a 6'9\" forward who had a strong college career but only got a short NBA look.",
   "outlets": "ESPN 92, Vecenie 75. Consensus 83.5.",
-  "why": "B/R has him 54th. Jamie Shaw calls him one of the most impactful transfers in the country."
+  "why": "B/R had him 54th. Jamie Shaw calls him one of the most impactful transfers in the country."
  },
  "Larry Johnson": {
   "badges": [
@@ -2099,7 +2099,7 @@
   "str": "Playmaking and shooting.",
   "weak": "6-2, MAAC schedule.",
   "swing": "Size and athleticism.",
-  "why_comp": "Brown is the ceiling: a scoring guard who went overseas. Cherry is the likely outcome: a 6'2\" point guard who had a strong college career but only got a short NBA look. Cherry is the floor: a 6'2\" point guard who had a strong college career but only got a short NBA look.",
+  "why_comp": "Brown is the ceiling: a scoring guard who went overseas. Cherry is the likely outcome: a 6'2\" point guard who had a strong college career but only got a short NBA look. McLaughlin is the floor: a 6'0\" pass-first point guard who went undrafted and stuck as a backup on a two-way path.",
   "outlets": "Not on the outlet boards I track yet.",
   "why": "Sam Vecenie calls him the guy who stirs the drink at Siena."
  },
