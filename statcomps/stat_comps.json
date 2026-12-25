@@ -3032,90 +3032,6 @@
    }
   ]
  },
- "Mercy Miller": {
-  "status": "ok",
-  "season": "2026-27",
-  "season_line": "15.4 pts, 4.5 reb, 2.7 ast, 67 TS%",
-  "games": 13,
-  "mpg": 27.5,
-  "comps": [
-   {
-    "name": "Khyri Thomas",
-    "college": "Creighton",
-    "season": 2018,
-    "ht": "6'3\"",
-    "age": 22.1,
-    "line": "15.1 pts, 4.4 reb, 2.8 ast, 65 TS%",
-    "pick": 38,
-    "nba_g": 42,
-    "nba_ppg": 4.1,
-    "nba_mpg": 10.1,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 87.0
-   },
-   {
-    "name": "Isaiah Wong",
-    "college": "Miami",
-    "season": 2023,
-    "ht": "6'4\"",
-    "age": 22.4,
-    "line": "16.2 pts, 4.3 reb, 3.2 ast, 59 TS%",
-    "pick": null,
-    "nba_g": 22,
-    "nba_ppg": 5.5,
-    "nba_mpg": 12.3,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 84.0
-   },
-   {
-    "name": "Shake Milton",
-    "college": "SMU",
-    "season": 2018,
-    "ht": "6'5\"",
-    "age": 21.7,
-    "line": "18.0 pts, 4.7 reb, 4.4 ast, 61 TS%",
-    "pick": 54,
-    "nba_g": 399,
-    "nba_ppg": 7.7,
-    "nba_mpg": 17.9,
-    "best_ppg": 11.6,
-    "tier": "Bench",
-    "sim": 83.0
-   },
-   {
-    "name": "Skylar Mays",
-    "college": "LSU",
-    "season": 2020,
-    "ht": "6'4\"",
-    "age": 22.8,
-    "line": "16.7 pts, 5.0 reb, 3.2 ast, 63 TS%",
-    "pick": 50,
-    "nba_g": 113,
-    "nba_ppg": 4.1,
-    "nba_mpg": 10.1,
-    "best_ppg": null,
-    "tier": "Bench",
-    "sim": 83.0
-   },
-   {
-    "name": "Melvin Frazier Jr.",
-    "college": "Tulane",
-    "season": 2018,
-    "ht": "6'5\"",
-    "age": 21.8,
-    "line": "15.9 pts, 5.6 reb, 2.9 ast, 64 TS%",
-    "pick": 35,
-    "nba_g": 35,
-    "nba_ppg": 2.6,
-    "nba_mpg": 8.7,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 82.0
-   }
-  ]
- },
  "Jeremy Fears Jr.": {
   "status": "ok",
   "season": "2026-27",
@@ -3197,6 +3113,90 @@
     "best_ppg": null,
     "tier": "Early career",
     "sim": 56.0
+   }
+  ]
+ },
+ "Mercy Miller": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "15.4 pts, 4.5 reb, 2.7 ast, 67 TS%",
+  "games": 13,
+  "mpg": 27.5,
+  "comps": [
+   {
+    "name": "Khyri Thomas",
+    "college": "Creighton",
+    "season": 2018,
+    "ht": "6'3\"",
+    "age": 22.1,
+    "line": "15.1 pts, 4.4 reb, 2.8 ast, 65 TS%",
+    "pick": 38,
+    "nba_g": 42,
+    "nba_ppg": 4.1,
+    "nba_mpg": 10.1,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 87.0
+   },
+   {
+    "name": "Isaiah Wong",
+    "college": "Miami",
+    "season": 2023,
+    "ht": "6'4\"",
+    "age": 22.4,
+    "line": "16.2 pts, 4.3 reb, 3.2 ast, 59 TS%",
+    "pick": null,
+    "nba_g": 22,
+    "nba_ppg": 5.5,
+    "nba_mpg": 12.3,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 84.0
+   },
+   {
+    "name": "Shake Milton",
+    "college": "SMU",
+    "season": 2018,
+    "ht": "6'5\"",
+    "age": 21.7,
+    "line": "18.0 pts, 4.7 reb, 4.4 ast, 61 TS%",
+    "pick": 54,
+    "nba_g": 399,
+    "nba_ppg": 7.7,
+    "nba_mpg": 17.9,
+    "best_ppg": 11.6,
+    "tier": "Bench",
+    "sim": 83.0
+   },
+   {
+    "name": "Skylar Mays",
+    "college": "LSU",
+    "season": 2020,
+    "ht": "6'4\"",
+    "age": 22.8,
+    "line": "16.7 pts, 5.0 reb, 3.2 ast, 63 TS%",
+    "pick": 50,
+    "nba_g": 113,
+    "nba_ppg": 4.1,
+    "nba_mpg": 10.1,
+    "best_ppg": null,
+    "tier": "Bench",
+    "sim": 83.0
+   },
+   {
+    "name": "Melvin Frazier Jr.",
+    "college": "Tulane",
+    "season": 2018,
+    "ht": "6'5\"",
+    "age": 21.8,
+    "line": "15.9 pts, 5.6 reb, 2.9 ast, 64 TS%",
+    "pick": 35,
+    "nba_g": 35,
+    "nba_ppg": 2.6,
+    "nba_mpg": 8.7,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 82.0
    }
   ]
  },
@@ -5045,6 +5045,90 @@
     "best_ppg": 3.1,
     "tier": "Bench",
     "sim": 66.0
+   }
+  ]
+ },
+ "Nasir Meyer": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "18.4 pts, 6.4 reb, 4.3 ast, 61 TS%",
+  "games": 14,
+  "mpg": 31.9,
+  "comps": [
+   {
+    "name": "Dillon Brooks",
+    "college": "Oregon",
+    "season": 2016,
+    "ht": "6'7\"",
+    "age": 20.4,
+    "line": "16.9 pts, 5.5 reb, 3.1 ast, 57 TS%",
+    "pick": 45,
+    "nba_g": 605,
+    "nba_ppg": 14.9,
+    "nba_mpg": 29.7,
+    "best_ppg": 20.5,
+    "tier": "Starter",
+    "sim": 85.0
+   },
+   {
+    "name": "Colby Jones",
+    "college": "Xavier",
+    "season": 2023,
+    "ht": "6'6\"",
+    "age": 21.1,
+    "line": "15.0 pts, 5.7 reb, 4.4 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 68,
+    "nba_ppg": 3.3,
+    "nba_mpg": 10.5,
+    "best_ppg": null,
+    "tier": "Bench",
+    "sim": 83.0
+   },
+   {
+    "name": "Justin James",
+    "college": "Wyoming",
+    "season": 2017,
+    "ht": "6'7\"",
+    "age": 20.4,
+    "line": "15.9 pts, 5.0 reb, 2.2 ast, 57 TS%",
+    "pick": 40,
+    "nba_g": 66,
+    "nba_ppg": 3.5,
+    "nba_mpg": 8.3,
+    "best_ppg": null,
+    "tier": "Bench",
+    "sim": 83.0
+   },
+   {
+    "name": "Maxwell Lewis",
+    "college": "Pepperdine",
+    "season": 2023,
+    "ht": "6'7\"",
+    "age": 20.9,
+    "line": "17.1 pts, 5.7 reb, 2.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 62,
+    "nba_ppg": 2.0,
+    "nba_mpg": 6.9,
+    "best_ppg": null,
+    "tier": "Bench",
+    "sim": 82.0
+   },
+   {
+    "name": "Jarrett Culver",
+    "college": "Texas Tech",
+    "season": 2019,
+    "ht": "6'6\"",
+    "age": 20.3,
+    "line": "18.5 pts, 6.4 reb, 3.7 ast, 55 TS%",
+    "pick": 6,
+    "nba_g": 147,
+    "nba_ppg": 6.4,
+    "nba_mpg": 17.1,
+    "best_ppg": 9.2,
+    "tier": "Bench",
+    "sim": 81.0
    }
   ]
  },
@@ -7661,90 +7745,6 @@
     "best_ppg": null,
     "tier": "Fringe",
     "sim": 79.0
-   }
-  ]
- },
- "Nasir Meyer": {
-  "status": "ok",
-  "season": "2026-27",
-  "season_line": "18.4 pts, 6.4 reb, 4.3 ast, 61 TS%",
-  "games": 14,
-  "mpg": 31.9,
-  "comps": [
-   {
-    "name": "Dillon Brooks",
-    "college": "Oregon",
-    "season": 2016,
-    "ht": "6'7\"",
-    "age": 20.4,
-    "line": "16.9 pts, 5.5 reb, 3.1 ast, 57 TS%",
-    "pick": 45,
-    "nba_g": 605,
-    "nba_ppg": 14.9,
-    "nba_mpg": 29.7,
-    "best_ppg": 20.5,
-    "tier": "Starter",
-    "sim": 85.0
-   },
-   {
-    "name": "Colby Jones",
-    "college": "Xavier",
-    "season": 2023,
-    "ht": "6'6\"",
-    "age": 21.1,
-    "line": "15.0 pts, 5.7 reb, 4.4 ast, 58 TS%",
-    "pick": null,
-    "nba_g": 68,
-    "nba_ppg": 3.3,
-    "nba_mpg": 10.5,
-    "best_ppg": null,
-    "tier": "Bench",
-    "sim": 83.0
-   },
-   {
-    "name": "Justin James",
-    "college": "Wyoming",
-    "season": 2017,
-    "ht": "6'7\"",
-    "age": 20.4,
-    "line": "15.9 pts, 5.0 reb, 2.2 ast, 57 TS%",
-    "pick": 40,
-    "nba_g": 66,
-    "nba_ppg": 3.5,
-    "nba_mpg": 8.3,
-    "best_ppg": null,
-    "tier": "Bench",
-    "sim": 83.0
-   },
-   {
-    "name": "Maxwell Lewis",
-    "college": "Pepperdine",
-    "season": 2023,
-    "ht": "6'7\"",
-    "age": 20.9,
-    "line": "17.1 pts, 5.7 reb, 2.8 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 62,
-    "nba_ppg": 2.0,
-    "nba_mpg": 6.9,
-    "best_ppg": null,
-    "tier": "Bench",
-    "sim": 82.0
-   },
-   {
-    "name": "Jarrett Culver",
-    "college": "Texas Tech",
-    "season": 2019,
-    "ht": "6'6\"",
-    "age": 20.3,
-    "line": "18.5 pts, 6.4 reb, 3.7 ast, 55 TS%",
-    "pick": 6,
-    "nba_g": 147,
-    "nba_ppg": 6.4,
-    "nba_mpg": 17.1,
-    "best_ppg": 9.2,
-    "tier": "Bench",
-    "sim": 81.0
    }
   ]
  },

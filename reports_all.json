@@ -173,7 +173,7 @@
   "off": "Scorer off the bounce.",
   "def": "Average.",
   "str": "Size and handle for a shooting guard, he gets to the line, and he's been efficient so far.",
-  "weak": "2.2 assists, shot selection last year, and injury history (car accident, torn meniscus).",
+  "weak": "Light assist numbers for a lead scorer, shot selection last year, and injury history (car accident, torn meniscus).",
   "swing": "Whether the efficiency holds once Big Ten play starts.",
   "why_comp": "LaVine is the ceiling: an athletic scoring guard who shoots it from deep and gets to the rim. Martin is the likely outcome: a smooth scorer who lives at the line and shoots it well. Clarkson is the floor: a microwave bench scorer.",
   "outlets": "ESPN 9, B/R 5, FanSided 10, Tankathon 10, Vecenie 10, TPM 24, NDR 7, CBS 12. Consensus 10.9.",
@@ -188,7 +188,7 @@
   "off": "Big lead guard.",
   "def": "Size on the perimeter.",
   "str": "6'7\" with point guard vision, playing EuroLeague minutes at 18, and U18 EuroBasket MVP.",
-  "weak": "26.7% from three, 63.9% at the line, and 4.9 points in EuroLeague.",
+  "weak": "His three and his free throws have been shaky, and his scoring in EuroLeague is still modest.",
   "swing": "Shooting. Right now his free throws and threes are both below average.",
   "why_comp": "Ginobili is the ceiling: a lefty European playmaker who makes creative plays and can score in bursts. Dragic is the likely outcome: a lefty guard who attacks the paint and runs an offense. Udrih is the floor: a steady backup who runs the offense and makes open shots.",
   "outlets": "ESPN 3, B/R 7, FanSided 8, Tankathon 6, Vecenie 7, TPM 9, NDR 5, CBS 5, HoopObsession 5. Consensus 6.1.",
@@ -322,12 +322,12 @@
   ],
   "off": "Downhill slasher and spot-up shooter.",
   "def": "Physical wing stopper.",
-  "str": "Strength, rebounding, and 44% from three after shooting 29.3% last year.",
+  "str": "Strength, rebounding and a 6'10\" wingspan.",
   "weak": "He doesn't pass much, and his feel is limited.",
   "swing": "Whether his jump as a three-point shooter holds over a full season.",
   "why_comp": "Caldwell-Pope is the ceiling: a 3-and-D guard who won with good teams. Brooks is the likely outcome: a 6'5.25\" guard who bounced between the end of NBA benches and the G League. Reaves is the floor: a defensive guard who hustles.",
   "outlets": "ESPN 20, B/R 26, FanSided 13, Tankathon 19, Vecenie 17, TPM 21, NDR 33, CBS 26, HoopObsession 37. Consensus 23.6.",
-  "why": "He moved up on strength and his shooting jump. Outlets are still split from 13 to 57."
+  "why": "His strength and athleticism are first-round level. His hot shooting start faded, and the outlets are split from 13 to 57."
  },
  "Tyler Tanner": {
   "badges": [
@@ -893,11 +893,11 @@
   "off": "Transition and cutting forward.",
   "def": "Guards multiple positions.",
   "str": "He has length, motor and versatility. He averaged 26.1 points as a high school senior.",
-  "weak": "He's played three games after the foot injury, and at 200 he's thin.",
+  "weak": "Still building up minutes after the foot injury, and at 200 pounds he's thin.",
   "swing": "Getting healthy and earning minutes.",
   "why_comp": "Hunter is the ceiling: a strong wing who defends and scores from all three levels. Hendricks is the likely outcome: a long forward who blocks shots and spaces the floor. Law is the floor: a 6'8\" wing who had a strong college career but only got a short NBA look.",
   "outlets": "ESPN 15, B/R 11, Tankathon 32, TPM 43, NDR 34. Consensus 27.0.",
-  "why": "He was a top-five recruit, but his injury means we've barely seen him."
+  "why": "He was a top-five recruit. The foot injury means we've only seen a small sample, but the shot has looked good."
  },
  "Paul McNeil": {
   "badges": [
@@ -1088,11 +1088,11 @@
   "off": "Point forward who also spaces the floor.",
   "def": "Positional four who rebounds.",
   "str": "His skill at his size. He averaged 13 and 8 on a Final Four team last year.",
-  "weak": "He's injured, and his athleticism and lateral quickness are questions.",
-  "swing": "Coming back and playing at last year's level.",
+  "weak": "He's coming back from foot surgery and an appendectomy, and his athleticism and lateral quickness are questions.",
+  "swing": "Getting back to last year's level. He returned Dec. 4 after foot surgery and an appendectomy, and Illinois is easing his minutes.",
   "why_comp": "Diaw is the ceiling: a big-bodied forward who handled, passed like a guard and played inside and out. Wolf is the likely outcome and B/R's comp: a 6'11\" forward who passes and shoots. Niang is the floor and Brad Underwood's comp: a strong forward who started as a guard and wins on feel and shooting.",
   "outlets": "ESPN 25, B/R 31, FanSided 22, Tankathon 30, Vecenie 15, TPM 27, NDR 19, CBS 16. Consensus 23.1.",
-  "why": "I'm ranking him on last year's production, and lower because of the injuries."
+  "why": "I'm ranking him mostly on last year's production. He's back now, but on limited minutes, so he sits a little lower."
  },
  "Cayden Boozer": {
   "badges": [
@@ -1372,7 +1372,7 @@
   ],
   "off": "Finishes at the rim, some touch from midrange and three (5-16).",
   "def": "Blocks shots. Needs strength.",
-  "str": "77 TS% and 1.7 blocks in 23 minutes as a freshman.",
+  "str": "Very efficient and blocks shots in limited minutes as a freshman 7-footer.",
   "weak": "Has not started a game. 235 pounds on a 7-0 frame.",
   "swing": "Can he hold up for starter minutes against SEC size?",
   "why_comp": "Lopez is the ceiling: a 7-footer who protects the rim and shoots from deep. Poeltl is the likely outcome: a smart big who sets screens, rebounds and finishes. Bamba is the floor: a long shot-blocker who can shoot a little.",
@@ -1477,7 +1477,7 @@
   ],
   "off": "Slashes, rebounds and makes the extra pass.",
   "def": "Rebounds well for a wing. Plays hard.",
-  "str": "7.1 rebounds and 2.5 assists as a freshman wing.",
+  "str": "Rebounds and makes plays as a freshman wing.",
   "weak": "Has to prove the shot.",
   "swing": "The three. The three.",
   "why_comp": "Hill is the ceiling: a defensive forward who plays a role. Goodwin is the likely outcome: an athletic guard who never found a jumper. Allen is the floor: a 6'6\" guard who had a strong college career but only got a short NBA look.",
@@ -1658,7 +1658,7 @@
   ],
   "off": "Energy forward who scores inside and in transition.",
   "def": "Versatile defender who gets blocks and steals.",
-  "str": "13.9 points, 8.1 rebounds, real defensive activity, and he made 43.6% from three last season.",
+  "str": "Scores, rebounds and blocks shots, with real defensive activity. He made 43.6% from three last season.",
   "weak": "Free throws and a low three-point volume.",
   "swing": "Shooting volume. 43.6% from three as a junior, and the three has to come back.",
   "why_comp": "Booker is the ceiling: a tough, undersized big who rebounds. James is the likely outcome: a rebounding forward who never stuck. Costello is the floor: a 6'8\" forward who had a strong college career but only got a short NBA look.",
@@ -1990,7 +1990,7 @@
   "swing": "Three-point shooting.",
   "why_comp": "Ross is the ceiling: an athletic shooter off the bench. James is the likely outcome: a 6'7\" wing who bounced between the end of NBA benches and the G League. Kennedy is the floor: a 6'7\" wing who had a strong college career but only got a short NBA look.",
   "outlets": "Vecenie 61. Consensus 61.0.",
-  "why": "Sophomore wings with this stat line get first-round buzz."
+  "why": "A 6-7 sophomore who scores, rebounds and makes plays for teammates. Few wings his age fill the box score like this, so I moved him up."
  },
  "Somto Cyril": {
   "badges": [
@@ -2082,7 +2082,7 @@
   ],
   "off": "Strong guard who gets to the line.",
   "def": "Rebounds well for a guard.",
-  "str": "16.7 points and 6.4 rebounds as a freshman next to Ibukunoluwa.",
+  "str": "Scores and rebounds as a freshman next to Ibukunoluwa, and gets to the line.",
   "weak": "His three hasn't fallen.",
   "swing": "Three-point shooting.",
   "why_comp": "Thompson is the ceiling: a rebounding big who won a title. Williams is the likely outcome: a 6'5\" guard who had a strong college career but only got a short NBA look. Murphy is the floor: a 6'5\" guard who had a strong college career but only got a short NBA look.",
@@ -2109,7 +2109,7 @@
   ],
   "off": "Efficient big who makes his free throws.",
   "def": "Active, gets steals.",
-  "str": "15.0 points and 7.7 rebounds after transferring from UNC.",
+  "str": "Efficient scorer and rebounder after transferring from UNC.",
   "weak": "Turnovers.",
   "swing": "Turnovers and range.",
   "why_comp": "Nicholson is the ceiling: a skilled big who scores inside. Caracter is the likely outcome: a 6'10\" forward who had a strong college career but only got a short NBA look. Oduro is the floor: a 6'10\" forward who had a strong college career but only got a short NBA look.",
@@ -2245,7 +2245,7 @@
   ],
   "off": "Freshman forward who scores and stretches the floor.",
   "def": "Active, gets steals.",
-  "str": "12.8 points and 6.5 rebounds as a freshman on a 10-0 team.",
+  "str": "Scores and rebounds as a freshman on a winning team.",
   "weak": "Efficiency and passing.",
   "swing": "Efficiency.",
   "why_comp": "Portis is the ceiling: a bench big who scores, rebounds and stretches the floor. Thor is the likely outcome: a long, raw forward. Reese is the floor: a 6'9\" forward who had a strong college career but only got a short NBA look.",
@@ -2410,7 +2410,7 @@
   ],
   "off": "Big wing who scores out of isolation and the post and hits enough threes to space the floor.",
   "def": "Strong body who can switch onto forwards, but he does not make many plays on that end.",
-  "str": "Scores at every level: 19.9 points on 63.1 TS% and 37.5% from three, with 40 points against Alabama on Dec 12.",
+  "str": "Scores at every level and efficiently, with 40 points against Alabama on Dec 12.",
   "weak": "He is 23, went undrafted last June, and averaged 3.2 points in Summer League.",
   "swing": "Defense and an off-ball role. He will not be a go-to scorer in the NBA, so he has to guard and fit.",
   "why_comp": "Prince is the ceiling: a 3-and-D forward. Iwundu is the likely outcome: a 6'6\" wing who bounced between the end of NBA benches and the G League. Miller is the floor: a 6'6\" wing who had a strong college career but only got a short NBA look.",
@@ -2515,7 +2515,7 @@
   ],
   "off": "Scoring guard who shoots it off the catch and the dribble.",
   "def": "Quick hands and gets steals.",
-  "str": "13.4 points on 46.9% shooting and 43.5% from three as a freshman starter. Ohio's Mr. Basketball and an ESPN top-20 recruit.",
+  "str": "Scoring efficiently and shooting it well from three as a freshman starter. Ohio's Mr. Basketball and an ESPN top-20 recruit.",
   "weak": "6-2 and 185 pounds, limited playmaking, and free throws.",
   "swing": "Size and some playmaking for a 6-2 guard.",
   "why_comp": "Bradley is the ceiling: a pesky on-ball defender who hit open shots. Galloway is the likely outcome: a backup guard who shoots it and competes. Pippen is the floor: a quick scoring guard.",
