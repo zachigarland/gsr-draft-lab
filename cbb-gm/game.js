@@ -155,10 +155,20 @@ function payroll(T, init){
   T.pay = +ps.reduce((a,p)=>a+(p.nil||0),0).toFixed(3);
   return T.pay;
 }
-function space(T){ return +(budgetOf(T) - payroll(T) - (T.pledged||0)).toFixed(3); }
-function nextSpace(T){
-  const ret=T.roster.map(id=>G.players[id]).filter(p=>p.cls!=="SR"&&p.cls!=="GR").reduce((a,p)=>a+(p.nil||0),0);
-  return +(budgetOf(T) - ret - (T.pledged||0)).toFixed(3);
+/* NIL money is counted by season. This season: budget minus the current roster's pay (in the portal the roster already is next season's team).
+   Next season: budget minus pay for players coming back, recruits who committed, and (for you) offers still out to uncommitted recruits,
+   so the offers you make can never add up to more than the budget. */
+function userOffersOut(excl){ let s=0; for(const r of G.recruits) if(r.id!==excl&&r.offer>0&&r.stat!=="signed"&&r.commit!==G.user) s+=r.offer; return +s.toFixed(3); }   // includes offers to recruits committed elsewhere, in case one flips to you
+function returningPay(T){ return +T.roster.map(id=>G.players[id]).filter(p=>p&&(G._sd||(p.cls!=="SR"&&p.cls!=="GR"))).reduce((a,p)=>a+(p.nil||0),0).toFixed(3); }   // on signing day the leavers are gone and classes have moved up, so everyone left is coming back
+function space(T){ return +(budgetOf(T) - payroll(T)).toFixed(3); }
+function nextSpace(T){ return +(budgetOf(T) - returningPay(T) - (T.pledged||0) - (T.id===G.user?userOffersOut():0)).toFixed(3); }
+function nilBooks(){ const T=G.teams[G.user]; return {budget:budgetOf(T), pay:payroll(T), now:space(T), ret:returningPay(T), pledged:+(T.pledged||0).toFixed(3), offers:userOffersOut(), next:nextSpace(T)}; }
+function raise(pid, amt){
+  const P=G.players[pid], T=G.teams[G.user]; if(!P||P.tid!==G.user) return "Not your player.";
+  amt=Math.max(0,+amt||0); const d=amt-(P.nil||0);
+  if(d>space(T)+1e-6) return "Not enough NIL money this season. You have "+money(Math.max(0,space(T)))+" left.";
+  if(d>0 && P.cls!=="SR" && P.cls!=="GR" && G.phase!=="portal" && d>nextSpace(T)+1e-6) return P.n+" is back next season too, and you only have "+money(Math.max(0,nextSpace(T)))+" left for next season after returning players, commits and offers.";
+  P.nil=+amt.toFixed(3); payroll(T); return P.n+"'s NIL pay is now "+money(amt)+".";
 }
 
 /* ---------- rotation and minutes ---------- */
@@ -524,7 +534,7 @@ function classCap(T){ if(eliteKey!==G.year||!eliteIds){ eliteKey=G.year; eliteId
 /* suitors: a recruit's rank in his class maps to a range of team ranks (No. 1 recruit: the top few programs;
    No. 1,000: low-majors), with closer ranks more likely. Six suitors each. */
 function assignSuitors(){
-  const ranked=Object.values(G.teams).filter(t=>t.id!==G.user||G.autoRec).map(t=>[t.id,teamLevel(t)+t.pres*0.08]).sort((a,b)=>b[1]-a[1]);
+  const ranked=Object.values(G.teams).map(t=>[t.id,teamLevel(t)+t.pres*0.08]).sort((a,b)=>b[1]-a[1]);   // you stay on lists even with auto-recruiting off, so turning it back on works right away
   const n=ranked.length;
   for(const r of G.recruits){
     if(r.stat==="signed") continue;
@@ -541,7 +551,21 @@ function assignSuitors(){
     for(let k=0;k<ns&&pool.length;k++){ let tot=pool.reduce((a,x)=>a+x[1],0), x=rnd()*tot, i=0; for(;i<pool.length-1;i++){ x-=pool[i][1]; if(x<=0) break; } r.suit.push(pool.splice(i,1)[0][0]); }
     if(r.commit&&!r.suit.includes(r.commit)) r.suit.push(r.commit);
   }
+  // every school works a board of prospects near its level (real programs recruit a few dozen a class), so even the very top programs, and your staff, always have targets
+  fillBoards(ranked); G.boards=1;
 }
+function fillBoards(ranked, only){
+  ranked=ranked||Object.values(G.teams).map(t=>[t.id,teamLevel(t)+t.pres*0.08]).sort((a,b)=>b[1]-a[1]);
+  const cnt={}; for(const r of G.recruits) for(const t of (r.suit||[])) cnt[t]=(cnt[t]||0)+1;
+  const open=G.recruits.filter(r=>r.stat!=="signed"&&!r.juco);
+  ranked.forEach(([tid],i)=>{
+    if(only&&tid!==only) return;
+    const need=MINL-(cnt[tid]||0); if(need<=0) return; const T=G.teams[tid];
+    open.filter(r=>!(r.suit||[]).includes(tid)).map(r=>{ const tr=r.rk>=300 ? r.rk*365/1500*0.85 : 5+57*Math.pow(r.rk/300,0.45); return [r, Math.abs(Math.log((i+1)/tr))-homeFit(T,r)*0.3+rnd()*0.3]; })
+      .sort((a,b)=>a[1]-b[1]).slice(0,need).forEach(([r])=>{ (r.suit=r.suit||[]).push(tid); });
+  });
+}
+let MINL=+((typeof process!=="undefined"&&process.env&&process.env.MINL)||24);
 /* stages from College Football 27: Open, Top 5, Top 3, Verbal (a Top 3 school can flip him), Signed */
 function stage(r){
   if(r.stat==="signed") return "Signed";
@@ -559,14 +583,14 @@ function inList(r,tid){
   return ranked.slice(0,3).includes(tid)||r.commit===tid;
 }
 function weeklyRecruiting(){
-  const user=G.teams[G.user];
+  const user=G.teams[G.user]; let staffN=0;
   for(const r of G.recruits){
     if(r.stat==="signed") continue;
     for(const tid of (r.suit||[])){
       const t=G.teams[tid]; if(!t) continue;
       if(r.commit!==tid && openSpots(t)<=0) continue;
       if(!inList(r,tid)) continue;
-      if(tid===G.user){ if(!G.autoRec) continue; if(G.board.includes(r.id)) continue; }
+      if(tid===G.user){ if(!G.autoRec) continue; staffN++; }
       const aiOffer = nextSpace(t)>r.ask*0.5 ? r.ask*(0.7+rnd()*0.5) : 0;
       r.interest[tid]=(r.interest[tid]||0)+appeal(t,r,aiOffer)*(r.rk<=150?0.06:0.05)*(0.7+rnd()*0.6)*(tid===G.user?DF().rec:staffFocus(t,r));
       if(aiOffer){ r.ai=r.ai||{}; r.ai[tid]=aiOffer; }
@@ -583,17 +607,18 @@ function weeklyRecruiting(){
       else if(G.day>=G.sched.length-24 && rnd()<0.08){ r.stat="signed"; if(r.commit===G.user) addNews(r.n+" signed with you."); }
     } else if(v>32+r.ovr*0.2 && v-second>4 && openSpots(G.teams[lead])>0 && rnd()<0.22+G.day*0.0035){
       if(lead===G.user && openSpots(user)<=0) continue;
-      if(lead===G.user && G.autoRec && !G.board.includes(r.id) && !r.offer){ r.offer=Math.min(r.ai&&r.ai[lead]||r.ask*0.8, Math.max(0,nextSpace(user))); }
+      if(lead===G.user && G.autoRec && !r.offer){ r.offer=+Math.min(r.ai&&r.ai[lead]||r.ask*0.8, Math.max(0,nextSpace(user))).toFixed(3); }
       commitTo(r, lead);
     }
   }
+  G.staffN=G.autoRec?staffN:0;   // shown on the Recruiting tab so you can see the staff working while you sim
 }
 // a staff that already has two or three top-100 commits moves its time to other targets (ESPN 2027: no school has more than 4 of the top 100)
 function topCommits(T){ return T.commits.filter(c=>(c.rk||999)<=100).length; }
 function staffFocus(T,r){ return r.rk<=100 ? [1,0.85,0.6,0.35,0.2][Math.min(4,topCommits(T))] : 1; }
 function commitTo(r, tid, flip, from){
   const T=G.teams[tid]; r.stat="committed"; r.commit=tid;
-  const amt = tid===G.user ? r.offer : ((r.ai&&r.ai[tid])||Math.min(r.ask*0.6, Math.max(0,nextSpace(T)*0.3)));
+  const amt = tid===G.user ? r.offer : Math.min((r.ai&&r.ai[tid])||r.ask*0.6, Math.max(0,nextSpace(T)*(r.ai&&r.ai[tid]?1:0.3)));   // other schools can't promise more than they have left either
   r.deal=+(amt||0).toFixed(3); T.pledged=(T.pledged||0)+r.deal;
   T.commits.push({id:r.id,pos:r.pos,ovr:r.ovr,rk:r.rk});
   if(tid===G.user) addNews((flip?"FLIP: ":"")+r.n+" ("+r.pos+", GFO "+r.ovr+") committed to you"+(r.deal?" for "+money(r.deal):"")+".");
@@ -637,6 +662,35 @@ function act(rid, kind, amt){
   return r.n+": interest up "+gain.toFixed(1)+".";
 }
 function interestRank(r){ return Object.entries(r.interest).sort((a,b)=>b[1]-a[1]); }
+// stars by class rank, the usual cutoffs: 5 for the top 25, 4 for 26-125, 3 for 126-400, 2 for 401-900, 1 below that
+function stars(rk){ return rk<=25?5:rk<=125?4:rk<=400?3:rk<=900?2:1; }
+/* recommended targets: recruits you can realistically land who would help, with the reasons.
+   Fit is how you stack up in his eyes against the other schools on his list (same pitch the game uses for every school). */
+function recommend(n){
+  const T=G.teams[G.user], room=Math.max(0,nextSpace(T)), out=[];
+  const d=depth(T), repl=(d[9]||d[d.length-1]||{ovr:50}).ovr;
+  for(const r of G.recruits){
+    if(r.stat==="signed"||r.commit) continue;
+    if(!inList(r,G.user)) continue;
+    if(dealbreakerFails(T,r)) continue;
+    const est=r.scouted>=2||r.visit?r.tru:r.ovr;
+    if(est<repl-6) continue;
+    const offer=Math.min(r.ask,room+(r.offer||0)), mine=appeal(T,r,r.offer||offer);
+    let best=0; for(const tid of (r.suit||[])) if(tid!==G.user&&G.teams[tid]) best=Math.max(best,appeal(G.teams[tid],r,(r.ai&&r.ai[tid])||r.ask*0.9));
+    const ent=interestRank(r), myI=r.interest[G.user]||0, topO=(ent.find(e=>e[0]!==G.user)||[null,0])[1];
+    const chance=1/(1+Math.exp(-((mine-best)/9+(myI-topO)/14)));
+    if(chance<0.25) continue;
+    const gr=grades(T,r), why=[], hf=homeFit(T,r);
+    if(hf>=1) why.push("In-state"); else if(hf>=0.65) why.push("Close to home");
+    if(gr[0]>=0.75) why.push("Playing time at "+r.pos);
+    for(const k of r.pri.slice(0,2)) if(k!==0&&k!==8&&gr[k]>=0.69) why.push("Wants "+["","NIL money","program prestige","a title contender","coach prestige","facilities","pro potential","conference prestige",""][k]+": you're "+letter(gr[k]));
+    if(r.ask<=room+(r.offer||0)) why.push("His ask fits your NIL"); else why.push("Asks "+money(r.ask)+", more than you have left");
+    if((r.scouted>=2||r.visit)&&r.tru-r.ovr>=4) why.push("Scouting says gem");
+    const rank=ent.findIndex(e=>e[0]===G.user); if(rank>=0&&rank<3&&myI>0) why.push("You're in his top 3");
+    out.push({r, chance, why, score:est+gr[0]*4+hf*3+chance*8});
+  }
+  return out.sort((a,b)=>b.score-a.score).slice(0,n||8);
+}
 
 /* ---------- conference tournaments ---------- */
 function confStandings(conf){
@@ -1104,6 +1158,7 @@ function offseason(){
   }
   const cls=G.recruits;
   // signing day: recruits still open go to the next school on their list with room in its class (classes top out at 6, so the very top programs can't take every leftover star)
+  G._sd=1;
   const ccount={}, tcount={}; for(const r of cls) if(r.stat!=="open"&&r.commit){ ccount[r.commit]=(ccount[r.commit]||0)+1; if(r.rk<=100) tcount[r.commit]=(tcount[r.commit]||0)+1; }
   for(const r of cls){
     if(r.stat==="open"||!r.commit){
@@ -1117,9 +1172,10 @@ function offseason(){
     // make room for signees the way every program does; with staff auto-recruiting off, your roster waits for you until the portal closes
     if(TT.roster.length>=15 && (TT.id!==G.user||G.autoRec)){ const w=depth(TT); const low=w[w.length-1]; if(low){ removeFromTeam(low); low.gone="cut"; if(TT.id===us) log.push("Your staff released "+low.n+" ("+low.pos+", "+low.ovr+") to make room for the new class."); } }
     const P=recruitToPlayer(r); P.nil=r.deal||0; r._pid=P.id;
-    TT.roster.push(P.id); P.tid=TT.id;
+    TT.roster.push(P.id); P.tid=TT.id; TT.pledged=Math.max(0,(TT.pledged||0)-(r.deal||0));   // his deal moves from promised to roster pay
     if(TT.id===us) log.push("Signed "+r.n+" ("+r.pos+", "+P.ovr+", "+DEV[P.dev]+(r.tru-r.ovr>=4?", gem":r.tru-r.ovr<=-4?", bust":"")+").");
   }
+  delete G._sd;
   for(const T of Object.values(G.teams)){ T.commits=[]; T.pledged=0; T.signed=0; }
   const cr=classRankings(cls); (G.classHist=G.classHist||{})[G.year]=cr.slice(0,100).map(x=>[x.t,x.pts,x.n,x.avg,x.top]);
   // your recruiting history: who signed, and the targets who went somewhere else
@@ -1186,14 +1242,14 @@ function aiPortal(){
       const v=T.pres*0.5+room*3+needAt(T,P.pos)*6-Math.abs(T.pres*0.5+35-P.ovr)*0.8+rnd()*5;
       if(v>bv){bv=v;best=T;}
     }
-    if(best){ P.tid=best.id; P.nil=+Math.min(P.ask, Math.max(0.01,space(best)*0.5)).toFixed(3); best.roster.push(P.id); }
+    if(best){ P.tid=best.id; P.nil=+Math.min(P.ask, Math.max(0,space(best)*0.5)).toFixed(3); best.roster.push(P.id); }   // a school with nothing left signs him for nothing, never past its budget
   }
   // anyone still short of 13 signs the best leftover transfer he can afford, then the best cheap one, before walk-ons
   const left=G.portal.map(id=>G.players[id]).filter(P=>P&&!P.tid&&!P.userSigned).sort((a,b)=>b.ovr-a.ovr);
   for(const T of teams.slice().sort(()=>rnd()-0.5)){
     while(T.roster.length<13 && left.length){
       let i=left.findIndex(P=>P.ask<=Math.max(0.05,space(T))); if(i<0) i=left.length-1;
-      const P=left.splice(i,1)[0]; P.tid=T.id; P.nil=+Math.min(P.ask,Math.max(0.01,space(T)*0.5)).toFixed(3); T.roster.push(P.id);
+      const P=left.splice(i,1)[0]; P.tid=T.id; P.nil=+Math.min(P.ask,Math.max(0,space(T)*0.5)).toFixed(3); T.roster.push(P.id);
     }
   }
   G.portal=G.portal.filter(id=>G.players[id]&&!G.players[id].tid);
@@ -1530,6 +1586,7 @@ function save(){
 function migrate(){
   if(!DIFF[G.diff]) G.diff="medium";
   G.bud=G.bud||budNew(); G.ach=G.ach||{}; G.recHist=G.recHist||{}; G.drafts=G.drafts||{}; G.box=G.box||{}; G.classHist=G.classHist||{}; G.history=G.history||[];
+  if(!G.boards){ if(G.recruits&&G.recruits.length) fillBoards(); G.boards=1; } delete G._sd;   // saves from before Dec 25: every school (yours too) gets a full board of about 24 recruits
   if(G.phase==="portal"){ if(G.prd==null) G.prd=0; if(G.pvis==null) G.pvis=3; for(const id of G.portal){ const P=G.players[id]; if(P&&!P.pp) portalInit(P); } }
   for(const r of G.recruits||[]) if(r.juco==null) r.juco=0;
 }
@@ -1547,7 +1604,7 @@ async function idbSet(k,v){ try{ const db=await idb(); await new Promise((res,re
 async function idbGet(k){ try{ const db=await idb(); const v=await new Promise((res,rej)=>{ const r=db.transaction("s").objectStore("s").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); if(v) return v; }catch(e){} try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function tune(curve,sd){ if(curve) EMC=curve; if(sd) SD_GAME=sd; emCache=null; }
 
-window.CBB = {awardRace, awardScore, redshirt, canRedshirt, userPostNext, postResult, declinePost, canDeclinePost, nitMatchups, crownMatchups, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
+window.CBB = {nilBooks, raise, userOffersOut, returningPay, stars, recommend, awardRace, awardScore, redshirt, canRedshirt, userPostNext, postResult, declinePost, canDeclinePost, nitMatchups, crownMatchups, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
   power, poll, confStandings, teamRating, depth, space, nextSpace, payroll, money, tn, marketValue, playerValue, interestRank, userRoundReached, ORDER,
   appeal, needAt, em, grades, letter, stage, inList, dealbreakerFails, archetype, badges, classRank, tourneyOdds, winP, findRecruit, tune,
   setPractice:(p)=>{ G.practice=p; save(); }, setTac:(k,v)=>{ G.tac=Object.assign({},tacOf(G.teams[G.user])); G.tac[k]=v; save(); }, staffPlan:()=>{ G.tac=null; save(); }, tacOf, teamProfile, aiTactics:(T)=>aiTactics(T,G.tacTbl), planEdge, setAuto:(v)=>{ G.autoRec=v?1:0; assignSuitors(); save(); }};
