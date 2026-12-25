@@ -510,7 +510,11 @@ function commitTo(r, tid, flip, from){
   T.commits.push({id:r.id,pos:r.pos});
   if(tid===G.user) addNews((flip?"FLIP: ":"")+r.n+" ("+r.pos+", GFO "+r.ovr+") committed to you"+(r.deal?" for "+money(r.deal):"")+".");
   else if(from===G.user) addNews(r.n+" flipped from you to "+tn(tid)+".");
-  else if(r.rk<=50) addNews("No. "+r.rk+" "+r.n+" committed to "+tn(tid)+(flip?" (flipped from "+tn(from)+")":"")+".");
+  else {
+    const fin=Object.entries(r.interest||{}).filter(x=>x[0]!==tid).sort((a,b)=>b[1]-a[1]).slice(0,2).map(x=>x[0]);
+    if(fin.includes(G.user)) addNews(r.n+" ("+r.pos+", No. "+r.rk+") picked "+tn(tid)+" over you"+(flip?" (flipped from "+tn(from)+")":"")+".");
+    else if(r.rk<=50) addNews("Decision day: No. "+r.rk+" "+r.n+" picks "+tn(tid)+(fin.length?" over "+fin.map(tn).join(" and "):"")+(flip?" (flipped from "+tn(from)+")":"")+".");
+  }
 }
 function dropCommit(r){
   const T=G.teams[r.commit]; if(!T) return;
@@ -713,7 +717,7 @@ function leaveOdds(P){
   const grad = P.cls==="GR"?1 : P.cls==="SR"?0.92 : 0;
   const nba = grad===1?0 : clamp(1/(1+Math.exp(-(dscore(P)-dsCache.cut)/2.2)),0,0.97);
   const T=G.teams[P.tid]; let portal=0;
-  if(T){ const d=depth(T); const slot=d.indexOf(P); const under=playerValue(P)/(P.nil+0.03); portal=0.04+(slot>=8?0.25:0)+(under>2.5?0.18:0)+(P.ovr>T.pres*0.6+40?0.08:0); if(P.tid===G.user) portal*=P.keep?0.15:0.8; }
+  if(T){ const d=depth(T); const slot=d.indexOf(P); const under=playerValue(P)/(P.nil+0.03); portal=0.04+(slot>=8?0.25:0)+(under>2.5?0.18:0)+(P.ovr>T.pres*0.6+40?0.08:0); if(P.tid===G.user) portal*=P.keep?0.2:0.8; }
   const total=1-(1-grad)*(1-nba)*(1-portal);
   return {grad,nba,portal:Math.min(portal,0.9),total};
 }
@@ -844,7 +848,14 @@ function offseason(){
     const T=G.teams[P.tid]; const d=depth(T); const slot=d.indexOf(P);
     const under = playerValue(P)/(P.nil+0.03);
     let pr = 0.04 + (slot>=8?0.25:0) + (under>2.5?0.18:0) + (P.ovr>T.pres*0.6+40?0.08:0);
-    if(P.tid===us) pr*=P.keep?0.15:0.8;
+    if(P.tid===us){
+      pr*=0.8;
+      if(P.prom===G.year){   // he was promised a bigger role this season: did he get it?
+        delete P.prom;
+        if(slot>=7){ pr=Math.min(0.9,pr*2.5+0.15); G.coachPres=Math.max(-20,G.coachPres-1); log.push(P.n+" says you broke your promise of a bigger role. Word gets around (coach prestige -1)."); }
+      }
+      if(P.keep){ pr*=0.25; P.prom=G.year+1; }
+    }
     if(rnd()<pr){ if(P.tid===us) log.push(P.n+" entered the transfer portal."); removeFromTeam(P); P.from=T.id; P.ask=playerValue(P)*(0.9+rnd()*0.4); G.portal.push(P.id); }
   }
   // progression: dev trait and potential drive growth; facilities and practice XP help
@@ -893,7 +904,7 @@ function offseason(){
   G.recruits.sort((a,b)=>b.ovr-a.ovr).forEach((r,i)=>r.rk=i+1);
   if(G.recruits.length<1500) genClass(G.recruits,1500-G.recruits.length,G.recruits.length+1,G.year);
   assignSuitors();
-  makeSchedule(); G.phase="portal"; G.prd=0; G.portal.forEach(id=>portalInit(G.players[id])); aiBids(); G.ncaa=null; G.ctour=null; G.visits=0; G.rp=rpWeekly(); G.polls=[];
+  makeSchedule(); G.phase="portal"; G.prd=0; G.pvis=3; G.portal.forEach(id=>portalInit(G.players[id])); aiBids(); G.ncaa=null; G.ctour=null; G.visits=0; G.rp=rpWeekly(); G.polls=[];
   const live=new Set(G.recruits.map(r=>r.id)); Object.values(G.future).forEach(L2=>L2.forEach(r=>live.add(r.id))); G.board=G.board.filter(id=>live.has(id));
   if(!G.job.fired) setGoals();
   log.forEach(addNews);
@@ -971,7 +982,8 @@ function portalScore(T,P,amt){
   const val=[Math.min(1.7,amt/(P.ask||0.05))/1.7, pPlay(T,P), schemeFit(T,P), homeFit(T,R), g[6], g[2], g[3]];
   const w=[34,12,8,6,8,10,8]; [26,16,10].forEach((x,i)=>{ w[P.pp[i]]+=x; });
   let s=0; for(let i=0;i<7;i++) s+=w[i]*val[i];
-  if(amt<(P.ask||0)*0.6) s-=15;                       // a lowball offer is close to an insult
+  if(amt<(P.ask||0)*0.6) s-=15;
+  if(P.vis&&P.vis[T.id]) s+=5;                        // an official visit                       // a lowball offer is close to an insult
   if(P.from===T.id) s-=12;                            // he left for a reason
   const h=((P.seed^(+T.id*2654435761))>>>0)%1000/1000; // his own taste for each school
   return s+(h-0.5)*10;
@@ -995,6 +1007,7 @@ function aiBids(){
     // schools already bidding raise when they are behind
     for(const x of board){ if(x.tid===lead.tid||x.tid===G.user) continue; const T=G.teams[x.tid]; const room=space(T)-(load[T.id]?load[T.id].amt:0);
       if(rnd()<0.6 && room>x.amt*0.15){ const add=Math.min(room, x.amt*(0.1+rnd()*0.2)); P.bids[x.tid]=+(x.amt+add).toFixed(3); load[T.id].amt+=add; } }
+    if(G.prd>=1 && P.ovr>=68) for(const x of board.slice(0,2)){ if(x.tid!==G.user && rnd()<0.4){ P.vis=P.vis||{}; P.vis[x.tid]=1; } }
     for(let k=0;k<25&&have<want;k++){
       const T=pick(teams); if(P.bids[T.id]!==undefined||T.id===P.from) continue;
       const open=15-T.roster.length-(load[T.id]?load[T.id].n:0); if(open<=0) continue;
@@ -1041,6 +1054,26 @@ function portalBid(pid, amt){
   return "Offer to "+P.n+": "+money(amt)+". "+(i===0?"You're leading":"You're No. "+(i+1)+" of "+b.length)+" ("+Math.round(b[i].share*100)+"% chance if he picked today).";
 }
 function portalOffer(pid,amt){ return portalBid(pid,amt); }
+/* official visits: the real window opens with a 3-day dead period, then visits are allowed */
+const PDATES=["Apr 7-9 (dead period)","Apr 10-12","Apr 13-15","Apr 16-18","Apr 19-21"];
+function portalVisit(pid){
+  const P=G.players[pid]; if(G.phase!=="portal"||!P||P.tid) return "He's not available.";
+  if((G.prd||0)<1) return "Dead period: no visits until April 10.";
+  if(!(P.bids&&P.bids[G.user]>0)) return "Make him an offer before you bring him in.";
+  if(P.vis&&P.vis[G.user]) return "He already visited.";
+  if((G.pvis||0)<=0) return "You're out of portal visits.";
+  G.pvis--; P.vis=P.vis||{}; P.vis[G.user]=1;
+  const b=portalBoard(P); const i=b.findIndex(x=>x.tid===G.user);
+  return P.n+" visited campus. You're now "+(i===0?"leading":"No. "+(i+1))+" ("+Math.round(b[i].share*100)+"%). "+G.pvis+" visit"+(G.pvis===1?"":"s")+" left.";
+}
+const MAXPROM=3;
+function promise(pid){
+  const P=G.players[pid]; if(!P||P.tid!==G.user) return "Not your player.";
+  if(P.keep){ P.keep=0; return "Promise to "+P.n+" taken back."; }
+  const n=G.teams[G.user].roster.filter(id=>G.players[id].keep).length;
+  if(n>=MAXPROM) return "You can only promise "+MAXPROM+" players a bigger role.";
+  P.keep=1; return "You promised "+P.n+" a bigger role. If he isn't in your top 7 next season, he'll be much more likely to leave.";
+}
 function setRotation(on, st, min){ G.rot={on:!!on, st:st||[], min:min||{}}; save(); }
 function setDepth(dc, min){ G.depth=dc; G.rot={on:false, st:[], min:min||{}}; save(); }
 function autoDepth(T){ const r=rotation(T); const dc={PG:[],SG:[],SF:[],PF:[],C:[]}; const used=new Set();
@@ -1118,7 +1151,7 @@ async function idbSet(k,v){ try{ const db=await idb(); await new Promise((res,re
 async function idbGet(k){ try{ const db=await idb(); const v=await new Promise((res,rej)=>{ const r=db.transaction("s").objectStore("s").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); if(v) return v; }catch(e){} try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function tune(curve,sd){ if(curve) EMC=curve; if(sd) SD_GAME=sd; emCache=null; }
 
-window.CBB = {get G(){return G;}, budBuy, BUD, budNew, setDepth, autoDepth, POS, leaveOdds, classRankings, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
+window.CBB = {get G(){return G;}, budBuy, BUD, budNew, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
   power, poll, confStandings, teamRating, depth, space, nextSpace, payroll, money, tn, marketValue, playerValue, interestRank, userRoundReached, ORDER,
   appeal, needAt, em, grades, letter, stage, inList, dealbreakerFails, archetype, badges, classRank, tourneyOdds, winP, findRecruit, tune,
   setPractice:(p)=>{ G.practice=p; save(); }, setTac:(k,v)=>{ G.tac=Object.assign({},TAC_DEF,G.tac||{}); G.tac[k]=v; save(); }, tacOf, teamProfile, aiTactics:(T)=>aiTactics(T,G.tacTbl), planEdge, setAuto:(v)=>{ G.autoRec=v?1:0; assignSuitors(); save(); }};

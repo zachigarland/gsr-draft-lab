@@ -26,6 +26,7 @@ try:
     pg.locator("[data-yr]").nth(1).click(); pg.wait_for_timeout(150); pg.locator('[data-ra="call"]').first.click(); pg.wait_for_timeout(100)
     pg.click('[data-tab="roster"]'); pg.select_option('[data-tac="def"]','press'); pg.select_option('[data-tac="pace"]','slow'); pg.screenshot(path="/tmp/cbb_roster.png"); pg.click("#rotEdit"); pg.wait_for_selector(".modal"); pg.click("#dcSave"); pg.wait_for_timeout(200)
     if pg.locator(".modal").count(): pg.click(".modal .x")
+    pg.click('[data-tab="nil"]'); pg.locator("[data-keep]").first.click(); pg.wait_for_timeout(100)
     pg.click('[data-tab="program"]'); pg.click('[data-prac="full"]'); pg.wait_for_timeout(100)
     pg.click('[data-tab="roster"]'); pg.locator("[data-player]").first.click(); pg.wait_for_selector(".modal"); pg.screenshot(path="/tmp/cbb_player.png"); pg.click(".modal .x")
     pg.locator("[data-team]").first.click() if pg.locator("[data-team]").count() else None
@@ -55,6 +56,7 @@ try:
         pg.click('[data-tab="portal"]')
       while pg.evaluate("CBB.G.phase")=="portal":
         pg.click("#adv"); pg.wait_for_timeout(300)
+        if pg.locator("[data-pvis]").count(): pg.locator("[data-pvis]").first.click(); pg.wait_for_timeout(100)
         if s==0 and pg.evaluate("CBB.prd")==2: pg.screenshot(path="/tmp/cbb_portal3.png")
     pg.reload(); pg.wait_for_selector(".bar"); print("reload ok:", pg.inner_text(".bar .ph"), "saveKB", pg.evaluate("CBB.G.saveKB"))
     b.close()

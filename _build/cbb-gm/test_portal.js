@@ -12,7 +12,7 @@ for(let rep=0;rep<2;rep++){
  const tg=top.filter(P=>P.ovr>=70).slice(0,6); const msgs=[];
  for(const P of tg) msgs.push(C.portalBid(P.id, P.ask*mult));
  console.log(msgs.join('\n'));
- while(g.phase==='portal'){ for(const P of tg){ if(!P.tid && P.bids[tid]){ const b=C.portalBoard(P); if(b[0].tid!==tid) C.portalBid(P.id, Math.min(b[0].amt*1.1, P.bids[tid]*1.5)); } } C.advance(); }
+ while(g.phase==='portal'){ if(C.prd===1) for(const P of tg.slice(0,4)) console.log(C.portalVisit(P.id)); for(const P of tg){ if(!P.tid && P.bids[tid]){ const b=C.portalBoard(P); if(b[0].tid!==tid) C.portalBid(P.id, Math.min(b[0].amt*1.1, P.bids[tid]*1.5)); } } C.advance(); }
  console.log('result',tg.map(P=>P.n+' '+P.ovr+': '+(P.tid===tid?'YOU':P.tid?g.teams[P.tid].sh+' '+P.nil.toFixed(2):'-')).join(' | '));
  const signedR=Object.values(g.players).filter(P=>P.from&&P.tid&&P.pp); 
 }
