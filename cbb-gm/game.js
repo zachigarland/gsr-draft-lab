@@ -245,6 +245,7 @@ function makeSchedule(){
   // guarantee games stay at the bigger school every year; conference games and home-and-home series between similar programs swap
   D.sched.forEach((g,i)=>{ const [d,h,a,neu,conf]=g; const sw=flip&&!neu&&(conf||Math.abs((G.teams[h]?G.teams[h].pres:0)-(G.teams[a]?G.teams[a].pres:0))<=12);
     (days[d]=days[d]||[]).push({id:G.year+"-"+i, h:sw?a:h, a:sw?h:a, neutral:neu, conf, done:0, hs:0, as:0}); });
+  realign(days);
   G.sched=Array.from({length:D.dates.length},(_,i)=>days[i]||[]);
   G.day=0;
   G.lgA=leagueAttr(); if(!G.lgA0) G.lgA0=G.lgA.slice();
@@ -252,6 +253,127 @@ function makeSchedule(){
   for(const T of TT){ const p=teamProfile(T); tbl.sp.push(p.spd+p.sta); tbl.pz.push(p.perd+p.spd*0.5+p.sta*0.5); tbl.zn.push(p.intd-p.perd); tbl.sh.push(p.three-p.close); tbl.cr.push(p.oreb-p.dreb); }
   G.tacTbl=tbl;
   for(const T of TT) T.tac=aiTactics(T,tbl);
+}
+
+/* ---------- conference moves ----------
+   A school that changed leagues drops its old league games from the real 2026-27 schedule and gets a new league slate:
+   as many league games as its new league plays (median of the real schedule), each league mate once before any rematch,
+   spread across that league's real conference window on days both teams are free. */
+let conf0Map=null, tmplConf=null;
+function conf0(id){ if(!conf0Map){ conf0Map={}; for(const t of D.teams) conf0Map[t.id]=t.conf; } return conf0Map[id]; }
+function tmplInfo(){
+  if(tmplConf) return tmplConf;
+  const cg={}, cdays={};
+  for(const [d,h,a,neu,conf] of D.sched){ if(!conf) continue; cg[h]=(cg[h]||0)+1; cg[a]=(cg[a]||0)+1; const c=conf0(h); (cdays[c]=cdays[c]||[]).push(d); }
+  const info={};
+  for(const c of Object.keys(D.confs)){
+    const ds=(cdays[c]||[]).slice().sort((x,y)=>x-y), mem=D.teams.filter(t=>t.conf===c).map(t=>cg[t.id]||0).sort((x,y)=>x-y);
+    info[c]={start:ds.length?ds[Math.floor(ds.length*0.05)]:56, end:ds.length?ds[ds.length-1]:122, k:mem.length?mem[Math.floor(mem.length/2)]:18};
+  }
+  return tmplConf=info;
+}
+function realign(days){
+  const moved=Object.values(G.teams).filter(T=>T.conf!==conf0(T.id)); if(!moved.length) return;
+  const mv=new Set(moved.map(T=>T.id));
+  for(let d=0; d<days.length; d++) if(days[d]) days[d]=days[d].filter(g=>!(g.conf&&(mv.has(g.h)||mv.has(g.a))));
+  const busy={}; const mark=(id,d)=>{ (busy[id]=busy[id]||new Set()).add(d); }; const free=(id,d)=>!(busy[id]&&busy[id].has(d));
+  days.forEach((L,d)=>(L||[]).forEach(g=>{ mark(g.h,d); mark(g.a,d); }));
+  const info=tmplInfo(), made=new Set(); let k=0;
+  for(const U of moved){
+    const inf=info[U.conf]||{start:56,end:122,k:18};
+    const mates=Object.values(G.teams).filter(t=>t.conf===U.conf&&t.id!==U.id).sort((a,b)=>hashU(U.id+"|"+a.id+"|"+G.year)-hashU(U.id+"|"+b.id+"|"+G.year));
+    const opp=mates.slice(0,inf.k); for(let i=0; opp.length<inf.k&&i<mates.length; i++) opp.push(mates[i]);   // rematches with the first few once everyone is on the slate
+    const list=[], seen={};
+    for(const t of opp){ const key=[U.id,t.id].sort().join("|"), n=seen[key]||0; seen[key]=n+1; if(made.has(key+"#"+n)) continue; made.add(key+"#"+n); list.push([t,n]); }
+    const span=Math.max(1,inf.end-inf.start), step=span/Math.max(1,list.length);
+    list.forEach(([t,n],i)=>{
+      const target=Math.round(inf.start+step*(i+0.5)); let day=-1;
+      const tryDays=(lo,rest)=>{ for(let off=0; off<=span+12&&day<0; off++) for(const dd of [target+off,target-off]){ if(dd>=lo&&dd<=inf.end&&dd>=0&&dd<days.length&&free(U.id,dd)&&free(t.id,dd)&&(!rest||(free(U.id,dd-1)&&free(U.id,dd+1)&&free(t.id,dd-1)&&free(t.id,dd+1)))){ day=dd; break; } } };
+      tryDays(inf.start,true); if(day<0) tryDays(inf.start-10,false);
+      if(day<0) return;
+      const uh=((i+n+G.year)%2)===0;
+      (days[day]=days[day]||[]).push({id:G.year+"-m"+(k++), h:uh?U.id:t.id, a:uh?t.id:U.id, neutral:0, conf:1, done:0, hs:0, as:0});
+      mark(U.id,day); mark(t.id,day);
+    });
+  }
+}
+const CONF_MAX=20, CONF_MIN=7, MOVE_FEE=15, POWER=["sec","big10","big12","acc","bige"];
+function cap(x){ return x.charAt(0).toUpperCase()+x.slice(1); }
+function confThe(c){ return c==="usa"?"Conference USA":c==="ivy"?"the Ivy League":({summ:"the Summit League",pat:"the Patriot League",hor:"the Horizon League",UAC:"the United Athletic Conference"})[c]||"the "+D.confs[c]; }   // how the league reads in a sentence
+function confMembers(c){ return Object.values(G.teams).filter(t=>t.conf===c); }
+function nextSeason(){ return G.phase==="portal"?G.year:G.year+1; }   // the season a move counts for: in the portal the year has already rolled over
+function moveWindow(){ return ["post","draft","portal"].includes(G.phase); }
+function confNil(c, U){ const nb=confMembers(c).filter(t=>t.id!==U.id).map(t=>t.nil).sort((x,y)=>x-y); return nb.length?nb[Math.floor(nb.length/2)]:U.nil; }
+function applyMove(T, c){   // any school: new league, NIL effect, grades refresh
+  const from=T.conf, after=nilAfter(c,T);
+  T.nilBase=+(T.nilBase*after/Math.max(0.01,T.nil)).toFixed(2); T.nil=+after.toFixed(2); T.conf=c; gradeCache=null;
+  (G.moves=G.moves||[]).push({y:nextSeason(), t:T.id, from, to:c});
+  return from;
+}
+/* realignment around the league: in about one offseason in three, a power league with room invites the most prestigious school outside
+   the power leagues that clears its lowest member by 3 (13 schools joined the SEC, Big Ten, Big 12 and ACC in 2024). If that school is yours, you get the invite. */
+function realignAI(){
+  if(rnd()>0.35) return;
+  const powers=POWER.filter(c=>confMembers(c).length<18).sort(()=>rnd()-0.5);
+  for(const c of powers){
+    const bar=Math.min(...confMembers(c).map(t=>t.pres));
+    const pick=Object.values(G.teams).filter(t=>!POWER.includes(t.conf)&&t.pres>=bar+3&&confMembers(t.conf).length-1>=CONF_MIN).sort((a,b)=>b.pres-a.pres)[0];
+    if(!pick) continue;
+    if(pick.id===G.user){ G.invite={c, y:nextSeason()}; addNews(cap(confThe(c))+" invited you to join for the "+(nextSeason()-1)+"-"+String(nextSeason()).slice(2)+" season. Accept on the Home or Program tab before the transfer portal closes. The league covers your exit fee."); return; }
+    const from=applyMove(pick, c);
+    addNews("Realignment: "+pick.loc+" leaves "+confThe(from)+" for "+confThe(c)+", starting in "+(nextSeason()-1)+"-"+String(nextSeason()).slice(2)+".");
+    backfill(from);
+    return;
+  }
+}
+// a league left with fewer than 9 schools adds the most prestigious school it can get from a weaker league that has 9 or more (no chain reaction past that)
+function backfill(L){
+  const mem=confMembers(L); if(mem.length>=9) return;
+  const bar=Math.min(...mem.map(t=>t.pres));
+  const pick=Object.values(G.teams).filter(t=>t.conf!==L&&D.cstr[t.conf]<D.cstr[L]&&confMembers(t.conf).length>=9&&t.pres>=bar).sort((a,b)=>b.pres-a.pres)[0];
+  if(!pick) return;
+  if(pick.id===G.user){ if(!G.invite){ G.invite={c:L, y:nextSeason()}; addNews(cap(confThe(L))+" invited you to join for the "+(nextSeason()-1)+"-"+String(nextSeason()).slice(2)+" season. Accept on the Home or Program tab before the transfer portal closes. The league covers your exit fee."); } return; }
+  const from=applyMove(pick, L);
+  addNews("Realignment: "+pick.loc+" leaves "+confThe(from)+" for "+confThe(L)+", starting in "+(nextSeason()-1)+"-"+String(nextSeason()).slice(2)+".");
+}
+/* league TV money and exposure: moving to a richer league moves your collective 30% of the way to its typical budget (if you're below it);
+   moving to a poorer league shrinks it 15% of the way down (if you're above it). Our model, not a published number. */
+function nilAfter(c, U){
+  const cur=U.nil, oldMed=confNil(U.conf,U), med=confNil(c,U);
+  if(med>oldMed&&cur<med) return cur+(med-cur)*0.3;
+  if(med<oldMed&&cur>med) return cur-(cur-med)*0.15;
+  return cur;
+}
+function confOptions(){
+  const U=G.teams[G.user];
+  return Object.keys(D.confs).map(c=>{
+    const m=confMembers(c).filter(t=>t.id!==U.id), bar=m.length?Math.min(...m.map(t=>t.pres)):0;
+    const nil=confNil(c,U);
+    let why=null;
+    if(c===U.conf) why="Your league";
+    else if(c==="ivy") why="The Ivy League doesn't add members";
+    else if(m.length>=CONF_MAX) why="Full at "+m.length+" schools";
+    else if(U.pres<bar) why="Needs program prestige "+bar+" (yours is "+U.pres+")";
+    const after=c===U.conf?U.nil:nilAfter(c,U), mult=budgetOf(U)/Math.max(0.01,U.nil);
+    return {c, name:D.confs[c], n:m.length, bar, str:D.cstr[c], nil, newBase:+(U.nilBase*after/Math.max(0.01,U.nil)).toFixed(2), budAfter:+(after*mult).toFixed(2), ok:!why, why};
+  }).sort((a,b)=>b.str-a.str||b.bar-a.bar);
+}
+function moveConf(c){
+  const U=G.teams[G.user];
+  if(!moveWindow()) return "You can switch conferences after the season, through the end of the transfer portal.";
+  if(G.lastMove===nextSeason()) return "You already switched conferences this offseason.";
+  const o=confOptions().find(x=>x.c===c); if(!o) return "Unknown conference.";
+  const inv=G.invite&&G.invite.c===c&&G.invite.y===nextSeason();
+  if(!o.ok&&!inv) return o.why+".";
+  if(confMembers(U.conf).length-1<CONF_MIN) return cap(confThe(U.conf))+" would drop below "+CONF_MIN+" schools and lose its automatic bid, so it won't let you leave.";
+  G.bud=G.bud||budNew(); if(!inv&&G.bud.pts<MOVE_FEE) return "The exit fee is "+MOVE_FEE+" budget points. You have "+G.bud.pts+".";
+  if(!inv) G.bud.pts-=MOVE_FEE;
+  const oldBase=U.nilBase, oldBud=budgetOf(U);
+  const from=applyMove(U, c); G.lastMove=nextSeason(); G.invite=null;
+  if(G.phase==="portal") makeSchedule();
+  if(POWER.includes(c)&&!POWER.includes(from)){ G.ach=G.ach||{}; if(!G.ach.power){ G.ach.power=G.year; addNews("Achievement: "+ACH.power+"."); } }
+  addNews("You left "+confThe(from)+" for "+confThe(c)+", starting in "+(nextSeason()-1)+"-"+String(nextSeason()).slice(2)+(inv?". The league covered your exit fee. ":". Exit fee: "+MOVE_FEE+" budget points. ")+(U.nilBase>oldBase+0.004?"League TV money grows your NIL collective: "+money(oldBud)+" to "+money(budgetOf(U))+" a season.":U.nilBase<oldBase-0.004?"Your NIL collective shrinks a little: "+money(oldBud)+" to "+money(budgetOf(U))+" a season.":"Your NIL budget stays at "+money(oldBud)+"."));
+  save(); return "Welcome to "+confThe(c)+". Your new league schedule starts next season.";
 }
 
 /* ---------- game sim ----------
@@ -703,6 +825,7 @@ function initConfT(){
   power(); G.ctour={};
   const confs=[...new Set(Object.values(G.teams).map(t=>t.conf))];
   for(const c of confs){ let field=confStandings(c).map(t=>t.id); if(c==="ivy") field=field.slice(0,4); G.ctour[c]={field, alive:field.slice(), rounds:[], champ:null}; }
+  { const c=G.teams[G.user].conf; if(G.ctour[c]&&G.ctour[c].field[0]===G.user) rewards([["creg",D.confs[c]]],"Reward"); }
 }
 /* plays the next round in every conference tournament; returns true when every champion is set */
 function confRound(){
@@ -732,7 +855,7 @@ function confRound(){
     }
     next.sort((a,b)=>seedIdx[a]-seedIdx[b]);   // the top seed left always gets the lowest seed left
     X.rounds.push(rr); X.alive=next;
-    if(next.length===1){ X.champ=next[0]; if(c===G.teams[G.user].conf) addNews(X.champ===G.user?"You won the "+D.confs[c]+" tournament and the automatic bid!":tn(X.champ)+" won the "+D.confs[c]+" tournament."); }
+    if(next.length===1){ X.champ=next[0]; if(c===G.teams[G.user].conf) addNews(X.champ===G.user?"You won the "+D.confs[c]+" tournament and the automatic bid!":tn(X.champ)+" won the "+D.confs[c]+" tournament."); if(X.champ===G.user) rewards([["ctour",D.confs[c]]],"Reward"); }
     else done=false;
   }
   return done;
@@ -903,6 +1026,7 @@ function runDraft(){
   }
   G.draft={y:G.year, picks};
   (G.drafts=G.drafts||{})[G.year]=picks.map(p=>[p.pk,p.name,p.nba,p.school,p.other]);
+  rewards(picks.filter(p=>p.pid&&G.players[p.pid]&&G.players[p.pid].draftFrom===G.user).map(p=>[p.pk<=5?"pk5":p.pk<=10?"pk10":p.pk<=14?"pk14":p.pk<=30?"pk30":"pk60","No. "+p.pk+" "+p.name]), "NBA Draft rewards");
   achCheck(); exportDraft(picks);
   const top=picks[0]; addNews("NBA Draft: "+top.name+" went No. 1 to "+top.nba+".");
 }
@@ -960,6 +1084,10 @@ function awards(){
   [aw.poy,aw.froy,...aw.aa1,...aw.aa2].forEach(id=>{ const p=G.players[id]; if(p) aw.names[id]=[p.n,p.tid,p.pos,+(p.st.pts/p.st.gp).toFixed(1)]; });
   G.awards.push(aw);
   if(ps[0]) addNews("National Player of the Year: "+ps[0].n+" ("+tn(ps[0].tid)+").");
+  { const mine=id=>id&&G.players[id]&&G.players[id].tid===G.user, nm=id=>G.players[id].n, R=[];
+    if(mine(aw.poy)) R.push(["poy",nm(aw.poy)]); if(mine(aw.froy)) R.push(["froy",nm(aw.froy)]);
+    aw.aa1.filter(mine).forEach(id=>R.push(["aa1",nm(id)])); aw.aa2.filter(mine).forEach(id=>R.push(["aa2",nm(id)]));
+    rewards(R,"Award rewards"); }
   return aw;
 }
 
@@ -996,7 +1124,7 @@ function setGoals(){
   else { const v=Math.max(5,Math.round(E.w+(tr<=40?1.2:0.8))); goals.push({k:"wins",v,t:"Win "+v+" games"}); }   // regular season plus postseason wins
   const conf=confStandings(T.conf).map(t=>[t.id,expWins(t.id,true)]).sort((a,b)=>b[1]-a[1]);
   const tgt=Math.min(conf.length, conf.findIndex(x=>x[0]===T.id)+1);
-  goals.push({k:"conf",v:tgt,t:"Finish top "+tgt+" in the "+D.confs[T.conf]});
+  goals.push({k:"conf",v:tgt,t:"Finish top "+tgt+" in "+confThe(T.conf)});
   const cg=Math.max(5,Math.min(320,Math.round(presRank+20)));
   goals.push({k:"class",v:cg,t:"Sign a top "+cg+" recruiting class"});
   // program identity (College Football 27 idea): what this school's fans expect to see
@@ -1030,7 +1158,7 @@ function gradeGoals(){
   G.coachPres=clamp(G.coachPres + (sc-0.5)*9 + (RORDER.indexOf(res)-2), -20, 30);
   G.job.last=out;
   // program budget points for next year (College Football 27 Dynasty Points idea)
-  const earn=Math.round((10+met*6+Math.max(0,RORDER.indexOf(res))*3+T.pres/10)*DF().bud);
+  const earn=Math.round((15+met*7+Math.max(0,RORDER.indexOf(res))*4+T.pres/8)*DF().bud);
   G.bud=G.bud||budNew(); G.bud.pts+=earn;
   achCheck(); addNews("AD review: you met "+met+" of "+n+" goals. Job security "+G.job.sec+"/100. The AD gave you "+earn+" budget points.");
   const cp=T.pres + G.coachPres + (sc*3-1)*5;
@@ -1056,7 +1184,8 @@ function budgetOf(T){ return +(T.nil*(T.id===G.user?DF().nil:1)).toFixed(2); }
 /* ---------- program budget ---------- */
 function budNew(){ return {pts:25, rec:0, dev:0, nil:0, clinic:0}; }
 const BUD={
-  fac:{t:"Facilities upgrade", d:"+3 facilities rating. Recruits and player growth both use it.", cost:b=>12+Math.floor(G.teams[G.user].fac/8), max:()=>G.teams[G.user].fac>=99},
+  brand:{t:"Brand push", d:"+2 program prestige: national TV games, marketing and recruiting travel. Twice a season.", cost:b=>10+Math.floor(G.teams[G.user].pres/6), max:b=>G.teams[G.user].pres>=99||(b.brandY===G.year&&(b.brandN||0)>=2), why:b=>G.teams[G.user].pres>=99?"Your prestige is maxed out.":"Twice a season. Try again next season."},
+  fac:{t:"Facilities upgrade", d:"+4 facilities rating. Recruits and player growth both use it.", cost:b=>12+Math.floor(G.teams[G.user].fac/8), max:()=>G.teams[G.user].fac>=99},
   rec:{t:"Recruiting staff", d:"+8 recruiting points every week per level (max 5).", cost:b=>10*(b.rec+1), max:b=>b.rec>=5},
   dev:{t:"Player development staff", d:"Your players grow a bit more each offseason (max 5).", cost:b=>10*(b.dev+1), max:b=>b.dev>=5},
   nil:{t:"NIL collective drive", d:"+$600K to your yearly NIL budget for good.", cost:b=>15*(b.nil+1), max:b=>b.nil>=6},
@@ -1064,9 +1193,10 @@ const BUD={
 };
 function budBuy(k){
   G.bud=G.bud||budNew(); const b=G.bud, x=BUD[k]; if(!x) return "Unknown.";
-  if(x.max(b)) return "That's maxed out."; const c=x.cost(b); if(b.pts<c) return "You need "+c+" points. You have "+b.pts+".";
+  if(x.max(b)) return x.why?x.why(b):"That's maxed out."; const c=x.cost(b); if(b.pts<c) return "You need "+c+" points. You have "+b.pts+".";
   b.pts-=c; const T=G.teams[G.user];
-  if(k==="fac") T.fac=Math.min(99,T.fac+3);
+  if(k==="fac") T.fac=Math.min(99,T.fac+4);
+  else if(k==="brand"){ if(b.brandY!==G.year){ b.brandY=G.year; b.brandN=0; } b.brandN++; T.pres=Math.min(99,T.pres+2); }
   else if(k==="nil"){ b.nil++; T.nilBase=+(T.nilBase+0.6).toFixed(2); T.nil=+(T.nil+0.6).toFixed(2); }
   else if(k==="clinic"){ b.clinic++; G.coachPres=Math.min(30,G.coachPres+2); }
   else b[k]++;
@@ -1075,9 +1205,27 @@ function budBuy(k){
 /* coach achievements (March Madness 08 had recruiting and alumni challenges, 2K8 had legacy goals) */
 const ACH={win20:"Win 20 games in a season", dance:"Make the NCAA Tournament", s16:"Reach the Sweet 16", f4:"Reach the Final Four", title:"Win the national title", conf:"Win a conference tournament",
   top25:"Sign a top-25 recruit", intl:"Sign an international prospect", juco:"Sign a JUCO transfer", class10:"Sign a top-10 class", rd1:"Have a player drafted in the first round", top5:"Have a top-5 NBA Draft pick",
-  w100:"Win 100 games as a head coach", newjob:"Get hired by another school", portal4:"Land 4 transfers in one portal", nit:"Win the NIT", crown:"Win the College Basketball Crown"};
+  w100:"Win 100 games as a head coach", newjob:"Get hired by another school", portal4:"Land 4 transfers in one portal", nit:"Win the NIT", crown:"Win the College Basketball Crown", power:"Move up to a power conference"};
+/* rewards: budget points for big moments, paid when they happen (Zach's list: top recruits, gems, draft picks by tier) */
+const RWD={
+  rec1:["No. 1 recruit",25], rec5:["Top-5 recruit",16], rec10:["Top-10 recruit",11], rec25:["5-star recruit",7], rec4:["4-star recruit",3], gem:["Gem",5],
+  cls1:["No. 1 class",18], cls5:["Top-5 class",12], cls10:["Top-10 class",8], cls25:["Top-25 class",4],
+  pk5:["Top-5 pick",22], pk10:["Top-10 pick",16], pk14:["Lottery pick (11-14)",12], pk30:["First-round pick (15-30)",8], pk60:["Second-round pick",4],
+  poy:["Player of the Year",12], froy:["Freshman of the Year",7], aa1:["First-team All-American",6], aa2:["Second-team All-American",3],
+  creg:["Regular-season conference title",6], ctour:["Conference tournament title",6], ach:["Achievement",8]
+};
+const RWD_GROUPS=[["Recruiting",["rec1","rec5","rec10","rec25","rec4","gem"]],["Class rank",["cls1","cls5","cls10","cls25"]],["NBA Draft",["pk5","pk10","pk14","pk30","pk60"]],["Awards and titles",["poy","froy","aa1","aa2","creg","ctour","ach"]]];
+function rwdPts(k){ return Math.max(1,Math.round(RWD[k][1]*DF().bud)); }
+function rewards(list, title, quiet){
+  list=list.filter(x=>RWD[x[0]]); if(!list.length) return 0;
+  G.bud=G.bud||budNew(); G.rwd=G.rwd||[]; let tot=0; const parts=[];
+  for(const [k,who] of list){ const pts=rwdPts(k); tot+=pts; G.bud.pts+=pts; G.rwd.push({y:G.year,k,n:who||"",pts}); parts.push(RWD[k][0]+(who?" ("+who+")":"")+" +"+pts); }
+  if(G.rwd.length>300) G.rwd=G.rwd.slice(-300);
+  if(!quiet) addNews(list.length===1?title+": "+parts[0].replace(/ \+(\d+)$/,", +$1 budget points."):title+": "+parts.join(", ")+". "+tot+" budget points in all.");
+  return tot;
+}
 function achCheck(){
-  G.ach=G.ach||{}; const a=G.ach, y=G.year, H=G.history||[]; const set=k=>{ if(!a[k]){ a[k]=y; addNews("Achievement: "+ACH[k]+"."); } };
+  G.ach=G.ach||{}; const a=G.ach, y=G.year, H=G.history||[]; const set=k=>{ if(!a[k]){ a[k]=y; const pts=rewards([["ach",ACH[k]]],"",true); addNews("Achievement: "+ACH[k]+" (+"+pts+" budget points)."); } };
   const last=H[H.length-1];
   if(last&&last.y===y){ const ri=RORDER.indexOf(last.ncaa); if(last.w>=20) set("win20"); if(ri>=1) set("dance"); if(ri>=RORDER.indexOf("Sweet 16")) set("s16"); if(ri>=RORDER.indexOf("Final Four")) set("f4"); if(last.ncaa==="Champion") set("title"); if(last.conf) set("conf"); if(last.cr&&last.cr<=10) set("class10"); }
   if(last&&last.y===y){ if(last.post==="NIT champion") set("nit"); if(last.post==="Crown champion") set("crown"); }
@@ -1099,7 +1247,7 @@ function offseason(){
   const ut=G.teams[us];
   awards();
   gradeGoals();
-  G.history.push({y:G.year, team:us, w:ut.rec.w, l:ut.rec.l, cw:ut.rec.cw, cl:ut.rec.cl, ncaa:userRoundReached(us), post:postResult(us), seed:G.ncaa&&G.ncaa.seedOf[us]||null, champ:G.ncaa&&G.ncaa.champ, conf:G.ctour&&G.ctour[ut.conf].champ===us, goals:(G.job.last||[]).filter(x=>x.ok).length, gn:(G.job.last||[]).length||3, cr:classRank(us), diff:G.diff||"medium"});
+  G.history.push({y:G.year, team:us, cf:ut.conf, w:ut.rec.w, l:ut.rec.l, cw:ut.rec.cw, cl:ut.rec.cl, ncaa:userRoundReached(us), post:postResult(us), seed:G.ncaa&&G.ncaa.seedOf[us]||null, champ:G.ncaa&&G.ncaa.champ, conf:G.ctour&&G.ctour[ut.conf].champ===us, goals:(G.job.last||[]).filter(x=>x.ok).length, gn:(G.job.last||[]).length||3, cr:classRank(us), diff:G.diff||"medium"});
   for(const T of Object.values(G.teams)){
     const res=userRoundReached(T.id);
     const bump={Champion:6,"Runner-up":4,"Final Four":3,"Elite Eight":2,"Sweet 16":1.5,"Round of 32":1,"Round of 64":0.5,"Opening Round":0.2,Missed:-0.6}[res]||0;
@@ -1178,6 +1326,10 @@ function offseason(){
   delete G._sd;
   for(const T of Object.values(G.teams)){ T.commits=[]; T.pledged=0; T.signed=0; }
   const cr=classRankings(cls); (G.classHist=G.classHist||{})[G.year]=cr.slice(0,100).map(x=>[x.t,x.pts,x.n,x.avg,x.top]);
+  { const R=[];
+    for(const r of cls) if(r.commit===us){ const t=r.juco?null:r.rk===1?"rec1":r.rk<=5?"rec5":r.rk<=10?"rec10":r.rk<=25?"rec25":r.rk<=125?"rec4":null; if(t) R.push([t,"No. "+r.rk+" "+r.n]); if(r.tru-r.ovr>=4) R.push(["gem",r.n]); }
+    const ci=cr.findIndex(x=>x.t===us); if(ci>=0&&ci<25) R.push([ci===0?"cls1":ci<5?"cls5":ci<10?"cls10":"cls25","No. "+(ci+1)]);
+    rewards(R,"Signing day rewards"); }
   // your recruiting history: who signed, and the targets who went somewhere else
   { const mine=cls.filter(r=>r.commit===us).sort((a,b)=>a.rk-b.rk); const i=cr.findIndex(x=>x.t===us);
     const lost=cls.filter(r=>r.commit&&r.commit!==us&&(G.board.includes(r.id)||(r.interest&&r.interest[us]>20))).sort((a,b)=>a.rk-b.rk).slice(0,10).map(r=>[r.n,r.pos,r.rk,r.commit,r.ovr]);
@@ -1198,6 +1350,7 @@ function offseason(){
   if(G.recruits.length<1500) genClass(G.recruits,1500-G.recruits.length,G.recruits.length+1,G.year);
   addJuco(G.recruits, G.year);
   assignSuitors();
+  G.invite=null; G.phase="portal"; realignAI();   // the year has rolled over, so moves and invites count for the coming season
   makeSchedule(); G.phase="portal"; G.prd=0; G.pvis=3; G.portalN=0; lowerTransfers(260); G.portal.forEach(id=>portalInit(G.players[id])); aiBids(); G.ncaa=null; G.nit=null; G.crown=null; G.ctour=null; G.visits=0; G.rp=rpWeekly(); G.polls=[];
   const live=new Set(G.recruits.map(r=>r.id)); Object.values(G.future).forEach(L2=>L2.forEach(r=>live.add(r.id))); G.board=G.board.filter(id=>live.has(id));
   G.job.goals=[];   // the AD sets this season's goals when the portal closes and the roster is set
@@ -1218,6 +1371,7 @@ function walkOn(T){
   G.players[id]=P; return P;
 }
 function closePortal(){
+  if(G.invite){ addNews("You passed on the invite from "+confThe(G.invite.c)+"."); G.invite=null; }
   portalRound(true); aiPortal();
   for(const id of G.portal){ const P=G.players[id]; if(P&&!P.tid){ P.gone=P.lvl?"Stayed at his level":"Left Division I"; } }
   G.portal=[];
@@ -1604,7 +1758,7 @@ async function idbSet(k,v){ try{ const db=await idb(); await new Promise((res,re
 async function idbGet(k){ try{ const db=await idb(); const v=await new Promise((res,rej)=>{ const r=db.transaction("s").objectStore("s").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); if(v) return v; }catch(e){} try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function tune(curve,sd){ if(curve) EMC=curve; if(sd) SD_GAME=sd; emCache=null; }
 
-window.CBB = {nilBooks, raise, userOffersOut, returningPay, stars, recommend, awardRace, awardScore, redshirt, canRedshirt, userPostNext, postResult, declinePost, canDeclinePost, nitMatchups, crownMatchups, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
+window.CBB = {get invite(){return G.invite||null;}, confThe, cap, RWD, RWD_GROUPS, rwdPts, confOptions, moveConf, moveWindow, nextSeason, MOVE_FEE, POWER, confMembers, conf0, nilBooks, raise, userOffersOut, returningPay, stars, recommend, awardRace, awardScore, redshirt, canRedshirt, userPostNext, postResult, declinePost, canDeclinePost, nitMatchups, crownMatchups, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
   power, poll, confStandings, teamRating, depth, space, nextSpace, payroll, money, tn, marketValue, playerValue, interestRank, userRoundReached, ORDER,
   appeal, needAt, em, grades, letter, stage, inList, dealbreakerFails, archetype, badges, classRank, tourneyOdds, winP, findRecruit, tune,
   setPractice:(p)=>{ G.practice=p; save(); }, setTac:(k,v)=>{ G.tac=Object.assign({},tacOf(G.teams[G.user])); G.tac[k]=v; save(); }, staffPlan:()=>{ G.tac=null; save(); }, tacOf, teamProfile, aiTactics:(T)=>aiTactics(T,G.tacTbl), planEdge, setAuto:(v)=>{ G.autoRec=v?1:0; assignSuitors(); save(); }};
