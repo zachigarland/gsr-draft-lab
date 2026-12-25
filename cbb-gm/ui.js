@@ -96,7 +96,8 @@ function render(){
   wire();
 }
 function fmtDate(d){ if(!d) return ""; const [y,m,dd]=d.split("-"); return ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m-1]+" "+(+dd)+", "+y; }
-function score(id,us,them,mineFirst){ if(!id||us==null) return ""; return `<button class="lnk" data-box="${id}">${us>them?"<b>W</b> ":"L "}${us}-${them}</button>`; }
+function otTag(id){ const b=(G().box||{})[id]; return b&&b.ot?(b.ot>1?" ("+b.ot+"OT)":" (OT)"):""; }
+function score(id,us,them,mineFirst){ if(!id||us==null) return ""; return `<button class="lnk" data-box="${id}">${us>them?"<b>W</b> ":"L "}${us}-${them}${otTag(id)}</button>`; }
 function wire(){
   app.querySelectorAll("[data-box]").forEach(b=>b.onclick=()=>boxModal(b.dataset.box));
   app.querySelectorAll("[data-team]").forEach(b=>b.onclick=()=>teamModal(b.dataset.team));
@@ -123,7 +124,7 @@ function home(){
     <li><b>March:</b> conference tournament round by round, then Selection Sunday and the 76-team NCAA Tournament.</li>
     <li><b>Offseason:</b> NBA Draft, then the transfer portal, where every school bids NIL money at once. Spend your AD's budget points on the Program tab.</li></ol></div>`:""}
   <div class="grid g2"><div>
-   <h2>Athletic director goals</h2><ul class="news">${g.job.goals.map(x=>`<li>${esc(x.t)}</li>`).join("")}</ul>
+   <h2>Athletic director goals</h2>${g.job.goals.length?`<ul class="news">${g.job.goals.map(x=>`<li>${esc(x.t)}</li>`).join("")}</ul><p class="small muted">Set against what this roster should do on this schedule.</p>`:'<p class="muted small">The AD sets this season\'s goals when the transfer portal closes and your roster is set.</p>'}
    ${g.job.last?`<p class="small muted">Last season: ${g.job.last.map(x=>(x.ok?"✓ ":"✗ ")+esc(x.t)).join(" · ")}</p>`:""}
    ${g.job.offers&&g.job.offers.length&&g.phase==="portal"?`<div class="flag">Schools interested in you: ${g.job.offers.map(t=>chip(t)+" "+tlink(t)+` <button class="b sm" data-take="${t}">Take job</button>`).join(" ")}</div>`:""}
    <h2>Next up</h2>${next?`<p>${next.neutral?"vs (N)":next.h===U.id?"vs":"at"} ${chip(next.h===U.id?next.a:next.h)} ${tlink(next.h===U.id?next.a:next.h)} ${next.conf?'<span class="muted small">conference</span>':""} <span class="muted small">${esc(fmtDate(nextDate(next)))}</span></p>`:`<p class="muted">${esc(PH[g.phase])}. Use the red button to move on.</p>`}
@@ -191,15 +192,18 @@ function roster(){
    <div class="row" style="margin:8px 0"><button class="b sm" id="rotEdit">Depth chart</button>${g.depth?'<span class="est">YOUR DEPTH CHART</span>':'<span class="small muted">Auto rotation</span>'}</div>
    ${rosterTable(U,true)}`; wireSort(draw);
    V().querySelectorAll("[data-rel]").forEach(b=>b.onclick=()=>{ const P=G().players[b.dataset.rel]; if(!confirm("Release "+P.n+"? This can't be undone.")) return; toast(C.release(P.id)); C.save(); render(); });
-   V().querySelectorAll("[data-tac]").forEach(sel=>sel.onchange=()=>{ C.setTac(sel.dataset.tac, sel.value); toast("Game plan saved."); });
+   V().querySelectorAll("[data-tac]").forEach(sel=>sel.onchange=()=>{ C.setTac(sel.dataset.tac, sel.value); toast("Game plan saved."); render(); });
+   if($("#staffPlan")) $("#staffPlan").onclick=()=>{ C.staffPlan(); toast("Back on the staff plan."); render(); };
    $("#rotEdit").onclick=rotEditor; if($("#rotOff")) $("#rotOff").onclick=()=>{ C.setRotation(false); render(); }; };
   draw();
 }
+const g0=()=>C.G;
 function gamePlan(U){
   const t=C.tacOf(U), s=C.aiTactics(U), p=C.teamProfile(U);
   const opt={pace:[["slow","Slow"],["normal","Normal"],["fast","Fast"]],off:[["balanced","Balanced"],["inside","Attack inside"],["three","Bomb threes"]],def:[["man","Man"],["zone","Zone"],["press","Full-court press"]],reb:[["balanced","Balanced"],["crash","Crash the glass"],["getback","Get back"]]};
   const lab={pace:"Pace",off:"Offense",def:"Defense",reb:"Boards"};
   return `<h3>Game plan</h3><p class="small muted">Your staff suggests: ${esc(Object.keys(lab).map(k=>opt[k].find(o=>o[0]===s[k])[1]).join(", "))}. Slowing down cuts the number of possessions, which helps an underdog. Threes and zone, inside and man, and pressing weak ball handlers pay off when they fit your roster. The press and a fast pace tire players faster. Rotation shooting ${Math.round(p.three)} three, ${Math.round(p.close)} close, ${Math.round(p.handle)} handle, ${Math.round(p.perd)} perimeter D.</p>
+  ${g0().tac?`<p class="small"><button class="b sm" id="staffPlan">Use the staff plan</button> You're running your own plan.</p>`:`<p class="small muted">You're running the staff plan. Change anything below to take over.</p>`}
   <div class="grid g4">${Object.keys(lab).map(k=>`<div><div class="small muted">${lab[k]}</div><select data-tac="${k}">${opt[k].map(o=>`<option value="${o[0]}" ${t[k]===o[0]?"selected":""}>${o[1]}</option>`).join("")}</select></div>`).join("")}</div>`;
 }
 function rotEditor(){
@@ -285,7 +289,7 @@ function recruit(){
    <div class="card"><div class="hd">Commits · class rank</div><div class="big">${U.commits.length} · #${C.classRank(U.id)}</div><div class="small muted">Need: ${needs}</div></div></div>
    ${closed?`<div class="flag">${g.phase==="portal"?"Recruiting for the class of "+g.year+" opens when the season starts. Work the transfer portal first. You can still scout and plan ahead.":"Signing day has passed for this class. The next class opens when the new season starts."}</div>`:""}
    ${!active?`<div class="flag">The class of ${rYear} can't sign yet. You can scout, contact and call now to build interest that carries over. NIL offers and official visits open in ${rYear-1}-${String(rYear).slice(2)}.</div>`:""}
-   <div class="flag"><label><input type="checkbox" id="autoRec" ${g.autoRec?"checked":""}> Staff auto-recruiting</label>: your staff recruits high school players for you the way every other school does, and signs leftover transfers for open spots when the portal closes. Anyone you put on your board (by scouting, contacting, calling, visiting or offering) is yours to handle.</div>
+   <div class="flag"><label><input type="checkbox" id="autoRec" ${g.autoRec?"checked":""}> Staff auto-recruiting</label>: your staff recruits high school players for you the way every other school does. In the transfer portal it starts bidding in round 2 for open spots you haven't filled with your own offers (marked "staff"; pull one and they leave him alone), and signs leftover transfers when the portal closes. Anyone you put on your board (by scouting, contacting, calling, visiting or offering) is yours to handle.</div>
    <div class="row" style="margin:12px 0"><select id="rs"><option value="open">Not signed</option><option value="all">Everyone</option><option value="board">My board</option></select>
    <select id="rp"><option value="">All positions</option>${["PG","SG","SF","PF","C"].map(p=>`<option ${rFilter.pos===p?"selected":""}>${p}</option>`).join("")}</select>
    <input id="rq" placeholder="Search recruits" value="${esc(rFilter.q)}"><span class="small muted">${list.length} recruits${list.length>150?", showing 150":""}</span></div>
@@ -326,7 +330,7 @@ function portal(){
   const signed=Object.values(g.players).filter(P=>P.userSigned&&P.tid===g.user&&g.phase==="portal");
   const pri=P=>(P.pp||[]).map((k,i)=>`<div class="small" style="white-space:nowrap">${i===0?"<b>"+C.PPRI[k]+"</b>":C.PPRI[k]}</div>`).join("");
   const standing=P=>{ const b=C.portalBoard(P); if(!b.length) return '<span class="small muted">No offers yet</span>';
-    return b.slice(0,3).map((x,i)=>`<div class="small" style="white-space:nowrap">${i+1}. ${chip(x.tid)} ${x.tid===g.user?"<b>You</b>":esc(g.teams[x.tid].sh)} ${C.money(x.amt)} <span class="meter" style="width:46px;display:inline-block"><i style="width:${Math.round(x.share*100)}%"></i></span> ${Math.round(x.share*100)}%</div>`).join("")
+    return b.slice(0,3).map((x,i)=>`<div class="small" style="white-space:nowrap">${i+1}. ${chip(x.tid)} ${x.tid===g.user?"<b>You</b>"+(P.staff&&P.staff[g.user]?" (staff)":""):esc(g.teams[x.tid].sh)} ${C.money(x.amt)} <span class="meter" style="width:46px;display:inline-block"><i style="width:${Math.round(x.share*100)}%"></i></span> ${Math.round(x.share*100)}%</div>`).join("")
       +(b.length>3?`<div class="small muted">+${b.length-3} more${b.slice(3).some(x=>x.tid===g.user)?" (incl. you, No. "+(b.findIndex(x=>x.tid===g.user)+1)+")":""}</div>`:""); };
   V().innerHTML=`<h2>Transfer portal${live?` <span class="muted" style="font-size:18px">Round ${rd} of ${C.PROUNDS} · ${C.PDATES[rd-1]}</span>`:""}</h2>
   ${!live?'<p class="muted">The portal opens after the NBA Draft. Players with low minutes or low NIL pay are the most likely to leave.</p>':`<div class="grid g4">
@@ -339,7 +343,7 @@ function portal(){
   <div class="tw"><table class="t"><thead><tr><th>OVR</th><th>Player</th><th>POT</th><th>From</th><th class="n">Ask</th><th>Wants most</th><th>Fit with you</th><th>Top offers</th><th></th></tr></thead><tbody>${list.slice(0,250).map(P=>{ const last=P.car.length?P.car[P.car.length-1]:null; const mine=P.bids&&P.bids[g.user];
     const lv=x=>C.letter(x);
     const fit=`<div class="small" style="white-space:nowrap">Scheme ${lv(C.schemeFit(U,P))}</div><div class="small" style="white-space:nowrap">Minutes ${lv(C.pPlay(U,P))}</div><div class="small" style="white-space:nowrap">Home ${lv(C.homeFit(U,{st:(P.home||"").slice(-2)}))}</div>`;
-    return `<tr><td>${ovrc(P.ovr)}</td><td>${plink(P)}<div class="small muted">${P.pos} · ${P.cls} · ${last&&last.gp?(last.pts/last.gp).toFixed(1)+" ppg · ":""}${esc(P.home||"")}</div></td><td>${potCell(P,true)}</td><td>${chip(P.from)}</td><td class="n">${C.money(P.ask||0)}</td><td>${pri(P)}</td><td>${fit}</td><td>${standing(P)}</td><td>${live?`<button class="b sm red" data-po="${P.id}">${mine?"Raise":"Offer"}</button>${mine?` <button class="b sm" data-pull="${P.id}">Pull</button>`:""}${mine&&!(P.vis&&P.vis[g.user])&&C.prd>=1&&g.pvis>0?` <button class="b sm" data-pvis="${P.id}">Visit</button>`:""}${P.vis&&P.vis[g.user]?' <span class="small">Visited</span>':""}`:""}</td></tr>`; }).join("")||'<tr><td colspan="9" class="muted">Nobody here.</td></tr>'}</tbody></table></div>`;
+    return `<tr><td>${ovrc(P.ovr)}</td><td>${plink(P)}<div class="small muted">${P.pos} · ${P.cls} · ${last&&last.gp?(last.pts/last.gp).toFixed(1)+" ppg · ":""}${esc(P.home||"")}</div></td><td>${potCell(P,true)}</td><td>${P.from?chip(P.from):`<span class="small">${esc(P.lvl||"")}</span>`}</td><td class="n">${C.money(P.ask||0)}</td><td>${pri(P)}</td><td>${fit}</td><td>${standing(P)}</td><td>${live?`<button class="b sm red" data-po="${P.id}">${mine?"Raise":"Offer"}</button>${mine?` <button class="b sm" data-pull="${P.id}">Pull</button>`:""}${mine&&!(P.vis&&P.vis[g.user])&&C.prd>=1&&g.pvis>0?` <button class="b sm" data-pvis="${P.id}">Visit</button>`:""}${P.vis&&P.vis[g.user]?' <span class="small">Visited</span>':""}`:""}</td></tr>`; }).join("")||'<tr><td colspan="9" class="muted">Nobody here.</td></tr>'}</tbody></table></div>`;
   V().querySelectorAll("[data-pf]").forEach(b=>b.onclick=()=>{ pFilter=b.dataset.pf; render(); });
   V().querySelectorAll("[data-pvis]").forEach(b=>b.onclick=()=>{ toast(C.portalVisit(b.dataset.pvis)); C.save(); render(); });
   V().querySelectorAll("[data-pull]").forEach(b=>b.onclick=()=>{ toast(C.portalBid(b.dataset.pull,0)); C.save(); render(); });
@@ -479,7 +483,8 @@ function hist(){
   <p><b>Recruits:</b> ESPN's 2027 top 100, 2028 top 60 and 2029 top 25 as of ${D.pulled}, with our own ratings. The rest of each class, and the class of 2030, is generated.</p>
   <p><b>Ideas borrowed from EA Sports College Football 26 and 27:</b> recruit stages and verbal flips, dealbreakers and program grades, dynamic dev traits, wear and tear, practice plans, athletic director goals, job security and the coaching carousel.</p>
   <p><b>Ideas borrowed from older college basketball games:</b> Career Legacy, JUCO and international recruiting, and a home crowd that matters (College Hoops 2K8); coach challenges (NCAA March Madness 08); player retention and decision-day reveals (Draft Day Sports: College Basketball).</p>
-  <p><b>Difficulty:</b> Easy and Hard change only your program: recruiting pull, transfer pull, NIL budget, recruiting points, AD patience, player growth and retention, and a small edge in your games (+2.5 points on Easy, -2 on Hard). The other 364 schools play the same game on every level, so the national results stay realistic.</p>
+  <p><b>Difficulty:</b> Easy and Hard change only your program: recruiting pull, transfer pull, NIL budget, recruiting points, AD patience, player growth and retention, and a small edge in your games (about +2 points on Easy, -2.5 on Hard). The other 364 schools play the same game on every level, so the national results stay realistic. Backtested over 300+ simulated seasons at seven schools from Kentucky to Chicago State, with your staff running the program: Medium matches how the computer does with the same school, Easy wins about 3 more games a season, Hard about 2 to 3 fewer. AD goals are set against what your roster should do on your schedule, so a normal year meets about half of them.</p>
+  <p><b>Backtests against real results:</b> on the 2,228 Division I games played this season through Dec 22, the game's model wins and loses at the same rates as the real teams (home teams 74.5% vs 74.2% real, one-possession and blowout rates within a point or two). Across full simulated seasons: about 6% of games go to overtime (about 6% in real life since 1993, per ESPN), No. 1 seeds win about 40% of conference tournaments (41% since 2010), the national champion wins about 85-90% of its games, about a third of players enter the transfer portal each spring (35-40% in 2025 and 2026), and statistical leaders land near real ones (about 26 ppg, 12 rpg, 8 apg, 3 spg, 3.5 bpg).</p>
   <p><b>Calendar:</b> 2026-27 game dates are ESPN's. Postseason dates follow the NCAA's 2027 schedule (Selection Sunday March 14, Opening Round March 16-17, Final Four April 3 and 5 in Detroit); later years use the same weekdays. The transfer portal runs on the NCAA's 15-day window that opens the day after the title game, with its three-day dead period.</p>
   <p><b>NBA GM link:</b> each simulated NBA Draft is saved in your browser, and NBA GM uses that class when its season reaches the same draft. 2027 uses the Gar's Scouting Report big board in both games.</p>
   <p><b>Prestige, facilities, coach ratings:</b> our estimates. National title counts are hand entered through Michigan's 2026 title.</p></div>`;
@@ -509,7 +514,7 @@ function boxModal(id){
   const side=(tid,rows,pts)=>{ const T=g.teams[tid]; const tot=rows.reduce((a,r)=>r.map((v,i)=>i<5?0:(a[i]||0)+v),[]);
     return `<h3>${chip(tid)} ${esc(T?T.sh:"")} ${pts}</h3><div class="tw"><table class="t"><thead><tr><th>Player</th><th>Pos</th><th class="n">MIN</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th><th class="n">STL</th><th class="n">BLK</th><th class="n">TO</th><th class="n">FG</th><th class="n">3PT</th><th class="n">FT</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${g.players[r[0]]?plink(g.players[r[0]]):esc(r[1])}${r[3]?"":' <span class="muted small">bench</span>'}</td><td>${r[2]}</td><td class="n">${r[4]}</td><td class="n"><b>${r[5]}</b></td><td class="n">${r[6]}</td><td class="n">${r[7]}</td><td class="n">${r[8]}</td><td class="n">${r[9]}</td><td class="n">${r[10]}</td><td class="n">${r[11]}-${r[12]}</td><td class="n">${r[13]}-${r[14]}</td><td class="n">${r[15]}-${r[16]}</td></tr>`).join("")}
     <tr style="font-weight:700"><td>Team</td><td></td><td></td><td class="n">${tot[5]||0}</td><td class="n">${tot[6]||0}</td><td class="n">${tot[7]||0}</td><td class="n">${tot[8]||0}</td><td class="n">${tot[9]||0}</td><td class="n">${tot[10]||0}</td><td class="n">${tot[11]||0}-${tot[12]||0}</td><td class="n">${tot[13]||0}-${tot[14]||0}</td><td class="n">${tot[15]||0}-${tot[16]||0}</td></tr></tbody></table></div>`; };
-  modal(`<div class="kick">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div><button class="b sm" id="bxReplay" style="float:right;margin-right:80px">Watch replay</button><h2>${esc(g.teams[b.a]?g.teams[b.a].sh:"")} ${b.as} ${(b.nt!=null?b.nt:b.tag)?"vs":"at"} ${esc(g.teams[b.h]?g.teams[b.h].sh:"")} ${b.hs}</h2>${side(b.a,b.pa,b.as)}${side(b.h,b.ph,b.hs)}`);
+  modal(`<div class="kick">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div><button class="b sm" id="bxReplay" style="float:right;margin-right:80px">Watch replay</button><h2>${esc(g.teams[b.a]?g.teams[b.a].sh:"")} ${b.as} ${(b.nt!=null?b.nt:b.tag)?"vs":"at"} ${esc(g.teams[b.h]?g.teams[b.h].sh:"")} ${b.hs}${otTag(id)}</h2>${side(b.a,b.pa,b.as)}${side(b.h,b.ph,b.hs)}`);
   const rb=document.querySelector(".modal:last-child #bxReplay"); if(rb) rb.onclick=()=>{ rb.closest(".modal").remove(); liveView(id); };
 }
 function teamModal(id){
@@ -554,21 +559,38 @@ function seeded(str){ let h=1779033703^str.length; for(let i=0;i<str.length;i++)
 function buildPBP(id){
   const g=G(), b=(g.box||{})[id]; if(!b) return null;
   const R=seeded(String(id)); const last=n=>{ const p=String(n).split(" "); return p.length>1?p.slice(1).join(" "):n; };
-  const sides=[["a",b.a,b.pa],["h",b.h,b.ph]];
+  const ot=b.ot||0, per=b.per||[[b.hs,b.as]], D=2400+300*ot;
+  const sides=[["a",b.a,b.pa,1],["h",b.h,b.ph,0]];
   const ev=[];
-  for(const [k,tid,rows] of sides){
+  // exact subset of scoring plays that adds up to a period's points (small dynamic program, random order for variety)
+  const pickExact=(items,target)=>{
+    const idx=items.map((_,i)=>i); for(let j=idx.length-1;j>0;j--){ const x=Math.floor(R()*(j+1)); [idx[j],idx[x]]=[idx[x],idx[j]]; }
+    const reach=new Array(target+1).fill(null); reach[0]=[];
+    for(const i of idx){ const v=items[i].pts; for(let s2=target; s2>=v; s2--) if(!reach[s2]&&reach[s2-v]) reach[s2]=reach[s2-v].concat(i); }
+    return reach[target];
+  };
+  for(const [k,tid,rows,col] of sides){
     const poss=[];
     rows.forEach((r,i)=>{ const tov=r[10], fgm=r[11], fga=r[12], tpm=r[13], tpa=r[14], ftm=r[15], fta=r[16];
-      for(let j=0;j<tpm;j++) poss.push({t:"3m",i}); for(let j=0;j<tpa-tpm;j++) poss.push({t:"3x",i});
-      for(let j=0;j<fgm-tpm;j++) poss.push({t:"2m",i}); for(let j=0;j<(fga-fgm)-(tpa-tpm);j++) poss.push({t:"2x",i});
-      for(let j=0;j<tov;j++) poss.push({t:"to",i});
-      let made=ftm, att=fta; while(att>0){ const n2=att>=2?2:1; const m=Math.min(made,n2, Math.round(made/att*n2+ (R()-0.5)*0.6)); const mm=Math.max(0,Math.min(n2,m)); poss.push({t:"ft",i,n:n2,m:mm}); made-=mm; att-=n2; }
-      if(made>0){ const f=poss.filter(p=>p.t==="ft"&&p.i===i&&p.m<p.n); for(const p of f){ while(made>0&&p.m<p.n){ p.m++; made--; } } }
+      for(let j=0;j<tpm;j++) poss.push({t:"3m",i,pts:3}); for(let j=0;j<tpa-tpm;j++) poss.push({t:"3x",i,pts:0});
+      for(let j=0;j<fgm-tpm;j++) poss.push({t:"2m",i,pts:2}); for(let j=0;j<(fga-fgm)-(tpa-tpm);j++) poss.push({t:"2x",i,pts:0});
+      for(let j=0;j<tov;j++) poss.push({t:"to",i,pts:0});
+      let made=ftm, att=fta; while(att>0){ const n2=att>=2?2:1; const mm=Math.max(0,Math.min(n2,made,Math.round(made/att*n2+(R()-0.5)*0.6))); poss.push({t:"ft",i,n:n2,m:mm,pts:mm}); made-=mm; att-=n2; }
+      if(made>0){ for(const p of poss.filter(p=>p.t==="ft"&&p.i===i&&p.m<p.n)){ while(made>0&&p.m<p.n){ p.m++; p.pts++; made--; } } }
     });
-    for(let j=poss.length-1;j>0;j--){ const x=Math.floor(R()*(j+1)); [poss[j],poss[x]]=[poss[x],poss[j]]; }
-    // a few scoring runs: nudge some makes earlier or later so the game breathes
-    poss.forEach((p,j)=>{ p.time=Math.min(2399,Math.max(1,((j+R()*0.9)/poss.length)*2400)); p.side=k; p.tid=tid; p.rows=rows; });
-    ev.push(...poss);
+    // overtime periods take plays whose points match each period exactly; everything else is regulation
+    let pool=poss.slice(); const periodOf=new Map();
+    for(let j=ot;j>=1;j--){
+      const target=per[j][col]; const scoring=pool.filter(p=>p.pts>0);
+      const pickI=target>0?pickExact(scoring,target):[]; const chosen=new Set((pickI||[]).map(i=>scoring[i]));
+      const misc=pool.filter(p=>p.pts===0); const nm=Math.max(1,Math.round(misc.length*0.1));
+      for(let q=0;q<nm&&misc.length;q++) chosen.add(misc.splice(Math.floor(R()*misc.length),1)[0]);
+      chosen.forEach(p=>periodOf.set(p,j)); pool=pool.filter(p=>!chosen.has(p));
+    }
+    const byPeriod=[pool]; for(let j=1;j<=ot;j++) byPeriod.push(poss.filter(p=>periodOf.get(p)===j));
+    byPeriod.forEach((L,j)=>{ for(let q=L.length-1;q>0;q--){ const x=Math.floor(R()*(q+1)); [L[q],L[x]]=[L[x],L[q]]; }
+      const t0=j===0?0:2400+300*(j-1), len=j===0?2400:300;
+      L.forEach((p,q)=>{ p.time=Math.min(t0+len-0.5,Math.max(t0+0.5,t0+((q+R()*0.9)/L.length)*len)); p.side=k; p.tid=tid; p.rows=rows; }); ev.push(...L); });
   }
   ev.sort((x,y)=>x.time-y.time);
   const rem={}; for(const [k,,rows] of sides) rem[k]={ast:rows.map(r=>r[7]), reb:rows.map(r=>r[6]), stl:rows.map(r=>r[8]), blk:rows.map(r=>r[9])};
@@ -586,48 +608,53 @@ function buildPBP(id){
     if(me==="h") hs+=pts; else as+=pts;
     out.push({time:e.time, side:me, i:e.i, pts, t:e.t, txt, hs, as});
   }
-  return {b, ev:out};
+  return {b, ev:out, D, ot};
 }
+/* game clock: two 20-minute halves, then 5-minute overtimes */
+function clock(t){ if(t<1200) return ["1st",1200-t]; if(t<2400) return ["2nd",2400-t]; const j=Math.floor((t-2400)/300)+1; return [j>1?j+"OT":"OT", 300-((t-2400)%300)]; }
+function clockTxt(t){ const [p,r]=clock(Math.min(t,2400+299.99*9)); const c=Math.max(0,r); return p+" "+Math.floor(c/60)+":"+String(Math.floor(c%60)).padStart(2,"0"); }
 let liveTimer=null;
 function liveView(id){
   const g=G(), P=buildPBP(id); if(!P){ toast("No box score for that game."); return; }
-  const b=P.b, TA=g.teams[b.a], TH=g.teams[b.h];
+  const b=P.b, TA=g.teams[b.a], TH=g.teams[b.h], D=P.D;
   modal(`<div class="kick" id="lvTag">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div>
    <div class="lvbug"><div class="lvt">${chip(b.a)} <span class="lvn">${esc(TA.sh)}</span> <span class="lvs" id="lvA">0</span></div><div class="lvc"><div id="lvClock">1st 20:00</div><div class="small muted" id="lvState">1st half</div></div><div class="lvt" style="justify-content:flex-end"><span class="lvs" id="lvH">0</span> <span class="lvn">${esc(TH.sh)}</span> ${chip(b.h)}</div></div>
    <div class="small" style="margin:4px 0 2px">Win probability</div><div class="lvwp"><i id="lvWP" style="background:${tcol(TA)}"></i><b style="background:${tcol(TH)}"></b></div><div class="row small" style="justify-content:space-between"><span id="lvWPa"></span><span id="lvWPh"></span></div>
    <div class="row" style="gap:6px;margin:10px 0"><button class="b sm red" id="lvPlay">Pause</button><button class="b sm" data-sp="1">1x</button><button class="b sm" data-sp="3">3x</button><button class="b sm" data-sp="8">8x</button><button class="b sm" id="lvEnd">Skip to final</button><button class="b sm" id="lvBox" style="display:none">Box score</button></div>
    <div class="grid g2"><div><h3>Play by play</h3><div id="lvFeed" class="lvfeed"></div></div><div><h3>Leaders</h3><div id="lvLead"></div><h3>Team stats</h3><div id="lvStats"></div></div></div>`);
   const m=document.querySelector(".modal:last-child"); const box=m.querySelector(".box"); box.style.maxWidth="980px";
-  let t=0, k=0, sp=1, paused=false, half=false; const N=P.ev.length;
+  let t=0, k=0, sp=1, paused=false; const stops=[1200]; for(let j=0;j<P.ot;j++) stops.push(2400+300*j); const done=new Set(); const N=P.ev.length;
   const neutral = b.nt!=null ? !!b.nt : !!b.tag;
   const pre = neutral ? 0 : C.homeEdge(TH);
   const Phi=x=>1/(1+Math.exp(-1.702*x));
-  const stats={a:{}, h:{}};
   const draw=()=>{
     const e=k>0?P.ev[k-1]:{hs:0,as:0};
     m.querySelector("#lvA").textContent=e.as; m.querySelector("#lvH").textContent=e.hs;
-    const left=Math.max(0,2400-t), hf=t<1200?"1st":"2nd", cl=Math.max(0,(t<1200?1200-t:2400-t)); const mm=Math.floor(cl/60), ss=Math.floor(cl%60);
-    m.querySelector("#lvClock").textContent=k>=N?"Final":hf+" "+mm+":"+String(ss).padStart(2,"0");
-    const r=left/2400, sd=11*Math.sqrt(r)+0.05; const p=k>=N?(e.hs>e.as?1:0):Phi((e.hs-e.as+pre*r)/sd);
+    m.querySelector("#lvClock").textContent=k>=N&&t>=D?"Final"+(P.ot?(P.ot>1?" ("+P.ot+"OT)":" (OT)"):""):clockTxt(t);
+    const end=t<2400?2400:2400+300*(Math.floor((t-2400)/300)+1); const left=Math.max(0,end-t), r=left/2400, sd=11*Math.sqrt(r)+0.05;
+    const p=(k>=N&&t>=D)?(e.hs>e.as?1:0):Phi((e.hs-e.as+pre*r)/sd);
     m.querySelector("#lvWP").style.width=Math.round((1-p)*100)+"%"; m.querySelector("#lvWPa").textContent=TA.sh+" "+Math.round((1-p)*100)+"%"; m.querySelector("#lvWPh").textContent=TH.sh+" "+Math.round(p*100)+"%";
-    const feed=P.ev.slice(Math.max(0,k-14),k).reverse().map(x=>{ const T=x.side==="h"?TH:TA; const c2=Math.max(0,(x.time<1200?1200-x.time:2400-x.time)); return `<div class="lvrow${x.pts?" sc":""}"><span class="small muted">${x.time<1200?"1st":"2nd"} ${Math.floor(c2/60)}:${String(Math.floor(c2%60)).padStart(2,"0")}</span> ${chip(T.id)} ${esc(x.txt)}${x.pts?` <b>${x.as}-${x.hs}</b>`:""}</div>`; }).join("");
+    const feed=P.ev.slice(Math.max(0,k-14),k).reverse().map(x=>{ const T=x.side==="h"?TH:TA; return `<div class="lvrow${x.pts?" sc":""}"><span class="small muted">${clockTxt(x.time)}</span> ${chip(T.id)} ${esc(x.txt)}${x.pts?` <b>${x.as}-${x.hs}</b>`:""}</div>`; }).join("");
     m.querySelector("#lvFeed").innerHTML=feed||'<div class="muted small">Tip-off.</div>';
-    // running leaders and team stats from the plays shown so far
     const S={a:{pts:{},fgm:0,fga:0,tpm:0,tpa:0,to:0},h:{pts:{},fgm:0,fga:0,tpm:0,tpa:0,to:0}};
     for(let j=0;j<k;j++){ const x=P.ev[j], s=S[x.side]; if(x.pts) s.pts[x.i]=(s.pts[x.i]||0)+x.pts; if(x.t==="3m"||x.t==="2m"){ s.fgm++; s.fga++; } if(x.t==="3x"||x.t==="2x") s.fga++; if(x.t==="3m"){ s.tpm++; s.tpa++; } if(x.t==="3x") s.tpa++; if(x.t==="to") s.to++; }
     const lead=(sd2,rows,T)=>{ const L=Object.entries(S[sd2].pts).sort((x,y)=>y[1]-x[1]).slice(0,3); return `<div class="small" style="margin-bottom:6px">${chip(T.id)} ${L.map(([i,v])=>esc(rows[i][1])+" "+v).join(" · ")||"-"}</div>`; };
     m.querySelector("#lvLead").innerHTML=lead("a",b.pa,TA)+lead("h",b.ph,TH);
     const row=(l,f)=>`<tr><td>${l}</td><td class="n">${f(S.a)}</td><td class="n">${f(S.h)}</td></tr>`;
     m.querySelector("#lvStats").innerHTML=`<table class="t"><thead><tr><th></th><th class="n">${esc(TA.ab)}</th><th class="n">${esc(TH.ab)}</th></tr></thead><tbody>${row("FG",s=>s.fgm+"-"+s.fga)}${row("3PT",s=>s.tpm+"-"+s.tpa)}${row("Turnovers",s=>s.to)}</tbody></table>`;
-    if(k>=N){ m.querySelector("#lvState").textContent=(e.hs>e.as?TH.sh:TA.sh)+" wins"; m.querySelector("#lvBox").style.display=""; m.querySelector("#lvPlay").style.display="none"; }
+    if(k>=N&&t>=D){ m.querySelector("#lvState").textContent=(e.hs>e.as?TH.sh:TA.sh)+" wins"; m.querySelector("#lvBox").style.display=""; m.querySelector("#lvPlay").style.display="none"; }
   };
   const stop=()=>{ if(liveTimer){ clearInterval(liveTimer); liveTimer=null; } };
-  const tick=()=>{ if(paused) return; t+=2*sp; if(!half && t>=1200){ t=1200; half=true; paused=true; m.querySelector("#lvState").textContent="Halftime"; m.querySelector("#lvPlay").textContent="Start 2nd half"; }
-    while(k<N && P.ev[k].time<=t) k++; if(t>=2400){ k=N; stop(); } draw(); };
-  m.querySelector("#lvPlay").onclick=()=>{ paused=!paused; m.querySelector("#lvPlay").textContent=paused?"Resume":"Pause"; if(!paused) m.querySelector("#lvState").textContent=t>=1200?"2nd half":"1st half"; };
+  const tick=()=>{ if(paused) return; t+=2*sp;
+    for(const s0 of stops){ if(!done.has(s0) && t>=s0){ t=s0; done.add(s0); paused=true;
+      const e=k>0?P.ev[k-1]:{hs:0,as:0}; while(k<N && P.ev[k].time<=t) k++;
+      m.querySelector("#lvState").textContent = s0===1200 ? "Halftime" : s0===2400 ? "Tied at the end of regulation" : "Tied after overtime";
+      m.querySelector("#lvPlay").textContent = s0===1200 ? "Start 2nd half" : "Start overtime"; draw(); return; } }
+    while(k<N && P.ev[k].time<=t) k++; if(t>=D){ t=D; k=N; stop(); } draw(); };
+  m.querySelector("#lvPlay").onclick=()=>{ paused=!paused; m.querySelector("#lvPlay").textContent=paused?"Resume":"Pause"; if(!paused) m.querySelector("#lvState").textContent=t>=2400?"Overtime":t>=1200?"2nd half":"1st half"; };
   m.querySelectorAll("[data-sp]").forEach(x=>x.onclick=()=>{ sp=+x.dataset.sp; m.querySelectorAll("[data-sp]").forEach(y=>y.classList.toggle("red",y===x)); });
   m.querySelector("[data-sp='1']").classList.add("red");
-  m.querySelector("#lvEnd").onclick=()=>{ t=2400; k=N; stop(); draw(); };
+  m.querySelector("#lvEnd").onclick=()=>{ t=D; k=N; stop(); draw(); };
   m.querySelector("#lvBox").onclick=()=>{ m.remove(); stop(); boxModal(id); };
   const close=()=>{ stop(); render(); };
   m.querySelector(".x").addEventListener("click",close); m.addEventListener("click",e=>{ if(e.target===m) close(); });
@@ -652,6 +679,6 @@ function recruitHist(){
   $("#rBack").onclick=()=>{ rView="players"; recruit(); wire(); };
 }
 
-window.CBBUI={render, pickScreen, liveView};
+window.CBBUI={render, pickScreen, liveView, buildPBP};
 boot();
 })();

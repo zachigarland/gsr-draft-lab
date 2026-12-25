@@ -241,7 +241,7 @@ for line in open(os.path.join(HERE, "data", "recruits_2027.txt")):
         status = "signed" if flag == "S" else "committed"
     ft, inch = ht.split("-")
     rk = int(rk)
-    ovr = clamp(round(84 - 10 * math.log10(rk)), 64, 86)   # GFO rating from rank order, not ESPN's grade
+    ovr = clamp(round(88 - 8 * math.log10(rk)), 72, 88)   # GFO rating from rank order, not ESPN's grade (No. 1 about 88, No. 10 about 80, No. 100 about 72)
     recruits.append(dict(n=n, pos=pos, st=stt, h=int(ft) * 12 + int(inch), rk=rk, ovr=ovr, pot=clamp(ovr + 14 - rk // 25, 78, 97), t=tid, stat=status))
 
 future = {}
@@ -252,7 +252,7 @@ for yr, key in ((2028, "c2028"), (2029, "c2029")):
         rk, n, pos, stt, ht, sch = line.split("|")
         ft_, inch = (ht.split("-") + ["0"])[:2]
         rk = int(rk)
-        ovr = clamp(round(84 - 10 * math.log10(rk)), 64, 86)
+        ovr = clamp(round(88 - 8 * math.log10(rk)), 72, 88)
         L.append(dict(n=n, pos=pos if pos in ("PG", "SG", "SF", "PF", "C") else "SF", st=stt, h=int(ft_) * 12 + int(inch or 0), rk=rk, ovr=ovr, pot=clamp(ovr + 14 - rk // 25, 78, 97), t=None, stat="open"))
     future[yr] = L
 # ---- real program history (Sports Reference school index, Dec 23, 2026) and school state ----
