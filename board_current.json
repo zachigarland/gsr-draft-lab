@@ -678,6 +678,163 @@
  {
   "rank": 5,
   "tier": "A",
+  "name": "Motiejus Krivas",
+  "team": "Arizona",
+  "cls": "Sr",
+  "pos": "C",
+  "ht": "7'2\"",
+  "wt": "260",
+  "age": 22.6,
+  "espn": 6,
+  "br": 6,
+  "cbs": 6,
+  "ndr": 9,
+  "note": "Rock solid center. Rebounds, anchors the paint, efficient finisher, good free-throw shooter for a big. Very safe.",
+  "swing": "Not a run-and-jump athlete. Ceiling is a starting-caliber backup big.",
+  "boom": "Walker Kessler",
+  "proj": "Ryan Kalkbrenner",
+  "bust": "Alex Len",
+  "stats": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
+  "outlets": 9,
+  "consensus": 8.0,
+  "delta": 3.0,
+  "depth": "Starting C, senior. Only returning big with Awaka and Peat gone.",
+  "prev": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
+  "outlook": "Arizona Desert Swarm: anchor of the No. 2 KenPom defense on a Final Four team.",
+  "src": [
+   "https://www.azdesertswarm.com/basketball/79000/arizona-wildcats-mens-basketball-motiejus-krivas-return-2027-final-four-ncaa-tournament-big12-tommy-lloyd",
+   "https://espn.com/mens-college-basketball/story/_/id/48610808/motiejus-krivas-returning-arizona-final-four-run",
+   "tankathon.com/2027/mock_draft",
+   "hoopobsession.com/2027NBADraft.html"
+  ],
+  "tk": 9,
+  "ts": 0.638,
+  "usg": 17.9,
+  "bpm": 10.9,
+  "ho": 19,
+  "ws": "",
+  "prev_rank": 9,
+  "fs": 5,
+  "early": "ESPN through Dec 23: 21.3 pts, 10.6 reb, 2.8 ast, 2.8 blk, 71.7 FG%, 44.4% from three (4-9), 78.6 TS% (13 GP, 28.8 min). Career-high 30 on 10-13 vs Cal Poly. 16, 12 and 3 blocks at Auburn.",
+  "move": "Up 1 in the Dec 24 update.",
+  "sl": {
+   "g": 13,
+   "pts": 21.3,
+   "reb": 10.6,
+   "ast": 2.8,
+   "blk": 2.8,
+   "stl": 0.8,
+   "fg": 71.7,
+   "ft": 81.2,
+   "tp": 44.4,
+   "lg": "NCAA"
+  },
+  "sv": 5,
+  "tpm": 7,
+  "ret": false,
+  "adv": {
+   "g": 13,
+   "mp": 28.8,
+   "gsc": 21.9,
+   "tov": 2.8,
+   "ts": 78.6,
+   "efg": 73.2,
+   "tpar": 7.1,
+   "ftr": 88.2,
+   "ato": 1.03,
+   "tpa": 9,
+   "tpm": 4,
+   "fta": 112,
+   "p36pts": 26.6,
+   "p36reb": 13.2,
+   "p36ast": 3.6,
+   "p36stl": 1.1,
+   "p36blk": 3.5,
+   "p36to": 3.5
+  },
+  "sw": {
+   "all": [
+    [
+     "Scoring (pts per 36)",
+     100
+    ],
+    [
+     "True shooting %",
+     100
+    ],
+    [
+     "Rebounding (per 36)",
+     92
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     90
+    ],
+    [
+     "Blocks (per 36)",
+     89
+    ],
+    [
+     "Passing (ast per 36)",
+     84
+    ],
+    [
+     "Free throw %",
+     81
+    ],
+    [
+     "Assist to turnover",
+     58
+    ],
+    [
+     "Steals (per 36)",
+     45
+    ],
+    [
+     "3-point volume (3PA rate)",
+     26
+    ],
+    [
+     "Turnovers (per 36)",
+     3
+    ]
+   ],
+   "grp": "bigs",
+   "n": 63,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     100
+    ],
+    [
+     "True shooting %",
+     100
+    ],
+    [
+     "Rebounding (per 36)",
+     92
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     90
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     3
+    ],
+    [
+     "3-point volume (3PA rate)",
+     26
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 6,
+  "tier": "A",
   "name": "Alijah Arenas",
   "team": "USC",
   "cls": "So",
@@ -697,7 +854,7 @@
   "stats": "2025-26 (Fr.): 14.1 PPG, 2.9 RPG, 2.1 APG in 14 games after returning from a car accident and torn meniscus. Played through an ankle sprain late.",
   "outlets": 8,
   "consensus": 10.9,
-  "delta": 5.9,
+  "delta": 4.9,
   "depth": "Starting SG next to Rodney Rice in what USC fans expect to be a top Big Ten backcourt.",
   "prev": "2025-26 (Fr.): 14.1 PPG, 2.9 RPG, 2.1 APG in 14 games after returning from a car accident and torn meniscus. Played through an ankle sprain late.",
   "outlook": "All Trojans (SI): expect a major step forward and a pivotal role in USC's tournament push.",
@@ -837,163 +994,6 @@
     ],
     [
      "Free throw %",
-     26
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 6,
-  "tier": "A",
-  "name": "Motiejus Krivas",
-  "team": "Arizona",
-  "cls": "Sr",
-  "pos": "C",
-  "ht": "7'2\"",
-  "wt": "260",
-  "age": 22.6,
-  "espn": 6,
-  "br": 6,
-  "cbs": 6,
-  "ndr": 9,
-  "note": "Rock solid center. Rebounds, anchors the paint, efficient finisher, good free-throw shooter for a big. Very safe.",
-  "swing": "Not a run-and-jump athlete. Ceiling is a starting-caliber backup big.",
-  "boom": "Walker Kessler",
-  "proj": "Ryan Kalkbrenner",
-  "bust": "Alex Len",
-  "stats": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
-  "outlets": 9,
-  "consensus": 8.0,
-  "delta": 2.0,
-  "depth": "Starting C, senior. Only returning big with Awaka and Peat gone.",
-  "prev": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
-  "outlook": "Arizona Desert Swarm: anchor of the No. 2 KenPom defense on a Final Four team.",
-  "src": [
-   "https://www.azdesertswarm.com/basketball/79000/arizona-wildcats-mens-basketball-motiejus-krivas-return-2027-final-four-ncaa-tournament-big12-tommy-lloyd",
-   "https://espn.com/mens-college-basketball/story/_/id/48610808/motiejus-krivas-returning-arizona-final-four-run",
-   "tankathon.com/2027/mock_draft",
-   "hoopobsession.com/2027NBADraft.html"
-  ],
-  "tk": 9,
-  "ts": 0.638,
-  "usg": 17.9,
-  "bpm": 10.9,
-  "ho": 19,
-  "ws": "",
-  "prev_rank": 9,
-  "fs": 5,
-  "early": "ESPN through Dec 23: 21.3 pts, 10.6 reb, 2.8 ast, 2.8 blk, 71.7 FG%, 44.4% from three (4-9), 78.6 TS% (13 GP, 28.8 min). Career-high 30 on 10-13 vs Cal Poly. 16, 12 and 3 blocks at Auburn.",
-  "move": "Up 3 since Nov 18. Up 1 since the Dec 6 board (was No. 9). Up 2 in the Dec 22 update.",
-  "sl": {
-   "g": 13,
-   "pts": 21.3,
-   "reb": 10.6,
-   "ast": 2.8,
-   "blk": 2.8,
-   "stl": 0.8,
-   "fg": 71.7,
-   "ft": 81.2,
-   "tp": 44.4,
-   "lg": "NCAA"
-  },
-  "sv": 5,
-  "tpm": 7,
-  "ret": false,
-  "adv": {
-   "g": 13,
-   "mp": 28.8,
-   "gsc": 21.9,
-   "tov": 2.8,
-   "ts": 78.6,
-   "efg": 73.2,
-   "tpar": 7.1,
-   "ftr": 88.2,
-   "ato": 1.03,
-   "tpa": 9,
-   "tpm": 4,
-   "fta": 112,
-   "p36pts": 26.6,
-   "p36reb": 13.2,
-   "p36ast": 3.6,
-   "p36stl": 1.1,
-   "p36blk": 3.5,
-   "p36to": 3.5
-  },
-  "sw": {
-   "all": [
-    [
-     "Scoring (pts per 36)",
-     100
-    ],
-    [
-     "True shooting %",
-     100
-    ],
-    [
-     "Rebounding (per 36)",
-     92
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     90
-    ],
-    [
-     "Blocks (per 36)",
-     89
-    ],
-    [
-     "Passing (ast per 36)",
-     84
-    ],
-    [
-     "Free throw %",
-     81
-    ],
-    [
-     "Assist to turnover",
-     58
-    ],
-    [
-     "Steals (per 36)",
-     45
-    ],
-    [
-     "3-point volume (3PA rate)",
-     26
-    ],
-    [
-     "Turnovers (per 36)",
-     3
-    ]
-   ],
-   "grp": "bigs",
-   "n": 63,
-   "str": [
-    [
-     "Scoring (pts per 36)",
-     100
-    ],
-    [
-     "True shooting %",
-     100
-    ],
-    [
-     "Rebounding (per 36)",
-     92
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     90
-    ]
-   ],
-   "weak": [
-    [
-     "Turnovers (per 36)",
-     3
-    ],
-    [
-     "3-point volume (3PA rate)",
      26
     ]
    ],
@@ -10826,6 +10826,170 @@
  {
   "rank": 70,
   "tier": "F",
+  "name": "Jalen Haynes",
+  "team": "Southern Illinois",
+  "cls": "So",
+  "pos": "PG",
+  "ht": "6'4\"",
+  "wt": "190",
+  "age": 20.5,
+  "age_est": true,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "note": "6-4 sophomore point guard at Southern Illinois. A big scorer who creates and shoots it great from three.",
+  "swing": "Whether the scoring holds up against high-major size, likely after a transfer.",
+  "boom": "Alec Burks",
+  "proj": "Quentin Grimes",
+  "bust": "AJ Green",
+  "stats": "Sophomore. Stats above are his 2026-27 season.",
+  "outlets": 0,
+  "consensus": null,
+  "delta": null,
+  "depth": "Starting point guard.",
+  "prev": "",
+  "outlook": "Added in the Dec 13 update after KJ Scouting flagged him.",
+  "src": [
+   "https://x.com/KJScouting/status/2132281620690526402",
+   "https://www.espn.com/mens-college-basketball/player/_/id/5313875/jalen-haynes"
+  ],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 23: 23.0 pts, 3.2 reb, 5.0 ast, 0.2 blk, 47.8 FG%, 45.1% from three (32-71), 64.1 TS% (13 GP, 32.3 min). 34 points and 7-11 from three at Little Rock on Dec 12.",
+  "move": "Up 35 in the Dec 24 update.",
+  "sl": {
+   "g": 13,
+   "pts": 23.0,
+   "reb": 3.2,
+   "ast": 5.0,
+   "blk": 0.2,
+   "stl": 1.2,
+   "fg": 47.8,
+   "ft": 81.2,
+   "tp": 45.1,
+   "lg": "NCAA"
+  },
+  "sv": null,
+  "tpm": null,
+  "ret": true,
+  "adv": {
+   "g": 13,
+   "mp": 32.3,
+   "gsc": 17.4,
+   "tov": 3.2,
+   "ts": 64.1,
+   "efg": 56.5,
+   "tpar": 38.6,
+   "ftr": 60.9,
+   "ato": 1.59,
+   "tpa": 71,
+   "tpm": 32,
+   "fta": 112,
+   "p36pts": 25.6,
+   "p36reb": 3.5,
+   "p36ast": 5.6,
+   "p36stl": 1.4,
+   "p36blk": 0.3,
+   "p36to": 3.5
+  },
+  "sw": {
+   "all": [
+    [
+     "Getting to the line (FTA rate)",
+     97
+    ],
+    [
+     "Scoring (pts per 36)",
+     96
+    ],
+    [
+     "3-point %",
+     90
+    ],
+    [
+     "True shooting %",
+     80
+    ],
+    [
+     "Passing (ast per 36)",
+     67
+    ],
+    [
+     "Blocks (per 36)",
+     51
+    ],
+    [
+     "Free throw %",
+     50
+    ],
+    [
+     "3-point volume (3PA rate)",
+     42
+    ],
+    [
+     "Steals (per 36)",
+     33
+    ],
+    [
+     "Rebounding (per 36)",
+     23
+    ],
+    [
+     "Assist to turnover",
+     23
+    ],
+    [
+     "Turnovers (per 36)",
+     7
+    ]
+   ],
+   "grp": "guards",
+   "n": 70,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     97
+    ],
+    [
+     "Scoring (pts per 36)",
+     96
+    ],
+    [
+     "3-point %",
+     90
+    ],
+    [
+     "True shooting %",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     7
+    ],
+    [
+     "Assist to turnover",
+     23
+    ],
+    [
+     "Rebounding (per 36)",
+     23
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 71,
+  "tier": "F",
   "name": "Paul McNeil",
   "team": "NC State",
   "cls": "Jr",
@@ -10845,7 +11009,7 @@
   "stats": "2025-26 (So.): 13.8 PPG, 3.6 RPG, 0.8 APG, 43.3 FG%, 42.7 3P%, 82.4 FT% in 28.6 mpg. 26 pts vs Virginia in ACC tournament.",
   "outlets": 4,
   "consensus": 63.2,
-  "delta": -6.8,
+  "delta": -7.8,
   "depth": "Returning scorer for NC State. Data flag: 2026-27 role not confirmed by a fan-site projection.",
   "prev": "2025-26 (So.): 13.8 PPG, 3.6 RPG, 0.8 APG, 43.3 FG%, 42.7 3P%, 82.4 FT% in 28.6 mpg. 26 pts vs Virginia in ACC tournament.",
   "outlook": "B/R: shooting specialist. The numbers back it, 43% from three on real volume.",
@@ -10983,7 +11147,162 @@
   }
  },
  {
-  "rank": 71,
+  "rank": 72,
+  "tier": "F",
+  "name": "Ivan Juric",
+  "team": "Penn State",
+  "cls": "So",
+  "pos": "C",
+  "ht": "7'0\"",
+  "wt": "250",
+  "age": 20.6,
+  "age_est": true,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "note": "7-0 sophomore from Zagreb, Croatia. An efficient scorer and elite rebounder as Penn State's starting center.",
+  "swing": "Mobility in ball screens against Big Ten guards.",
+  "boom": "Jakob Poeltl",
+  "proj": "Perry Jones",
+  "bust": "Carson Cooper",
+  "stats": "Sophomore. Stats above are his 2026-27 season.",
+  "outlets": 0,
+  "consensus": null,
+  "delta": null,
+  "depth": "Starter.",
+  "prev": "Sophomore. Stats above are his 2026-27 season.",
+  "outlook": "Moved to the Watchlist on Dec 12. The production is real, and another year to add range and mobility should help his stock.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/player/_/id/5312025"
+  ],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": 43,
+  "fs": null,
+  "early": "ESPN through Dec 23: 14.8 pts, 11.4 reb, 2.0 ast, 0.6 blk, 58.0 FG%, 50.0% from three (7-14), 68.1 TS% (12 GP, 27.2 min).",
+  "move": "Up 18 in the Dec 24 update.",
+  "sl": {
+   "g": 12,
+   "pts": 14.8,
+   "reb": 11.4,
+   "ast": 2.0,
+   "blk": 0.6,
+   "stl": 0.8,
+   "fg": 58.0,
+   "ft": 71.1,
+   "tp": 50.0,
+   "lg": "NCAA"
+  },
+  "sv": null,
+  "tpm": null,
+  "ret": true,
+  "adv": {
+   "g": 12,
+   "mp": 27.2,
+   "gsc": 14.9,
+   "tov": 2.2,
+   "ts": 68.1,
+   "efg": 61.9,
+   "tpar": 15.9,
+   "ftr": 110.2,
+   "ato": 0.89,
+   "tpa": 14,
+   "tpm": 7,
+   "fta": 97,
+   "p36pts": 19.6,
+   "p36reb": 15.1,
+   "p36ast": 2.6,
+   "p36stl": 1.0,
+   "p36blk": 0.8,
+   "p36to": 3.0
+  },
+  "sw": {
+   "all": [
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Rebounding (per 36)",
+     97
+    ],
+    [
+     "Scoring (pts per 36)",
+     76
+    ],
+    [
+     "True shooting %",
+     73
+    ],
+    [
+     "Passing (ast per 36)",
+     66
+    ],
+    [
+     "Free throw %",
+     53
+    ],
+    [
+     "3-point volume (3PA rate)",
+     44
+    ],
+    [
+     "Assist to turnover",
+     40
+    ],
+    [
+     "Steals (per 36)",
+     39
+    ],
+    [
+     "Turnovers (per 36)",
+     21
+    ],
+    [
+     "Blocks (per 36)",
+     11
+    ]
+   ],
+   "grp": "bigs",
+   "n": 63,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Rebounding (per 36)",
+     97
+    ],
+    [
+     "Scoring (pts per 36)",
+     76
+    ],
+    [
+     "True shooting %",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     11
+    ],
+    [
+     "Turnovers (per 36)",
+     21
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 73,
   "tier": "F",
   "name": "John Mobley Jr.",
   "team": "Ohio State",
@@ -11005,7 +11324,7 @@
   "stats": "Junior. Stats above are his 2026-27 season.",
   "outlets": 1,
   "consensus": 73.0,
-  "delta": 2.0,
+  "delta": 0.0,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from Sam Vecenie's top 100.",
@@ -11146,7 +11465,7 @@
   }
  },
  {
-  "rank": 72,
+  "rank": 74,
   "tier": "F",
   "name": "J.P. Estrella",
   "team": "Michigan",
@@ -11168,7 +11487,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 1,
   "consensus": 69.0,
-  "delta": -3.0,
+  "delta": -5.0,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from Sam Vecenie's top 100.",
@@ -11305,7 +11624,7 @@
   }
  },
  {
-  "rank": 73,
+  "rank": 75,
   "tier": "F",
   "name": "Pavle Backo",
   "team": "KK Mega Basket",
@@ -11326,7 +11645,7 @@
   "stats": "2026 preseason (Mega Superbet): 22 pts vs Auburn, 18 pts vs FMP (led Mega both games). U19 ABA League Final Tournament MVP for the second straight year (19 PPG, 5 RPG, 2 APG). 2025-26: 12.7 PPG, 4.7 RPG, 1.2 APG, 1.2 BPG, 60.3 TS% over 32 games (Tankathon).",
   "outlets": 3,
   "consensus": 60.0,
-  "delta": -13.0,
+  "delta": -15.0,
   "depth": "Rotation big for Mega Superbet. Mega's ABA opener vs Cluj on Sept 27 was postponed with the rest of Round 1.",
   "prev": "2026 preseason (Mega Superbet): 22 pts vs Auburn, 18 pts vs FMP (led Mega both games). U19 ABA League Final Tournament MVP for the second straight year (19 PPG, 5 RPG, 2 APG). 2025-26: 12.7 PPG, 4.7 RPG, 1.2 APG, 1.2 BPG, 60.3 TS% over 32 games (Tankathon).",
   "outlook": "Tankathon big board: No. 66. Data flag: little top-level minutes, so the production is against youth and domestic competition.",
@@ -11366,7 +11685,7 @@
   "ret": true
  },
  {
-  "rank": 74,
+  "rank": 76,
   "tier": "F",
   "name": "Marcus Johnson",
   "team": "South Carolina",
@@ -11524,7 +11843,7 @@
   }
  },
  {
-  "rank": 75,
+  "rank": 77,
   "tier": "F",
   "name": "Lincoln Williams",
   "team": "Illinois",
@@ -11686,7 +12005,7 @@
   }
  },
  {
-  "rank": 76,
+  "rank": 78,
   "tier": "F",
   "name": "Jon Mekonnen",
   "team": "South Dakota State",
@@ -11890,7 +12209,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 77,
+  "rank": 79,
   "tier": "F",
   "early": "ESPN through Dec 23: 12.2 pts, 7.1 reb, 1.1 ast, 1.1 blk, 50.9 FG%, 41.0% from three (16-39), 63.3 TS% (14 GP, 27.6 min).",
   "sl": {
@@ -12010,7 +12329,7 @@
   }
  },
  {
-  "rank": 78,
+  "rank": 80,
   "tier": "F",
   "name": "Arafan Diane",
   "team": "Houston",
@@ -12031,7 +12350,7 @@
   "stats": "2025-26 (Iowa United Prep): season averages not published. McDonald's All-American. 13 pts, 17 reb, 2 blk in a four-overtime game vs Wasatch. No. 1 center nationally (On3, 247).",
   "outlets": 1,
   "consensus": 34.0,
-  "delta": -44.0,
+  "delta": -46.0,
   "depth": "Reserve C, limited minutes (CBS). Houston starts Delrecco Gillespie and JoJo Tugler at the 4 and 5. Slimmed down to handle Houston's coverages. Elite on the glass.",
   "prev": "2025-26 (Iowa United Prep): season averages not published. McDonald's All-American. 13 pts, 17 reb, 2 blk in a four-overtime game vs Wasatch. No. 1 center nationally (On3, 247).",
   "outlook": "B/R: enormous 7-0, 280 frame with passing flashes.",
@@ -12162,7 +12481,7 @@
   }
  },
  {
-  "rank": 79,
+  "rank": 81,
   "tier": "F",
   "name": "Mantas Juzenas",
   "team": "Saint Mary's",
@@ -12184,7 +12503,7 @@
   "stats": "Sophomore. Stats above are his 2026-27 season.",
   "outlets": 2,
   "consensus": 101.5,
-  "delta": 22.5,
+  "delta": 20.5,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -12349,7 +12668,7 @@
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "rank": 80,
+  "rank": 82,
   "tier": "F",
   "tk": 59,
   "ts": 0.571,
@@ -12358,7 +12677,7 @@
   "stats": "2025-26 (Texas Tech): 21.8 PPG, 10.8 RPG, 2.1 APG, 1.7 BPG, 31.3 USG%, 9.8 BPM (Tankathon).",
   "outlets": 3,
   "consensus": 59.7,
-  "delta": -20.3,
+  "delta": -22.3,
   "ho": 39,
   "ws": "7'1\"",
   "prev_rank": 97,
@@ -12381,7 +12700,7 @@
   "stats": "Started his career at Auburn before transferring to Alabama.",
   "outlets": 1,
   "consensus": 91.0,
-  "delta": 10.0,
+  "delta": 8.0,
   "prev": "",
   "src": [],
   "tk": null,
@@ -12421,7 +12740,7 @@
   "boom": "Seth Curry",
   "proj": "Toney Douglas",
   "bust": "Chasson Randle",
-  "rank": 81,
+  "rank": 83,
   "tier": "F",
   "adv": {
    "g": 11,
@@ -12532,7 +12851,7 @@
   }
  },
  {
-  "rank": 82,
+  "rank": 84,
   "tier": "F",
   "name": "Cheickh Niang",
   "team": "Trento (Italy)",
@@ -12553,7 +12872,7 @@
   "stats": "2026 U18 EuroBasket: 16.1 PPG, 3.3 RPG, 3.6 APG, All-Star Five, Italy finished second. 2025-26 LBA (Trento): 3.4 PPG, 1.7 RPG in 10.5 mpg, 31.6 FG%, 21.8 3P%.",
   "outlets": 6,
   "consensus": 40.8,
-  "delta": -41.2,
+  "delta": -43.2,
   "depth": "Backup guard at Trento under new coach Alessandro Rossi, with Toto Forray and Retin Obasohan ahead of him.",
   "prev": "2026 U18 EuroBasket: 16.1 PPG, 3.3 RPG, 3.6 APG, All-Star Five, Italy finished second. 2025-26 LBA (Trento): 3.4 PPG, 1.7 RPG in 10.5 mpg, 31.6 FG%, 21.8 3P%.",
   "outlook": "Two Way Hoops LBA preview: 'the most interesting long-term prospect already inside a Serie A rotation.' Called a primary ball-handler at 196 cm.",
@@ -12590,7 +12909,154 @@
   "ret": true
  },
  {
-  "rank": 83,
+  "rank": 85,
+  "tier": "F",
+  "name": "Larry Johnson",
+  "team": "McNeese",
+  "cls": "So",
+  "pos": "SG",
+  "ht": "6'4\"",
+  "wt": "",
+  "age": 20.5,
+  "age_est": true,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "note": "6-4 sophomore at McNeese. One of the top scorers in the country.",
+  "swing": "Shooting from three.",
+  "boom": "Cameron Payne",
+  "proj": "RJ Hunter",
+  "bust": "Joe Chealey",
+  "stats": "Sophomore. Stats above are his 2026-27 season.",
+  "outlets": 0,
+  "consensus": null,
+  "delta": null,
+  "depth": "Starter.",
+  "prev": "",
+  "outlook": "Added in the Dec 11 update from X scouting chatter.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/"
+  ],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 23: 26.7 pts, 3.6 reb, 4.1 ast, 0.0 blk, 47.9 FG%, 35.0% from three (21-60), 57.1 TS% (12 GP, 29.8 min).",
+  "move": "Up 15 in the Dec 24 update.",
+  "sl": {
+   "g": 12,
+   "pts": 26.7,
+   "reb": 3.6,
+   "ast": 4.1,
+   "blk": 0.0,
+   "stl": 1.9,
+   "fg": 47.9,
+   "ft": 77.0,
+   "tp": 35.0,
+   "lg": "NCAA"
+  },
+  "sv": null,
+  "tpm": null,
+  "ret": true,
+  "adv": {
+   "g": 12,
+   "mp": 29.8,
+   "gsc": 19.6,
+   "tov": 1.8,
+   "ts": 57.1,
+   "efg": 52.3,
+   "tpar": 24.8,
+   "ftr": 36.0,
+   "ato": 2.33,
+   "tpa": 60,
+   "tpm": 21,
+   "fta": 87,
+   "p36pts": 32.3,
+   "p36reb": 4.3,
+   "p36ast": 4.9,
+   "p36stl": 2.3,
+   "p36blk": 0.0,
+   "p36to": 2.1
+  },
+  "sw": {
+   "all": [
+    [
+     "Scoring (pts per 36)",
+     100
+    ],
+    [
+     "Steals (per 36)",
+     68
+    ],
+    [
+     "Turnovers (per 36)",
+     64
+    ],
+    [
+     "Assist to turnover",
+     62
+    ],
+    [
+     "Passing (ast per 36)",
+     51
+    ],
+    [
+     "Rebounding (per 36)",
+     42
+    ],
+    [
+     "3-point %",
+     41
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     41
+    ],
+    [
+     "True shooting %",
+     32
+    ],
+    [
+     "Free throw %",
+     32
+    ],
+    [
+     "3-point volume (3PA rate)",
+     10
+    ],
+    [
+     "Blocks (per 36)",
+     0
+    ]
+   ],
+   "grp": "guards",
+   "n": 70,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     100
+    ]
+   ],
+   "weak": [
+    [
+     "Blocks (per 36)",
+     0
+    ],
+    [
+     "3-point volume (3PA rate)",
+     10
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 86,
   "tier": "F",
   "name": "Jasiah Jervis",
   "team": "Michigan State",
@@ -12612,7 +13078,7 @@
   "stats": "Freshman. Stats above are his 2026-27 season.",
   "outlets": 1,
   "consensus": 97.0,
-  "delta": 14.0,
+  "delta": 11.0,
   "depth": "Bench guard.",
   "prev": "",
   "outlook": "Added in the Dec 12 update from the TPM consensus board.",
@@ -12748,7 +13214,7 @@
   }
  },
  {
-  "rank": 84,
+  "rank": 87,
   "tier": "F",
   "name": "Sayon Keita",
   "team": "North Carolina",
@@ -12769,7 +13235,7 @@
   "stats": "2025-26 FC Barcelona (U18, Spain): 9.0 PPG, 8.5 RPG, 2.5 BPG in 18 mpg. 7'1\", 205 with a reported 7'5\" to 7'7\" wingspan.",
   "outlets": 3,
   "consensus": 42.3,
-  "delta": -41.7,
+  "delta": -44.7,
   "depth": "Projected starting C. Cleared a visa hurdle. CBS lists Cameron Fens as a reserve and says Keita should start or be the first big off the bench.",
   "prev": "2025-26 FC Barcelona (U18, Spain): 9.0 PPG, 8.5 RPG, 2.5 BPG in 18 mpg. 7'1\", 205 with a reported 7'5\" to 7'7\" wingspan.",
   "outlook": "CBS: may be the better long-term option at center, how good he is as a freshman shapes UNC's ceiling.",
@@ -12912,7 +13378,7 @@
   "stats": "Previously at Tulsa and Memphis.",
   "outlets": 1,
   "consensus": 99.0,
-  "delta": 14.0,
+  "delta": 11.0,
   "prev": "",
   "src": [],
   "tk": null,
@@ -12952,7 +13418,7 @@
   "boom": "MarShon Brooks",
   "proj": "Javon Freeman-Liberty",
   "bust": "J.P. Macura",
-  "rank": 85,
+  "rank": 88,
   "tier": "F",
   "adv": {
    "g": 10,
@@ -13067,7 +13533,7 @@
   }
  },
  {
-  "rank": 86,
+  "rank": 89,
   "tier": "F",
   "name": "Baye Ndongo",
   "team": "Pittsburgh",
@@ -13089,7 +13555,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 2,
   "consensus": 83.5,
-  "delta": -2.5,
+  "delta": -5.5,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from X scouting chatter.",
@@ -13218,7 +13684,7 @@
   }
  },
  {
-  "rank": 87,
+  "rank": 90,
   "tier": "F",
   "name": "Klark Reithauser",
   "team": "Chalon (France)",
@@ -13239,7 +13705,7 @@
   "stats": "2025-26 (Chalon U21, France): 18.6 PPG, 7.0 RPG, 2.5 APG, 2.0 SPG, 1.5 TOV, 44.4 FG%, 37.4% from three (68-182), 74.4 FT% in 26 games (RealGM). About 57.6 TS% by my math.",
   "outlets": 3,
   "consensus": 53.7,
-  "delta": -33.3,
+  "delta": -36.3,
   "depth": "Out with a thigh hematoma since September. When healthy he is a young wing behind veterans on a Chalon team that is unbeaten at home. Grandison holds his roster spot until Dec 30.",
   "prev": "2025-26 French U21 (Espoirs ELITE), 26 GP: 18.6 pts, 7.0 reb, 2.5 ast, 2.0 stl, 44.4 FG%, 37.4% from three on 7.0 attempts, 74.4 FT%. Career high 37 at Boulazac (Apr 11, 2026). NextGen EuroLeague (Belgrade): 16.3 pts, 5.5 reb, 2 ast in about 20 minutes vs Efes, Zvezda, Maccabi and Partizan juniors, All-Star Five. Pro: 3 Jeep Elite games (3.1 min, 0 pts) and 1 French Cup game (6 pts, 2-4 from three). 2024-25: 4 U21 games, 3.3 pts. Played the 2025 U19 World Cup for Switzerland (1.0 steal a game) when the Swiss beat France in the Round of 16.",
   "outlook": "B/R No. 38 (Sept). Swiss outlets (watson.ch) call him the next Swiss player in line for the NBA after Sefolosha, Capela and Kyshawn George, all Chalon products. Picked Chalon's pro contract over NCAA interest that included BYU, Nebraska, Texas and South Carolina.",
@@ -13268,7 +13734,7 @@
   "ret": true
  },
  {
-  "rank": 88,
+  "rank": 91,
   "tier": "F",
   "name": "Lucas Toukam",
   "team": "Northern Arizona",
@@ -13422,7 +13888,7 @@
   }
  },
  {
-  "rank": 89,
+  "rank": 92,
   "tier": "F",
   "name": "Miikka Muurinen",
   "team": "Arkansas",
@@ -13443,7 +13909,7 @@
   "stats": "2025-26 Partizan: 8 ABA games, 4.1 PPG, 2.9 RPG in about 12 mpg, 42.4 FG%. 6 EuroLeague games (11 total minutes). 2026 Nike Hoop Summit: started, 10 pts, 8 reb, 2 stl.",
   "outlets": 4,
   "consensus": 45.8,
-  "delta": -43.2,
+  "delta": -46.2,
   "depth": "Cleared by the NCAA on Sept 24. Starting-caliber stretch four. Debut: Red-White scrimmage Oct 2, Pro Day Oct 4, exhibitions vs Gonzaga (Oct 24) and Memphis (Oct 28).",
   "prev": "2025-26 Partizan: 8 ABA games, 4.1 PPG, 2.9 RPG in about 12 mpg, 42.4 FG%. 6 EuroLeague games (11 total minutes). 2026 Nike Hoop Summit: started, 10 pts, 8 reb, 2 stl.",
   "outlook": "Hogs on SI: 7-0 stretch forward who can shoot, attack the rim, and switch 1 through 5. Brazile's production is the floor. Eligibility still pending per the article.",
@@ -13582,161 +14048,6 @@
   }
  },
  {
-  "rank": 90,
-  "tier": "F",
-  "name": "Ivan Juric",
-  "team": "Penn State",
-  "cls": "So",
-  "pos": "C",
-  "ht": "7'0\"",
-  "wt": "250",
-  "age": 20.6,
-  "age_est": true,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "7-0 sophomore from Zagreb, Croatia. An efficient scorer and elite rebounder as Penn State's starting center.",
-  "swing": "Mobility in ball screens against Big Ten guards.",
-  "boom": "Jakob Poeltl",
-  "proj": "Perry Jones",
-  "bust": "Carson Cooper",
-  "stats": "Sophomore. Stats above are his 2026-27 season.",
-  "outlets": 0,
-  "consensus": null,
-  "delta": null,
-  "depth": "Starter.",
-  "prev": "Sophomore. Stats above are his 2026-27 season.",
-  "outlook": "Moved to the Watchlist on Dec 12. The production is real, and another year to add range and mobility should help his stock.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/player/_/id/5312025"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": 43,
-  "fs": null,
-  "early": "ESPN through Dec 23: 14.8 pts, 11.4 reb, 2.0 ast, 0.6 blk, 58.0 FG%, 50.0% from three (7-14), 68.1 TS% (12 GP, 27.2 min).",
-  "move": "Down 39 since Nov 18. Down 31 since the Dec 6 board (was No. 43). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
-  "sl": {
-   "g": 12,
-   "pts": 14.8,
-   "reb": 11.4,
-   "ast": 2.0,
-   "blk": 0.6,
-   "stl": 0.8,
-   "fg": 58.0,
-   "ft": 71.1,
-   "tp": 50.0,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": null,
-  "ret": true,
-  "adv": {
-   "g": 12,
-   "mp": 27.2,
-   "gsc": 14.9,
-   "tov": 2.2,
-   "ts": 68.1,
-   "efg": 61.9,
-   "tpar": 15.9,
-   "ftr": 110.2,
-   "ato": 0.89,
-   "tpa": 14,
-   "tpm": 7,
-   "fta": 97,
-   "p36pts": 19.6,
-   "p36reb": 15.1,
-   "p36ast": 2.6,
-   "p36stl": 1.0,
-   "p36blk": 0.8,
-   "p36to": 3.0
-  },
-  "sw": {
-   "all": [
-    [
-     "Getting to the line (FTA rate)",
-     100
-    ],
-    [
-     "Rebounding (per 36)",
-     97
-    ],
-    [
-     "Scoring (pts per 36)",
-     76
-    ],
-    [
-     "True shooting %",
-     73
-    ],
-    [
-     "Passing (ast per 36)",
-     66
-    ],
-    [
-     "Free throw %",
-     53
-    ],
-    [
-     "3-point volume (3PA rate)",
-     44
-    ],
-    [
-     "Assist to turnover",
-     40
-    ],
-    [
-     "Steals (per 36)",
-     39
-    ],
-    [
-     "Turnovers (per 36)",
-     21
-    ],
-    [
-     "Blocks (per 36)",
-     11
-    ]
-   ],
-   "grp": "bigs",
-   "n": 63,
-   "str": [
-    [
-     "Getting to the line (FTA rate)",
-     100
-    ],
-    [
-     "Rebounding (per 36)",
-     97
-    ],
-    [
-     "Scoring (pts per 36)",
-     76
-    ],
-    [
-     "True shooting %",
-     73
-    ]
-   ],
-   "weak": [
-    [
-     "Blocks (per 36)",
-     11
-    ],
-    [
-     "Turnovers (per 36)",
-     21
-    ]
-   ],
-   "small": false
-  }
- },
- {
   "espn": null,
   "br": null,
   "cbs": null,
@@ -13775,7 +14086,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 91,
+  "rank": 93,
   "tier": "F",
   "early": "ESPN through Dec 23: 7.4 pts, 4.2 reb, 0.7 ast, 0.8 blk, 62.3 FG%, 41.2% from three (7-17), 66.7 TS% (13 GP, 20.6 min).",
   "sl": {
@@ -13903,7 +14214,7 @@
   }
  },
  {
-  "rank": 92,
+  "rank": 94,
   "tier": "F",
   "name": "Darius Ratliff",
   "team": "USC",
@@ -13925,7 +14236,7 @@
   "stats": "Freshman. Stats above are his 2026-27 season.",
   "outlets": 1,
   "consensus": 103.0,
-  "delta": 11.0,
+  "delta": 9.0,
   "depth": "Bench big.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -14058,7 +14369,7 @@
   }
  },
  {
-  "rank": 93,
+  "rank": 95,
   "tier": "F",
   "name": "Keyshawn Hall",
   "team": "St. John's",
@@ -14219,7 +14530,7 @@
   }
  },
  {
-  "rank": 94,
+  "rank": 96,
   "tier": "F",
   "name": "Gavin Placide",
   "team": "Wake Forest",
@@ -14241,7 +14552,7 @@
   "stats": "Freshman. First college season.",
   "outlets": 3,
   "consensus": 65.7,
-  "delta": -28.3,
+  "delta": -30.3,
   "depth": "Starter.",
   "prev": "Freshman. First college season.",
   "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
@@ -14358,7 +14669,7 @@
   }
  },
  {
-  "rank": 95,
+  "rank": 97,
   "tier": "F",
   "name": "JJ Andrews",
   "team": "Arkansas",
@@ -14379,7 +14690,7 @@
   "stats": "Bahamas tour (4-0, started all four): 16 pts and 3 stl, 17 pts and 6 reb, 15 pts and 13 reb, then 24 pts on 10-13 FG with 6 reb and 6 ast. About 18 PPG. 2025 Nike EYBL MVP: 21.9 PPG, 7.2 RPG, 3.1 APG.",
   "outlets": 3,
   "consensus": 31.7,
-  "delta": -63.3,
+  "delta": -65.3,
   "depth": "Started all four Bahamas games, but CBS (Sept 2026) projects him as a second-unit wing. Muurinen's clearance takes away the extra frontcourt minutes CBS mentioned.",
   "prev": "Bahamas tour (4-0, started all four): 16 pts and 3 stl, 17 pts and 6 reb, 15 pts and 13 reb, then 24 pts on 10-13 FG with 6 reb and 6 ast. About 18 PPG. 2025 Nike EYBL MVP: 21.9 PPG, 7.2 RPG, 3.1 APG.",
   "outlook": "Hogs on SI: most physically gifted player on the roster at 6-6, 230, a mismatch driving the paint. CBS: should add scoring off the bench.",
@@ -14523,7 +14834,7 @@
   }
  },
  {
-  "rank": 96,
+  "rank": 98,
   "tier": "F",
   "name": "Sam Lewis",
   "team": "Virginia",
@@ -14545,7 +14856,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 4,
   "consensus": 77.5,
-  "delta": -18.5,
+  "delta": -20.5,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
@@ -14682,7 +14993,7 @@
   }
  },
  {
-  "rank": 97,
+  "rank": 99,
   "tier": "F",
   "espn": null,
   "br": null,
@@ -14698,7 +15009,7 @@
   "prev_rank": null,
   "outlets": 1,
   "consensus": 61.0,
-  "delta": -36.0,
+  "delta": -38.0,
   "prev": "",
   "move": "New on the board since the Dec 6 board.",
   "name": "Nasir Meyer",
@@ -14871,7 +15182,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": false,
-  "rank": 98,
+  "rank": 100,
   "tier": "F",
   "early": "ESPN through Dec 23: 14.9 pts, 4.6 reb, 2.1 ast, 0.3 blk, 51.9 FG%, 42.1% from three (24-57), 64.9 TS% (13 GP, 27.8 min).",
   "sl": {
@@ -15008,7 +15319,7 @@
   "stats": "Previously at Virginia Tech and Maryland.",
   "outlets": 1,
   "consensus": 98.0,
-  "delta": -1.0,
+  "delta": -3.0,
   "prev": "",
   "src": [],
   "tk": null,
@@ -15048,7 +15359,7 @@
   "boom": "Matthew Dellavedova",
   "proj": "Cory Higgins",
   "bust": "Jarron Cumberland",
-  "rank": 99,
+  "rank": 101,
   "tier": "F",
   "adv": {
    "g": 11,
@@ -15159,154 +15470,7 @@
   }
  },
  {
-  "rank": 100,
-  "tier": "F",
-  "name": "Larry Johnson",
-  "team": "McNeese",
-  "cls": "So",
-  "pos": "SG",
-  "ht": "6'4\"",
-  "wt": "",
-  "age": 20.5,
-  "age_est": true,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "6-4 sophomore at McNeese. One of the top scorers in the country.",
-  "swing": "Shooting from three.",
-  "boom": "Cameron Payne",
-  "proj": "RJ Hunter",
-  "bust": "Joe Chealey",
-  "stats": "Sophomore. Stats above are his 2026-27 season.",
-  "outlets": 0,
-  "consensus": null,
-  "delta": null,
-  "depth": "Starter.",
-  "prev": "",
-  "outlook": "Added in the Dec 11 update from X scouting chatter.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 23: 26.7 pts, 3.6 reb, 4.1 ast, 0.0 blk, 47.9 FG%, 35.0% from three (21-60), 57.1 TS% (12 GP, 29.8 min).",
-  "move": "New on the board since the Dec 6 board.",
-  "sl": {
-   "g": 12,
-   "pts": 26.7,
-   "reb": 3.6,
-   "ast": 4.1,
-   "blk": 0.0,
-   "stl": 1.9,
-   "fg": 47.9,
-   "ft": 77.0,
-   "tp": 35.0,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": null,
-  "ret": true,
-  "adv": {
-   "g": 12,
-   "mp": 29.8,
-   "gsc": 19.6,
-   "tov": 1.8,
-   "ts": 57.1,
-   "efg": 52.3,
-   "tpar": 24.8,
-   "ftr": 36.0,
-   "ato": 2.33,
-   "tpa": 60,
-   "tpm": 21,
-   "fta": 87,
-   "p36pts": 32.3,
-   "p36reb": 4.3,
-   "p36ast": 4.9,
-   "p36stl": 2.3,
-   "p36blk": 0.0,
-   "p36to": 2.1
-  },
-  "sw": {
-   "all": [
-    [
-     "Scoring (pts per 36)",
-     100
-    ],
-    [
-     "Steals (per 36)",
-     68
-    ],
-    [
-     "Turnovers (per 36)",
-     64
-    ],
-    [
-     "Assist to turnover",
-     62
-    ],
-    [
-     "Passing (ast per 36)",
-     51
-    ],
-    [
-     "Rebounding (per 36)",
-     42
-    ],
-    [
-     "3-point %",
-     41
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     41
-    ],
-    [
-     "True shooting %",
-     32
-    ],
-    [
-     "Free throw %",
-     32
-    ],
-    [
-     "3-point volume (3PA rate)",
-     10
-    ],
-    [
-     "Blocks (per 36)",
-     0
-    ]
-   ],
-   "grp": "guards",
-   "n": 70,
-   "str": [
-    [
-     "Scoring (pts per 36)",
-     100
-    ]
-   ],
-   "weak": [
-    [
-     "Blocks (per 36)",
-     0
-    ],
-    [
-     "3-point volume (3PA rate)",
-     10
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 101,
+  "rank": 102,
   "tier": "F",
   "name": "Roman Domon",
   "team": "Murray State",
@@ -15327,7 +15491,7 @@
   "stats": "2025-26 (Fr.): 14.2 PPG, 5.2 RPG, 1.6 APG, 47.6 FG%, 36.8 3P%, 76.8 FT% in 25.3 mpg over 33 games.",
   "outlets": 4,
   "consensus": 83.2,
-  "delta": -17.8,
+  "delta": -18.8,
   "depth": "Returning featured player at Murray State (MVC). Stayed out of the portal.",
   "prev": "2025-26 (Fr.): 14.2 PPG, 5.2 RPG, 1.6 APG, 47.6 FG%, 36.8 3P%, 76.8 FT% in 25.3 mpg over 33 games.",
   "outlook": "Hoops Sicko: forward-sized ball handler who creates at all three levels, gearing up for an even bigger year. Maturity held him back at times.",
@@ -15473,7 +15637,7 @@
   }
  },
  {
-  "rank": 102,
+  "rank": 103,
   "tier": "F",
   "name": "Josiah Lake II",
   "team": "Oregon State",
@@ -15623,7 +15787,7 @@
   }
  },
  {
-  "rank": 103,
+  "rank": 104,
   "tier": "F",
   "name": "Trevin Jirak",
   "team": "Iowa",
@@ -15645,7 +15809,7 @@
   "stats": "Sophomore. Stats above are his 2026-27 season.",
   "outlets": 2,
   "consensus": 100.0,
-  "delta": -3.0,
+  "delta": -4.0,
   "depth": "Rotation big.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -15786,7 +15950,156 @@
   }
  },
  {
-  "rank": 104,
+  "rank": 105,
+  "tier": "F",
+  "name": "Mohammad Habhab",
+  "team": "Eastern Michigan",
+  "cls": "So",
+  "pos": "PF",
+  "ht": "6'10\"",
+  "wt": "",
+  "age": 20.5,
+  "age_est": true,
+  "espn": null,
+  "br": null,
+  "cbs": null,
+  "ndr": null,
+  "note": "6-10 sophomore at Eastern Michigan. Scores, rebounds and passes.",
+  "swing": "Strength and level of competition.",
+  "boom": "Richaun Holmes",
+  "proj": "Malevy Leons",
+  "bust": "Keith Benson",
+  "stats": "Sophomore. Stats above are his 2026-27 season.",
+  "outlets": 1,
+  "consensus": 215.0,
+  "delta": 110.0,
+  "depth": "Starter.",
+  "prev": "",
+  "outlook": "Added in the Dec 12 update after Keep It Simple Scouting flagged him.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/"
+  ],
+  "tk": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 23: 16.5 pts, 8.5 reb, 3.5 ast, 1.8 blk, 52.9 FG%, 33.3% from three (8-24), 63.8 TS% (13 GP, 29.6 min).",
+  "move": "Up 29 in the Dec 24 update.",
+  "sl": {
+   "g": 13,
+   "pts": 16.5,
+   "reb": 8.5,
+   "ast": 3.5,
+   "blk": 1.8,
+   "stl": 1.5,
+   "fg": 52.9,
+   "ft": 73.1,
+   "tp": 33.3,
+   "lg": "NCAA"
+  },
+  "tpm": 215,
+  "ret": true,
+  "adv": {
+   "g": 13,
+   "mp": 29.6,
+   "gsc": 16.8,
+   "tov": 2.2,
+   "ts": 63.8,
+   "efg": 56.2,
+   "tpar": 19.8,
+   "ftr": 89.3,
+   "ato": 1.55,
+   "tpa": 24,
+   "tpm": 8,
+   "fta": 108,
+   "p36pts": 20.1,
+   "p36reb": 10.3,
+   "p36ast": 4.2,
+   "p36stl": 1.9,
+   "p36blk": 2.2,
+   "p36to": 2.7
+  },
+  "sw": {
+   "all": [
+    [
+     "Passing (ast per 36)",
+     92
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     92
+    ],
+    [
+     "Steals (per 36)",
+     90
+    ],
+    [
+     "Assist to turnover",
+     85
+    ],
+    [
+     "Scoring (pts per 36)",
+     81
+    ],
+    [
+     "Rebounding (per 36)",
+     69
+    ],
+    [
+     "Blocks (per 36)",
+     63
+    ],
+    [
+     "Free throw %",
+     59
+    ],
+    [
+     "True shooting %",
+     52
+    ],
+    [
+     "3-point volume (3PA rate)",
+     52
+    ],
+    [
+     "3-point %",
+     46
+    ],
+    [
+     "Turnovers (per 36)",
+     32
+    ]
+   ],
+   "grp": "bigs",
+   "n": 63,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     92
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     92
+    ],
+    [
+     "Steals (per 36)",
+     90
+    ],
+    [
+     "Assist to turnover",
+     85
+    ]
+   ],
+   "weak": [],
+   "small": false
+  }
+ },
+ {
+  "rank": 106,
   "tier": "F",
   "name": "Abdou Toure",
   "team": "Arkansas",
@@ -15807,7 +16120,7 @@
   "stats": "Bahamas tour: 16 pts, 10 reb, 4 blk, 2 stl in his debut. 15 pts, 3 reb, 3 ast vs Carleton. 7 dunks, tied for team lead. HS senior (Notre Dame-West Haven): 24.6 PPG, 7.0 RPG, 3.0 APG, 2.0 SPG.",
   "outlets": 2,
   "consensus": 18.5,
-  "delta": -85.5,
+  "delta": -87.5,
   "depth": "Second unit per CBS, pushing Jeremiah Wilkinson at the 2 with his defense.",
   "prev": "Bahamas tour: 16 pts, 10 reb, 4 blk, 2 stl in his debut. 15 pts, 3 reb, 3 ast vs Carleton. 7 dunks, tied for team lead. HS senior (Notre Dame-West Haven): 24.6 PPG, 7.0 RPG, 3.0 APG, 2.0 SPG.",
   "outlook": "Hogs on SI: elite athleticism, odd to see him outside the starting five but minutes are tight. CBS: adds defense and rebounding off the bench.",
@@ -15948,171 +16261,7 @@
   }
  },
  {
-  "rank": 105,
-  "tier": "F",
-  "name": "Jalen Haynes",
-  "team": "Southern Illinois",
-  "cls": "So",
-  "pos": "PG",
-  "ht": "6'4\"",
-  "wt": "190",
-  "age": 20.5,
-  "age_est": true,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "6-4 sophomore point guard at Southern Illinois. A big scorer who creates and shoots it great from three.",
-  "swing": "Whether the scoring holds up against high-major size, likely after a transfer.",
-  "boom": "Alec Burks",
-  "proj": "Quentin Grimes",
-  "bust": "AJ Green",
-  "stats": "Sophomore. Stats above are his 2026-27 season.",
-  "outlets": 0,
-  "consensus": null,
-  "delta": null,
-  "depth": "Starting point guard.",
-  "prev": "",
-  "outlook": "Added in the Dec 13 update after KJ Scouting flagged him.",
-  "src": [
-   "https://x.com/KJScouting/status/2132281620690526402",
-   "https://www.espn.com/mens-college-basketball/player/_/id/5313875/jalen-haynes"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 23: 23.0 pts, 3.2 reb, 5.0 ast, 0.2 blk, 47.8 FG%, 45.1% from three (32-71), 64.1 TS% (13 GP, 32.3 min). 34 points and 7-11 from three at Little Rock on Dec 12.",
-  "move": "New on the board since the Dec 6 board.",
-  "sl": {
-   "g": 13,
-   "pts": 23.0,
-   "reb": 3.2,
-   "ast": 5.0,
-   "blk": 0.2,
-   "stl": 1.2,
-   "fg": 47.8,
-   "ft": 81.2,
-   "tp": 45.1,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": null,
-  "ret": true,
-  "adv": {
-   "g": 13,
-   "mp": 32.3,
-   "gsc": 17.4,
-   "tov": 3.2,
-   "ts": 64.1,
-   "efg": 56.5,
-   "tpar": 38.6,
-   "ftr": 60.9,
-   "ato": 1.59,
-   "tpa": 71,
-   "tpm": 32,
-   "fta": 112,
-   "p36pts": 25.6,
-   "p36reb": 3.5,
-   "p36ast": 5.6,
-   "p36stl": 1.4,
-   "p36blk": 0.3,
-   "p36to": 3.5
-  },
-  "sw": {
-   "all": [
-    [
-     "Getting to the line (FTA rate)",
-     97
-    ],
-    [
-     "Scoring (pts per 36)",
-     96
-    ],
-    [
-     "3-point %",
-     90
-    ],
-    [
-     "True shooting %",
-     80
-    ],
-    [
-     "Passing (ast per 36)",
-     67
-    ],
-    [
-     "Blocks (per 36)",
-     51
-    ],
-    [
-     "Free throw %",
-     50
-    ],
-    [
-     "3-point volume (3PA rate)",
-     42
-    ],
-    [
-     "Steals (per 36)",
-     33
-    ],
-    [
-     "Rebounding (per 36)",
-     23
-    ],
-    [
-     "Assist to turnover",
-     23
-    ],
-    [
-     "Turnovers (per 36)",
-     7
-    ]
-   ],
-   "grp": "guards",
-   "n": 70,
-   "str": [
-    [
-     "Getting to the line (FTA rate)",
-     97
-    ],
-    [
-     "Scoring (pts per 36)",
-     96
-    ],
-    [
-     "3-point %",
-     90
-    ],
-    [
-     "True shooting %",
-     80
-    ]
-   ],
-   "weak": [
-    [
-     "Turnovers (per 36)",
-     7
-    ],
-    [
-     "Assist to turnover",
-     23
-    ],
-    [
-     "Rebounding (per 36)",
-     23
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 106,
+  "rank": 107,
   "tier": "F",
   "name": "Cameron Houindo",
   "team": "Cedevita",
@@ -16133,7 +16282,7 @@
   "stats": "2025-26 (age 17, injury-hit): ABA 4.1 PPG, 2.6 RPG in 13.0 mpg over 14 games, 48.9 FG%. MVP at ANGT and Basketball Without Borders. Zero made threes.",
   "outlets": 5,
   "consensus": 45.8,
-  "delta": -60.2,
+  "delta": -61.2,
   "depth": "Back at Cedevita Olimpija for a second season. The ABA League's opening round (Sept 25-27) was called off over a referee dispute, so no 2026-27 league games yet. B/R expects a bigger senior-team role.",
   "prev": "2025-26 (age 17, injury-hit): ABA 4.1 PPG, 2.6 RPG in 13.0 mpg over 14 games, 48.9 FG%. MVP at ANGT and Basketball Without Borders. Zero made threes.",
   "outlook": "Taking the Charge (David Hein): 'the French star prospect hopes for a better campaign after dealing with an injury last season.'",
@@ -16174,7 +16323,7 @@
   "ret": true
  },
  {
-  "rank": 107,
+  "rank": 108,
   "tier": "F",
   "name": "Blue Cain",
   "team": "Georgia",
@@ -16196,7 +16345,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 2,
   "consensus": 118.5,
-  "delta": 11.5,
+  "delta": 10.5,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from Sam Vecenie's top 100.",
@@ -16333,7 +16482,7 @@
   }
  },
  {
-  "rank": 108,
+  "rank": 109,
   "tier": "F",
   "name": "Cruz Davis",
   "team": "Texas Tech",
@@ -16355,7 +16504,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 2,
   "consensus": 69.5,
-  "delta": -38.5,
+  "delta": -39.5,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
@@ -16537,7 +16686,7 @@
    "tp": null,
    "lg": "PLK 2025-26"
   },
-  "rank": 109,
+  "rank": 110,
   "tier": "F"
  },
  {
@@ -16550,7 +16699,7 @@
   "stats": "2025-26: 4.6 PPG off the bench, 39% from three.",
   "outlets": 1,
   "consensus": 76.0,
-  "delta": -34.0,
+  "delta": -35.0,
   "prev": "",
   "src": [],
   "tk": null,
@@ -16590,7 +16739,7 @@
   "boom": "Joe Harris",
   "proj": "Darius Miller",
   "bust": "Jamison Battle",
-  "rank": 110,
+  "rank": 111,
   "tier": "F",
   "adv": {
    "g": 13,
@@ -16743,7 +16892,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": false,
-  "rank": 111,
+  "rank": 112,
   "tier": "F",
   "early": "ESPN through Dec 23: 17.1 pts, 3.2 reb, 2.6 ast, 0.1 blk, 51.0 FG%, 43.9% from three (47-107), 67.0 TS% (13 GP, 31.5 min).",
   "sl": {
@@ -16871,7 +17020,7 @@
   }
  },
  {
-  "rank": 112,
+  "rank": 113,
   "tier": "F",
   "name": "Dante Allen",
   "team": "Miami",
@@ -16893,7 +17042,7 @@
   "stats": "Sophomore. Stats above are his 2026-27 season.",
   "outlets": 2,
   "consensus": 70.5,
-  "delta": -41.5,
+  "delta": -42.5,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from Sam Vecenie's top 100.",
@@ -17026,7 +17175,7 @@
   }
  },
  {
-  "rank": 113,
+  "rank": 114,
   "tier": "F",
   "name": "Dame Sarr",
   "team": "Duke",
@@ -17047,7 +17196,7 @@
   "stats": "2025-26 (Fr.): 6.4 PPG, 3.8 RPG, 1.1 APG, 32.3 3P% on 3.5 attempts, 30 starts. Shot 40%+ at FC Barcelona on low volume.",
   "outlets": 6,
   "consensus": 42.0,
-  "delta": -71.0,
+  "delta": -72.0,
   "depth": "Starting wing (Ball Durham, CBS, SI). Duke five: Caleb Foster, John Blackwell, Sarr, Boumtje-Boumtje, Ngongba.",
   "prev": "2025-26 (Fr.): 6.4 PPG, 3.8 RPG, 1.1 APG, 32.3 3P% on 3.5 attempts, 30 starts. Shot 40%+ at FC Barcelona on low volume.",
   "outlook": "Ball Durham: could be a breakout star, reshaped his body and his shot. SI: if the three gets near 40% he is in lottery talks.",
@@ -17188,7 +17337,7 @@
   }
  },
  {
-  "rank": 114,
+  "rank": 115,
   "tier": "F",
   "name": "Neoklis Avdalas",
   "team": "North Carolina",
@@ -17209,7 +17358,7 @@
   "stats": "2025-26 (Fr., Virginia Tech): 12.1 PPG, 4.6 APG, 3.1 RPG in 31 games.",
   "outlets": 4,
   "consensus": 61.2,
-  "delta": -52.8,
+  "delta": -53.8,
   "depth": "Starting guard/point-forward for UNC.",
   "prev": "2025-26 (Fr., Virginia Tech): 12.1 PPG, 4.6 APG, 3.1 RPG in 31 games.",
   "outlook": "CBS: valuable point-forward archetype. UNC's ceiling depends on Able and Avdalas making a Year 2 jump.",
@@ -17345,7 +17494,7 @@
   }
  },
  {
-  "rank": 115,
+  "rank": 116,
   "tier": "F",
   "name": "Dedan Thomas Jr.",
   "team": "Houston",
@@ -17367,7 +17516,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 2,
   "consensus": 63.0,
-  "delta": -52.0,
+  "delta": -53.0,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from Sam Vecenie's top 100.",
@@ -17512,7 +17661,7 @@
   }
  },
  {
-  "rank": 116,
+  "rank": 117,
   "tier": "F",
   "name": "Pharrel Payne",
   "team": "Maryland",
@@ -17534,7 +17683,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 1,
   "consensus": 96.0,
-  "delta": -20.0,
+  "delta": -21.0,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -17709,7 +17858,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": false,
-  "rank": 117,
+  "rank": 118,
   "tier": "F",
   "early": "ESPN through Dec 23: 25.6 pts, 4.2 reb, 3.2 ast, 0.0 blk, 49.4 FG%, 41.1% from three (30-73), 64.0 TS% (14 GP, 33.0 min).",
   "sl": {
@@ -17837,7 +17986,7 @@
   }
  },
  {
-  "rank": 118,
+  "rank": 119,
   "tier": "F",
   "espn": null,
   "br": 59,
@@ -17853,7 +18002,7 @@
   "prev_rank": null,
   "outlets": 2,
   "consensus": 64.5,
-  "delta": -53.5,
+  "delta": -54.5,
   "prev": "",
   "move": "New on the board since the Dec 6 board. Up 33 in the Dec 23 update.",
   "name": "Somto Cyril",
@@ -17992,7 +18141,7 @@
   }
  },
  {
-  "rank": 119,
+  "rank": 120,
   "tier": "F",
   "name": "Kashie Natt",
   "team": "Oklahoma State",
@@ -18014,7 +18163,7 @@
   "stats": "Senior. Stats above are his 2026-27 season.",
   "outlets": 1,
   "consensus": 133.0,
-  "delta": 14.0,
+  "delta": 13.0,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -18185,7 +18334,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 120,
+  "rank": 121,
   "tier": "F",
   "early": "ESPN through Dec 23: 13.8 pts, 6.3 reb, 1.3 ast, 2.5 blk, 47.6 FG%, 25.0% from three (2-8), 53.7 TS% (11 GP, 32.1 min).",
   "sl": {
@@ -18309,7 +18458,7 @@
   }
  },
  {
-  "rank": 121,
+  "rank": 122,
   "tier": "F",
   "name": "Flory Bidunga",
   "team": "Louisville",
@@ -18330,7 +18479,7 @@
   "stats": "2025-26 (So., Kansas): 13.3 PPG, 9.0 RPG, 2.6 BPG.",
   "outlets": 4,
   "consensus": 54.0,
-  "delta": -67.0,
+  "delta": -68.0,
   "depth": "Starting C at Louisville after transferring from Kansas. Five: Jackson Shelstad, Seth Trimble, Karter Knox, Alvaro Folgueiras, Bidunga.",
   "prev": "2025-26 (So., Kansas): 13.3 PPG, 9.0 RPG, 2.6 BPG.",
   "outlook": "RotoWire: arguably the best interior defender in the country, with Shelstad forms the best PG-C duo in the nation.",
@@ -18457,7 +18606,7 @@
   }
  },
  {
-  "rank": 122,
+  "rank": 123,
   "tier": "F",
   "name": "Thijs De Ridder",
   "team": "Virginia",
@@ -18645,7 +18794,7 @@
   "swing": "Age and athleticism. A senior stretch four needs to shoot it at a high clip to stick.",
   "depth": "Projected starting PF at Louisville alongside Bidunga, with Ekezie behind them.",
   "outlook": "B/R mocks him 40, FanSided ranks him 48.",
-  "rank": 123,
+  "rank": 124,
   "tier": "F",
   "prev_rank": 73,
   "espn": null,
@@ -18653,7 +18802,7 @@
   "fs": null,
   "outlets": 2,
   "consensus": 58.0,
-  "delta": -65.0,
+  "delta": -66.0,
   "early": "ESPN through Dec 23: 6.5 pts, 4.5 reb, 2.8 ast, 0.2 blk, 45.8 FG%, 40.0% from three (18-45), 61.9 TS% (13 GP, 25.5 min).",
   "move": "Down 34 since Nov 18. Down 23 since the Dec 6 board (was No. 73). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
@@ -18780,7 +18929,7 @@
   }
  },
  {
-  "rank": 124,
+  "rank": 125,
   "tier": "F",
   "name": "Kayden Mingo",
   "team": "Baylor",
@@ -18802,7 +18951,7 @@
   "stats": "Sophomore. Stats above are his 2026-27 season.",
   "outlets": 4,
   "consensus": 56.0,
-  "delta": -68.0,
+  "delta": -69.0,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -18939,7 +19088,7 @@
   }
  },
  {
-  "rank": 125,
+  "rank": 126,
   "tier": "F",
   "name": "Christian Gurdak",
   "team": "Rutgers",
@@ -19132,7 +19281,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 126,
+  "rank": 127,
   "tier": "F",
   "early": "ESPN through Dec 23: 7.6 pts, 8.6 reb, 0.1 ast, 1.0 blk, 62.5 FG%, no threes attempted, 67.6 TS% (14 GP, 19.4 min).",
   "sl": {
@@ -19248,7 +19397,7 @@
   }
  },
  {
-  "rank": 127,
+  "rank": 128,
   "tier": "F",
   "name": "Chandler Bing",
   "team": "Vanderbilt",
@@ -19270,7 +19419,7 @@
   "stats": "Sophomore. Stats above are his 2026-27 season.",
   "outlets": 1,
   "consensus": 93.0,
-  "delta": -34.0,
+  "delta": -35.0,
   "depth": "Rotation wing.",
   "prev": "",
   "outlook": "Added in the Dec 11 update from outlet boards.",
@@ -19445,7 +19594,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 128,
+  "rank": 129,
   "tier": "F",
   "early": "ESPN through Dec 23: 7.5 pts, 7.5 reb, 0.8 ast, 1.2 blk, 64.5 FG%, no threes attempted, 65.5 TS% (13 GP, 19.4 min).",
   "sl": {
@@ -19557,7 +19706,7 @@
   }
  },
  {
-  "rank": 129,
+  "rank": 130,
   "tier": "F",
   "name": "Moustapha Thiam",
   "team": "Michigan",
@@ -19578,7 +19727,7 @@
   "stats": "2025-26 (Jr., Cincinnati): 12.8 PPG, 7.1 RPG, 1.6 BPG in 28.7 mpg.",
   "outlets": 4,
   "consensus": 65.5,
-  "delta": -63.5,
+  "delta": -64.5,
   "depth": "Starting C for the defending national champions under interim coach Mike Boynton Jr. (Dusty May left for the Mavericks).",
   "prev": "2025-26 (Jr., Cincinnati): 12.8 PPG, 7.1 RPG, 1.6 BPG in 28.7 mpg.",
   "outlook": "UM Hoops: one of the top bigs in the portal, crucial for anchoring the Wolverine defense.",
@@ -19710,7 +19859,7 @@
   }
  },
  {
-  "rank": 130,
+  "rank": 131,
   "tier": "F",
   "name": "Quinn Ellis",
   "team": "St. John's",
@@ -19877,7 +20026,7 @@
   }
  },
  {
-  "rank": 131,
+  "rank": 132,
   "tier": "F",
   "name": "Sebastian Rancik",
   "team": "Florida State",
@@ -19899,7 +20048,7 @@
   "stats": "Junior. Stats above are his 2026-27 season.",
   "outlets": 5,
   "consensus": 64.6,
-  "delta": -66.4,
+  "delta": -67.4,
   "depth": "Starter.",
   "prev": "",
   "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
@@ -20049,7 +20198,7 @@
   "stats": "Previously at Arizona and Georgetown.",
   "outlets": 1,
   "consensus": 87.0,
-  "delta": -45.0,
+  "delta": -46.0,
   "prev": "",
   "src": [],
   "tk": null,
@@ -20089,7 +20238,7 @@
   "boom": "Terence Davis",
   "proj": "Lamar Patterson",
   "bust": "J.P. Macura",
-  "rank": 132,
+  "rank": 133,
   "tier": "F",
   "adv": {
    "g": 14,
@@ -20238,7 +20387,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 133,
+  "rank": 134,
   "tier": "F",
   "early": "ESPN through Dec 23: 9.7 pts, 4.2 reb, 1.5 ast, 0.2 blk, 34.1 FG%, 27.9% from three (17-61), 54.7 TS% (13 GP, 20.0 min).",
   "sl": {
@@ -20358,155 +20507,6 @@
      22
     ]
    ],
-   "small": false
-  }
- },
- {
-  "rank": 134,
-  "tier": "F",
-  "name": "Mohammad Habhab",
-  "team": "Eastern Michigan",
-  "cls": "So",
-  "pos": "PF",
-  "ht": "6'10\"",
-  "wt": "",
-  "age": 20.5,
-  "age_est": true,
-  "espn": null,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "6-10 sophomore at Eastern Michigan. Scores, rebounds and passes.",
-  "swing": "Strength and level of competition.",
-  "boom": "Richaun Holmes",
-  "proj": "Malevy Leons",
-  "bust": "Keith Benson",
-  "stats": "Sophomore. Stats above are his 2026-27 season.",
-  "outlets": 1,
-  "consensus": 215.0,
-  "delta": 81.0,
-  "depth": "Starter.",
-  "prev": "",
-  "outlook": "Added in the Dec 12 update after Keep It Simple Scouting flagged him.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 23: 16.5 pts, 8.5 reb, 3.5 ast, 1.8 blk, 52.9 FG%, 33.3% from three (8-24), 63.8 TS% (13 GP, 29.6 min).",
-  "move": "New on the board since the Dec 6 board.",
-  "sl": {
-   "g": 13,
-   "pts": 16.5,
-   "reb": 8.5,
-   "ast": 3.5,
-   "blk": 1.8,
-   "stl": 1.5,
-   "fg": 52.9,
-   "ft": 73.1,
-   "tp": 33.3,
-   "lg": "NCAA"
-  },
-  "tpm": 215,
-  "ret": true,
-  "adv": {
-   "g": 13,
-   "mp": 29.6,
-   "gsc": 16.8,
-   "tov": 2.2,
-   "ts": 63.8,
-   "efg": 56.2,
-   "tpar": 19.8,
-   "ftr": 89.3,
-   "ato": 1.55,
-   "tpa": 24,
-   "tpm": 8,
-   "fta": 108,
-   "p36pts": 20.1,
-   "p36reb": 10.3,
-   "p36ast": 4.2,
-   "p36stl": 1.9,
-   "p36blk": 2.2,
-   "p36to": 2.7
-  },
-  "sw": {
-   "all": [
-    [
-     "Passing (ast per 36)",
-     92
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     92
-    ],
-    [
-     "Steals (per 36)",
-     90
-    ],
-    [
-     "Assist to turnover",
-     85
-    ],
-    [
-     "Scoring (pts per 36)",
-     81
-    ],
-    [
-     "Rebounding (per 36)",
-     69
-    ],
-    [
-     "Blocks (per 36)",
-     63
-    ],
-    [
-     "Free throw %",
-     59
-    ],
-    [
-     "True shooting %",
-     52
-    ],
-    [
-     "3-point volume (3PA rate)",
-     52
-    ],
-    [
-     "3-point %",
-     46
-    ],
-    [
-     "Turnovers (per 36)",
-     32
-    ]
-   ],
-   "grp": "bigs",
-   "n": 63,
-   "str": [
-    [
-     "Passing (ast per 36)",
-     92
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     92
-    ],
-    [
-     "Steals (per 36)",
-     90
-    ],
-    [
-     "Assist to turnover",
-     85
-    ]
-   ],
-   "weak": [],
    "small": false
   }
  },
