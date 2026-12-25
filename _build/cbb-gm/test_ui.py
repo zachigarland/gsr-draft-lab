@@ -28,6 +28,9 @@ try:
     if pg.locator(".modal").count(): pg.click(".modal .x")
     pg.click('[data-tab="nil"]'); pg.locator("[data-keep]").first.click(); pg.wait_for_timeout(100)
     pg.click('[data-tab="program"]'); pg.click('[data-prac="full"]'); pg.wait_for_timeout(100)
+    # live game
+    pg.click("#watch"); pg.wait_for_selector("#lvFeed"); pg.click('[data-sp="8"]'); pg.wait_for_timeout(2500); pg.screenshot(path="/tmp/cbb_live.png")
+    pg.click("#lvEnd"); pg.wait_for_timeout(200); pg.click("#lvBox"); pg.wait_for_selector("#bxReplay"); pg.click("#bxReplay"); pg.wait_for_selector("#lvFeed"); pg.click("#lvEnd"); pg.click(".modal .x"); pg.wait_for_timeout(200)
     pg.click('[data-tab="roster"]'); pg.locator("[data-player]").first.click(); pg.wait_for_selector(".modal"); pg.screenshot(path="/tmp/cbb_player.png"); pg.click(".modal .x")
     pg.locator("[data-team]").first.click() if pg.locator("[data-team]").count() else None
     if pg.locator(".modal").count(): pg.click(".modal .x")
@@ -51,6 +54,9 @@ try:
       if offers.count(): offers.nth(min(5,offers.count()-1)).click(); pg.wait_for_timeout(150)
       print("season",s,pg.evaluate("CBB.G.year"), "| hist:", pg.evaluate("CBB.G.history.slice(-1)[0]"))
       if s==0:
+        pg.click('[data-tab="recruit"]'); pg.click("#rHist"); pg.wait_for_timeout(150); pg.screenshot(path="/tmp/cbb_rhist.png", full_page=True); pg.click("#rBack")
+        pg.click('[data-tab="hist"]'); pg.wait_for_timeout(150); pg.screenshot(path="/tmp/cbb_ach.png")
+        pg.click('[data-tab="portal"]')
         pg.screenshot(path="/tmp/cbb_portal.png")
         pg.click('[data-tab="program"]'); pg.locator("[data-bud]:not([disabled])").first.click(); pg.wait_for_timeout(150); pg.screenshot(path="/tmp/cbb_program.png", full_page=True)
         pg.click('[data-tab="portal"]')

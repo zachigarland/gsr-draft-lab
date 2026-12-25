@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="../tools/shell.js?v=20261224b" defer></script>
+<script src="../tools/shell.js?v=20261225a" defer></script>
 <style>
 :root{--mono:"IBM Plex Mono",ui-monospace,monospace}
 body{font-family:Barlow,system-ui,sans-serif}
@@ -80,12 +80,18 @@ td.n,th.n{text-align:right;font-family:var(--mono);font-size:13px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .flag{font:600 12px var(--mono);background:var(--accent-soft);border-left:3px solid var(--brand-red);padding:8px 10px;margin:8px 0}
 .ptag{display:inline-block;font-size:11px;padding:1px 5px;margin:1px 0;border:1px solid #888;white-space:nowrap}
+.lvbug{display:flex;align-items:center;gap:10px;background:#0E0E0E;color:#fff;padding:10px 12px;margin:6px 0;border-bottom:3px solid var(--brand-red)}
+.lvt{flex:1;display:flex;align-items:center;gap:8px}.lvn{font:800 18px/1 var(--display);font-style:italic;text-transform:uppercase}.lvs{font:800 40px/1 var(--display);font-style:italic;min-width:56px;text-align:center}
+.lvc{text-align:center;min-width:120px}.lvc #lvClock{font:800 20px/1 var(--display);font-style:italic}.lvc .muted{color:#bbb}
+.lvwp{display:flex;height:10px;border:1px solid #888}.lvwp i{display:block;height:100%}.lvwp b{display:block;height:100%;flex:1}
+.lvfeed{max-height:360px;overflow:auto}.lvrow{padding:5px 0;border-bottom:1px solid rgba(128,128,128,.25);font-size:13px}.lvrow.sc{font-weight:600}
+@media(max-width:700px){.lvs{font-size:28px;min-width:36px}.lvn{font-size:13px}.lvc{min-width:80px}}
 </style>
 </head>
 <body>
 <main class="cg" id="app"><p class="muted" style="padding:40px 0">Loading 365 teams…</p></main>
-<script src="data.js?v=20261224b"></script>
-<script src="game.js?v=20261224b"></script>
-<script src="ui.js?v=20261224b"></script>
+<script src="data.js?v=20261225a"></script>
+<script src="game.js?v=20261225a"></script>
+<script src="ui.js?v=20261225a"></script>
 </body>
 </html>

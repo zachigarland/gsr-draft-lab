@@ -48,11 +48,21 @@ function genProspectFromBoard(rank, bp){
     line: gsrStatLine(bp), boom:bp.boom||'', proj:bp.proj||'', bust:bp.bust||'', swing:bp.swing||'', ret:!!bp.ret};
   return p;
 }
+/* CBB GM writes each simulated draft class to localStorage under gfoCBBDraft: {year: {saved, coach, picks:[{pk,name,pos,age,college,ovr,pot,note}]}} */
+function cbbClass(year){
+  try{ const all = JSON.parse(localStorage.getItem('gfoCBBDraft')||'{}'); const c = all[String(year)]; return c && c.picks && c.picks.length>=30 ? c : null; }catch(e){ return null; }
+}
 function generateDraftClass(){
   const draftYear = 2026 + STATE.seasonYear;
   if(draftYear===2027 && GSR_BOARD && GSR_BOARD.length>=60){
     STATE.draftClass = GSR_BOARD.slice(0, DRAFT_CLASS_SIZE).map((bp,i)=>genProspectFromBoard(i+1, bp));
     STATE.draftSource = {type:'gsr', date:GSR_BOARD_DATE};
+  } else if(cbbClass(draftYear)){
+    // the class your CBB GM dynasty drafted for this year (same site, same browser storage)
+    const c = cbbClass(draftYear);
+    STATE.draftClass = c.picks.slice(0, DRAFT_CLASS_SIZE).map((p,i)=>{ const x = genProspect(i+1, {name:p.name, pos:p.pos, age:p.age, college:p.college, note:p.note});
+      if(p.pot){ x.potential = Math.max(x.potential, Math.min(99, Math.round(x.ovr + (p.pot - (p.ovr||p.pot))*0.8))); } return x; });
+    STATE.draftSource = {type:'cbb', date:c.saved, coach:c.coach};
   } else {
     const realList = (typeof REAL_DRAFT_PROSPECTS!=='undefined' && REAL_DRAFT_PROSPECTS[String(draftYear)]) || [];
     STATE.draftClass = Array.from({length:60},(_,i)=>genProspect(i+1, realList[i] || null));
@@ -259,6 +269,7 @@ function draftSourceNote(){
   if(src.type==='gsr') return `This class is the Gar's Scouting Report 2027 big board${src.date?` (up to date ${src.date})`:''}, top ${(STATE.draftClass||[]).length} prospects. Ratings are a model built from board rank and each player's stat line, not a scouting grade.`;
   const year = 2026 + STATE.seasonYear;
   if(year===2027) return `The live big board could not be loaded, so this class uses the backup prospect list. Reload the page before the draft to use the current board.`;
+  if(src.type==='cbb') return `This class comes from your CBB GM dynasty: the players it sent to the ${2026+STATE.seasonYear} NBA Draft (saved ${src.date||''}${src.coach?`, coaching ${src.coach}`:''}), in the order they went there. Ratings here are NBA GM's own.`;
   if(src.type==='research') return `Real names from research fill the top of this class. The rest is generated.`;
   return `Generated class. No real scouting data reaches this far out.`;
 }

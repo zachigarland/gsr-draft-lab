@@ -6,7 +6,7 @@ const $=s=>document.querySelector(s);
 const app=$("#app");
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const G=()=>C.G;
-let tab="home", sortKey=null, sortDir=-1, teamFilter="all", rFilter={pos:"",q:"",show:"open"}, pickConf="all", pickQ="";
+let tab="home", sortKey=null, sortDir=-1, teamFilter="all", rFilter={pos:"",q:"",show:"open"}, pickConf="all", pickQ="", pickCareer=false;
 const PH={pre:"Preseason",reg:"Regular season",ctour:"Conference tournaments",sel:"Selection Sunday",or:"Opening Round",ncaa:"NCAA Tournament",post:"Season over",draft:"NBA Draft",portal:"Transfer portal"};
 const ATTR=C.AT;
 
@@ -45,11 +45,13 @@ function pickScreen(){
   let list=D.teams.slice().sort((a,b)=>b.pres-a.pres);
   if(pickConf!=="all") list=list.filter(t=>t.conf===pickConf);
   if(pickQ) list=list.filter(t=>(t.loc+" "+t.nick+" "+t.sh).toLowerCase().includes(pickQ.toLowerCase()));
+  if(pickCareer){ const bottom=new Set(); const by={}; D.teams.forEach(t=>(by[t.conf]=by[t.conf]||[]).push(t)); Object.values(by).forEach(L=>L.sort((a,b)=>a.pres-b.pres).slice(0,3).forEach(t=>bottom.add(t.id))); list=list.filter(t=>bottom.has(t.id)); }
   app.innerHTML=`<div class="kick">Gar's Front Office</div><h1>CBB GM</h1>
   <p class="muted" style="max-width:760px;font-size:17px">Pick any of the 365 Division I programs. Rosters, coaches and 2026-27 stats are real (ESPN, pulled ${D.pulled}). Recruit the real 2027 class, spend your NIL budget, work the transfer portal and chase a title in the new 76-team NCAA Tournament.</p>
   <div class="row" style="margin:14px 0">
     <select id="pc" aria-label="Conference"><option value="all">All conferences</option>${confs.map(([k,v])=>`<option value="${k}" ${k===pickConf?"selected":""}>${esc(v)}</option>`).join("")}</select>
     <input id="pq" placeholder="Search schools" value="${esc(pickQ)}" aria-label="Search schools">
+    <label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="pcar" ${pickCareer?"checked":""}> Career mode (start at a bottom-3 school in its conference, like College Hoops 2K8's Career Legacy)</label>
     <span class="muted small">${list.length} teams</span>
   </div>
   <div class="pick">${list.map(t=>`<button class="tcard" data-start="${t.id}">
@@ -57,8 +59,9 @@ function pickScreen(){
     <span><span class="nm">${esc(t.sh)}</span><br><span class="small muted">${esc(D.confs[t.conf])} · ${t.w}-${t.l} now · NIL ${C.money(t.nil)}${t.nilsrc==="est."?" est.":""} · Prestige ${t.pres}</span></span></button>`).join("")}</div>
   <div class="flag" style="margin-top:20px">About the data: NIL budgets come from CBS Sports' Oct 2026 spending tiers where a school was tiered, and are estimates everywhere else (marked "est."). Player ratings are Gar's Front Office ratings built from 2026-27 box scores and level of competition. Recruits are ESPN's 2027 top 100 with our own ratings. Prestige, facilities and coach ratings are our estimates.</div>`;
   $("#pc").onchange=e=>{pickConf=e.target.value;pickScreen();};
+  $("#pcar").onchange=e=>{pickCareer=e.target.checked;pickScreen();};
   $("#pq").oninput=e=>{pickQ=e.target.value; const pos=e.target.selectionStart; pickScreen(); const q=$("#pq"); q.focus(); q.setSelectionRange(pos,pos);};
-  app.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{ const t=D.teams.find(x=>x.id===b.dataset.start); if(confirm("Take over "+t.loc+" "+t.nick+"?")){ C.newGame(t.id); tab="home"; render(); }});
+  app.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{ const t=D.teams.find(x=>x.id===b.dataset.start); if(confirm("Take over "+t.loc+" "+t.nick+"?")){ C.newGame(t.id); if(pickCareer){ C.G.career=1; C.save(); } tab="home"; render(); }});
 }
 function tcolD(t){ let c=t.c1; if(lum(c)>0.85) c=t.c2&&lum(t.c2)<0.85?t.c2:"#333"; return c; }
 
@@ -76,13 +79,14 @@ function render(){
     <span class="tm">${esc(rank(U.id))}${esc(U.sh)}</span><span class="rec">${rec(U)} (${U.rec.cw}-${U.rec.cl} ${esc(D.confs[U.conf])})</span>
     <span class="ph">${g.year-1}-${String(g.year).slice(2)} · ${PH[g.phase]}${g.phase==="reg"||g.phase==="pre"?" · "+fmtDate(g.dates[Math.min(g.day,g.dates.length-1)]):""}</span><span class="sp"></span>
     ${g.phase==="pre"||g.phase==="reg"?`<button class="b sm" id="sd">Sim day</button><button class="b sm" id="sw">Sim week</button>`:""}
-    <button class="b red sm" id="adv">${esc(advLabel())}</button></div>
+    ${C.userHasNext()?`<button class="b sm" id="watch">Play next game live</button>`:""}<button class="b red sm" id="adv">${esc(advLabel())}</button></div>
   <nav class="tabs" role="tablist">${tabs.map(([k,v])=>`<button class="tab" role="tab" aria-selected="${tab===k}" data-tab="${k}">${v}</button>`).join("")}</nav>
   <div id="view"></div>`;
   app.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab; sortKey=null; render();});
   const busy=fn=>async()=>{ document.body.style.cursor="wait"; await new Promise(r=>setTimeout(r,20)); fn(); document.body.style.cursor=""; render(); };
   if($("#sd")) $("#sd").onclick=busy(()=>{C.simDay(); C.save();});
   if($("#sw")) $("#sw").onclick=busy(()=>C.simWeek());
+  if($("#watch")) $("#watch").onclick=()=>watchNext();
   $("#adv").onclick=busy(()=>{ const was=g.phase; C.advance(); if(was==="reg"||was==="pre"||was==="ctour") tab="conf"; if(was==="sel"||was==="or"||was==="ncaa") tab="bracket"; if(was==="post") tab="draft"; if(was==="draft"||(was==="portal"&&g.phase==="portal")) tab="portal"; });
   ({home,roster,sched,rank:rankings,conf,recruit,portal,nil,bracket,draft,teams,program,hist})[tab]();
   wire();
@@ -258,7 +262,8 @@ function recruit(){
   const needs=["PG","SG","SF","PF","C"].map(p=>p+" "+C.needAt(U,p)).join(" · ");
   const gem=r=>r.scouted>=2?(r.tru-r.ovr>=4?' <span class="est" style="color:#0a7d32">GEM</span>':r.tru-r.ovr<=-4?' <span class="est" style="color:#D71920">BUST</span>':""):"";
   if(rView==="teams"){ recruitTeams(); return; }
-  V().innerHTML=`<div class="row"><h2 style="flex:1">Recruiting</h2>${years.map(y=>`<button class="b sm ${y===rYear?"red":""}" data-yr="${y}">Class of ${y}${y===g.year?" (now)":""}</button>`).join(" ")} <button class="b sm" id="rTeams">Team class rankings</button></div>
+  if(rView==="hist"){ recruitHist(); return; }
+  V().innerHTML=`<div class="row"><h2 style="flex:1">Recruiting</h2>${years.map(y=>`<button class="b sm ${y===rYear?"red":""}" data-yr="${y}">Class of ${y}${y===g.year?" (now)":""}</button>`).join(" ")} <button class="b sm" id="rTeams">Team class rankings</button> <button class="b sm" id="rHist">Your history</button></div>
    <p class="small muted">Costs: Scout 10 points, Contact 15, Call 25, Visit 60 points plus one of your 5 official visits. NIL offers cost money from next year's budget, not points. In-state recruits lean toward home schools, and a recruit who lists "Close to home" leans even harder. ${U.state?"You recruit from "+U.state+".":""}</p>
    <div class="grid g4"><div class="card"><div class="hd">Recruiting points</div><div class="big">${g.rp}</div><div class="small muted">Refills every 7 days</div></div>
    <div class="card"><div class="hd">Official visits left</div><div class="big">${5-g.visits}</div><div class="small muted">A visit also reveals his true rating and dev trait</div></div>
@@ -274,13 +279,14 @@ function recruit(){
    <div class="tw"><table class="t"><thead><tr><th class="n">Rk</th><th>Recruit</th><th>Pos</th><th class="n">Ht</th><th>From</th><th class="n">GFO</th><th class="n">Ask</th><th>Wants</th><th>Stage</th><th>Leaders</th><th class="n">You</th><th></th></tr></thead><tbody>
    ${shown.map(r=>{ const lead=C.interestRank(r).slice(0,3); const mine=r.interest[g.user]||0; const rng=r.scouted>=2||r.visit? r.tru : r.scouted? (r.ovr-3)+"-"+(r.ovr+3) : r.rk<=100&&r.real? r.ovr : (r.ovr-5)+"-"+(r.ovr+5);
      const db=r.db>=0&&C.dealbreakerFails(U,r); const st=active?C.stage(r):"Future";
-     return `<tr><td class="n">${r.rk}</td><td><b>${esc(r.n)}</b>${r.real?' <span class="est">REAL</span>':""}${gem(r)}${r.visit?' <span class="est">'+C.DEV[r.dev]+'</span>':""}</td><td>${r.pos}</td><td class="n">${ht(r.h)}</td><td>${esc(r.ctry||r.st)}${U.state&&r.st===U.state?' <span class="est" style="color:#2e7d32">IN-STATE</span>':""}</td><td class="n">${rng}</td><td class="n">${C.money(r.ask)}</td>
+     return `<tr><td class="n">${r.rk}</td><td><b>${esc(r.n)}</b>${r.real?' <span class="est">REAL</span>':""}${r.juco?' <span class="est" title="Junior college transfer: arrives as a junior with 2 years left">JUCO</span>':""}${gem(r)}${r.visit?' <span class="est">'+C.DEV[r.dev]+'</span>':""}</td><td>${r.pos}</td><td class="n">${ht(r.h)}</td><td>${esc(r.ctry||r.st)}${U.state&&r.st===U.state?' <span class="est" style="color:#2e7d32">IN-STATE</span>':""}</td><td class="n">${rng}</td><td class="n">${C.money(r.ask)}</td>
      <td class="small">${esc(C.PRI[r.pri[0]])}${r.db>=0?' <span class="est" style="'+(db?"color:#D71920":"")+'">DEALBREAKER</span>':""}<br><span class="muted">${esc(C.PRI[r.pri[1]])}</span></td>
      <td class="small">${st==="Verbal"||st==="Signed"?st+" "+chip(r.commit):st}</td>
      <td class="small">${lead.map(([t])=>chip(t)).join(" ")}</td><td class="n">${mine?mine.toFixed(0):""}${r.offer?" · "+C.money(r.offer):""}</td>
      <td>${closed||r.stat==="signed"||r.commit===g.user?"":`<button class="b sm" data-ra="scout" data-r="${r.id}" title="10 recruiting points">Scout · 10</button> <button class="b sm" data-ra="contact" data-r="${r.id}" title="15 recruiting points">Contact · 15</button> <button class="b sm" data-ra="call" data-r="${r.id}" title="25 recruiting points">Call · 25</button>${active?` <button class="b sm" data-ra="visit" data-r="${r.id}" title="60 recruiting points and 1 of 5 official visits">Visit · 60</button> <button class="b sm red" data-ra="offer" data-r="${r.id}" title="NIL money from next year's budget, no points">NIL · ${C.money(r.ask)}</button>`:""}`}</td></tr>`; }).join("")}</tbody></table></div>`;
   $("#rs").value=rFilter.show;
   $("#rTeams").onclick=()=>{ rView="teams"; recruit(); wire(); };
+  $("#rHist").onclick=()=>{ rView="hist"; recruit(); wire(); };
   $("#autoRec").onchange=e=>{ C.setAuto(e.target.checked); toast(e.target.checked?"Staff auto-recruiting is on.":"Staff auto-recruiting is off."); };
   V().querySelectorAll("[data-yr]").forEach(b=>b.onclick=()=>{ rYear=+b.dataset.yr; recruit(); wire(); });
   $("#rs").onchange=e=>{rFilter.show=e.target.value; recruit(); wire();};
@@ -425,8 +431,11 @@ function drawBracket(){
 function draft(){
   const g=G(), Dr=g.draft;
   if(!Dr){ V().innerHTML=`<h2>NBA Draft</h2><p>Two rounds, 60 picks, right after the national championship. In 2027 the order follows the Gar's Scouting Report big board, with some team-to-team variance. Later years rank players by rating, potential, age and dev trait, with a few international picks mixed in. Drafted players leave your roster. Underclassmen who aren't picked come back.</p>`; return; }
-  V().innerHTML=`<h2>${Dr.y} NBA Draft</h2><p class="small muted">${Dr.y===2027?"Order built from the Gar's Scouting Report 2027 big board.":"Order built from draft scores."} NBA team order is random (no lottery is simulated).</p>
+  const pastY=Object.keys(g.drafts||{}).map(Number).filter(y=>y!==Dr.y).sort((a,b)=>b-a);
+  V().innerHTML=`<h2>${Dr.y} NBA Draft</h2><p class="small">This class is saved to your browser for <a href="../nba-gm/">NBA GM</a>: when an NBA GM season reaches the ${Dr.y} draft, these are the prospects on its board, in this order. (2027 uses the Gar's Scouting Report big board in both games.)</p>${pastY.length?`<p class="small">Earlier drafts: ${pastY.map(y=>`<button class="lnk" data-pd="${y}">${y}</button>`).join(" · ")}</p><div id="pdView"></div>`:""}<p class="small muted">${Dr.y===2027?"Order built from the Gar's Scouting Report 2027 big board.":"Order built from draft scores."} NBA team order is random (no lottery is simulated).</p>
   <div class="grid g2">${[1,2].map(rd=>`<div><h3>Round ${rd}</h3><div class="tw"><table class="t"><thead><tr><th class="n">Pick</th><th>Team</th><th>Player</th><th>From</th><th class="n">Board</th></tr></thead><tbody>${Dr.picks.filter(p=>p.rd===rd).map(p=>`<tr${p.school===g.user?' style="font-weight:700"':""}><td class="n">${p.pk}</td><td>${p.nba}</td><td>${p.pid&&g.players[p.pid]?plink(g.players[p.pid]):esc(p.name)}</td><td>${p.school?chip(p.school)+" "+tlink(p.school):esc(p.other||"")}</td><td class="n">${p.rank<=200?p.rank:""}</td></tr>`).join("")}</tbody></table></div></div>`).join("")}</div>`;
+  V().querySelectorAll("[data-pd]").forEach(b=>b.onclick=()=>{ const y=+b.dataset.pd, L=(g.drafts||{})[y]||[];
+    $("#pdView").innerHTML=`<h3>${y} NBA Draft</h3><div class="tw"><table class="t"><thead><tr><th class="n">Pick</th><th>Team</th><th>Player</th><th>From</th></tr></thead><tbody>${L.map(p=>`<tr${p[3]===g.user?' style="font-weight:700"':""}><td class="n">${p[0]}</td><td>${p[2]}</td><td>${esc(p[1])}</td><td>${p[3]?chip(p[3])+" "+tlink(p[3]):esc(p[4]||"")}</td></tr>`).join("")}</tbody></table></div>`; wire(); });
 }
 
 /* ---------- teams ---------- */
@@ -441,7 +450,10 @@ function teams(){
 }
 function hist(){
   const g=G();
-  V().innerHTML=`<h2>Your seasons</h2>${g.history.length?`<div class="tw"><table class="t"><thead><tr><th>Season</th><th>Team</th><th class="n">Record</th><th class="n">Conf</th><th>NCAA</th><th class="n">Goals met</th><th class="n">Class rank</th><th>Champion</th></tr></thead><tbody>${g.history.slice().reverse().map(h=>`<tr><td>${h.y-1}-${String(h.y).slice(2)}</td><td>${tlink(h.team)}</td><td class="n">${h.w}-${h.l}</td><td class="n">${h.cw}-${h.cl}${h.conf?" (tourney champ)":""}</td><td>${esc(h.ncaa)}${h.seed?" ("+h.seed+" seed)":""}</td><td class="n">${h.goals!=null?h.goals+"/"+(h.gn||3):""}</td><td class="n">${h.cr||""}</td><td>${h.champ?tlink(h.champ):""}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Finish a season to start your history.</p>'}
+  const ach=g.ach||{};
+  V().innerHTML=`<h2>Coach achievements <span class="muted" style="font-size:18px">${Object.keys(ach).length} of ${Object.keys(C.ACH).length}</span></h2>${g.career?'<p class="small muted">Career mode: you started at a bottom-of-the-conference school.</p>':""}
+  <div class="grid g4" style="margin-bottom:14px">${Object.entries(C.ACH).map(([k,t])=>`<div class="card" style="${ach[k]?"border-left:4px solid #D71920":"opacity:.55"}"><div class="small"><b>${esc(t)}</b></div><div class="small muted">${ach[k]?"Done in "+(ach[k]-1)+"-"+String(ach[k]).slice(2):"Not yet"}</div></div>`).join("")}</div>
+  <h2>Your seasons</h2>${g.history.length?`<div class="tw"><table class="t"><thead><tr><th>Season</th><th>Team</th><th class="n">Record</th><th class="n">Conf</th><th>NCAA</th><th class="n">Goals met</th><th class="n">Class rank</th><th>Champion</th></tr></thead><tbody>${g.history.slice().reverse().map(h=>`<tr><td>${h.y-1}-${String(h.y).slice(2)}</td><td>${tlink(h.team)}</td><td class="n">${h.w}-${h.l}</td><td class="n">${h.cw}-${h.cl}${h.conf?" (tourney champ)":""}</td><td>${esc(h.ncaa)}${h.seed?" ("+h.seed+" seed)":""}</td><td class="n">${h.goals!=null?h.goals+"/"+(h.gn||3):""}</td><td class="n">${h.cr||""}</td><td>${h.champ?tlink(h.champ):""}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Finish a season to start your history.</p>'}
   ${g.awards.length?`<h2>Awards</h2><div class="tw"><table class="t"><thead><tr><th>Season</th><th>Player of the Year</th><th>Freshman of the Year</th><th>First-team All-America</th></tr></thead><tbody>${g.awards.slice().reverse().map(a=>{ const n=id=>a.names&&a.names[id]?esc(a.names[id][0])+" ("+esc(G().teams[a.names[id][1]]?G().teams[a.names[id][1]].sh:"")+", "+a.names[id][3]+" ppg)":""; return `<tr><td>${a.y}</td><td>${n(a.poy)}</td><td>${n(a.froy)}</td><td class="small">${a.aa1.map(n).join("<br>")}</td></tr>`; }).join("")}</tbody></table></div>`:""}
   <h2>About the data</h2><div class="small" style="max-width:820px;line-height:1.6">
   <p><b>Rosters, coaches, 2026-27 stats, team colors:</b> ESPN, pulled ${D.pulled}. All 365 Division I teams and ${D.players.length.toLocaleString()} players.</p>
@@ -478,14 +490,15 @@ function boxModal(id){
   const side=(tid,rows,pts)=>{ const T=g.teams[tid]; const tot=rows.reduce((a,r)=>r.map((v,i)=>i<5?0:(a[i]||0)+v),[]);
     return `<h3>${chip(tid)} ${esc(T?T.sh:"")} ${pts}</h3><div class="tw"><table class="t"><thead><tr><th>Player</th><th>Pos</th><th class="n">MIN</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th><th class="n">STL</th><th class="n">BLK</th><th class="n">TO</th><th class="n">FG</th><th class="n">3PT</th><th class="n">FT</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${g.players[r[0]]?plink(g.players[r[0]]):esc(r[1])}${r[3]?"":' <span class="muted small">bench</span>'}</td><td>${r[2]}</td><td class="n">${r[4]}</td><td class="n"><b>${r[5]}</b></td><td class="n">${r[6]}</td><td class="n">${r[7]}</td><td class="n">${r[8]}</td><td class="n">${r[9]}</td><td class="n">${r[10]}</td><td class="n">${r[11]}-${r[12]}</td><td class="n">${r[13]}-${r[14]}</td><td class="n">${r[15]}-${r[16]}</td></tr>`).join("")}
     <tr style="font-weight:700"><td>Team</td><td></td><td></td><td class="n">${tot[5]||0}</td><td class="n">${tot[6]||0}</td><td class="n">${tot[7]||0}</td><td class="n">${tot[8]||0}</td><td class="n">${tot[9]||0}</td><td class="n">${tot[10]||0}</td><td class="n">${tot[11]||0}-${tot[12]||0}</td><td class="n">${tot[13]||0}-${tot[14]||0}</td><td class="n">${tot[15]||0}-${tot[16]||0}</td></tr></tbody></table></div>`; };
-  modal(`<div class="kick">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div><h2>${esc(g.teams[b.a]?g.teams[b.a].sh:"")} ${b.as} at ${esc(g.teams[b.h]?g.teams[b.h].sh:"")} ${b.hs}</h2>${side(b.a,b.pa,b.as)}${side(b.h,b.ph,b.hs)}`);
+  modal(`<div class="kick">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div><button class="b sm" id="bxReplay" style="float:right;margin-right:80px">Watch replay</button><h2>${esc(g.teams[b.a]?g.teams[b.a].sh:"")} ${b.as} at ${esc(g.teams[b.h]?g.teams[b.h].sh:"")} ${b.hs}</h2>${side(b.a,b.pa,b.as)}${side(b.h,b.ph,b.hs)}`);
+  const rb=document.querySelector(".modal:last-child #bxReplay"); if(rb) rb.onclick=()=>{ rb.closest(".modal").remove(); liveView(id); };
 }
 function teamModal(id){
   const g=G(), T=g.teams[id];
   const real=T.real;
   modal(`<div class="row"><div style="flex:1"><div class="kick">${esc(D.confs[T.conf])}</div><h1 style="margin-top:4px">${esc(T.loc)} ${esc(T.nick)}</h1>
    <p>${rec(T)} this sim season · Real 2026-27 so far: ${real.w}-${real.l} (margin ${real.mov>0?"+":""}${real.mov})</p>
-   <p>Coach <b>${esc(T.coach)}</b> (${T.cs}) · NIL ${C.money(T.nil)} <span class="est">${esc(T.nilsrc)}</span> · Prestige ${T.pres} · Facilities ${T.fac} · Titles ${T.titles} · Tournament trips (sim) ${T.apps}</p>
+   <p>Coach <b>${esc(T.coach)}</b> (${T.cs}) · NIL ${C.money(T.nil)} <span class="est">${esc(T.nilsrc)}</span> · Prestige ${T.pres} · Facilities ${T.fac} · Home court +${C.homeEdge(T).toFixed(1)} pts · Titles ${T.titles} · Tournament trips (sim) ${T.apps}</p>
    <p class="row"><span class="sw" style="background:${T.c1}"></span> ${esc(T.c1)} <span class="sw" style="background:${T.c2}"></span> ${esc(T.c2)}</p></div>
    <div class="row">${jersey(T,"0",false)}${jersey(T,"0",true)}</div></div>
    ${progHist(T)}
@@ -506,6 +519,108 @@ function playerModal(id){
    ${P.car.length?`<h3>Career (sim)</h3><div class="tw"><table class="t"><tr><th>Yr</th><th>Team</th><th class="n">GP</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th></tr>${P.car.map(c=>`<tr><td>${c.y}</td><td>${g.teams[c.t]?esc(g.teams[c.t].sh):""}</td><td class="n">${c.gp}</td><td class="n">${c.gp?(c.pts/c.gp).toFixed(1):"-"}</td><td class="n">${c.gp?(c.reb/c.gp).toFixed(1):"-"}</td><td class="n">${c.gp?(c.ast/c.gp).toFixed(1):"-"}</td></tr>`).join("")}</table></div>`:""}</div></div>`);
 }
 
-window.CBBUI={render, pickScreen};
+/* ---------- live game: play-by-play rebuilt from the box score, so it always matches the final ---------- */
+function seeded(str){ let h=1779033703^str.length; for(let i=0;i<str.length;i++){ h=Math.imul(h^str.charCodeAt(i),3432918353); h=h<<13|h>>>19; } return ()=>{ h=Math.imul(h^h>>>16,2246822507); h=Math.imul(h^h>>>13,3266489909); h^=h>>>16; return (h>>>0)/4294967296; }; }
+function buildPBP(id){
+  const g=G(), b=(g.box||{})[id]; if(!b) return null;
+  const R=seeded(String(id)); const last=n=>{ const p=String(n).split(" "); return p.length>1?p.slice(1).join(" "):n; };
+  const sides=[["a",b.a,b.pa],["h",b.h,b.ph]];
+  const ev=[];
+  for(const [k,tid,rows] of sides){
+    const poss=[];
+    rows.forEach((r,i)=>{ const tov=r[10], fgm=r[11], fga=r[12], tpm=r[13], tpa=r[14], ftm=r[15], fta=r[16];
+      for(let j=0;j<tpm;j++) poss.push({t:"3m",i}); for(let j=0;j<tpa-tpm;j++) poss.push({t:"3x",i});
+      for(let j=0;j<fgm-tpm;j++) poss.push({t:"2m",i}); for(let j=0;j<(fga-fgm)-(tpa-tpm);j++) poss.push({t:"2x",i});
+      for(let j=0;j<tov;j++) poss.push({t:"to",i});
+      let made=ftm, att=fta; while(att>0){ const n2=att>=2?2:1; const m=Math.min(made,n2, Math.round(made/att*n2+ (R()-0.5)*0.6)); const mm=Math.max(0,Math.min(n2,m)); poss.push({t:"ft",i,n:n2,m:mm}); made-=mm; att-=n2; }
+      if(made>0){ const f=poss.filter(p=>p.t==="ft"&&p.i===i&&p.m<p.n); for(const p of f){ while(made>0&&p.m<p.n){ p.m++; made--; } } }
+    });
+    for(let j=poss.length-1;j>0;j--){ const x=Math.floor(R()*(j+1)); [poss[j],poss[x]]=[poss[x],poss[j]]; }
+    // a few scoring runs: nudge some makes earlier or later so the game breathes
+    poss.forEach((p,j)=>{ p.time=Math.min(2399,Math.max(1,((j+R()*0.9)/poss.length)*2400)); p.side=k; p.tid=tid; p.rows=rows; });
+    ev.push(...poss);
+  }
+  ev.sort((x,y)=>x.time-y.time);
+  const rem={}; for(const [k,,rows] of sides) rem[k]={ast:rows.map(r=>r[7]), reb:rows.map(r=>r[6]), stl:rows.map(r=>r[8]), blk:rows.map(r=>r[9])};
+  const pickW=(arr,excl)=>{ let tot=0; arr.forEach((v,i)=>{ if(i!==excl&&v>0) tot+=v; }); if(!tot) return -1; let x=R()*tot; for(let i=0;i<arr.length;i++){ if(i===excl||arr[i]<=0) continue; x-=arr[i]; if(x<=0) return i; } return -1; };
+  let hs=0, as=0; const out=[];
+  for(const e of ev){
+    const me=e.side, op=me==="h"?"a":"h", rows=e.rows, orows=me==="h"?b.pa:b.ph, nm=last(rows[e.i][1]);
+    let txt="", pts=0;
+    if(e.t==="3m"||e.t==="2m"){ pts=e.t==="3m"?3:2; const ai=R()<0.55?pickW(rem[me].ast,e.i):-1; if(ai>=0) rem[me].ast[ai]--; txt=nm+(e.t==="3m"?[" hits a three"," buries a three"," drills it from deep"][Math.floor(R()*3)]:[" scores inside"," hits a jumper"," finishes at the rim"," knocks down a pull-up"][Math.floor(R()*4)])+(ai>=0?" ("+last(rows[ai][1])+" assist)":""); }
+    else if(e.t==="3x"||e.t==="2x"){ let bl=""; if(e.t==="2x"&&R()<0.25){ const bi=pickW(rem[op].blk); if(bi>=0){ rem[op].blk[bi]--; bl=", blocked by "+last(orows[bi][1]); } }
+      const off=R()<0.3; const ri=off?pickW(rem[me].reb):pickW(rem[op].reb); if(ri>=0) (off?rem[me]:rem[op]).reb[ri]--;
+      txt=nm+(e.t==="3x"?" misses a three":" misses a shot")+bl+(ri>=0?". Rebound "+last((off?rows:orows)[ri][1])+(off?" (offensive)":""):""); }
+    else if(e.t==="to"){ const si=R()<0.6?pickW(rem[op].stl):-1; if(si>=0) rem[op].stl[si]--; txt=nm+(si>=0?" is stripped by "+last(orows[si][1]):[" throws it away"," travels"," steps out of bounds"," is called for an offensive foul"][Math.floor(R()*4)]); }
+    else if(e.t==="ft"){ pts=e.m; txt=nm+" makes "+e.m+" of "+e.n+" free throw"+(e.n>1?"s":""); }
+    if(me==="h") hs+=pts; else as+=pts;
+    out.push({time:e.time, side:me, i:e.i, pts, t:e.t, txt, hs, as});
+  }
+  return {b, ev:out};
+}
+let liveTimer=null;
+function liveView(id){
+  const g=G(), P=buildPBP(id); if(!P){ toast("No box score for that game."); return; }
+  const b=P.b, TA=g.teams[b.a], TH=g.teams[b.h];
+  modal(`<div class="kick" id="lvTag">${esc(b.tag||"Regular season")} · ${esc(fmtDate(b.d))}</div>
+   <div class="lvbug"><div class="lvt">${chip(b.a)} <span class="lvn">${esc(TA.sh)}</span> <span class="lvs" id="lvA">0</span></div><div class="lvc"><div id="lvClock">1st 20:00</div><div class="small muted" id="lvState">1st half</div></div><div class="lvt" style="justify-content:flex-end"><span class="lvs" id="lvH">0</span> <span class="lvn">${esc(TH.sh)}</span> ${chip(b.h)}</div></div>
+   <div class="small" style="margin:4px 0 2px">Win probability</div><div class="lvwp"><i id="lvWP" style="background:${tcol(TA)}"></i><b style="background:${tcol(TH)}"></b></div><div class="row small" style="justify-content:space-between"><span id="lvWPa"></span><span id="lvWPh"></span></div>
+   <div class="row" style="gap:6px;margin:10px 0"><button class="b sm red" id="lvPlay">Pause</button><button class="b sm" data-sp="1">1x</button><button class="b sm" data-sp="3">3x</button><button class="b sm" data-sp="8">8x</button><button class="b sm" id="lvEnd">Skip to final</button><button class="b sm" id="lvBox" style="display:none">Box score</button></div>
+   <div class="grid g2"><div><h3>Play by play</h3><div id="lvFeed" class="lvfeed"></div></div><div><h3>Leaders</h3><div id="lvLead"></div><h3>Team stats</h3><div id="lvStats"></div></div></div>`);
+  const m=document.querySelector(".modal:last-child"); const box=m.querySelector(".box"); box.style.maxWidth="980px";
+  let t=0, k=0, sp=1, paused=false, half=false; const N=P.ev.length;
+  const pre=(C.homeEdge?C.homeEdge(TH):3.2)*(b.tag?0:1);
+  const Phi=x=>1/(1+Math.exp(-1.702*x));
+  const stats={a:{}, h:{}};
+  const draw=()=>{
+    const e=k>0?P.ev[k-1]:{hs:0,as:0};
+    m.querySelector("#lvA").textContent=e.as; m.querySelector("#lvH").textContent=e.hs;
+    const left=Math.max(0,2400-t), hf=t<1200?"1st":"2nd", cl=Math.max(0,(t<1200?1200-t:2400-t)); const mm=Math.floor(cl/60), ss=Math.floor(cl%60);
+    m.querySelector("#lvClock").textContent=k>=N?"Final":hf+" "+mm+":"+String(ss).padStart(2,"0");
+    const r=left/2400, sd=11*Math.sqrt(r)+0.05; const p=k>=N?(e.hs>e.as?1:0):Phi((e.hs-e.as+pre*r)/sd);
+    m.querySelector("#lvWP").style.width=Math.round((1-p)*100)+"%"; m.querySelector("#lvWPa").textContent=TA.sh+" "+Math.round((1-p)*100)+"%"; m.querySelector("#lvWPh").textContent=TH.sh+" "+Math.round(p*100)+"%";
+    const feed=P.ev.slice(Math.max(0,k-14),k).reverse().map(x=>{ const T=x.side==="h"?TH:TA; const c2=Math.max(0,(x.time<1200?1200-x.time:2400-x.time)); return `<div class="lvrow${x.pts?" sc":""}"><span class="small muted">${x.time<1200?"1st":"2nd"} ${Math.floor(c2/60)}:${String(Math.floor(c2%60)).padStart(2,"0")}</span> ${chip(T.id)} ${esc(x.txt)}${x.pts?` <b>${x.as}-${x.hs}</b>`:""}</div>`; }).join("");
+    m.querySelector("#lvFeed").innerHTML=feed||'<div class="muted small">Tip-off.</div>';
+    // running leaders and team stats from the plays shown so far
+    const S={a:{pts:{},fgm:0,fga:0,tpm:0,tpa:0,to:0},h:{pts:{},fgm:0,fga:0,tpm:0,tpa:0,to:0}};
+    for(let j=0;j<k;j++){ const x=P.ev[j], s=S[x.side]; if(x.pts) s.pts[x.i]=(s.pts[x.i]||0)+x.pts; if(x.t==="3m"||x.t==="2m"){ s.fgm++; s.fga++; } if(x.t==="3x"||x.t==="2x") s.fga++; if(x.t==="3m"){ s.tpm++; s.tpa++; } if(x.t==="3x") s.tpa++; if(x.t==="to") s.to++; }
+    const lead=(sd2,rows,T)=>{ const L=Object.entries(S[sd2].pts).sort((x,y)=>y[1]-x[1]).slice(0,3); return `<div class="small" style="margin-bottom:6px">${chip(T.id)} ${L.map(([i,v])=>esc(rows[i][1])+" "+v).join(" · ")||"-"}</div>`; };
+    m.querySelector("#lvLead").innerHTML=lead("a",b.pa,TA)+lead("h",b.ph,TH);
+    const row=(l,f)=>`<tr><td>${l}</td><td class="n">${f(S.a)}</td><td class="n">${f(S.h)}</td></tr>`;
+    m.querySelector("#lvStats").innerHTML=`<table class="t"><thead><tr><th></th><th class="n">${esc(TA.ab)}</th><th class="n">${esc(TH.ab)}</th></tr></thead><tbody>${row("FG",s=>s.fgm+"-"+s.fga)}${row("3PT",s=>s.tpm+"-"+s.tpa)}${row("Turnovers",s=>s.to)}</tbody></table>`;
+    if(k>=N){ m.querySelector("#lvState").textContent=(e.hs>e.as?TH.sh:TA.sh)+" wins"; m.querySelector("#lvBox").style.display=""; m.querySelector("#lvPlay").style.display="none"; }
+  };
+  const stop=()=>{ if(liveTimer){ clearInterval(liveTimer); liveTimer=null; } };
+  const tick=()=>{ if(paused) return; t+=2*sp; if(!half && t>=1200){ t=1200; half=true; paused=true; m.querySelector("#lvState").textContent="Halftime"; m.querySelector("#lvPlay").textContent="Start 2nd half"; }
+    while(k<N && P.ev[k].time<=t) k++; if(t>=2400){ k=N; stop(); } draw(); };
+  m.querySelector("#lvPlay").onclick=()=>{ paused=!paused; m.querySelector("#lvPlay").textContent=paused?"Resume":"Pause"; if(!paused) m.querySelector("#lvState").textContent=t>=1200?"2nd half":"1st half"; };
+  m.querySelectorAll("[data-sp]").forEach(x=>x.onclick=()=>{ sp=+x.dataset.sp; m.querySelectorAll("[data-sp]").forEach(y=>y.classList.toggle("red",y===x)); });
+  m.querySelector("[data-sp='1']").classList.add("red");
+  m.querySelector("#lvEnd").onclick=()=>{ t=2400; k=N; stop(); draw(); };
+  m.querySelector("#lvBox").onclick=()=>{ m.remove(); stop(); boxModal(id); };
+  const close=()=>{ stop(); render(); };
+  m.querySelector(".x").addEventListener("click",close); m.addEventListener("click",e=>{ if(e.target===m) close(); });
+  stop(); draw(); liveTimer=setInterval(tick,50);
+}
+function watchNext(){
+  const g=G(); if(!C.userHasNext()){ toast("You don't have another game this round."); return; }
+  const id=C.playToNextGame(); render();
+  if(id) liveView(id); else toast("No game for you this round (a bye, or you're out).");
+}
+
+/* ---------- recruiting history ---------- */
+function recruitHist(){
+  const g=G(); const yrs=Object.keys(g.recHist||{}).map(Number).sort((a,b)=>b-a);
+  const status=pid=>{ const P=pid&&g.players[pid]; if(!P) return '<span class="muted">Left the program</span>';
+    if(P.tid===g.user) return "On your roster · "+ovrc(P.ovr)+" "+P.cls; if(P.gone) return esc(P.gone[0].toUpperCase()+P.gone.slice(1)); if(P.tid) return "Transferred to "+chip(P.tid)+" "+tlink(P.tid); return "In the portal"; };
+  V().innerHTML=`<div class="row"><h2 style="flex:1">Your recruiting history</h2><button class="b sm" id="rBack">Back to recruits</button></div>
+  <p class="small muted">Every class you signed, how each player turned out, and the targets who picked someone else. A class is saved on signing day.</p>
+  ${yrs.length?yrs.map(y=>{ const h=g.recHist[y]; return `<div class="card" style="margin:10px 0"><div class="row"><h3 style="flex:1;margin:0">Class of ${y} · ${tlink(h.team)}</h3><b>${h.rank?"No. "+h.rank+" class":"Unranked"}</b>${h.pts?`<span class="small muted">${h.pts} pts</span>`:""}</div>
+    <div class="tw"><table class="t"><thead><tr><th class="n">Rk</th><th>Signee</th><th>Pos</th><th>From</th><th class="n">Rating then</th><th>Now</th></tr></thead><tbody>${h.signed.map(r=>`<tr><td class="n">${r.juco?"JUCO":r.rk}</td><td>${r.pid&&g.players[r.pid]?plink(g.players[r.pid]):esc(r.n)}</td><td>${r.pos}</td><td class="small">${esc(r.st||"")}</td><td class="n">${r.ovr}</td><td class="small">${status(r.pid)}</td></tr>`).join("")||'<tr><td colspan="6" class="muted">Nobody signed.</td></tr>'}</tbody></table></div>
+    ${h.lost.length?`<div class="small" style="margin-top:6px"><b>Got away:</b> ${h.lost.map(x=>`No. ${x[2]} ${esc(x[0])} (${x[1]}) to ${chip(x[3])} ${esc(g.teams[x[3]]?g.teams[x[3]].sh:"")}`).join(" · ")}</div>`:""}</div>`; }).join(""):'<p class="muted">Your first class is saved after signing day at the end of this season.</p>'}`;
+  $("#rBack").onclick=()=>{ rView="players"; recruit(); wire(); };
+}
+
+window.CBBUI={render, pickScreen, liveView};
 boot();
 })();
