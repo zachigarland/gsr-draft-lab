@@ -306,7 +306,7 @@ UConn · So · SG · 6'6" · draft-night age 21.2
 
 UConn · Fr · SG/SF · 6'6" · draft-night age 19.3
 
-**Why he's here.** Landrew has an NBA body and an NBA role already: a strong wing who defends, rebounds and finishes. The outlets mostly have him between 8th and 17th. I'm in that range because the jumper hasn't fallen yet and his scoring hasn't jumped. His 28 points against Kansas show what he can be.
+**Why he's here.** Landrew has an NBA body and an NBA role already: a strong wing who defends, rebounds and finishes. The outlets mostly have him between 8th and 17th, with Sam Vecenie lower at 25th. I'm in that range because the jumper hasn't fallen yet and his scoring hasn't jumped. His 28 points against Kansas show what he can be.
 
 **NBA role.** A rotation wing who defends, rebounds and attacks closeouts. A starter if the shot comes.
 
@@ -734,7 +734,7 @@ Projected NBA outcome: end of the roster.
 
 Missouri · Fr · PF/C · 6'10" · draft-night age about 19.4 · Another year
 
-**Why he's here.** Bryant is an efficient, shot-blocking freshman big who has made some threes, and the outlets mostly have him between 19th and 37th. I'm in that range. His rebounding is low for a 6-10 big, and that's the main reason he sits at the top of Tier D instead of in Tier C.
+**Why he's here.** Bryant is an efficient, shot-blocking freshman big who has made some threes. The outlets mostly have him between 19th and 37th, and the TPM consensus has him 80th. I'm in that range. His rebounding is low for a 6-10 big, and that's the main reason he sits at the top of Tier D instead of in Tier C.
 
 **NBA role.** An end-of-rotation big early who blocks shots, finishes and can step out to the corner.
 
@@ -938,7 +938,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **42. Adonis Ratliff**, USC (Fr, PF/C, 6'11", Another year)
 
-**Why he's here.** Ratliff is a 6-11 freshman who takes a lot of threes and creates turnovers, and the outlets mostly have him between 27th and 31st. I'm lower because his efficiency is low and he's struggled against good teams. **NBA role.** A stretch big who spaces the floor and blocks shots. He needs G League time or another college season. **Strengths.** He shoots from deep with confidence and gets steals and blocks at a high rate for a big. **Weaknesses.** He's inefficient, he rebounds little for his size and he plays limited minutes. **Needs to improve.** Make a higher share of his threes, rebound in traffic and earn starter minutes. **Worth knowing.** He starts for USC as a freshman and had 25 points with five threes against Milwaukee in the opener. **Stats.** 9.1 pts, 4.6 reb, 1.1 ast, 36.4% from three (20-55), 57.7 TS% in 14 games. **Comps.** Wendell Carter Jr. / Quincy Miller / Diamond Stone.
+**Why he's here.** Ratliff is a 6-11 freshman who takes a lot of threes and creates turnovers. The outlets mostly have him between 27th and 31st, and the TPM consensus has him 72nd. I'm lower because his efficiency is low and he's struggled against good teams. **NBA role.** A stretch big who spaces the floor and blocks shots. He needs G League time or another college season. **Strengths.** He shoots from deep with confidence and gets steals and blocks at a high rate for a big. **Weaknesses.** He's inefficient, he rebounds little for his size and he plays limited minutes. **Needs to improve.** Make a higher share of his threes, rebound in traffic and earn starter minutes. **Worth knowing.** He starts for USC as a freshman and had 25 points with five threes against Milwaukee in the opener. **Stats.** 9.1 pts, 4.6 reb, 1.1 ast, 36.4% from three (20-55), 57.7 TS% in 14 games. **Comps.** Wendell Carter Jr. / Quincy Miller / Diamond Stone.
 
 **43. Miles Sadler**, West Virginia (Fr, PG, 6'0", Another year)
 
