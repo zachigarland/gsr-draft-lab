@@ -186,7 +186,7 @@ Stojakovic scored 46 at Duke on Nov 17, the most ever by a visiting player at Ca
 
 Through Dec 23 (11 games): 23.6 points, 5.5 rebounds and 3.5 assists in 27.7 minutes. 31.2% from three on 32 attempts and 65.3% true shooting.
 
-Comps: Georges Niang (ceiling), Malik Hairston (likely), Vincent Edwards (floor).
+Comps: Jimmy Butler (ceiling), Jaime Jaquez Jr. (likely), Terrence Shannon Jr. (floor).
 
 ### 16. Tim Ibukunoluwa
 
