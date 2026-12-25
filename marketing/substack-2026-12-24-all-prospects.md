@@ -192,7 +192,7 @@ Comps: Georges Niang (ceiling), Malik Hairston (likely), Vincent Edwards (floor)
 
 Siena · Fr · SF/PF · 6'8" · draft-night age about 19.4 · Another year
 
-Ibukunoluwa is a 6-8 freshman from Perth, Australia, putting up huge scoring and rebounding numbers at Siena. He scores inside and out and finishes everything around the rim. His career high is 34 points with 15 rebounds against Bucknell. The schedule is the catch, and Sam Vecenie of The Athletic is more skeptical than Draft Twitter. I'm still betting on a freshman who produces like this anywhere.
+Ibukunoluwa is a 6-8 freshman from Perth, Australia, putting up huge scoring and rebounding numbers at Siena. He scores inside and out and finishes everything around the rim. His career high is 34 points with 15 rebounds against Bucknell. The schedule is the catch, and Sam Vecenie is more skeptical than Draft Twitter. I'm still betting on a freshman who produces like this anywhere.
 
 Through Dec 23 (14 games): 21.5 points, 10.2 rebounds and 2.6 assists in 32.3 minutes, with 1.5 blocks. 37.5% from three on 40 attempts and 62.9% true shooting.
 
