@@ -55,7 +55,6 @@ run([sys.executable, W + 'statcomps/write_similar_xlsx.py'])
 # share cards for every player and the board link preview, then point every page at the new preview
 print(run([sys.executable, W + 'og/player_cards.py', today_txt] + ([] if '--cards' in sys.argv else ['--changed']))[-200:])
 print(run([sys.executable, W + 'og/board_og.py', today_txt])[-200:])
-print(run([sys.executable, W + 'statcomps/stock_build.py', today_txt])[-200:])
 import re as _re, glob as _glob
 _v = open(W + 'og_version.txt').read().strip()
 for _f in _glob.glob(MAIN + '**/*.html', recursive=True):
