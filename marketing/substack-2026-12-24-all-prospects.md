@@ -836,7 +836,7 @@ USC · Fr · SF · 6'8" · draft-night age 19.8 · Another year
 
 **Worth knowing.** He averaged 26.1 points as a high school senior at St. John Bosco. Eric Musselman calls him a true positionless fit.
 
-**What others say.** Wasserman has him 12th in his latest mock and compares him to Peyton Watson because of his fluidity at 6-9 and his defensive energy. Owen Jury says he has started to look like the lottery project people expected before the season.
+**What others say.** Wasserman has him 12th in his Dec. 22 mock and compares him to Peyton Watson because of his fluidity at 6-9 and his defensive energy. Owen Jury says he has started to look like the lottery project people expected before the season.
 
 **Stats.** Through Dec 23 (11 games): 7.8 points, 4.5 rebounds and 1.2 assists in 20.6 minutes. 46.2% from three on 26 attempts and 56.9% true shooting.
 
@@ -936,7 +936,7 @@ Nebraska · Sr · SF · 6'7" · draft-night age 23.0
 
 **Stats.** Through Dec 23 (13 games): 18.7 points, 4.8 rebounds and 2.9 assists in 31.6 minutes, with 1.5 steals. 38.7% from three on 119 attempts and 63.5% true shooting.
 
-**Comps.** Dorian Finney-Smith (ceiling), Georges Niang (likely), Jaylin Williams (floor).
+**Comps.** Dorian Finney-Smith (ceiling), Georges Niang (likely), Alex Ducas (floor).
 
 ### 38. Tyler Tanner
 
@@ -1076,7 +1076,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **56. Milan Momcilovic**, Kentucky (Sr, PF, 6'8")
 
-**Why he's here.** Momcilovic is one of the best shooters in college basketball history, and his shooting holds up against good teams. The outlets have him between 39th and 58th. I'm at 56 because he doesn't rebound, defend or get to the line. **NBA role.** A shooting specialist who spaces the floor as a stretch four. **Strengths.** He shoots from deep on huge volume, makes his free throws and almost never turns it over. **Weaknesses.** He rebounds very little for a 6-8 forward, rarely gets to the line and struggles on defense. **Needs to improve.** Hold up on defense and rebound his position. **Worth knowing.** He shot 48.7% from three at Iowa State last season before transferring to Kentucky. **Stats.** 14.8 pts, 4.2 reb, 2.2 ast, 40.0% from three (42-105), 61.2 TS% in 13 games. **Comps.** Chandler Parsons / Jaylin Williams / Andrew White III.
+**Why he's here.** Momcilovic is one of the best shooters in college basketball history, and his shooting holds up against good teams. The outlets have him between 39th and 58th. I'm at 56 because he doesn't rebound, defend or get to the line. **NBA role.** A shooting specialist who spaces the floor as a stretch four. **Strengths.** He shoots from deep on huge volume, makes his free throws and almost never turns it over. **Weaknesses.** He rebounds very little for a 6-8 forward, rarely gets to the line and struggles on defense. **Needs to improve.** Hold up on defense and rebound his position. **Worth knowing.** He shot 48.7% from three at Iowa State last season before transferring to Kentucky. **Stats.** 14.8 pts, 4.2 reb, 2.2 ast, 40.0% from three (42-105), 61.2 TS% in 13 games. **Comps.** Chandler Parsons / Svi Mykhailiuk / Andrew White III.
 
 **57. Anthony Thompson**, Ohio State (Fr, SF/PF, 6'9", Another year)
 
@@ -1300,7 +1300,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **112. Braeden Shrewsberry**, Notre Dame (Sr, SG, 6'4")
 
-**Why he's here.** Shrewsberry is a volume shooter whose shooting holds up against good teams. Elite shooting gets a look, even for a senior. No outlet has him yet. **NBA role.** A floor-spacing shooter at the end of a bench, likely starting on a two-way deal. **Strengths.** He makes threes on huge volume, takes care of the ball and stays efficient against good teams. **Weaknesses.** He rarely gets to the line, his free throws are shaky and he creates few steals. **Needs to improve.** Defend and make plays when teams run him off the line. **Worth knowing.** He scored 31 against Ohio State. **Stats.** 17.1 pts, 3.2 reb, 2.6 ast, 43.9% from three (47-107), 67.0 TS% in 13 games. **Comps.** Max Strus / Sam Merrill / Markus Howard.
+**Why he's here.** Shrewsberry is a volume shooter whose shooting holds up against good teams. Elite shooting gets a look, even for a senior. No outlet has him yet. **NBA role.** A floor-spacing shooter at the end of a bench, likely starting on a two-way deal. **Strengths.** He makes threes on huge volume, takes care of the ball and stays efficient against good teams. **Weaknesses.** He rarely gets to the line, his free throws are shaky and he creates few steals. **Needs to improve.** Defend and make plays when teams run him off the line. **Worth knowing.** He scored 31 against Ohio State. **Stats.** 17.1 pts, 3.2 reb, 2.6 ast, 43.9% from three (47-107), 67.0 TS% in 13 games. **Comps.** Max Strus / Sam Merrill / Buddy Boeheim.
 
 **113. Dante Allen**, Miami (So, SG, 6'4", Another year)
 
@@ -1416,7 +1416,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **141. Trent Egbiremolen**, Siena (Fr, SG, 6'5", Another year)
 
-**Why he's here.** Egbiremolen is a 6-5 freshman who scores, rebounds and gets to the line, and he's been hot lately. No outlet has him yet. His three hasn't fallen and he rarely passes, so he's in the 140s with room to climb. **NBA role.** A scoring guard prospect who likely needs another year. **Strengths.** He gets to the line at an elite rate, rebounds and blocks shots for a guard. He's been scoring more over his last five games. **Weaknesses.** His three hasn't fallen, he rarely passes and his assist-to-turnover ratio is low. **Needs to improve.** Make threes and make the simple pass when the defense collapses on him. **Worth knowing.** He scored 33 at Monmouth on Dec. 15. He's a freshman at Siena, where he plays with Tim Ibukunoluwa and Pace Prosser. **Stats.** 18.2 pts, 6.6 reb, 2.3 ast, 25.9% from three (15-58), 58.0 TS% in 14 games. **Comps.** Tristan Thompson / Jordan Williams / Kevin Murphy.
+**Why he's here.** Egbiremolen is a 6-5 freshman who scores, rebounds and gets to the line, and he's been hot lately. No outlet has him yet. His three hasn't fallen and he rarely passes, so he's in the 140s with room to climb. **NBA role.** A scoring guard prospect who likely needs another year. **Strengths.** He gets to the line at an elite rate, rebounds and blocks shots for a guard. He's been scoring more over his last five games. **Weaknesses.** His three hasn't fallen, he rarely passes and his assist-to-turnover ratio is low. **Needs to improve.** Make threes and make the simple pass when the defense collapses on him. **Worth knowing.** He scored 33 at Monmouth on Dec. 15. He's a freshman at Siena, where he plays with Tim Ibukunoluwa and Pace Prosser. **Stats.** 18.2 pts, 6.6 reb, 2.3 ast, 25.9% from three (15-58), 58.0 TS% in 14 games. **Comps.** Danuel House Jr. / A.J. Lawson / Kevin Murphy.
 
 **142. Xavier Edmonds**, TCU (Sr, PF, 6'8")
 
@@ -1424,7 +1424,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **143. Blake Harper**, VCU (Jr, SF, 6'7", Another year)
 
-**Why he's here.** Harper is an efficient scorer who gets to the line a ton, and he's scored even more against good teams. No outlet has him yet. He's in the 140s because he doesn't rebound or defend at a high level for a wing. **NBA role.** A scoring wing off the bench. **Strengths.** He scores efficiently, draws fouls at an elite rate and makes his free throws. He's played his best against good teams. **Weaknesses.** He rebounds little for a 6-7 wing and rarely gets steals or blocks. **Needs to improve.** Defend and rebound. Scoring wings who don't defend have a hard time getting minutes. **Worth knowing.** He scored 33 at Mississippi State on Dec. 19. He's a junior at VCU. **Stats.** 19.2 pts, 4.5 reb, 2.7 ast, 41.9% from three (26-62), 66.7 TS% in 13 games. **Comps.** Keldon Johnson / Kobe Brown / Javon Freeman-Liberty.
+**Why he's here.** Harper is an efficient scorer who gets to the line a ton, and he's scored even more against good teams. No outlet has him yet. He's in the 140s because he doesn't rebound or defend at a high level for a wing. **NBA role.** A scoring wing off the bench. **Strengths.** He scores efficiently, draws fouls at an elite rate and makes his free throws. He's played his best against good teams. **Weaknesses.** He rebounds little for a 6-7 wing and rarely gets steals or blocks. **Needs to improve.** Defend and rebound. Scoring wings who don't defend have a hard time getting minutes. **Worth knowing.** He scored 33 at Mississippi State on Dec. 19. He's a junior at VCU. **Stats.** 19.2 pts, 4.5 reb, 2.7 ast, 41.9% from three (26-62), 66.7 TS% in 13 games. **Comps.** Keldon Johnson / Kobe Brown / Justin James.
 
 **144. Cayden Boozer**, Duke (So, PG, 6'4", Another year)
 
