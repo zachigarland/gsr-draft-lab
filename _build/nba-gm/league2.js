@@ -220,7 +220,7 @@ function renderCalendar(){
 
 /* ---------- free agency as a market: CPU teams bid, players choose ---------- */
 function faScore(p, offer){
-  const dem = faDemand(p), m = STATE.faMarket;
+  const dem = faDemand(p, offer.team), m = STATE.faMarket;
   const money = offer.salary / Math.max(1, dem);
   if(money < 0.85 && !(m && m.day>=m.maxDays-1 && offer.salary>=minSalary(p.yos||0))) return -999;
   let s = Math.min(money, 1.35)*60;
@@ -262,12 +262,12 @@ function cpuMakeOffers(){
     if(mine.length>=3 || standardCount(tk) + mine.length >= 15) return;
     const counts = positionCounts(tk);
     const cands = pool.filter(p=>!faOffers(p.uid).some(o=>o.team===tk)).slice(0,60).filter(p=>{
-      const d = faDemand(p), r = offerRoute(tk, p, d); return r.ok && (r.kind!=='min' || d<=minSalary(p.yos||0)*1.001);
+      const d = faDemand(p, tk), r = offerRoute(tk, p, d); return r.ok && (r.kind!=='min' || d<=minSalary(p.yos||0)*1.001);
     });
     if(!cands.length) return;
     const pick = weightedChoice(cands.slice(0,12), p=>Math.pow(Math.max(p.ovr,1),1.6)*Math.exp(faFitScore(p,tk)/18)*Math.exp(positionNeedScore(counts,p.pos)/2));
     if(!pick) return;
-    const d = faDemand(pick), r = offerRoute(tk, pick, d);
+    const d = faDemand(pick, tk), r = offerRoute(tk, pick, d);
     const salary = r.kind==='min' ? minSalary(pick.yos||0) : Math.round(d*(0.95+Math.random()*0.15)/50000)*50000;
     const r2 = offerRoute(tk, pick, salary);
     if(!r2.ok) return;

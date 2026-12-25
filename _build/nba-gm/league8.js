@@ -129,14 +129,12 @@ window.advancePlayoffRound = function(){
   if(!before && STATE.playoffs && STATE.playoffs.champion && STATE.ownerMsgSeason !== STATE.seasonYear){
     STATE.ownerMsgSeason = STATE.seasonYear;
     checkSeasonAchievements();
-    STATE.ownerMsg = {season:STATE.seasonLabel, text:ownerMessage()};
-    logNews(`A message from ownership: ${STATE.ownerMsg.text}`);
   }
   return r;
 };
 window.renderFiredScreen = function(){
   const seat = STATE.gmSeat;
-  const offers = STATE.jobOffers ||= STATE.teams.filter(t=>t.key!==STATE.userTeam).sort((a,b)=>winPct(a)-winPct(b)).slice(0,6).map(t=>t.key).sort(()=>Math.random()-0.5).slice(0,3);
+  const offers = STATE.jobOffers ||= STATE.teams.filter(t=>t.key!==STATE.userTeam).sort((a,b)=>winPct(a)-winPct(b)).slice(0,6).map(t=>t.key).sort(()=>Math.random()-0.5).slice(0, gameDiff().jobOffers||3);
   return `<div style="max-width:620px;margin:60px auto;padding:0 20px" class="card">
     <h1 style="margin-top:0">You've been fired</h1>
     <p class="muted">Ownership of the ${teamName(STATE.userTeam)} moved on after ${seat.seasonsAsGM} season(s). Other teams want to talk.</p>
@@ -148,7 +146,7 @@ window.attachFiredHandlers = function(){
   document.querySelectorAll('[data-takejob]').forEach(x=>x.onclick = ()=>{
     const old = STATE.userTeam, k = x.dataset.takejob;
     (STATE.gmHistory ||= []).push({team:old, seasons:STATE.gmSeat.seasonsAsGM, until:STATE.seasonLabel});
-    STATE.userTeam = k; STATE.gmSeat = {confidence:60, seasonsAsGM:0, expectedWins:expectedWinsFor(k), fired:false}; delete STATE.jobOffers;
+    STATE.userTeam = k; STATE.gmSeat = {confidence:seatStart(60), seasonsAsGM:0, expectedWins:seatExpected(k), fired:false}; delete STATE.jobOffers;
     logNews(`You were hired as GM of the ${teamName(k)}.`); NAV = 'dashboard'; saveGame(); render();
   });
 };
@@ -268,15 +266,17 @@ window.attachStartHandlers = function(){ __startH8.apply(this, arguments); const
 /* ---------- pages ---------- */
 function renderSettings(){
   const s = settings();
-  const slider = (k, label, min, max, step, fmt, note) => `<tr><td><b>${label}</b><div class="tiny muted">${note}</div></td><td><input type="range" data-set="${k}" min="${min}" max="${max}" step="${step}" value="${s[k]}" style="width:220px;accent-color:#D71920" aria-label="${label}"></td><td class="mono" data-setv="${k}">${fmt(s[k])}</td></tr>`;
+  // stacked rows (not a table) so the sliders stay on screen on a phone
+  const slider = (k, label, min, max, step, fmt, note) => `<div style="padding:10px 0;border-bottom:1px solid var(--gm-border)"><b>${label}</b><div class="tiny muted">${note}</div>
+    <div class="flexrow" style="gap:12px;align-items:center;margin-top:6px"><input type="range" data-set="${k}" min="${min}" max="${max}" step="${step}" value="${s[k]}" style="flex:1;max-width:340px;accent-color:#D71920" aria-label="${label}"><span class="mono" data-setv="${k}" style="min-width:60px">${fmt(s[k])}</span></div></div>`;
   const pct = v => `${Math.round(v*100)}%`;
   return `<div class="card"><h3>League settings</h3><p class="small">Tune the league to taste. Changes apply right away. The defaults match the real NBA as closely as the game can.</p>
-    <div class="tablewrap"><table><tbody>
+    <div>
     ${slider('prog','Player progression',0.5,1.5,0.05,pct,'How fast young players improve.')}
     ${slider('injury','Injury rate',0,2,0.1,pct,'0% turns injuries off.')}
-    ${slider('trade','Trade difficulty',0.8,1.4,0.02,pct,'How much more CPU teams need to get back to say yes.')}
+    ${slider('trade','Trade strictness',0.8,1.4,0.02,pct,'On top of your difficulty. 100% is normal for it.')}
     ${slider('scoring','Scoring level',-8,8,1,v=>(v>0?'+':'')+v+' pts','Points per team per game vs the real 2026-27 average (112.6).')}
-    </tbody></table></div><button class="small" id="setReset">Reset to defaults</button></div>
+    </div><button class="small" id="setReset" style="margin-top:10px">Reset to defaults</button></div>
     <div class="card"><h3>Switch teams</h3><p class="small">Take over another team in this league. The CPU runs your old team from here on.</p>
       <select id="switchTeam" aria-label="Team">${TEAMS.slice().sort((a,b)=>a.city.localeCompare(b.city)).map(t=>`<option value="${t.key}" ${t.key===STATE.userTeam?'selected':''}>${t.city} ${t.name}</option>`).join('')}</select> <button class="small primary" id="switchGo">Switch</button></div>`;
 }
@@ -306,7 +306,7 @@ AFTER_RENDER_HOOKS.push(function layer8(){
     document.querySelectorAll('[data-set]').forEach(r=>{ r.oninput = ()=>{ settings()[r.dataset.set] = +r.value; const v = document.querySelector(`[data-setv="${r.dataset.set}"]`); if(v) v.textContent = r.dataset.set==='scoring' ? ((+r.value>0?'+':'')+r.value+' pts') : Math.round(r.value*100)+'%'; }; r.onchange = ()=>saveGame(); });
     const rs = document.getElementById('setReset'); if(rs) rs.onclick = ()=>{ STATE.settings = {prog:1, injury:1, trade:1, scoring:0}; saveGame(); render(); };
     const sw = document.getElementById('switchGo'); if(sw) sw.onclick = ()=>{ const k = document.getElementById('switchTeam').value; if(k===STATE.userTeam) return; (STATE.gmHistory ||= []).push({team:STATE.userTeam, seasons:(STATE.gmSeat||{}).seasonsAsGM||0, until:STATE.seasonLabel, switched:true});
-      STATE.userTeam = k; VIEWTEAM = k; STATE.gmSeat = {confidence:65, seasonsAsGM:0, expectedWins:expectedWinsFor(k), fired:false}; STATE.tradeVersion = (STATE.tradeVersion||0)+1; logNews(`You took over the ${teamName(k)}.`); NAV = 'dashboard'; saveGame(); render(); };
+      STATE.userTeam = k; VIEWTEAM = k; STATE.gmSeat = {confidence:seatStart(65), seasonsAsGM:0, expectedWins:seatExpected(k), fired:false}; STATE.tradeVersion = (STATE.tradeVersion||0)+1; logNews(`You took over the ${teamName(k)}.`); NAV = 'dashboard'; saveGame(); render(); };
   }
   if(NAV==='frontoffice' && !VIEWPLAYER){ const last = document.querySelector('.main .card:last-of-type'); if(last && !document.getElementById('legMark')) last.insertAdjacentHTML('afterend', `<span id="legMark"></span>` + legacyCards()); }
   document.querySelectorAll('[data-retire]').forEach(b=>b.onclick=()=>retireJersey(b.dataset.retire));

@@ -108,7 +108,7 @@ function renderStartScreen(){
     <div class="card">
       <h3 style="margin-top:0">New league</h3>
       <label class="small" for="newLeagueName"><b>League name</b></label>
-      <input id="newLeagueName" type="text" maxlength="40" placeholder="My Bulls rebuild" style="display:block;width:100%;max-width:420px;margin:4px 0 14px;padding:8px 10px;border:1px solid var(--gm-border);background:var(--gm-panel);color:var(--fg);font:inherit">
+      <input id="newLeagueName" type="text" maxlength="40" placeholder="Leave blank to use the team name" style="display:block;width:100%;max-width:420px;margin:4px 0 14px;padding:8px 10px;border:1px solid var(--gm-border);background:var(--gm-panel);color:var(--fg);font:inherit">
       <label class="small" for="newTeamSelect"><b>Your team</b></label>
       <div style="margin:4px 0 14px"><select id="newTeamSelect" class="teamselect" aria-label="Team to run">${teamOptions}</select></div>
       <div class="small"><b>Difficulty</b></div>
@@ -268,8 +268,9 @@ function rosterShortNotice(){
 }
 
 /* ---------- free agents all year: cap space, mid-level exception, minimum ---------- */
-function faDemand(p){
-  let ask = estimateFAAsk(p) * gameDiff().faAsk;
+function faDemand(p, tk){
+  // difficulty changes only the price asked of your team; CPU teams see the market price
+  let ask = estimateFAAsk(p) * (tk && tk!==STATE.userTeam ? 1 : gameDiff().faAsk);
   if(STATE.phase==='regular') ask *= Math.max(0.3, 1 - STATE.day/45);  // unsigned players come down fast once the season starts
   return Math.max(minSalary(p.yos||0), Math.round(ask/50000)*50000);
 }

@@ -106,3 +106,6 @@ html[data-theme="dark"] .toast{background:#1D1D20!important}
 .gm-avail td.act{white-space:nowrap;text-align:right}
 .gm-order td{white-space:normal;font-size:13px}
 .gm-order .tiny{white-space:nowrap}
+/* phones: cards never widen the page; wide tables scroll inside their card */
+.grid > *{min-width:0}
+@media (max-width:780px){ .main .card{overflow-x:auto} }

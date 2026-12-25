@@ -103,7 +103,7 @@ rep("""  STATE.gmSeat.expectedWins = expectedWinsFor(userTeamKey);
   buildSchedule();""", """  STATE.deadMoney = DEAD_MONEY_SEED.map(d=>({team:d.team, name:d.name, amounts:Array(d.years).fill(d.amount)}));
   STATE.progLog = []; STATE.progDone = [];
   snapshotCBA();
-  STATE.gmSeat.expectedWins = expectedWinsFor(userTeamKey);
+  STATE.gmSeat.expectedWins = seatExpected(userTeamKey);
   STATE.ownerMandate = issueOwnerMandate();
   buildSchedule();""")
 # waiving now leaves dead money on the books
@@ -164,7 +164,7 @@ rep("""  STATE.gmSeat.expectedWins = expectedWinsFor(STATE.userTeam);
   STATE.ownerMandate = issueOwnerMandate();
   buildSchedule();
   STATE.phase = "regular";""", """  fillAllRosters();
-  STATE.gmSeat.expectedWins = expectedWinsFor(STATE.userTeam);
+  STATE.gmSeat.expectedWins = seatExpected(STATE.userTeam);
   STATE.ownerMandate = issueOwnerMandate();
   buildSchedule();
   STATE.phase = "regular";""")
@@ -358,10 +358,9 @@ rep("""  return {off, def, ovr:(off+def)/2, roster:rotation, fullOrder:byMin};""
   let strength = 0.7*wavg + 0.3*(top3.reduce((a,b)=>a+b,0)/Math.max(1,top3.length));
   strength += (moraleEffect + (coach ? ((coach.offense+coach.defense)/2-50)/50*1.2 : 0));
   strength += realFormAdj(teamKey, roster) / TEAM_PTS_PER_OVR;
-  if(teamKey===STATE.userTeam) strength += DIFFICULTY_SIM_EDGE[STATE.difficulty||'medium'];
+  if(teamKey===STATE.userTeam) strength += (gameDiff().simEdge||0);
   return {off, def, ovr:strength, roster:rotation, fullOrder:byMin};""")
 rep("""function teamOverall(teamKey){""", """const TEAM_PTS_PER_OVR = 2.1;  // points of expected margin per point of team strength
-const DIFFICULTY_SIM_EDGE = {easy:0.8, medium:0, hard:0};
 function realFormAdj(teamKey, roster){
   if(STATE.seasonLabel!=='2026-27' || !STATE.teamAdj || !STATE.teamAdj[teamKey]) return 0;
   const ck = STATE.day+':'+(STATE.tradeVersion||0)+':'+STATE.players.length;
@@ -468,6 +467,7 @@ doc = doc[:_i] + """function tradeLegality(teamKey, outgoing, incoming){
 """ + doc[_j:]
 import re as _re2
 doc = _re2.sub(r"\bCPU_TRADE_ACCEPT_MIN\b(?! =)", "tradeAcceptMin()", doc)
+rep("      if(gradeCpu.ratio < tradeAcceptMin() || gradeCpu.ratio > USER_OFFER_MAX_TAKE_RATIO) return;", "      if(gradeCpu.ratio < Math.max(1, tradeAcceptMin()) || gradeCpu.ratio > USER_OFFER_MAX_TAKE_RATIO) return;")
 rep("const CPU_TRADE_DEADLINE_DAY = 135;", "const CPU_TRADE_DEADLINE_DAY = 108; // about Feb 4, the real deadline")
 rep("const ALL_STAR_DAY = 100;", "const ALL_STAR_DAY = 117;")
 rep("""<div class="small muted">${STATE.seasonLabel} · Day ${STATE.day} · ${phaseLabel()}</div>""",
@@ -571,7 +571,7 @@ rep("""      ${playerAvatar(p,20)} ${p.name} <span class="muted small">${p.pos} 
 _i = doc.index("""    ${(()=>{ const tags = playerScoutingTags(p); if(!tags.length) return ''; return `<div class="muted small" style="margin-top:10px">Scouting tags</div>""")
 _j = doc.index("})()}", _i) + len("})()}")
 doc = doc[:_i] + doc[_j:]
-rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + """
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + """
 /* ---------- BOOT ---------- */""")
 # after year one, stacked teams stop running away: margins past 8 points count half (keeps wins near the real 15-68 range)
 rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  let margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR;

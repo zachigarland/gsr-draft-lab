@@ -17,7 +17,7 @@ METRICS = r"""
   return {season:STATE.seasonLabel, top10:o2.slice(0,10), med:med(o2), n90:o2.filter(v=>v>=90).length, n80:o2.filter(v=>v>=80).length,
     payMax:Math.round(Math.max(...pay)/1e6), payMin:Math.round(Math.min(...pay)/1e6), overA2:pay.filter(v=>v>=CBA.APRON2).length, underFloor:pay.filter(v=>v<CBA.FLOOR).length,
     cap:Math.round(CBA.CAP/1e6), size:[Math.min(...sizes), Math.max(...sizes)], wins:[Math.min(...wins), Math.max(...wins)], ext:window.__ext.slice(0,4).concat(window.__ext.slice(-4)), ppg,
-    fa: STATE.players.filter(p=>!p.team).length, active: act.length, dead: (STATE.deadMoney||[]).length,
+    short: STATE.teams.filter(t=>standardCount(t.key)<13).map(t=>t.key+':'+standardCount(t.key)+(t.key===STATE.userTeam?'*':'')), fa: STATE.players.filter(p=>!p.team).length, active: act.length, dead: (STATE.deadMoney||[]).length,
     progUpdates: prog.map(x=>x.label+':'+x.changes.length), kb: Math.round(JSON.stringify(STATE).length/1024), parts: Object.fromEntries(Object.keys(STATE).map(k=>[k, Math.round(JSON.stringify(STATE[k]||'').length/1024)]).filter(x=>x[1]>40)), top450med: (()=>{const a=STATE.players.filter(p=>p.team).sort((a,b)=>b.ovr-a.ovr).slice(0,450).map(p=>ovr2k(p)); return a[225];})(), news: STATE.news.length, retired:(STATE.retiredPlayers||[]).length};
 })()
 """

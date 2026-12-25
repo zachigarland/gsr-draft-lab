@@ -336,7 +336,7 @@ function scoutingCard(){
 const __simDay7b = window.simulateDay;
 window.simulateDay = function(){
   const r = __simDay7b.apply(this, arguments);
-  if(STATE && STATE.phase==='regular' && STATE.day % 7 === 0){ const lvl = (STATE.frontOffice[STATE.userTeam]||{}).scouting || 0; scoutState().pts += 1 + Math.floor(lvl/2); }
+  if(STATE && STATE.phase==='regular' && STATE.day % 7 === 0){ const lvl = (STATE.frontOffice[STATE.userTeam]||{}).scouting || 0; scoutState().pts += 1 + Math.floor(lvl/2) + (gameDiff().scoutPts||0); }
   return r;
 };
 const __goOff7 = window.advancePlayoffRound;
