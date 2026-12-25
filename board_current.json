@@ -66,7 +66,7 @@
   "adv": {
    "g": 11,
    "mp": 27.1,
-   "gsc": 18.1,
+   "gsc": 18.2,
    "tov": 2.0,
    "ts": 70.7,
    "efg": 67.5,
@@ -79,7 +79,7 @@
    "p36pts": 25.0,
    "p36reb": 8.6,
    "p36ast": 5.6,
-   "p36stl": 3.3,
+   "p36stl": 3.4,
    "p36blk": 0.0,
    "p36to": 2.7
   },
@@ -599,7 +599,7 @@
     ],
     [
      "Steals (per 36)",
-     90
+     91
     ],
     [
      "Scoring (pts per 36)",
@@ -651,7 +651,7 @@
     ],
     [
      "Steals (per 36)",
-     90
+     91
     ],
     [
      "Scoring (pts per 36)",
@@ -925,7 +925,7 @@
     ],
     [
      "Blocks (per 36)",
-     86
+     84
     ],
     [
      "3-point %",
@@ -941,7 +941,7 @@
     ],
     [
      "Rebounding (per 36)",
-     38
+     36
     ],
     [
      "Steals (per 36)",
@@ -977,7 +977,7 @@
     ],
     [
      "Blocks (per 36)",
-     86
+     84
     ],
     [
      "3-point %",
@@ -1594,12 +1594,12 @@
      83
     ],
     [
-     "Rebounding (per 36)",
+     "Passing (ast per 36)",
      76
     ],
     [
-     "Passing (ast per 36)",
-     76
+     "Rebounding (per 36)",
+     75
     ],
     [
      "Scoring (pts per 36)",
@@ -1646,12 +1646,12 @@
      83
     ],
     [
-     "Rebounding (per 36)",
+     "Passing (ast per 36)",
      76
     ],
     [
-     "Passing (ast per 36)",
-     76
+     "Rebounding (per 36)",
+     75
     ]
    ],
    "weak": [
@@ -1842,7 +1842,7 @@
     ],
     [
      "3-point %",
-     46
+     45
     ],
     [
      "Getting to the line (FTA rate)",
@@ -1989,11 +1989,11 @@
   "sw": {
    "all": [
     [
-     "Rebounding (per 36)",
-     86
+     "Steals (per 36)",
+     88
     ],
     [
-     "Steals (per 36)",
+     "Rebounding (per 36)",
      86
     ],
     [
@@ -2041,11 +2041,11 @@
    "n": 59,
    "str": [
     [
-     "Rebounding (per 36)",
-     86
+     "Steals (per 36)",
+     88
     ],
     [
-     "Steals (per 36)",
+     "Rebounding (per 36)",
      86
     ],
     [
@@ -2399,8 +2399,8 @@
   "pos": "SF/PF",
   "ht": "6'8\"",
   "wt": "215",
-  "age": 19.4,
-  "age_est": true,
+  "age": 19.6,
+  "age_est": false,
   "espn": null,
   "br": 20,
   "cbs": null,
@@ -2477,7 +2477,7 @@
     ],
     [
      "Blocks (per 36)",
-     90
+     88
     ],
     [
      "Getting to the line (FTA rate)",
@@ -2529,7 +2529,7 @@
     ],
     [
      "Blocks (per 36)",
-     90
+     88
     ],
     [
      "Getting to the line (FTA rate)",
@@ -2875,7 +2875,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
+     59
     ],
     [
      "Scoring (pts per 36)",
@@ -3137,13 +3137,13 @@
   "ws": "",
   "prev_rank": 47,
   "fs": 22,
-  "early": "ESPN through Dec 23: 12.2 pts, 3.8 reb, 3.5 ast, 0.2 blk, 57.1 FG%, 40.0% from three (6-15), 62.9 TS% (4 GP, 21.5 min).",
+  "early": "ESPN through Dec 23: 12.2 pts, 3.8 reb, 3.8 ast, 0.2 blk, 57.1 FG%, 40.0% from three (6-15), 62.9 TS% (4 GP, 21.5 min).",
   "move": "Up 25 since Nov 18. Up 24 since the Dec 6 board (was No. 47).",
   "sl": {
    "g": 4,
    "pts": 12.2,
    "reb": 3.8,
-   "ast": 3.5,
+   "ast": 3.8,
    "blk": 0.2,
    "stl": 0.5,
    "fg": 57.1,
@@ -3157,19 +3157,19 @@
   "adv": {
    "g": 4,
    "mp": 21.5,
-   "gsc": 10.4,
+   "gsc": 10.6,
    "tov": 1.0,
    "ts": 62.9,
    "efg": 65.7,
    "tpar": 42.9,
    "ftr": 25.7,
-   "ato": 3.5,
+   "ato": 3.75,
    "tpa": 15,
    "tpm": 6,
    "fta": 9,
    "p36pts": 20.5,
    "p36reb": 6.3,
-   "p36ast": 5.9,
+   "p36ast": 6.3,
    "p36stl": 0.8,
    "p36blk": 0.4,
    "p36to": 1.7
@@ -3177,12 +3177,12 @@
   "sw": {
    "all": [
     [
-     "Assist to turnover",
+     "Passing (ast per 36)",
      100
     ],
     [
-     "Passing (ast per 36)",
-     98
+     "Assist to turnover",
+     100
     ],
     [
      "3-point volume (3PA rate)",
@@ -3225,12 +3225,12 @@
    "n": 64,
    "str": [
     [
-     "Assist to turnover",
+     "Passing (ast per 36)",
      100
     ],
     [
-     "Passing (ast per 36)",
-     98
+     "Assist to turnover",
+     100
     ],
     [
      "3-point volume (3PA rate)",
@@ -4131,7 +4131,7 @@
  },
  {
   "wt": "",
-  "age": null,
+  "age": 18.6,
   "espn": 30,
   "br": null,
   "cbs": null,
@@ -4150,12 +4150,12 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 23: 11.6 pts, 2.4 reb, 6.3 ast, 0.2 blk, 51.4 FG%, 45.9% from three (28-61), 64.7 TS% (13 GP, 29.3 min).",
+  "early": "ESPN through Dec 23: 11.6 pts, 2.4 reb, 6.4 ast, 0.2 blk, 51.4 FG%, 45.9% from three (28-61), 64.7 TS% (13 GP, 29.3 min).",
   "sl": {
    "g": 13,
    "pts": 11.6,
    "reb": 2.4,
-   "ast": 6.3,
+   "ast": 6.4,
    "blk": 0.2,
    "stl": 0.9,
    "fg": 51.4,
@@ -4181,6 +4181,7 @@
   "bust": "Kendrick Nunn",
   "rank": 28,
   "tier": "C",
+  "age_est": false,
   "adv": {
    "g": 13,
    "mp": 29.3,
@@ -4190,13 +4191,13 @@
    "efg": 64.5,
    "tpar": 57.0,
    "ftr": 20.6,
-   "ato": 4.56,
+   "ato": 4.61,
    "tpa": 61,
    "tpm": 28,
    "fta": 22,
    "p36pts": 14.3,
    "p36reb": 2.9,
-   "p36ast": 7.7,
+   "p36ast": 7.8,
    "p36stl": 1.1,
    "p36blk": 0.2,
    "p36to": 1.7
@@ -4220,12 +4221,12 @@
      87
     ],
     [
-     "3-point volume (3PA rate)",
+     "True shooting %",
      83
     ],
     [
-     "True shooting %",
-     81
+     "3-point volume (3PA rate)",
+     83
     ],
     [
      "Blocks (per 36)",
@@ -4467,8 +4468,8 @@
   "pos": "PF/C",
   "ht": "6'10\"",
   "wt": "220",
-  "age": 20.4,
-  "age_est": true,
+  "age": 20.8,
+  "age_est": false,
   "espn": 22,
   "br": null,
   "cbs": 21,
@@ -4724,7 +4725,7 @@
     ],
     [
      "Steals (per 36)",
-     62
+     63
     ],
     [
      "Free throw %",
@@ -4777,8 +4778,8 @@
   "pos": "PF/C",
   "ht": "6'10\"",
   "wt": "215",
-  "age": 19.4,
-  "age_est": true,
+  "age": 20.6,
+  "age_est": false,
   "espn": 37,
   "br": 19,
   "cbs": null,
@@ -5467,14 +5468,14 @@
   "outlets": 6,
   "consensus": 24.0,
   "delta": -12.0,
-  "early": "ESPN through Dec 23: 11.3 pts, 5.1 reb, 2.2 ast, 1.4 blk, 50.0 FG%, 42.6% from three (23-54), 64.1 TS% (12 GP, 27.2 min). 6 blocks vs No. 2 Duke.",
+  "early": "ESPN through Dec 23: 11.3 pts, 5.1 reb, 2.2 ast, 1.5 blk, 50.0 FG%, 42.6% from three (23-54), 64.1 TS% (12 GP, 27.2 min). 6 blocks vs No. 2 Duke.",
   "move": "Up 6 in the Dec 24 update.",
   "sl": {
    "g": 12,
    "pts": 11.3,
    "reb": 5.1,
    "ast": 2.2,
-   "blk": 1.4,
+   "blk": 1.5,
    "stl": 1.2,
    "fg": 50.0,
    "ft": 73.9,
@@ -5487,7 +5488,7 @@
   "adv": {
    "g": 12,
    "mp": 27.2,
-   "gsc": 11.1,
+   "gsc": 11.2,
    "tov": 0.9,
    "ts": 64.1,
    "efg": 62.0,
@@ -5501,18 +5502,18 @@
    "p36reb": 6.7,
    "p36ast": 2.9,
    "p36stl": 1.5,
-   "p36blk": 1.9,
+   "p36blk": 2.0,
    "p36to": 1.2
   },
   "sw": {
    "all": [
     [
-     "Turnovers (per 36)",
+     "Blocks (per 36)",
      97
     ],
     [
-     "Blocks (per 36)",
-     95
+     "Turnovers (per 36)",
+     97
     ],
     [
      "Assist to turnover",
@@ -5559,12 +5560,12 @@
    "n": 59,
    "str": [
     [
-     "Turnovers (per 36)",
+     "Blocks (per 36)",
      97
     ],
     [
-     "Blocks (per 36)",
-     95
+     "Turnovers (per 36)",
+     97
     ],
     [
      "Assist to turnover",
@@ -5857,7 +5858,7 @@
     ],
     [
      "Passing (ast per 36)",
-     45
+     43
     ],
     [
      "Blocks (per 36)",
@@ -6067,7 +6068,7 @@
   "pos": "PG",
   "ht": "6'2\"",
   "wt": "",
-  "age": 22.0,
+  "age": 22.2,
   "espn": 39,
   "br": 53,
   "cbs": 28,
@@ -6111,7 +6112,7 @@
    "tp": 40.0,
    "lg": "NCAA"
   },
-  "age_est": true,
+  "age_est": false,
   "sv": 26,
   "tpm": 40,
   "ret": true,
@@ -6171,7 +6172,7 @@
     ],
     [
      "Steals (per 36)",
-     45
+     43
     ],
     [
      "3-point volume (3PA rate)",
@@ -6229,7 +6230,7 @@
   "ht": "6'4\"",
   "wt": "200",
   "age": 21.8,
-  "age_est": true,
+  "age_est": false,
   "espn": 55,
   "br": 22,
   "cbs": null,
@@ -6277,7 +6278,7 @@
   "adv": {
    "g": 13,
    "mp": 27.5,
-   "gsc": 13.9,
+   "gsc": 14.0,
    "tov": 1.5,
    "ts": 67.2,
    "efg": 62.3,
@@ -6288,9 +6289,9 @@
    "tpm": 23,
    "fta": 52,
    "p36pts": 20.2,
-   "p36reb": 5.8,
+   "p36reb": 5.9,
    "p36ast": 3.5,
-   "p36stl": 2.3,
+   "p36stl": 2.4,
    "p36blk": 0.3,
    "p36to": 1.9
   },
@@ -6313,12 +6314,12 @@
      75
     ],
     [
-     "Scoring (pts per 36)",
-     70
+     "Steals (per 36)",
+     74
     ],
     [
-     "Steals (per 36)",
-     68
+     "Scoring (pts per 36)",
+     70
     ],
     [
      "Free throw %",
@@ -6383,8 +6384,8 @@
   "pos": "PF/C",
   "ht": "6'11\"",
   "wt": "",
-  "age": 19.4,
-  "age_est": true,
+  "age": 20.3,
+  "age_est": false,
   "espn": 31,
   "br": null,
   "cbs": null,
@@ -6697,8 +6698,8 @@
   "pos": "C",
   "ht": "7'2\"",
   "wt": "",
-  "age": 23.1,
-  "age_est": true,
+  "age": 24.1,
+  "age_est": false,
   "espn": 100,
   "br": null,
   "cbs": null,
@@ -6860,8 +6861,8 @@
   "pos": "PG",
   "ht": "6'5\"",
   "wt": "190",
-  "age": 22.9,
-  "age_est": true,
+  "age": 23.0,
+  "age_est": false,
   "espn": 80,
   "br": 46,
   "cbs": null,
@@ -6938,7 +6939,7 @@
     ],
     [
      "Blocks (per 36)",
-     86
+     84
     ],
     [
      "Steals (per 36)",
@@ -6966,7 +6967,7 @@
     ],
     [
      "Rebounding (per 36)",
-     38
+     36
     ],
     [
      "Free throw %",
@@ -6990,7 +6991,7 @@
     ],
     [
      "Blocks (per 36)",
-     86
+     84
     ],
     [
      "Steals (per 36)",
@@ -7272,7 +7273,7 @@
     ],
     [
      "Assist to turnover",
-     59
+     58
     ],
     [
      "Blocks (per 36)",
@@ -7280,7 +7281,7 @@
     ],
     [
      "3-point %",
-     46
+     45
     ],
     [
      "Free throw %",
@@ -7288,7 +7289,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     42
+     41
     ],
     [
      "Turnovers (per 36)",
@@ -7934,7 +7935,7 @@
     ],
     [
      "Steals (per 36)",
-     62
+     63
     ],
     [
      "3-point %",
@@ -8173,7 +8174,7 @@
   "pos": "SG",
   "ht": "6'3\"",
   "wt": "195",
-  "age": 23.5,
+  "age": 26.0,
   "age_est": true,
   "espn": 73,
   "br": 49,
@@ -8255,7 +8256,7 @@
     ],
     [
      "Passing (ast per 36)",
-     71
+     70
     ],
     [
      "Steals (per 36)",
@@ -8307,7 +8308,7 @@
     ],
     [
      "Passing (ast per 36)",
-     71
+     70
     ]
    ],
    "weak": [
@@ -9181,18 +9182,18 @@
   "ws": "",
   "prev_rank": 57,
   "fs": null,
-  "early": "ESPN through Dec 23: 25.6 pts, 3.7 reb, 2.4 ast, 0.2 blk, 48.1 FG%, 36.9% from three (38-103), 64.8 TS% (13 GP, 32.8 min).",
+  "early": "ESPN through Dec 23: 25.6 pts, 3.8 reb, 2.4 ast, 0.2 blk, 47.9 FG%, 36.5% from three (38-104), 64.5 TS% (13 GP, 32.8 min).",
   "move": "Up 5 since Nov 18. Up 5 since the Dec 6 board (was No. 57).",
   "sl": {
    "g": 13,
    "pts": 25.6,
-   "reb": 3.7,
+   "reb": 3.8,
    "ast": 2.4,
    "blk": 0.2,
-   "stl": 0.9,
-   "fg": 48.1,
+   "stl": 0.8,
+   "fg": 47.9,
    "ft": 86.9,
-   "tp": 36.9,
+   "tp": 36.5,
    "lg": "NCAA"
   },
   "sv": 67,
@@ -9201,20 +9202,20 @@
   "adv": {
    "g": 13,
    "mp": 32.8,
-   "gsc": 18.6,
+   "gsc": 18.5,
    "tov": 1.8,
-   "ts": 64.8,
-   "efg": 57.1,
-   "tpar": 49.0,
-   "ftr": 51.0,
+   "ts": 64.5,
+   "efg": 56.9,
+   "tpar": 49.3,
+   "ftr": 50.7,
    "ato": 1.35,
-   "tpa": 103,
+   "tpa": 104,
    "tpm": 38,
    "fta": 107,
    "p36pts": 28.1,
    "p36reb": 4.1,
    "p36ast": 2.6,
-   "p36stl": 1.0,
+   "p36stl": 0.9,
    "p36blk": 0.2,
    "p36to": 1.9
   },
@@ -9230,7 +9231,7 @@
     ],
     [
      "True shooting %",
-     83
+     81
     ],
     [
      "Free throw %",
@@ -9246,7 +9247,7 @@
     ],
     [
      "3-point %",
-     49
+     48
     ],
     [
      "Rebounding (per 36)",
@@ -9266,7 +9267,7 @@
     ],
     [
      "Steals (per 36)",
-     13
+     12
     ]
    ],
    "grp": "guards",
@@ -9282,7 +9283,7 @@
     ],
     [
      "True shooting %",
-     83
+     81
     ],
     [
      "Free throw %",
@@ -9292,7 +9293,7 @@
    "weak": [
     [
      "Steals (per 36)",
-     13
+     12
     ],
     [
      "Passing (ast per 36)",
@@ -10053,7 +10054,7 @@
     ],
     [
      "Assist to turnover",
-     83
+     84
     ],
     [
      "Scoring (pts per 36)",
@@ -10105,7 +10106,7 @@
     ],
     [
      "Assist to turnover",
-     83
+     84
     ],
     [
      "Scoring (pts per 36)",
@@ -10123,7 +10124,7 @@
  },
  {
   "wt": "",
-  "age": null,
+  "age": 20.3,
   "espn": 78,
   "br": null,
   "cbs": null,
@@ -10173,6 +10174,7 @@
   "bust": "Tre Mann",
   "rank": 65,
   "tier": "F",
+  "age_est": true,
   "adv": {
    "g": 13,
    "mp": 28.5,
@@ -10205,7 +10207,7 @@
     ],
     [
      "True shooting %",
-     67
+     65
     ],
     [
      "3-point %",
@@ -10423,7 +10425,7 @@
     ],
     [
      "Blocks (per 36)",
-     86
+     84
     ],
     [
      "Getting to the line (FTA rate)",
@@ -10475,7 +10477,7 @@
     ],
     [
      "Blocks (per 36)",
-     86
+     84
     ],
     [
      "Getting to the line (FTA rate)",
@@ -10512,8 +10514,8 @@
   "pos": "PF",
   "ht": "6'8\"",
   "wt": "225",
-  "age": 23.8,
-  "age_est": true,
+  "age": 23.4,
+  "age_est": false,
   "espn": 93,
   "br": 45,
   "cbs": null,
@@ -10783,7 +10785,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     1
+     3
     ],
     [
      "Assist to turnover",
@@ -10809,7 +10811,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     1
+     3
     ],
     [
      "Steals (per 36)",
@@ -10832,8 +10834,8 @@
   "pos": "SG",
   "ht": "6'5\"",
   "wt": "190",
-  "age": 23.3,
-  "age_est": true,
+  "age": 23.4,
+  "age_est": false,
   "espn": 69,
   "br": 34,
   "cbs": null,
@@ -10919,7 +10921,7 @@
     ],
     [
      "Blocks (per 36)",
-     86
+     84
     ],
     [
      "Getting to the line (FTA rate)",
@@ -11315,8 +11317,8 @@
   "pos": "C",
   "ht": "7'0\"",
   "wt": "250",
-  "age": 20.6,
-  "age_est": true,
+  "age": 20.9,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -11470,8 +11472,8 @@
   "pos": "PG",
   "ht": "6'2\"",
   "wt": "",
-  "age": 21.4,
-  "age_est": true,
+  "age": 21.8,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -11564,7 +11566,7 @@
     ],
     [
      "Passing (ast per 36)",
-     71
+     70
     ],
     [
      "Turnovers (per 36)",
@@ -11572,7 +11574,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     39
+     38
     ],
     [
      "Blocks (per 36)",
@@ -11580,7 +11582,7 @@
     ],
     [
      "Steals (per 36)",
-     13
+     14
     ],
     [
      "Rebounding (per 36)",
@@ -11614,7 +11616,7 @@
     ],
     [
      "Steals (per 36)",
-     13
+     14
     ],
     [
      "Blocks (per 36)",
@@ -11633,8 +11635,8 @@
   "pos": "C",
   "ht": "6'11\"",
   "wt": "",
-  "age": 23.0,
-  "age_est": true,
+  "age": 22.8,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -11946,7 +11948,7 @@
     ],
     [
      "Steals (per 36)",
-     45
+     43
     ],
     [
      "Rebounding (per 36)",
@@ -12046,7 +12048,7 @@
    "reb": 3.8,
    "ast": 1.2,
    "blk": 1.0,
-   "stl": 1.2,
+   "stl": 1.1,
    "fg": 71.7,
    "ft": 58.3,
    "tp": 44.4,
@@ -12059,7 +12061,7 @@
   "adv": {
    "g": 10,
    "mp": 18.9,
-   "gsc": 8.7,
+   "gsc": 8.6,
    "tov": 0.3,
    "ts": 75.1,
    "efg": 76.1,
@@ -12072,7 +12074,7 @@
    "p36pts": 14.7,
    "p36reb": 7.2,
    "p36ast": 2.3,
-   "p36stl": 2.3,
+   "p36stl": 2.1,
    "p36blk": 1.9,
    "p36to": 0.6
   },
@@ -12096,7 +12098,7 @@
     ],
     [
      "Steals (per 36)",
-     90
+     83
     ],
     [
      "Rebounding (per 36)",
@@ -12262,7 +12264,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
+     59
     ],
     [
      "Getting to the line (FTA rate)",
@@ -12353,8 +12355,8 @@
   "pos": "C",
   "ht": "7'0\"",
   "wt": "250",
-  "age": 21.0,
-  "age_est": true,
+  "age": 22.5,
+  "age_est": false,
   "note": "7-0 junior center at Indiana. A starting big who blocks shots and has started stepping out and making threes.",
   "swing": "Whether the three is real. A 7-footer who spaces the floor and protects the rim is exactly what I value. He has to hold up on the glass against NBA bigs.",
   "boom": "Kelly Olynyk",
@@ -12527,12 +12529,12 @@
   "ws": "",
   "prev_rank": 83,
   "fs": null,
-  "early": "ESPN through Dec 23: 5.3 pts, 3.2 reb, 0.6 ast, 0.7 blk, 71.4 FG%, no threes attempted, 71.0 TS% (13 GP, 15.2 min).",
+  "early": "ESPN through Dec 23: 5.3 pts, 3.1 reb, 0.6 ast, 0.7 blk, 71.4 FG%, no threes attempted, 71.0 TS% (13 GP, 15.2 min).",
   "move": "Up 11 since Nov 18. Up 22 since the Dec 6 board (was No. 83).",
   "sl": {
    "g": 13,
    "pts": 5.3,
-   "reb": 3.2,
+   "reb": 3.1,
    "ast": 0.6,
    "blk": 0.7,
    "stl": 0.2,
@@ -12558,7 +12560,7 @@
    "tpm": 0,
    "fta": 15,
    "p36pts": 12.5,
-   "p36reb": 7.5,
+   "p36reb": 7.3,
    "p36ast": 1.5,
    "p36stl": 0.5,
    "p36blk": 1.6,
@@ -12592,7 +12594,7 @@
     ],
     [
      "Rebounding (per 36)",
-     17
+     16
     ],
     [
      "Free throw %",
@@ -12650,7 +12652,7 @@
   "ht": "6'6\"",
   "wt": "",
   "age": 20.6,
-  "age_est": true,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -12763,7 +12765,7 @@
     ],
     [
      "Steals (per 36)",
-     13
+     14
     ]
    ],
    "grp": "guards",
@@ -12789,7 +12791,7 @@
    "weak": [
     [
      "Steals (per 36)",
-     13
+     14
     ],
     [
      "Passing (ast per 36)",
@@ -12852,7 +12854,7 @@
  },
  {
   "wt": "",
-  "age": null,
+  "age": 22.8,
   "espn": 91,
   "br": null,
   "cbs": null,
@@ -12902,6 +12904,7 @@
   "bust": "Chasson Randle",
   "rank": 84,
   "tier": "F",
+  "age_est": false,
   "adv": {
    "g": 11,
    "mp": 30.5,
@@ -12911,13 +12914,13 @@
    "efg": 67.8,
    "tpar": 68.2,
    "ftr": 40.2,
-   "ato": 2.24,
+   "ato": 2.29,
    "tpa": 73,
    "tpm": 37,
    "fta": 43,
    "p36pts": 19.7,
    "p36reb": 2.9,
-   "p36ast": 4.1,
+   "p36ast": 4.2,
    "p36stl": 0.9,
    "p36blk": 0.1,
    "p36to": 1.8
@@ -12958,7 +12961,7 @@
     ],
     [
      "Passing (ast per 36)",
-     42
+     43
     ],
     [
      "Blocks (per 36)",
@@ -13106,17 +13109,17 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 23: 26.7 pts, 3.6 reb, 4.1 ast, 0.0 blk, 47.9 FG%, 35.0% from three (21-60), 57.1 TS% (12 GP, 29.8 min).",
+  "early": "ESPN through Dec 23: 26.8 pts, 3.6 reb, 4.1 ast, 0.0 blk, 47.9 FG%, 35.0% from three (21-60), 57.1 TS% (12 GP, 29.8 min).",
   "move": "Up 13 in the Dec 24 update.",
   "sl": {
    "g": 12,
-   "pts": 26.7,
+   "pts": 26.8,
    "reb": 3.6,
    "ast": 4.1,
    "blk": 0.0,
    "stl": 1.9,
    "fg": 47.9,
-   "ft": 77.0,
+   "ft": 76.4,
    "tp": 35.0,
    "lg": "NCAA"
   },
@@ -13131,12 +13134,12 @@
    "ts": 57.1,
    "efg": 52.3,
    "tpar": 24.8,
-   "ftr": 36.0,
+   "ftr": 36.8,
    "ato": 2.33,
    "tpa": 60,
    "tpm": 21,
-   "fta": 87,
-   "p36pts": 32.3,
+   "fta": 89,
+   "p36pts": 32.4,
    "p36reb": 4.3,
    "p36ast": 4.9,
    "p36stl": 2.3,
@@ -13170,11 +13173,11 @@
      42
     ],
     [
-     "3-point %",
-     41
+     "Getting to the line (FTA rate)",
+     42
     ],
     [
-     "Getting to the line (FTA rate)",
+     "3-point %",
      41
     ],
     [
@@ -13183,7 +13186,7 @@
     ],
     [
      "Free throw %",
-     32
+     30
     ],
     [
      "3-point volume (3PA rate)",
@@ -13210,6 +13213,10 @@
     [
      "3-point volume (3PA rate)",
      10
+    ],
+    [
+     "Free throw %",
+     30
     ]
    ],
    "small": false
@@ -13224,8 +13231,8 @@
   "pos": "SG",
   "ht": "6'4\"",
   "wt": "",
-  "age": 19.4,
-  "age_est": true,
+  "age": 19.2,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -13530,7 +13537,7 @@
  },
  {
   "wt": "",
-  "age": null,
+  "age": 23.2,
   "espn": 99,
   "br": null,
   "cbs": null,
@@ -13580,6 +13587,7 @@
   "bust": "J.P. Macura",
   "rank": 89,
   "tier": "F",
+  "age_est": false,
   "adv": {
    "g": 10,
    "mp": 28.5,
@@ -13616,7 +13624,7 @@
     ],
     [
      "Rebounding (per 36)",
-     77
+     75
     ],
     [
      "3-point %",
@@ -13668,7 +13676,7 @@
     ],
     [
      "Rebounding (per 36)",
-     77
+     75
     ]
    ],
    "weak": [
@@ -13701,8 +13709,8 @@
   "pos": "PF/C",
   "ht": "6'9\"",
   "wt": "",
-  "age": 22.8,
-  "age_est": true,
+  "age": 24.5,
+  "age_est": false,
   "espn": 92,
   "br": null,
   "cbs": null,
@@ -13929,12 +13937,12 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 23: 16.3 pts, 7.2 reb, 1.1 ast, 1.2 blk, 58.9 FG%, 15.0% from three (3-20), 64.4 TS% (13 GP, 31.8 min).",
+  "early": "ESPN through Dec 23: 16.3 pts, 7.1 reb, 1.1 ast, 1.2 blk, 58.9 FG%, 15.0% from three (3-20), 64.4 TS% (13 GP, 31.8 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
    "pts": 16.3,
-   "reb": 7.2,
+   "reb": 7.1,
    "ast": 1.1,
    "blk": 1.2,
    "stl": 0.9,
@@ -13961,7 +13969,7 @@
    "tpm": 3,
    "fta": 81,
    "p36pts": 18.5,
-   "p36reb": 8.1,
+   "p36reb": 8.0,
    "p36ast": 1.2,
    "p36stl": 1.0,
    "p36blk": 1.3,
@@ -13999,7 +14007,7 @@
     ],
     [
      "Blocks (per 36)",
-     27
+     25
     ],
     [
      "Rebounding (per 36)",
@@ -14167,7 +14175,7 @@
     ],
     [
      "Rebounding (per 36)",
-     24
+     25
     ],
     [
      "Assist to turnover",
@@ -14205,7 +14213,7 @@
     ],
     [
      "Rebounding (per 36)",
-     24
+     25
     ]
    ],
    "small": false
@@ -14234,8 +14242,8 @@
   "pos": "SF",
   "ht": "6'8\"",
   "wt": "190",
-  "age": 19.0,
-  "age_est": true,
+  "age": 20.3,
+  "age_est": false,
   "note": "6-8 freshman wing at UCLA from Montverde Academy. Long 3-and-D type who comes off the bench, jumps passing lanes and has hit his threes so far.",
   "swing": "The jumper. He said himself it has to get more consistent, and his free throws say it is not there yet. Strength at 190 pounds is next.",
   "boom": "Toumani Camara",
@@ -14386,8 +14394,8 @@
   "pos": "C",
   "ht": "7'0\"",
   "wt": "",
-  "age": 19.4,
-  "age_est": true,
+  "age": 20.3,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -14541,8 +14549,8 @@
   "pos": "SF/PF",
   "ht": "6'6\"",
   "wt": "235",
-  "age": 23.5,
-  "age_est": true,
+  "age": 24.2,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -14702,8 +14710,8 @@
   "pos": "PF/C",
   "ht": "6'11\"",
   "wt": "225",
-  "age": 19.4,
-  "age_est": true,
+  "age": 19.7,
+  "age_est": false,
   "espn": 53,
   "br": null,
   "cbs": null,
@@ -15179,8 +15187,8 @@
   "pos": "SF/PF",
   "ht": "6'9\"",
   "wt": "230",
-  "age": 22.0,
-  "age_est": true,
+  "age": 22.4,
+  "age_est": false,
   "note": "6-9 senior forward at Cincinnati. An efficient scoring forward who shoots it from three and at the line.",
   "swing": "Defense. He has to prove he can guard NBA forwards in space.",
   "boom": "Doug McDermott",
@@ -15324,7 +15332,7 @@
  },
  {
   "wt": "",
-  "age": null,
+  "age": 24.6,
   "espn": 98,
   "br": null,
   "cbs": null,
@@ -15375,6 +15383,7 @@
   "rank": 101,
   "tier": "F",
   "inj": "Bone bruise in his knee, missed the Dec 22 game against Western Michigan. Musselman isn't sure when he'll be back.",
+  "age_est": false,
   "adv": {
    "g": 11,
    "mp": 33.6,
@@ -15688,13 +15697,13 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 23: 15.9 pts, 4.0 reb, 4.8 ast, 0.1 blk, 56.4 FG%, 46.3% from three (25-54), 71.8 TS% (15 GP, 30.1 min).",
+  "early": "ESPN through Dec 23: 15.9 pts, 4.0 reb, 4.9 ast, 0.1 blk, 56.4 FG%, 46.3% from three (25-54), 71.8 TS% (15 GP, 30.1 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
    "pts": 15.9,
    "reb": 4.0,
-   "ast": 4.8,
+   "ast": 4.9,
    "blk": 0.1,
    "stl": 1.2,
    "fg": 56.4,
@@ -15708,19 +15717,19 @@
   "adv": {
    "g": 15,
    "mp": 30.1,
-   "gsc": 14.7,
+   "gsc": 14.8,
    "tov": 1.8,
    "ts": 71.8,
    "efg": 65.8,
    "tpar": 40.6,
    "ftr": 57.1,
-   "ato": 2.67,
+   "ato": 2.7,
    "tpa": 54,
    "tpm": 25,
    "fta": 76,
    "p36pts": 19.0,
    "p36reb": 4.8,
-   "p36ast": 5.7,
+   "p36ast": 5.8,
    "p36stl": 1.4,
    "p36blk": 0.2,
    "p36to": 2.2
@@ -15809,8 +15818,8 @@
   "pos": "PF/C",
   "ht": "6'11\"",
   "wt": "",
-  "age": 20.5,
-  "age_est": true,
+  "age": 20.7,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -15903,7 +15912,7 @@
     ],
     [
      "Steals (per 36)",
-     62
+     63
     ],
     [
      "Scoring (pts per 36)",
@@ -15972,8 +15981,8 @@
   "pos": "PF",
   "ht": "6'10\"",
   "wt": "",
-  "age": 20.5,
-  "age_est": true,
+  "age": 21.2,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -16345,8 +16354,8 @@
   "pos": "SG",
   "ht": "6'5\"",
   "wt": "",
-  "age": 23.0,
-  "age_est": true,
+  "age": 22.7,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -16382,7 +16391,7 @@
    "reb": 5.2,
    "ast": 2.8,
    "blk": 0.0,
-   "stl": 1.3,
+   "stl": 1.4,
    "fg": 48.9,
    "ft": 83.3,
    "tp": 41.4,
@@ -16407,7 +16416,7 @@
    "p36pts": 17.3,
    "p36reb": 6.3,
    "p36ast": 3.4,
-   "p36stl": 1.6,
+   "p36stl": 1.7,
    "p36blk": 0.0,
    "p36to": 2.4
   },
@@ -16439,7 +16448,7 @@
     ],
     [
      "Steals (per 36)",
-     42
+     43
     ],
     [
      "Turnovers (per 36)",
@@ -16504,8 +16513,8 @@
   "pos": "PG",
   "ht": "6'2\"",
   "wt": "185",
-  "age": 23.2,
-  "age_est": true,
+  "age": 23.7,
+  "age_est": false,
   "espn": null,
   "br": 47,
   "cbs": null,
@@ -17002,8 +17011,8 @@
   "pos": "SG",
   "ht": "6'4\"",
   "wt": "205",
-  "age": 22.0,
-  "age_est": true,
+  "age": 21.4,
+  "age_est": false,
   "note": "6-4 senior guard at Notre Dame. A volume shooter who has made threes at a high rate on big attempts.",
   "swing": "Everything outside the jumper. He needs to defend and make plays enough to stay on the floor.",
   "boom": "Max Strus",
@@ -17624,8 +17633,8 @@
   "pos": "PG",
   "ht": "6'1\"",
   "wt": "",
-  "age": 22.6,
-  "age_est": true,
+  "age": 21.8,
+  "age_est": false,
   "espn": 63,
   "br": null,
   "cbs": null,
@@ -17791,8 +17800,8 @@
   "pos": "PF/C",
   "ht": "6'9\"",
   "wt": "",
-  "age": 22.9,
-  "age_est": true,
+  "age": 22.8,
+  "age_est": false,
   "espn": 96,
   "br": null,
   "cbs": null,
@@ -17964,8 +17973,8 @@
   "pos": "PG",
   "ht": "6'3\"",
   "wt": "190",
-  "age": 22.0,
-  "age_est": true,
+  "age": 23.4,
+  "age_est": false,
   "note": "6-3 senior guard at UCF. One of the top scorers in the country, with real shooting from the line and three.",
   "swing": "Age and defense. He is older than most prospects, so he needs to show he can guard and run an NBA offense.",
   "boom": "Kendrick Nunn",
@@ -18133,8 +18142,8 @@
   "pos": "C",
   "ht": "6'11\"",
   "wt": "260",
-  "age": 21.5,
-  "age_est": true,
+  "age": 22.1,
+  "age_est": false,
   "note": "6-11 junior center at Miami. Scores, rebounds and blocks shots in limited minutes.",
   "swing": "Staying out of foul trouble.",
   "boom": "Drew Eubanks",
@@ -18198,7 +18207,7 @@
     ],
     [
      "Steals (per 36)",
-     62
+     63
     ],
     [
      "Rebounding (per 36)",
@@ -18271,8 +18280,8 @@
   "pos": "SG",
   "ht": "6'3\"",
   "wt": "",
-  "age": 22.8,
-  "age_est": true,
+  "age": 24.4,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -18440,8 +18449,8 @@
   "pos": "PF",
   "ht": "6'10\"",
   "wt": "200",
-  "age": 20.0,
-  "age_est": true,
+  "age": 20.5,
+  "age_est": false,
   "note": "6-10 sophomore forward at UNLV. A long, rangy defender who blocks shots and gets steals.",
   "swing": "Strength and a jumper. At 200 pounds he has to fill out, and he needs a shot to play the 4.",
   "boom": "Jonathan Isaac",
@@ -18635,6 +18644,7 @@
   "sv": 59,
   "tpm": 38,
   "ret": true,
+  "age_est": false,
   "adv": {
    "g": 13,
    "mp": 29.6,
@@ -18736,8 +18746,8 @@
   "pos": "PF",
   "ht": "6'9\"",
   "wt": "238",
-  "age": 20.6,
-  "age_est": true,
+  "age": 24.4,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -19060,7 +19070,7 @@
   "ht": "6'1\"",
   "wt": "",
   "age": 20.4,
-  "age_est": true,
+  "age_est": false,
   "espn": 57,
   "br": null,
   "cbs": null,
@@ -19387,8 +19397,8 @@
   "pos": "C",
   "ht": "7'0\"",
   "wt": "285",
-  "age": 19.0,
-  "age_est": true,
+  "age": 20.0,
+  "age_est": false,
   "note": "7-0, 285-pound freshman center at Florida State. A strong rebounder and finisher who already plays real minutes.",
   "swing": "Mobility and a jumper. He has to show he can move his feet in space and stretch out his game over time.",
   "boom": "Ivica Zubac",
@@ -19601,7 +19611,7 @@
     ],
     [
      "True shooting %",
-     90
+     91
     ],
     [
      "Assist to turnover",
@@ -19653,7 +19663,7 @@
     ],
     [
      "True shooting %",
-     90
+     91
     ],
     [
      "Assist to turnover",
@@ -20147,8 +20157,8 @@
   "pos": "PG",
   "ht": "6'5\"",
   "wt": "",
-  "age": 23.0,
-  "age_est": true,
+  "age": 24.2,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -20229,7 +20239,7 @@
     ],
     [
      "Rebounding (per 36)",
-     77
+     75
     ],
     [
      "Steals (per 36)",
@@ -20281,7 +20291,7 @@
     ],
     [
      "Rebounding (per 36)",
-     77
+     75
     ]
    ],
    "weak": [
@@ -20315,7 +20325,7 @@
   "ht": "6'9\"",
   "wt": "220",
   "age": 21.6,
-  "age_est": true,
+  "age_est": false,
   "espn": 48,
   "br": 33,
   "cbs": null,
@@ -20470,7 +20480,7 @@
  },
  {
   "wt": "",
-  "age": null,
+  "age": 22.9,
   "espn": 87,
   "br": null,
   "cbs": null,
@@ -20520,6 +20530,7 @@
   "bust": "J.P. Macura",
   "rank": 134,
   "tier": "F",
+  "age_est": false,
   "adv": {
    "g": 14,
    "mp": 25.6,
@@ -20799,8 +20810,8 @@
   "pos": "C",
   "ht": "7'0\"",
   "wt": "",
-  "age": 23.1,
-  "age_est": true,
+  "age": 21.9,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -20893,7 +20904,7 @@
     ],
     [
      "Steals (per 36)",
-     62
+     63
     ],
     [
      "Getting to the line (FTA rate)",
@@ -21285,8 +21296,8 @@
   "pos": "C",
   "ht": "6'10\"",
   "wt": "230",
-  "age": 20.0,
-  "age_est": true,
+  "age": 22.4,
+  "age_est": false,
   "note": "6-10 sophomore center at West Virginia. An efficient finisher who blocks shots.",
   "swing": "Rebounding and strength. He has to hold position against bigger centers.",
   "boom": "Mitchell Robinson",
@@ -21439,8 +21450,8 @@
   "pos": "SG/SF",
   "ht": "6'6\"",
   "wt": "210",
-  "age": 23.0,
-  "age_est": true,
+  "age": 23.1,
+  "age_est": false,
   "note": "6-6 fifth-year wing at Saint Louis. An efficient slasher who finishes at a very high rate and rebounds well for a wing.",
   "swing": "The jumper. He barely shoots threes, so he has to show NBA teams he can space the floor.",
   "boom": "Javonte Green",
@@ -21746,8 +21757,8 @@
   "pos": "PF",
   "ht": "6'8\"",
   "wt": "252",
-  "age": 22.7,
-  "age_est": true,
+  "age": 23.1,
+  "age_est": false,
   "espn": 85,
   "br": null,
   "cbs": null,
@@ -21923,8 +21934,8 @@
   "pos": "SF",
   "ht": "6'7\"",
   "wt": "220",
-  "age": 21.0,
-  "age_est": true,
+  "age": 21.7,
+  "age_est": false,
   "note": "6-7 junior wing at VCU. A strong scorer who gets to the line a ton and scores efficiently.",
   "swing": "Shooting and level of competition. He has to show it holds up against better teams.",
   "boom": "Keldon Johnson",
@@ -21941,7 +21952,7 @@
   "ret": true,
   "rank": 143,
   "tier": "F",
-  "early": "ESPN through Dec 23: 19.2 pts, 4.5 reb, 2.7 ast, 0.0 blk, 48.9 FG%, 41.9% from three (26-62), 67.0 TS% (13 GP, 30.2 min).",
+  "early": "ESPN through Dec 23: 19.2 pts, 4.5 reb, 2.7 ast, 0.0 blk, 48.6 FG%, 41.9% from three (26-62), 66.7 TS% (13 GP, 30.2 min).",
   "sl": {
    "g": 13,
    "pts": 19.2,
@@ -21949,7 +21960,7 @@
    "ast": 2.7,
    "blk": 0.0,
    "stl": 0.9,
-   "fg": 48.9,
+   "fg": 48.6,
    "ft": 81.5,
    "tp": 41.9,
    "lg": "NCAA"
@@ -21957,13 +21968,13 @@
   "adv": {
    "g": 13,
    "mp": 30.2,
-   "gsc": 15.6,
+   "gsc": 15.5,
    "tov": 1.5,
-   "ts": 67.0,
-   "efg": 58.3,
-   "tpar": 44.6,
-   "ftr": 77.7,
-   "ato": 1.84,
+   "ts": 66.7,
+   "efg": 57.9,
+   "tpar": 44.3,
+   "ftr": 77.1,
+   "ato": 1.75,
    "tpa": 62,
    "tpm": 26,
    "fta": 108,
@@ -21972,7 +21983,7 @@
    "p36ast": 3.2,
    "p36stl": 1.1,
    "p36blk": 0.0,
-   "p36to": 1.7
+   "p36to": 1.8
   },
   "sw": {
    "all": [
@@ -21981,19 +21992,15 @@
      98
     ],
     [
-     "True shooting %",
-     91
-    ],
-    [
      "Scoring (pts per 36)",
      90
     ],
     [
-     "Free throw %",
-     84
+     "True shooting %",
+     86
     ],
     [
-     "Assist to turnover",
+     "Free throw %",
      84
     ],
     [
@@ -22001,16 +22008,20 @@
      82
     ],
     [
+     "Assist to turnover",
+     81
+    ],
+    [
      "Passing (ast per 36)",
      72
     ],
     [
-     "Turnovers (per 36)",
-     66
-    ],
-    [
      "3-point volume (3PA rate)",
      62
+    ],
+    [
+     "Turnovers (per 36)",
+     59
     ],
     [
      "Steals (per 36)",
@@ -22033,12 +22044,12 @@
      98
     ],
     [
-     "True shooting %",
-     91
-    ],
-    [
      "Scoring (pts per 36)",
      90
+    ],
+    [
+     "True shooting %",
+     86
     ],
     [
      "Free throw %",
@@ -22100,7 +22111,7 @@
   "ws": "",
   "prev_rank": 88,
   "fs": null,
-  "early": "ESPN through Dec 23: 9.8 pts, 4.1 reb, 4.4 ast, 0.0 blk, 51.1 FG%, 35.0% from three (7-20), 61.0 TS% (13 GP, 24.5 min).",
+  "early": "ESPN through Dec 23: 9.8 pts, 4.1 reb, 4.4 ast, 0.0 blk, 51.7 FG%, 36.8% from three (7-19), 61.6 TS% (13 GP, 24.5 min).",
   "move": "Down 32 since Nov 18. Down 20 since the Dec 6 board (was No. 88). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
@@ -22109,9 +22120,9 @@
    "ast": 4.4,
    "blk": 0.0,
    "stl": 1.2,
-   "fg": 51.1,
+   "fg": 51.7,
    "ft": 87.5,
-   "tp": 35.0,
+   "tp": 36.8,
    "lg": "NCAA"
   },
   "sv": 71,
@@ -22122,12 +22133,12 @@
    "mp": 24.5,
    "gsc": 10.0,
    "tov": 1.6,
-   "ts": 61.0,
-   "efg": 55.0,
-   "tpar": 22.2,
-   "ftr": 35.6,
+   "ts": 61.6,
+   "efg": 55.6,
+   "tpar": 21.3,
+   "ftr": 36.0,
    "ato": 2.71,
-   "tpa": 20,
+   "tpa": 19,
    "tpm": 7,
    "fta": 32,
    "p36pts": 14.3,
@@ -22157,23 +22168,23 @@
     ],
     [
      "True shooting %",
-     65
-    ],
-    [
-     "Steals (per 36)",
-     45
+     68
     ],
     [
      "3-point %",
-     41
+     49
+    ],
+    [
+     "Steals (per 36)",
+     43
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     39
     ],
     [
      "Turnovers (per 36)",
      39
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     38
     ],
     [
      "Scoring (pts per 36)",
@@ -22556,8 +22567,8 @@
   "pos": "PG",
   "ht": "6'2\"",
   "wt": "185",
-  "age": 23.0,
-  "age_est": true,
+  "age": 23.6,
+  "age_est": false,
   "note": "6-2 fifth-year point guard at LSU. One of the best passers in the country and gets steals.",
   "swing": "The jumper. He has to make threes and free throws for his passing to translate.",
   "boom": "T.J. McConnell",
@@ -22704,8 +22715,8 @@
   "pos": "C",
   "ht": "6'10\"",
   "wt": "",
-  "age": 23.0,
-  "age_est": true,
+  "age": 22.9,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -23005,7 +23016,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
+     59
     ],
     [
      "Blocks (per 36)",
@@ -23167,7 +23178,7 @@
     ],
     [
      "True shooting %",
-     68
+     67
     ],
     [
      "Passing (ast per 36)",
@@ -23309,7 +23320,7 @@
     ],
     [
      "Steals (per 36)",
-     75
+     74
     ],
     [
      "Assist to turnover",
@@ -23361,7 +23372,7 @@
     ],
     [
      "Steals (per 36)",
-     75
+     74
     ]
    ],
    "weak": [
@@ -23390,8 +23401,8 @@
   "pos": "PG",
   "ht": "6'4\"",
   "wt": "",
-  "age": 21.5,
-  "age_est": true,
+  "age": 22.5,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -23563,8 +23574,8 @@
   "pos": "SG",
   "ht": "6'6\"",
   "wt": "170",
-  "age": 20.0,
-  "age_est": true,
+  "age": 21.7,
+  "age_est": false,
   "note": "6-6 sophomore guard at Kentucky. A starter who can shoot and handle at good size for a guard.",
   "swing": "Strength. At 170 pounds he has to add weight to hold up on both ends.",
   "boom": "Kevin Huerter",
@@ -23626,7 +23637,7 @@
     ],
     [
      "Steals (per 36)",
-     45
+     43
     ],
     [
      "3-point %",
@@ -23780,12 +23791,12 @@
      95
     ],
     [
-     "Blocks (per 36)",
-     90
-    ],
-    [
      "Free throw %",
      89
+    ],
+    [
+     "Blocks (per 36)",
+     88
     ],
     [
      "Passing (ast per 36)",
@@ -23832,12 +23843,12 @@
      95
     ],
     [
-     "Blocks (per 36)",
-     90
-    ],
-    [
      "Free throw %",
      89
+    ],
+    [
+     "Blocks (per 36)",
+     88
     ]
    ],
    "weak": [
@@ -24071,6 +24082,7 @@
   "sv": null,
   "tpm": 54,
   "ret": true,
+  "age_est": false,
   "adv": {
    "g": 13,
    "mp": 24.5,
@@ -24099,7 +24111,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
+     59
     ],
     [
      "Rebounding (per 36)",
@@ -24180,8 +24192,8 @@
   "pos": "SG",
   "ht": "6'5\"",
   "wt": "",
-  "age": 21.4,
-  "age_est": true,
+  "age": 21.9,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -24416,7 +24428,7 @@
     ],
     [
      "Blocks (per 36)",
-     93
+     91
     ],
     [
      "Assist to turnover",
@@ -24468,7 +24480,7 @@
     ],
     [
      "Blocks (per 36)",
-     93
+     91
     ],
     [
      "Assist to turnover",
@@ -24511,8 +24523,8 @@
   "pos": "SG/SF",
   "ht": "6'5\"",
   "wt": "185",
-  "age": 20.0,
-  "age_est": true,
+  "age": 21.0,
+  "age_est": false,
   "note": "6-5 sophomore wing at SMU and son of the former NBA All-Star. Efficient scorer in a short sample.",
   "swing": "Sample size and strength. He has played only eight games, and at 185 pounds he needs to add weight.",
   "boom": "Malik Beasley",
@@ -24655,8 +24667,8 @@
   "pos": "SG",
   "ht": "6'3\"",
   "wt": "",
-  "age": 22.8,
-  "age_est": true,
+  "age": 22.5,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -25205,7 +25217,7 @@
     ],
     [
      "Steals (per 36)",
-     86
+     88
     ],
     [
      "Rebounding (per 36)",
@@ -25253,7 +25265,7 @@
     ],
     [
      "Steals (per 36)",
-     86
+     88
     ],
     [
      "Rebounding (per 36)",
@@ -25377,7 +25389,7 @@
     ],
     [
      "3-point %",
-     45
+     43
     ],
     [
      "Blocks (per 36)",
@@ -25554,14 +25566,14 @@
   "ws": "",
   "prev_rank": 84,
   "fs": null,
-  "early": "ESPN through Dec 23: 3.7 pts, 2.5 reb, 0.7 ast, 0.6 blk, 60.7 FG%, 18.2% from three (2-11), 60.4 TS% (10 GP, 13.9 min).",
+  "early": "ESPN through Dec 23: 3.7 pts, 2.5 reb, 0.7 ast, 0.7 blk, 60.7 FG%, 18.2% from three (2-11), 60.4 TS% (10 GP, 13.9 min).",
   "move": "Down 51 since Nov 18. Down 35 since the Dec 6 board (was No. 84). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 3.7,
    "reb": 2.5,
    "ast": 0.7,
-   "blk": 0.6,
+   "blk": 0.7,
    "stl": 0.8,
    "fg": 60.7,
    "ft": 16.7,
@@ -25588,14 +25600,14 @@
    "p36reb": 6.5,
    "p36ast": 1.8,
    "p36stl": 2.1,
-   "p36blk": 1.6,
+   "p36blk": 1.8,
    "p36to": 1.8
   },
   "sw": {
    "all": [
     [
      "Blocks (per 36)",
-     86
+     91
     ],
     [
      "Steals (per 36)",
@@ -25603,7 +25615,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
+     59
     ],
     [
      "3-point volume (3PA rate)",
@@ -25639,7 +25651,7 @@
    "str": [
     [
      "Blocks (per 36)",
-     86
+     91
     ],
     [
      "Steals (per 36)",
@@ -25676,8 +25688,8 @@
   "pos": "SF",
   "ht": "6'6\"",
   "wt": "215",
-  "age": 23.0,
-  "age_est": true,
+  "age": 22.7,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -25705,14 +25717,14 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 23: 8.8 pts, 4.6 reb, 1.6 ast, 1.6 blk, 47.6 FG%, 35.3% from three (6-17), 55.4 TS% (12 GP, 24.0 min).",
+  "early": "ESPN through Dec 23: 8.8 pts, 4.6 reb, 1.6 ast, 1.5 blk, 47.6 FG%, 35.3% from three (6-17), 55.4 TS% (12 GP, 24.0 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 12,
    "pts": 8.8,
    "reb": 4.6,
    "ast": 1.6,
-   "blk": 1.6,
+   "blk": 1.5,
    "stl": 0.8,
    "fg": 47.6,
    "ft": 72.4,
@@ -25739,7 +25751,7 @@
    "p36reb": 6.9,
    "p36ast": 2.4,
    "p36stl": 1.1,
-   "p36blk": 2.4,
+   "p36blk": 2.2,
    "p36to": 1.8
   },
   "sw": {
@@ -25754,7 +25766,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
+     59
     ],
     [
      "Free throw %",
@@ -25990,8 +26002,8 @@
   "pos": "PG",
   "ht": "6'1\"",
   "wt": "",
-  "age": 22.6,
-  "age_est": true,
+  "age": 22.8,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -26084,7 +26096,7 @@
     ],
     [
      "Steals (per 36)",
-     45
+     43
     ],
     [
      "Assist to turnover",
@@ -26332,8 +26344,8 @@
   "pos": "PG",
   "ht": "6'3\"",
   "wt": "180",
-  "age": 20.0,
-  "age_est": true,
+  "age": 21.1,
+  "age_est": false,
   "note": "6-3 sophomore point guard at Northwestern. Runs the offense and scores in big minutes.",
   "swing": "Efficiency and defense. He has to score more efficiently and hold up on the ball.",
   "boom": "Tyus Jones",
@@ -26577,8 +26589,8 @@
   "pos": "SG",
   "ht": "6'4\"",
   "wt": "",
-  "age": 23.0,
-  "age_est": true,
+  "age": 21.9,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -26728,8 +26740,8 @@
   "pos": "PF",
   "ht": "6'8\"",
   "wt": "",
-  "age": 22.9,
-  "age_est": true,
+  "age": 22.7,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -27078,15 +27090,15 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 23: 6.2 pts, 7.5 reb, 1.3 ast, 0.8 blk, 50.8 FG%, 52.2% from three (12-23), 60.6 TS% (13 GP, 25.0 min).",
+  "early": "ESPN through Dec 23: 6.2 pts, 7.5 reb, 1.3 ast, 0.9 blk, 50.8 FG%, 52.2% from three (12-23), 60.6 TS% (13 GP, 24.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
    "pts": 6.2,
    "reb": 7.5,
    "ast": 1.3,
-   "blk": 0.8,
-   "stl": 0.9,
+   "blk": 0.9,
+   "stl": 0.8,
    "fg": 50.8,
    "ft": 50.0,
    "tp": 52.2,
@@ -27097,7 +27109,7 @@
   "ret": false,
   "adv": {
    "g": 13,
-   "mp": 25.0,
+   "mp": 24.7,
    "gsc": 8.1,
    "tov": 0.6,
    "ts": 60.6,
@@ -27108,11 +27120,11 @@
    "tpa": 23,
    "tpm": 12,
    "fta": 16,
-   "p36pts": 8.9,
-   "p36reb": 10.7,
+   "p36pts": 9.0,
+   "p36reb": 10.9,
    "p36ast": 1.9,
-   "p36stl": 1.3,
-   "p36blk": 1.2,
+   "p36stl": 1.2,
+   "p36blk": 1.3,
    "p36to": 0.9
   },
   "sw": {
@@ -27135,11 +27147,11 @@
     ],
     [
      "Rebounding (per 36)",
-     75
+     76
     ],
     [
      "Steals (per 36)",
-     62
+     56
     ],
     [
      "Passing (ast per 36)",
@@ -27151,7 +27163,7 @@
     ],
     [
      "Blocks (per 36)",
-     22
+     25
     ],
     [
      "Getting to the line (FTA rate)",
@@ -27201,7 +27213,7 @@
     ],
     [
      "Blocks (per 36)",
-     22
+     25
     ]
    ],
    "small": false
@@ -27528,7 +27540,7 @@
     ],
     [
      "Rebounding (per 36)",
-     24
+     25
     ],
     [
      "Blocks (per 36)",
@@ -27597,8 +27609,8 @@
   "pos": "PF/C",
   "ht": "6'10\"",
   "wt": "",
-  "age": 20.6,
-  "age_est": true,
+  "age": 20.1,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -27783,11 +27795,11 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 23: 5.7 pts, 2.4 reb, 7.2 ast, 0.3 blk, 34.9 FG%, 31.4% from three (11-35), 42.3 TS% (13 GP, 28.9 min).",
+  "early": "ESPN through Dec 23: 5.6 pts, 2.4 reb, 7.2 ast, 0.3 blk, 34.9 FG%, 31.4% from three (11-35), 42.2 TS% (13 GP, 28.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
-   "pts": 5.7,
+   "pts": 5.6,
    "reb": 2.4,
    "ast": 7.2,
    "blk": 0.3,
@@ -27806,15 +27818,15 @@
    "mp": 28.9,
    "gsc": 7.7,
    "tov": 2.2,
-   "ts": 42.3,
+   "ts": 42.2,
    "efg": 41.6,
    "tpar": 42.2,
-   "ftr": 12.0,
+   "ftr": 9.6,
    "ato": 3.21,
    "tpa": 35,
    "tpm": 11,
-   "fta": 10,
-   "p36pts": 7.1,
+   "fta": 8,
+   "p36pts": 7.0,
    "p36reb": 3.0,
    "p36ast": 8.9,
    "p36stl": 3.4,
@@ -27829,7 +27841,7 @@
     ],
     [
      "Steals (per 36)",
-     97
+     96
     ],
     [
      "Assist to turnover",
@@ -27857,7 +27869,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     3
+     1
     ],
     [
      "Scoring (pts per 36)",
@@ -27877,7 +27889,7 @@
     ],
     [
      "Steals (per 36)",
-     97
+     96
     ],
     [
      "Assist to turnover",
@@ -27895,7 +27907,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     3
+     1
     ],
     [
      "Rebounding (per 36)",
@@ -27986,11 +27998,11 @@
      83
     ],
     [
-     "Steals (per 36)",
-     75
+     "Passing (ast per 36)",
+     74
     ],
     [
-     "Passing (ast per 36)",
+     "Steals (per 36)",
      74
     ],
     [
@@ -27999,7 +28011,7 @@
     ],
     [
      "True shooting %",
-     70
+     68
     ],
     [
      "3-point %",
@@ -28038,11 +28050,11 @@
      83
     ],
     [
-     "Steals (per 36)",
-     75
+     "Passing (ast per 36)",
+     74
     ],
     [
-     "Passing (ast per 36)",
+     "Steals (per 36)",
      74
     ],
     [
@@ -28072,8 +28084,8 @@
   "pos": "PF/C",
   "ht": "6'10\"",
   "wt": "",
-  "age": 21.6,
-  "age_est": true,
+  "age": 23.2,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -28398,8 +28410,8 @@
   "pos": "SG/SF",
   "ht": "6'6\"",
   "wt": "193",
-  "age": 19.4,
-  "age_est": true,
+  "age": 19.9,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -28561,8 +28573,8 @@
   "pos": "PF",
   "ht": "6'7\"",
   "wt": "",
-  "age": 21.6,
-  "age_est": true,
+  "age": 20.9,
+  "age_est": false,
   "espn": 61,
   "br": null,
   "cbs": null,
@@ -28881,8 +28893,8 @@
   "pos": "PF",
   "ht": "6'9\"",
   "wt": "",
-  "age": 21.5,
-  "age_est": true,
+  "age": 21.7,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -29049,7 +29061,7 @@
   "ht": "6'5\"",
   "wt": "195",
   "age": 21.0,
-  "age_est": true,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -29235,7 +29247,7 @@
  },
  {
   "wt": "",
-  "age": null,
+  "age": 23.9,
   "espn": 94,
   "br": null,
   "cbs": null,
@@ -29285,6 +29297,7 @@
   "bust": "Jesse Edwards",
   "rank": 193,
   "tier": "F",
+  "age_est": false,
   "adv": {
    "g": 10,
    "mp": 12.9,
@@ -29402,8 +29415,8 @@
   "pos": "C",
   "ht": "6'11\"",
   "wt": "",
-  "age": 20.5,
-  "age_est": true,
+  "age": 21.6,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -29912,8 +29925,8 @@
   "pos": "SG",
   "ht": "6'3\"",
   "wt": "",
-  "age": 19.4,
-  "age_est": true,
+  "age": 20.7,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -30164,7 +30177,7 @@
     ],
     [
      "Steals (per 36)",
-     42
+     41
     ],
     [
      "Scoring (pts per 36)",
@@ -30294,7 +30307,7 @@
     ],
     [
      "True shooting %",
-     70
+     68
     ],
     [
      "Steals (per 36)",
@@ -30343,10 +30356,6 @@
     [
      "Turnovers (per 36)",
      80
-    ],
-    [
-     "True shooting %",
-     70
     ]
    ],
    "weak": [
@@ -30379,8 +30388,8 @@
   "pos": "SF",
   "ht": "6'9\"",
   "wt": "",
-  "age": 21.4,
-  "age_est": true,
+  "age": 21.9,
+  "age_est": false,
   "espn": 89,
   "br": null,
   "cbs": null,
@@ -30692,7 +30701,7 @@
   "ht": "6'3\"",
   "wt": "",
   "age": 19.4,
-  "age_est": true,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -30857,8 +30866,8 @@
   "pos": "SF",
   "ht": "6'7\"",
   "wt": "",
-  "age": 20.4,
-  "age_est": true,
+  "age": 20.2,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -31074,7 +31083,7 @@
     ],
     [
      "Assist to turnover",
-     81
+     83
     ],
     [
      "Passing (ast per 36)",
@@ -31126,7 +31135,7 @@
     ],
     [
      "Assist to turnover",
-     81
+     83
     ],
     [
      "Passing (ast per 36)",
@@ -31326,8 +31335,8 @@
   "pos": "PG",
   "ht": "6'1\"",
   "wt": "",
-  "age": 21.3,
-  "age_est": true,
+  "age": 21.9,
+  "age_est": false,
   "espn": null,
   "br": null,
   "cbs": null,
@@ -31355,14 +31364,14 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 23: 14.2 pts, 2.5 reb, 3.8 ast, 0.3 blk, 42.7 FG%, 33.3% from three (18-54), 52.6 TS% (13 GP, 23.2 min).",
+  "early": "ESPN through Dec 23: 14.2 pts, 2.5 reb, 3.9 ast, 0.4 blk, 42.7 FG%, 33.3% from three (18-54), 52.6 TS% (13 GP, 23.0 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
    "pts": 14.2,
    "reb": 2.5,
-   "ast": 3.8,
-   "blk": 0.3,
+   "ast": 3.9,
+   "blk": 0.4,
    "stl": 1.0,
    "fg": 42.7,
    "ft": 76.7,
@@ -31374,53 +31383,53 @@
   "ret": true,
   "adv": {
    "g": 13,
-   "mp": 23.2,
-   "gsc": 9.7,
+   "mp": 23.0,
+   "gsc": 9.8,
    "tov": 1.9,
    "ts": 52.6,
    "efg": 48.4,
    "tpar": 34.4,
    "ftr": 27.4,
-   "ato": 2.0,
+   "ato": 2.04,
    "tpa": 54,
    "tpm": 18,
    "fta": 43,
-   "p36pts": 22.1,
-   "p36reb": 3.9,
-   "p36ast": 6.0,
-   "p36stl": 1.5,
-   "p36blk": 0.5,
+   "p36pts": 22.3,
+   "p36reb": 4.0,
+   "p36ast": 6.1,
+   "p36stl": 1.6,
+   "p36blk": 0.6,
    "p36to": 3.0
   },
   "sw": {
    "all": [
     [
+     "Blocks (per 36)",
+     84
+    ],
+    [
      "Scoring (pts per 36)",
      83
     ],
     [
-     "Blocks (per 36)",
-     81
-    ],
-    [
      "Passing (ast per 36)",
-     77
+     78
     ],
     [
      "Assist to turnover",
-     46
+     48
     ],
     [
      "Steals (per 36)",
-     38
+     41
     ],
     [
      "Rebounding (per 36)",
-     30
+     36
     ],
     [
      "Free throw %",
-     30
+     32
     ],
     [
      "3-point %",
@@ -31447,16 +31456,16 @@
    "n": 70,
    "str": [
     [
+     "Blocks (per 36)",
+     84
+    ],
+    [
      "Scoring (pts per 36)",
      83
     ],
     [
-     "Blocks (per 36)",
-     81
-    ],
-    [
      "Passing (ast per 36)",
-     77
+     78
     ]
    ],
    "weak": [

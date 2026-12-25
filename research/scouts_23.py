@@ -1,0 +1,11 @@
+# Outside takes for the five players with nothing on X (web sources, Dec 25)
+S = {
+'Flory Bidunga': "At last spring's combine he measured 6-7¾ barefoot with a 7-3¼ wingspan and a 40.5-inch max vertical. The Courier Journal noted he was the second-shortest center there. ESPN and On3 both mocked him 41st after the 2026 lottery before he withdrew, and CBS Sports figured he'd have needed to go top 10 to match what Louisville offered him. Last Word on Sports called him one of the most athletic centers in that class.",
+'Christian Gurdak': "SI's Rutgers site said he gives the Scarlet Knights the scoring and rebounding they needed at center. NJ.com called him a pure center who works almost entirely inside the arc. He came out of the portal as a four-star transfer, and 247Sports had him 19th among centers. He shot 63 percent as a freshman at Virginia Tech in about 17 minutes a game.",
+'KJ Lewis': "Eric Musselman sold him as a perimeter stopper who can guard more than one spot and lives at the free-throw line. Matt Babcock of Babcock Hoops likes his athleticism and toughness as a defender and finisher but wants to see his perimeter skills grow. In 2024, The Athletic mocked him 25th for the 2025 draft and saw a power guard whose best work comes on defense.",
+'Juke Harris': "ESPN had him 40th on its 2026 board before he pulled out of the draft and picked Tennessee. The Athletic's Sam Vecenie called him a monster scorer at Wake Forest and said the job in Knoxville is rounding out the rest of his game. SI's draft site sees a three-level scorer who didn't get first-round looks in a deep 2026 class. KJ Scouting left him off its early 2027 top 30.",
+'Anthony Robinson II': "He made the SEC All-Defensive Team at Missouri in 2024-25. SI's Missouri site projected him as a backup who sticks by doing the dirty work. Luke Loucks calls him the kind of point guard you want: tough, vocal and a natural leader. SI's Florida State site wants him to shoot like he did as a sophomore, when he made 40 percent of a small number of threes.",
+}
+FIX = {
+'Julius Price': {'extra': "He scored 31 at Saint Louis on Nov. 26. He was born and raised in Sweden before high school in California, and he's a freshman at Stanford."},
+}
