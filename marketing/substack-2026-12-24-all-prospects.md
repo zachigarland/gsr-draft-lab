@@ -46,6 +46,8 @@ Illinois · Fr · PG/SG · 6'4" · draft-night age 18.9
 
 **Worth knowing.** He shot 50.6% from three and 89.7% at the line as a high school senior at Principia, and he led Team USA's U18 AmeriCup team in rebounding.
 
+**What others say.** CBS's Adam Finkelstein calls him a skilled, smart playmaker with defensive numbers to match, and says size is his only real question. ESPN's Jeremy Woo thinks he has the best shooting mechanics of the top group and projects him as a Derrick White-type guard. B/R's Jonathan Wasserman compares him to Tyrese Maxey and flags the 180-pound frame. Owen Jury calls him a potential No. 1 pick.
+
 **Stats.** Through Dec 23 (11 games): 18.8 points, 6.5 rebounds and 4.2 assists in 27.1 minutes, with 2.5 steals. 37.0% from three on 54 attempts and 70.7% true shooting.
 
 **Comps.** Jamal Murray (ceiling), Collin Sexton (likely), Cason Wallace (floor).
@@ -68,6 +70,8 @@ Arizona · Fr · SG/PG · 6'5" · draft-night age 19.6
 
 **Worth knowing.** He won a FIBA U19 gold medal in 2025 and played at Prolific Prep with Bruce Branch III. Tommy Lloyd says he doesn't take days off.
 
+**What others say.** Finkelstein says nobody in the class has produced better by the numbers, but it's not clear yet whether Holt is a lead option or an elite role player. FanSided's Chris Kline calls him a disruptive wing defender whose shooting has improved fast and who needs to create more for others. Wasserman compares him to Latrell Sprewell. On X, @EDemirNBA calls him a future 1A option.
+
 **Stats.** Through Dec 23 (13 games): 20.5 points, 6.6 rebounds and 1.4 assists in 29.1 minutes, with 2.4 steals. 44.4% from three on 54 attempts and 65.6% true shooting.
 
 **Comps.** Dwyane Wade (ceiling), Luguentz Dort (likely), Alec Burks (floor).
@@ -89,6 +93,8 @@ Kansas · Fr · SF · 6'7" · draft-night age 19.7
 **Swing skill.** Decision-making. The shot has shown up so far.
 
 **Worth knowing.** He averaged 31 points, 13 rebounds and 6 assists as a high school senior on a state title team. A bone bruise in November cost him two games.
+
+**What others say.** Most outlets still have Stokes first. Finkelstein likes the long, powerful frame, the playmaking and the rebounding, but flags his finishing and turnovers. Woo worries about his free throws and his finishing in traffic. Wasserman compares him to Jalen Johnson. @WCEHoops points out that only four wings in college basketball rebound better than he does.
 
 **Stats.** Through Dec 23 (10 games): 16.0 points, 8.3 rebounds and 2.3 assists in 26.7 minutes. 37.1% from three on 35 attempts and 56.3% true shooting.
 
@@ -116,6 +122,8 @@ Arizona · So · SG/SF · 6'7" · draft-night age 20.8
 
 **Worth knowing.** A sprained right foot from the Tennessee Tech game on Dec 12 kept him out of the next two games. He scored 38 against UCLA.
 
+**What others say.** Finkelstein says he grew from a defender into a real creator and is now one of the best two-way players in the country. Kline thinks he's probably shorter than his listed height. Wasserman compares him to Josh Hart. On X, No Ceilings' Corey Tulaba calls him a maniacal competitor, and @Scouting_Col says the jumper is his swing skill.
+
 **Injury.** Sprained right foot (Dec 12), missed the last two games.
 
 **Stats.** Through Dec 23 (10 games): 20.0 points, 7.2 rebounds and 5.1 assists in 33.4 minutes, with 2.1 steals. 40.6% from three on 32 attempts and 61.5% true shooting.
@@ -140,6 +148,8 @@ Arizona · Sr · C · 7'2" · draft-night age 22.6
 
 **Worth knowing.** A foot injury limited him to eight games in 2024-25. Then he started all 39 games on Arizona's Final Four team, and opponents shot 7% worse with him on the floor.
 
+**What others say.** Finkelstein calls him the best center in the class and says his offense and mobility have jumped. Wasserman compares him to Ivica Zubac and calls him one of the safest picks in the draft. A film study by CJ Moore found Arizona scores more than 90% of the time when Krivas catches it in one spot.
+
 **Stats.** Through Dec 23 (13 games): 21.3 points, 10.6 rebounds and 2.8 assists in 28.8 minutes, with 2.8 blocks. 44.4% from three on 9 attempts and 78.6% true shooting.
 
 **Comps.** Walker Kessler (ceiling), Ryan Kalkbrenner (likely), Alex Len (floor).
@@ -161,6 +171,10 @@ USC · So · SG · 6'6" · draft-night age 20.3
 **Swing skill.** Whether the efficiency holds once Big Ten play starts.
 
 **Worth knowing.** His freshman season started late after a car accident and a torn meniscus. He's the son of former NBA All-Star Gilbert Arenas.
+
+**What others say.** Finkelstein says the jumper now looks like it will translate, and the question is how he plays off the ball. Woo flags his playmaking, defense and rebounding, plus a soft USC schedule. Wasserman compares him to Kevin Martin. Owen Jury says he's making a real push for No. 1, even though Jury wouldn't make that case himself.
+
+**Injury.** Shoulder injury, missed the Dec 22 game against Western Michigan. Musselman isn't sure when he'll be back..
 
 **Stats.** Through Dec 23 (13 games): 20.3 points, 3.5 rebounds and 2.2 assists in 31.5 minutes. 41.8% from three on 55 attempts and 60.1% true shooting.
 
@@ -184,6 +198,8 @@ Missouri · Fr · PG/SG · 6'4" · draft-night age 18.9
 
 **Worth knowing.** He set California's all-time high school scoring record with 4,718 points, led the 2025 Nike EYBL in scoring and was co-MVP of the McDonald's All-American Game.
 
+**What others say.** Woo calls him an elite shooter and a prolific scorer who projects as a bench scorer because of his defense and handle. Wasserman flags turnovers, shot selection, effort and defense. SI's Kevin Sweeney questions his efficiency and whether he lifts his teammates. He answered with 29 points against No. 1 Illinois.
+
 **Stats.** Through Dec 23 (14 games): 18.6 points, 3.0 rebounds and 3.3 assists in 30.5 minutes. 34.1% from three on 85 attempts and 56.9% true shooting.
 
 **Comps.** D'Angelo Russell (ceiling), Brandon Jennings (likely), Tony Wroten (floor).
@@ -206,6 +222,8 @@ BYU · Fr · SF · 6'7" · draft-night age 18.7
 
 **Worth knowing.** He reclassified from the 2027 class, where he was the No. 1 player, and he's still 18. He played at Prolific Prep with Caleb Holt.
 
+**What others say.** The outlets still like the tools. Finkelstein says his stock could slip if the production keeps lagging, Woo sees a long development path, and Wasserman compares him to RJ Barrett and says the shooting will swing his stock. Owen Jury loves how BYU uses him on and off the ball. He scored a career-high 24 against Weber State on Dec. 15.
+
 **Stats.** Through Dec 23 (14 games): 13.4 points, 6.1 rebounds and 2.6 assists in 26.9 minutes, with 1.0 blocks. 21.5% from three on 65 attempts and 49.3% true shooting.
 
 **Comps.** Khris Middleton (ceiling), Cameron Johnson (likely), Ziaire Williams (floor).
@@ -227,6 +245,8 @@ Arkansas · Fr · PG/SG · 6'2" · draft-night age 19.8
 **Swing skill.** The jumper. He made 37% of his threes as a high school senior, so it's in there.
 
 **Worth knowing.** He was the Naismith High School Player of the Year. Arkansas handed him the offense after Acuff and Meleek Thomas left.
+
+**What others say.** Finkelstein calls him polarizing: a strong defender, competitor and decision-maker who isn't a pure point guard or a reliable shooter. Kline says he's the best point-of-attack defender in the draft. Wasserman compares him to Ayo Dosunmu. Owen Jury has questioned how much scoring to expect from him.
 
 **Stats.** Through Dec 23 (11 games): 17.7 points, 4.3 rebounds and 3.5 assists in 31.2 minutes, with 2.5 steals. 23.8% from three on 21 attempts and 57.2% true shooting.
 
@@ -254,6 +274,8 @@ Villanova · Fr · C · 7'3" · draft-night age 20.4
 
 **Worth knowing.** He measured 7-3 barefoot at 289 pounds. He played for Mega Superbet in Serbia and the ABA League before Villanova, and he has played for Italy.
 
+**What others say.** Kline sees a massive rim protector and rebounder who finishes and passes, with mobility as the question. Sweeney says his effort comes and goes. Woo calls his skill rare at 7-3 but wants him tougher. On X, @Scouting_Col says he's heavy on his feet but has too much skill not to be an NBA player.
+
 **Stats.** Through Dec 23 (12 games): 13.3 points, 8.1 rebounds and 2.2 assists in 27.0 minutes, with 2.2 blocks. 31.6% from three on 19 attempts and 64.4% true shooting.
 
 **Comps.** Marc Gasol (ceiling), Spencer Hawes (likely), Georgios Papagiannis (floor).
@@ -275,6 +297,8 @@ Baskonia (Spain) · Intl · PG/SF · 6'7" · draft-night age 18.6
 **Swing skill.** Shooting. Right now his free throws and threes are both below average.
 
 **Worth knowing.** He was MVP of the 2026 U18 EuroBasket after leading Slovenia to its first title, and MVP of Eurocamp. He's one of the youngest players in the class.
+
+**What others say.** Finkelstein sees a skilled 6-8 lefty creator who needs strength, shooting and defense. Woo says some NBA teams haven't seen him live yet and his role at Baskonia changes from game to game. Wasserman compares him to Kyshawn George. On X, @nbanerdd likes his smooth lefty jumper and his composure.
 
 **Stats.** Through Dec 10 (Basketball-Reference), EuroLeague and ACB: 6.4 points, 1.9 rebounds and 1.7 assists in 14.6 minutes, 30.0% from three on 60 attempts (25 games).
 
@@ -298,6 +322,8 @@ UConn · So · SG · 6'6" · draft-night age 21.2
 
 **Worth knowing.** He started for UConn's national runner-up as a freshman, and his shotmaking in the NCAA Tournament put him on draft boards. ESPN had him 17th on its 2026 board before he returned.
 
+**What others say.** Finkelstein calls him possibly the best movement shooter in the draft. Kline says he needs weight and physicality, and Woo notes he rarely attacks the rim and can be streaky. Wasserman compares him to Jeff Hornacek. Not everyone is sold. @michaelknowball calls him an average prospect who hasn't shown outlier efficiency from three.
+
 **Stats.** Through Dec 23 (13 games): 17.4 points, 3.2 rebounds and 2.2 assists in 29.1 minutes. 36.4% from three on 107 attempts and 59.2% true shooting.
 
 **Comps.** Klay Thompson (ceiling), Kevin Huerter (likely), Nik Stauskas (floor).
@@ -320,6 +346,8 @@ UConn · Fr · SG/SF · 6'6" · draft-night age 19.3
 
 **Worth knowing.** He was Georgia's Gatorade Player of the Year and Mr. Georgia Basketball after leading Wheeler to a state title. He's been coming off the bench behind Jayden Ross.
 
+**What others say.** Finkelstein calls him a strong, physical wing who broke out against Kansas after a slow start. Kline likes how simple and effective he is and points to the linebacker build of a former football player. Wasserman compares him to Tobias Harris. Woo and Sweeney both say the three decides how high he goes. On X, @Scouting_Col thinks his handle could carry him into the top five.
+
 **Stats.** Through Dec 23 (13 games): 12.1 points, 7.5 rebounds and 2.1 assists in 30.8 minutes, with 1.9 steals. 27.1% from three on 48 attempts and 54.8% true shooting.
 
 **Comps.** Stephon Castle (ceiling), Jamal Mashburn (likely), Talen Horton-Tucker (floor).
@@ -341,6 +369,8 @@ Alabama · So · SF · 6'6" · draft-night age 21.4
 **Swing skill.** Creating his own shot. Today he wins with reads.
 
 **Worth knowing.** He posted a 42.5-inch max vertical at the 2026 combine and had a triple-double against Arkansas State this season. He played on Alabama's Sweet 16 team as a freshman.
+
+**What others say.** Finkelstein calls him a standout passer who needs to shoot it more consistently, and Kline wants more three-point volume. Woo doesn't see a strong athlete but does see a connective role player. Wasserman compares him to Caris LeVert and measured him at 6-5 barefoot with a 6-8 wingspan. On X, @nbanerdd likes his shooting mechanics and feel.
 
 **Stats.** Through Dec 23 (13 games): 16.3 points, 6.2 rebounds and 5.3 assists in 30.5 minutes. 38.1% from three on 63 attempts and 62.3% true shooting.
 
@@ -368,6 +398,8 @@ Illinois · Sr · SF · 6'7" · draft-night age 22.9
 
 **Worth knowing.** He's the son of Peja Stojakovic, and Illinois is his third school after Stanford and Cal. His 46 points at Duke were the most ever by a visiting player at Cameron Indoor.
 
+**What others say.** Finkelstein calls him one of the best players in college basketball, with strong rim pressure and balance but an inconsistent jumper. Woo sees a strong slasher and defender whose three is weak. Wasserman compares him to Jaime Jaquez Jr. and says scouts want more threes, though a capable shot may be enough.
+
 **Stats.** Through Dec 23 (11 games): 23.6 points, 5.5 rebounds and 3.5 assists in 27.7 minutes. 31.2% from three on 32 attempts and 65.3% true shooting.
 
 **Comps.** Jimmy Butler (ceiling), Jaime Jaquez Jr. (likely), Terrence Shannon Jr. (floor).
@@ -390,6 +422,8 @@ Siena · Fr · SF/PF · 6'8" · draft-night age about 19.4 · Another year
 
 **Worth knowing.** He's from Perth, Australia. His career high is 34 points with 15 rebounds against Bucknell, and Sam Vecenie has watched him and is more skeptical than Draft Twitter.
 
+**What others say.** Owen Jury keeps calling him a first-round talent, pointing to his 32 and 12 against Seton Hall as a real test. Sam Vecenie has watched him and is more skeptical than Draft Twitter, and he thinks Pace Prosser matters more to Siena.
+
 **Stats.** Through Dec 23 (14 games): 21.5 points, 10.2 rebounds and 2.6 assists in 32.3 minutes, with 1.5 blocks. 37.5% from three on 40 attempts and 62.9% true shooting.
 
 **Comps.** Paul Millsap (ceiling), Mouhamadou Gueye (likely), Terry Taylor (floor).
@@ -411,6 +445,8 @@ Michigan · Fr · PG/SG · 6'5" · draft-night age 19.6 · Another year
 **Swing skill.** Whether he enters the 2027 draft at all.
 
 **Worth knowing.** He tore his right ACL on Michigan's international tour this summer. He transferred to Sierra Canyon for his senior year of high school.
+
+**What others say.** Finkelstein sees an athletic power guard who defends and runs the floor but has weak half-court skills, and says his summer tape was encouraging. Wasserman compares him to Kris Dunn and calls him a buy-low first-rounder. On X, @Scouting_Col called him an elite, switchable defender with a 6-11 wingspan before the injury.
 
 **Injury.** Torn ACL, out for the season.
 
@@ -436,6 +472,8 @@ Florida · Sr · SF/PF · 6'9" · draft-night age 24.0
 
 **Worth knowing.** He made third-team AP All-America last season, when he made 58 threes and threw down 41 dunks. ESPN had him 13th on its 2026 board before he returned.
 
+**What others say.** Finkelstein likes his competitive two-way versatility and improved shooting. Kline and Sweeney see a proven winner who can help right away. Woo and Wasserman both point to his age, and Wasserman compares him to Jeff Green.
+
 **Stats.** Through Dec 23 (13 games): 14.8 points, 7.0 rebounds and 2.4 assists in 33.1 minutes. 43.6% from three on 55 attempts and 64.9% true shooting.
 
 **Comps.** Chandler Parsons (ceiling), Sandro Mamukelashvili (likely), Micah Potter (floor).
@@ -457,6 +495,8 @@ Arkansas · Jr · SG/SF · 6'6" · draft-night age 21.2 · Another year
 **Swing skill.** Whether the three-point shooting is real.
 
 **Worth knowing.** He made the SEC All-Defensive team last season and plays 1 through 4 for Arkansas.
+
+**What others say.** Finkelstein calls him an elite athlete and defender who's great in the open floor, and Kline loves his lob radius and cutting. Sweeney calls him one of the most athletic players in the class. Wasserman compares him to Andre Iguodala and says real three-point shooting could unlock his role.
 
 **Stats.** Through Dec 23 (13 games): 15.2 points, 5.0 rebounds and 3.5 assists in 31.0 minutes, with 1.2 blocks and 1.7 steals. 38.2% from three on 34 attempts and 63.2% true shooting.
 
@@ -480,6 +520,8 @@ St. John's · So · SG/SF · 6'5.25" · draft-night age 21.1 · Another year
 
 **Worth knowing.** He made All-Big 12 honorable mention as a freshman at Baylor before he transferred to St. John's.
 
+**What others say.** Finkelstein likes the length, power and defensive numbers and says his shooting strides are real. Kline sees a prolific rebounding wing who's a threat in transition, with weak finishing and on-ball skills. Woo has the same concern about his ball skills and decisions. Wasserman compares him to Terrence Shannon Jr.
+
 **Stats.** Through Dec 23 (14 games): 13.5 points, 5.6 rebounds and 1.4 assists in 25.9 minutes, with 1.0 blocks and 2.7 steals. 30.9% from three on 68 attempts and 55.1% true shooting.
 
 **Comps.** Kentavious Caldwell-Pope (ceiling), MarShon Brooks (likely), Josh Reaves (floor).
@@ -501,6 +543,8 @@ Illinois · So · PF · 6'9" · draft-night age 21.5 · Another year
 **Swing skill.** Getting back to last year's level. He returned Dec. 4 after foot surgery and an appendectomy, and Illinois is easing his minutes.
 
 **Worth knowing.** Brad Underwood has compared him to Georges Niang. He made his season debut against UConn on Dec 4.
+
+**What others say.** Finkelstein sees a skilled, savvy forward with underrated size and a question mark on defense. Kline calls him a strong, creative post player and passer who has been a negative defender. Wasserman compares him to Danny Wolf and says he's been a versatile scorer since coming back.
 
 **Stats.** Through Dec 23 (4 games): 12.2 points, 3.8 rebounds and 3.5 assists in 21.5 minutes. 40.0% from three on 15 attempts and 62.9% true shooting.
 
@@ -524,6 +568,8 @@ Purdue · Jr · C · 7'3" · draft-night age 21.2 · Another year
 
 **Worth knowing.** An injury cut his freshman season short, and he played a reserve role last season.
 
+**What others say.** Kline sees a 7-4 paint presence with touch, shot-blocking and improving passing, and a clean fit for a team that needs a center.
+
 **Stats.** Through Dec 23 (14 games): 13.9 points, 6.2 rebounds and 2.3 assists in 28.8 minutes, with 1.6 blocks. 12.5% from three on 8 attempts and 72.4% true shooting.
 
 **Comps.** Ryan Kalkbrenner (ceiling), Jakob Poeltl (likely), Hunter Dickinson (floor).
@@ -545,6 +591,8 @@ Nanterre 92 (France) · Intl · SF/PF · 6'8" · draft-night age 19.0 · Another
 **Swing skill.** The three. With it, he's a 3-and-D forward. Without it, he's a bench defender.
 
 **Worth knowing.** He led France in scoring at the 2026 U18 EuroBasket and has already debuted for the French senior team.
+
+**What others say.** Finkelstein sees a budding big wing with two-way tools and a stash option. Sweeney notes he's already a starter in France's top division at 18. Wasserman compares him to OG Anunoby and wants more creation and passing.
 
 **Stats.** Through Dec 9 (RealGM), all competitions: 10.9 points and 5.0 rebounds in 22.4 minutes, 33.3% from three (17 games).
 
@@ -568,13 +616,15 @@ Miami · Fr · SF/PF · 6'8" · draft-night age 18.9 · Another year
 
 **Worth knowing.** He was Florida's Mr. Basketball after winning a fifth straight state title at Columbus.
 
+**What others say.** Sweeney calls him an easy NBA fit because of his size, frame and catch-and-shoot potential, but limited beyond shooting and straight-line drives. Woo points out he's one of the youngest players in the class and still raw on defense, with a 3-and-D forward path.
+
 **Stats.** Through Dec 23 (12 games): 10.4 points, 5.2 rebounds and 1.7 assists in 23.2 minutes. 40.9% from three on 44 attempts and 57.8% true shooting.
 
 **Comps.** Dillon Brooks (ceiling), Naz Reid (likely), Jordan Hamilton (floor).
 
 ### 25. Michael Ruzic
 
-LSU · Fr · C · 7'0" · draft-night age about 19.5 · Another year
+LSU · Fr · C · 7'0" · draft-night age 20.7 · Another year
 
 **Why he's here.** Ruzic is one of the most efficient bigs in college basketball, and he's doing it as a freshman off the bench. The outlets range from 15th to 93rd. I'm in the 20s because 7-footers who finish, rebound and shoot a little are what NBA teams want. He has to show he can handle starter minutes.
 
@@ -589,6 +639,8 @@ LSU · Fr · C · 7'0" · draft-night age about 19.5 · Another year
 **Swing skill.** Can he hold up for starter minutes against SEC size?
 
 **Worth knowing.** He's from Zadar, Croatia, and added muscle before his first college season.
+
+**What others say.** Finkelstein says he has improved since arriving at LSU and rebounds and blocks shots well. Kline and Sweeney like a mobile 7-footer who protects the rim and makes pick-and-pop threes. Wasserman compares him to Nikola Vucevic and points out he played 78 games in Spain's ACB before college.
 
 **Stats.** Through Dec 23 (13 games): 12.1 points, 7.1 rebounds and 1.4 assists in 23.1 minutes, with 1.6 blocks. 40.0% from three on 20 attempts and 75.4% true shooting.
 
@@ -612,6 +664,8 @@ Texas · Jr · C · 7'0" · draft-night age 22.6 · Another year
 
 **Worth knowing.** He went 9 for 9 in the opener and is the main player Texas brought back from last season.
 
+**What others say.** Finkelstein calls him an imposing rebounder with an NBA frame and a good handle for his size. Wasserman likes his finishing, post scoring and offensive rebounding but sees limited upside.
+
 **Stats.** Through Dec 23 (13 games): 19.0 points, 9.2 rebounds and 0.8 assists in 26.2 minutes. 0.0% from three on 1 attempts and 70.3% true shooting.
 
 **Comps.** Joakim Noah (ceiling), Randolph Morris (likely), Hunter Dickinson (floor).
@@ -633,6 +687,8 @@ Illinois · Fr · SG/PG · 6'4" · draft-night age 19.6 · Another year
 **Swing skill.** Keeping it up against Big Ten defenses and real length.
 
 **Worth knowing.** He's from Rolla, Mo., and On3 ranked him 197th in his class. He averaged 24 points as a high school senior.
+
+**What others say.** Wasserman says he's acing the connector role at Illinois: he shoots it, moves it, rebounds like a forward and gets steals. Owen Jury calls him the hot commodity of Draft Twitter. On X, @Scouting_Col says he's a real two-way player who can flat-out shoot, but not the most physically imposing guy.
 
 **Stats.** Through Dec 23 (12 games): 11.2 points, 5.1 rebounds and 4.0 assists in 26.0 minutes. 50.0% from three on 64 attempts and 73.7% true shooting.
 
@@ -656,6 +712,8 @@ Arkansas · Fr · PG · 6'2" · Another year
 
 **Worth knowing.** He reclassified from the 2027 class, where 247Sports had him as the No. 5 point guard. He's from Bolingbrook, Ill.
 
+**What others say.** Owen Jury said in November that Thompson was already the best guard on Arkansas, after 20 points and 8 assists against Indiana.
+
 **Stats.** Through Dec 23 (13 games): 11.6 points, 2.4 rebounds and 6.3 assists in 29.3 minutes. 45.9% from three on 61 attempts and 64.7% true shooting.
 
 **Comps.** Brandon Knight (ceiling), Devonte' Graham (likely), Kendrick Nunn (floor).
@@ -677,6 +735,8 @@ North Carolina · So · SG · 6'5" · draft-night age 20.0 · Another year
 **Swing skill.** Shooting off the dribble.
 
 **Worth knowing.** He transferred from NC State and scored 28 in his return to Raleigh on Dec 15.
+
+**What others say.** @Scouting_Col says his frame is the biggest concern: he's skinny, gets bumped off his spots and could struggle on defense. @TVC_Scouting's preseason report listed him at 6-5 with a 6-8 wingspan and projected him as a late first-round pick.
 
 **Stats.** Through Dec 23 (13 games): 12.5 points, 2.2 rebounds and 2.6 assists in 27.8 minutes. 38.7% from three on 75 attempts and 58.9% true shooting.
 
@@ -700,6 +760,8 @@ Notre Dame · So · PF/C · 6'10" · draft-night age about 20.4 · Another year
 
 **Worth knowing.** He had 27 points against Rutgers and went 4 for 4 from three.
 
+**What others say.** Finkelstein sees a lefty stretch four who can put it on the floor but needs strength and consistency, and Kline likes that he defends and rebounds too. On X, @Scouting_Col has him in his top 10 because a legit 6-10 player who can pass, dribble and shoot is rare, and @DraftJunkyJames says he looks like a lottery pick.
+
 **Stats.** Through Dec 23 (14 games): 14.6 points, 7.0 rebounds and 2.4 assists in 29.7 minutes, with 1.6 blocks. 44.6% from three on 65 attempts and 63.4% true shooting.
 
 **Comps.** Franz Wagner (ceiling), Kai Jones (likely), Tyler Lydon (floor).
@@ -721,6 +783,8 @@ Kentucky · So · C · 7'0.25" · draft-night age 20.7 · Another year
 **Swing skill.** Strength. He has to hold position against NBA centers.
 
 **Worth knowing.** He led Kentucky in rebounds and blocks as a freshman. He posted a 25.5-inch standing vertical at the combine.
+
+**What others say.** Finkelstein says he's plug-and-play on offense for a team that needs a center but has to prove his physicality and defense. Woo sees a best case like Isaiah Hartenstein, and Wasserman compares him to Oso Ighodaro. @drewxnorton points out how much his usage, efficiency and passing jumped from his freshman year, and @mcfNBA calls him one of the smartest bigs in recent memory.
 
 **Stats.** Through Dec 23 (12 games): 16.3 points, 9.8 rebounds and 3.2 assists in 29.4 minutes, with 2.0 blocks. 0.0% from three on 1 attempts and 69.1% true shooting.
 
@@ -748,6 +812,8 @@ Missouri · Fr · PF/C · 6'10" · draft-night age about 19.4 · Another year
 
 **Worth knowing.** He starts for Missouri as a freshman next to Jason Crowe Jr.
 
+**What others say.** Kline calls him a dominant, efficient finisher and an electric weak-side defender who also makes threes and free throws. Wasserman compares him to Christian Wood. Owen Jury says he has kinks to work out, but his skill set and motor almost guarantee him a leash in the NBA. No Ceilings says he went from a raw prospect to one of the biggest risers on boards.
+
 **Stats.** Through Dec 23 (14 games): 10.6 points, 4.4 rebounds and 1.1 assists in 26.1 minutes, with 2.2 blocks. 31.2% from three on 32 attempts and 72.8% true shooting.
 
 **Comps.** Myles Turner (ceiling), Daniel Gafford (likely), Ekpe Udoh (floor).
@@ -770,15 +836,17 @@ USC · Fr · SF · 6'8" · draft-night age 19.8 · Another year
 
 **Worth knowing.** He averaged 26.1 points as a high school senior at St. John Bosco. Eric Musselman calls him a true positionless fit.
 
+**What others say.** Wasserman has him 12th in his latest mock and compares him to Peyton Watson because of his fluidity at 6-9 and his defensive energy. Owen Jury says he has started to look like the lottery project people expected before the season.
+
 **Stats.** Through Dec 23 (11 games): 7.8 points, 4.5 rebounds and 1.2 assists in 20.6 minutes. 46.2% from three on 26 attempts and 56.9% true shooting.
 
 **Comps.** De'Andre Hunter (ceiling), Taylor Hendricks (likely), Vic Law (floor).
 
 ### 34. Asim Djulovic
 
-Butler · Fr · SF/PF · 6'8" · draft-night age about 19.5 · Another year
+Butler · Fr · SF/PF · 6'8" · draft-night age 21.9 · Another year
 
-**Why he's here.** Djulovic is a 6-8 freshman shooting it as well as anyone in the country, and Sam Vecenie is the only outlet with him in a top 100, at 89. I'm much higher because big shooters this young are rare. The warning sign is his drop against good teams, where his efficiency falls off a cliff.
+**Why he's here.** Djulovic is a 6-8 shooter having one of the best shooting seasons in the country, and Sam Vecenie is the only outlet with him in a top 100, at 89. He's a freshman at Butler, but he's 21 and played four pro seasons in Serbia, so this isn't a teenager's breakout. I'm much higher than the outlets because a 6-8 player who shoots like this is rare at any age. The warning sign is his drop against good teams, where his efficiency falls off a cliff.
 
 **NBA role.** An end-of-rotation forward who spaces the floor.
 
@@ -790,7 +858,9 @@ Butler · Fr · SF/PF · 6'8" · draft-night age about 19.5 · Another year
 
 **Swing skill.** Can he defend in space well enough to stay on the floor as a shooter?
 
-**Worth knowing.** He's from Serbia and starts for Butler as a freshman. He had 28 points and 10 rebounds against Northeastern.
+**Worth knowing.** He's from Novi Pazar, Serbia, and played four pro seasons with Mega and OKK Beograd before Butler, averaging 12.7 points and 4.8 rebounds for Mega last season. He has played for Serbia's senior national team. He had 28 points and 10 rebounds against Northeastern.
+
+**What others say.** Wasserman pointed out early that he made as many threes in his first eight games at Butler as he did all of last season with Mega. @albertoeghim calls him one of the best shooters in college basketball. He scored 28 with six threes against Nebraska.
 
 **Stats.** Through Dec 23 (14 games): 15.1 points, 4.8 rebounds and 2.1 assists in 27.9 minutes. 53.6% from three on 69 attempts and 65.1% true shooting.
 
@@ -814,6 +884,8 @@ Illinois · So · SG/SF · 6'7" · draft-night age 22.1 · Another year
 
 **Worth knowing.** He took more than 250 threes at Providence last season, and Brad Underwood called him the most talented player in the transfer portal. He plays for Estonia's national team.
 
+**What others say.** Wasserman compares him to Baylor Scheierman and says he has matched last season's production with better efficiency inside the arc and better rebounding, though his athleticism limits his rim pressure. On X, @Scouting_Col calls him an NBA-level scorer whose shooting is still elite in a different role at Illinois.
+
 **Stats.** Through Dec 23 (12 games): 16.5 points, 4.3 rebounds and 2.4 assists in 23.6 minutes. 41.3% from three on 92 attempts and 62.5% true shooting.
 
 **Comps.** Kevin Huerter (ceiling), Sam Hauser (likely), Jordan Hamilton (floor).
@@ -835,6 +907,8 @@ Michigan State · So · SF · 6'7" · draft-night age 20.4 · Another year
 **Swing skill.** Scoring with the ball in his hands.
 
 **Worth knowing.** He had six blocks and two steals in the Champions Classic win over Duke.
+
+**What others say.** Finkelstein calls him one of the best defenders in college basketball and a natural 3-and-D fit. Kline loves his weak-side defense and connective passing but says he's limited with the ball. Sweeney thought he was the most impressive defender on the floor against Duke. Wasserman compares him to Carter Bryant.
 
 **Stats.** Through Dec 23 (12 games): 11.3 points, 5.1 rebounds and 2.2 assists in 27.2 minutes, with 1.4 blocks. 42.6% from three on 54 attempts and 64.1% true shooting.
 
@@ -858,6 +932,8 @@ Nebraska · Sr · SF · 6'7" · draft-night age 23.0
 
 **Worth knowing.** He made 129 threes last season, third in the country, and started all 35 games.
 
+**What others say.** Finkelstein calls him an elite shooter with NBA size who isn't one-dimensional and rarely turns it over. Kline sees a savvy passer who could play Duncan Robinson-type minutes. Wasserman likes his pull-up and movement shooting. Jamie Shaw asks whether he's the best shooter in the class.
+
 **Stats.** Through Dec 23 (13 games): 18.7 points, 4.8 rebounds and 2.9 assists in 31.6 minutes, with 1.5 steals. 38.7% from three on 119 attempts and 63.5% true shooting.
 
 **Comps.** Dorian Finney-Smith (ceiling), Georges Niang (likely), Jaylin Williams (floor).
@@ -879,6 +955,8 @@ Vanderbilt · Jr · PG · 6'0" · draft-night age 21.4 · Another year
 **Swing skill.** The three. Small guards have to shoot.
 
 **Worth knowing.** He was the only player in the country at 19 points, 5 assists and 2 steals a game last season.
+
+**What others say.** Kline calls him the Wooden Award frontrunner, a disruptive defender and a quick-trigger shooter, but worries about the NBA's bias against small guards. Sweeney notes a rough combine sent him back to school. Jon Rothstein listed him as the Wooden Award favorite in early December.
 
 **Stats.** Through Dec 23 (13 games): 18.1 points, 5.0 rebounds and 3.7 assists in 31.3 minutes, with 3.1 steals. 34.6% from three on 52 attempts and 63.2% true shooting.
 
@@ -902,6 +980,8 @@ UConn · So · C · 6'11" · draft-night age 20.2 · Another year
 
 **Worth knowing.** He blocked shots and grabbed offensive rebounds at elite rates at Seton Hall last season. ESPN left him off its September top 60.
 
+**What others say.** Wasserman pointed out before the season that he was the only player on record with offensive rebounding and block rates both above 15% over 500 minutes. CBS's Isaac Trotter picked him as one of the breakout bigs of the season.
+
 **Stats.** Through Dec 23 (13 games): 11.6 points, 6.3 rebounds and 1.2 assists in 24.4 minutes, with 1.9 blocks. No three-point attempts and 73.3% true shooting.
 
 **Comps.** Jakob Poeltl (ceiling), Kai Jones (likely), Donta Hall (floor).
@@ -923,6 +1003,8 @@ Michigan State · Jr · PG · 6'2" · draft-night age about 22.0 · Another year
 **Swing skill.** Whether the shooting jump holds.
 
 **Worth knowing.** He led the country in assists last season and made AP second-team All-America. He had 18 points, 11 assists and 7 rebounds against Duke.
+
+**What others say.** Finkelstein calls him a leader and playmaker whose improved three answers the biggest question about him. Wasserman says he's on pace for the highest assist rate on record but still hasn't added three-point volume. Kline sees a senior who controls the tempo. He had a triple-double against Drake.
 
 **Stats.** Through Dec 23 (13 games): 16.4 points, 2.6 rebounds and 9.4 assists in 29.8 minutes. 40.0% from three on 35 attempts and 70.0% true shooting.
 
@@ -1174,7 +1256,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **101. Rodney Rice**, USC (Sr, PG/SG, 6'4")
 
-**Why he's here.** Rice is a big guard who can score and run an offense, and ESPN has him 98th. I'm a little higher because he gets to the line and shoots on volume. His efficiency drops against good teams, which keeps him out of my top 100. **NBA role.** A backup combo guard who can play on or off the ball. A two-way contract to start. **Strengths.** He gets to the line a lot, makes his free throws and takes threes on volume. He's a willing passer who can run pick-and-roll. **Weaknesses.** He turns it over too much, and he struggles to finish inside the arc against length. **Needs to improve.** Take care of the ball and find better shots inside the arc. **Worth knowing.** He played at Virginia Tech and Maryland before USC. **Stats.** 18.1 pts, 3.6 reb, 5.0 ast, 38.7% from three (29-75), 60.2 TS% in 11 games. **Comps.** Matthew Dellavedova / Cory Higgins / Jarron Cumberland.
+**Why he's here.** Rice is a big guard who can score and run an offense, and ESPN has him 98th. I'm a little higher because he gets to the line and shoots on volume. His efficiency drops against good teams, which keeps him out of my top 100. **NBA role.** A backup combo guard who can play on or off the ball. A two-way contract to start. **Strengths.** He gets to the line a lot, makes his free throws and takes threes on volume. He's a willing passer who can run pick-and-roll. **Weaknesses.** He turns it over too much, and he struggles to finish inside the arc against length. **Needs to improve.** Take care of the ball and find better shots inside the arc. **Worth knowing.** He played at Virginia Tech and Maryland before USC. **Injury.** Bone bruise in his knee, missed the Dec 22 game against Western Michigan. Musselman isn't sure when he'll be back.. **Stats.** 18.1 pts, 3.6 reb, 5.0 ast, 38.7% from three (29-75), 60.2 TS% in 11 games. **Comps.** Matthew Dellavedova / Cory Higgins / Jarron Cumberland.
 
 **102. Roman Domon**, Murray State (So, SF, 6'9", Another year)
 
@@ -1208,9 +1290,9 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **Why he's here.** Davis runs Texas Tech's offense in big minutes, and B/R has him 47th. I'm much lower because his shooting has been poor, especially against good teams. **NBA role.** A backup point guard who defends and pushes the pace. **Strengths.** He creates shots in transition, gets steals and defends with energy. **Weaknesses.** His three and his free throws have been poor, and at 185 pounds he's light. **Needs to improve.** Make shots from three and the line. **Worth knowing.** B/R likes his transition scoring and defense. **Stats.** 12.4 pts, 4.2 reb, 4.6 ast, 2.8 stl, 25.9% from three (14-54), 54.9 TS% in 12 games. **Comps.** Kris Dunn / Sundiata Gaines / Keith Appling.
 
-**110. Jakub Szumert**, Zielona Gora (Poland) (Intl, SF/PF, 6'8")
+**110. Jakub Szumert**, SMU (Fr, SF/PF, 6'9")
 
-**Why he's here.** Szumert was already a rotation player in Poland's top league at 20, with real playoff minutes. His current-season numbers haven't been easy to find, and he's older than most international prospects, so he sits here for now. **NBA role.** A forward prospect who needs a bigger pro role. **Strengths.** He scores, rebounds and gets steals, and he's played big games in a pro playoff run. **Weaknesses.** He has to show he can guard NBA wings and space the floor as a four. **Needs to improve.** Become a reliable shooter and add lateral quickness. **Worth knowing.** He averaged 13.2 points and 6.5 rebounds over 45 games for Zielona Gora last season. **Stats.** Last season in Poland: 13.2 pts, 6.5 reb in 45 games, including 14 playoff games. **Comps.** Jeremy Sochan / Juancho Hernangomez / Vlatko Cancar.
+**Why he's here.** Szumert came to SMU this season after three pro seasons in Poland, including a big role for Zielona Gora last year. He's a 21-year-old freshman who has been productive in spurts. He opened with 24 against Southern and had 22 against Stephen F. Austin, but he's been quiet against the better teams on SMU's schedule, so he stays in the 110s. **NBA role.** A forward who rebounds, draws fouls and can make an open three. He'd likely start in the G League. **Strengths.** He's a skilled 6-9 forward who gets to the line a lot and makes his free throws. He rebounds, and he has made threes when he takes them. He's played against grown men for years. **Weaknesses.** He's been inconsistent, and he's struggled against good teams. He doesn't create much for others, and he has to show he can guard NBA wings. **Needs to improve.** Produce against better competition and take more threes, so he can play as a stretch four. **Worth knowing.** He played three seasons in Poland's top league before college. Last season he averaged 13.2 points and 6.5 rebounds over 45 games for Zastal Zielona Gora, including 14 playoff games. **Stats.** 8.6 pts, 5.1 reb, 1.1 ast, 38.1% from three (8-21), 63.2 TS% in 14 games. **Comps.** Jeremy Sochan / Juancho Hernangomez / Vlatko Cancar.
 
 **111. Jayden Ross**, UConn (Sr, SF, 6'7")
 
@@ -1298,7 +1380,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **132. Quinn Ellis**, St. John's (Sr, PG, 6'5")
 
-**Why he's here.** Ellis is a big Italian point guard who creates for others and almost never turns it over. No outlet I track has him. He can't shoot, which is why he's in the 130s. **NBA role.** A backup point guard who runs a second unit. **Strengths.** His assist-to-turnover ratio is one of the best among guards on the board. He passes well and rebounds for a guard. **Weaknesses.** He scores little, and his shooting from three and the line has been poor. **Needs to improve.** Find a jumper defenses have to respect. **Worth knowing.** He had 14 points and 10 assists against Siena on Nov. 18. He's a senior at St. John's. **Stats.** 9.9 pts, 5.4 reb, 7.3 ast, 2.1 stl, 12.0% from three (3-25), 59.0 TS% in 14 games. **Comps.** Alex Caruso / Toure' Murry / Troy Caupain.
+**Why he's here.** Ellis is a big English point guard who creates for others and almost never turns it over. No outlet I track has him. He can't shoot, which is why he's in the 130s. **NBA role.** A backup point guard who runs a second unit. **Strengths.** His assist-to-turnover ratio is one of the best among guards on the board. He passes well and rebounds for a guard. **Weaknesses.** He scores little, and his shooting from three and the line has been poor. **Needs to improve.** Find a jumper defenses have to respect. **Worth knowing.** He had 14 points and 10 assists against Siena on Nov. 18. He's a senior at St. John's. **Stats.** 9.9 pts, 5.4 reb, 7.3 ast, 2.1 stl, 12.0% from three (3-25), 59.0 TS% in 14 games. **Comps.** Alex Caruso / Toure' Murry / Troy Caupain.
 
 **133. Sebastian Rancik**, Florida State (Jr, PF, 6'9", Another year)
 
@@ -1386,7 +1468,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **154. Alex Wilkins**, Kentucky (So, SG, 6'6", Another year)
 
-**Why he's here.** Wilkins is a 6-6 guard who starts at Kentucky and can shoot and handle. No outlet has him yet. He's 170 pounds, he doesn't rebound and his efficiency drops against good teams, so he's in the 150s. **NBA role.** A shooting guard prospect who needs another year. **Strengths.** He has size for a guard, takes threes and makes his free throws. He can handle it. **Weaknesses.** He's thin, he doesn't rebound and he rarely gets to the line. His assist-to-turnover ratio is low. **Needs to improve.** Add weight so he can finish through contact and hold up on defense. **Worth knowing.** He scored 20 at North Carolina on Dec. 19 on 7-for-8 shooting. He's a sophomore at Kentucky. **Stats.** 9.8 pts, 1.3 reb, 2.4 ast, 34.8% from three (16-46), 56.8 TS% in 13 games. **Comps.** Kevin Huerter / Bryce McGowens / Josh Christopher.
+**Why he's here.** Wilkins is a 6-6 guard who starts at Kentucky and can shoot and handle. No outlet has him yet. He's 170 pounds, he doesn't rebound and his efficiency drops against good teams, so he's in the 150s. **NBA role.** A shooting guard prospect who needs another year. **Strengths.** He has size for a guard, takes threes and makes his free throws. He can handle it. **Weaknesses.** He's thin, he doesn't rebound and he rarely gets to the line. His assist-to-turnover ratio is low. **Needs to improve.** Add weight so he can finish through contact and hold up on defense. **Worth knowing.** He scored 20 against North Carolina at Madison Square Garden on Dec. 19 on 7-for-8 shooting. He's a sophomore at Kentucky. **Stats.** 9.8 pts, 1.3 reb, 2.4 ast, 34.8% from three (16-46), 56.8 TS% in 13 games. **Comps.** Kevin Huerter / Bryce McGowens / Josh Christopher.
 
 **155. Miles Byrd**, Providence (Sr, SG/SF, 6'5")
 
@@ -1462,7 +1544,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **173. Marc-Owen Fodzo Dada**, ASVEL (France) (Intl, PG, 5'10", Another year)
 
-**Why he's here.** Fodzo Dada starts for ASVEL in the EuroLeague at 20, and B/R has him 52nd. I'm lower because he's listed at 5-10 and his shot needs work. **NBA role.** A backup point guard. **Strengths.** He's quick, gets into the paint and finishes, and he pressures the ball on defense. **Weaknesses.** He's small, and his shooting needs work. **Needs to improve.** Make shots. Small guards have to shoot it to play. **Worth knowing.** Young guards who start in the EuroLeague tend to get drafted. He's played 27 games across the EuroLeague and French league. **Stats.** Through Dec 10 (RealGM): 8.0 pts, 2.3 ast in 27 games. **Comps.** T.J. Ford / Ish Smith / Yogi Ferrell.
+**Why he's here.** Fodzo Dada starts for ASVEL in the EuroLeague at 20, and B/R has him 52nd. I'm lower because his shot needs work and he plays limited minutes. **NBA role.** A backup point guard. **Strengths.** He's quick, gets into the paint and finishes, and he pressures the ball on defense. **Weaknesses.** His shooting needs work, and he plays limited minutes. **Needs to improve.** Make shots. Small guards have to shoot it to play. **Worth knowing.** Young guards who start in the EuroLeague tend to get drafted. He's played 27 games across the EuroLeague and French league. **Stats.** Through Dec 10 (RealGM): 8.0 pts, 2.3 ast in 27 games. **Comps.** T.J. Ford / Ish Smith / Yogi Ferrell.
 
 **174. Eric Reibe**, USC (So, C, 7'1", Another year)
 
@@ -1484,13 +1566,13 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **Why he's here.** Dowd is a glue forward who has made his threes and almost never turns it over. Sam Vecenie has him 96th. He scores very little, so he's in the 170s. **NBA role.** A role forward who spaces the floor and doesn't make mistakes, likely on a two-way deal. **Strengths.** His three has been one of the best among bigs, and he rarely turns it over. He's played well against good teams. **Weaknesses.** He scores little, rarely gets to the line and his free throws are poor. **Needs to improve.** Take more shots and fix the free throws. **Worth knowing.** He had 15 points and 9 rebounds against Arizona on Nov. 13. He's a senior at Auburn. **Stats.** 6.2 pts, 7.5 reb, 1.3 ast, 52.2% from three (12-23), 60.6 TS% in 13 games. **Comps.** Dean Wade / Anthony Brown / Jalen Bridges.
 
-**179. Roko Prkacin**, Penn State (Fr, SF/PF, 6'8", Another year)
+**179. Roko Prkacin**, Penn State (Fr, SF/PF, 6'9", Another year)
 
-**Why he's here.** Prkacin is a productive freshman forward who starts at Penn State. No outlet has him yet. His efficiency drops against good teams, and he turns it over, so he's in the 170s. **NBA role.** A forward prospect who likely needs another year. **Strengths.** He rebounds well, gets to the line and finishes efficiently. **Weaknesses.** He turns it over, rarely passes and has no three. **Needs to improve.** Add a jumper and make better reads. **Worth knowing.** He's from Zagreb, Croatia. He scored 28 against Canisius on Nov. 2 on 12-for-14 shooting. **Stats.** 12.0 pts, 6.4 reb, 1.9 ast, 33.3% from three (1-3), 66.5 TS% in 14 games. **Comps.** Naz Reid / Trendon Watford / Kendall Brown.
+**Why he's here.** Prkacin is a productive forward who starts at Penn State, but he isn't a typical freshman. He's 24 and played pro ball in Europe for years, including for Croatia at EuroBasket 2022. His efficiency drops against good teams and he turns it over, so he's in the 170s. **NBA role.** A backup four who rebounds and finishes. At his age, he has to be ready to help right away. **Strengths.** He rebounds well, gets to the line and finishes efficiently. **Weaknesses.** He turns it over, rarely passes and has no three. At 24, the upside is limited. **Needs to improve.** Add a jumper and make better reads. **Worth knowing.** He was Cibona's youngest captain ever at 17, declared for the 2021 NBA draft before withdrawing and played for Croatia at EuroBasket 2022. He scored 28 against Canisius in his Penn State debut on 12-for-14 shooting. **Stats.** 12.0 pts, 6.4 reb, 1.9 ast, 33.3% from three (1-3), 66.5 TS% in 14 games. **Comps.** Naz Reid / Trendon Watford / Kendall Brown.
 
 **180. Adam Atamna**, Ratiopharm Ulm (Intl, SG, 6'5", Another year)
 
-**Why he's here.** Atamna has a real pro resume at 19 for Ulm in the BBL. B/R had him 49th in September. I have little data on him this season, so he's a watch-list name for now. **NBA role.** A guard prospect who needs a bigger pro role. **Strengths.** He makes plays for others and gets steals. He's 6-5 with a strong frame. **Weaknesses.** His three has to get more consistent. **Needs to improve.** Earn a bigger role and shoot it better. **Worth knowing.** He had 10 points, 5 rebounds and 3 assists in 22 minutes at Hagen. **Stats.** Through Dec 9 (RealGM), BBL, EuroCup and cup: 7.5 pts, 3.1 ast, 29.1% from three in 21 games. **Comps.** Jordan Poole / Ty Jerome / Frank Ntilikina.
+**Why he's here.** Atamna has a real pro resume at 19 for Ulm in the BBL. B/R had him 49th in September. I have little data on him this season, so he's a watch-list name for now. **NBA role.** A guard prospect who needs a bigger pro role. **Strengths.** He makes plays for others and gets steals. He's 6-5 with a strong frame. **Weaknesses.** His three has to get more consistent. **Needs to improve.** Earn a bigger role and shoot it better. **Worth knowing.** He's French, spent last season at ASVEL and withdrew from the 2026 draft before moving to Ulm. He had 10 points, 5 rebounds and 3 assists in 22 minutes at Hagen. **Stats.** Through Dec 9 (RealGM), BBL, EuroCup and cup: 7.5 pts, 3.1 ast, 29.1% from three in 21 games. **Comps.** Jordan Poole / Ty Jerome / Frank Ntilikina.
 
 **181. Chase Foster**, Pittsburgh (Fr, PF, 6'9", Another year)
 
@@ -1554,11 +1636,11 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **196. Nigel James**, Marquette (So, PG, 6'0", Another year)
 
-**Why he's here.** James was productive as a freshman, but his start this season has been rough, especially against good teams. HoopObsession has him 47th and the TPM consensus has him 96th. **NBA role.** A point guard who has to rebuild his stock. **Strengths.** He passes well and gets steals. **Weaknesses.** His efficiency has been very poor, and he turns it over. He rarely gets to the line. **Needs to improve.** Make shots and protect the ball. **Worth knowing.** As a freshman at Marquette he averaged 16.4 points and 4.9 assists. He had 24 points and 11 assists at Texas A&M on Nov. 27. **Stats.** 9.8 pts, 2.8 reb, 5.8 ast, 27.5% from three (11-40), 44.6 TS% in 13 games. **Comps.** Davion Mitchell / Phil Pressey / Josh Gray.
+**Why he's here.** James was productive as a freshman, but his start this season has been rough, especially against good teams. HoopObsession has him 47th and the TPM consensus has him 96th. **NBA role.** A point guard who has to rebuild his stock. **Strengths.** He passes well and gets steals. **Weaknesses.** His efficiency has been very poor, and he turns it over. He rarely gets to the line. **Needs to improve.** Make shots and protect the ball. **Worth knowing.** As a freshman at Marquette he averaged 16.4 points and 4.9 assists. He had 24 points and 11 assists at Texas A&M on Nov. 27. **Injury.** Fractured hand in practice, missed the Dec 23 game at Butler.. **Stats.** 9.8 pts, 2.8 reb, 5.8 ast, 27.5% from three (11-40), 44.6 TS% in 13 games. **Comps.** Davion Mitchell / Phil Pressey / Josh Gray.
 
 **197. Killyan Toure**, Iowa State (So, PG/SG, 6'3", Another year)
 
-**Why he's here.** Toure is a special point-of-attack defender who has been out after August shoulder surgery. Sam Vecenie has him 72nd. He'll have half a season to show his offense. **NBA role.** A defensive backup guard who pressures the ball. **Strengths.** He's one of the best on-ball defenders in college basketball. **Weaknesses.** His offense is limited, and he's coming off shoulder surgery. **Needs to improve.** Get healthy and show a three. B/R thinks even a capable three could get him NBA interest. **Worth knowing.** He's expected back in mid to late January. As a freshman he had 54 steals, the fifth most by an Iowa State freshman. **Injury.** Out until January. **Stats.** Has not played this season. **Comps.** Iman Shumpert / Jevon Carter / Jaden Springer.
+**Why he's here.** Toure is a special point-of-attack defender who has been out after August shoulder surgery. Sam Vecenie has him 72nd. He'll have half a season to show his offense. **NBA role.** A defensive backup guard who pressures the ball. **Strengths.** He's one of the best on-ball defenders in college basketball. **Weaknesses.** His offense is limited, and he's coming off shoulder surgery. **Needs to improve.** Get healthy and show a three. B/R thinks even a capable three could get him NBA interest. **Worth knowing.** He was cleared for contact on Dec. 20, ahead of the mid-to-late January timeline. As a freshman he had 54 steals, the fifth most by an Iowa State freshman. **Injury.** Cleared for contact Dec 20 after August shoulder surgery. Iowa State had expected him back in mid to late January.. **Stats.** Has not played this season. **Comps.** Iman Shumpert / Jevon Carter / Jaden Springer.
 
 **198. Julius Price**, Stanford (Fr, SG, 6'3", Another year)
 
@@ -1582,7 +1664,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **203. Taylen Kinney**, Kansas (Fr, PG, 6'3", Another year)
 
-**Why he's here.** Kinney is a pass-first freshman, and the TPM consensus has him 77th on recruiting pedigree. His shooting and scoring have been poor, so he's near the bottom of my board. **NBA role.** A point guard prospect. **Strengths.** He passes well, takes care of the ball and gets to the line. **Weaknesses.** His shooting has been poor, and he scores little. **Needs to improve.** Shoot better. A pass-first guard still has to make open threes to stay on the floor. **Worth knowing.** He had 14 points and 11 assists at Ohio State on Dec. 19. He's a freshman at Kansas. **Stats.** 6.9 pts, 2.4 reb, 4.5 ast, 31.4% from three (11-35), 47.2 TS% in 13 games. **Comps.** Kris Dunn / Jared Butler / Jordan Bone.
+**Why he's here.** Kinney is a pass-first freshman, and the TPM consensus has him 77th on recruiting pedigree. His shooting and scoring have been poor, so he's near the bottom of my board. **NBA role.** A point guard prospect. **Strengths.** He passes well, takes care of the ball and gets to the line. **Weaknesses.** His shooting has been poor, and he scores little. **Needs to improve.** Shoot better. A pass-first guard still has to make open threes to stay on the floor. **Worth knowing.** He had 14 points and 11 assists against Ohio State at Madison Square Garden on Dec. 19. He's a freshman at Kansas. **Stats.** 6.9 pts, 2.4 reb, 4.5 ast, 31.4% from three (11-35), 47.2 TS% in 13 games. **Comps.** Kris Dunn / Jared Butler / Jordan Bone.
 
 **204. Jalen Haralson**, Tennessee (So, SF, 6'7", Another year)
 

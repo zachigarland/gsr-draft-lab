@@ -7,7 +7,7 @@ W = '/home/claude/work/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
 board = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])
 REP = json.load(open(W + 'reports_all.json'))
-SEC = [('why', "Why he's here"), ('role', 'NBA role'), ('str', 'Strengths'), ('weak', 'Weaknesses'), ('improve', 'Needs to improve'), ('swing', 'Swing skill'), ('extra', 'Worth knowing')]
+SEC = [('why', "Why he's here"), ('role', 'NBA role'), ('str', 'Strengths'), ('weak', 'Weaknesses'), ('improve', 'Needs to improve'), ('swing', 'Swing skill'), ('extra', 'Worth knowing'), ('scouts', 'What others say')]
 
 def slug(s):
     s = unicodedata.normalize('NFD', s); s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
@@ -243,7 +243,6 @@ SPECIAL = {
     'Cheickh Niang': "Through Dec 9 (RealGM), Serie A and EuroCup: 7.8 pts, 2.6 reb, 31.4% from three in 19 games.",
     'Klark Reithauser': "Has not played this season.",
     'Cameron Houindo': "Through Dec 9 (RealGM), EuroCup and ABA: 4.9 pts, 2.5 reb, 0.9 blk in 8 games.",
-    'Jakub Szumert': "Last season in Poland: 13.2 pts, 6.5 reb in 45 games, including 14 playoff games.",
     'Bastien Grasshoff': "Betclic ELITE (bebasket.fr): 9.1 pts, 2.3 reb, 2.6 ast.",
     'Marc-Owen Fodzo Dada': "Through Dec 10 (RealGM): 8.0 pts, 2.3 ast in 27 games.",
     'Eric Reibe': "Has not played this season.",
@@ -340,7 +339,7 @@ def build():
         for p in ps:
             url = f"{SITE}players/{slug(p['name'])}/"
             r = REP.get(p['name'], {})
-            secs = [(lab, r[k]) for k, lab in SEC if r.get(k) and (t != 'F' or k != 'swing')]
+            secs = [(lab, r[k]) for k, lab in SEC if r.get(k) and (t != 'F' or k not in ('swing', 'scouts'))]
             inj = f"Injury: {p['inj']}." if p.get('inj') else ''
             if t != 'F':
                 st = stat_long(p)
