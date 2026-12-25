@@ -574,7 +574,7 @@ rep("""      ${playerAvatar(p,20)} ${p.name} <span class="muted small">${p.pos} 
 _i = doc.index("""    ${(()=>{ const tags = playerScoutingTags(p); if(!tags.length) return ''; return `<div class="muted small" style="margin-top:10px">Scouting tags</div>""")
 _j = doc.index("})()}", _i) + len("})()}")
 doc = doc[:_i] + doc[_j:]
-rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + (HERE / "league10.js").read_text() + (HERE / "league11.js").read_text() + (HERE / "league12.js").read_text() + """
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + (HERE / "league10.js").read_text() + (HERE / "league11.js").read_text() + (HERE / "league12.js").read_text() + (HERE / "league13.js").read_text() + """
 /* ---------- BOOT ---------- */""")
 # after year one, stacked teams stop running away: margins past 8 points count half (keeps wins near the real 15-68 range)
 rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  let margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR;
@@ -623,7 +623,7 @@ rep("    p.yos = (p.yos||0) + 1;\n    const devLevel", "    if(p.draft_year !== 
 rep("  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5)); }",
     """  function awardStreak(key, uidv){ let n = 0; const h = STATE.awardsHistory||[]; for(let i=h.length-1; i>=0 && h[i][key]===uidv; i--) n++; return n; }
   function awardCount(key, uidv, n){ return (STATE.awardsHistory||[]).slice(-n).filter(h=>h[key]===uidv).length; }
-  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5))*(1 - 0.08*Math.min(awardStreak('mvp', p.uid), 3) - 0.03*Math.min(awardCount('mvp', p.uid, 5), 4)); }""")
+  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5))*(1 - 0.10*Math.min(awardStreak('mvp', p.uid), 3) - 0.04*Math.min(awardCount('mvp', p.uid, 5), 4)); }""")
 rep("  const dpoy = qualified.slice().sort((a,b)=>awardsDefComposite(b)-awardsDefComposite(a))[0]||null;",
     "  const dpoyScore = p => awardsDefComposite(p)*(1 - 0.035*Math.min(awardStreak('dpoy', p.uid), 4));\n  const dpoy = qualified.slice().sort((a,b)=>dpoyScore(b)-dpoyScore(a))[0]||null;")
 # season and career highs, league records (after the box is reconciled to the final score)

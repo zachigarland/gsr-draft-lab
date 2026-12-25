@@ -96,7 +96,7 @@ ok(standardCount(giver) >= 13, 'giver left short: '+standardCount(giver));
 // a rebuilding team over the tax won't pay a bench player with Bird rights; a contender keeps a core piece
 CPU_TIER = {}; STATE.teams.forEach(t=>CPU_TIER[t.key] = teamIdentity(t.key).tier);
 let bench = null, star2 = null;
-const over = cpuKeys.filter(k=>teamSalaryTotal(k) < CBA.TAX).sort((a,b)=>teamSalaryTotal(b)-teamSalaryTotal(a))[0], bump = CBA.TAX - teamSalaryTotal(over) + CBA.CAP*0.02;
+const over = cpuKeys.filter(k=>teamSalaryTotal(k) < CBA.TAX).sort((a,b)=>teamSalaryTotal(b)-teamSalaryTotal(a))[0], bump = Math.max(CBA.TAX - teamSalaryTotal(over) + CBA.CAP*0.02, minSalary(15)*2.5);   // well above a minimum deal
 const ro11 = rosterOf(over).filter(p=>!p.two_way).sort((a,b)=>a.ovr-b.ovr);
 bench = Object.assign({}, ro11[0], {uid:'x1', team:null}); star2 = Object.assign({}, ro11[ro11.length-1], {uid:'x2', team:null});
 CPU_TIER[over] = 'rebuilding'; out.benchRebuild = cpuTaxOK(over, bench, bump);

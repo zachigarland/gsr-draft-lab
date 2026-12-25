@@ -24,10 +24,17 @@ function taxYears(tk){
 }
 // a repeater paid tax in at least three of the four seasons before this one
 function isRepeater(tk){ const ys = taxYears(tk); return prevLabels(4).filter(l=>ys.includes(l)).length >= 3; }
-function projectedTax(tk){ return taxBillFor(teamSalaryTotal(tk), isRepeater(tk)); }
+// tax payroll: players signed during the season count only for the part of the season left when they signed
+// (their contracts are prorated), everyone else at full salary
+function seasonLastDay(){ if(!STATE._lastDay || STATE._lastDay.s!==STATE.seasonLabel) STATE._lastDay = {s:STATE.seasonLabel, d:Math.max(1, ...(STATE.schedule||[]).map(g=>g.day||0))}; return STATE._lastDay.d; }
+function taxPayroll(tk){
+  const last = seasonLastDay();
+  return teamSalaryTotal(tk) - rosterOf(tk).filter(p=>!p.two_way && p.midSign && p.midSign.s===STATE.seasonLabel).reduce((s,p)=>s + p.salary*Math.min(1, Math.max(0, p.midSign.d-1)/last), 0);
+}
+function projectedTax(tk){ return taxBillFor(taxPayroll(tk), isRepeater(tk)); }
 function assessTax(){
   if(STATE.taxAssessed===STATE.seasonLabel) return; STATE.taxAssessed = STATE.seasonLabel;
-  const rows = STATE.teams.map(t=>{ const pay = teamSalaryTotal(t.key), rep = isRepeater(t.key); return {tk:t.key, pay, rep, bill:taxBillFor(pay, rep)}; });
+  const rows = STATE.teams.map(t=>{ const pay = Math.round(taxPayroll(t.key)), rep = isRepeater(t.key); return {tk:t.key, pay, rep, bill:taxBillFor(pay, rep)}; });
   const payers = rows.filter(r=>r.bill>0), pot = payers.reduce((s,r)=>s+r.bill,0);
   const share = rows.length>payers.length ? Math.round(pot*0.5/(rows.length-payers.length)) : 0;   // half the money goes to teams under the tax
   payers.forEach(r=>taxYears(r.tk).push(STATE.seasonLabel));
@@ -56,7 +63,7 @@ window.evaluateGMSeat = function(){
   return r;
 };
 function taxCard(){
-  const tk = STATE.userTeam, pay = teamSalaryTotal(tk), rep = isRepeater(tk), bill = taxBillFor(pay, rep);
+  const tk = STATE.userTeam, pay = Math.round(taxPayroll(tk)), rep = isRepeater(tk), bill = taxBillFor(pay, rep);
   const last = (STATE.taxLog||{})[prevLabels(1)[0]] || (STATE.taxLog||{})[STATE.seasonLabel];
   const myLast = last && last.find(r=>r.tk===tk);
   const proj = STATE.teams.map(t=>({tk:t.key, bill:projectedTax(t.key), rep:isRepeater(t.key)})).filter(x=>x.bill>0).sort((a,b)=>b.bill-a.bill);
@@ -306,10 +313,15 @@ function cpuTaxOK(tk, p, salary){
   if(!STATE || isHuman(tk) || salary <= minSalary(p.yos||0)*1.001) return true;
   const after = teamSalaryTotal(tk) + pendingOfferSum(tk, p.uid) + salary;
   if(after <= CBA.TAX) return true;
-  const tier = cpuTier(tk), win = tier==='contending', comp = tier==='competitive', rank = slotRank(tk, p);
-  if(after > CBA.APRON2) return win && rank <= 3 && after - CBA.APRON2 < CBA.CAP*0.06;
-  if(after > CBA.APRON1) return (win && rank <= 6) || (comp && rank <= 3) || rank <= 2;
-  return win || (comp && rank <= 7) || rank <= 3;
+  return taxRoomOK(cpuTier(tk), slotRank(tk, p), ovr2k(p), after, {tax:CBA.TAX, a1:CBA.APRON1, a2:CBA.APRON2, cap:CBA.CAP});
+}
+// who a CPU team pays past the tax line: contenders keep their rotation, others only a real star
+function taxRoomOK(tier, rank, ovr, after, L){
+  if(after <= L.tax) return true;
+  const win = tier==='contending', comp = tier==='competitive';
+  if(after > L.a2) return win && rank <= 2 && after - L.a2 < L.cap*0.03;   // real teams treat the second apron as a near hard cap
+  if(after > L.a1) return (win && rank <= 4) || (comp && rank <= 1 && ovr >= 86);
+  return (win && rank <= 8) || (comp && rank <= 3) || (rank <= 1 && ovr >= 88);
 }
 let CPU_OFFERING = false;
 const __route12 = window.offerRoute;
@@ -324,31 +336,40 @@ window.cpuMakeOffers = function(){
   CPU_OFFERING = true;
   try { return withTiers(()=>__cpuOffers12b.apply(self, args)); } finally { CPU_OFFERING = false; }
 };
-function cpuSalaryDumps(){
-  const done = [];
+function cpuSalaryDumps(mode){
+  // mode 'deadline': teams a little over the tax try to duck under before the deadline, like real ones do
+  const done = [], dl = mode==='deadline';
   if(!STATE || !STATE.teams) return done;
   withTiers(()=>{
-    const givers = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k) && teamSalaryTotal(k) > CBA.TAX).sort((a,b)=>teamSalaryTotal(b)-teamSalaryTotal(a));
+    const givers = STATE.teams.map(t=>t.key).filter(k=>{
+      if(isHuman(k)) return false;
+      const over = teamSalaryTotal(k) - CBA.TAX, win = cpuTier(k)==='contending';
+      return dl ? over > 0 && over <= CBA.CAP*(win ? 0.02 : 0.10) : over > 0;
+    }).sort((a,b)=>teamSalaryTotal(b)-teamSalaryTotal(a));
     givers.forEach(g=>{
-      for(let n=0; n<3; n++){
-        const pay = teamSalaryTotal(g), win = cpuTier(g)==='contending';
-        if(pay <= CBA.TAX || (win && pay <= CBA.APRON2)) break;
+      for(let n=0; n<(dl ? 2 : 3); n++){
+        const pay = teamSalaryTotal(g), win = cpuTier(g)==='contending', over = pay - CBA.TAX;
+        if(pay <= CBA.TAX || (!dl && win && pay <= CBA.APRON2)) break;
         const ro = rosterOf(g).filter(p=>!p.two_way).sort((a,b)=>ovr2k(b)-ovr2k(a));
-        const keep = new Set(ro.slice(0, win ? 5 : 2).map(p=>p.uid));
+        const keep = new Set(ro.slice(0, win ? 5 : dl ? 3 : 2).map(p=>p.uid));
         const fresh = p => p.signedFA!=null && p.signedFA>=STATE.seasonYear;
-        const cands = ro.filter(p=>!keep.has(p.uid) && p.salary > minSalary(p.yos||0)*1.5 && !fresh(p) && p.tradeStatus!=='untouchable' && !(p.rookie_scale && (p.yos||0) <= 2))
+        let cands = ro.filter(p=>!keep.has(p.uid) && p.salary > minSalary(p.yos||0)*1.5 && !fresh(p) && p.tradeStatus!=='untouchable' && !(p.rookie_scale && (p.yos||0) <= 2))
           .map(p=>({p, waste: p.salary - estimateFAAsk(p) - (p.age <= 24 ? CBA.CAP*0.04 : 0)})).sort((a,b)=>b.waste-a.waste);
+        // at the deadline, one contract that gets them under beats two smaller ones
+        if(dl) cands = cands.filter(c=>c.p.salary >= over).sort((a,b)=>a.p.salary-b.p.salary);   // a move that doesn't get them under isn't worth a pick
         let moved = false;
         for(const c of cands){
-          // a team with a full roster sends back a player on a minimum deal to make room
+          // the other team needs cap room or a trade exception; a full roster sends back a minimum player
           const backOf = k => standardCount(k) < 15 ? null : rosterOf(k).filter(x=>!x.two_way && x.salary <= minSalary(x.yos||0)*1.2 && (x.years_remaining||0) <= 1 && !fresh(x)).sort((a,b)=>a.ovr-b.ovr)[0] || false;
-          const opts = STATE.teams.map(t=>t.key).filter(k=>k!==g && !isHuman(k)).map(k=>({k, back:backOf(k)})).filter(o=>o.back!==false && capSpace(o.k) + (o.back ? o.back.salary : 0) >= c.p.salary);
+          const opts = STATE.teams.map(t=>t.key).filter(k=>k!==g && !isHuman(k)).map(k=>({k, back:backOf(k)}))
+            .filter(o=>o.back!==false && !givers.includes(o.k) && teamSalaryTotal(o.k) + c.p.salary - (o.back ? o.back.salary : 0) <= CBA.TAX   // nobody takes on salary into the tax
+              && (capSpace(o.k) + (o.back ? o.back.salary : 0) >= c.p.salary || tradeLegality(o.k, o.back ? [o.back] : [], [c.p]).legal));
           const pick = opts.sort((a,b)=>capSpace(b.k)-capSpace(a.k))[0];
           if(!pick) continue;
           const recv = pick.k;
           const bad = c.waste*Math.max(1, c.p.years_remaining||1);
           const seconds = (STATE.teams.find(t=>t.key===g).picks||[]).filter(pk=>pk.round===2).sort((a,b)=>b.year-a.year);
-          const picks = seconds.slice(0, bad > CBA.CAP*0.15 ? 2 : bad > CBA.CAP*0.03 ? 1 : 0);
+          const picks = seconds.slice(0, bad > CBA.CAP*0.15 ? 2 : bad > CBA.CAP*0.03 || dl ? 1 : 0);
           executeTrade(g, recv, [c.p], pick.back ? [pick.back] : [], picks, []);
           done.push({from:g, to:recv, name:c.p.name, salary:c.p.salary, picks:picks.length});
           moved = true; break;

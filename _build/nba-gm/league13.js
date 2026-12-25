@@ -1,0 +1,162 @@
+
+/* ===================== NBA GM pass 12: CPU extensions ===================== */
+/* Real teams lock up most of their good players before free agency (rookie-scale extensions, veteran
+   extensions, supermaxes). CPU teams never did, so every expiring CPU contract hit the open market each
+   summer, and with only a few teams under the cap and one mid-level each, many players worth $15M+ ended
+   up on mid-level or minimum deals. League payrolls then sank to about 1.1x the cap (real is 1.2x).
+   CPU teams now offer extensions twice a season: when the season starts and in late January.
+   The player decides by mood, team success and personality, like yours do. Teams you run are never touched. */
+function nextYearBook(tk){
+  const nx = teamCapProjection(tk, 2)[1], g = CBA.CAP_GROWTH || 1.06;
+  return {pay: nx.total, cap: nx.cap, tax: nx.tax, a1: Math.round(CBA.APRON1*g), a2: Math.round(CBA.APRON2*g)};
+}
+function cpuExtTaxOK(tk, p, ask){
+  const b = nextYearBook(tk);
+  return taxRoomOK(cpuTier(tk), slotRank(tk, p), ovr2k(p), b.pay + ask, b);
+}
+function cpuExtensionChance(p){
+  let c = 0.72 + ((p.morale==null ? 70 : p.morale) - 70)/100;
+  const w = STATE.teams.find(t=>t.key===p.team), g = w.wins + w.losses;
+  if(g > 10) c += (w.wins/g - 0.5)*0.4;
+  if(p.faPersona==='loyal') c += 0.15; if(p.faPersona==='business') c -= 0.1;
+  if(p.faPersona==='winner' && g > 10 && w.wins/g < 0.45) c -= 0.2;
+  if(p.rookie_scale) c += 0.1;                                    // most first-round picks take the security
+  else if(p.age<=25 && ovr2k(p)>=84) c -= 0.15;                   // young stars like to keep their options open
+  if(designatedShare && designatedShare(p, p.team)) c += 0.15;   // nobody else can pay him the supermax
+  return clamp(c, 0.1, 0.95);
+}
+function cpuExtend(p, ask, years){
+  const cur = p.years_remaining||1, base = p.salary||ask, ratios = [];
+  for(let y=1; y<cur; y++) ratios.push(projectedSalary(p, y)/base);
+  for(let k=0; k<years; k++) ratios.push(ask*Math.pow(1.08, k)/base);   // Bird raises
+  p.ladderR = ratios.map(r=>Math.round(r*10000)/10000); p.ladderSal = p.salary;
+  p.years_remaining = cur + years;
+  p.options = (p.options||[]).filter(o=>o.y<cur);
+  p.bird = 'full'; p.extendedSeason = STATE.seasonYear;
+  if(cur<=1) p.rookie_scale = false;
+}
+function cpuExtensions(when){
+  if(!STATE || !STATE.teams || STATE.phase!=='regular') return [];
+  const done = [];
+  withTiers(()=>{
+    STATE.teams.map(t=>t.key).filter(k=>!isHuman(k)).forEach(tk=>{
+      rosterOf(tk).filter(p=>!p.two_way && (p.years_remaining||0)===1 && p.cpuExtNo!==STATE.seasonYear && p.cpuExtTried!==STATE.seasonYear+':'+when)
+        .sort((a,b)=>ovr2k(b)-ovr2k(a)).forEach(p=>{
+          p.cpuExtTried = STATE.seasonYear+':'+when;
+          const o = ovr2k(p), rank = slotRank(tk, p);
+          if(o < 72 || p.age >= 34) return;                           // role players and old vets go year to year
+          const want = rank <= 3 ? 0.95 : rank <= 6 ? 0.75 : rank <= 9 ? 0.45 : 0.15;
+          if(Math.random() > want) return;
+          const ask = Math.round(estimateExtensionAsk(p)/50000)*50000;
+          if(ask > estimateFAAsk(p)*1.15 && rank > 3) return;         // won't pay a role player well over his market
+          if(!cpuExtTaxOK(tk, p, ask)) return;
+          if(Math.random() > cpuExtensionChance(p)){ p.cpuExtNo = STATE.seasonYear; return; }   // own flag, so a later trade to you still lets you ask
+          const years = Math.min(extensionYearsOffered(p), typeof rules==='function' ? rules().maxYears : 5);
+          cpuExtend(p, ask, years);
+          done.push({name:p.name, team:tk, ask, years, rookie: o});
+        });
+    });
+  });
+  if(done.length){
+    const top = done.slice().sort((a,b)=>b.ask-a.ask).slice(0, 3).map(d=>`${d.name} (${teamInfo(d.team).abbr}, ${d.years} yr, ${fmtM(d.ask)})`).join(', ');
+    logNews(`${done.length} players signed extensions with CPU teams${when==='pre' ? ' before the season' : ' this month'}. Biggest: ${top}.`);
+  }
+  (STATE.cpuExtLog ||= {})[STATE.seasonLabel + ':' + when] = done.length;
+  return done;
+}
+const CPU_EXT_DAY = 95;   // late January, before the deadline rush
+const __roll13 = window.rolloverToNextSeason;
+window.rolloverToNextSeason = function(){
+  const r = __roll13.apply(this, arguments);
+  try { if(STATE && STATE.phase==='regular'){ STATE.lastPreDodges = cpuDeadlineDodges(); cpuExtensions('pre'); } } catch(e){ console.warn('cpu extensions', e); }   // teams just over the tax also try to duck under before opening night
+  return r;
+};
+const __simDay13 = window.simulateDay;
+window.simulateDay = function(){
+  const r = __simDay13.apply(this, arguments);
+  try { if(STATE && STATE.phase==='regular' && STATE.day===CPU_EXT_DAY) cpuExtensions('mid'); } catch(e){ console.warn('cpu extensions', e); }
+  return r;
+};
+
+// deadline: teams a little over the tax try to get under before it's too late
+const CPU_DODGE_DAY = 104;
+const __simDay13b = window.simulateDay;
+window.simulateDay = function(){
+  const r = __simDay13b.apply(this, arguments);
+  try { if(STATE && STATE.phase==='regular' && STATE.day===CPU_DODGE_DAY && STATE.day < TRADE_DEADLINE_DAY){ const d = cpuDeadlineDodges(); STATE.lastDodges = d;
+    if(d.length) logNews(`Deadline money moves: ${d.slice(0,3).map(x=>`the ${teamName(x.from)} send ${x.name} to the ${teamName(x.to)}`).join(', ')}${d.length>3 ? ` and ${d.length-3} more` : ''}, mostly to get under the tax.`); } } catch(e){ console.warn('deadline dodge', e); }
+  return r;
+};
+
+// Most real deadline tax dodges are swaps: the taxpayer sends out a bigger salary and takes back a smaller one,
+// usually with a second-round pick attached. The other side has to stay under the tax and pass salary matching.
+function cpuDeadlineDodges(){
+  const done = [];
+  if(!STATE || !STATE.teams) return done;
+  withTiers(()=>{
+    const fresh = p => p.signedFA!=null && p.signedFA>=STATE.seasonYear;
+    const all = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k));
+    const givers = all.filter(k=>{ const over = teamSalaryTotal(k) - CBA.TAX; return over > 0 && over <= CBA.CAP*(cpuTier(k)==='contending' ? (isRepeater(k) ? 0.06 : 0.04) : 0.12); })
+      .sort((a,b)=>(teamSalaryTotal(a)-CBA.TAX)-(teamSalaryTotal(b)-CBA.TAX));
+    const busy = new Set(givers);
+    givers.forEach(g=>{
+      const over = teamSalaryTotal(g) - CBA.TAX; if(over <= 0) return;
+      const ro = rosterOf(g).filter(p=>!p.two_way).sort((a,b)=>ovr2k(b)-ovr2k(a));
+      const keep = new Set(ro.slice(0, cpuTier(g)==='contending' ? 6 : 3).map(p=>p.uid));
+      const cands = ro.filter(p=>!keep.has(p.uid) && p.salary >= over && !fresh(p) && p.tradeStatus!=='untouchable' && !(p.rookie_scale && (p.yos||0) <= 2)).sort((a,b)=>a.salary-b.salary).slice(0, 8);
+      const recvs = all.filter(k=>k!==g && !busy.has(k)).sort((a,b)=>teamSalaryTotal(a)-teamSalaryTotal(b)).slice(0, 14);
+      for(const c of cands){
+        let deal = null;
+        for(const k of recvs){
+          const room = CBA.TAX - teamSalaryTotal(k);
+          if(room <= 0) continue;
+          const top = new Set(rosterOf(k).filter(x=>!x.two_way).sort((a,b)=>ovr2k(b)-ovr2k(a)).slice(0, 6).map(x=>x.uid));
+          const backs = [null, ...rosterOf(k).filter(x=>!x.two_way && !top.has(x.uid) && !fresh(x) && x.salary <= c.salary - over && !(x.rookie_scale && (x.yos||0) <= 1)).sort((a,b)=>a.salary-b.salary).slice(0, 4)];
+          for(const back of backs){
+            const net = c.salary - (back ? back.salary : 0);
+            if(net > room) continue;
+            if(!back && standardCount(k) >= 15) continue;
+            if(!tradeLegality(k, back ? [back] : [], [c]).legal || !tradeLegality(g, [c], back ? [back] : []).legal) continue;
+            deal = {k, back}; break;
+          }
+          if(deal) break;
+        }
+        if(!deal) continue;
+        const seconds = (STATE.teams.find(t=>t.key===g).picks||[]).filter(pk=>pk.round===2).sort((a,b)=>b.year-a.year).slice(0, 1);
+        executeTrade(g, deal.k, [c], deal.back ? [deal.back] : [], seconds, []);
+        busy.add(deal.k);
+        done.push({from:g, to:deal.k, name:c.name, back: deal.back ? deal.back.name : null, salary:c.salary, picks:seconds.length});
+        break;
+      }
+    });
+  });
+  return done;
+}
+
+// mark in-season signings so the tax counts only the prorated part of their deal
+const __sign13 = window.signFreeAgent;
+window.signFreeAgent = function(p, tk){
+  const r = __sign13.apply(this, arguments);
+  if(p && p.team===tk && STATE.phase==='regular') p.midSign = {s:STATE.seasonLabel, d:STATE.day||1}; else if(p && p.team===tk) delete p.midSign;
+  return r;
+};
+// CPU teams price the tax into trades: added tax has to be paid for in value (contenders mind it least)
+let TIER_DAY = null;
+function tierToday(tk){ if(CPU_TIER) return cpuTier(tk); if(!TIER_DAY || TIER_DAY.day!==STATE.day || TIER_DAY.s!==STATE.seasonLabel){ TIER_DAY = {day:STATE.day, s:STATE.seasonLabel, t:{}}; } return TIER_DAY.t[tk] ||= teamIdentity(tk).tier; }
+const __cdr13 = window.cpuDealRatio;
+window.cpuDealRatio = function(cpu, getsP, getsK, givesP){
+  const r = __cdr13.apply(this, arguments);
+  if(!STATE || isHuman(cpu)) return r;   // teams you run already return their own sentinel
+  const val = a => (a||[]).map(x=>typeof x==='string' ? STATE.players.find(p=>p.uid===x) : x).filter(p=>p && !p.two_way).reduce((s,p)=>s+p.salary, 0);
+  const net = val(getsP) - val(givesP); if(net <= 0) return r;
+  const pay = teamSalaryTotal(cpu), rep = isRepeater(cpu), added = taxBillFor(pay + net, rep) - taxBillFor(pay, rep);
+  if(added <= 0) return r;
+  const tier = tierToday(cpu), k = tier==='contending' ? 0.8 : tier==='competitive' ? 1.4 : 2.2;
+  // between two CPU teams: nobody but a contender takes a deal that puts them into the tax, and nobody crosses the second apron
+  const other = (getsP||[]).map(x=>typeof x==='string' ? STATE.players.find(p=>p.uid===x) : x).find(p=>p && p.team);
+  if(other && !isHuman(other.team)){
+    if(pay <= CBA.TAX && tier!=='contending') return 0;
+    if(pay <= CBA.APRON2 && pay + net > CBA.APRON2) return 0;
+  }
+  return r / (1 + k*added/CBA.CAP);
+};

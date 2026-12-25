@@ -224,7 +224,7 @@ function runBuyouts(){
 function buyoutSignings(){
   STATE.players.filter(p=>!p.team && p.buyoutFA===STATE.seasonYear).forEach(p=>{
     if(Math.random() > 0.3) return;
-    const teams = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k) && standardCount(k)<15 && ['contending','competitive'].includes(teamIdentity(k).tier));
+    const teams = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k) && k!==p._waivedFrom && standardCount(k)<15 && ['contending','competitive'].includes(teamIdentity(k).tier));   // can't re-sign a player you just bought out
     if(!teams.length) return;
     const tk = teams.sort((a,b)=>faFitScore(p,b)-faFitScore(p,a))[0];
     signFreeAgent(p, tk, minSalary(p.yos||0), 1); delete p.buyoutFA;
