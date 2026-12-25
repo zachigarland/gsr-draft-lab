@@ -368,12 +368,17 @@ function box(T, pts, tac, opp, ot){
   spread(9,"blk",(p,m)=>m*Math.pow(Math.max(5,AA(p)[A.blk]-20)/50,BLKP),0.4);
   // make the box score add up to the final score: the difference goes to free throws (or twos) of the top scorers
   let diff=pts-rows.reduce((a,r)=>a+r[5],0);
-  for(let k=0;diff!==0&&k<120&&rows.length;k++){
-    const r=rows[k%rows.length], s=G.players[r[0]].st;
+  // in very low-scoring games the extra points can be all threes, so after a full pass with no change a three comes off (or a two becomes a free throw)
+  let stall=0;
+  for(let k=0;diff!==0&&k<600&&rows.length;k++){
+    const r=rows[k%rows.length], s=G.players[r[0]].st, d0=diff;
     if(diff>=2){ r[5]+=2; r[11]++; r[12]++; s.pts+=2; s.fgm++; s.fga++; diff-=2; }
     else if(diff===1){ r[5]++; r[15]++; r[16]++; s.pts++; s.ftm++; s.fta++; diff--; }
     else if(diff<=-2 && r[11]-r[13]>0){ r[5]-=2; r[11]--; r[12]--; s.pts-=2; s.fgm--; s.fga--; diff+=2; }
     else if(diff<0 && r[15]>0){ r[5]--; r[15]--; r[16]--; s.pts--; s.ftm--; s.fta--; diff++; }
+    else if(diff<0 && stall>=rows.length && r[13]>0){ r[5]-=3; r[11]--; r[12]--; r[13]--; r[14]--; s.pts-=3; s.fgm--; s.fga--; s.tpm--; s.tpa--; diff+=3; }
+    else if(diff===-1 && stall>=rows.length && r[11]-r[13]>0){ r[5]--; r[11]--; r[12]--; r[15]++; r[16]++; s.pts--; s.fgm--; s.fga--; s.ftm++; s.fta++; diff++; }
+    stall = diff===d0 ? stall+1 : 0;
   }
   return rows;
 }
@@ -873,20 +878,22 @@ function setGoals(){
   const E=expSeason(T.id);
   const goals=[];
   // each goal is set near what this roster should do, so meeting about half of them is a normal year
-  if(tr<=6) goals.push({k:"round",v:"Sweet 16",t:"Reach the Sweet 16"});
-  else if(tr<=16) goals.push({k:"round",v:"Round of 32",t:"Win an NCAA Tournament game"});
-  else if(tr<=28) goals.push({k:"round",v:"Round of 64",t:"Make the NCAA Tournament"});
-  else { const v=Math.max(5,Math.round(E.w+0.8)); goals.push({k:"wins",v,t:"Win "+v+" games"}); }   // regular season plus about one postseason win
+  // calib_goals.js: computer-run schools meet each of these about 55-60% of the time
+  if(tr<=3) goals.push({k:"round",v:"Final Four",t:"Reach the Final Four"});
+  else if(tr<=6) goals.push({k:"round",v:"Elite Eight",t:"Reach the Elite Eight"});
+  else if(tr<=16) goals.push({k:"round",v:"Sweet 16",t:"Reach the Sweet 16"});
+  else if(tr<=24) goals.push({k:"round",v:"Round of 32",t:"Win an NCAA Tournament game"});
+  else { const v=Math.max(5,Math.round(E.w+(tr<=40?1.2:0.8))); goals.push({k:"wins",v,t:"Win "+v+" games"}); }   // regular season plus postseason wins
   const conf=confStandings(T.conf).map(t=>[t.id,expWins(t.id,true)]).sort((a,b)=>b[1]-a[1]);
   const tgt=Math.min(conf.length, conf.findIndex(x=>x[0]===T.id)+1);
   goals.push({k:"conf",v:tgt,t:"Finish top "+tgt+" in the "+D.confs[T.conf]});
-  const cg=Math.max(5,Math.min(320,Math.round(presRank*0.9+12)));
+  const cg=Math.max(5,Math.min(320,Math.round(presRank+20)));
   goals.push({k:"class",v:cg,t:"Sign a top "+cg+" recruiting class"});
   // program identity (College Football 27 idea): what this school's fans expect to see
   const id=tacOf(T);
-  if(id.pace==="fast"||id.off==="three"){ const v=Math.round(E.ppg+1); goals.push({k:"ppg",v,t:"Score "+v+"+ points a game"}); }
-  else if(id.pace==="slow"||id.def!=="man"){ const v=Math.round(E.oppg+1.2); goals.push({k:"opp",v,t:"Allow "+v+" or fewer points a game"}); }
-  else { const v=Math.max(3,Math.round(E.homeW+0.2)); goals.push({k:"home",v,t:"Win "+v+"+ home games"}); }
+  if(id.pace==="fast"||id.off==="three"){ const v=Math.round(E.ppg+0.3); goals.push({k:"ppg",v,t:"Score "+v+"+ points a game in the regular season"}); }
+  else if(id.pace==="slow"||id.def!=="man"){ const v=Math.round(E.oppg+0.8); goals.push({k:"opp",v,t:"Allow "+v+" or fewer points a game in the regular season"}); }
+  else { const v=Math.max(3,Math.round(E.homeW+0.1)); goals.push({k:"home",v,t:"Win "+v+"+ home games in the regular season"}); }
   G.job.goals=goals;
 }
 const RORDER=["Missed","Opening Round","Round of 64","Round of 32","Sweet 16","Elite Eight","Final Four","Runner-up","Champion"];
@@ -896,14 +903,14 @@ function gradeGoals(){
   const pos=confStandings(T.conf).findIndex(t=>t.id===G.user)+1; const cr=classRank(G.user);
   const out=G.job.goals.map(g=>{
     let ok=false;
-    if(g.k==="round") ok=RORDER.indexOf(res)>=RORDER.indexOf(g.v);
+    if(g.k==="round") ok=RORDER.indexOf(res)>=RORDER.indexOf(g.v==="Round of 64"?"Opening Round":g.v);   // an Opening Round team made the field
     if(g.k==="wins") ok=T.rec.w>=g.v;
     if(g.k==="conf") ok=pos<=g.v;
     if(g.k==="class") ok=cr<=g.v;
-    const gp=(T.rec.w+T.rec.l)||1;
-    if(g.k==="ppg") ok=T.rec.pf/gp>=g.v;
-    if(g.k==="opp") ok=T.rec.pa/gp<=g.v;
-    if(g.k==="home") ok=(T.games||[]).filter(x=>x.y===G.year&&x.home===1&&x.us>x.them).length>=g.v;
+    const rg=(T.games||[]).filter(x=>x.y===G.year&&!x.tag), rn=rg.length||1;   // identity goals count regular-season games, the ones they were set from
+    if(g.k==="ppg") ok=rg.reduce((a,x)=>a+x.us,0)/rn>=g.v;
+    if(g.k==="opp") ok=rg.reduce((a,x)=>a+x.them,0)/rn<=g.v;
+    if(g.k==="home") ok=rg.filter(x=>x.home===1&&x.us>x.them).length>=g.v;
     return {...g, ok};
   });
   const met=out.filter(x=>x.ok).length, n=out.length;
