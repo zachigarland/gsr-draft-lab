@@ -134,8 +134,6 @@ if 'const TIERS = {A:"All-Star upside"' in h:
     sub('const TIERS = {A:"All-Star upside",B:"Starters / key rotation",C:"Rotation / bench",D:"End of bench / stash",W:"Watchlist"};',
         'const TIERS = {A:"All-Star / starter",B:"Starter / rotational piece",C:"Rotation player",D:"Bench / end of roster",F:"Another year in college",W:"Watchlist"};')
 
-import gap_patch
-h = gap_patch.apply(h)
 open('/home/claude/work/site/index.html', 'w').write(h)
 print('ok', len(h), 'DB27', len(DB27))
 h = open('/home/claude/work/site/index.html').read()
@@ -204,6 +202,7 @@ for _id in ('s-hi', 's-hi-sub', 's-split', 's-split-sub', 's-count', 's-top', 's
     h = h.replace(f'$("#{_id}")', '({})')
 import stat_shade_patch; h = stat_shade_patch.apply(h)
 import ret_patch; h = ret_patch.apply(h)
+import gap_patch; h = gap_patch.apply(h)
 import carry_patch; h = carry_patch.apply(h)
 import style_patch; h = style_patch.apply(h)
 # Sam Vecenie (Game Theory, Dec 11 top 100) as an outlet column
