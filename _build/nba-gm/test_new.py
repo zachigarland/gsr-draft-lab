@@ -54,7 +54,7 @@ try:
     for _ in range(3): clr(pg); pg.click("#btnFADay")
     pg.evaluate("NAV='freeagency'; render()"); pg.screenshot(path=f"{OUT}/n_fa2.png")
     print("day:", pg.evaluate("STATE.faMarket.day"), "signed so far:", pg.evaluate("STATE.players.filter(p=>p.team && p.newDeal).length"))
-    clr(pg); pg.click("#btnFASimAll"); pg.evaluate("autoFillUserRoster(); STATE.flowEvent=null; render()")
+    clr(pg); pg.click("#btnFASimAll"); pg.evaluate("(()=>{ let g=0; const rs=()=>{ while(STATE.faMarket && (STATE.faMarket.sheets||[]).length && g++<60) resolveSheet(g%2===0); }; do { faSimAll(); rs(); } while(STATE.faMarket && STATE.faMarket.day < STATE.faMarket.maxDays && g++<80); rs(); })(); autoFillUserRoster(); STATE.flowEvent=null; render()")
     print("FA news:", pg.evaluate("JSON.stringify(STATE.news.slice(0,8))")[:900])
     print("toast:", pg.evaluate("TOAST"), "cap CHI", pg.evaluate("capSpace('CHI')"))
     print("over15 before end:", pg.evaluate("STATE.teams.filter(t=>standardCount(t.key)>15).map(t=>t.key+':'+standardCount(t.key)+' newdeals '+rosterOf(t.key).filter(p=>p.newDeal&&!p.two_way).length)"))

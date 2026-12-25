@@ -220,7 +220,10 @@ rep("""function estimateFAAsk(p){
   return Math.round(base/50000)*50000;""", """function estimateFAAsk(p){
   const yos = p.yos||0, maxShare = yos>=10 ? 0.35 : yos>=7 ? 0.30 : 0.25;
   let share = Math.min(faAskShare(ovr2k(p)), maxShare);
-  if(p.age>=33) share *= 0.7; else if(p.age>=31) share *= 0.85;
+  // stars keep getting paid into their mid-30s (LeBron, Durant, Curry); role players don't
+  // real 31-33 year olds earn about 25% more than a steep discount gives (Basketball Reference 2026-27 contracts)
+  const star = ovr2k(p) >= 85, aged = p.age>=35 ? (star ? 0.88 : 0.76) : p.age>=33 ? (star ? 0.95 : 0.88) : p.age>=31 ? (star ? 1 : 0.96) : 1;
+  share *= aged;
   const base = Math.max(minSalary(yos), share*CBA.CAP);
   return Math.round(base/50000)*50000;""")
 rep("""  return CBA.MIN_SCALE[y] || CBA.MIN_SCALE[10];""", """  return Math.round((CBA.MIN_SCALE[y] || CBA.MIN_SCALE[10]) * (typeof CBA_BASE!=='undefined' ? capRatio() : 1));""")
@@ -342,7 +345,7 @@ rep("""        <p><b>Room to 2nd apron:</b> ${fmtM0(Math.max(0,CBA.APRON2-sal))}
 
 # exact salary ladders from Basketball Reference (Dec 19): later years as ratios of this year's salary
 rep("""  const growth = p.rookie_scale ? 1.08 : 1.03;""", """  if(p.ladderR && p.ladderSal===p.salary && p.ladderR.length>=yearOffset) return Math.round(p.salary*p.ladderR[yearOffset-1]/10000)*10000;
-  const growth = p.rookie_scale ? 1.08 : 1.03;""")
+  const growth = p.rookie_scale ? 1.08 : 1.05;   // veteran deals rise 5% a year (the real limit for most raises)""")
 doc = doc.replace("veteran deals assume a mod", "real contracts follow their actual year-by-year amounts from Basketball Reference; other veteran deals assume a mod", 1)
 rep("""        <select id="newTeamSelect" class="teamselect">""", """        <select id="newTeamSelect" class="teamselect" aria-label="Team to run">""")
 
@@ -571,11 +574,11 @@ rep("""      ${playerAvatar(p,20)} ${p.name} <span class="muted small">${p.pos} 
 _i = doc.index("""    ${(()=>{ const tags = playerScoutingTags(p); if(!tags.length) return ''; return `<div class="muted small" style="margin-top:10px">Scouting tags</div>""")
 _j = doc.index("})()}", _i) + len("})()}")
 doc = doc[:_i] + doc[_j:]
-rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + (HERE / "league10.js").read_text() + (HERE / "league11.js").read_text() + """
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + (HERE / "league10.js").read_text() + (HERE / "league11.js").read_text() + (HERE / "league12.js").read_text() + """
 /* ---------- BOOT ---------- */""")
 # after year one, stacked teams stop running away: margins past 8 points count half (keeps wins near the real 15-68 range)
 rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  let margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR;
-  if(STATE.seasonYear>1 && Math.abs(margin)>7) margin = Math.sign(margin)*(7 + (Math.abs(margin)-7)*0.4);
+  if(STATE.seasonYear>1 && Math.abs(margin)>7) margin = Math.sign(margin)*(7 + (Math.abs(margin)-7)*0.3);   // talent piles up on a few teams over the years; 0.4 gave 73-75 win seasons
   margin += homeCourt;""")
 
 # any league size (expansion): first-round count and "of N" ranks follow the number of teams
@@ -619,7 +622,8 @@ rep("    p.yos = (p.yos||0) + 1;\n    const devLevel", "    if(p.draft_year !== 
 # voter fatigue: voters look for a new story after a player wins an award in back-to-back years
 rep("  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5)); }",
     """  function awardStreak(key, uidv){ let n = 0; const h = STATE.awardsHistory||[]; for(let i=h.length-1; i>=0 && h[i][key]===uidv; i--) n++; return n; }
-  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5))*(1 - 0.045*Math.min(awardStreak('mvp', p.uid), 4)); }""")
+  function awardCount(key, uidv, n){ return (STATE.awardsHistory||[]).slice(-n).filter(h=>h[key]===uidv).length; }
+  function mvpScore(p){ return awardsComposite(p)*(0.65+0.7*teamWinPct(p.team))*(0.72+0.056*Math.min(p.yos,5))*(1 - 0.08*Math.min(awardStreak('mvp', p.uid), 3) - 0.03*Math.min(awardCount('mvp', p.uid, 5), 4)); }""")
 rep("  const dpoy = qualified.slice().sort((a,b)=>awardsDefComposite(b)-awardsDefComposite(a))[0]||null;",
     "  const dpoyScore = p => awardsDefComposite(p)*(1 - 0.035*Math.min(awardStreak('dpoy', p.uid), 4));\n  const dpoy = qualified.slice().sort((a,b)=>dpoyScore(b)-dpoyScore(a))[0]||null;")
 # season and career highs, league records (after the box is reconciled to the final score)

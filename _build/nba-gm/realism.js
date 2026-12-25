@@ -8,6 +8,6 @@ for(let s=0;s<6;s++){
  if(!STATE.awardsComputedThisSeason) computeSeasonAwards(); const a=STATE.awardsHistory[STATE.awardsHistory.length-1];
  STATE.phase='playoffs'; seedPlayoffs(); resolvePlayInAndSeedBracket(); let k=0; while(STATE.playoffs.round<=4&&k<10){advancePlayoffRound();k++;}
  out.push({season:STATE.seasonLabel, ppg:+teamPts.toFixed(1), top:top.n+' '+top.v.toFixed(1), wins:[Math.min(...w),Math.max(...w)], ninety:o.filter(x=>x>=90).length, med:o[Math.floor(o.length/2)], mvp:nm(a.mvp), dpoy:nm(a.dpoy), smoy:nm(a.smoy), roy:nm(a.roy), mip:nm(a.mip), champ:STATE.playoffs.champion});
- STATE.phase='offseason'; evaluateGMSeat(); STATE.phase='draft'; generateDraftClass(); startLiveDraft(); simDraftPicks(false); finishDraft(); STATE.phase='freeagency'; beginFreeAgency(); if(STATE.faMarket){ faSimAll(); } cpuFreeAgencyPass(); rolloverToNextSeason();
+ STATE.phase='offseason'; evaluateGMSeat(); STATE.phase='draft'; generateDraftClass(); startLiveDraft(); simDraftPicks(false); finishDraft(); STATE.phase='freeagency'; beginFreeAgency(); if(STATE.faMarket){ (()=>{ let g=0; const rs=()=>{ while(STATE.faMarket && (STATE.faMarket.sheets||[]).length && g++<60) resolveSheet(g%2===0); }; do { faSimAll(); rs(); } while(STATE.faMarket && STATE.faMarket.day < STATE.faMarket.maxDays && g++<80); rs(); })(); } cpuFreeAgencyPass(); rolloverToNextSeason();
 }
 return JSON.stringify(out); })()

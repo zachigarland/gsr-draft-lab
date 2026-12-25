@@ -43,7 +43,7 @@ const loser = s0.winner==='BOS' ? 'NYK' : 'BOS';
 const rivalsMade = rosterOf(loser).filter(p=>(p.rivals||[]).length).length;
 out.rivalry = s0.winner+' won, rivals on '+loser+': '+rivalsMade;
 if(s0.winner==='BOS') ok(rivalsMade>0, 'no rivalry after a second elimination');
-const nyk = rosterOf('NYK').filter(p=>!p.two_way)[0], bosStar = rosterOf('BOS').filter(p=>!p.two_way).sort((a,b)=>b.ovr-a.ovr)[0];
+const nyk = depthChartOrder('NYK').filter(p=>!p.two_way && !(p.injuryWeeks>0))[0], bosStar = rosterOf('BOS').filter(p=>!p.two_way).sort((a,b)=>b.ovr-a.ovr)[0];
 nyk.rivals = [{uid:bosStar.uid, name:bosStar.name, team:'BOS'}];
 const base = teamOverall('NYK').ovr; CUR_GAME = {home:'NYK', away:'BOS', elim:true}; const fired = teamOverall('NYK').ovr; CUR_GAME = null;
 ok(fired > base, 'no rivalry boost in an elimination game');
@@ -78,7 +78,7 @@ const fireBtn = document.querySelector('[data-stfire]'); if(fireBtn){ const r = 
 NAV='frontoffice'; render(); ok(!document.querySelector('input[data-fo]'), 'old budget sliders still on Front Office'); scan('front office');
 const so = teamOverall('CHI'); ok(so.staffAdj!==undefined, 'staff does not affect team strength');
 // a rollover keeps CPU staffs full
-STATE.phase='draft'; generateDraftClass(); startLiveDraft(); simDraftPicks(false); finishDraft(); STATE.phase='freeagency'; beginFreeAgency(); if(STATE.faMarket) faSimAll(); cpuFreeAgencyPass(); autoFillUserRoster(); rolloverToNextSeason(); STATE.flowEvent=null;
+STATE.phase='draft'; generateDraftClass(); startLiveDraft(); simDraftPicks(false); finishDraft(); STATE.phase='freeagency'; beginFreeAgency(); if(STATE.faMarket) (()=>{ let g=0; const rs=()=>{ while(STATE.faMarket && (STATE.faMarket.sheets||[]).length && g++<60) resolveSheet(g%2===0); }; do { faSimAll(); rs(); } while(STATE.faMarket && STATE.faMarket.day < STATE.faMarket.maxDays && g++<80); rs(); })(); cpuFreeAgencyPass(); autoFillUserRoster(); rolloverToNextSeason(); STATE.flowEvent=null;
 ok(STATE.teams.filter(t=>t.key!=='CHI').every(t=>STAFF_ORDER.every(r=>staffOf(t.key)[r])), 'CPU staff not refilled after rollover');
 out.staffBudgetCHI = staffBudget('CHI');
 
@@ -141,7 +141,7 @@ if(target){
   out.targetAfterDay1 = target.team || 'unsigned';
   ok(!target.team || target.team==='NOP', 'max FA signed on day 1');
 }
-faSimAll(); autoFillUserRoster();
+(()=>{ let g=0; const rs=()=>{ while(STATE.faMarket && (STATE.faMarket.sheets||[]).length && g++<60) resolveSheet(g%2===0); }; do { faSimAll(); rs(); } while(STATE.faMarket && STATE.faMarket.day < STATE.faMarket.maxDays && g++<80); rs(); })(); autoFillUserRoster();
 const signed = target && target.team==='NOP';
 out.signedTarget = !!signed;
 if(signed){ ok(target.inc && target.inc[0].k==='allstar', 'signed without his bonus'); const t0 = teamSalaryTotal('NOP'); out.likely = target.inc[0].likely; }

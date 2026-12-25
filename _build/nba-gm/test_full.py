@@ -45,7 +45,7 @@ def run(diff, b):
             if ev("!!document.querySelector('#flowModalBg')") and not sel.startswith('[data-flowbtn') and not sel.startswith('[data-signroute') and not ev(f"!!document.querySelector('#flowModalBg {sel.split(',')[0]}')"): clr()
             pg.click(sel, timeout=5000); pg.wait_for_timeout(60); return True
         except Exception as e:
-            flag(f"{tag}: click {sel} failed {str(e)[:80]}"); return False
+            flag(f"{tag}: click {sel} failed {str(e)[:80]} | modal: " + str(ev("JSON.stringify({t:(document.querySelector('#flowTitle')||{}).textContent||null, fe:STATE && STATE.flowEvent && STATE.flowEvent.title, body:((document.querySelector('#flowModalBg')||{}).innerText||'').slice(0,200)})"))); return False
     def crawl(tag):
         clr()
         n = ev("document.querySelectorAll('.navbtn').length")
@@ -208,7 +208,7 @@ def run(diff, b):
         ev(f"openOfferModal('{fa}')"); b0 = pg.query_selector('[data-flowbtn="0"]')
         if b0: b0.click()
     clr(); click("#btnFADay", "fa"); clr(); click("#btnFADay", "fa")
-    clr(); click("#btnFASimAll", "fa"); ev("autoFillUserRoster()"); clr(); click("#btnEndFA", "fa")
+    clr(); click("#btnFASimAll", "fa"); ev("(()=>{ let g=0; const rs=()=>{ while(STATE.faMarket && (STATE.faMarket.sheets||[]).length && g++<60) resolveSheet(g%2===0); }; do { faSimAll(); rs(); } while(STATE.faMarket && STATE.faMarket.day < STATE.faMarket.maxDays && g++<80); rs(); })(); autoFillUserRoster()"); clr(); click("#btnEndFA", "fa")
     pg.wait_for_timeout(200)
     if ev("STATE.phase") != "regular": flag("not in season 2 after free agency: " + ev("STATE.phase"))
     crawl("season 2 opening")
@@ -220,7 +220,7 @@ def run(diff, b):
         ev("STATE.flowEvent=null; render()"); click("#btnGoOffseason", "offseason 2")
         if ev("STATE.gmSeat && STATE.gmSeat.fired"):
             ev("render()"); scan("fired screen"); notes.append("fired"); break
-        ev("STATE.phase='draft'; generateDraftClass(); startLiveDraft(); simDraftPicks(false); finishDraft(); STATE.phase='freeagency'; beginFreeAgency(); if(STATE.faMarket) faSimAll(); cpuFreeAgencyPass(); autoFillUserRoster(); rolloverToNextSeason(); STATE.flowEvent=null; render();")
+        ev("STATE.phase='draft'; generateDraftClass(); startLiveDraft(); simDraftPicks(false); finishDraft(); STATE.phase='freeagency'; beginFreeAgency(); if(STATE.faMarket) (()=>{ let g=0; const rs=()=>{ while(STATE.faMarket && (STATE.faMarket.sheets||[]).length && g++<60) resolveSheet(g%2===0); }; do { faSimAll(); rs(); } while(STATE.faMarket && STATE.faMarket.day < STATE.faMarket.maxDays && g++<80); rs(); })(); cpuFreeAgencyPass(); autoFillUserRoster(); rolloverToNextSeason(); STATE.flowEvent=null; render();")
         crawl(f"season {s+3} opening")
     # save, reload, load from the start screen
     sl = ev("STATE.seasonLabel"); slot = ev("STATE.slotId")

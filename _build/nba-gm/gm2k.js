@@ -275,7 +275,8 @@ function normalizeLeague(){
    2K-scale overall, limited by the real max (25% of the cap under 7 years of service, 30% for
    7-9, 35% for 10 or more). */
 function capRatio(){ return CBA.CAP / CBA_BASE.CAP; }
-const ASK_CURVE = [[70,0.012],[72,0.02],[74,0.03],[76,0.045],[78,0.065],[80,0.09],[82,0.12],[84,0.15],[86,0.19],[88,0.23],[90,0.27],[93,0.31],[96,0.35]];
+// calibrated Dec 25, 2026 to the median real 2026-27 contract (share of the cap) at each 2K rating
+const ASK_CURVE = [[68,0],[70,0.032],[72,0.045],[74,0.056],[76,0.064],[78,0.078],[80,0.10],[82,0.145],[84,0.20],[86,0.25],[88,0.285],[90,0.31],[93,0.34],[96,0.35]];
 function faAskShare(k){
   if(k<=ASK_CURVE[0][0]) return 0;
   for(let i=1;i<ASK_CURVE.length;i++){ if(k<=ASK_CURVE[i][0]){ const [a0,s0]=ASK_CURVE[i-1],[a1,s1]=ASK_CURVE[i]; return s0+(s1-s0)*(k-a0)/(a1-a0); } }

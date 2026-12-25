@@ -120,8 +120,12 @@ window.simSeriesGame = function(series){
     tr.wins[series.winner] = (tr.wins[series.winner]||0) + 1;
     const loser = series.winner===series.a ? series.b : series.a;
     const star = rosterOf(series.winner).filter(p=>!p.two_way).sort((a,b)=>b.ovr-a.ovr)[0];
-    rosterOf(loser).filter(p=>!p.two_way).forEach(p=>{
-      p.elimBy ||= {}; p.elimBy[series.winner] = (p.elimBy[series.winner]||0) + 1;
+    // only rotation players hold a grudge, and only for exits close together (within three seasons)
+    const yr = parseInt(STATE.seasonLabel, 10);
+    rosterOf(loser).filter(p=>!p.two_way).sort((a,b)=>b.ovr-a.ovr).slice(0, 8).forEach(p=>{
+      p.elimBy ||= {}; p.elimYr ||= {};
+      const last = p.elimYr[series.winner]; if(last != null && yr - last > 3) p.elimBy[series.winner] = 0;   // older saves have counts without years: keep them
+      p.elimBy[series.winner] = (p.elimBy[series.winner]||0) + 1; p.elimYr[series.winner] = yr;
       if(p.elimBy[series.winner] >= 2 && star && !(p.rivals||[]).some(x=>x.uid===star.uid)){
         (p.rivals ||= []).push({uid:star.uid, name:star.name, team:series.winner, since:STATE.seasonLabel});
         if(isHumanTeam(loser) && ovr2k(p)>=80) logNews(`${p.name} now sees ${star.name} as a rival after another playoff exit against the ${teamName(series.winner)}.`);
@@ -451,12 +455,12 @@ window.scoutingCard = function(){
 
 /* ===== Hall of Fame: real careers before 2026-27 count through Basketball Reference's Hall of Fame probability (Dec 25, 2026) ===== */
 const HOF_PROB = {"LeBron James":1,"Kevin Durant":1,"Stephen Curry":1,"James Harden":1,"Nikola Jokic":0.999,"Giannis Antetokounmpo":0.9989,"Anthony Davis":0.9988,"Damian Lillard":0.9953,"Paul George":0.9793,"Kyrie Irving":0.9755,"Kawhi Leonard":0.9742,"Karl-Anthony Towns":0.8864,"Shai Gilgeous-Alexander":0.8452,"Draymond Green":0.7682,"Jimmy Butler":0.7569,"Klay Thompson":0.7309,"Luka Doncic":0.7129,"Kevin Love":0.6758,"Joel Embiid":0.6622,"Donovan Mitchell":0.6336,"Jayson Tatum":0.6075,"DeMar DeRozan":0.4834,"Rudy Gobert":0.3288,"Trae Young":0.3116,"Al Horford":0.2645,"Devin Booker":0.2102,"Jalen Brunson":0.1426,"Domantas Sabonis":0.0859,"Jaylen Brown":0.085,"Anthony Edwards":0.0649,"Pascal Siakam":0.0568,"DeAndre Jordan":0.0374,"Bradley Beal":0.0226,"Khris Middleton":0.0173,"Jrue Holiday":0.0167,"Andre Drummond":0.0166,"Nikola Vucevic":0.0106,"Julius Randle":0.0092,"Bam Adebayo":0.0089,"Tyrese Maxey":0.0082,"Fred VanVleet":0.0075,"Mike Conley":0.0069,"Darius Garland":0.0067,"Jamal Murray":0.0065,"Victor Oladipo":0.0056,"De'Aaron Fox":0.0047};
-const HOF_CLASS_MAX = 5;
+const HOF_CLASS_MAX = 4;
 const HOF_WAIT = 2;   // full seasons out of the game (the Hall cut it from three to two in Dec 2024)
 function normName(n){ return String(n||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim(); }
 function seedLegacy(){ STATE.players.forEach(p=>{ if(p.legacy==null){ const pr = HOF_PROB[normName(p.name)]; p.legacy = pr ? Math.round(pr*HOF_THRESHOLD) : 0; } }); STATE.legacySeeded = true; }
 const __careerValue10 = window.careerValue;
-window.careerValue = function(p){ return __careerValue10.apply(this, arguments) + (p.legacy||0) + (p.rings||[]).length*400; };
+window.careerValue = function(p){ return careerStatScore(p)*0.35 + careerAwardScore(p) + (p.legacy||0) + (p.rings||[]).length*400; };
 function endYearOf(label){ const m = /^(\d{4})/.exec(label||''); return m ? +m[1] + 1 : null; }
 function hofEligibleYear(p){ const e = endYearOf(p.retiredSeason); return e ? e + HOF_WAIT + 1 : null; }
 function runHofClass(year){

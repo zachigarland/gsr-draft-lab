@@ -268,10 +268,12 @@ function cpuMakeOffers(){
     const pick = weightedChoice(cands.slice(0,12), p=>Math.pow(Math.max(p.ovr,1),1.6)*Math.exp(faFitScore(p,tk)/18)*Math.exp(positionNeedScore(counts,p.pos)/2));
     if(!pick) return;
     const d = faDemand(pick, tk), r = offerRoute(tk, pick, d);
-    const salary = r.kind==='min' ? minSalary(pick.yos||0) : Math.round(d*(0.95+Math.random()*0.15)/50000)*50000;
+    const pay = teamSalaryTotal(tk), bump = pay < CBA.FLOOR ? 1.15 : (CBA.CAP - pay) > CBA.CAP*0.25 ? 1.06 : 1;   // they'd pay the floor shortfall anyway
+    const salary = r.kind==='min' ? minSalary(pick.yos||0) : Math.round(d*bump*(0.95+Math.random()*0.15)/50000)*50000;
     const r2 = offerRoute(tk, pick, salary);
     if(!r2.ok) return;
-    const years = pick.age<=26 ? randInt(3,4) : pick.age<=30 ? randInt(2,4) : pick.age<=33 ? randInt(1,2) : 1;
+    const maxY = typeof rules==='function' ? rules().maxYears : 5;   // 5 years only when re-signing with Bird rights
+    const years = Math.min(pick.age<=26 ? randInt(3,5) : pick.age<=30 ? randInt(3,4) : pick.age<=33 ? randInt(2,3) : randInt(1,2), r2.kind==='bird' ? maxY : Math.min(4, maxY));
     (m.offers[pick.uid] ||= []).push({team:tk, salary, years, day:m.day, kind:r2.kind});
   });
 }
@@ -291,9 +293,9 @@ function faResolveDay(final){
     const win = scored[0].o;
     const userOffer = list.find(o=>o.team===STATE.userTeam);
     signFreeAgent(p, win.team, win.salary, win.years);
-    if(win.kind==='mle') (STATE.mleUsed ||= {})[win.team] = true;
-    if(win.team===STATE.userTeam) logNews(`${p.name} accepts your offer: ${win.years} year${win.years===1?'':'s'}, ${fmtM(win.salary)} a year.`);
-    else if(userOffer) logNews(`${p.name} chose the ${teamName(win.team)} (${fmtM(win.salary)} a year) over your offer.`);
+    if(win.kind==='mle' && p.team===win.team) (STATE.mleUsed ||= {})[win.team] = true;
+    if(win.team===STATE.userTeam && p.team===STATE.userTeam) logNews(`${p.name} accepts your offer: ${win.years} year${win.years===1?'':'s'}, ${fmtM(win.salary)} a year.`);
+    else if(userOffer && p.team && p.team!==STATE.userTeam) logNews(`${p.name} chose the ${teamName(win.team)} (${fmtM(win.salary)} a year) over your offer.`);
     delete m.offers[uid];
   });
 }
@@ -307,8 +309,9 @@ function faNextDay(){
 }
 function faSimAll(){
   const m = STATE.faMarket; if(!m) return;
-  let g = 0; while(m.day<m.maxDays && g++<20){ faResolveDay(false); m.day++; cpuMakeOffers(); }
-  faResolveDay(true);
+  const sheet = () => m.sheets && m.sheets.length;   // an offer sheet for your restricted free agent stops the sim
+  let g = 0; while(m.day<m.maxDays && g++<20 && !sheet()){ faResolveDay(false); m.day++; cpuMakeOffers(); }
+  if(!sheet()) faResolveDay(true);
   saveGame(); render();
 }
 let OFFER_UI = null;
@@ -340,7 +343,7 @@ function interestLabel(p){
 function offerRouteText(r){ return r.ok ? ({bird:'Re-signing with Bird rights (can go over the cap).', space:'Uses cap space.', mle:'Uses your mid-level exception.', min:'Minimum contract.'})[r.kind] : r.why; }
 function showOfferModal(){
   const p = STATE.players.find(x=>x.uid===OFFER_UI.uid), dem = faDemand(p), min = minSalary(p.yos||0);
-  const maxSal = Math.round(CBA.CAP*(p.yos>=10?0.35:p.yos>=7?0.30:0.25)/50000)*50000;
+  const maxSal = typeof maxSalaryFor==='function' ? maxSalaryFor(p, STATE.userTeam) : Math.round(CBA.CAP*(p.yos>=10?0.35:p.yos>=7?0.30:0.25)/50000)*50000;
   OFFER_UI.salary = clamp(OFFER_UI.salary, min, maxSal);
   const others = faOffers(p.uid).filter(o=>o.team!==STATE.userTeam);
   const route = offerRoute(STATE.userTeam, p, OFFER_UI.salary), il = interestLabel(p);
