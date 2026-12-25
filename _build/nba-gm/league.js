@@ -254,7 +254,10 @@ function autoFillUserRoster(){
   const tk = STATE.userTeam, signed = [];
   let guard = 0;
   while(standardCount(tk) < USER_ROSTER_MIN && guard++ < 15){
-    const avail = freeAgentPool().filter(p=>!p.retired).sort((a,b)=>b.ovr-a.ovr);
+    // only players who'd take a minimum deal (asks fall week by week in the season); if nobody would, the cheapest asks
+    const pool = freeAgentPool().filter(p=>!p.retired);
+    let avail = pool.filter(p=>faDemand(p, tk) <= minSalary(p.yos||0)*1.3).sort((a,b)=>b.ovr-a.ovr);
+    if(!avail.length) avail = pool.sort((a,b)=>faDemand(a, tk)-faDemand(b, tk));
     if(!avail.length) break;
     const p = avail[0];
     signFreeAgent(p, tk, minSalary(p.yos||0), 1); signed.push(p.name);

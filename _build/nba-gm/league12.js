@@ -313,7 +313,9 @@ function cpuTaxOK(tk, p, salary){
   if(!STATE || isHuman(tk) || salary <= minSalary(p.yos||0)*1.001) return true;
   const after = teamSalaryTotal(tk) + pendingOfferSum(tk, p.uid) + salary;
   if(after <= CBA.TAX) return true;
-  return taxRoomOK(cpuTier(tk), slotRank(tk, p), ovr2k(p), after, {tax:CBA.TAX, a1:CBA.APRON1, a2:CBA.APRON2, cap:CBA.CAP});
+  const rank = slotRank(tk, p), o = ovr2k(p);
+  if(rank <= 2 && o >= 85 && after <= CBA.APRON2 + CBA.CAP*0.03) return true;   // every team pays to keep a franchise player
+  return taxRoomOK(cpuTier(tk), rank, o, after, {tax:CBA.TAX, a1:CBA.APRON1, a2:CBA.APRON2, cap:CBA.CAP});
 }
 // who a CPU team pays past the tax line: contenders keep their rotation, others only a real star
 function taxRoomOK(tier, rank, ovr, after, L){
@@ -429,7 +431,9 @@ function cpuReSignOwn(){
           if(ask <= minSalary(p.yos||0)*1.05) return;   // minimum guys go to the market
           const r = offerRoute(tk, p, ask); if(!r.ok || r.kind!=='bird' || !cpuTaxOK(tk, p, ask)) return;
           const want = rank <= 3 ? 0.8 : rank <= 6 ? 0.6 : rank <= 9 ? 0.35 : 0.15;
-          const stay = clamp(want + ((p.morale ?? 60) - 60)/200 - (isMaxFA(p) ? 0.25 : 0), 0.05, 0.9);
+          // franchise players mostly stay (only cap room could pry them loose); a few test the market
+          const stay = rank <= 2 && ovr2k(p) >= 85 ? clamp(0.85 + ((p.morale ?? 60) - 60)/200, 0.5, 0.95)
+            : clamp(want + ((p.morale ?? 60) - 60)/200 - (isMaxFA(p) ? 0.25 : 0), 0.05, 0.9);
           if(Math.random() > stay) return;
           const maxY = typeof rules==='function' ? rules().maxYears : 5;
           const years = Math.min(p.age<=26 ? randInt(3,5) : p.age<=30 ? randInt(3,4) : p.age<=33 ? randInt(2,3) : randInt(1,2), maxY);

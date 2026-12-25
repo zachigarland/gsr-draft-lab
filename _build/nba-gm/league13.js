@@ -11,8 +11,9 @@ function nextYearBook(tk){
   return {pay: nx.total, cap: nx.cap, tax: nx.tax, a1: Math.round(CBA.APRON1*g), a2: Math.round(CBA.APRON2*g)};
 }
 function cpuExtTaxOK(tk, p, ask){
-  const b = nextYearBook(tk);
-  return taxRoomOK(cpuTier(tk), slotRank(tk, p), ovr2k(p), b.pay + ask, b);
+  const b = nextYearBook(tk), rank = slotRank(tk, p), o = ovr2k(p);
+  if(rank <= 2 && o >= 85 && b.pay + ask <= b.a2 + b.cap*0.03) return true;   // franchise players get paid
+  return taxRoomOK(cpuTier(tk), rank, o, b.pay + ask, b);
 }
 function cpuExtensionChance(p){
   let c = 0.72 + ((p.morale==null ? 70 : p.morale) - 70)/100;
@@ -25,6 +26,8 @@ function cpuExtensionChance(p){
   if(designatedShare && designatedShare(p, p.team)) c += 0.15;   // nobody else can pay him the supermax
   return clamp(c, 0.1, 0.95);
 }
+// market price for CPU extensions: the user's extension price moves with difficulty, a CPU team's never does
+function cpuExtAsk(p){ const base = Math.round(estimateFAAsk(p)*0.95/50000)*50000, d = designatedAsk(p, p.team, 0.97); return d && d > base ? d : base; }
 function cpuExtend(p, ask, years){
   const cur = p.years_remaining||1, base = p.salary||ask, ratios = [];
   for(let y=1; y<cur; y++) ratios.push(projectedSalary(p, y)/base);
@@ -47,7 +50,7 @@ function cpuExtensions(when){
           if(o < 72 || p.age >= 34) return;                           // role players and old vets go year to year
           const want = rank <= 3 ? 0.95 : rank <= 6 ? 0.75 : rank <= 9 ? 0.45 : 0.15;
           if(Math.random() > want) return;
-          const ask = Math.round(estimateExtensionAsk(p)/50000)*50000;
+          const ask = cpuExtAsk(p);
           if(ask > estimateFAAsk(p)*1.15 && rank > 3) return;         // won't pay a role player well over his market
           if(!cpuExtTaxOK(tk, p, ask)) return;
           if(Math.random() > cpuExtensionChance(p)){ p.cpuExtNo = STATE.seasonYear; return; }   // own flag, so a later trade to you still lets you ask
@@ -159,4 +162,44 @@ window.cpuDealRatio = function(cpu, getsP, getsK, givesP){
     if(pay <= CBA.APRON2 && pay + net > CBA.APRON2) return 0;
   }
   return r / (1 + k*added/CBA.CAP);
+};
+
+// Late market: when free agency closes, good players nobody could fit don't sit around for someone to grab at the
+// minimum later. Each one takes the best deal a CPU team can still offer: cap room up to his ask, or the mid-level.
+function lateMarket(){
+  const done = [];
+  if(!STATE || !STATE.teams) return done;
+  withTiers(()=>{
+    freeAgentPool().filter(p=>!p.retired && !p.two_way && ovr2k(p)>=76).sort((a,b)=>ovr2k(b)-ovr2k(a)).forEach(p=>{
+      const ask = estimateFAAsk(p), minS = minSalary(p.yos||0);
+      // a star nobody else could fit goes back to his old team on Bird rights
+      const home = p.lastTeam;
+      if(ovr2k(p) >= 84 && home && !isHuman(home) && standardCount(home) < 15){
+        const own = Math.round(faDemand(p, home)/50000)*50000, r = offerRoute(home, p, own);
+        if(r.ok && r.kind==='bird'){ signFreeAgent(p, home, own, p.age<=30 ? 3 : p.age<=33 ? 2 : 1); if(p.team===home){ done.push({name:p.name, team:home, amt:own, ask, home:true}); return; } }
+      }
+      let best = null;
+      STATE.teams.map(t=>t.key).filter(k=>!isHuman(k) && standardCount(k) < 15).forEach(k=>{
+        const sal = teamSalaryTotal(k), space = Math.max(0, CBA.CAP - sal);
+        const mle = (STATE.mleUsed||{})[k] ? 0 : (sal + CBA.NTMLE < CBA.APRON1 ? CBA.NTMLE : CBA.TMLE);
+        const viaSpace = Math.min(ask, space), viaMle = sal + Math.min(ask, mle) < CBA.APRON2 ? Math.min(ask, mle) : 0;
+        const amt = Math.max(viaSpace, viaMle);
+        if(amt < minS*1.5 || !cpuTaxOK(k, p, amt)) return;
+        const score = amt/CBA.CAP*100 + faFitScore(p, k)*0.4 + teamWinPct(k)*12;
+        if(!best || score > best.score) best = {k, amt, kind: viaSpace >= viaMle ? 'space' : 'mle', score};
+      });
+      if(!best) return;
+      const years = best.amt >= ask*0.95 ? Math.min(p.age<=27 ? 4 : p.age<=31 ? 3 : 2, 4) : (p.age<=30 ? 2 : 1);   // short "prove it" deals when he took less
+      signFreeAgent(p, best.k, Math.round(best.amt/50000)*50000, years);
+      if(p.team===best.k){ if(best.kind==='mle') (STATE.mleUsed ||= {})[best.k] = true; done.push({name:p.name, team:best.k, amt:best.amt, ask}); }
+    });
+  });
+  if(done.length) logNews(`Late signings as free agency closed: ${done.slice(0,4).map(d=>`${d.name} (${teamInfo(d.team).abbr}, ${fmtM(d.amt)})`).join(', ')}${done.length>4 ? ` and ${done.length-4} more` : ''}.`);
+  STATE.lastLate = done;
+  return done;
+}
+const __cfap13 = window.cpuFreeAgencyPass;
+window.cpuFreeAgencyPass = function(){
+  if(STATE && STATE.phase==='freeagency' && (!STATE.faMarket || STATE.faMarket.day >= STATE.faMarket.maxDays)) try { lateMarket(); } catch(e){ console.warn('late market', e); }
+  return __cfap13.apply(this, arguments);
 };
