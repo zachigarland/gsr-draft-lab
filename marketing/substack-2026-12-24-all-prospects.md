@@ -626,9 +626,9 @@ Illinois · Fr · SG/PG · 6'4" · draft-night age 19.6 · Another year
 
 **Strengths.** He's one of the best shooters on the board, on high volume. He moves the ball, rarely turns it over and rebounds well for a guard.
 
-**Weaknesses.** He rarely gets to the line, and he doesn't create much off the dribble. He isn't an explosive athlete, and a lot of his scoring came in blowouts.
+**Weaknesses.** He's 185 pounds and needs to get stronger. He rarely gets to the line, and he doesn't create much off the dribble. He isn't an explosive athlete, and a lot of his scoring came in blowouts.
 
-**Needs to improve.** Score against good defenses, add a way to pressure the rim and get to the free-throw line.
+**Needs to improve.** Add strength. Getting stronger would help him finish, defend bigger guards and hold up against Big Ten physicality. He also needs to score against good defenses and find a way to pressure the rim.
 
 **Swing skill.** Keeping it up against Big Ten defenses and real length.
 
@@ -636,7 +636,7 @@ Illinois · Fr · SG/PG · 6'4" · draft-night age 19.6 · Another year
 
 **Stats.** Through Dec 23 (12 games): 11.2 points, 5.1 rebounds and 4.0 assists in 26.0 minutes. 50.0% from three on 64 attempts and 73.7% true shooting.
 
-**Comps.** D'Angelo Russell (ceiling), Jodie Meeks (likely), Ty Jerome (floor).
+**Comps.** JJ Redick (ceiling), Jodie Meeks (likely), Ty Jerome (floor).
 
 ### 28. Davion Thompson
 
@@ -800,15 +800,15 @@ Butler · Fr · SF/PF · 6'8" · draft-night age about 19.5 · Another year
 
 Illinois · So · SG/SF · 6'7" · draft-night age 22.1 · Another year
 
-**Why he's here.** Vaaks has size, shooting and passing, and he's been one of the best scorers per minute on the board. The outlets have him between 30th and 55th. I'm a bit higher because his skill at 6-7 fits any team. His efficiency drops against good defenses, and his defense is the reason he isn't in Tier C.
+**Why he's here.** Vaaks has size, shooting and passing, and he's been one of the best scorers per minute on the board. The outlets have him between 30th and 55th. I'm a bit higher because his skill at 6-7 fits any team. His defense has gotten better this season, but he's been inconsistent, and his efficiency drops against good defenses. The Duke game is the example. That's why he isn't in Tier C.
 
 **NBA role.** An end-of-rotation connector wing who shoots, passes and keeps the ball moving.
 
-**Strengths.** He shoots it on high volume, passes well for a wing and scores efficiently in his minutes.
+**Strengths.** He shoots it on high volume, passes well for a wing and scores efficiently in his minutes. His defense has improved this season.
 
-**Weaknesses.** His athleticism limits his rim pressure, and he rarely gets to the line. His defense has been a problem, and he creates few steals or blocks.
+**Weaknesses.** He's been inconsistent. At Duke he went 1 for 10 from the field and 0 for 6 from three. His athleticism limits his rim pressure, and he rarely gets to the line.
 
-**Needs to improve.** Become a functional defender and find ways to pressure the rim.
+**Needs to improve.** Play at the same level every night and keep building on the defensive progress. Finding ways to pressure the rim would help his scoring hold up when the three isn't falling.
 
 **Swing skill.** The three. If it's falling consistently by March, he's a draft pick.
 
@@ -1018,7 +1018,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **62. Tomislav Ivisic**, Illinois (Sr, C, 7'1")
 
-**Why he's here.** Ivisic is a skilled 7-1 shooter and passer, and the outlets have him between 55th and 111th. I'm at 62 because he's almost 24, his efficiency drops against good teams and his defense in space is a question. **NBA role.** A stretch five who passes and spaces the floor. A two-way contract if the defense doesn't hold. **Strengths.** He shoots from three on volume, makes his free throws and passes well for a 7-footer. **Weaknesses.** He rebounds little for his size, rarely gets to the line and struggles in space. **Needs to improve.** Rebound his position and hold up in pick-and-roll defense. **Worth knowing.** He's Zvonimir Ivisic's twin brother and is in his fifth college season. **Stats.** 10.6 pts, 4.3 reb, 3.2 ast, 32.8% from three (19-58), 59.7 TS% in 12 games. **Comps.** Roy Hibbert / AJ Hammons / Jesse Edwards.
+**Why he's here.** Ivisic is the hub of Illinois' offense. He's a 7-1 center who passes like a guard, scores with a hook shot and pulls the other team's big out to the three-point line. The outlets have him between 55th and 111th. I'm at 62 because he's almost 24, his efficiency drops against good teams and his defense in space is a question. **NBA role.** A stretch five who passes and spaces the floor. A two-way contract if the defense doesn't hold. **Strengths.** He passes like a guard, scores with a hook shot and spaces the floor. He shoots from three on volume and makes his free throws. **Weaknesses.** He rebounds little for his size, rarely gets to the line and struggles in space. **Needs to improve.** Rebound his position and hold up in pick-and-roll defense. **Worth knowing.** He's Zvonimir Ivisic's twin brother and is in his fifth college season. Last season he shot 73% on twos, ninth in the country, and made 50 threes. He had a career-high 28 against Sam Houston this season, and Brad Underwood said he's having as good a year as any big out there. **Stats.** 10.6 pts, 4.3 reb, 3.2 ast, 32.8% from three (19-58), 59.7 TS% in 12 games. **Comps.** Kelly Olynyk / Mike Muscala / Ante Žižić.
 
 **63. Babatunde Oladotun**, Maryland (Fr, SF, 6'10.5", Another year)
 
@@ -1082,7 +1082,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **78. Lincoln Williams**, Illinois (Fr, SG/SF, 6'5", Another year)
 
-**Why he's here.** Williams is a long, athletic wing playing very efficient minutes on one of the best teams in the country. No outlet has him yet. He needs strength and a bigger role. **NBA role.** A defensive wing prospect who likely stays another year. **Strengths.** He's very efficient, rarely turns it over and blocks shots for a wing. **Weaknesses.** He's 180 pounds, takes few threes and his free throws are poor. **Needs to improve.** Add strength and shoot more. **Worth knowing.** He's Kankakee's all-time leading scorer and was Illinois' top in-state recruit. **Stats.** 7.7 pts, 3.8 reb, 1.2 ast, 44.4% from three (4-9), 75.1 TS% in 10 games. **Comps.** Jeremy Lamb / Chris Duarte / Aaron Henry.
+**Why he's here.** Williams is an outstanding defender. He's long and athletic, he guards the ball, and he blocks shots and gets steals for a wing. He also plays very efficient minutes on one of the best teams in the country. No outlet has him yet. He needs strength and a bigger role. **NBA role.** A defensive wing who guards the ball and makes plays on that end. He likely stays another year. **Strengths.** He's an outstanding perimeter defender with length and bounce. He blocks shots and gets steals for a wing, scores efficiently and rarely turns it over. **Weaknesses.** He's 180 pounds, takes few threes and his free throws are poor. **Needs to improve.** Add strength and shoot more. **Worth knowing.** He's Kankakee's all-time leading scorer and was Illinois' top in-state recruit. **Stats.** 7.7 pts, 3.8 reb, 1.2 ast, 44.4% from three (4-9), 75.1 TS% in 10 games. **Comps.** Jeremy Lamb / Chris Duarte / Aaron Henry.
 
 **79. Jon Mekonnen**, South Dakota State (So, SF/PF, 6'8", Another year)
 
@@ -1542,7 +1542,7 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 **193. Zvonimir Ivisic**, Illinois (Sr, C, 7'2")
 
-**Why he's here.** Ivisic is a 7-2 shot-blocker who takes threes, and ESPN has him 94th. He plays limited minutes at Illinois and scores little, so he's in the 190s. **NBA role.** A third-string center who blocks shots and can step out. **Strengths.** He blocks shots at the highest rate among bigs on the board, rebounds and takes threes. **Weaknesses.** He scores little, and his three hasn't fallen. **Needs to improve.** Score more and make the threes he takes. **Worth knowing.** He's Tomislav Ivisic's twin brother and played at Kentucky and Arkansas before Illinois. **Stats.** 5.2 pts, 4.2 reb, 0.6 ast, 1.6 blk, 23.8% from three (5-21), 62.0 TS% in 10 games. **Comps.** Mason Plumlee / Hamady Ndiaye / Jesse Edwards.
+**Why he's here.** Ivisic is a 7-2 shot-blocker who takes threes, and ESPN has him 94th. I watch every Illinois game, and some nights he's hard to watch. If I were an NBA team, I wouldn't touch him right now. He plays limited minutes and scores little, so he's in the 190s. **NBA role.** A third-string center who blocks shots and can step out. **Strengths.** He blocks shots at the highest rate among bigs on the board, rebounds and takes threes. **Weaknesses.** He isn't strong, and his three looks like a heave at times, with a very low dip in his shot. He's inconsistent from game to game. Outside of blocking shots his defense isn't great, and his touch and passing are limited. **Needs to improve.** Get stronger and clean up the shot. A quicker release without the big dip would help the three, and more strength would help him hold position and finish. **Worth knowing.** He's Tomislav Ivisic's twin brother and played at Kentucky and Arkansas before Illinois. **Stats.** 5.2 pts, 4.2 reb, 0.6 ast, 1.6 blk, 23.8% from three (5-21), 62.0 TS% in 10 games. **Comps.** Mason Plumlee / Hamady Ndiaye / Jesse Edwards.
 
 **194. Bryson Tiller**, Missouri (So, C, 6'11", Another year)
 
