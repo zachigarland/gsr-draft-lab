@@ -60,13 +60,14 @@ function report(p){
   const r=REPORTS[p.name]; if(!r) return "";
   const v=state.view||"scout", badges=`<div class="badges">${r.badges.map(b=>`<span class="badge">${esc(b)}</span>`).join("")}</div>`;
   const why=`<p class="why"><b>WHY NO. ${p.rank}</b>${esc(r.why)}</p>`;
-  if(v==="skim") return `<div class="rep">${badges}${why}${compsBox(p)}<button class="more" data-view="scout">Read the scouting report ›</button>${plink(p)}</div>`;
+  const nrole=r.role?`<p class="why"><b>NBA ROLE</b>${esc(r.role)}</p>`:"";
+  if(v==="skim") return `<div class="rep">${badges}${why}${nrole}${compsBox(p)}<button class="more" data-view="scout">Read the scouting report ›</button>${plink(p)}</div>`;
   const role=`<div class="grid2"><div><h5>Offense</h5><p>${esc(r.off)}</p></div><div><h5>Defense</h5><p>${esc(r.def)}</p></div></div>`;
-  const sw=`<div class="grid2"><div><h5>Strengths</h5><p>${esc(r.str)}</p></div><div><h5>Weaknesses</h5><p>${esc(r.weak)}</p></div></div><div><h5>Swing skill</h5><p>${esc(r.swing)}</p></div>`;
+  const sw=`<div class="grid2"><div><h5>Strengths</h5><p>${esc(r.str)}</p></div><div><h5>Weaknesses</h5><p>${esc(r.weak)}</p></div></div><div><h5>Swing skill</h5><p>${esc(r.swing)}</p></div>${r.improve?`<div><h5>What he needs to improve</h5><p>${esc(r.improve)}</p></div>`:""}${r.extra?`<div><h5>Worth knowing</h5><p>${esc(r.extra)}</p></div>`:""}`;
   const comps=`<div><h5>Comps</h5>${compsBox(p)}<p style="margin-top:8px">${esc(r.why_comp)}</p></div>`;
   const outs=`<div><h5>What outlets say</h5><p>${esc(r.outlets)}</p></div>`;
-  if(v==="scout") return `<div class="rep">${badges}${why}${role}${sw}${comps}${outs}<p class="slnote" style="margin:0">Report written Nov 22 to 24. The row above has the live stat line.</p><button class="more" data-view="deep">Deep Dive: stats, outlets, sources ›</button>${plink(p)}</div>`;
-  return `<div class="rep">${badges}${why}${role}${sw}${comps}${outs}${plink(p)}</div>`;
+  if(v==="scout") return `<div class="rep">${badges}${why}${nrole}${role}${sw}${comps}${outs}<p class="slnote" style="margin:0">Report written Nov 22 to 24. The row above has the live stat line.</p><button class="more" data-view="deep">Deep Dive: stats, outlets, sources ›</button>${plink(p)}</div>`;
+  return `<div class="rep">${badges}${why}${nrole}${role}${sw}${comps}${outs}${plink(p)}</div>`;
 }
 """
 

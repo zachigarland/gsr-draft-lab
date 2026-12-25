@@ -1,0 +1,805 @@
+#1 Quentin Coleman | Fr PG/SG 6'4" 180lb age18.9 | cons 2.7 {'ESPN': 2, 'BR': 2, 'FS': 2, 'CBS': 2, 'NDR': 1, 'TK': 2, 'HO': 6, 'SV': 2, 'TPM': 5}
+  pct(guards): top Rebounding 99, Steals 96, True shooting % 94, Scoring 88 | low Free throw % 33, Turnovers 28, Blocks 0 | 3PAr43.9 FTr43.1 ATO2.09 p36 25.0/8.6/5.6 stl3.3 blk0.0 to2.7
+  vs top-quarter opp: 5g 17.8p TS69 3P9-25 | others: 6g 19.7p TS72 3P11-29 | last5 16.6p | best: Nov 23 vs Winthrop 35p 7r 6a 12-18 FG 2-6 3P
+  prior: HS senior (Principia): 23.1 PPG, 6.1 RPG, 3.9 APG, 2.7 SPG, 64.9 FG%, 50.6 3P%, 89.7 FT%. Summer 2026 U18 AmeriCup: 11.2 PPG, 11.4 RPG (tournament bes | outlook: 247 Illini: true combo guard, efficient spot-up threat off the ball. Illini Now (SI): could become the No. 1 option but a balanced attack is more like | depth: Projected starter (CBS lineups) but not an on-ball player: CBS puts him behind M
+#2 Caleb Holt | Fr SG/PG 6'5" 200lb age19.6 | cons 2.8 {'ESPN': 4, 'BR': 3, 'FS': 3, 'CBS': 3, 'NDR': 2, 'TK': 3, 'HO': 2, 'SV': 3, 'TPM': 2}
+  pct(guards): top Rebounding 96, Scoring 91, Steals 88, 3-point % 88 | low 3-point volume 22, Assist to turnover 3, Passing 1 | 3PAr31.4 FTr40.7 ATO0.82 p36 25.3/8.2/1.7 stl3.0 blk0.3 to2.1
+  vs top-quarter opp: 7g 20.3p TS65 3P17-34 | others: 6g 20.7p TS67 3P7-20 | last5 24.6p | best: Dec 1 vs LSU New Orleans 31p 6r 1a 11-15 FG 2-4 3P
+  prior: HS senior (Prolific Prep, 34-4): 16.0 PPG, 8.5 RPG against older competition. 2025 Adidas 3SSB: 19.4 PPG, 7.4 RPG, 2.5 SPG. 2025 FIBA U19 gold: 10.0 P | outlook: Zona Zealots: projected starter replacing Brayden Burries, anchor of another elite Arizona defense. Finkelstein (247): physically imposing on the peri | depth: Starter. Tommy Lloyd says he 'does not take days off' and will contribute in all
+#3 Tyran Stokes | Fr SF 6'7" 230lb age19.7 | cons 1.2 {'ESPN': 1, 'BR': 1, 'FS': 1, 'CBS': 1, 'NDR': 3, 'TK': 1, 'HO': 1, 'SV': 1, 'TPM': 1}
+  pct(wings): top Rebounding 98, Scoring 82, Getting to the line 81, Passing 68 | low Free throw % 29, Assist to turnover 11, Turnovers 4 | 3PAr30.7 FTr56.1 ATO0.85 p36 21.6/11.2/3.1 stl1.6 blk0.8 to3.6
+  vs top-quarter opp: 5g 19.6p TS54 3P9-24 | others: 5g 12.4p TS61 3P4-11 | last5 15.8p | best: Nov 10 @ Kentucky 23p 10r 4a 8-19 FG 4-8 3P
+  prior: HS senior (Rainier Beach, WA 3A state champs): 31 PPG, 13 RPG, 6 APG, 4 SPG. Junior (Notre Dame, CA): 21.0 PPG, 9.3 RPG. Hoop Summit: 15 pts in USA wi | outlook: Kansas on SI: the clear star and the most likely starting five features two ball-handlers around him. Shooting across the lineup is the concern, Blyde | depth: Day 1 starter at SF. Fan-projected Kansas five: Leroy Blyden Jr., Taylen Kinney,
+#4 Ivan Kharchenkov | So SG/SF 6'7" ?lb age20.8 | cons 10.2 {'ESPN': 7, 'BR': 8, 'FS': 6, 'CBS': 7, 'NDR': 8, 'TK': 7, 'HO': 28, 'SV': 8, 'TPM': 13}
+  pct(wings): top Passing 96, Steals 89, Scoring 82, 3-point % 73 | low 3-point volume 18, Turnovers 7, Blocks 5 | 3PAr23.4 FTr42.3 ATO1.59 p36 21.6/7.8/5.5 stl2.3 blk0.2 to3.4
+  vs top-quarter opp: 6g 20.0p TS59 3P10-21 | others: 4g 20.0p TS66 3P3-11 | last5 17.4p | best: Nov 2 @ UCLA 38p 10r 1a 12-20 FG 2-6 3P
+  prior: 2025-26 (Fr.): 10.4 PPG, 4.3 RPG, 2.3 APG, 49.2 FG%, 31.7 3P% (33 of 104), 72.3 FT%. Guarded the opponent's best scorer. | outlook: ESPN: one of the Big 12's best defenders. Zona Zealots: part of another elite Arizona defense with Holt and Krivas. | depth: Starting forward, likely the full-time PF with Peat gone.
+#5 Motiejus Krivas | Sr C 7'2" 260lb age22.6 | cons 8.0 {'ESPN': 6, 'BR': 6, 'FS': 5, 'CBS': 6, 'NDR': 9, 'TK': 9, 'HO': 19, 'SV': 5, 'TPM': 7}
+  pct(bigs): top Scoring 100, True shooting % 100, Rebounding 92, Getting to the line 90 | low Steals 44, 3-point volume 27, Turnovers 3 | 3PAr7.1 FTr88.2 ATO1.03 p36 26.6/13.2/3.6 stl1.1 blk3.5 to3.5
+  vs top-quarter opp: 7g 20.7p TS73 3P1-4 | others: 6g 22.0p TS85 3P3-5 | last5 24.2p | best: Dec 21 vs Northern Illinois 31p 13r 3a 6-7 FG 0-0 3P
+  prior: 2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on. | outlook: Arizona Desert Swarm: anchor of the No. 2 KenPom defense on a Final Four team. | depth: Starting C, senior. Only returning big with Awaka and Peat gone.
+#6 Alijah Arenas | So SG 6'6" 200lb age20.3 | cons 10.9 {'ESPN': 9, 'BR': 5, 'FS': 10, 'CBS': 12, 'NDR': 7, 'TK': 10, 'SV': 10, 'TPM': 24}
+  pct(guards): top Getting to the line 90, Scoring 86, Blocks 86, 3-point % 80 | low 3-point volume 19, Assist to turnover 13, Passing 9 | 3PAr31.2 FTr56.2 ATO1.22 p36 23.2/4.0/2.5 stl1.4 blk0.6 to2.0
+  vs top-quarter opp: 6g 22.2p TS58 3P8-27 | others: 7g 18.7p TS63 3P15-28 | last5 15.6p | best: Nov 15 vs Arkansas-Pine Bluff 21p 2r 6a 6-7 FG 4-5 3P
+  prior: 2025-26 (Fr.): 14.1 PPG, 2.9 RPG, 2.1 APG in 14 games after returning from a car accident and torn meniscus. Played through an ankle sprain late. | outlook: All Trojans (SI): expect a major step forward and a pivotal role in USC's tournament push. | depth: Starting SG next to Rodney Rice in what USC fans expect to be a top Big Ten back
+#7 Jason Crowe Jr. | Fr PG/SG 6'4" 190lb age18.9 | cons 22.1 {'ESPN': 33, 'BR': 27, 'NDR': 21, 'TK': 15, 'HO': 8, 'SV': 31, 'TPM': 20}
+  pct(guards): top Free throw % 86, Scoring 78, 3-point volume 57, Blocks 51 | low Rebounding 23, Assist to turnover 9, Turnovers 7 | 3PAr42.9 FTr34.8 ATO1.1 p36 21.9/3.5/3.9 stl1.5 blk0.3 to3.5
+  vs top-quarter opp: 7g 15.4p TS46 3P9-39 | others: 7g 21.7p TS69 3P20-46 | last5 13.8p | best: Nov 9 vs SIU Edwardsville 34p 2r 4a 11-16 FG 4-8 3P
+  prior: Led the 2025 Nike EYBL in scoring (23.6 PPG). California state-record 4,718 career points. McDonald's All-American co-MVP. | outlook: Moved back up to Tier A on Dec 13, as the last player in the tier. | depth: Starting PG and offensive engine. Missouri five includes Crowe, Toni Bryant, and
+#8 Bruce Branch III | Fr SF 6'7" 190lb age18.7 | cons 7.4 {'ESPN': 8, 'BR': 9, 'FS': 11, 'CBS': 8, 'NDR': 4, 'TK': 5, 'HO': 9, 'SV': 9, 'TPM': 4}
+  pct(wings): top Blocks 79, Passing 77, Rebounding 75, Getting to the line 58 | low True shooting % 11, Free throw % 7, 3-point % 6 | 3PAr40.4 FTr41.6 ATO1.12 p36 18.0/8.1/3.4 stl1.5 blk1.3 to3.1
+  vs top-quarter opp: 5g 10.8p TS42 3P4-22 | others: 9g 14.9p TS53 3P10-43 | last5 13.4p | best: Dec 15 vs Weber State 24p 7r 3a 9-15 FG 1-3 3P
+  prior: 2025 Adidas 3SSB: 15.9 PPG, 5.2 RPG, 39% 3P. Prolific Prep went 21-0 in the Grind Session with Holt. Reclassified from 2027 where he was No. 1. Age 17 | outlook: KSL Sports: elite catch-and-shoot prospect with a 7'2" wingspan, fits what has worked under Kevin Young. Hoops HQ: should get quality looks with Rob W | depth: Starting wing. Deseret News expects him to have the ball less than Dybantsa did,
+#9 Jordan Smith Jr. | Fr PG/SG 6'2" 200lb age19.8 | cons 4.1 {'ESPN': 5, 'BR': 4, 'FS': 4, 'CBS': 4, 'NDR': 6, 'TK': 4, 'HO': 3, 'SV': 4, 'TPM': 3}
+  pct(guards): top Blocks 91, Steals 86, Turnovers 77, Scoring 71 | low Free throw % 11, 3-point % 6, 3-point volume 0 | 3PAr14.6 FTr41.7 ATO2.11 p36 20.5/4.9/4.0 stl2.8 blk0.7 to1.9
+  vs top-quarter opp: 5g 18.6p TS55 3P3-12 | others: 6g 17.0p TS60 3P2-9 | last5 20.8p | best: Dec 5 vs Oral Roberts 31p 4r 2a 7-11 FG 1-2 3P
+  prior: Bahamas tour (4-0): 22 pts and 6 ast vs Bahamas. Triple-double vs Carleton (21 pts, 11 reb, 11 ast per SW Times, 20 pts per Whole Hog). 13 pts, 4 ast, | outlook: Hogs on SI: prolific scorer and lockdown defender who made a big jump as a shooter in one offseason. CBS: in contention for No. 1 overall. | depth: Starting PG. Started all four Bahamas games next to Georgia transfer Jeremiah Wi
+#10 Luigi Suigo | Fr C 7'3" 289lb age20.4 | cons 25.1 {'ESPN': 21, 'BR': 25, 'FS': 16, 'TK': 12, 'HO': 21, 'SV': 52, 'TPM': 29}
+  pct(bigs): top Blocks 83, Rebounding 76, Passing 76, Scoring 60 | low Steals 21, Turnovers 21, Getting to the line 13 | 3PAr17.1 FTr27.0 ATO1.0 p36 17.8/10.8/3.0 stl0.7 blk3.0 to3.0
+  vs top-quarter opp: 7g 10.0p TS53 3P4-13 | others: 5g 18.0p TS78 3P2-6 | last5 15.0p | best: Dec 1 @ Temple 32p 9r 1a 12-14 FG 2-2 3P
+  prior: 2025-26 (Mega Superbet, Serbia/ABA League): 7.9 PPG, 5.1 RPG, 0.7 APG in 26 games. Measured 7'3" barefoot, 289 lbs. 18 made threes. 3 games with Italy | outlook: The Villanovan / Willard: 'exceptional skill, length, and feel for the game.' Philadelphia Inquirer: signing is significant for Villanova's top-25 out | depth: Projected starting C. CBS leaves him out of Villanova's reserves.
+#11 Stefan Joksimovic | Intl PG/SF 6'7" ?lb age18.6 | cons 6.1 {'ESPN': 3, 'BR': 7, 'FS': 8, 'CBS': 5, 'NDR': 5, 'TK': 6, 'HO': 5, 'SV': 7, 'TPM': 9}
+  prior: 2026 U18 EuroBasket MVP: tournament-best 23.1 PPG, 6.7 RPG, 3.7 APG over 7 games, Slovenia's first title. Also Eurocamp MVP. 2026-27 so far: youngest  | outlook: Scouting coverage (They Got Next, ESPN): big guard with creativity and pace, early comparisons to Doncic are premature. Pro minutes are the swing. Dat | depth: Deep end of the Baskonia rotation. Guards and wings ahead of him: Howard, Lawson
+#12 Braylon Mullins | So SG 6'6" 196lb age21.2 | cons 15.9 {'ESPN': 17, 'BR': 12, 'FS': 17, 'CBS': 14, 'NDR': 20, 'TK': 17, 'HO': 17, 'SV': 13, 'TPM': 16}
+  pct(guards): top Blocks 94, 3-point volume 91, Free throw % 79, Scoring 77 | low Assist to turnover 20, Steals 17, Passing 16 | 3PAr65.2 FTr37.2 ATO1.45 p36 21.5/3.9/2.8 stl1.1 blk0.8 to1.9
+  vs top-quarter opp: 7g 17.6p TS55 3P21-64 | others: 6g 17.2p TS66 3P18-43 | last5 17.0p | best: Dec 8 vs Mississippi Valley State 19p 6r 5a 6-10 FG 4-8 3P
+  prior: 2025-26 (Fr.): 12.0 PPG, 3.5 RPG, 1.4 APG, 2.2 3PM per game, 42 FG%, 33 3P%, 28+ mpg. Starter on the national runner-up. | outlook: CT Insider: Big East preseason Player of the Year contender. Yahoo/Hartford Courant: Demary and Mullins will eat most of the minutes at the one and tw | depth: Starting SG next to PG Silas Demary Jr. UConn five (RotoWire): Demary, Mullins, 
+#13 Colben Landrew | Fr SG/SF 6'6" 235lb age19.3 | cons 13.6 {'ESPN': 10, 'FS': 14, 'CBS': 17, 'NDR': 12, 'TK': 13, 'HO': 10, 'SV': 25, 'TPM': 8}
+  pct(wings): top Rebounding 86, Steals 86, Blocks 74, Free throw % 73 | low Scoring 28, True shooting % 23, 3-point % 21 | 3PAr39.0 FTr37.4 ATO1.17 p36 14.1/8.8/2.4 stl2.2 blk1.0 to2.1
+  vs top-quarter opp: 7g 12.1p TS53 3P10-30 | others: 6g 12.0p TS58 3P3-18 | last5 15.0p | best: Dec 12 vs Kansas 28p 9r 1a 10-16 FG 5-9 3P
+  prior: HS senior (Wheeler, GA state champs): 23.9 PPG, 6.5 RPG, 3.2 APG, 1.8 SPG. Georgia Gatorade POY, Mr. Georgia Basketball. 29 pts in state final. U18 Am | outlook: CT Insider: will vie for starter minutes right away, like Mullins and Liam McNeeley did. RotoWire: freshmen development decides UConn's ceiling. | depth: Sixth man for now. CBS: Jayden Ross's job to lose at the 3, so Landrew has to ma
+#14 Amari Allen | So SF 6'6" 206lb age21.4 | cons 12.3 {'ESPN': 13, 'BR': 14, 'FS': 18, 'CBS': 10, 'NDR': 14, 'TK': 8, 'HO': 13, 'SV': 11, 'TPM': 10}
+  pct(wings): top Passing 100, Assist to turnover 96, Getting to the line 89, Free throw % 87 | low Turnovers 35, Blocks 32, Steals 19 | 3PAr48.1 FTr67.9 ATO2.76 p36 19.2/7.3/6.3 stl1.0 blk0.5 to2.3
+  vs top-quarter opp: 7g 17.3p TS59 3P12-33 | others: 6g 15.2p TS68 3P12-30 | last5 19.0p | best: Nov 13 vs Seton Hall 24p 3r 5a 6-10 FG 3-4 3P
+  prior: 2025-26 (Fr.): 11.4 PPG, 6.9 RPG, 3.1 APG on a Sweet 16 team. | outlook: Bama Hammer: he and Holloway are the two best players on the team, and Allen will spend a lot more time on the ball. | depth: Starting backcourt next to Aden Holloway (if cleared). Likely Alabama's primary 
+#15 Andrej Stojakovic | Sr SF 6'7" ?lb age22.9 | cons 29.6 {'ESPN': 44, 'BR': 37, 'CBS': 20, 'NDR': 15, 'TK': 22, 'SV': 16, 'TPM': 53}
+  pct(wings): top Scoring 100, Getting to the line 96, Passing 93, Assist to turnover 86 | low 3-point % 40, 3-point volume 16, Steals 0 | 3PAr21.2 FTr72.2 ATO2.11 p36 30.7/7.2/4.5 stl0.5 blk0.8 to2.1
+  vs top-quarter opp: 5g 27.0p TS71 3P5-14 | others: 6g 20.8p TS60 3P5-18 | last5 23.8p | best: Nov 17 @ Duke 46p 6r 1a 14-21 FG 2-3 3P
+  prior: 2025-26 (Illinois): 13.5 PPG, 4.5 RPG, 1.0 APG, 57.8 TS%, 25.0 USG%, 6.4 BPM (Tankathon). | outlook: Illinois coverage frames him as a co-lead scorer until Mirkovic returns. | depth: Starter. CBS (Sept 2026) says Mirkovic's foot injury opened the door for Stojako
+#16 Tim Ibukunoluwa | Fr SF/PF 6'8" 215lb age19.4 | cons 18.5 {'BR': 20, 'NDR': 17}
+  pct(wings): top Rebounding 100, Scoring 91, Blocks 89, Getting to the line 74 | low Assist to turnover 12, Steals 11, Turnovers 11 | 3PAr20.4 FTr50.0 ATO0.86 p36 24.0/11.4/2.9 stl0.8 blk1.7 to3.3
+  vs top-quarter opp: 2g 24.0p TS68 3P6-9 | others: 12g 21.1p TS62 3P9-31 | last5 13.6p | best: Nov 21 @ Bucknell 34p 15r 6a 14-22 FG 1-4 3P
+  prior: Freshman. First college season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#17 Brandon McCoy | Fr PG/SG 6'5" 200lb age19.6 | cons 23.5 {'ESPN': 29, 'BR': 23, 'CBS': 24, 'HO': 15, 'SV': 20, 'TPM': 30}
+  prior: HS junior: 16.5 PPG, 5.9 RPG. Transferred to Sierra Canyon for his senior year. Senior season line not pulled. No 2026-27 stats coming (torn ACL). | outlook: Hoops HQ: would have made their top 10 freshmen list before the injury. Likely a 2028 draft prospect now. | depth: Out for the season. The knee injury happened on Michigan's international tour (C
+#18 Thomas Haugh | Sr SF/PF 6'9" 215lb age24.0 | cons 14.4 {'ESPN': 11, 'BR': 13, 'FS': 19, 'CBS': 11, 'NDR': 10, 'TK': 14, 'HO': 22, 'SV': 12, 'TPM': 18}
+  pct(wings): top 3-point % 90, Assist to turnover 79, True shooting % 75, Turnovers 72 | low Blocks 40, Scoring 39, Steals 11 | 3PAr45.1 FTr48.4 ATO1.72 p36 16.1/7.6/2.6 stl0.8 blk0.7 to1.5
+  vs top-quarter opp: 7g 16.0p TS68 3P16-36 | others: 6g 13.3p TS61 3P8-19 | last5 10.6p | best: Nov 10 @ Florida State 21p 10r 0a 4-8 FG 3-6 3P
+  prior: 2025-26 (Jr.): 17.1 PPG, 6.1 RPG, 2.1 APG, 46.0 FG%, 32.6 3P%. Third-team AP All-American. | outlook: Gators Wire / Salerno: No. 1 retention in the country, 'the ultimate Swiss Army knife', would have been a top-20 pick. | depth: Starting SF in Florida's returning frontcourt with Condon and Chinyelu. Boogie F
+#19 Billy Richmond III | Jr SG/SF 6'6" ?lb age21.2 | cons 24.9 {'ESPN': 18, 'BR': 15, 'FS': 25, 'CBS': 15, 'NDR': 35, 'TK': 29, 'HO': 56, 'SV': 14, 'TPM': 17}
+  pct(wings): top Assist to turnover 89, Passing 88, Blocks 79, Steals 77 | low Getting to the line 23, 3-point volume 21, Rebounding 18 | 3PAr24.3 FTr25.7 ATO2.25 p36 17.6/5.8/4.0 stl2.0 blk1.3 to1.8
+  vs top-quarter opp: 5g 16.2p TS59 3P5-16 | others: 8g 14.5p TS66 3P8-18 | last5 14.2p | best: Nov 13 vs Central Arkansas 21p 9r 4a 8-12 FG 3-3 3P
+  prior: Bahamas: 16 pts and 6 ast in the opener, 13 pts vs Toros. 2025-26 (So.): 11.2 PPG, 4.3 RPG, 2.0 APG, 56.3 FG%, 25.9 3P%. | outlook: CBS: one of the best defenders and athletes in the sport. The jumper is his swing skill and could make him a first-rounder. | depth: Starting SF, about 30 mpg. Most experienced returner. Plays 1 through 4.
+#20 Tounde Yessoufou | So SG/SF 6'5.25" 220lb age21.1 | cons 23.6 {'ESPN': 20, 'BR': 26, 'FS': 13, 'CBS': 26, 'NDR': 33, 'TK': 19, 'HO': 37, 'SV': 17, 'TPM': 21}
+  pct(wings): top Steals 98, Blocks 86, Turnovers 86, Free throw % 71 | low Getting to the line 35, True shooting % 26, Passing 23 | 3PAr45.3 FTr32.7 ATO1.36 p36 18.7/7.8/1.9 stl3.8 blk1.4 to1.4
+  vs top-quarter opp: 8g 12.9p TS48 3P8-40 | others: 6g 14.3p TS66 3P13-28 | last5 10.4p | best: Nov 27 vs Iowa State 23p 8r 4a 7-15 FG 3-9 3P
+  prior: 2025-26 (Fr., Baylor): 17.8 PPG, 5.9 RPG, 1.6 APG, 2.0 SPG, 46.5 FG%, 29.3 3P%, 74.6 FT%. All-Big 12 honorable mention. | outlook: Rumble In The Garden: 'athletic scoring dynamo' who was projected as an early second-rounder. The jumper decides his range. | depth: Expected starter at St. John's with Ian Jackson, Ruben Prey, Quinn Ellis, and Do
+#21 David Mirkovic | So PF 6'9" ?lb age21.5 | cons 23.1 {'ESPN': 25, 'BR': 31, 'FS': 22, 'CBS': 16, 'NDR': 19, 'TK': 30, 'SV': 15, 'TPM': 27}
+  pct(bigs): top Assist to turnover 100, Passing 98, 3-point volume 86, Scoring 83 | low Getting to the line 10, Rebounding 5, Blocks 3 | 3PAr42.9 FTr25.7 ATO3.5 p36 20.5/6.3/5.9 stl0.8 blk0.4 to1.7
+  vs top-quarter opp: 2g 9.0p TS51 3P2-6 | others: 2g 15.5p TS73 3P4-9 | last5 12.2p | best: Dec 12 vs Penn State 18p 6r 2a 7-10 FG 3-5 3P
+  prior: 2025-26 (Fr.): 13.3 PPG, 8.0 RPG, 2.6 APG, 48.4 FG%, 37.5 3P%, 75.7 FT% in 29.4 mpg, 37 games on a Final Four team. | outlook: CBS: on their preseason All-American ballot, 16/9/3-4 in the range of outcomes, offense built around him like Duke with Boozer. | depth: Recovering from left-foot surgery and a Nov 1 appendectomy. No timeline. Illinoi
+#22 Daniel Jacobsen | Jr C 7'3" ?lb age21.2 | cons 50.3 {'ESPN': 74, 'FS': 23, 'NDR': 18, 'TK': 57, 'SV': 81, 'TPM': 49}
+  pct(bigs): top Assist to turnover 90, True shooting % 87, Turnovers 87, Getting to the line 81 | low 3-point volume 30, Rebounding 19, Steals 3 | 3PAr7.7 FTr65.4 ATO1.78 p36 17.3/7.8/2.9 stl0.4 blk2.0 to1.6
+  vs top-quarter opp: 7g 11.7p TS78 3P0-2 | others: 7g 16.0p TS69 3P1-6 | last5 11.8p | best: Nov 6 vs Valparaiso 28p 10r 2a 9-13 FG 0-0 3P
+  prior: 2025-26 (Purdue): 5.5 PPG, 3.0 RPG, 1.2 BPG. Per 36: 15.3 PTS, 8.4 REB, 3.4 BLK. 65.8 TS% (Tankathon). | outlook: Moved to the end of Tier B on Dec 12. Size, touch and passing at seven-foot-three are rare. Health is the question. | depth: Possible starting C. CBS says Painter may start him in a bigger lineup to be ser
+#23 Hugo Yimga-Moukouri | Intl SF/PF 6'8" 219lb age19.0 | cons 23.5 {'ESPN': 41, 'BR': 28, 'CBS': 27, 'NDR': 11, 'TK': 18, 'HO': 7, 'SV': 28, 'TPM': 28}
+  prior: 2026-27 Betclic Elite J1 (Sept 26) vs Pau: 13 pts, 4 reb in a 78-64 win, 13 of them in the first half. 2026 U18 EuroBasket: led France with 17.3 PPG,  | outlook: Nanterre92.com: 'Hugo Yimga-Moukouri, auteur de 13 points, se distingue dans ce premier acte.' L'Equipe singled him out behind Castaneda in the opener | depth: Rotation forward with an expanded role expected at Nanterre (B/R). Played a key 
+#24 Caleb Gaskins | Fr SF/PF 6'8" 219lb age18.9 | cons 28.0 {'ESPN': 19, 'BR': 24, 'HO': 11, 'SV': 40, 'TPM': 46}
+  pct(wings): top Rebounding 75, 3-point % 75, Assist to turnover 67, Turnovers 65 | low Getting to the line 14, Steals 11, Blocks 9 | 3PAr44.9 FTr23.5 ATO1.54 p36 16.1/8.1/2.6 stl0.8 blk0.3 to1.7
+  vs top-quarter opp: 4g 7.2p TS50 3P3-8 | others: 8g 12.0p TS61 3P15-36 | last5 9.0p | best: Nov 20 vs Manhattan 13p 8r 6a 4-12 FG 0-4 3P
+  prior: HS senior (Columbus, FL, 5th straight state title): 23.2 PPG, 9.8 RPG, 3.1 APG, 1.1 SPG, Florida Mr. Basketball. 2025 EYBL (Nightrydas): 15.7 PPG, 7.3 | outlook: Busting Brackets: one of several young weapons in a Miami build fans expect to make a tournament run. Canes Warning: can quickly outgrow his early 202 | depth: Top reserve for now (CBS). Wins the starting 4 if Malik Reneau does not get a fi
+#25 Michael Ruzic | Fr C 7'0" 235lb age19.5 | cons 38.1 {'ESPN': 23, 'FS': 15, 'CBS': 23, 'NDR': 43, 'TK': 23, 'SV': 47, 'TPM': 93}
+  pct(bigs): top True shooting % 97, Rebounding 78, Scoring 73, 3-point % 73 | low 3-point volume 57, Passing 54, Steals 3 | 3PAr24.1 FTr57.8 ATO1.12 p36 18.8/11.0/2.2 stl0.4 blk2.5 to1.9
+  vs top-quarter opp: 6g 11.2p TS69 3P4-9 | others: 7g 12.9p TS81 3P4-11 | last5 10.2p | best: Nov 21 vs Queens University 15p 6r 1a 4-4 FG 1-1 3P
+  prior: Freshman. First college season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Comes off the bench.
+#26 Matas Vokietaitis | Jr C 7'0" ?lb age22.6 | cons 37.5 {'ESPN': 45, 'BR': 40, 'CBS': 18, 'NDR': 28, 'TK': 50, 'HO': 49, 'SV': 22, 'TPM': 48}
+  pct(bigs): top Scoring 98, Getting to the line 97, Rebounding 87, True shooting % 78 | low Passing 16, 3-point volume 13, Assist to turnover 8 | 3PAr0.8 FTr102.5 ATO0.42 p36 26.2/12.7/1.2 stl1.2 blk1.2 to2.8
+  vs top-quarter opp: 5g 20.0p TS67 3P0-1 | others: 8g 18.4p TS72 3P0-0 | last5 17.8p | best: Nov 27 @ Saint Mary's 29p 11r 2a 6-9 FG 0-0 3P
+  prior: 2025-26 (So., Texas): 15.6 PPG, 7.1 RPG. | outlook: RotoWire: terrific sophomore season, forms a 1-2 frontcourt punch with TCU transfer David Punch. | depth: Starting C for Texas, the one key returner. Five-star Marcus Spears Jr. backs up
+#27 Ethan Brown | Fr SG/PG 6'4" 185lb age19.6 | cons 56.0 {'SV': 21, 'TPM': 91}
+  pct(guards): top True shooting % 100, 3-point % 99, 3-point volume 97, Assist to turnover 96 | low Scoring 23, Blocks 0, Getting to the line 0 | 3PAr71.9 FTr6.7 ATO4.36 p36 15.6/7.0/5.5 stl2.0 blk0.0 to1.3
+  vs top-quarter opp: 5g 9.2p TS54 3P10-27 | others: 7g 12.7p TS90 3P22-37 | last5 10.0p | best: Nov 20 vs Eastern Illinois 26p 4r 3a 9-13 FG 7-11 3P
+  prior: 2025-26 (Rolla HS, Mo.): 24.0 PPG as a senior. Three-star recruit, On3 No. 197 nationally. | outlook: Not on any outlet board yet. Illinois on SI and The Ticket have covered his start. | depth: Starting guard for Illinois. One of the team's best passers and rarely turns it 
+#28 Davion Thompson | Fr PG 6'2" ?lb ageNone | cons 30.0 {'ESPN': 30}
+  pct(guards): top Assist to turnover 97, 3-point % 93, Passing 91, Turnovers 87 | low Getting to the line 10, Rebounding 7, Free throw % 0 | 3PAr57.0 FTr20.6 ATO4.56 p36 14.3/2.9/7.7 stl1.1 blk0.2 to1.7
+  vs top-quarter opp: 5g 10.8p TS61 3P10-21 | others: 8g 12.1p TS67 3P18-40 | last5 11.4p | best: Dec 13 vs UT Arlington 20p 3r 5a 8-11 FG 3-5 3P
+  prior: Reclassified from the 2027 high school class. 247Sports composite No. 22 in 2027, No. 5 point guard. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Rotation point guard behind Smith Jr. and Richmond.
+#29 Matt Able | So SG 6'5" ?lb age20.0 | cons 52.0 {'ESPN': 70, 'NDR': 54, 'TK': 42, 'HO': 31, 'SV': 64, 'TPM': 51}
+  pct(guards): top Turnovers 93, 3-point volume 87, Assist to turnover 72, 3-point % 61 | low Steals 17, Blocks 17, Rebounding 7 | 3PAr61.0 FTr28.5 ATO2.62 p36 16.3/2.9/3.4 stl1.1 blk0.1 to1.3
+  vs top-quarter opp: 6g 12.7p TS54 3P15-36 | others: 7g 12.4p TS64 3P14-39 | last5 12.8p | best: Dec 15 @ NC State 28p 4r 0a 7-15 FG 5-7 3P
+  prior: 2025-26 (Fr., NC State): 8.8 PPG, 3.4 RPG in about 21 mpg, 34 games off the bench. | outlook: CBS: might be UNC's best NBA prospect and could crack the first round with a breakout. Tar Heel fan sites have him starting. | depth: Starting SG for UNC under new coach Michael Malone. Five: Terrence Brown, Able, 
+#30 Brady Koehler | So PF/C 6'10" 220lb age20.4 | cons 37.0 {'ESPN': 22, 'FS': 29, 'CBS': 21, 'SV': 29, 'TPM': 84}
+  pct(bigs): top 3-point % 92, 3-point volume 92, Assist to turnover 81, Free throw % 75 | low True shooting % 48, Steals 38, Rebounding 29 | 3PAr50.8 FTr58.6 ATO1.48 p36 17.7/8.5/2.9 stl1.0 blk1.9 to2.0
+  vs top-quarter opp: 7g 15.4p TS60 3P15-34 | others: 7g 13.7p TS67 3P14-31 | last5 10.8p | best: Nov 18 vs Rutgers 27p 8r 5a 8-11 FG 4-4 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#31 Malachi Moreno | So C 7'0.25" 243lb age20.7 | cons 19.6 {'ESPN': 16, 'BR': 29, 'FS': 9, 'CBS': 13, 'NDR': 22, 'TK': 24, 'HO': 29, 'SV': 19, 'TPM': 15}
+  pct(bigs): top Passing 90, Rebounding 84, Assist to turnover 83, Scoring 78 | low Free throw % 47, Turnovers 32, 3-point volume 14 | 3PAr0.9 FTr60.7 ATO1.5 p36 20.0/12.0/4.0 stl1.3 blk2.4 to2.7
+  vs top-quarter opp: 5g 16.8p TS72 3P0-1 | others: 7g 16.0p TS67 3P0-0 | last5 20.6p | best: Dec 19 @ North Carolina 31p 13r 4a 11-14 FG 0-0 3P
+  prior: 2025-26 (Fr.): 7.8 PPG, 6.3 RPG, 1.8 APG, 1.5 BPG, 58.2 FG%. Team leader in rebounds and blocks. | outlook: NBA Draft Room: rising fast with size, mobility, and quickly developing ball skills. A Sea of Blue: locked in at center. | depth: Starting C for Kentucky in every fan projection (A Sea of Blue, Kentucky On SI).
+#32 Toni Bryant | Fr PF/C 6'10" 215lb age19.4 | cons 35.8 {'ESPN': 37, 'BR': 19, 'FS': 20, 'SV': 23, 'TPM': 80}
+  pct(bigs): top Turnovers 94, True shooting % 89, Free throw % 88, Blocks 84 | low Scoring 27, Getting to the line 19, Rebounding 2 | 3PAr35.6 FTr31.1 ATO1.45 p36 14.7/6.0/1.6 stl0.8 blk3.1 to1.1
+  vs top-quarter opp: 7g 8.3p TS67 3P3-13 | others: 7g 13.0p TS77 3P7-19 | last5 10.2p | best: Nov 9 vs SIU Edwardsville 18p 7r 3a 6-8 FG 2-2 3P
+  prior: Freshman. First college season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#33 Christian Collins | Fr SF 6'8" 200lb age19.8 | cons 27.0 {'ESPN': 15, 'BR': 11, 'NDR': 34, 'TK': 32, 'TPM': 43}
+  pct(wings): top 3-point % 98, Getting to the line 79, Blocks 77, Rebounding 67 | low Free throw % 25, Assist to turnover 23, Scoring 21 | 3PAr42.6 FTr54.1 ATO0.93 p36 13.6/7.8/2.1 stl1.1 blk1.1 to2.2
+  vs top-quarter opp: 4g 9.2p TS60 3P5-9 | others: 7g 7.0p TS55 3P7-17 | last5 10.4p | best: Dec 2 vs Washington 16p 10r 1a 4-8 FG 3-3 3P
+  prior: HS senior (St. John Bosco): 26.1 PPG, 9.6 RPG, 3.5 APG. 7'1" wingspan. | outlook: Hoops HQ / Musselman: 'a true positionless basketball fit', relentless defender who played a lot of four in high school. | depth: Reserve forward. Jacob Cofie's return and minutes for Arenas and KJ Lewis squeez
+#34 Asim Djulovic | Fr SF/PF 6'8" 220lb age19.5 | cons 89.0 {'SV': 89}
+  pct(wings): top 3-point % 100, True shooting % 79, Assist to turnover 75, Turnovers 70 | low Rebounding 25, Getting to the line 12, Steals 0 | 3PAr46.9 FTr23.1 ATO1.71 p36 19.4/6.2/2.7 stl0.5 blk0.9 to1.6
+  vs top-quarter opp: 6g 10.5p TS47 3P12-29 | others: 8g 18.5p TS78 3P25-40 | last5 9.6p | best: Nov 19 vs Northeastern 28p 10r 2a 10-14 FG 5-6 3P
+  prior: Freshman. First college season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#35 Stefan Vaaks | So SG/SF 6'7" ?lb age22.1 | cons 44.6 {'ESPN': 46, 'BR': 30, 'TK': 43, 'SV': 49, 'TPM': 55}
+  pct(wings): top Scoring 96, 3-point volume 89, Passing 82, 3-point % 79 | low Steals 16, Blocks 9, Getting to the line 5 | 3PAr63.0 FTr19.2 ATO1.38 p36 25.2/6.6/3.7 stl0.9 blk0.3 to2.7
+  vs top-quarter opp: 5g 14.8p TS53 3P17-46 | others: 7g 17.7p TS70 3P21-46 | last5 19.8p | best: Nov 20 vs Eastern Illinois 20p 11r 9a 7-13 FG 4-8 3P
+  prior: 2025-26 (Providence): about 15 PPG, 3.2 APG, 250+ three-point attempts. Top-five 3-point shooter per Andy Katz. | outlook: CBS: Underwood called him the most talented player in the portal. Defense was a 'disaster' at Providence and he takes too few shots at the rim. | depth: Starting guard for Illinois (PG in CBS projection, SG per Rothstein).
+#36 Jordan Scott | So SF 6'7" ?lb age20.4 | cons 24.0 {'ESPN': 14, 'BR': 18, 'FS': 12, 'CBS': 19, 'SV': 18, 'TPM': 63}
+  pct(wings): top Turnovers 96, Blocks 95, Assist to turnover 91, 3-point % 85 | low Rebounding 35, Scoring 32, Getting to the line 18 | 3PAr56.2 FTr24.0 ATO2.36 p36 15.0/6.7/2.9 stl1.5 blk1.9 to1.2
+  vs top-quarter opp: 5g 8.2p TS58 3P8-17 | others: 7g 13.6p TS67 3P15-37 | last5 13.6p | best: Dec 12 vs Merrimack 20p 3r 1a 7-8 FG 2-3 3P
+  prior:  | outlook: Michigan State on SI graded his Duke game A+ for shot-blocking. | depth: Starter at the 3/4 for Tom Izzo. Fears runs the offense, Scott is the defensive 
+#37 Pryce Sandfort | Sr SF 6'7" 215lb age23.0 | cons 36.3 {'ESPN': 43, 'BR': 42, 'FS': 21, 'CBS': 22, 'NDR': 47, 'TK': 49, 'HO': 40, 'SV': 32, 'TPM': 31}
+  pct(wings): top Free throw % 100, 3-point volume 98, Assist to turnover 93, Turnovers 86 | low Blocks 19, Getting to the line 19, Rebounding 11 | 3PAr68.8 FTr24.3 ATO2.38 p36 21.3/5.5/3.3 stl1.7 blk0.4 to1.4
+  vs top-quarter opp: 6g 19.0p TS64 3P18-48 | others: 7g 18.4p TS63 3P28-71 | last5 16.8p | best: Nov 7 vs Providence 25p 1r 4a 9-14 FG 3-8 3P
+  prior: 2025-26 (Jr.): 18.1 PPG, 4.9 RPG, 2.0 APG, 47.7 FG%, 41.6 3P%, started all 35. 129 threes (3rd nationally, 2nd most in Big Ten history). All-Big Ten f | outlook: Huskers athletics: one of the most prolific shooting seasons in school history. B/R: one of the nation's top shooters with NBA wing size. | depth: Returning starting wing for Nebraska.
+#38 Tyler Tanner | Jr PG 6'0" 167lb age21.4 | cons 24.0 {'ESPN': 38, 'FS': 24, 'TK': 26, 'HO': 12, 'SV': 33, 'TPM': 11}
+  pct(guards): top Assist to turnover 100, Turnovers 100, Steals 99, Rebounding 74 | low Free throw % 36, 3-point % 35, 3-point volume 28 | 3PAr33.3 FTr43.6 ATO5.33 p36 20.8/5.7/4.2 stl3.5 blk0.2 to0.8
+  vs top-quarter opp: 5g 17.0p TS56 3P7-20 | others: 8g 18.8p TS68 3P11-32 | last5 17.8p | best: Dec 12 vs West Georgia 21p 4r 6a 6-10 FG 4-5 3P
+  prior: 2025-26 (So.): 19.5 PPG, 5.1 APG, 3.6 RPG, 2.4 SPG, 48.5 FG%, 36.8 3P%, 85.3 FT% in 33.5 mpg. Vanderbilt single-season records for assists (184) and s | outlook: Vanderbilt athletics: only player in the country at 19/5/2 last season. B/R: a face of college basketball, but size (6-0, 181) still worries NBA teams | depth: Returning starting PG and the face of Vanderbilt.
+#39 Najai Hines | So C 6'11" 278lb age20.2 | cons 30.5 {'ESPN': 42, 'TPM': 19}
+  pct(bigs): top True shooting % 92, Free throw % 87, Blocks 78, Getting to the line 75 | low Steals 44, Passing 43, 3-point volume 0 | 3PAr0.0 FTr61.7 ATO1.0 p36 17.1/9.3/1.8 stl1.1 blk2.8 to1.8
+  vs top-quarter opp: 7g 10.9p TS71 3P0-0 | others: 6g 12.5p TS76 3P0-0 | last5 10.8p | best: Dec 23 vs Georgetown 23p 7r 1a 9-10 FG 0-0 3P
+  prior: 2025-26 (Fr., Seton Hall): 6.5 PPG, 5.5 RPG, 2.2 BPG in limited minutes. 16.3 BLK%, 15.3 OREB%. | outlook: RotoWire: most interesting piece on the roster, upside is high given how Hurley develops bigs. | depth: Starting C, replacing Tarris Reed Jr. UConn still hunting a second rotation cent
+#40 Jeremy Fears Jr. | Jr PG 6'2" ?lb age22.0 | cons 39.0 {'ESPN': 39, 'BR': 53, 'FS': 28, 'CBS': 28, 'NDR': 58, 'TK': 40, 'SV': 26, 'TPM': 40}
+  pct(guards): top Passing 100, Getting to the line 100, Assist to turnover 94, True shooting % 91 | low 3-point volume 33, Turnovers 22, Rebounding 14 | 3PAr34.7 FTr114.9 ATO3.94 p36 19.8/3.2/11.3 stl1.7 blk0.3 to2.9
+  vs top-quarter opp: 5g 16.2p TS64 3P3-9 | others: 8g 16.5p TS74 3P11-26 | last5 16.0p | best: Nov 13 vs Northern Iowa 24p 0r 9a 6-7 FG 4-5 3P
+  prior: 2025-26 (R-So.): 15.2 PPG, 9.4 APG (No. 1 in the country), 2.4 RPG, 43.1 FG%, 32.1 3P%, 88.5 FT% in 32.4 mpg. AP second-team All-American, All-Big Ten | outlook: Fox Sports: could average a double-double if healthy. Your translation audit still applies: assist volume for a 6-2 below-average finisher is system-d | depth: Returning starting PG and captain at Michigan State.
+#41 Mercy Miller | Jr SG 6'4" 200lb age21.8 | cons 34.7 {'ESPN': 55, 'BR': 22, 'SV': 27}
+  pct(guards): top True shooting % 88, 3-point % 83, Turnovers 77, Rebounding 75 | low Blocks 51, Assist to turnover 36, Passing 29 | 3PAr42.9 FTr41.3 ATO1.84 p36 20.2/5.8/3.5 stl2.3 blk0.3 to1.9
+  vs top-quarter opp: 8g 14.2p TS62 3P11-29 | others: 5g 17.2p TS76 3P12-25 | last5 15.8p | best: Dec 5 vs Texas State 36p 10r 2a 12-19 FG 5-8 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#42 Adonis Ratliff | Fr PF/C 6'11" ?lb age19.4 | cons 39.2 {'ESPN': 31, 'FS': 27, 'NDR': 27, 'TPM': 72}
+  pct(bigs): top 3-point volume 97, Steals 95, Blocks 67, Free throw % 65 | low Assist to turnover 49, Rebounding 37, True shooting % 19 | 3PAr59.8 FTr46.7 ATO1.0 p36 17.6/8.8/2.1 stl2.1 blk2.3 to2.1
+  vs top-quarter opp: 6g 6.2p TS49 3P4-16 | others: 8g 11.4p TS62 3P16-39 | last5 8.8p | best: Nov 2 vs Milwaukee 25p 6r 3a 7-10 FG 5-7 3P
+  prior: Freshman. First college season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#43 Miles Sadler | Fr PG 6'0" 170lb age20.0 | cons 37.2 {'ESPN': 52, 'HO': 35, 'SV': 30, 'TPM': 32}
+  pct(guards): top Steals 94, Passing 88, Scoring 84, Free throw % 68 | low 3-point % 7, Turnovers 1, Blocks 0 | 3PAr40.7 FTr38.2 ATO1.73 p36 22.8/3.2/7.4 stl3.2 blk0.0 to4.3
+  vs top-quarter opp: 7g 20.6p TS52 3P11-47 | others: 7g 16.6p TS57 3P9-36 | last5 20.2p | best: Dec 21 vs South Carolina State 27p 7r 7a 8-12 FG 0-1 3P
+  prior: HS senior (Bella Vista Prep, AZ, Chipotle Nationals champs): 24.9 PPG, 6.1 RPG, 3.9 APG, 2.7 SPG. EYBL Scholastic POY: 18.5 PPG, 5.7 APG, 3.0 RPG, 2.1 | outlook: WV Sports Now and WVNews call him the biggest recruiting win of the Hodge era. | depth: Starting PG and the highest-rated recruit in West Virginia history. The offense 
+#44 William Berg | Sr C 7'2" ?lb age23.1 | cons 91.0 {'ESPN': 100, 'SV': 82}
+  pct(bigs): top Rebounding 100, Free throw % 100, Scoring 94, True shooting % 81 | low Steals 21, Passing 10, Assist to turnover 6 | 3PAr11.7 FTr49.5 ATO0.38 p36 23.8/16.4/1.1 stl0.7 blk2.1 to2.8
+  vs top-quarter opp: 4g 16.8p TS66 3P3-6 | others: 6g 18.3p TS73 3P3-6 | last5 16.4p | best: Nov 4 vs Cal State Northridge 26p 16r 0a 11-16 FG 0-0 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#45 Silas Demary Jr. | Sr PG 6'5" 190lb age22.9 | cons 63.8 {'ESPN': 80, 'BR': 46, 'SV': 50, 'TPM': 79}
+  pct(guards): top Assist to turnover 91, Passing 87, Blocks 86, Steals 78 | low Rebounding 38, Free throw % 27, True shooting % 20 | 3PAr37.8 FTr37.8 ATO3.5 p36 17.1/4.0/7.2 stl2.5 blk0.6 to2.1
+  vs top-quarter opp: 7g 17.6p TS53 3P11-30 | others: 5g 12.0p TS60 3P9-24 | last5 15.8p | best: Nov 25 vs Duke 25p 3r 4a 9-16 FG 5-9 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#46 Patrick Ngongba II | Jr C 6'11" 250lb age21.4 | cons 11.2 {'ESPN': 12, 'BR': 10, 'FS': 7, 'CBS': 9, 'NDR': 24, 'TK': 11, 'HO': 16, 'SV': 6, 'TPM': 6}
+  pct(bigs): top Getting to the line 95, Passing 94, Scoring 75, Blocks 75 | low Steals 29, 3-point % 16, Turnovers 6 | 3PAr20.5 FTr92.3 ATO1.35 p36 19.5/9.7/4.5 stl0.8 blk2.7 to3.4
+  vs top-quarter opp: 4g 9.8p TS51 3P1-9 | others: 7g 16.0p TS78 3P3-7 | last5 11.6p | best: Nov 5 vs Coastal Carolina 28p 9r 2a 10-13 FG 2-3 3P
+  prior: 2025-26 (So.): 10.1 PPG, 5.8 RPG, 2.0 APG, 1.1 BPG in 21.9 mpg over 32 games. Missed late-season time with injury. | outlook: CBS: would have been a late first-rounder, lottery candidate in a weaker 2027 class. Ball Durham: one of the most impactful centers in the country. | depth: Starting C. Belmont transfer Drew Scharnowski is the backup.
+#47 Austin Goosby | Fr PG/SG 6'5" 205lb age19.6 | cons 25.9 {'ESPN': 26, 'CBS': 30, 'NDR': 37, 'TK': 28, 'HO': 14, 'SV': 24, 'TPM': 22}
+  pct(guards): top Rebounding 88, Steals 65, Passing 64, Assist to turnover 59 | low 3-point volume 14, True shooting % 6, Scoring 3 | 3PAr27.5 FTr36.2 ATO2.29 p36 9.3/6.8/5.5 stl2.2 blk0.3 to2.4
+  vs top-quarter opp: 5g 6.0p TS45 3P3-7 | others: 8g 7.9p TS53 3P5-15 | last5 9.2p | best: Dec 21 vs Prairie View A&M 13p 7r 6a 3-6 FG 1-2 3P
+  prior: HS senior (Dynamic Prep, TX): 16.2 PPG (MaxPreps). Midseason (Naismith list): 16.3 PPG, 4.5 RPG, 3.0 APG, 1.5 SPG on a 15-1 team. | outlook: RotoWire: terrific athlete with great feel, shooting development is the key. Could push to start. | depth: Key reserve to start. Texas five (RotoWire): Isaiah Johnson, Mikey Lewis, Elyjah
+#48 Braden Frager | So SF 6'7" ?lb age20.6 | cons 109.5 {'SV': 100, 'TPM': 119}
+  pct(wings): top 3-point % 96, True shooting % 95, Scoring 93, 3-point volume 86 | low Passing 11, Rebounding 4, Blocks 2 | 3PAr59.7 FTr39.6 ATO1.0 p36 24.3/4.6/1.4 stl1.7 blk0.1 to1.4
+  vs top-quarter opp: 6g 18.0p TS66 3P11-31 | others: 7g 21.6p TS76 3P30-61 | last5 26.4p | best: Dec 20 vs Fairleigh Dickinson 44p 5r 0a 15-21 FG 12-17 3P
+  prior: Redshirt sophomore (redshirted 2024-25). Stats above are his 2026-27 season. 2025-26: 11.6 PPG, 3.8 RPG in 23.3 minutes, 34.8 3P%. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#49 Maximo Adams | Fr SG/SF 6'7" 220lb age19.4 | cons 40.8 {'ESPN': 36, 'NDR': 40, 'SV': 45, 'TPM': 42}
+  pct(wings): top Rebounding 96, 3-point % 88, Turnovers 86, 3-point volume 79 | low Free throw % 11, Getting to the line 9, Steals 7 | 3PAr50.9 FTr22.7 ATO1.0 p36 15.8/10.1/1.4 stl0.7 blk0.9 to1.4
+  vs top-quarter opp: 6g 10.3p TS50 3P9-25 | others: 7g 11.0p TS66 3P15-31 | last5 11.8p | best: Dec 12 @ Georgetown 19p 8r 1a 7-9 FG 4-6 3P
+  prior: HS senior (Sierra Canyon, 30-1, CIF Open Division state champs): 16.0 PPG, 7.2 RPG. 2026 CIF Open Division Player of the Year and McDonald's All-Ameri | outlook: Yahoo: one of three UNC bench players to watch. | depth: Top reserve at F (CBS, Sept 2026).
+#50 Obinna Ekezie Jr. | Fr C 7'2" 240lb age19.1 | cons 27.2 {'ESPN': 34, 'BR': 21, 'NDR': 13, 'TK': 25, 'SV': 44, 'TPM': 26}
+  pct(bigs): top 3-point volume 87, Blocks 71, Getting to the line 44, Turnovers 32 | low Assist to turnover 2, Steals 0, True shooting % 0 | 3PAr44.7 FTr42.6 ATO0.08 p36 11.7/7.8/0.2 stl0.2 blk2.5 to2.7
+  vs top-quarter opp: 8g 2.9p TS39 3P1-12 | others: 5g 6.8p TS65 3P4-9 | last5 2.8p | best: Nov 7 vs Morehead State 20p 13r 1a 8-12 FG 3-6 3P
+  prior: HS junior (reclassified to 2026): 12.4 PPG, 7.8 RPG, 1.8 BPG, 60% FG. Basketball Without Borders Defensive MVP. | outlook: CBS (Isaac Trotter): elite weak-side rim protector with excellent shot-block timing, can be one of the ACC's top backup centers. Little offense beyond | depth: Top reserve at C behind the starters (CBS, Sept 2026).
+#51 Cameron Williams | Fr PF/C 6'11" 210lb age19.7 | cons 19.7 {'TK': 16, 'HO': 4, 'TPM': 39}
+  pct(bigs): top Blocks 98, 3-point volume 83, Rebounding 71, Turnovers 71 | low Scoring 16, True shooting % 11, Getting to the line 2 | 3PAr40.9 FTr15.9 ATO0.71 p36 13.6/10.5/1.3 stl1.3 blk4.1 to1.8
+  vs top-quarter opp: 4g 3.5p TS53 3P1-6 | others: 7g 5.6p TS58 3P5-12 | last5 6.0p | best: Dec 17 vs Grambling 14p 7r 1a 6-9 FG 1-1 3P
+  prior: 2025 Adidas 3SSB: 15.4 PPG, 7.3 RPG, 2.6 BPG. | outlook: Hoops HQ / Scheyer: 7-footer who can guard 1-5, elite shooting range and handle. ESPN: role is the question behind Ngongba and Boumtje-Boumtje. | depth: Top reserve (CBS, Sept 2026). Battling Joaquim Boumtje-Boumtje at the 4. B/R: 'l
+#52 Trey McKenney | So SG 6'4" 205lb age20.8 | cons 39.7 {'ESPN': 67, 'CBS': 29, 'NDR': 31, 'TK': 33, 'HO': 42, 'SV': 43, 'TPM': 33}
+  pct(guards): top Turnovers 87, 3-point volume 86, Free throw % 62, Scoring 54 | low Getting to the line 16, Steals 4, Blocks 0 | 3PAr58.9 FTr25.1 ATO1.89 p36 18.9/4.4/3.1 stl0.7 blk0.0 to1.7
+  vs top-quarter opp: 6g 18.3p TS55 3P20-56 | others: 7g 15.3p TS57 3P16-47 | last5 16.6p | best: Dec 9 @ Rutgers 30p 6r 0a 9-16 FG 4-9 3P
+  prior: 2025-26 (Fr.): 9.9 PPG on the national title team. 24% of his pick-and-roll possessions ended in turnovers. | outlook: CBS: one of the most obvious breakout picks on the board, can be one of the Big Ten's best scorers if he cleans up decisions. | depth: Starting SG next to Elliot Cadeau. Minutes and usage about to spike after sittin
+#53 Mason Falslev | Sr SG 6'3" 195lb age23.5 | cons 72.8 {'ESPN': 73, 'BR': 49, 'SV': 65, 'TPM': 104}
+  pct(guards): top Rebounding 94, Scoring 90, True shooting % 75, Passing 71 | low Blocks 17, Turnovers 17, 3-point volume 12 | 3PAr25.3 FTr29.8 ATO1.94 p36 25.1/8.0/5.8 stl2.0 blk0.1 to3.0
+  vs top-quarter opp: 6g 19.2p TS55 3P7-26 | others: 7g 24.1p TS70 3P9-24 | last5 24.2p | best: Dec 12 vs Winthrop 39p 4r 8a 16-22 FG 4-7 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#54 Rueben Chinyelu | Sr C 6'10" 265lb age23.7 | cons 44.9 {'ESPN': 68, 'BR': 50, 'NDR': 36, 'TK': 46, 'HO': 24, 'SV': 53, 'TPM': 37}
+  pct(bigs): top Rebounding 94, True shooting % 90, Getting to the line 83, Passing 59 | low 3-point volume 19, Blocks 16, Steals 13 | 3PAr1.2 FTr67.1 ATO0.92 p36 17.0/13.8/2.4 stl0.6 blk1.0 to2.6
+  vs top-quarter opp: 7g 8.7p TS61 3P0-0 | others: 6g 16.7p TS83 3P1-1 | last5 15.0p | best: Nov 24 vs Milwaukee 25p 16r 1a 10-12 FG 1-1 3P
+  prior: 2025-26 (Jr.): 10.9 PPG, 11.2 RPG, school records for double-doubles (19) and offensive rebounds (137). Largest wingspan at the 2026 Combine (7'7.5"). | outlook: Gators Online (On3): shot well in Combine drills and scrimmages, returning to a loaded frontline. | depth: Starting C for Florida. Senior season.
+#55 Alex Condon | Sr PF/C 6'11" ?lb age22.9 | cons 37.8 {'ESPN': 24, 'BR': 39, 'CBS': 25, 'NDR': 44, 'TK': 36, 'HO': 36, 'SV': 48, 'TPM': 50}
+  pct(bigs): top Passing 98, Assist to turnover 92, Getting to the line 84, 3-point % 70 | low Free throw % 23, True shooting % 17, Turnovers 13 | 3PAr21.1 FTr67.9 ATO1.8 p36 15.2/10.1/5.9 stl1.2 blk1.6 to3.3
+  vs top-quarter opp: 7g 13.9p TS60 3P7-15 | others: 6g 11.0p TS54 3P2-8 | last5 13.2p | best: Dec 18 vs Grand Canyon 22p 10r 4a 5-9 FG 3-4 3P
+  prior: 2025-26 (Jr.): 15.1 PPG, 7.5 RPG, 3.6 APG. Improved in almost every category. | outlook: Gators Wire / Salerno: mobile, high-motor playmaking big. 'With Condon, Florida will be the preseason favorite to win the title.' | depth: Starting PF/C for Florida. Senior season.
+#56 Milan Momcilovic | Sr PF 6'8" ?lb age22.8 | cons 48.8 {'ESPN': 58, 'BR': 41, 'NDR': 39, 'TK': 45, 'SV': 58, 'TPM': 52}
+  pct(bigs): top Turnovers 100, 3-point volume 98, Assist to turnover 97, Free throw % 85 | low Getting to the line 3, Rebounding 0, Blocks 0 | 3PAr72.4 FTr18.6 ATO2.8 p36 15.6/4.4/2.3 stl0.7 blk0.2 to0.8
+  vs top-quarter opp: 6g 16.7p TS62 3P23-52 | others: 7g 13.1p TS60 3P19-53 | last5 12.8p | best: Nov 20 @ Indiana 28p 4r 4a 10-16 FG 5-10 3P
+  prior: 2025-26 (Jr., Iowa State): 16.9 PPG, 3.1 RPG, 50.6 FG%, 48.7 3P%, 87.8 FT%, started all 37. Iowa State single-season record 136 made threes. 20 pts vs | outlook: Kentucky On SI: 'the best shooter in all of college basketball', made in a lab for the Pope offense. CBS: the coup of Kentucky's offseason, but defens | depth: Starting SF for Kentucky after transferring from Iowa State.
+#57 Anthony Thompson | Fr SF/PF 6'9" 205lb age18.9 | cons 23.2 {'NDR': 42, 'TK': 21, 'HO': 18, 'TPM': 12}
+  pct(wings): top 3-point volume 88, Turnovers 65, Rebounding 61, Steals 60 | low Scoring 7, Passing 0, Assist to turnover 0 | 3PAr60.5 FTr27.6 ATO0.33 p36 11.7/7.7/0.6 stl1.7 blk0.7 to1.7
+  vs top-quarter opp: 5g 3.6p TS44 3P2-12 | others: 9g 7.3p TS51 3P10-34 | last5 5.2p | best: Dec 22 vs Mississippi Valley State 13p 8r 0a 6-10 FG 1-5 3P
+  prior: HS senior (Western Reserve Academy): 24.9 PPG, 7.9 RPG, 2.3 APG, 47 FG%, 35 3P%. 20+ PPG on 2025 Adidas 3SSB (Indiana Elite). 7'3" wingspan. Ohio Stat | outlook: Hoops HQ / Diebler: size, skill and athleticism give him unique versatility and he should be impactful right away. | depth: Starting wing. Diebler (first practice): freshmen are 'jumping higher, moving fa
+#58 Joseph Tugler | Sr PF 6'7" 230lb age22.1 | cons 48.0 {'ESPN': 35, 'TK': 51, 'SV': 41, 'TPM': 65}
+  pct(bigs): top Steals 90, Free throw % 72, Passing 68, Assist to turnover 68 | low Getting to the line 24, Scoring 13, True shooting % 13 | 3PAr5.2 FTr32.3 ATO1.24 p36 13.0/8.8/2.7 stl1.9 blk2.2 to2.2
+  vs top-quarter opp: 8g 11.8p TS60 3P2-4 | others: 5g 6.0p TS47 3P0-1 | last5 12.2p | best: Dec 5 vs Texas State 16p 10r 0a 5-9 FG 1-1 3P
+  prior: 2025-26 (Jr.): 8.4 PPG, 5.3 RPG, 1.3 APG, 57.6 FG% in 23.5 mpg. 20 pts, 10 reb in Big 12 title game vs Arizona. | outlook: Data flag: no Houston fan-site projection found. Defensive-first forward whose offense decides his draft case. | depth: Starting C for Houston next to Kent State transfer Delrecco Gillespie (CBS, Sept
+#59 Jake Hall | So SG 6'4" 200lb age20.3 | cons 73.3 {'BR': 36, 'SV': 67, 'TPM': 117}
+  pct(guards): top Scoring 99, Getting to the line 86, True shooting % 83, Free throw % 79 | low Assist to turnover 17, Passing 13, Steals 13 | 3PAr49.0 FTr51.0 ATO1.35 p36 28.1/4.1/2.6 stl1.0 blk0.2 to1.9
+  vs top-quarter opp: 6g 26.3p TS61 3P15-47 | others: 7g 25.0p TS69 3P23-56 | last5 23.4p | best: Nov 29 vs Utah State 40p 2r 3a 13-19 FG 6-10 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#60 Davis Fogle | So SF 6'7" 200lb age21.0 | cons 26.7 {'ESPN': 50, 'BR': 17, 'NDR': 16, 'TK': 20, 'HO': 27, 'SV': 34, 'TPM': 23}
+  pct(wings): top Assist to turnover 98, Turnovers 96, Passing 84, Steals 75 | low Free throw % 16, True shooting % 14, 3-point % 8 | 3PAr33.8 FTr41.6 ATO3.08 p36 17.0/7.1/3.8 stl1.9 blk0.4 to1.2
+  vs top-quarter opp: 7g 16.3p TS46 3P7-34 | others: 5g 13.2p TS56 3P5-18 | last5 14.2p | best: Nov 7 vs New Mexico State 22p 4r 6a 8-13 FG 3-6 3P
+  prior: 2025-26 (Fr.): 8.8 PPG. | outlook: B/R: breakout candidate whose athleticism, shotmaking and passing should pop in a bigger role. Data flag: limited Gonzaga fan-site coverage of his rol | depth: Starting wing in Rothstein's Gonzaga five (Saint-Supery has since left for Spain
+#61 Shelton Henderson | So SG/SF 6'6" 220lb age20.6 | cons 34.5 {'ESPN': 32, 'FS': 30, 'NDR': 32, 'TK': 31, 'SV': 35, 'TPM': 47}
+  pct(wings): top Assist to turnover 95, Passing 89, Rebounding 82, Steals 77 | low Blocks 19, 3-point % 10, 3-point volume 7 | 3PAr10.4 FTr37.2 ATO2.67 p36 20.8/8.5/4.4 stl2.0 blk0.4 to1.6
+  vs top-quarter opp: 6g 14.8p TS47 3P2-7 | others: 8g 17.2p TS72 3P2-10 | last5 17.8p | best: Nov 26 @ Michigan 25p 10r 6a 9-15 FG 1-2 3P
+  prior: 2025-26 (Fr.): 13.8 PPG, 4.9 RPG as a starter. | outlook: Busting Brackets: wing with great size and potential, you'll be hearing a lot more from him. | depth: Starting SF for a second straight year.
+#62 Tomislav Ivisic | Sr C 7'1" 255lb age23.9 | cons 75.2 {'ESPN': 75, 'NDR': 60, 'SV': 55, 'TPM': 111}
+  pct(bigs): top Free throw % 98, Passing 95, 3-point volume 95, Assist to turnover 94 | low True shooting % 22, Rebounding 14, Getting to the line 0 | 3PAr57.4 FTr11.9 ATO2.0 p36 17.5/7.1/5.2 stl1.1 blk2.3 to2.6
+  vs top-quarter opp: 5g 7.4p TS50 3P6-21 | others: 7g 12.9p TS65 3P13-37 | last5 8.0p | best: Nov 20 vs Eastern Illinois 22p 4r 4a 8-8 FG 3-3 3P
+  prior: 2025-26 (Illinois, 34 GP): 10.4 PPG, 5.6 RPG, 1.6 APG, 48.3 FG%, 31.3 3P%, 77.8 FT% (RealGM). 2024-25: 13.0 PPG, 7.7 RPG. | outlook: Tankathon Big Board No. 56. NBA Draft Room projects mid first to mid second round. Yahoo (spring 2026): a second-round pick at best. | depth: Starting center for Illinois. Has led the team in rebounding in big wins.
+#63 Babatunde Oladotun | Fr SF 6'10.5" 202lb age18.5 | cons 39.0 {'ESPN': 47, 'TK': 39, 'HO': 25, 'TPM': 45}
+  pct(wings): top Passing 89, Assist to turnover 75, Blocks 61, Getting to the line 61 | low True shooting % 9, 3-point % 4, Free throw % 0 | 3PAr24.1 FTr41.8 ATO1.71 p36 14.0/5.5/4.4 stl1.2 blk0.9 to2.6
+  vs top-quarter opp: 7g 7.1p TS48 3P2-9 | others: 6g 7.0p TS51 3P2-10 | last5 10.4p | best: Dec 6 @ Ohio State 14p 5r 5a 6-14 FG 2-3 3P
+  prior: HS senior (Blake): ankle injury limited him to a few games, returned for the state title run (school's first). Sophomore year: 22.5 PPG, 7.3 RPG, 3.0  | outlook: Testudo Times: Maryland's second highest-rated recruit ever behind Diamond Stone. Data flag: no fan-site starting-lineup projection found yet. | depth: Projected starter at the 3 in a double-big lineup, or the 4 if Buzz Williams goe
+#64 Nasir Meyer | So SF 6'7" 202lb age20.6 | cons 61.0 {'SV': 61}
+  pct(wings): top Passing 95, Assist to turnover 82, Scoring 74, 3-point % 62 | low 3-point volume 33, Getting to the line 32, Turnovers 23 | 3PAr29.6 FTr30.1 ATO1.82 p36 20.8/7.2/4.8 stl1.3 blk0.9 to2.7
+  vs top-quarter opp: 1g 17.0p TS40 3P1-6 | others: 13g 18.5p TS64 3P20-49 | last5 19.6p | best: Dec 11 @ Colorado State 29p 5r 4a 11-21 FG 3-9 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update. Draft Twitter (ojury_007) calls him a first-round candidate after a 28-point game against Austin Peay. | depth: Starter.
+#65 Isaiah Johnson | So PG/SG 6'4" ?lb ageNone | cons 78.0 {'ESPN': 78}
+  pct(guards): top Getting to the line 96, 3-point volume 68, True shooting % 67, 3-point % 59 | low Assist to turnover 29, Rebounding 20, Blocks 0 | 3PAr47.1 FTr58.7 ATO1.7 p36 18.0/3.3/3.8 stl1.8 blk0.0 to2.2
+  vs top-quarter opp: 5g 16.2p TS53 3P8-25 | others: 8g 13.1p TS69 3P14-32 | last5 12.6p | best: Nov 26 vs Georgetown 26p 3r 5a 6-14 FG 4-9 3P
+  prior: 2025-26 at Colorado: 16.9 PPG, 37.8% from three, honorable mention All-Big 12. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Starting point guard.
+#66 Dash Daniels | Intl PG/SG 6'6" 198lb age19.5 | cons 34.0 {'ESPN': 28, 'BR': 32, 'NDR': 26, 'TK': 37, 'SV': 37, 'TPM': 44}
+  prior: NBL27 through 3 games (SE Melbourne Phoenix): 14.7 PPG, 6.0 RPG. Game log: 24 pts, 12 reb on 9-13 FG vs Perth. 11 pts, 3 reb, 4 ast vs Tasmania. 9 pts | outlook: B/R: looking to bounce back with a new NBL team, needs to improve creation or shooting. The Phoenix debut is a strong start. | depth: Rotation guard for the Phoenix after a mutual release from Melbourne United in J
+#67 Dylan Mingo | Fr PG 6'5" 190lb age18.7 | cons 37.2 {'ESPN': 59, 'NDR': 23, 'TK': 27, 'HO': 33, 'SV': 56, 'TPM': 25}
+  pct(guards): top Rebounding 97, Steals 91, Blocks 86, Getting to the line 78 | low 3-point volume 6, 3-point % 3, Free throw % 3 | 3PAr20.8 FTr48.5 ATO1.77 p36 15.4/8.5/4.9 stl3.1 blk0.6 to2.8
+  vs top-quarter opp: 5g 10.0p TS43 3P3-14 | others: 7g 10.4p TS56 3P1-7 | last5 7.4p | best: Nov 6 vs Arkansas-Pine Bluff 15p 5r 3a 7-9 FG 0-0 3P
+  prior: Missed most of his senior season at Long Island Lutheran with injury. 2025 Nike EYBL (PSA Cardinals): 19.3 PPG, 7.8 RPG, 2.6 APG, 2.3 SPG in 12 games. | outlook: Moved down on Dec 15. The jumper has not been there (22.2% from three, 67.4% at the line). Needs another year to fix it. | depth: Projected starter. CBS (Sept 2026) leaves him out of Baylor's reserves. Plays wi
+#68 Paulius Murauskas | Sr PF 6'8" 225lb age23.8 | cons 87.0 {'ESPN': 93, 'BR': 45, 'SV': 87, 'TPM': 123}
+  pct(bigs): top Scoring 95, Free throw % 95, Getting to the line 78, Passing 70 | low 3-point % 22, Steals 13, Blocks 10 | 3PAr29.0 FTr63.8 ATO1.11 p36 24.1/9.3/2.9 stl0.6 blk0.7 to2.6
+  vs top-quarter opp: 3g 27.0p TS58 3P2-17 | others: 10g 24.8p TS62 3P14-44 | last5 23.2p | best: Nov 13 vs UL Monroe 31p 13r 3a 11-20 FG 3-8 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#69 Christian Gibson | Fr SG 6'5" 190lb age19.4 | cons None {}
+  pct(guards): top Scoring 75, Rebounding 70, 3-point % 68, True shooting % 59 | low Steals 4, Getting to the line 1, Assist to turnover 0 | 3PAr39.1 FTr11.5 ATO0.66 p36 21.4/5.5/2.2 stl0.7 blk0.1 to3.3
+  vs top-quarter opp: 4g 18.0p TS60 3P12-26 | others: 10g 17.2p TS61 3P18-49 | last5 17.4p | best: Nov 19 @ Washington 26p 6r 1a 10-16 FG 4-6 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 15 update. Needs another year, probably at a bigger school. | depth: Starting guard.
+#70 Collin Chandler | Jr SG 6'5" 190lb age23.3 | cons 57.4 {'ESPN': 69, 'BR': 34, 'NDR': 29, 'SV': 60, 'TPM': 95}
+  pct(guards): top True shooting % 97, 3-point % 97, Free throw % 94, Scoring 93 | low Turnovers 45, Passing 29, Assist to turnover 22 | 3PAr54.9 FTr50.0 ATO1.56 p36 25.4/5.1/3.5 stl2.3 blk0.6 to2.3
+  vs top-quarter opp: 3g 24.3p TS66 3P10-22 | others: 6g 17.7p TS77 3P17-34 | last5 24.6p | best: Nov 24 vs Ole Miss 34p 8r 1a 9-18 FG 3-6 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#71 Jalen Haynes | So PG 6'4" 190lb age20.5 | cons None {}
+  pct(guards): top Getting to the line 97, Scoring 96, 3-point % 90, True shooting % 80 | low Rebounding 23, Assist to turnover 23, Turnovers 7 | 3PAr38.6 FTr60.9 ATO1.59 p36 25.6/3.5/5.6 stl1.4 blk0.3 to3.5
+  vs top-quarter opp: None | others: 13g 23.0p TS64 3P32-71 | last5 21.6p | best: Dec 12 @ Little Rock 34p 9r 4a 10-19 FG 7-11 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 13 update after KJ Scouting flagged him. | depth: Starting point guard.
+#72 Paul McNeil | Jr SG 6'5" 190lb age21.2 | cons 63.2 {'ESPN': 56, 'TK': 60, 'SV': 68, 'TPM': 69}
+  pct(guards): top Turnovers 100, 3-point volume 99, 3-point % 91, True shooting % 90 | low Getting to the line 33, Steals 23, Passing 9 | 3PAr75.5 FTr33.7 ATO3.0 p36 21.9/5.2/2.5 stl1.2 blk0.4 to0.8
+  vs top-quarter opp: 6g 21.3p TS67 3P30-62 | others: 8g 19.8p TS68 3P33-77 | last5 23.4p | best: Nov 19 vs Murray State 33p 5r 8a 9-13 FG 9-11 3P
+  prior: 2025-26 (So.): 13.8 PPG, 3.6 RPG, 0.8 APG, 43.3 FG%, 42.7 3P%, 82.4 FT% in 28.6 mpg. 26 pts vs Virginia in ACC tournament. | outlook: B/R: shooting specialist. The numbers back it, 43% from three on real volume. | depth: Returning scorer for NC State. Data flag: 2026-27 role not confirmed by a fan-si
+#73 Ivan Juric | So C 7'0" 250lb age20.6 | cons None {}
+  pct(bigs): top Getting to the line 100, Rebounding 97, Scoring 76, True shooting % 71 | low Steals 38, Turnovers 21, Blocks 11 | 3PAr15.9 FTr110.2 ATO0.89 p36 19.6/15.1/2.6 stl1.0 blk0.8 to3.0
+  vs top-quarter opp: 5g 16.0p TS66 3P6-9 | others: 7g 14.0p TS70 3P1-5 | last5 11.8p | best: Nov 18 vs IU Indianapolis 21p 16r 4a 7-11 FG 0-2 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Moved to the Watchlist on Dec 12. The production is real, and another year to add range and mobility should help his stock. | depth: Starter.
+#74 John Mobley Jr. | Jr PG 6'2" ?lb age21.4 | cons 73.0 {'SV': 73}
+  pct(guards): top Free throw % 100, True shooting % 93, 3-point volume 88, 3-point % 86 | low Blocks 17, Steals 13, Rebounding 3 | 3PAr62.6 FTr35.7 ATO2.74 p36 21.9/2.5/5.8 stl1.0 blk0.1 to2.1
+  vs top-quarter opp: 5g 24.0p TS72 3P22-45 | others: 9g 17.6p TS69 3P25-62 | last5 20.6p | best: Dec 2 @ Nebraska 35p 4r 6a 13-21 FG 9-14 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#75 J.P. Estrella | Sr C 6'11" ?lb age23.0 | cons 69.0 {'SV': 69}
+  pct(bigs): top True shooting % 98, Scoring 92, Turnovers 90, 3-point % 89 | low Getting to the line 40, Blocks 14, Steals 13 | 3PAr17.6 FTr40.7 ATO1.33 p36 22.5/9.8/1.8 stl0.6 blk0.9 to1.4
+  vs top-quarter opp: 6g 17.2p TS75 3P5-11 | others: 6g 16.0p TS82 3P3-8 | last5 16.0p | best: Nov 24 vs Creighton 22p 9r 1a 8-9 FG 2-3 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#76 Pavle Backo | Intl C 6'11" 262lb age20.0 | cons 60.0 {'NDR': 45, 'HO': 34, 'TPM': 101}
+  prior: 2026 preseason (Mega Superbet): 22 pts vs Auburn, 18 pts vs FMP (led Mega both games). U19 ABA League Final Tournament MVP for the second straight yea | outlook: Tankathon big board: No. 66. Data flag: little top-level minutes, so the production is against youth and domestic competition. | depth: Rotation big for Mega Superbet. Mega's ABA opener vs Cluj on Sept 27 was postpon
+#77 Marcus Johnson | Fr PG/SG 6'2" 185lb age19.2 | cons None {}
+  pct(guards): top Turnovers 90, Getting to the line 77, Assist to turnover 61, Scoring 58 | low Passing 22, Free throw % 18, Blocks 0 | 3PAr32.5 FTr48.3 ATO2.31 p36 19.1/3.7/3.3 stl1.7 blk0.0 to1.4
+  vs top-quarter opp: 3g 15.7p TS65 3P4-7 | others: 9g 14.2p TS58 3P11-32 | last5 14.4p | best: Nov 11 vs Saint Peter's 20p 3r 6a 4-7 FG 1-1 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 15 update. Scorer with a real recruiting pedigree. Needs another year to grow as a lead guard. | depth: Starting guard.
+#78 Lincoln Williams | Fr SG/SF 6'5" 180lb age19.1 | cons None {}
+  pct(wings): top Assist to turnover 100, Turnovers 100, True shooting % 98, Blocks 95 | low Getting to the line 25, 3-point volume 11, Free throw % 9 | 3PAr19.6 FTr26.1 ATO4.0 p36 14.7/7.2/2.3 stl2.3 blk1.9 to0.6
+  vs top-quarter opp: 5g 6.6p TS68 3P0-1 | others: 5g 8.8p TS82 3P4-8 | last5 8.2p | best: Dec 12 vs Penn State 17p 2r 3a 7-8 FG 2-3 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 15 update. Long, bouncy wing with defensive tools. Needs another year and a bigger role. | depth: Bench guard.
+#79 Jon Mekonnen | So SF/PF 6'8" 205lb age20.6 | cons None {}
+  pct(wings): top 3-point % 92, Scoring 88, Rebounding 88, Free throw % 78 | low Blocks 19, Passing 4, Assist to turnover 2 | 3PAr28.6 FTr39.9 ATO0.65 p36 22.3/8.9/1.1 stl1.4 blk0.4 to1.8
+  vs top-quarter opp: None | others: 15g 17.0p TS65 3P21-48 | last5 18.0p | best: Dec 8 vs Milwaukee 31p 13r 2a 9-18 FG 5-9 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 15 update. Big breakout after transferring from Colorado State. Needs another year to prove it. | depth: Starting forward.
+#80 Aiden Sherrell | Jr C 7'0" 250lb age21.0 | cons None {}
+  pct(bigs): top Turnovers 92, 3-point % 86, Free throw % 82, 3-point volume 71 | low Scoring 38, Blocks 29, Passing 24 | 3PAr34.2 FTr42.1 ATO1.07 p36 15.9/9.3/1.4 stl1.2 blk1.4 to1.3
+  vs top-quarter opp: 7g 11.0p TS64 3P10-20 | others: 7g 13.4p TS63 3P6-19 | last5 12.4p | best: Dec 12 vs UCF 16p 6r 2a 5-8 FG 3-4 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: Starting center.
+#81 Arafan Diane | Fr C 7'0" 280lb age19.6 | cons 34.0 {'TPM': 34}
+  pct(bigs): top True shooting % 83, Turnovers 62, Blocks 43, Passing 29 | low Steals 11, Scoring 10, 3-point volume 0 | 3PAr0.0 FTr35.7 ATO0.73 p36 12.5/7.5/1.5 stl0.5 blk1.6 to2.0
+  vs top-quarter opp: 8g 3.9p TS75 3P0-0 | others: 5g 7.6p TS68 3P0-0 | last5 5.4p | best: Dec 8 vs Alabama 8p 6r 0a 3-3 FG 0-0 3P
+  prior: 2025-26 (Iowa United Prep): season averages not published. McDonald's All-American. 13 pts, 17 reb, 2 blk in a four-overtime game vs Wasatch. No. 1 ce | outlook: B/R: enormous 7-0, 280 frame with passing flashes. | depth: Reserve C, limited minutes (CBS). Houston starts Delrecco Gillespie and JoJo Tug
+#82 Mantas Juzenas | So SG 6'6" ?lb age20.6 | cons 101.5 {'SV': 51, 'TPM': 152}
+  pct(guards): top Rebounding 93, 3-point volume 84, Free throw % 71, Turnovers 70 | low Assist to turnover 28, Passing 25, Steals 13 | 3PAr57.3 FTr37.7 ATO1.67 p36 18.9/7.3/3.4 stl1.0 blk0.3 to2.0
+  vs top-quarter opp: 6g 19.7p TS59 3P21-55 | others: 9g 18.1p TS62 3P24-59 | last5 17.0p | best: Nov 16 vs Portland State 32p 8r 2a 11-20 FG 7-11 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#83 JT Toppin | Sr PF 6'9" ?lb age22.0 | cons 59.7 {'TK': 59, 'HO': 39, 'TPM': 81}
+  prior: Has not played. Texas Tech hoped to have him back around the start of Big 12 play on Jan. 2, but coach Grant McCasland said Dec. 21 the timeline has p | outlook: Texas Tech coverage treats his return as the swing for the whole season. | depth: Out recovering from a torn ACL. CBS says Tech has the No. 1 offense in America o
+#84 Aden Holloway | Sr PG/SG 6'1" ?lb ageNone | cons 91.0 {'ESPN': 91}
+  pct(guards): top 3-point % 100, True shooting % 99, Free throw % 95, 3-point volume 94 | low Blocks 17, Steals 12, Rebounding 7 | 3PAr68.2 FTr40.2 ATO2.24 p36 19.7/2.9/4.1 stl0.9 blk0.1 to1.8
+  vs top-quarter opp: 7g 17.0p TS68 3P22-45 | others: 4g 16.2p TS84 3P15-28 | last5 18.8p | best: Dec 12 vs St. John's 30p 4r 3a 9-20 FG 6-11 3P
+  prior: Started his career at Auburn before transferring to Alabama. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Starting guard.
+#85 Cheickh Niang | Intl SG/SF 6'5" ?lb age18.8 | cons 40.8 {'ESPN': 51, 'BR': 16, 'FS': 26, 'NDR': 30, 'SV': 36, 'TPM': 86}
+  prior: 2026 U18 EuroBasket: 16.1 PPG, 3.3 RPG, 3.6 APG, All-Star Five, Italy finished second. 2025-26 LBA (Trento): 3.4 PPG, 1.7 RPG in 10.5 mpg, 31.6 FG%, 2 | outlook: Two Way Hoops LBA preview: 'the most interesting long-term prospect already inside a Serie A rotation.' Called a primary ball-handler at 196 cm. | depth: Backup guard at Trento under new coach Alessandro Rossi, with Toto Forray and Re
+#86 Larry Johnson | So SG 6'4" ?lb age20.5 | cons None {}
+  pct(guards): top Scoring 100, Steals 68, Turnovers 64, Assist to turnover 62 | low Free throw % 32, 3-point volume 10, Blocks 0 | 3PAr24.8 FTr36.0 ATO2.33 p36 32.3/4.3/4.9 stl2.3 blk0.0 to2.1
+  vs top-quarter opp: 2g 26.5p TS52 3P4-12 | others: 10g 26.7p TS58 3P17-48 | last5 30.8p | best: Dec 19 @ Northwestern State 39p 4r 5a 13-25 FG 3-7 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from X scouting chatter. | depth: Starter.
+#87 Jasiah Jervis | Fr SG 6'4" ?lb age19.4 | cons 97.0 {'TPM': 97}
+  pct(guards): top Blocks 91, 3-point volume 90, 3-point % 65, Turnovers 64 | low Assist to turnover 10, Getting to the line 9, Passing 7 | 3PAr64.1 FTr20.4 ATO1.11 p36 14.4/4.5/2.3 stl1.1 blk0.7 to2.1
+  vs top-quarter opp: 5g 7.0p TS39 3P6-24 | others: 8g 11.0p TS66 3P20-42 | last5 10.4p | best: Nov 13 vs Northern Iowa 20p 5r 3a 7-9 FG 5-6 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 12 update from the TPM consensus board. | depth: Bench guard.
+#88 Sayon Keita | Fr C 7'0" 215lb age19.3 | cons 42.3 {'ESPN': 27, 'TK': 38, 'TPM': 62}
+  pct(bigs): top Blocks 78, Turnovers 62, Rebounding 44, Steals 44 | low Scoring 2, Free throw % 0, 3-point volume 0 | 3PAr0.0 FTr24.1 ATO0.53 p36 9.1/9.2/1.1 stl1.1 blk2.8 to2.0
+  vs top-quarter opp: 6g 5.8p TS49 3P0-0 | others: 7g 4.7p TS58 3P0-0 | last5 4.4p | best: Nov 10 vs Wyoming 13p 8r 0a 6-9 FG 0-0 3P
+  prior: 2025-26 FC Barcelona (U18, Spain): 9.0 PPG, 8.5 RPG, 2.5 BPG in 18 mpg. 7'1", 205 with a reported 7'5" to 7'7" wingspan. | outlook: CBS: may be the better long-term option at center, how good he is as a freshman shapes UNC's ceiling. | depth: Projected starting C. Cleared a visa hurdle. CBS lists Cameron Fens as a reserve
+#89 PJ Haggerty | Sr SG 6'4" ?lb ageNone | cons 99.0 {'ESPN': 99}
+  pct(guards): top Scoring 93, Getting to the line 87, Steals 78, Rebounding 77 | low Assist to turnover 6, 3-point volume 1, Blocks 0 | 3PAr14.7 FTr52.2 ATO1.04 p36 25.4/5.9/3.7 stl2.5 blk0.0 to3.5
+  vs top-quarter opp: 6g 21.3p TS55 3P4-12 | others: 4g 18.2p TS70 3P4-8 | last5 21.2p | best: Nov 19 @ TCU 29p 7r 7a 12-19 FG 2-3 3P
+  prior: Previously at Tulsa and Memphis. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Starting guard.
+#90 Baye Ndongo | Sr PF/C 6'9" ?lb age22.8 | cons 83.5 {'ESPN': 92, 'SV': 75}
+  pct(bigs): top Steals 100, Scoring 89, Rebounding 83, True shooting % 62 | low Passing 33, Assist to turnover 33, 3-point % 5 | 3PAr11.6 FTr47.1 ATO0.78 p36 22.0/11.8/1.6 stl2.3 blk1.6 to2.0
+  vs top-quarter opp: 5g 17.4p TS62 3P2-7 | others: 9g 17.9p TS69 3P2-11 | last5 15.8p | best: Nov 20 vs Central Michigan 30p 9r 0a 11-16 FG 1-1 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from X scouting chatter. | depth: Starter.
+#91 Klark Reithauser | Intl SF 6'8" 201lb age19.2 | cons 53.7 {'NDR': 48, 'TK': 47, 'TPM': 66}
+  prior: 2025-26 (Chalon U21, France): 18.6 PPG, 7.0 RPG, 2.5 APG, 2.0 SPG, 1.5 TOV, 44.4 FG%, 37.4% from three (68-182), 74.4 FT% in 26 games (RealGM). About  | outlook: B/R No. 38 (Sept). Swiss outlets (watson.ch) call him the next Swiss player in line for the NBA after Sefolosha, Capela and Kyshawn George, all Chalon | depth: Out with a thigh hematoma since September. When healthy he is a young wing behin
+#92 Lucas Toukam | Fr PF 6'8" 205lb age19.5 | cons None {}
+  pct(bigs): top Getting to the line 76, Scoring 70, True shooting % 52, Turnovers 46 | low Assist to turnover 19, Passing 16, 3-point % 0 | 3PAr15.5 FTr62.8 ATO0.56 p36 18.5/8.1/1.2 stl1.0 blk1.3 to2.2
+  vs top-quarter opp: 5g 13.2p TS60 3P1-9 | others: 8g 18.2p TS67 3P2-11 | last5 17.6p | best: Dec 14 vs Justice 31p 10r 1a 12-17 FG 1-2 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 15 update. Productive and efficient as a freshman in the Big Sky. Needs another year, likely at a bigger program. | depth: Starting forward.
+#93 Miikka Muurinen | Fr PF/C 7'0" ?lb age20.3 | cons 45.8 {'ESPN': 54, 'BR': 38, 'TK': 35, 'TPM': 56}
+  pct(bigs): top 3-point volume 90, Getting to the line 68, Passing 51, Steals 44 | low Assist to turnover 10, True shooting % 3, Turnovers 0 | 3PAr50.0 FTr58.1 ATO0.52 p36 15.2/8.1/2.1 stl1.1 blk1.4 to3.9
+  vs top-quarter opp: 5g 8.4p TS66 3P7-15 | others: 8g 6.8p TS44 3P3-22 | last5 6.4p | best: Dec 13 vs UT Arlington 12p 4r 2a 3-5 FG 2-4 3P
+  prior: 2025-26 Partizan: 8 ABA games, 4.1 PPG, 2.9 RPG in about 12 mpg, 42.4 FG%. 6 EuroLeague games (11 total minutes). 2026 Nike Hoop Summit: started, 10 p | outlook: Hogs on SI: 7-0 stretch forward who can shoot, attack the rim, and switch 1 through 5. Brazile's production is the floor. Eligibility still pending pe | depth: Cleared by the NCAA on Sept 24. Starting-caliber stretch four. Debut: Red-White 
+#94 Joe Philon III | Fr SF 6'8" 190lb age19.0 | cons None {}
+  pct(wings): top Steals 96, Turnovers 96, True shooting % 86, Blocks 79 | low Scoring 14, Passing 7, Free throw % 2 | 3PAr27.9 FTr41.0 ATO1.0 p36 12.9/7.4/1.2 stl3.6 blk1.3 to1.2
+  vs top-quarter opp: 4g 6.2p TS86 3P3-4 | others: 9g 7.9p TS62 3P4-13 | last5 6.6p | best: Nov 6 vs North Florida 17p 3r 0a 6-7 FG 3-3 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. Real defensive tools and early shooting signs in a small role. Likely needs another year. | depth: Bench wing in UCLA's rotation.
+#95 Darius Ratliff | Fr C 7'0" ?lb age19.4 | cons 103.0 {'TPM': 103}
+  pct(bigs): top 3-point % 97, Free throw % 88, Steals 87, Blocks 87 | low Passing 40, Rebounding 33, Scoring 14 | 3PAr31.3 FTr41.8 ATO1.0 p36 13.3/8.7/1.7 stl1.8 blk3.3 to1.7
+  vs top-quarter opp: 6g 4.8p TS49 3P4-11 | others: 8g 9.0p TS72 3P6-10 | last5 4.8p | best: Nov 22 vs Louisiana 17p 6r 3a 5-9 FG 1-2 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Bench big.
+#96 Keyshawn Hall | Sr SF/PF 6'6" 235lb age23.5 | cons None {}
+  pct(wings): top Scoring 93, Free throw % 82, 3-point % 71, True shooting % 70 | low Blocks 37, Turnovers 28, Steals 19 | 3PAr32.6 FTr46.3 ATO1.23 p36 24.3/7.6/3.1 stl1.0 blk0.6 to2.6
+  vs top-quarter opp: 8g 22.9p TS65 3P16-34 | others: 6g 18.5p TS63 3P9-28 | last5 27.0p | best: Dec 12 @ Alabama 40p 8r 1a 12-20 FG 5-9 3P
+  prior: Fifth-year senior. Stats above are his 2026-27 season. 2025-26 at Auburn: 19.3 pts, 7.1 reb, 2.6 ast in 36 games. | outlook: Added in the Dec 13 update after his 40-point game against Alabama. | depth: Starts at forward for St. John's. Big East Player of the Week after the win over
+#97 Gavin Placide | Fr PF/C 6'11" 225lb age19.4 | cons 65.7 {'ESPN': 53, 'SV': 39, 'TPM': 105}
+  pct(bigs): top Steals 71, Scoring 63, Turnovers 62, Rebounding 56 | low Passing 33, 3-point volume 33, Free throw % 7 | 3PAr9.8 FTr46.2 ATO0.79 p36 18.0/9.7/1.6 stl1.4 blk1.7 to2.0
+  vs top-quarter opp: 5g 14.0p TS60 3P2-7 | others: 9g 15.8p TS63 3P3-7 | last5 16.0p | best: Nov 2 vs Maryland Eastern Shore 20p 7r 2a 8-11 FG 0-1 3P
+  prior: Freshman. First college season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#98 JJ Andrews | Fr SG/SF 6'6" 225lb age19.3 | cons 31.7 {'TK': 34, 'HO': 26, 'TPM': 35}
+  pct(wings): top Turnovers 88, Rebounding 81, Free throw % 75, Getting to the line 51 | low True shooting % 19, Passing 14, Scoring 0 | 3PAr35.4 FTr39.6 ATO1.1 p36 8.1/8.4/1.5 stl1.5 blk0.7 to1.3
+  vs top-quarter opp: 5g 4.0p TS41 3P3-9 | others: 8g 5.1p TS64 3P3-8 | last5 4.4p | best: Dec 5 vs Oral Roberts 9p 5r 2a 2-3 FG 1-2 3P
+  prior: Bahamas tour (4-0, started all four): 16 pts and 3 stl, 17 pts and 6 reb, 15 pts and 13 reb, then 24 pts on 10-13 FG with 6 reb and 6 ast. About 18 PP | outlook: Hogs on SI: most physically gifted player on the roster at 6-6, 230, a mismatch driving the paint. CBS: should add scoring off the bench. | depth: Started all four Bahamas games, but CBS (Sept 2026) projects him as a second-uni
+#99 Sam Lewis | Sr SF 6'7" 205lb age22.6 | cons 77.5 {'ESPN': 62, 'BR': 44, 'SV': 76, 'TPM': 128}
+  pct(wings): top Free throw % 95, 3-point volume 75, Scoring 70, 3-point % 69 | low Rebounding 11, Turnovers 7, Assist to turnover 5 | 3PAr48.2 FTr37.6 ATO0.79 p36 20.6/5.5/2.7 stl1.4 blk0.7 to3.4
+  vs top-quarter opp: 4g 13.8p TS51 3P10-27 | others: 9g 17.1p TS69 3P17-41 | last5 15.6p | best: Dec 13 vs Western Carolina 27p 3r 4a 9-14 FG 3-7 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#100 Tyler Tejada | Sr SF/PF 6'9" 230lb age22.0 | cons None {}
+  pct(wings): top Free throw % 98, 3-point % 83, True shooting % 75, Assist to turnover 74 | low Getting to the line 21, Blocks 19, Steals 7 | 3PAr42.2 FTr24.4 ATO1.69 p36 19.3/6.0/2.7 stl0.7 blk0.4 to1.6
+  vs top-quarter opp: 4g 22.8p TS78 3P12-23 | others: 9g 11.4p TS56 3P12-34 | last5 15.4p | best: Dec 5 vs Xavier 34p 6r 3a 11-17 FG 5-11 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: Starting forward.
+#101 Rodney Rice | Sr PG/SG 6'4" ?lb ageNone | cons 98.0 {'ESPN': 98}
+  pct(guards): top Getting to the line 88, Free throw % 82, 3-point volume 81, Passing 62 | low Assist to turnover 26, Blocks 17, Turnovers 10 | 3PAr56.0 FTr53.0 ATO1.62 p36 19.4/3.9/5.4 stl1.3 blk0.1 to3.3
+  vs top-quarter opp: 6g 18.8p TS54 3P16-46 | others: 5g 17.2p TS70 3P13-29 | last5 14.8p | best: Nov 8 vs Wichita State 32p 5r 9a 7-17 FG 1-4 3P
+  prior: Previously at Virginia Tech and Maryland. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Starting guard.
+#102 Roman Domon | So SF 6'9" ?lb age21.7 | cons 83.2 {'ESPN': 90, 'BR': 35, 'SV': 95, 'TPM': 113}
+  pct(wings): top Scoring 98, Free throw % 91, Passing 86, Getting to the line 84 | low Rebounding 26, Turnovers 18, Blocks 9 | 3PAr37.0 FTr62.6 ATO1.33 p36 27.8/6.3/3.9 stl1.5 blk0.3 to2.9
+  vs top-quarter opp: 3g 24.0p TS54 3P4-19 | others: 11g 24.5p TS61 3P20-65 | last5 29.6p | best: Dec 9 vs Arkansas-Pine Bluff 33p 5r 5a 12-15 FG 3-4 3P
+  prior: 2025-26 (Fr.): 14.2 PPG, 5.2 RPG, 1.6 APG, 47.6 FG%, 36.8 3P%, 76.8 FT% in 25.3 mpg over 33 games. | outlook: Hoops Sicko: forward-sized ball handler who creates at all three levels, gearing up for an even bigger year. Maturity held him back at times. | depth: Returning featured player at Murray State (MVC). Stayed out of the portal.
+#103 Josiah Lake II | Sr PG 6'2" ?lb age23.0 | cons None {}
+  pct(guards): top True shooting % 96, 3-point % 94, Getting to the line 91, Assist to turnover 75 | low 3-point volume 48, Blocks 41, Steals 33 | 3PAr40.6 FTr57.1 ATO2.67 p36 19.0/4.8/5.7 stl1.4 blk0.2 to2.2
+  vs top-quarter opp: 5g 17.4p TS67 3P7-19 | others: 10g 15.2p TS75 3P18-35 | last5 18.4p | best: Dec 11 vs Lamar 22p 5r 7a 7-9 FG 4-5 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#104 Trevin Jirak | So PF/C 6'11" ?lb age20.5 | cons 100.0 {'SV': 46, 'TPM': 154}
+  pct(bigs): top Passing 97, 3-point % 95, 3-point volume 89, Assist to turnover 89 | low Blocks 19, Turnovers 6, Rebounding 2 | 3PAr46.5 FTr45.3 ATO1.64 p36 17.8/6.0/5.5 stl1.3 blk1.1 to3.4
+  vs top-quarter opp: 7g 10.4p TS71 3P10-24 | others: 6g 12.5p TS73 3P8-16 | last5 13.0p | best: Nov 15 vs Creighton 22p 6r 4a 5-10 FG 2-6 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Rotation big.
+#105 Mohammad Habhab | So PF 6'10" ?lb age20.5 | cons 215.0 {'TPM': 215}
+  pct(bigs): top Passing 92, Getting to the line 92, Steals 90, Assist to turnover 86 | low True shooting % 51, 3-point % 46, Turnovers 32 | 3PAr19.8 FTr89.3 ATO1.55 p36 20.1/10.3/4.2 stl1.9 blk2.2 to2.7
+  vs top-quarter opp: 2g 15.0p TS63 3P1-4 | others: 11g 16.8p TS64 3P7-20 | last5 18.2p | best: Nov 2 @ Coastal Carolina 34p 13r 1a 7-16 FG 2-3 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 12 update after Keep It Simple Scouting flagged him. | depth: Starter.
+#106 Abdou Toure | Fr SG/SF 6'6.5" 200lb age19.9 | cons 18.5 {'HO': 23, 'TPM': 14}
+  pct(wings): top Blocks 79, Turnovers 65, Free throw % 56, Scoring 51 | low Steals 25, Rebounding 23, 3-point % 0 | 3PAr28.3 FTr38.3 ATO1.25 p36 17.4/6.1/2.1 stl1.1 blk1.3 to1.7
+  vs top-quarter opp: 5g 5.2p TS56 3P1-5 | others: 8g 7.0p TS60 3P2-12 | last5 7.6p | best: Dec 22 vs Central Michigan 16p 6r 0a 5-8 FG 0-1 3P
+  prior: Bahamas tour: 16 pts, 10 reb, 4 blk, 2 stl in his debut. 15 pts, 3 reb, 3 ast vs Carleton. 7 dunks, tied for team lead. HS senior (Notre Dame-West Hav | outlook: Hogs on SI: elite athleticism, odd to see him outside the starting five but minutes are tight. CBS: adds defense and rebounding off the bench. | depth: Second unit per CBS, pushing Jeremiah Wilkinson at the 2 with his defense.
+#107 Cameron Houindo | Intl PF 6'10" 243lb age19.5 | cons 45.8 {'ESPN': 49, 'NDR': 25, 'TK': 48, 'HO': 32, 'TPM': 75}
+  prior: 2025-26 (age 17, injury-hit): ABA 4.1 PPG, 2.6 RPG in 13.0 mpg over 14 games, 48.9 FG%. MVP at ANGT and Basketball Without Borders. Zero made threes. | outlook: Taking the Charge (David Hein): 'the French star prospect hopes for a better campaign after dealing with an injury last season.' | depth: Back at Cedevita Olimpija for a second season. The ABA League's opening round (S
+#108 Blue Cain | Sr SG 6'5" ?lb age23.0 | cons 118.5 {'SV': 97, 'TPM': 140}
+  pct(guards): top Rebounding 86, 3-point % 78, True shooting % 61, Free throw % 61 | low Assist to turnover 19, Getting to the line 12, Blocks 0 | 3PAr41.1 FTr21.3 ATO1.42 p36 17.3/6.3/3.4 stl1.6 blk0.0 to2.4
+  vs top-quarter opp: 4g 16.2p TS53 3P8-26 | others: 9g 13.6p TS66 3P16-32 | last5 12.2p | best: Nov 6 vs Presbyterian 20p 4r 3a 9-12 FG 2-3 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#109 Cruz Davis | Sr PG 6'2" 185lb age23.2 | cons 69.5 {'BR': 47, 'SV': 92}
+  pct(guards): top Steals 87, 3-point volume 65, Getting to the line 58, Assist to turnover 54 | low Free throw % 12, 3-point % 10, Scoring 9 | 3PAr47.0 FTr40.9 ATO2.12 p36 13.0/4.5/4.8 stl2.9 blk0.1 to2.3
+  vs top-quarter opp: 6g 12.0p TS45 3P7-31 | others: 6g 12.8p TS69 3P7-23 | last5 7.6p | best: Nov 2 vs Jackson State 15p 6r 6a 5-7 FG 1-3 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#110 Jakub Szumert | Intl SF/PF 6'8" ?lb age21.0 | cons None {}
+  prior: 2025-26 (Zielona Gora, Poland): 13.2 PPG, 6.5 RPG, 1.3 APG, 1.0 SPG in 25.4 minutes over 45 games, including 14 playoff games (13.6 PPG). 2026-27 club | outlook: Added in the Dec 23 update after a follower asked. Productive pro at 20. Older than most of the class at 21, so the upside case is smaller. | depth: Rotation forward for Zielona Gora.
+#111 Jayden Ross | Sr SF 6'7" ?lb age22.9 | cons 76.0 {'ESPN': 76}
+  pct(wings): top Free throw % 96, Turnovers 96, 3-point volume 91, True shooting % 72 | low Passing 16, Steals 16, Rebounding 0 | 3PAr65.3 FTr27.7 ATO1.31 p36 13.4/3.7/1.6 stl0.9 blk0.4 to1.2
+  vs top-quarter opp: 7g 7.6p TS56 3P10-29 | others: 6g 15.5p TS71 3P15-37 | last5 13.8p | best: Dec 8 vs Mississippi Valley State 25p 4r 1a 8-16 FG 5-13 3P
+  prior: 2025-26: 4.6 PPG off the bench, 39% from three. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Starting wing.
+#112 Braeden Shrewsberry | Sr SG 6'4" 205lb age22.0 | cons None {}
+  pct(guards): top 3-point volume 96, Turnovers 88, True shooting % 87, 3-point % 86 | low Free throw % 14, Steals 9, Getting to the line 4 | 3PAr69.0 FTr15.5 ATO1.89 p36 19.5/3.7/3.0 stl0.8 blk0.1 to1.6
+  vs top-quarter opp: 7g 17.6p TS64 3P24-58 | others: 6g 16.5p TS71 3P23-49 | last5 18.2p | best: Dec 12 vs Ohio State 31p 3r 3a 10-16 FG 6-10 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: Starting guard.
+#113 Dante Allen | So SG 6'4" ?lb age20.5 | cons 70.5 {'ESPN': 71, 'SV': 70}
+  pct(guards): top Free throw % 91, Rebounding 86, True shooting % 72, Blocks 65 | low Getting to the line 32, 3-point % 29, Scoring 28 | 3PAr36.8 FTr31.6 ATO2.5 p36 15.9/6.3/5.3 stl1.8 blk0.4 to2.1
+  vs top-quarter opp: 6g 14.8p TS68 3P9-20 | others: 8g 9.4p TS58 3P5-22 | last5 12.0p | best: Nov 27 @ Alabama 23p 6r 4a 9-13 FG 1-4 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#114 Dame Sarr | So SF 6'8" 190lb age21.1 | cons 42.0 {'ESPN': 40, 'NDR': 49, 'TK': 41, 'HO': 44, 'SV': 42, 'TPM': 36}
+  pct(wings): top Getting to the line 88, 3-point volume 82, Steals 72, Blocks 49 | low 3-point % 19, Scoring 18, Rebounding 9 | 3PAr54.2 FTr63.9 ATO1.09 p36 13.3/5.4/2.5 stl1.8 blk0.8 to2.3
+  vs top-quarter opp: 5g 7.0p TS49 3P2-14 | others: 8g 11.4p TS64 3P10-31 | last5 9.2p | best: Nov 2 vs Army 16p 4r 3a 5-5 FG 0-0 3P
+  prior: 2025-26 (Fr.): 6.4 PPG, 3.8 RPG, 1.1 APG, 32.3 3P% on 3.5 attempts, 30 starts. Shot 40%+ at FC Barcelona on low volume. | outlook: Ball Durham: could be a breakout star, reshaped his body and his shot. SI: if the three gets near 40% he is in lottery talks. | depth: Starting wing (Ball Durham, CBS, SI). Duke five: Caleb Foster, John Blackwell, S
+#115 Neoklis Avdalas | So SG/SF 6'8" 187lb age21.4 | cons 61.2 {'ESPN': 82, 'NDR': 38, 'TK': 52, 'TPM': 73}
+  pct(wings): top Passing 98, Getting to the line 68, Assist to turnover 63, 3-point volume 37 | low True shooting % 4, Free throw % 4, Turnovers 2 | 3PAr31.2 FTr46.9 ATO1.5 p36 13.6/5.3/5.7 stl1.1 blk0.4 to3.8
+  vs top-quarter opp: 1g 14.0p TS46 3P0-3 | others: 3g 7.3p TS47 3P2-7 | last5 9.0p | best: Nov 2 vs Western Carolina 13p 7r 4a 4-8 FG 2-4 3P
+  prior: 2025-26 (Fr., Virginia Tech): 12.1 PPG, 4.6 APG, 3.1 RPG in 31 games. | outlook: CBS: valuable point-forward archetype. UNC's ceiling depends on Able and Avdalas making a Year 2 jump. | depth: Starting guard/point-forward for UNC.
+#116 Dedan Thomas Jr. | Sr PG 6'1" ?lb age22.6 | cons 63.0 {'ESPN': 63, 'SV': 63}
+  pct(guards): top Assist to turnover 86, Passing 84, 3-point % 84, Getting to the line 80 | low Blocks 17, Rebounding 12, 3-point volume 3 | 3PAr14.8 FTr48.6 ATO3.17 p36 17.2/3.0/6.6 stl1.3 blk0.1 to2.1
+  vs top-quarter opp: 8g 18.1p TS59 3P6-12 | others: 5g 10.4p TS53 3P3-9 | last5 12.6p | best: Nov 18 @ Florida 30p 2r 2a 10-17 FG 2-2 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#117 Pharrel Payne | Sr PF/C 6'9" ?lb age22.9 | cons 96.0 {'ESPN': 96}
+  pct(bigs): top Getting to the line 98, Scoring 89, True shooting % 79, Free throw % 57 | low Passing 5, Assist to turnover 5, Steals 3 | 3PAr0.9 FTr107.5 ATO0.32 p36 22.0/9.0/0.7 stl0.4 blk1.2 to2.2
+  vs top-quarter opp: 7g 13.9p TS61 3P0-0 | others: 6g 20.8p TS80 3P0-1 | last5 19.2p | best: Nov 20 vs Wagner 25p 13r 1a 9-11 FG 0-0 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#118 Dior Johnson | Sr PG 6'3" 190lb age22.0 | cons None {}
+  pct(guards): top Free throw % 98, Scoring 97, Turnovers 96, Assist to turnover 87 | low Steals 26, 3-point volume 20, Blocks 0 | 3PAr31.3 FTr45.5 ATO3.21 p36 27.9/4.6/3.5 stl1.3 blk0.0 to1.1
+  vs top-quarter opp: 6g 25.7p TS58 3P13-33 | others: 8g 25.5p TS69 3P17-40 | last5 22.8p | best: Nov 2 vs Florida Gulf Coast 41p 2r 2a 13-15 FG 4-4 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: Starting point guard.
+#119 Somto Cyril | Jr C 6'11" 260lb age21.5 | cons 64.5 {'BR': 59, 'TPM': 70}
+  pct(bigs): top Blocks 92, Getting to the line 89, True shooting % 84, Steals 62 | low Assist to turnover 22, Passing 21, 3-point volume 0 | 3PAr0.0 FTr87.1 ATO0.62 p36 16.1/9.4/1.3 stl1.3 blk3.7 to2.1
+  vs top-quarter opp: 6g 7.5p TS74 3P0-0 | others: 8g 9.8p TS70 3P0-0 | last5 9.8p | best: Nov 17 vs Rider 15p 8r 0a 6-8 FG 0-0 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Moved from the 2028 board in the Dec 11 update. He is a junior, so he is eligible now, and B/R and FanSided both rank him for 2027. Coach Jai Lucas ca | depth: Rotation big. Fouls limit his minutes.
+#120 Kashie Natt | Sr SG 6'3" ?lb age22.8 | cons 133.0 {'TPM': 133}
+  pct(guards): top Rebounding 100, Steals 100, Turnovers 87, Free throw % 86 | low True shooting % 38, 3-point % 36, Scoring 25 | 3PAr39.7 FTr37.1 ATO2.53 p36 15.7/9.8/4.3 stl4.6 blk0.5 to1.7
+  vs top-quarter opp: 5g 15.0p TS63 3P6-15 | others: 8g 10.1p TS54 3P10-31 | last5 10.8p | best: Dec 5 vs Saint Mary's 16p 12r 3a 7-10 FG 1-1 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#121 Tyrin Jones | So PF 6'10" 200lb age20.0 | cons None {}
+  pct(bigs): top Turnovers 95, Getting to the line 87, Steals 81, Blocks 81 | low Free throw % 15, Rebounding 11, True shooting % 6 | 3PAr7.6 FTr79.0 ATO1.4 p36 15.5/7.0/1.4 stl1.6 blk2.9 to1.0
+  vs top-quarter opp: 5g 15.2p TS55 3P1-4 | others: 6g 12.7p TS53 3P1-4 | last5 11.6p | best: Nov 19 vs Rutgers 19p 8r 0a 7-12 FG 0-1 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#122 Flory Bidunga | Jr C 6'9" ?lb age22.1 | cons 54.0 {'ESPN': 65, 'TK': 54, 'SV': 59, 'TPM': 38}
+  pct(bigs): top Steals 87, Rebounding 70, Getting to the line 65, True shooting % 59 | low Assist to turnover 40, Free throw % 28, 3-point volume 21 | 3PAr1.9 FTr55.7 ATO0.83 p36 16.3/10.4/1.9 stl1.8 blk2.0 to2.2
+  vs top-quarter opp: 8g 12.4p TS66 3P0-0 | others: 5g 15.0p TS66 3P0-2 | last5 15.0p | best: Nov 19 vs Stetson 25p 12r 3a 10-13 FG 0-1 3P
+  prior: 2025-26 (So., Kansas): 13.3 PPG, 9.0 RPG, 2.6 BPG. | outlook: RotoWire: arguably the best interior defender in the country, with Shelstad forms the best PG-C duo in the nation. | depth: Starting C at Louisville after transferring from Kansas. Five: Jackson Shelstad,
+#123 Thijs De Ridder | So PF 6'9" 238lb age20.6 | cons None {}
+  pct(bigs): top Steals 97, 3-point % 84, 3-point volume 84, Assist to turnover 83 | low True shooting % 24, Getting to the line 19, Blocks 11 | 3PAr42.2 FTr31.1 ATO1.5 p36 18.5/9.6/3.0 stl2.2 blk0.8 to2.0
+  vs top-quarter opp: 4g 11.8p TS47 3P7-23 | others: 9g 15.2p TS66 3P16-34 | last5 9.0p | best: Nov 3 vs Drexel 24p 9r 1a 9-15 FG 2-4 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#124 Alvaro Folgueiras | Sr PF 6'10" ?lb age22.2 | cons 58.0 {'BR': 48, 'TPM': 68}
+  pct(bigs): top 3-point volume 100, Passing 89, 3-point % 73, Assist to turnover 67 | low Rebounding 5, Scoring 2, Blocks 2 | 3PAr76.3 FTr33.9 ATO1.2 p36 9.1/6.3/3.9 stl0.7 blk0.3 to3.3
+  vs top-quarter opp: 8g 5.4p TS62 3P8-22 | others: 5g 8.2p TS61 3P10-23 | last5 5.0p | best: Nov 27 vs Tennessee 15p 1r 3a 4-7 FG 4-7 3P
+  prior:  | outlook: B/R mocks him 40, FanSided ranks him 48. | depth: Projected starting PF at Louisville alongside Bidunga, with Ekezie behind them.
+#125 Kayden Mingo | So PG 6'1" ?lb age20.4 | cons 56.0 {'ESPN': 57, 'NDR': 46, 'SV': 57, 'TPM': 64}
+  pct(guards): top Assist to turnover 80, Passing 74, Rebounding 67, Scoring 64 | low Blocks 17, True shooting % 10, Free throw % 2 | 3PAr44.6 FTr29.3 ATO2.8 p36 19.7/5.2/5.9 stl1.8 blk0.1 to2.1
+  vs top-quarter opp: 5g 19.2p TS52 3P14-37 | others: 7g 12.9p TS53 3P9-33 | last5 16.4p | best: Dec 5 vs Memphis 18p 6r 9a 6-13 FG 3-7 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#126 Christian Gurdak | So C 6'10" 265lb age20.4 | cons None {}
+  pct(bigs): top Scoring 86, Free throw % 78, Turnovers 68, Rebounding 62 | low Assist to turnover 21, Passing 16, Steals 13 | 3PAr4.6 FTr47.2 ATO0.6 p36 21.8/10.1/1.2 stl0.6 blk1.5 to1.9
+  vs top-quarter opp: 4g 14.8p TS57 3P0-3 | others: 7g 15.7p TS70 3P2-2 | last5 14.4p | best: Nov 13 vs Bryant 20p 14r 1a 8-11 FG 0-0 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#127 Marcis Ponder | Fr C 7'0" 285lb age19.0 | cons None {}
+  pct(bigs): top Rebounding 98, Getting to the line 94, True shooting % 68, Blocks 51 | low Passing 0, 3-point volume 0, Assist to turnover 0 | 3PAr0.0 FTr91.1 ATO0.06 p36 14.1/15.9/0.1 stl0.3 blk1.9 to2.1
+  vs top-quarter opp: 4g 4.2p TS69 3P0-0 | others: 10g 8.9p TS67 3P0-0 | last5 6.6p | best: Dec 16 vs Jacksonville 13p 10r 0a 4-6 FG 0-0 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: Rotation center.
+#128 Chandler Bing | So SG/SF 6'6" ?lb age20.4 | cons 93.0 {'SV': 93}
+  pct(wings): top 3-point % 92, True shooting % 89, Assist to turnover 88, Turnovers 86 | low Scoring 42, Rebounding 26, Free throw % 5 | 3PAr35.6 FTr50.0 ATO2.23 p36 16.2/6.3/3.2 stl1.7 blk0.9 to1.4
+  vs top-quarter opp: 5g 11.4p TS69 3P7-14 | others: 8g 11.2p TS65 3P7-18 | last5 10.8p | best: Nov 13 vs Prairie View A&M 15p 4r 4a 5-7 FG 0-1 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Rotation wing.
+#129 Tristan Reed | Fr C 6'10" 250lb age19.0 | cons None {}
+  pct(bigs): top Rebounding 95, Turnovers 83, Blocks 59, True shooting % 57 | low Free throw % 22, Scoring 21, 3-point volume 0 | 3PAr0.0 FTr46.8 ATO0.92 p36 14.0/13.9/1.6 stl1.1 blk2.1 to1.7
+  vs top-quarter opp: 6g 6.0p TS61 3P0-0 | others: 7g 8.9p TS68 3P0-0 | last5 8.4p | best: Dec 19 vs VCU 18p 13r 2a 8-10 FG 0-0 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#130 Brandon Benjamin | So PF/C 6'8" 230lb age20.0 | cons None {}
+  pct(bigs): top True shooting % 95, Rebounding 90, Blocks 84, Steals 71 | low Assist to turnover 30, Passing 29, 3-point volume 17 | 3PAr1.1 FTr37.9 ATO0.76 p36 17.0/13.1/1.5 stl1.4 blk3.1 to1.9
+  vs top-quarter opp: 3g 7.3p TS57 3P0-0 | others: 11g 11.6p TS78 3P0-1 | last5 15.2p | best: Dec 5 vs UMass Lowell 25p 6r 0a 10-10 FG 0-0 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 24 update. | depth: 
+#131 Moustapha Thiam | Jr C 7'1" ?lb age21.3 | cons 65.5 {'ESPN': 79, 'NDR': 53, 'TK': 56, 'TPM': 74}
+  pct(bigs): top Rebounding 89, Blocks 89, Passing 63, Free throw % 63 | low Assist to turnover 37, True shooting % 29, Turnovers 17 | 3PAr24.6 FTr43.5 ATO0.79 p36 16.6/12.8/2.5 stl1.0 blk3.5 to3.2
+  vs top-quarter opp: 5g 11.0p TS59 3P5-13 | others: 4g 11.2p TS63 3P1-4 | last5 13.2p | best: Dec 5 vs Louisville 25p 6r 3a 10-13 FG 2-3 3P
+  prior: 2025-26 (Jr., Cincinnati): 12.8 PPG, 7.1 RPG, 1.6 BPG in 28.7 mpg. | outlook: UM Hoops: one of the top bigs in the portal, crucial for anchoring the Wolverine defense. | depth: Starting C for the defending national champions under interim coach Mike Boynton
+#132 Quinn Ellis | Sr PG 6'5" ?lb age23.0 | cons None {}
+  pct(guards): top Assist to turnover 99, Passing 93, Turnovers 87, Rebounding 77 | low Scoring 7, Free throw % 6, 3-point % 0 | 3PAr25.3 FTr41.4 ATO4.64 p36 10.7/5.9/7.9 stl2.2 blk0.4 to1.7
+  vs top-quarter opp: 8g 10.8p TS57 3P1-13 | others: 6g 8.7p TS62 3P2-12 | last5 9.4p | best: Nov 18 vs Siena 14p 5r 10a 6-10 FG 2-5 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#133 Sebastian Rancik | Jr PF 6'9" 220lb age21.6 | cons 64.6 {'ESPN': 48, 'BR': 33, 'NDR': 55, 'SV': 66, 'TPM': 121}
+  pct(bigs): top Scoring 97, Free throw % 93, Getting to the line 86, 3-point volume 68 | low Rebounding 16, Turnovers 13, Blocks 5 | 3PAr33.1 FTr68.6 ATO0.78 p36 24.7/7.3/2.5 stl0.7 blk0.6 to3.3
+  vs top-quarter opp: 4g 22.0p TS57 3P4-19 | others: 10g 21.5p TS72 3P16-39 | last5 23.6p | best: Dec 12 @ Texas A&M 31p 9r 1a 9-14 FG 1-3 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#134 KJ Lewis | Sr SG 6'4" ?lb ageNone | cons 87.0 {'ESPN': 87}
+  pct(guards): top Blocks 97, Getting to the line 81, Rebounding 70, 3-point % 68 | low Passing 22, Assist to turnover 13, Scoring 12 | 3PAr35.7 FTr49.0 ATO1.22 p36 14.1/5.5/3.3 stl2.0 blk0.9 to2.7
+  vs top-quarter opp: 6g 8.3p TS58 3P3-7 | others: 8g 11.4p TS60 3P11-28 | last5 13.0p | best: Dec 22 vs Western Michigan 22p 1r 6a 7-11 FG 4-7 3P
+  prior: Previously at Arizona and Georgetown. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Rotation guard.
+#135 Qayden Samuels | Fr SF 6'6" 225lb age19.0 | cons None {}
+  pct(wings): top 3-point volume 95, Free throw % 93, Getting to the line 82, Passing 61 | low Assist to turnover 18, Turnovers 14, Blocks 9 | 3PAr67.0 FTr60.4 ATO0.87 p36 17.4/7.5/2.8 stl1.5 blk0.3 to3.2
+  vs top-quarter opp: 7g 8.4p TS49 3P8-32 | others: 6g 11.2p TS61 3P9-29 | last5 10.2p | best: Dec 16 @ South Florida 10p 11r 3a 3-7 FG 1-4 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#136 Magoon Gwath | Sr C 7'0" ?lb age23.1 | cons 151.0 {'TPM': 151}
+  pct(bigs): top Blocks 94, Scoring 78, 3-point volume 75, True shooting % 68 | low Rebounding 40, Assist to turnover 14, Passing 8 | 3PAr36.9 FTr48.8 ATO0.54 p36 20.0/9.0/1.0 stl1.3 blk3.8 to1.9
+  vs top-quarter opp: 5g 10.6p TS73 3P5-13 | others: 8g 10.6p TS65 3P6-18 | last5 10.2p | best: Dec 1 vs North Alabama 16p 5r 1a 7-8 FG 0-0 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Rotation big.
+#137 Tre Singleton | So SF 6'8" ?lb age20.6 | cons None {}
+  pct(wings): top Scoring 68, True shooting % 68, Getting to the line 65, Blocks 61 | low Free throw % 20, Assist to turnover 12, 3-point volume 9 | 3PAr12.4 FTr45.3 ATO0.86 p36 19.8/6.9/2.3 stl1.7 blk0.9 to2.6
+  vs top-quarter opp: 6g 15.7p TS66 3P4-8 | others: 7g 16.7p TS63 3P2-9 | last5 13.2p | best: Nov 6 vs Southern Miss 28p 9r 1a 10-17 FG 1-1 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#138 Robert Wright III | Jr PG 6'1" ?lb age21.2 | cons 101.5 {'ESPN': 88, 'TPM': 115}
+  pct(guards): top Scoring 87, Assist to turnover 83, Passing 80, Steals 78 | low Blocks 17, Rebounding 14, 3-point % 13 | 3PAr32.1 FTr28.4 ATO3.12 p36 24.1/3.2/6.4 stl2.5 blk0.1 to2.0
+  vs top-quarter opp: 3g 21.0p TS47 3P6-18 | others: 7g 19.7p TS60 3P8-34 | last5 18.0p | best: Nov 2 vs Ohio State 35p 1r 5a 10-16 FG 4-5 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#139 Mouhamed Sylla | So C 6'10" 230lb age20.0 | cons None {}
+  pct(bigs): top Turnovers 89, Steals 76, Rebounding 73, True shooting % 65 | low 3-point volume 22, Assist to turnover 17, Passing 6 | 3PAr4.0 FTr37.3 ATO0.55 p36 15.7/10.6/0.8 stl1.5 blk2.0 to1.5
+  vs top-quarter opp: 7g 8.0p TS70 3P1-3 | others: 7g 8.7p TS65 3P0-0 | last5 8.0p | best: Dec 5 vs Virginia Tech 16p 3r 0a 7-9 FG 0-1 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#140 Kellen Thames | Sr SG/SF 6'6" 210lb age23.0 | cons None {}
+  pct(wings): top True shooting % 96, Rebounding 95, Scoring 86, Steals 82 | low Free throw % 16, 3-point volume 5, Blocks 2 | 3PAr6.2 FTr50.0 ATO1.33 p36 21.7/9.9/2.5 stl2.1 blk0.1 to1.9
+  vs top-quarter opp: 6g 12.5p TS75 3P1-4 | others: 7g 13.9p TS72 3P1-2 | last5 13.4p | best: Nov 10 vs Northern Kentucky 18p 7r 2a 8-8 FG 0-0 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 24 update. | depth: 
+#141 Trent Egbiremolen | Fr SG 6'5" ?lb age19.4 | cons None {}
+  pct(guards): top Blocks 94, Getting to the line 94, Rebounding 90, Scoring 61 | low 3-point % 10, Passing 9, Assist to turnover 4 | 3PAr33.1 FTr58.3 ATO0.97 p36 19.5/7.0/2.5 stl1.5 blk0.8 to2.5
+  vs top-quarter opp: 2g 16.5p TS52 3P4-12 | others: 12g 18.5p TS59 3P11-46 | last5 22.2p | best: Dec 15 @ Monmouth 33p 5r 2a 11-17 FG 1-4 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from X scouting chatter. | depth: Starter.
+#142 Xavier Edmonds | Sr PF 6'8" 252lb age22.7 | cons 107.5 {'ESPN': 85, 'TPM': 130}
+  pct(bigs): top Steals 94, Scoring 84, Rebounding 79, Getting to the line 79 | low Free throw % 30, True shooting % 25, Turnovers 17 | 3PAr16.8 FTr63.9 ATO0.89 p36 21.2/11.5/2.9 stl2.0 blk2.2 to3.2
+  vs top-quarter opp: 5g 12.6p TS59 3P3-9 | others: 8g 15.1p TS61 3P3-11 | last5 16.2p | best: Dec 8 vs Alabama State 19p 8r 4a 7-9 FG 0-0 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: All-Big 12 third team as a junior. Size, rebounding and a real three give him a second-round path. Moved up on Dec 12. | depth: Rotation forward.
+#143 Blake Harper | Jr SF 6'7" 220lb age21.0 | cons None {}
+  pct(wings): top Getting to the line 98, True shooting % 91, Scoring 89, Free throw % 84 | low Steals 25, Rebounding 5, Blocks 0 | 3PAr44.6 FTr77.7 ATO1.84 p36 22.9/5.3/3.2 stl1.1 blk0.0 to1.7
+  vs top-quarter opp: 4g 24.5p TS66 3P12-24 | others: 9g 16.9p TS68 3P14-38 | last5 20.2p | best: Dec 19 @ Mississippi State 33p 6r 3a 6-13 FG 4-6 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#144 Cayden Boozer | So PG 6'4" ?lb age19.9 | cons 69.0 {'TK': 58, 'SV': 71, 'TPM': 78}
+  pct(guards): top Free throw % 83, Rebounding 80, Passing 80, Assist to turnover 77 | low Scoring 13, 3-point volume 7, Blocks 0 | 3PAr22.2 FTr35.6 ATO2.71 p36 14.3/6.0/6.4 stl1.7 blk0.0 to2.4
+  vs top-quarter opp: 5g 11.4p TS64 3P3-8 | others: 8g 8.8p TS59 3P4-12 | last5 11.0p | best: Dec 1 @ Florida 25p 6r 7a 10-12 FG 1-1 3P
+  prior: 2025-26 (Duke): 7.7 PPG, 2.3 RPG, 3.0 APG, 59.2 TS%, 6.6 BPM (Tankathon). | outlook: Duke coverage: 'Boozer's the best facilitator on the roster.' | depth: Battle for PG1 with Caleb Foster. CBS lists him as a top reserve, says Foster ho
+#145 Jaylen Petty | So PG/SG 6'1" 175lb age20.0 | cons None {}
+  pct(guards): top Turnovers 96, Free throw % 91, Assist to turnover 90, 3-point % 81 | low Steals 26, Blocks 17, Getting to the line 13 | 3PAr52.4 FTr21.4 ATO3.27 p36 16.7/5.5/3.6 stl1.3 blk0.1 to1.1
+  vs top-quarter opp: 4g 13.8p TS56 3P8-21 | others: 8g 14.1p TS64 3P20-45 | last5 14.6p | best: Nov 6 vs North Florida 22p 4r 3a 8-12 FG 3-6 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#146 Massamba Diop | So C 7'1" 230lb age22.5 | cons 58.0 {'NDR': 59, 'TPM': 57}
+  pct(bigs): top 3-point volume 48, Turnovers 46, True shooting % 37, Steals 35 | low Passing 10, Scoring 8, Free throw % 2 | 3PAr16.9 FTr26.8 ATO0.53 p36 12.4/8.7/1.1 stl0.9 blk1.4 to2.2
+  vs top-quarter opp: 7g 6.1p TS55 3P2-9 | others: 5g 11.0p TS68 3P3-3 | last5 9.2p | best: Nov 25 @ Kansas State 18p 7r 0a 8-11 FG 2-2 3P
+  prior: 2025-26 (Fr., Arizona State): 13.6 PPG, 5.8 RPG, 1.1 APG, 2.1 BPG, 56.9 FG% in 33 starts. 7-1 with a 7-4 wingspan. | outlook: Gonzaga On SI: the rim protector the Zags haven't had since Chet Holmgren, possible All-conference and 2027 draft consideration. | depth: Starting C at Gonzaga next to Braden Huff after transferring from Arizona State.
+#147 Donovan Dent | Sr PG 6'2" 185lb age23.0 | cons None {}
+  pct(guards): top Passing 97, Blocks 97, Assist to turnover 93, Steals 68 | low True shooting % 6, 3-point volume 4, Rebounding 1 | 3PAr16.5 FTr38.2 ATO3.7 p36 15.7/2.4/8.8 stl2.3 blk0.9 to2.4
+  vs top-quarter opp: 6g 17.3p TS48 3P4-12 | others: 7g 13.6p TS53 3P4-16 | last5 13.4p | best: Nov 21 vs Queens University 20p 2r 10a 6-12 FG 1-2 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#148 Miles Rubin | Sr C 6'10" ?lb age23.0 | cons 86.0 {'SV': 86}
+  pct(bigs): top Blocks 94, True shooting % 92, Turnovers 87, Steals 35 | low Passing 10, Scoring 5, 3-point volume 0 | 3PAr0.0 FTr35.8 ATO0.69 p36 11.3/7.8/1.1 stl0.9 blk3.8 to1.6
+  vs top-quarter opp: 6g 7.0p TS73 3P0-0 | others: 7g 6.9p TS73 3P0-0 | last5 5.2p | best: Nov 17 vs Michigan State 14p 8r 0a 6-8 FG 0-0 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Rotation big.
+#149 Bastien Grasshoff | Intl PG/SG 6'6" ?lb age20.1 | cons 83.0 {'ESPN': 83}
+  prior: 2025-26 (age 18): 8.7 PPG, 2.2 APG, 37.8% from three across Betclic Elite, BCL and the Espoirs (RealGM). | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Rotation guard for Le Mans.
+#150 Tae Simmons | So SF/PF 6'6" 235lb age20.0 | cons None {}
+  pct(wings): top Steals 93, Rebounding 91, True shooting % 86, Scoring 79 | low Assist to turnover 26, Passing 18, 3-point volume 2 | 3PAr2.1 FTr48.5 ATO1.0 p36 21.2/9.2/1.8 stl2.7 blk0.8 to1.8
+  vs top-quarter opp: 4g 13.5p TS60 3P1-2 | others: 8g 12.9p TS71 3P0-0 | last5 16.2p | best: Nov 27 @ Texas Tech 21p 7r 2a 7-9 FG 0-0 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 24 update. | depth: 
+#151 Ben Hammond | Jr PG 5'11" 170lb age21.0 | cons None {}
+  pct(guards): top Steals 91, Free throw % 77, 3-point volume 77, 3-point % 75 | low Getting to the line 36, Rebounding 26, Blocks 17 | 3PAr52.9 FTr35.3 ATO2.21 p36 20.8/3.7/5.3 stl3.1 blk0.1 to2.4
+  vs top-quarter opp: 4g 22.0p TS66 3P9-22 | others: 10g 15.3p TS59 3P28-68 | last5 12.4p | best: Nov 10 @ Iowa 32p 4r 4a 9-16 FG 3-5 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#152 Rakim Chaney | So PG/SG 6'3" 185lb age20.4 | cons None {}
+  pct(guards): top Turnovers 87, Steals 75, Assist to turnover 68, Blocks 65 | low 3-point % 29, Free throw % 23, True shooting % 16 | 3PAr40.6 FTr42.6 ATO2.55 p36 16.9/4.8/4.4 stl2.4 blk0.4 to1.7
+  vs top-quarter opp: 1g 35.0p TS74 3P4-8 | others: 12g 13.6p TS51 3P17-55 | last5 10.0p | best: Nov 6 @ Purdue 35p 8r 6a 14-22 FG 4-8 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 15 update. Needs another year, likely at a bigger program. | depth: Starting guard.
+#153 Trent Perry | Jr PG 6'4" ?lb age21.5 | cons 113.0 {'SV': 85, 'TPM': 141}
+  pct(guards): top 3-point % 94, Passing 86, Assist to turnover 84, Getting to the line 75 | low 3-point volume 32, Steals 26, Free throw % 24 | 3PAr34.5 FTr47.9 ATO3.16 p36 20.1/5.1/7.0 stl1.3 blk0.2 to2.2
+  vs top-quarter opp: 4g 15.2p TS50 3P6-15 | others: 7g 15.9p TS67 3P13-26 | last5 15.8p | best: Dec 13 @ Washington 31p 4r 6a 12-18 FG 4-5 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#154 Alex Wilkins | So SG 6'6" 170lb age20.0 | cons None {}
+  pct(guards): top Free throw % 70, 3-point volume 64, Steals 45, 3-point % 36 | low Assist to turnover 16, Getting to the line 7, Rebounding 0 | 3PAr44.7 FTr19.4 ATO1.24 p36 14.8/2.0/3.6 stl1.7 blk0.1 to2.9
+  vs top-quarter opp: 6g 9.0p TS50 3P5-21 | others: 7g 10.4p TS63 3P11-25 | last5 9.4p | best: Dec 19 @ North Carolina 20p 0r 1a 7-8 FG 3-4 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: Starting guard.
+#155 Miles Byrd | Sr SG/SF 6'5" 175lb age22.8 | cons 68.2 {'ESPN': 77, 'BR': 58, 'SV': 77, 'TPM': 61}
+  pct(wings): top Steals 100, 3-point volume 95, Blocks 89, Free throw % 89 | low Scoring 4, Getting to the line 4, True shooting % 0 | 3PAr67.0 FTr17.0 ATO0.97 p36 9.7/5.5/2.7 stl4.3 blk1.7 to2.8
+  vs top-quarter opp: 8g 6.2p TS37 3P8-45 | others: 6g 9.3p TS52 3P10-30 | last5 5.0p | best: Nov 14 vs Colorado 17p 7r 2a 6-19 FG 2-13 3P
+  prior: 2025-26 (San Diego State): 10.4 PPG, 4.7 RPG, 2.6 APG, 1.9 SPG, 1.2 BPG, BPM 8.5 (Tankathon). | outlook: B/R: bounce-back candidate after the shot and consistency slipped. Data flag: limited coverage found. | depth: Transferred from San Diego State to Providence. Role not confirmed.
+#156 Nik Khamenia | So SF/PF 6'8" 215lb age20.5 | cons 74.2 {'ESPN': 72, 'TK': 53, 'SV': 83, 'TPM': 89}
+  pct(wings): top True shooting % 100, 3-point volume 81, Scoring 70, Passing 46 | low Assist to turnover 4, Getting to the line 0, Turnovers 0 | 3PAr52.4 FTr0.0 ATO0.67 p36 20.6/5.8/2.6 stl0.6 blk0.6 to3.9
+  vs top-quarter opp: 1g 7.0p TS70 3P1-2 | others: 2g 12.5p TS78 3P5-9 | last5 10.7p | best: Nov 2 vs Gardner-Webb 14p 6r 3a 6-11 FG 2-6 3P
+  prior:  | outlook: ESPN ranks him 50. | depth: Starting forward before the injury. Colben Landrew took his spot.
+#157 Juke Harris | Jr SG/SF 6'7" ?lb age21.9 | cons 39.3 {'TK': 44, 'HO': 20, 'TPM': 54}
+  pct(wings): top 3-point volume 70, Turnovers 56, Rebounding 51, Assist to turnover 47 | low Free throw % 11, Blocks 9, True shooting % 7 | 3PAr47.3 FTr36.4 ATO1.25 p36 13.9/7.4/2.3 stl1.0 blk0.3 to1.8
+  vs top-quarter opp: 6g 11.5p TS57 3P10-27 | others: 7g 7.7p TS40 3P5-25 | last5 10.8p | best: Dec 11 @ Purdue 19p 2r 1a 8-11 FG 3-4 3P
+  prior: 2025-26 (So., Wake Forest): 21.4 PPG, 6.5 RPG, 1.9 APG, 44.4 FG%, 33.2 3P%, 78.3 FT% in 35.2 mpg, started all 35. ACC Most Improved Player, All-ACC se | outlook: Yahoo / On3: No. 4 player in the 2026 portal. B/R: winning at Tennessee should help turn scouts into buyers. | depth: Expected starting wing and top scorer at Tennessee after transferring from Wake 
+#158 Darren Harris | Jr SG 6'5" ?lb age21.4 | cons 91.0 {'SV': 91}
+  pct(guards): top 3-point volume 100, Getting to the line 99, Turnovers 97, True shooting % 86 | low Passing 3, Steals 0, Blocks 0 | 3PAr78.2 FTr62.1 ATO2.0 p36 18.6/4.4/2.0 stl0.4 blk0.0 to1.0
+  vs top-quarter opp: 7g 13.9p TS67 3P15-41 | others: 7g 15.9p TS65 3P23-56 | last5 18.4p | best: Dec 22 vs Fairleigh Dickinson 39p 8r 3a 12-24 FG 9-20 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#159 Bryson Lucas | Sr SF/PF 6'7" 204lb age23.4 | cons None {}
+  pct(wings): top Steals 95, Blocks 93, Assist to turnover 70, Turnovers 65 | low True shooting % 37, 3-point % 25, Getting to the line 11 | 3PAr34.7 FTr22.9 ATO1.61 p36 17.2/6.8/2.7 stl2.9 blk1.8 to1.7
+  vs top-quarter opp: 1g 12.0p TS68 3P3-7 | others: 12g 14.2p TS57 3P11-43 | last5 14.0p | best: Dec 7 @ Loyola Marymount 22p 2r 3a 9-12 FG 2-5 3P
+  prior: Fifth-year senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 15 update. Out of eligibility after this season, so he heads to the draft or the G League. | depth: Starting forward.
+#160 Jermaine O'Neal Jr. | So SG/SF 6'5" 185lb age20.0 | cons None {}
+  pct(wings): top Getting to the line 95, True shooting % 93, Turnovers 86, Free throw % 78 | low 3-point volume 40, Rebounding 30, Passing 18 | 3PAr32.7 FTr69.2 ATO1.29 p36 19.1/6.5/1.8 stl1.8 blk1.0 to1.4
+  vs top-quarter opp: None | others: 8g 12.1p TS71 3P6-17 | last5 10.8p | best: Dec 19 @ UNLV 15p 4r 0a 3-5 FG 0-1 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 24 update. | depth: 
+#161 Anthony Robinson II | Sr SG 6'3" ?lb age22.8 | cons 148.0 {'TPM': 148}
+  pct(guards): top Getting to the line 93, Rebounding 80, Steals 78, Free throw % 67 | low Scoring 29, Turnovers 22, 3-point % 16 | 3PAr37.2 FTr57.7 ATO1.71 p36 16.0/6.0/5.0 stl2.5 blk0.4 to2.9
+  vs top-quarter opp: 3g 14.0p TS58 3P5-13 | others: 7g 10.3p TS58 3P3-16 | last5 10.0p | best: Nov 2 @ Florida A&M 16p 8r 5a 7-9 FG 1-1 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#162 Dillan Shaw | So SF 6'7" ?lb age20.5 | cons None {}
+  pct(wings): top Rebounding 93, Turnovers 86, 3-point volume 77, Assist to turnover 72 | low Scoring 11, True shooting % 5, Getting to the line 2 | 3PAr49.0 FTr16.8 ATO1.67 p36 12.3/9.4/2.3 stl1.2 blk0.9 to1.4
+  vs top-quarter opp: 3g 16.0p TS52 3P5-16 | others: 10g 11.2p TS47 3P18-60 | last5 12.6p | best: Nov 26 @ South Carolina 19p 11r 2a 6-14 FG 3-8 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#163 Amare Bynum | So PF 6'8" ?lb age20.4 | cons 63.0 {'ESPN': 64, 'BR': 43, 'SV': 78, 'TPM': 67}
+  pct(bigs): top Scoring 68, 3-point volume 63, Turnovers 62, True shooting % 41 | low Blocks 16, Rebounding 5, Steals 3 | 3PAr30.5 FTr39.0 ATO0.76 p36 18.3/6.3/1.5 stl0.4 blk1.0 to2.0
+  vs top-quarter opp: 5g 13.6p TS55 3P6-21 | others: 9g 17.4p TS66 3P7-26 | last5 18.0p | best: Dec 15 vs Stony Brook 29p 4r 3a 11-18 FG 2-6 3P
+  prior:  | outlook: ESPN ranks him 49, B/R mocks him 35. | depth: Starting PF for Jake Diebler.
+#164 Sebastian Wilkins | So SF/PF 6'8" 220lb age20.0 | cons None {}
+  pct(wings): top Getting to the line 100, Turnovers 96, Steals 86, Rebounding 74 | low 3-point volume 25, Scoring 12, Passing 7 | 3PAr27.7 FTr93.6 ATO1.0 p36 12.8/8.0/1.2 stl2.2 blk0.8 to1.2
+  vs top-quarter opp: 5g 6.8p TS69 3P3-6 | others: 8g 5.4p TS52 3P0-7 | last5 4.4p | best: Nov 13 vs SIU Edwardsville 11p 6r 2a 1-5 FG 0-3 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: Bench forward.
+#165 John Blackwell | Sr SG 6'4" 175lb age22.5 | cons 82.2 {'ESPN': 81, 'NDR': 56, 'SV': 90, 'TPM': 102}
+  pct(guards): top 3-point volume 93, Getting to the line 55, Rebounding 52, Turnovers 52 | low Steals 1, Assist to turnover 1, Passing 0 | 3PAr65.9 FTr40.7 ATO0.7 p36 16.0/4.7/1.6 stl0.6 blk0.2 to2.2
+  vs top-quarter opp: 5g 13.4p TS53 3P12-36 | others: 8g 12.1p TS59 3P17-45 | last5 14.4p | best: Nov 25 @ UConn 25p 5r 2a 7-11 FG 5-6 3P
+  prior: 2025-26 (Jr., Wisconsin): 19.1 PPG, 5.1 RPG, 2.3 APG, 43.0 FG%, 38.9 3P% on 7.3 attempts. 15 games of 20+. | outlook: SI Blue Devil Country: has the keys to the offense, set up for an All-American senior year. | depth: Starting SG and Duke's top scoring option.
+#166 Jalen Brown | Fr PG/SG 6'4" ?lb age18.0 | cons None {}
+  vs top-quarter opp: None | others: 1g 10.0p TS85 3P2-3 | last5 10.0p | best: Dec 22 vs Purdue Fort Wayne 10p 2r 2a 3-5 FG 2-3 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 24 update. | depth: 
+#167 Jaxon Richardson | Fr SF 6'5" 205lb age19.7 | cons 56.0 {'HO': 30, 'TPM': 82}
+  pct(wings): top Blocks 88, Steals 82, Turnovers 56, 3-point volume 53 | low Passing 18, Getting to the line 7, Scoring 2 | 3PAr39.3 FTr21.4 ATO1.0 p36 9.6/6.5/1.8 stl2.1 blk1.6 to1.8
+  vs top-quarter opp: 6g 2.0p TS58 3P1-3 | others: 4g 6.2p TS62 3P1-8 | last5 2.0p | best: Nov 17 vs Kennesaw State 12p 6r 0a 6-7 FG 0-1 3P
+  prior: HS senior (Southeastern Prep, Orlando, 38-8 at the time): 12.1 PPG, 6.6 RPG, 1.6 APG, 1.2 SPG, 1.0 BPG (SI, midseason). 2025 EYBL (13 games): 6.8 RPG, | outlook: Bama Hammer: deep wing group makes minutes hard to find. ESPN is highest on him at 22. | depth: Top reserve (CBS, Sept 2026) on an Alabama roster that got bigger this offseason
+#168 Coen Carr | Sr SF 6'6" 215lb age23.0 | cons 86.2 {'NDR': 57, 'TK': 55, 'SV': 88, 'TPM': 145}
+  pct(wings): top Blocks 98, Assist to turnover 58, Turnovers 56, Free throw % 49 | low Steals 25, Scoring 16, 3-point volume 14 | 3PAr20.7 FTr35.4 ATO1.36 p36 13.1/6.9/2.4 stl1.1 blk2.4 to1.8
+  vs top-quarter opp: 5g 9.4p TS55 3P2-8 | others: 7g 8.3p TS55 3P4-9 | last5 8.4p | best: Dec 5 vs Drake 10p 12r 3a 5-9 FG 0-2 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update after showing up on December outlet mocks. | depth: Starter.
+#169 Braden Huff | Sr PF/C 6'10" ?lb age23.2 | cons 98.0 {'ESPN': 97, 'SV': 99}
+  pct(bigs): top Assist to turnover 98, Turnovers 98, Passing 76, Scoring 63 | low Rebounding 11, True shooting % 8, Blocks 5 | 3PAr8.2 FTr28.1 ATO3.33 p36 18.0/7.0/3.0 stl1.2 blk0.6 to0.9
+  vs top-quarter opp: 7g 13.4p TS44 3P0-8 | others: 5g 16.8p TS73 3P1-4 | last5 14.6p | best: Nov 17 vs Montana State 21p 7r 0a 7-9 FG 1-1 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#170 Elliot Cadeau | Sr PG 6'1" ?lb age22.6 | cons None {}
+  pct(guards): top Passing 96, Getting to the line 84, 3-point volume 71, Blocks 65 | low 3-point % 19, True shooting % 14, Turnovers 0 | 3PAr48.3 FTr50.3 ATO1.9 p36 17.9/5.0/8.4 stl1.7 blk0.4 to4.4
+  vs top-quarter opp: 6g 13.8p TS45 3P8-33 | others: 7g 15.9p TS62 3P13-39 | last5 19.4p | best: Dec 21 vs Detroit Mercy 30p 7r 10a 9-14 FG 1-5 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#171 Nolan Winter | Sr C 6'11" 190lb age21.6 | cons 83.0 {'TPM': 83}
+  pct(bigs): top Turnovers 83, 3-point volume 79, Steals 76, Assist to turnover 65 | low Getting to the line 17, 3-point % 8, True shooting % 2 | 3PAr39.1 FTr30.9 ATO1.19 p36 13.8/9.6/2.0 stl1.5 blk1.5 to1.7
+  vs top-quarter opp: 6g 10.0p TS55 3P6-24 | others: 7g 9.9p TS49 3P4-19 | last5 11.8p | best: Nov 15 vs Coastal Carolina 14p 9r 0a 6-11 FG 0-1 3P
+  prior: 2025-26 (Jr.): 13.1 PPG, 8.5 RPG, 12 double-doubles, 70.1% on 2s (20th nationally), 33% from three in 31 games. Missed four late games with an ankle i | outlook: Badgers Wire expects Gard to make him a bigger focal point this season. | depth: Starting C and Wisconsin's only returning starter. Top returning scorer after Bl
+#172 Jake West | So PG 6'3" 180lb age20.0 | cons None {}
+  pct(guards): top Free throw % 97, Passing 80, Assist to turnover 71, Scoring 49 | low Blocks 17, Steals 9, Rebounding 6 | 3PAr39.4 FTr29.0 ATO2.59 p36 18.0/2.6/6.4 stl0.8 blk0.1 to2.5
+  vs top-quarter opp: 5g 16.2p TS52 3P7-27 | others: 6g 19.5p TS61 3P12-34 | last5 17.2p | best: Dec 1 vs Wisconsin 27p 2r 8a 9-16 FG 1-4 3P
+  prior: Stats above are his 2026-27 season. | outlook: Added in the Dec 23 update. | depth: 
+#173 Marc-Owen Fodzo Dada | Intl PG 5'10" ?lb age20.6 | cons 67.0 {'BR': 52, 'NDR': 50, 'TPM': 99}
+  prior: International. 2026-27 season with ASVEL: 27 games across the EuroLeague and French league. | outlook: Added in the Dec 11 update. On ESPN, B/R and FanSided boards. | depth: Starter for ASVEL.
+#174 Eric Reibe | So C 7'1" ?lb age21.0 | cons 60.0 {'ESPN': 60}
+  prior: Played as a freshman on UConn's 2025-26 national runner-up team. Former ESPN No. 2 center in the 2025 class. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Out after offseason foot surgery. No return date announced.
+#175 Money Williams | Sr SG 6'4" ?lb age23.0 | cons 104.0 {'SV': 74, 'TPM': 134}
+  pct(guards): top Free throw % 74, Getting to the line 74, Blocks 65, Rebounding 54 | low Scoring 35, True shooting % 10, 3-point % 9 | 3PAr37.7 FTr47.1 ATO1.87 p36 16.5/4.8/4.1 stl1.8 blk0.4 to2.2
+  vs top-quarter opp: 3g 15.7p TS49 3P7-22 | others: 8g 16.0p TS54 3P6-30 | last5 9.0p | best: Nov 6 vs Massachusetts 35p 9r 5a 10-22 FG 2-7 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#176 Amani Hansberry | Sr PF 6'8" ?lb age22.9 | cons 92.0 {'TPM': 92}
+  pct(bigs): top Passing 83, Steals 76, 3-point volume 70, Assist to turnover 70 | low Rebounding 10, True shooting % 10, Blocks 5 | 3PAr33.3 FTr36.4 ATO1.3 p36 14.6/6.4/3.5 stl1.5 blk0.6 to2.7
+  vs top-quarter opp: 4g 10.2p TS47 3P5-15 | others: 10g 12.2p TS57 3P11-28 | last5 6.6p | best: Nov 13 vs Mount St. Mary's 20p 4r 5a 6-10 FG 3-4 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 12 update from the TPM consensus board. | depth: Starter.
+#177 Darius Bivins | Fr PG 6'0" ?lb age19.5 | cons None {}
+  pct(guards): top Steals 88, Turnovers 70, Assist to turnover 68, Free throw % 55 | low Getting to the line 30, 3-point volume 29, Scoring 19 | 3PAr34.4 FTr30.4 ATO2.55 p36 15.0/4.4/5.0 stl3.0 blk0.3 to2.0
+  vs top-quarter opp: 6g 10.0p TS52 3P4-16 | others: 9g 11.9p TS63 3P12-27 | last5 9.2p | best: Nov 22 vs Menlo 12p 3r 7a 5-8 FG 2-5 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#178 Thomas Dowd | Sr PF 6'8" ?lb age23.0 | cons 96.0 {'SV': 96}
+  pct(bigs): top 3-point % 100, Turnovers 98, Assist to turnover 95, 3-point volume 78 | low Getting to the line 14, Free throw % 3, Scoring 0 | 3PAr39.0 FTr27.1 ATO2.12 p36 8.9/10.7/1.9 stl1.3 blk1.2 to0.9
+  vs top-quarter opp: 4g 8.5p TS79 3P5-8 | others: 9g 5.1p TS52 3P7-15 | last5 6.8p | best: Nov 13 vs Arizona 15p 9r 2a 5-8 FG 4-5 3P
+  prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#179 Roko Prkacin | Fr SF/PF 6'8" ?lb age19.5 | cons None {}
+  pct(wings): top Rebounding 88, True shooting % 84, Getting to the line 84, Scoring 46 | low Turnovers 11, Assist to turnover 5, 3-point volume 4 | 3PAr3.0 FTr62.6 ATO0.79 p36 16.9/8.9/2.6 stl1.4 blk0.5 to3.3
+  vs top-quarter opp: 5g 8.2p TS56 3P0-2 | others: 9g 14.1p TS71 3P1-1 | last5 10.6p | best: Nov 2 vs Canisius 28p 6r 1a 12-14 FG 0-0 3P
+  prior: Freshman. First college season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Comes off the bench.
+#180 Adam Atamna | Intl SG 6'5" 205lb age19.5 | cons 79.5 {'NDR': 51, 'TPM': 108}
+  prior: 2026-27 BBL (Ulm, 3 games): 4 pts in 10 min vs Ludwigsburg, 10 pts, 5 reb, 3 ast in 22 min at Hagen, 3 pts in 21 min vs Wurzburg. About 5.7 PPG in 17. | outlook: B/R No. 49. Data flag: no coverage found. | depth: Rotation PG at ratiopharm Ulm. Ulm signed Marvin Heckel after injuries at the po
+#181 Chase Foster | Fr PF 6'9" ?lb age19.4 | cons 54.0 {'SV': 54}
+  pct(bigs): top Turnovers 87, Steals 83, Free throw % 77, 3-point volume 76 | low True shooting % 13, Passing 3, Assist to turnover 3 | 3PAr37.5 FTr39.0 ATO0.16 p36 15.5/8.1/0.3 stl1.7 blk1.1 to1.6
+  vs top-quarter opp: 5g 11.6p TS58 3P7-20 | others: 9g 13.6p TS56 3P9-31 | last5 11.2p | best: Nov 2 vs Rider 23p 6r 0a 7-12 FG 3-4 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from Sam Vecenie's top 100. | depth: Starter.
+#182 Jaden Toombs | So PF/C 6'10" ?lb age20.6 | cons 94.0 {'TPM': 94}
+  pct(bigs): top Steals 97, Passing 84, Rebounding 67, Assist to turnover 49 | low Free throw % 10, Getting to the line 5, Turnovers 2 | 3PAr12.6 FTr20.2 ATO1.0 p36 16.9/10.2/3.6 stl2.2 blk1.6 to3.6
+  vs top-quarter opp: 4g 14.2p TS68 3P2-5 | others: 10g 10.7p TS61 3P2-10 | last5 13.0p | best: Nov 20 vs South Alabama 12p 11r 5a 5-5 FG 0-0 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Rotation big.
+#183 Dellquan Warren | Jr PG 6'2" 185lb age22.1 | cons None {}
+  pct(guards): top Passing 99, Steals 97, Assist to turnover 87, Blocks 65 | low Getting to the line 3, Scoring 0, True shooting % 0 | 3PAr42.2 FTr12.0 ATO3.21 p36 7.1/3.0/8.9 stl3.4 blk0.4 to2.8
+  vs top-quarter opp: 2g 6.5p TS41 3P2-6 | others: 11g 5.5p TS43 3P9-29 | last5 4.6p | best: Nov 9 vs College of Biblical Studies 8p 2r 12a 3-7 FG 2-6 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 15 update. Elite passer and defender for his level. Needs another year to become a scoring threat. | depth: Starting point guard.
+#184 Chance Mallory | So PG 5'10" ?lb age20.4 | cons 85.0 {'TPM': 85}
+  pct(guards): top Rebounding 83, Steals 75, Passing 74, 3-point volume 74 | low Assist to turnover 42, Blocks 17, Turnovers 12 | 3PAr51.3 FTr37.6 ATO1.9 p36 17.4/6.1/5.9 stl2.4 blk0.1 to3.1
+  vs top-quarter opp: 4g 15.2p TS57 3P9-24 | others: 8g 13.4p TS64 3P15-36 | last5 14.8p | best: Dec 2 vs Kentucky 28p 8r 2a 8-19 FG 4-10 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 12 update from the TPM consensus board. | depth: Starter.
+#185 Zayden High | Jr PF/C 6'10" ?lb age21.6 | cons None {}
+  pct(bigs): top Free throw % 95, Scoring 86, Steals 83, Passing 76 | low Blocks 29, Turnovers 17, 3-point % 16 | 3PAr12.2 FTr48.9 ATO0.94 p36 21.8/10.1/3.0 stl1.7 blk1.4 to3.2
+  vs top-quarter opp: 4g 14.5p TS72 3P2-4 | others: 10g 15.9p TS67 3P2-12 | last5 18.2p | best: Dec 9 vs Jacksonville 24p 13r 3a 7-10 FG 0-0 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from X scouting chatter. | depth: Starter.
+#186 Johann Grünloh | So C 7'0" 250lb age21.9 | cons 74.0 {'ESPN': 66, 'SV': 80, 'TPM': 76}
+  pct(bigs): top Blocks 94, Turnovers 83, Assist to turnover 78, 3-point volume 62 | low True shooting % 16, Steals 13, 3-point % 3 | 3PAr29.6 FTr43.5 ATO1.44 p36 13.6/9.0/2.4 stl0.6 blk3.8 to1.7
+  vs top-quarter opp: 4g 10.8p TS56 3P2-12 | others: 9g 11.6p TS58 3P4-20 | last5 9.2p | best: Dec 8 vs Bethune-Cookman 14p 12r 2a 4-8 FG 0-2 3P
+  prior: 2025-26 (Fr.): 7.1 PPG, 5.2 RPG, 2.2 BPG in 36 starts (Virginia). | outlook: Projected second-rounder in 2025 before he withdrew and chose Virginia. | depth: Starting center at Virginia.
+#187 Aiden Derkack | Fr SG/SF 6'6" 193lb age19.4 | cons None {}
+  pct(wings): top Getting to the line 93, True shooting % 82, Rebounding 75, Passing 67 | low Assist to turnover 21, Turnovers 14, Blocks 9 | 3PAr27.0 FTr69.0 ATO0.92 p36 15.4/8.1/3.0 stl1.7 blk0.3 to3.2
+  vs top-quarter opp: 3g 10.0p TS60 3P3-8 | others: 11g 12.9p TS68 3P6-19 | last5 9.2p | best: Nov 10 vs Siena 25p 10r 4a 9-13 FG 1-2 3P
+  prior: Freshman. First college season. | outlook: Added in the Dec 6 update after a strong start. Not on outlet boards yet. | depth: Starter.
+#188 David Punch | Jr PF 6'7" ?lb age21.6 | cons 71.0 {'ESPN': 61, 'SV': 62, 'TPM': 90}
+  pct(bigs): top Steals 83, Turnovers 83, Assist to turnover 76, Getting to the line 73 | low Rebounding 32, Blocks 29, Free throw % 25 | 3PAr14.0 FTr61.3 ATO1.41 p36 15.9/8.6/2.4 stl1.7 blk1.4 to1.7
+  vs top-quarter opp: 5g 11.6p TS57 3P2-6 | others: 8g 12.2p TS73 3P2-7 | last5 13.4p | best: Nov 19 vs Southern Utah 22p 3r 3a 8-9 FG 1-1 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Rotation forward.
+#189 Bryson Howard | Fr SG/SF 6'4" 190lb age19.3 | cons 41.0 {'TPM': 41}
+  pct(wings): top 3-point volume 93, Turnovers 86, Free throw % 62, Rebounding 56 | low Getting to the line 14, Assist to turnover 9, Passing 4 | 3PAr66.7 FTr23.5 ATO0.8 p36 15.7/7.6/1.1 stl1.4 blk0.8 to1.4
+  vs top-quarter opp: 3g 7.3p TS60 3P4-13 | others: 6g 6.0p TS47 3P5-21 | last5 8.4p | best: Dec 17 vs Grambling 14p 7r 3a 4-8 FG 4-8 3P
+  prior: HS senior (Frisco Heritage): 22.9 PPG, 8.6 RPG, 3.3 APG, 3.2 SPG. Texas Gatorade POY. Son of Josh Howard. | outlook: Ball Durham: tough to see minutes for both Wilkins and Howard. B/R: has the frame, shooting and self-creation but won't get many touches. A 2019 NBA.c | depth: Top reserve (CBS, Sept 2026). Duke's wing rotation is deep.
+#190 Jalen Shelley | Jr PF 6'9" ?lb age21.5 | cons None {}
+  pct(bigs): top Passing 87, Assist to turnover 87, 3-point volume 81, Steals 71 | low Rebounding 29, Blocks 29, Free throw % 8 | 3PAr40.8 FTr42.7 ATO1.6 p36 17.4/8.5/3.7 stl1.4 blk1.4 to2.3
+  vs top-quarter opp: 6g 11.8p TS64 3P8-17 | others: 7g 11.1p TS58 3P8-25 | last5 8.8p | best: Nov 16 vs SE Louisiana 18p 6r 5a 7-10 FG 4-6 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from X scouting chatter. | depth: Rotation forward.
+#191 Nolan Minessale | Jr SG 6'5" 195lb age21.0 | cons None {}
+  pct(guards): top True shooting % 77, Free throw % 76, Blocks 65, 3-point volume 65 | low Turnovers 32, Scoring 22, Getting to the line 17 | 3PAr47.0 FTr26.5 ATO2.05 p36 15.5/4.9/5.1 stl2.0 blk0.4 to2.5
+  vs top-quarter opp: 8g 10.4p TS63 3P12-27 | others: 6g 5.8p TS65 3P3-12 | last5 14.6p | best: Dec 23 @ Butler 25p 6r 5a 9-14 FG 2-3 3P
+  prior: Junior. Stats above are his 2026-27 season. 2025-26 at St. Thomas: 19.8 pts, 4.6 reb, 4.3 ast, 1.6 stl. | outlook: Added in the Dec 13 update after KJ Scouting flagged him. | depth: Comes off the bench.
+#192 Swann Penda | Intl SF/PF 6'8" ?lb age19.4 | cons 86.0 {'ESPN': 86}
+  prior: Played for the Paris U18 and Espoirs team in 2024-25 before joining Le Mans for 2025-26. BWB Europe 2025. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Deep reserve for Le Mans.
+#193 Zvonimir Ivisic | Sr C 7'2" ?lb ageNone | cons 94.0 {'ESPN': 94}
+  pct(bigs): top Blocks 100, 3-point volume 94, Turnovers 83, Rebounding 81 | low Scoring 24, 3-point % 11, Getting to the line 6 | 3PAr55.3 FTr23.7 ATO1.0 p36 14.5/11.7/1.7 stl0.8 blk4.5 to1.7
+  vs top-quarter opp: 4g 7.2p TS62 3P2-11 | others: 6g 3.8p TS62 3P3-10 | last5 5.2p | best: Nov 27 vs Western Kentucky 9p 6r 2a 2-5 FG 1-3 3P
+  prior: Previously at Kentucky and Arkansas. | outlook: Added in the Dec 22 update from ESPN's top 100. | depth: Backup center behind his twin brother Tomislav.
+#194 Bryson Tiller | So C 6'11" ?lb age20.5 | cons 107.0 {'TPM': 107}
+  pct(bigs): top Blocks 75, Free throw % 72, 3-point volume 65, Scoring 63 | low Passing 24, True shooting % 21, Assist to turnover 14 | 3PAr31.3 FTr39.6 ATO0.54 p36 18.0/9.9/1.4 stl1.1 blk2.7 to2.7
+  vs top-quarter opp: 7g 10.3p TS48 3P7-22 | others: 7g 16.4p TS69 3P7-20 | last5 10.8p | best: Nov 18 vs Alcorn State 23p 10r 1a 7-10 FG 1-3 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#195 DeWayne Brown II | So PF 6'8" ?lb age20.6 | cons None {}
+  pct(bigs): top Rebounding 86, True shooting % 67, Free throw % 60, Passing 54 | low Scoring 11, Steals 3, 3-point volume 0 | 3PAr0.0 FTr31.3 ATO0.67 p36 12.6/12.2/2.2 stl0.4 blk1.5 to3.3
+  vs top-quarter opp: 6g 9.8p TS70 3P0-0 | others: 7g 9.7p TS65 3P0-0 | last5 10.2p | best: Nov 3 vs Wofford 17p 17r 3a 7-11 FG 0-0 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#196 Nigel James | So PG 6'0" ?lb age21.5 | cons 71.5 {'HO': 47, 'TPM': 96}
+  pct(guards): top Passing 94, Steals 68, Assist to turnover 55, Blocks 51 | low Getting to the line 6, Turnovers 3, True shooting % 1 | 3PAr30.1 FTr15.8 ATO2.17 p36 13.6/3.9/8.2 stl2.3 blk0.3 to3.8
+  vs top-quarter opp: 7g 10.3p TS38 3P6-23 | others: 6g 9.2p TS58 3P5-17 | last5 11.2p | best: Nov 27 @ Texas A&M 24p 7r 11a 9-18 FG 2-5 3P
+  prior: 2025-26 (Fr.): 16.4 PPG, 4.9 APG, 3.4 RPG, 1.9 SPG, 47.0 FG%, 34.7 3P%, 69.2 FT% in 29.2 mpg. 37.3% assist rate (top 20 nationally per KenPom). | outlook: Anonymous Eagle: productive offensively but his defense did not hold up in Big East play. Marquette went 12-20. | depth: Returning starting PG for Marquette. CT Insider lists him as a Big East preseaso
+#197 Killyan Toure | So PG/SG 6'3" ?lb age20.9 | cons 100.5 {'SV': 72, 'TPM': 129}
+  prior: 2025-26 (Fr.): 8.6 PPG, 3.5 RPG, 2.3 APG, 1.5 SPG in 25.3 mpg. 54 steals, fifth most by an ISU freshman. | outlook: Wide Right & Natty Lite: point-of-attack defender. B/R: even a capable three could get him NBA interest. | depth: Out until mid to late January after August shoulder surgery (Jon Rothstein, 247S
+#198 Julius Price | Fr SG 6'3" ?lb age19.4 | cons None {}
+  pct(guards): top Blocks 65, Getting to the line 62, 3-point volume 54, True shooting % 51 | low Passing 14, Assist to turnover 12, Steals 1 | 3PAr41.5 FTr41.5 ATO1.17 p36 17.6/3.4/2.7 stl0.6 blk0.4 to2.3
+  vs top-quarter opp: 3g 19.3p TS58 3P6-18 | others: 11g 15.3p TS61 3P17-48 | last5 14.0p | best: Nov 26 @ Saint Louis 31p 5r 0a 9-16 FG 5-11 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from X scouting chatter. | depth: Starter.
+#199 Pace Prosser | Jr PG 6'2" ?lb age21.3 | cons None {}
+  pct(guards): top Passing 90, 3-point volume 70, Assist to turnover 64, Rebounding 61 | low Scoring 36, Getting to the line 26, Turnovers 17 | 3PAr47.3 FTr29.1 ATO2.49 p36 16.6/5.0/7.5 stl1.6 blk0.3 to3.0
+  vs top-quarter opp: 2g 6.0p TS34 3P0-8 | others: 12g 17.8p TS63 3P30-70 | last5 19.6p | best: Dec 9 vs St. Bonaventure 25p 7r 15a 10-17 FG 4-6 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from X scouting chatter. | depth: Starter.
+#200 Anthony Felesi | Fr SG 6'5" ?lb age19.4 | cons 100.0 {'TPM': 100}
+  pct(guards): top Blocks 100, Rebounding 84, Turnovers 80, True shooting % 70 | low Scoring 6, Passing 3, 3-point % 1 | 3PAr24.2 FTr27.3 ATO1.06 p36 9.9/6.2/2.0 stl1.8 blk1.6 to1.8
+  vs top-quarter opp: 5g 6.6p TS71 3P0-1 | others: 8g 7.2p TS57 3P3-15 | last5 5.6p | best: Nov 12 @ Texas A&M 14p 8r 3a 5-9 FG 0-1 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 12 update from the TPM consensus board. | depth: Rotation wing.
+#201 Kanon Catchings | Jr SF 6'9" ?lb age21.4 | cons 97.5 {'ESPN': 89, 'TPM': 106}
+  pct(wings): top Steals 77, Scoring 74, 3-point volume 72, Rebounding 61 | low Assist to turnover 37, True shooting % 18, Blocks 5 | 3PAr47.6 FTr38.6 ATO1.09 p36 20.8/7.7/2.4 stl2.0 blk0.2 to2.2
+  vs top-quarter opp: 4g 17.8p TS50 3P12-32 | others: 9g 15.3p TS56 3P13-47 | last5 15.8p | best: Nov 27 vs UCF 21p 8r 4a 9-15 FG 1-6 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Starter.
+#202 Deron Rippey Jr. | Fr PG 6'3" 185lb age19.9 | cons 59.0 {'TPM': 59}
+  pct(guards): top Steals 78, 3-point volume 78, Passing 58, Blocks 41 | low Rebounding 3, True shooting % 3, Scoring 1 | 3PAr53.1 FTr21.9 ATO1.75 p36 8.0/2.5/5.2 stl2.5 blk0.2 to3.0
+  vs top-quarter opp: 4g 1.2p TS28 3P1-5 | others: 8g 3.4p TS52 3P4-12 | last5 3.0p | best: Dec 15 vs Campbell 12p 1r 2a 4-7 FG 2-3 3P
+  prior: HS senior (Blair Academy, 30-2): 15.7 PPG, 6.3 APG, 5.3 RPG, 2.0 SPG. Junior: 16.2 PPG, 5.3 APG, 4.9 RPG, 2.2 SPG. | outlook: SI's Duke site calls him the freshman to watch. | depth: Top reserve at Duke (CBS, Sept 2026). Fourth guard in the rotation for now.
+#203 Taylen Kinney | Fr PG 6'3" ?lb age19.4 | cons 77.0 {'TPM': 77}
+  pct(guards): top Blocks 81, Passing 77, Assist to turnover 74, Getting to the line 72 | low Steals 4, True shooting % 4, Scoring 3 | 3PAr44.3 FTr46.8 ATO2.64 p36 9.3/3.2/6.0 stl0.7 blk0.5 to2.3
+  vs top-quarter opp: 6g 6.5p TS40 3P5-18 | others: 7g 7.3p TS55 3P6-17 | last5 9.0p | best: Dec 19 @ Ohio State 14p 1r 11a 4-6 FG 2-3 3P
+  prior: Freshman. Stats above are his 2026-27 season. | outlook: Added in the Dec 12 update from the TPM consensus board. | depth: Starter.
+#204 Jalen Haralson | So SF 6'7" ?lb age20.4 | cons None {}
+  pct(wings): top Getting to the line 91, Passing 81, Assist to turnover 65, Rebounding 61 | low Free throw % 33, Blocks 32, 3-point volume 0 | 3PAr0.0 FTr68.1 ATO1.53 p36 16.7/7.7/3.5 stl1.7 blk0.5 to2.3
+  vs top-quarter opp: 6g 9.3p TS58 3P0-0 | others: 5g 10.8p TS60 3P0-0 | last5 12.4p | best: Dec 20 vs Marist 15p 5r 3a 6-8 FG 0-0 3P
+  prior: Sophomore. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Rotation wing.
+#205 Jacob Cofie | Jr SF/PF 6'10" 232lb age21.4 | cons 58.0 {'TPM': 58}
+  pct(wings): top Blocks 100, Assist to turnover 81, Passing 77, Rebounding 67 | low Free throw % 15, Scoring 5, 3-point % 2 | 3PAr29.4 FTr33.8 ATO1.81 p36 10.1/7.8/3.4 stl1.4 blk2.7 to1.9
+  vs top-quarter opp: 6g 4.0p TS37 3P0-9 | others: 8g 7.8p TS68 3P4-11 | last5 6.6p | best: Dec 19 vs Jacksonville 19p 7r 2a 7-10 FG 2-3 3P
+  prior: 2025-26 (So., USC): 9.9 PPG, 6.8 RPG, 1.9 APG, 1.8 BPG, 0.9 SPG. | outlook: All Trojans (SI): played a critical role in USC's defensive improvement. | depth: Starting C for USC, anchor of their rim defense.
+#206 Kam Taylor | Jr SG 6'7" 195lb age21.5 | cons 87.0 {'TPM': 87}
+  pct(guards): top Free throw % 85, Turnovers 77, Getting to the line 70, Blocks 65 | low Passing 19, 3-point volume 16, 3-point % 4 | 3PAr30.1 FTr45.1 ATO1.59 p36 16.0/3.9/3.1 stl1.2 blk0.4 to1.9
+  vs top-quarter opp: 4g 12.8p TS52 3P2-12 | others: 10g 13.1p TS59 3P7-28 | last5 15.8p | best: Nov 6 vs Troy 15p 4r 3a 3-6 FG 1-3 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Draftstack's Owen Jury called him his top breakout candidate for the class. Size, burst and low turnovers give him a path. Another year of shooting wo | depth: Starter.
+#207 Tahaad Pettiford | Jr PG 6'1" ?lb age21.3 | cons 159.0 {'TPM': 159}
+  pct(guards): top Scoring 83, Blocks 81, Passing 77, Assist to turnover 46 | low Getting to the line 20, Turnovers 17, True shooting % 13 | 3PAr34.4 FTr27.4 ATO2.0 p36 22.1/3.9/6.0 stl1.5 blk0.5 to3.0
+  vs top-quarter opp: 4g 10.8p TS40 3P4-20 | others: 9g 15.8p TS58 3P14-34 | last5 10.2p | best: Nov 9 vs App State 26p 0r 3a 8-16 FG 3-5 3P
+  prior: Junior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from outlet boards. | depth: Rotation guard.
+#208 Mouhamed Faye | Intl C 6'10" 220lb age22.4 | cons 100.3 {'ESPN': 95, 'BR': 57, 'TPM': 149}
+  prior: International. 2026-27 season with Paris Basketball: 28 games across the EuroLeague and French league. | outlook: Added in the Dec 11 update. On ESPN and B/R boards. | depth: Starter for Paris.
+#209 Karter Knox | Jr SF 6'6" ?lb age22.1 | cons 110.0 {'ESPN': 84, 'TPM': 136}
+  pct(wings): top Rebounding 84, Free throw % 67, Scoring 58, 3-point volume 56 | low Turnovers 30, Passing 25, Assist to turnover 18 | 3PAr41.0 FTr32.1 ATO0.87 p36 18.1/8.6/2.1 stl1.2 blk0.7 to2.4
+  vs top-quarter opp: 8g 15.0p TS60 3P12-38 | others: 5g 10.6p TS50 3P4-17 | last5 10.4p | best: Nov 24 vs Texas Tech 24p 7r 2a 9-13 FG 4-7 3P
+  prior: 2025-26: 57.5 TS%, 17.4 USG%, 4.5 BPM (Tankathon). Per-game line not pulled. | outlook: Louisville outlook hinges on Seth Trimble's eligibility case. | depth: Battle with Adrian Wooley for a starting wing spot (CBS, Sept 2026).
+#210 Cole Cloer | Fr SF 6'8" 190lb age20.8 | cons 114.0 {'TPM': 114}
+  pct(wings): top 3-point volume 100, Turnovers 98, Free throw % 65, Blocks 49 | low Passing 2, True shooting % 2, Steals 0 | 3PAr76.0 FTr28.0 ATO0.86 p36 11.9/4.4/0.9 stl0.5 blk0.8 to1.1
+  vs top-quarter opp: 7g 5.7p TS52 3P10-28 | others: 6g 6.3p TS42 3P6-29 | last5 4.2p | best: Nov 17 vs Kennesaw State 15p 2r 1a 3-7 FG 2-6 3P
+  prior:  | outlook: B/R's tip-off mock has him 26th. No other outlet has him in a top 60 yet. | depth: Rotation wing for Nate Oats.

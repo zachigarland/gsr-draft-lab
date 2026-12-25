@@ -294,9 +294,12 @@ def player_page(p, ctx):
         out.append('<section class="sec"><h2>Scouting report</h2>')
         out.append('<div class="badges">' + ''.join(f'<span class="badge">{esc(b)}</span>' for b in r.get('badges', [])) + '</div>')
         out.append(f'<p><b>Why No. {p["rank"]}:</b> {esc(r.get("why", ""))}</p>')
+        if r.get('role'): out.append(f'<p><b>Projected NBA role:</b> {esc(r["role"])}</p>')
         out.append(f'<div class="grid2"><div><h4>Offense</h4><p>{esc(r.get("off", ""))}</p></div><div><h4>Defense</h4><p>{esc(r.get("def", ""))}</p></div></div>')
         out.append(f'<div class="grid2"><div><h4>Strengths</h4><p>{esc(r.get("str", ""))}</p></div><div><h4>Weaknesses</h4><p>{esc(r.get("weak", ""))}</p></div></div>')
+        if r.get('improve'): out.append(f'<h4>What he needs to improve</h4><p>{esc(r["improve"])}</p>')
         out.append(f'<h4>Swing skill</h4><p>{esc(r.get("swing", ""))}</p>')
+        if r.get('extra'): out.append(f'<h4>Worth knowing</h4><p>{esc(r["extra"])}</p>')
         out.append('</section>')
     out.append(f'<section class="sec" id="media" data-slug="{s}" hidden></section>')
     out.append(f'''<section class="sec"><h2>NBA comps</h2><div class="comps"><div><span>Ceiling</span><b>{esc(p.get("boom", ""))}</b></div>
