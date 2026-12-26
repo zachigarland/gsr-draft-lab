@@ -1,0 +1,695 @@
+[
+ {
+  "player": "Darius Garland",
+  "pos": "PG",
+  "age": 28,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Quenton Jackson",
+  "pos": "PG",
+  "age": 30,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Ja Morant",
+  "pos": "PG",
+  "age": 29,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Andrew Nembhard",
+  "pos": "PG",
+  "age": 28,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Dennis Schröder",
+  "pos": "PG",
+  "age": 35,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Terance Mann",
+  "pos": "SG",
+  "age": 32,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Moses Moody",
+  "pos": "SG",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Deni Avdija",
+  "pos": "SF",
+  "age": 27,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Spencer Jones",
+  "pos": "SF",
+  "age": 27,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Royce O'Neale",
+  "pos": "SF",
+  "age": 35,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Kelly Oubre Jr.",
+  "pos": "SF",
+  "age": 33,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Duncan Robinson",
+  "pos": "SF",
+  "age": 34,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Precious Achiuwa",
+  "pos": "PF",
+  "age": 29,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Tobias Harris",
+  "pos": "PF",
+  "age": 36,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Pascal Siakam",
+  "pos": "PF",
+  "age": 34,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Obi Toppin",
+  "pos": "PF",
+  "age": 30,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Zion Williamson",
+  "pos": "PF",
+  "age": 28,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Steven Adams",
+  "pos": "C",
+  "age": 35,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Clint Capela",
+  "pos": "C",
+  "age": 34,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Nic Claxton",
+  "pos": "C",
+  "age": 29,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Isaiah Jackson",
+  "pos": "C",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "DeAndre Jordan",
+  "pos": "C",
+  "age": 40,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Jusuf Nurkic",
+  "pos": "C",
+  "age": 34,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Onyeka Okongwu",
+  "pos": "C",
+  "age": 28,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Domantas Sabonis",
+  "pos": "C",
+  "age": 32,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Ivica Zubac",
+  "pos": "C",
+  "age": 31,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Bub Carrington",
+  "pos": "PG",
+  "age": 23,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Stephon Castle",
+  "pos": "PG",
+  "age": 24,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Reed Sheppard",
+  "pos": "PG",
+  "age": 24,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Alijah Martin",
+  "pos": "SG",
+  "age": 27,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Jared McCain",
+  "pos": "SG",
+  "age": 24,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Baylor Scheierman",
+  "pos": "SG",
+  "age": 28,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Terrence Shannon Jr.",
+  "pos": "SG",
+  "age": 28,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Ja'Kobe Walter",
+  "pos": "SG",
+  "age": 24,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Matas Buzelis",
+  "pos": "SF",
+  "age": 24,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Tristan da Silva",
+  "pos": "SF",
+  "age": 27,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Myron Gardner",
+  "pos": "SF",
+  "age": 27,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Kyshawn George",
+  "pos": "SF",
+  "age": 25,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Ron Holland",
+  "pos": "SF",
+  "age": 23,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Zaccharie Risacher",
+  "pos": "SF",
+  "age": 23,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Jaylon Tyson",
+  "pos": "SF",
+  "age": 26,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Ryan Dunn",
+  "pos": "PF",
+  "age": 25,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Moussa Cisse",
+  "pos": "C",
+  "age": 26,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Donovan Clingan",
+  "pos": "C",
+  "age": 24,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Zach Edey",
+  "pos": "C",
+  "age": 26,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Yves Missi",
+  "pos": "C",
+  "age": 24,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Alex Sarr",
+  "pos": "C",
+  "age": 23,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Kel'el Ware",
+  "pos": "C",
+  "age": 24,
+  "type": "RFA",
+  "option": null
+ },
+ {
+  "player": "Jalen Brunson",
+  "pos": "PG",
+  "age": 32,
+  "type": "Player option",
+  "option": 43330561
+ },
+ {
+  "player": "Stephen Curry",
+  "pos": "PG",
+  "age": 40,
+  "type": "Player option",
+  "option": 60156000
+ },
+ {
+  "player": "Luka Doncic",
+  "pos": "PG",
+  "age": 29,
+  "type": "Player option",
+  "option": 59198976
+ },
+ {
+  "player": "James Harden",
+  "pos": "PG",
+  "age": 39,
+  "type": "Player option",
+  "option": 33712381
+ },
+ {
+  "player": "Derrick White",
+  "pos": "PG",
+  "age": 34,
+  "type": "Player option",
+  "option": 34844000
+ },
+ {
+  "player": "Nickeil Alexander-Walker",
+  "pos": "SG",
+  "age": 30,
+  "type": "Player option",
+  "option": 15919890
+ },
+ {
+  "player": "Jordan Goodwin",
+  "pos": "SG",
+  "age": 30,
+  "type": "Player option",
+  "option": 6802469
+ },
+ {
+  "player": "Dorian Finney-Smith",
+  "pos": "SF",
+  "age": 35,
+  "type": "Player option",
+  "option": 13335000
+ },
+ {
+  "player": "Kawhi Leonard",
+  "pos": "SF",
+  "age": 37,
+  "type": "Player option",
+  "option": 58900000
+ },
+ {
+  "player": "Andrew Wiggins",
+  "pos": "SF",
+  "age": 33,
+  "type": "Player option",
+  "option": 17320356
+ },
+ {
+  "player": "OG Anunoby",
+  "pos": "PF",
+  "age": 31,
+  "type": "Player option",
+  "option": 48362068
+ },
+ {
+  "player": "Aaron Gordon",
+  "pos": "PF",
+  "age": 33,
+  "type": "Player option",
+  "option": 37094523
+ },
+ {
+  "player": "Gui Santos",
+  "pos": "PF",
+  "age": 26,
+  "type": "Player option",
+  "option": 5370370
+ },
+ {
+  "player": "Patrick Williams",
+  "pos": "PF",
+  "age": 27,
+  "type": "Player option",
+  "option": 18000000
+ },
+ {
+  "player": "Bam Adebayo",
+  "pos": "C",
+  "age": 31,
+  "type": "Player option",
+  "option": 57406428
+ },
+ {
+  "player": "Joel Embiid",
+  "pos": "C",
+  "age": 34,
+  "type": "Player option",
+  "option": 67263473
+ },
+ {
+  "player": "Mitchell Robinson",
+  "pos": "C",
+  "age": 30,
+  "type": "Player option",
+  "option": 16548400
+ },
+ {
+  "player": "Myles Turner",
+  "pos": "C",
+  "age": 32,
+  "type": "Player option",
+  "option": 29115990
+ },
+ {
+  "player": "T.J. McConnell",
+  "pos": "PG",
+  "age": 36,
+  "type": "Team option",
+  "option": 11800000
+ },
+ {
+  "player": "Tyrese Proctor",
+  "pos": "PG",
+  "age": 24,
+  "type": "Team option",
+  "option": 2735698
+ },
+ {
+  "player": "Cam Spencer",
+  "pos": "PG",
+  "age": 28,
+  "type": "Team option",
+  "option": 2830685
+ },
+ {
+  "player": "Ryan Conwell",
+  "pos": "SG",
+  "age": 24,
+  "type": "Team option",
+  "option": 2694363
+ },
+ {
+  "player": "Sion James",
+  "pos": "SG",
+  "age": 26,
+  "type": "Team option",
+  "option": 2735698
+ },
+ {
+  "player": "Chaz Lanier",
+  "pos": "SG",
+  "age": 27,
+  "type": "Team option",
+  "option": 2735698
+ },
+ {
+  "player": "Will Richard",
+  "pos": "SG",
+  "age": 26,
+  "type": "Team option",
+  "option": 2735698
+ },
+ {
+  "player": "Emanuel Sharp",
+  "pos": "SG",
+  "age": 24,
+  "type": "Team option",
+  "option": 2694363
+ },
+ {
+  "player": "Aaron Wiggins",
+  "pos": "SG",
+  "age": 29,
+  "type": "Team option",
+  "option": 8168226
+ },
+ {
+  "player": "Kevin Huerter",
+  "pos": "SF",
+  "age": 30,
+  "type": "Team option",
+  "option": 8746479
+ },
+ {
+  "player": "Corey Kispert",
+  "pos": "SF",
+  "age": 29,
+  "type": "Team option",
+  "option": 13050000
+ },
+ {
+  "player": "Jordan Miller",
+  "pos": "SF",
+  "age": 28,
+  "type": "Team option",
+  "option": 5000000
+ },
+ {
+  "player": "Noah Penda",
+  "pos": "SF",
+  "age": 23,
+  "type": "Team option",
+  "option": 2735698
+ },
+ {
+  "player": "Ousmane Dieng",
+  "pos": "PF",
+  "age": 25,
+  "type": "Team option",
+  "option": 5750000
+ },
+ {
+  "player": "Rasheer Fleming",
+  "pos": "PF",
+  "age": 24,
+  "type": "Team option",
+  "option": 2735698
+ },
+ {
+  "player": "Dylan Cardwell",
+  "pos": "C",
+  "age": 27,
+  "type": "Team option",
+  "option": 2735698
+ },
+ {
+  "player": "Wendell Carter Jr.",
+  "pos": "C",
+  "age": 29,
+  "type": "Team option",
+  "option": 20998320
+ },
+ {
+  "player": "Ryan Kalkbrenner",
+  "pos": "C",
+  "age": 26,
+  "type": "Team option",
+  "option": 2735698
+ },
+ {
+  "player": "Quinten Post",
+  "pos": "C",
+  "age": 28,
+  "type": "Team option",
+  "option": 8550000
+ },
+ {
+  "player": "Isaiah Hartenstein",
+  "pos": "C",
+  "age": 30,
+  "type": "Mutual option",
+  "option": 26851852
+ },
+ {
+  "player": "Kylan Boswell",
+  "pos": "PG",
+  "age": 23,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Zack Austin",
+  "pos": "SG",
+  "age": 27,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "John Tonje",
+  "pos": "SG",
+  "age": 27,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Michael Ajayi",
+  "pos": "SF",
+  "age": 25,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Nick Martinelli",
+  "pos": "SF",
+  "age": 24,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Tyler Nickel",
+  "pos": "SF",
+  "age": 25,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "John Ukomadu",
+  "pos": "SF",
+  "age": 27,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Graham Ike",
+  "pos": "PF",
+  "age": 26,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Jonathan Mogbo",
+  "pos": "PF",
+  "age": 27,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Izaiyah Nelson",
+  "pos": "PF",
+  "age": 25,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Norchad Omier",
+  "pos": "PF",
+  "age": 27,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Jonas Aidoo",
+  "pos": "C",
+  "age": 26,
+  "type": "Two-way",
+  "option": null
+ },
+ {
+  "player": "Ugonna Onyenso",
+  "pos": "C",
+  "age": 25,
+  "type": "Two-way",
+  "option": null
+ }
+]

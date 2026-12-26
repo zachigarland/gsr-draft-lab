@@ -116,3 +116,14 @@ html .tag.Int,html[data-theme="dark"] .tag.Int.Int{background:var(--panel-2)!imp
 html[data-theme="dark"] .door:not(.soon) .door-hd .status{background:#D71920!important}
 html:not([data-theme="dark"]) .mv.up{color:#15703E!important}
 html[data-theme="dark"] .kicker{color:#FF3B41!important}
+/* two-row menu: the main sections, then the draft pages */
+.gsr-main a{font-size:21px!important}
+.gsr-main a:not(.m){color:#B9BABF!important}
+.gsr-main a.m[aria-current="page"],.gsr-main a[aria-current="page"]{background:var(--brand-red)!important;color:#fff!important;box-shadow:none}
+.gsr-sub2{border-top:1px solid #2A2A2E}
+.gsr-sub2 a{font-size:16.5px!important;padding:6px 9px!important}
+.gsr-ft .gsr-in{grid-template-columns:1.6fr 1fr 1fr 1fr}
+.gsr-res{max-height:70vh;overflow:auto}
+.gsr-res .gsr-rk{font-size:17px}
+.gsr-res button{grid-template-columns:42px 1fr}
+@media (max-width:720px){.gsr-main a{font-size:19px!important;padding:6px 9px!important}.gsr-ft .gsr-in{grid-template-columns:1fr 1fr}.gsr-ft .gsr-in>div:first-child{grid-column:1/-1}}

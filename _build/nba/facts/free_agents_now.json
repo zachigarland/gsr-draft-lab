@@ -1,0 +1,450 @@
+[
+ {
+  "player": "Lonzo Ball",
+  "pos": "PG",
+  "age": 29,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Reece Beekman",
+  "pos": "PG",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Kennedy Chandler",
+  "pos": "PG",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "JD Davison",
+  "pos": "PG",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Rob Dillingham",
+  "pos": "PG",
+  "age": 21,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Keshon Gilbert",
+  "pos": "PG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Chucky Hepburn",
+  "pos": "PG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Yuki Kawamura",
+  "pos": "PG",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "KJ Simpson",
+  "pos": "PG",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Isaiah Stevens",
+  "pos": "PG",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Jahmir Young",
+  "pos": "PG",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Ochai Agbaji",
+  "pos": "SG",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Trey Alexander",
+  "pos": "SG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Adama Bal",
+  "pos": "SG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Malaki Branham",
+  "pos": "SG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Koby Brea",
+  "pos": "SG",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Bruce Brown",
+  "pos": "SG",
+  "age": 30,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Pat Connaughton",
+  "pos": "SG",
+  "age": 33,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Seth Curry",
+  "pos": "SG",
+  "age": 36,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Adam Flagler",
+  "pos": "SG",
+  "age": 27,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Hayden Gray",
+  "pos": "SG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Gary Harris",
+  "pos": "SG",
+  "age": 32,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Jaden Ivey",
+  "pos": "SG",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Andre Jackson Jr.",
+  "pos": "SG",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "DeJon Jarreau",
+  "pos": "SG",
+  "age": 28,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Curtis Jones",
+  "pos": "SG",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Trevor Keels",
+  "pos": "SG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Miles Kelly",
+  "pos": "SG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "John Konchar",
+  "pos": "SG",
+  "age": 30,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Bez Mbeng",
+  "pos": "SG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Kevin McCullar",
+  "pos": "SG",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Tristen Newton",
+  "pos": "SG",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Taelon Peter",
+  "pos": "SG",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "John Poulakidas",
+  "pos": "SG",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Vince Williams",
+  "pos": "SG",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Tyler Burton",
+  "pos": "SF",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Tristan Enaruna",
+  "pos": "SF",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Haywood Highsmith",
+  "pos": "SF",
+  "age": 30,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Blake Hinson",
+  "pos": "SF",
+  "age": 27,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Caleb Houstan",
+  "pos": "SF",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Dillon Jones",
+  "pos": "SF",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Doug McDermott",
+  "pos": "SF",
+  "age": 34,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Emanuel Miller",
+  "pos": "SF",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Riley Minix",
+  "pos": "SF",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Toby Okani",
+  "pos": "SF",
+  "age": 25,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Payton Sandfort",
+  "pos": "SF",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Dalen Terry",
+  "pos": "SF",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Dariq Whitehead",
+  "pos": "SF",
+  "age": 22,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Enrique Freeman",
+  "pos": "PF",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Jeff Green",
+  "pos": "PF",
+  "age": 40,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "CJ Huntley",
+  "pos": "PF",
+  "age": 24,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Maxi Kleber",
+  "pos": "PF",
+  "age": 34,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Kevin Love",
+  "pos": "PF",
+  "age": 38,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Drew Peterson",
+  "pos": "PF",
+  "age": 27,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Tyler Smith",
+  "pos": "PF",
+  "age": 22,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Jeremy Sochan",
+  "pos": "PF",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Bismack Biyombo",
+  "pos": "C",
+  "age": 34,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Tony Bradley",
+  "pos": "C",
+  "age": 28,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Hunter Dickinson",
+  "pos": "C",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Drew Eubanks",
+  "pos": "C",
+  "age": 29,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Trey Jemison",
+  "pos": "C",
+  "age": 27,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Lawson Lovering",
+  "pos": "C",
+  "age": 23,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Mason Plumlee",
+  "pos": "C",
+  "age": 36,
+  "type": "UFA",
+  "option": null
+ },
+ {
+  "player": "Orlando Robinson",
+  "pos": "C",
+  "age": 26,
+  "type": "UFA",
+  "option": null
+ }
+]

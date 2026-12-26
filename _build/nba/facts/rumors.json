@@ -1,0 +1,787 @@
+[
+{
+"date": "2026-12-25",
+"kind": "Trade",
+"teams": [
+"DEN"
+],
+"players": [
+"DeMar DeRozan"
+],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/demar-derozan-away-from-nuggets-sides-may-part-ways.html",
+"text": "DeRozan did not travel for the Christmas game in San Francisco. He and the Nuggets are talking about parting ways after he left Wednesday's game in the second quarter, unhappy with his role."
+},
+{
+"date": "2026-12-25",
+"kind": "Trade",
+"teams": [
+"DEN"
+],
+"players": [
+"DeMar DeRozan"
+],
+"src": "Denver Post",
+"url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+"text": "David Adelman called DeRozan's exit surprising and left the next step to the front office."
+},
+{
+"date": "2026-12-25",
+"kind": "Signing",
+"teams": [
+"POR",
+"MIL"
+],
+"players": [
+"Gary Trent Jr."
+],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html",
+"text": "Milwaukee cut Trent, and Portland signed him the same day. The Bucks still carry the full $64 million on their cap through 2029-30."
+},
+{
+"date": "2026-12-25",
+"kind": "Trade",
+"teams": [
+"NYK"
+],
+"players": [
+"Miles McBride",
+"Landry Shamet"
+],
+"src": "New York Post",
+"url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html",
+"text": "A fourth straight loss put the Knicks at 15-16. The New York Post says the bench should be the first thing they fix on the trade market."
+},
+{
+"date": "2026-12-25",
+"kind": "Injury",
+"teams": [
+"GSW"
+],
+"players": [
+"Jimmy Butler III",
+"Moses Moody"
+],
+"src": "San Francisco Chronicle",
+"url": "https://www.hoopsrumors.com/2026/12/warriors-notes-butler-curry-green-podziemski.html",
+"text": "Butler went through a pregame workout for the first time since tearing his ACL in January. The Warriors expect him and Moody back in the second half of the season."
+},
+{
+"date": "2026-12-25",
+"kind": "Injury",
+"teams": [
+"OKC"
+],
+"players": [
+"Chet Holmgren"
+],
+"src": "The Oklahoman",
+"url": "https://www.hoopsrumors.com/2026/12/northwest-notes-holmgren-divincenzo-wolves-s-jones.html",
+"text": "Holmgren has reached the start of his eight-to-ten-week recovery window from a knee tendon tear, and Oklahoma City likes how he is moving."
+},
+{
+"date": "2026-12-25",
+"kind": "Injury",
+"teams": [
+"CHI"
+],
+"players": [
+"Caleb Wilson"
+],
+"src": "The Athletic",
+"url": "https://www.hoopsrumors.com/2026/12/eastern-notes-wilson-powell-harden-hawks-nets.html",
+"text": "The Bulls listed Wilson as questionable for Saturday against Detroit, ahead of schedule."
+},
+{
+"date": "2026-12-25",
+"kind": "Roster",
+"teams": [
+"CLE",
+"DEN"
+],
+"players": [
+"Mario Hezonja",
+"Alpha Diallo"
+],
+"src": "Hoops Rumors",
+"url": "https://www.hoopsrumors.com/2026/12/and-ones-hezonja-diallo-awards-lakers-tv-deal-more.html",
+"text": "Neither Hezonja nor Diallo is in the rotation after coming over from Europe. Hapoel Tel Aviv's owner hinted he would like to bring one of them back."
+},
+{
+"date": "2026-12-25",
+"kind": "Injury",
+"teams": [
+"LAL"
+],
+"players": [
+"Luka Doncic"
+],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html",
+"text": "Doncic sat out Christmas with a bruised right quad. The Lakers do not think it is serious."
+},
+{
+"date": "2026-12-24",
+"kind": "Contract",
+"teams": [
+"NYK"
+],
+"players": [
+"Karl-Anthony Towns"
+],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
+"text": "Towns agreed to stay in New York for four years and $220 million, about $56 million under his max. He gives up a $61 million option for next season."
+},
+{
+"date": "2026-12-24",
+"kind": "Trade",
+"teams": [
+"ORL",
+"WAS"
+],
+"players": [
+"Anthony Davis",
+"Paolo Banchero"
+],
+"src": "HoopsHype",
+"url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
+"text": "Orlando asked Washington about Davis before the season. The Magic would have to match his full $58.5 million, so a big salary like Banchero's would have to be in it."
+},
+{
+"date": "2026-12-24",
+"kind": "League",
+"teams": [],
+"players": [],
+"src": "The Athletic",
+"url": "https://www.hoopsrumors.com/2026/12/expansion-relocation-notes-seattle-vegas-louisville-mexico-city.html",
+"text": "Adam Silver says he is confident Seattle will join on the same schedule as Las Vegas. The league wants about $8 billion and the lead group has been at $6.5 to $7 billion."
+},
+{
+"date": "2026-12-24",
+"kind": "Trade",
+"teams": [
+"DEN"
+],
+"players": [
+"DeMar DeRozan"
+],
+"src": "NBA on Prime",
+"url": "https://www.hoopsrumors.com/2026/12/haynes-derozans-future-with-nuggets-in-question.html",
+"text": "DeRozan's future in Denver is in question after he took himself out of a game he had played six minutes in."
+},
+{
+"date": "2026-12-24",
+"kind": "Roster",
+"teams": [
+"UTA"
+],
+"players": [
+"Chucky Hepburn",
+"Kobe Bufkin"
+],
+"src": "HoopsHype",
+"url": "https://www.hoopsrumors.com/2026/12/jazz-to-sign-chucky-hepburn-to-two-way-contract.html",
+"text": "Utah is waiving Bufkin and giving his two-way spot to Hepburn. Other teams are expected to look at Bufkin, who is scoring 19.9 a game in the G League."
+},
+{
+"date": "2026-12-24",
+"kind": "Roster",
+"teams": [
+"CHI"
+],
+"players": [
+"Drew Peterson"
+],
+"src": "HoopsHype",
+"url": "https://www.hoopsrumors.com/2026/12/bulls-waiving-drew-peterson.html",
+"text": "Chicago waived Peterson after two games, which opens a roster spot."
+},
+{
+"date": "2026-12-24",
+"kind": "Trade",
+"teams": [
+"CHI"
+],
+"players": [
+"Jalen Smith"
+],
+"src": "Chicago Tribune",
+"url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html",
+"text": "Smith says he wants to stay in Chicago. Contenders like his shooting, his rebounding and his $9.4 million expiring deal."
+},
+{
+"date": "2026-12-23",
+"kind": "Trade",
+"teams": [
+"WAS",
+"MIN",
+"CLE",
+"ATL"
+],
+"players": [
+"Anthony Davis",
+"Rudy Gobert"
+],
+"src": "The Stein Line",
+"url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+"text": "Minnesota and Cleveland both talked internally about Davis and decided the money does not work. His side likes Atlanta, but the Hawks are wary of what an extension would cost."
+},
+{
+"date": "2026-12-23",
+"kind": "Trade",
+"teams": [
+"MIN"
+],
+"players": [
+"Rudy Gobert"
+],
+"src": "The Stein Line",
+"url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+"text": "The Wolves would rather work out a new deal with Gobert, who holds a $38 million option for next season."
+},
+{
+"date": "2026-12-23",
+"kind": "Trade",
+"teams": [
+"NYK",
+"BKN"
+],
+"players": [
+"OG Anunoby",
+"Mikal Bridges",
+"Josh Hart"
+],
+"src": "The Athletic",
+"url": "https://www.hoopsrumors.com/2026/12/knicks-rumors-core-trade-market-anunoby-bridges.html",
+"text": "New York will listen on Bridges, Hart and Anunoby. The Knicks went after Trey Murphy III before Brooklyn got him."
+},
+{
+"date": "2026-12-23",
+"kind": "Trade",
+"teams": [
+"UTA"
+],
+"players": [
+"Brice Sensabaugh"
+],
+"src": "The Ringer",
+"url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
+"text": "Teams are calling Utah about Sensabaugh, who is on an expiring deal. The Jazz are thought to want a first-round pick."
+},
+{
+"date": "2026-12-23",
+"kind": "Trade",
+"teams": [
+"CHI"
+],
+"players": [
+"Jalen Smith",
+"Tre Jones",
+"Norman Powell",
+"Buddy Hield"
+],
+"src": "The Athletic",
+"url": "https://www.hoopsrumors.com/2026/12/bulls-notes-deadline-approach-trade-tiers-wilson-more.html",
+"text": "Chicago has won 11 of 19 but will still take calls on almost everybody. The front office is said to be patient and not pushing for deals."
+},
+{
+"date": "2026-12-23",
+"kind": "Front office",
+"teams": [
+"MIL"
+],
+"players": [
+"Ryan Rollins",
+"Tyler Herro"
+],
+"src": "Milwaukee Journal Sentinel",
+"url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+"text": "The Bucks will not name an interim general manager. Three current executives will run things together, and coach Taylor Jenkins will have a say."
+},
+{
+"date": "2026-12-23",
+"kind": "Injury",
+"teams": [
+"MIN"
+],
+"players": [
+"Anthony Edwards"
+],
+"src": "The Athletic",
+"url": "https://www.hoopsrumors.com/2026/12/wolves-anthony-edwards-aiming-to-return-in-3-4-weeks.html",
+"text": "Edwards is about a month from returning after October knee surgery."
+},
+{
+"date": "2026-12-23",
+"kind": "Exception",
+"teams": [
+"ORL"
+],
+"players": [
+"Goga Bitadze"
+],
+"src": "The Stein Line",
+"url": "https://www.hoopsrumors.com/2026/12/magic-apply-for-disabled-player-exception-after-bitadzes-injury.html",
+"text": "Orlando asked the league for a disabled player exception after Bitadze's season-ending chest injury."
+},
+{
+"date": "2026-12-23",
+"kind": "Injury",
+"teams": [
+"ORL"
+],
+"players": [
+"Franz Wagner"
+],
+"src": "Orlando Sentinel",
+"url": "https://www.hoopsrumors.com/2026/12/magic-notes-wagner-banchero-isaac-penda-vucevic-richardson.html",
+"text": "Wagner should get back on the court next week. He has been out since November 12 with an ankle sprain."
+},
+{
+"date": "2026-12-23",
+"kind": "Injury",
+"teams": [
+"CLE"
+],
+"players": [
+"Jaylon Tyson"
+],
+"src": "Cavaliers",
+"url": "https://www.hoopsrumors.com/2026/12/cavs-jaylon-tyson-right-ankle-to-miss-at-least-7-10-days.html",
+"text": "Tyson is out at least seven to ten days with a right ankle problem."
+},
+{
+"date": "2026-12-23",
+"kind": "Injury",
+"teams": [
+"SAC"
+],
+"players": [
+"Keegan Murray"
+],
+"src": "Kings",
+"url": "https://www.hoopsrumors.com/2026/12/pacific-notes-k-murray-lakers-suns-lendeborg.html",
+"text": "An MRI on Murray's left ankle came back clean, but he is not close. The Kings will check again in a week."
+},
+{
+"date": "2026-12-23",
+"kind": "Injury",
+"teams": [
+"DAL"
+],
+"players": [
+"Dereck Lively II"
+],
+"src": "Mavs.com",
+"url": "https://www.hoopsrumors.com/2026/12/mavs-notes-lively-de-larrea-marshall-gafford.html",
+"text": "Lively says he is near a return after 13 months out with a foot injury."
+},
+{
+"date": "2026-12-22",
+"kind": "Front office",
+"teams": [
+"MIL"
+],
+"players": [],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/bucks-firing-general-manager-jon-horst.html",
+"text": "Milwaukee fired Jon Horst three days after the league ruled the team broke cap rules on the Trent contract. A search for a new head of basketball starts now."
+},
+{
+"date": "2026-12-22",
+"kind": "League",
+"teams": [],
+"players": [],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/nbas-board-of-governors-unanimously-approves-las-vegas-expansion-team.html",
+"text": "Las Vegas is in. Owners voted unanimously to give Nancy and Bill Laurie a team that starts play in 2029-30."
+},
+{
+"date": "2026-12-22",
+"kind": "Buyout",
+"teams": [
+"SAC",
+"MIA",
+"DET",
+"DAL"
+],
+"players": [
+"Zach LaVine"
+],
+"src": "Sports Illustrated",
+"url": "https://www.hoopsrumors.com/2026/12/heat-are-reportedly-zach-lavines-top-choice-if-hes-bought-out.html",
+"text": "The Kings have found little interest in LaVine's $49 million expiring deal. If he is bought out after the deadline, Miami is his first choice, with Detroit and Dallas also watching."
+},
+{
+"date": "2026-12-22",
+"kind": "Trade",
+"teams": [
+"NYK"
+],
+"players": [
+"Josh Hart"
+],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html",
+"text": "Hart said trades will be made if the Knicks do not turn it around. They want a backup center most."
+},
+{
+"date": "2026-12-22",
+"kind": "Trade",
+"teams": [
+"BKN",
+"SAC"
+],
+"players": [
+"Julius Randle",
+"Domantas Sabonis"
+],
+"src": "HoopsHype",
+"url": "https://www.hoopsrumors.com/2026/12/nets-notes-brown-jefferson-randle-sabonis-saraf.html",
+"text": "Brooklyn and Sacramento have been tied to a swap built on Randle and Sabonis. Kings general manager Scott Perry had Randle in New York."
+},
+{
+"date": "2026-12-21",
+"kind": "Trade",
+"teams": [
+"DAL",
+"MIA",
+"DET",
+"TOR"
+],
+"players": [
+"Kyrie Irving"
+],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/trade-notes-kyrie-ad-h-jones-trail-blazers.html",
+"text": "Rival executives see Miami, Detroit and Toronto as fits for Irving if Dallas ever listens. Most of them do not think the Mavericks want to move him, and he wants to stay."
+},
+{
+"date": "2026-12-21",
+"kind": "Trade",
+"teams": [
+"CHI",
+"CLE",
+"NOP"
+],
+"players": [
+"Jalen Smith",
+"Norman Powell",
+"Karlo Matkovic"
+],
+"src": "The Stein Line",
+"url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+"text": "The Bulls may hold on to Smith and Powell now that they are in the play-in race. Several teams like the Pelicans' Karlo Matkovic, even with a sore Achilles."
+},
+{
+"date": "2026-12-21",
+"kind": "Injury",
+"teams": [
+"ORL"
+],
+"players": [
+"Goga Bitadze"
+],
+"src": "Orlando Sentinel",
+"url": "https://www.hoopsrumors.com/2026/12/goga-bitadze-sustains-season-ending-ruptured-pectoral-tendon.html",
+"text": "Bitadze is done for the season with a torn pectoral tendon."
+},
+{
+"date": "2026-12-20",
+"kind": "Trade",
+"teams": [
+"CHI"
+],
+"players": [
+"Jalen Smith",
+"Tre Jones",
+"Norman Powell",
+"Buddy Hield"
+],
+"src": "Chicago Tribune",
+"url": "https://www.hoopsrumors.com/2026/12/bulls-notes-trade-rumors-wilson-splitter-collins.html",
+"text": "Chicago wants a deal like the one the Clippers made with Denver: take on some bad money and get a good pick for it."
+},
+{
+"date": "2026-12-20",
+"kind": "Roster",
+"teams": [
+"IND"
+],
+"players": [
+"Blake Wesley"
+],
+"src": "Forbes",
+"url": "https://www.hoopsrumors.com/2026/12/pacers-sign-blake-wesley-to-non-guaranteed-contract.html",
+"text": "Indiana added Wesley on a non-guaranteed minimum deal."
+},
+{
+"date": "2026-12-20",
+"kind": "Injury",
+"teams": [
+"PHI"
+],
+"players": [
+"Joel Embiid"
+],
+"src": "76ers",
+"url": "https://www.hoopsrumors.com/2026/12/joel-embiid-to-be-reevaluated-in-one-week-with-ankle-sprain-bone-bruise.html",
+"text": "Embiid will miss at least a week with an ankle sprain and a bone bruise."
+},
+{
+"date": "2026-12-19",
+"kind": "League",
+"teams": [
+"MIL"
+],
+"players": [
+"Gary Trent Jr."
+],
+"src": "NBA",
+"url": "https://www.hoopsrumors.com/2026/12/bucks-found-guilty-of-salary-cap-circumvention.html",
+"text": "The NBA ruled the Bucks set up Trent's $64 million deal a year ahead of time. The price: two first-round picks, $15 million and a long suspension for Jon Horst."
+},
+{
+"date": "2026-12-19",
+"kind": "Trade",
+"teams": [
+"NOP"
+],
+"players": [
+"Herbert Jones"
+],
+"src": "ClutchPoints",
+"url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+"text": "Jones is expected to be moved before the deadline. Zach Lowe of The Ringer said the same and called his run in New Orleans over."
+},
+{
+"date": "2026-12-19",
+"kind": "Trade",
+"teams": [
+"WAS",
+"GSW",
+"DEN"
+],
+"players": [
+"Anthony Davis",
+"Nikola Jokic"
+],
+"src": "The Stein Line",
+"url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+"text": "Washington got a wave of new calls on Davis this week, but people around the talks expect February. Golden State has been tied to both Davis and Jokic."
+},
+{
+"date": "2026-12-19",
+"kind": "Injury",
+"teams": [
+"OKC"
+],
+"players": [
+"Ajay Mitchell"
+],
+"src": "Thunder",
+"url": "https://www.hoopsrumors.com/2026/12/ajay-mitchell-suffers-season-ending-torn-left-acl-mcl.html",
+"text": "Mitchell tore his left ACL and MCL and is out for the year."
+},
+{
+"date": "2026-12-19",
+"kind": "Roster",
+"teams": [
+"TOR"
+],
+"players": [
+"Tyreke Key",
+"Kevin McCullar Jr."
+],
+"src": "Raptors",
+"url": "https://www.hoopsrumors.com/2026/12/raptors-sign-key-to-two-way-deal-waive-mccullar.html",
+"text": "Toronto gave Key a two-way deal and waived McCullar."
+},
+{
+"date": "2026-12-18",
+"kind": "Trade",
+"teams": [
+"PHI",
+"WAS"
+],
+"players": [
+"Joel Embiid",
+"Anthony Davis"
+],
+"src": "PHLY Sports",
+"url": "https://www.hoopsrumors.com/2026/12/sixers-embiid-im-not-getting-traded.html",
+"text": "Embiid says he is not getting traded. The Sixers had come up as a team to watch for Davis."
+},
+{
+"date": "2026-12-18",
+"kind": "Trade",
+"teams": [
+"LAC"
+],
+"players": [
+"Aaron Gordon",
+"Brook Lopez",
+"Max Strus",
+"Gradey Dick"
+],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
+"text": "The Clippers are still open for business. Lopez has drawn the most interest, and Strus and Dick are available too."
+},
+{
+"date": "2026-12-18",
+"kind": "Trade",
+"teams": [
+"DEN"
+],
+"players": [
+"Cameron Johnson"
+],
+"src": "DNVR",
+"url": "https://www.hoopsrumors.com/2026/12/more-notes-on-nuggets-clippers-trade.html",
+"text": "Denver talked about Cameron Johnson before the Gordon trade and will keep getting calls on his expiring deal. ESPN thinks the Clippers could flip Gordon."
+},
+{
+"date": "2026-12-18",
+"kind": "Contract",
+"teams": [
+"CHA"
+],
+"players": [
+"Naz Reid"
+],
+"src": "Associated Press",
+"url": "https://www.hoopsrumors.com/2026/12/naz-reid-definitely-wants-to-stay-in-charlotte.html",
+"text": "Reid says he wants to stay in Charlotte, whatever the rumors say."
+},
+{
+"date": "2026-12-18",
+"kind": "Trade",
+"teams": [
+"PHI",
+"WAS"
+],
+"players": [
+"Joel Embiid",
+"Anthony Davis"
+],
+"src": "The Athletic",
+"url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
+"text": "The Athletic hears no serious talks between Philadelphia and Washington on Davis. The Sixers are gathering information."
+},
+{
+"date": "2026-12-18",
+"kind": "Injury",
+"teams": [
+"TOR"
+],
+"players": [
+"Kawhi Leonard"
+],
+"src": "Raptors",
+"url": "https://www.hoopsrumors.com/2026/12/kawhi-leonard-knee-undergoes-arthroscopic-surgery-out-through-all-star-break.html",
+"text": "Leonard had knee surgery and will miss the rest of the season's first half, through the All-Star break."
+},
+{
+"date": "2026-12-17",
+"kind": "Trade",
+"teams": [
+"CHA",
+"TOR",
+"POR"
+],
+"players": [
+"Naz Reid"
+],
+"src": "HoopsHype",
+"url": "https://www.hoopsrumors.com/2026/12/raptors-blazers-among-teams-interested-in-naz-reid.html",
+"text": "Toronto and Portland have some interest in Reid. The Kings and Nuggets have been linked to him before."
+},
+{
+"date": "2026-12-17",
+"kind": "Trade",
+"teams": [
+"DEN",
+"CHA"
+],
+"players": [
+"Aaron Gordon",
+"Naz Reid"
+],
+"src": "The Athletic",
+"url": "https://www.hoopsrumors.com/2026/12/nuggets-hornets-have-discussed-gordon-reid-swap.html",
+"text": "Before sending Gordon to the Clippers, Denver looked at a Gordon for Reid framework with Charlotte."
+},
+{
+"date": "2026-12-17",
+"kind": "Contract",
+"teams": [
+"BOS"
+],
+"players": [],
+"src": "Celtics",
+"url": "https://www.hoopsrumors.com/2026/12/celtics-announce-contract-extension-for-brad-stevens.html",
+"text": "Boston extended Brad Stevens, who has won Executive of the Year twice."
+},
+{
+"date": "2026-12-16",
+"kind": "Trade",
+"teams": [
+"DEN",
+"LAC"
+],
+"players": [
+"Aaron Gordon",
+"Rui Hachimura",
+"Kris Dunn",
+"Derrick Jones Jr."
+],
+"src": "ESPN",
+"url": "https://www.hoopsrumors.com/2026/12/nuggets-to-trade-aaron-gordon-to-clippers-in-five-player-deal.html",
+"text": "Denver traded Gordon, Zeke Nnaji and a 2031 Cavs first to the Clippers for Hachimura, Jones and Dunn. The move got the Nuggets under the second apron."
+},
+{
+"date": "2026-12-16",
+"kind": "Trade",
+"teams": [
+"DAL"
+],
+"players": [
+"Kyrie Irving"
+],
+"src": "The Athletic",
+"url": "https://www.hoopsrumors.com/2026/12/trade-rumors-irving-cisse-sixers-raptors-murray.html",
+"text": "People around the Mavericks expect Irving to finish the season in Dallas."
+},
+{
+"date": "2026-12-16",
+"kind": "Trade",
+"teams": [
+"NYK",
+"CHI",
+"LAC",
+"NOP"
+],
+"players": [
+"Jalen Smith",
+"Brook Lopez",
+"Yves Missi"
+],
+"src": "SNY",
+"url": "https://www.hoopsrumors.com/2026/12/jalen-smith-brook-lopez-among-players-on-knicks-radar.html",
+"text": "The Knicks are looking for a center and a guard. Smith, Lopez and the Pelicans' Yves Missi are on their list, and one team called New York aggressive."
+},
+{
+"date": "2026-12-16",
+"kind": "League",
+"teams": [
+"NOP"
+],
+"players": [],
+"src": "Pelicans",
+"url": "https://www.hoopsrumors.com/2026/12/gayle-benson-reiterates-desire-to-keep-pelicans-in-new-orleans.html",
+"text": "Gayle Benson says the Pelicans are staying in New Orleans."
+}
+]

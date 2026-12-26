@@ -1,0 +1,294 @@
+[
+ {
+  "player": "Luguentz Dort",
+  "team": "ATL",
+  "limited_until": "January 19"
+ },
+ {
+  "player": "Mouhamed Gueye",
+  "team": "ATL"
+ },
+ {
+  "player": "Paul George",
+  "team": "BOS",
+  "limited_until": "January 6",
+  "option": "player"
+ },
+ {
+  "player": "Jordan Poole",
+  "team": "BKN",
+  "limited_until": "June 11"
+ },
+ {
+  "player": "Moussa Diabate",
+  "team": "CHA",
+  "from": "February 8"
+ },
+ {
+  "player": "Grant Williams",
+  "team": "CHA"
+ },
+ {
+  "player": "Buddy Hield",
+  "team": "CHI",
+  "limited_until": "March 27",
+  "option": "team"
+ },
+ {
+  "player": "Leonard Miller",
+  "team": "CHI"
+ },
+ {
+  "player": "Isaac Okoro",
+  "team": "CHI"
+ },
+ {
+  "player": "Jalen Smith",
+  "team": "CHI"
+ },
+ {
+  "player": "Craig Porter Jr.",
+  "team": "CLE"
+ },
+ {
+  "player": "Max Christie",
+  "team": "DAL",
+  "option": "player"
+ },
+ {
+  "player": "Caleb Martin",
+  "team": "DAL",
+  "option": "player"
+ },
+ {
+  "player": "Kris Dunn",
+  "team": "DEN",
+  "limited_until": "June 16"
+ },
+ {
+  "player": "Cameron Johnson",
+  "team": "DEN"
+ },
+ {
+  "player": "Nikola Jokic",
+  "team": "DEN",
+  "option": "player"
+ },
+ {
+  "player": "Derrick Jones Jr.",
+  "team": "DEN",
+  "limited_until": "June 16"
+ },
+ {
+  "player": "Isaiah Joe",
+  "team": "DET",
+  "limited_until": "January 6",
+  "option": "team"
+ },
+ {
+  "player": "Jimmy Butler",
+  "team": "GSW",
+  "from": "February 6"
+ },
+ {
+  "player": "Johnny Furphy",
+  "team": "IND",
+  "option": "team"
+ },
+ {
+  "player": "Jay Huff",
+  "team": "IND",
+  "option": "team"
+ },
+ {
+  "player": "Zeke Nnaji",
+  "team": "LAC",
+  "limited_until": "June 16",
+  "option": "player"
+ },
+ {
+  "player": "Max Strus",
+  "team": "LAC",
+  "limited_until": "February 20"
+ },
+ {
+  "player": "Jaden Hardy",
+  "team": "LAL",
+  "limited_until": "January 7",
+  "option": "team"
+ },
+ {
+  "player": "Bronny James",
+  "team": "LAL",
+  "option": "team"
+ },
+ {
+  "player": "Jarred Vanderbilt",
+  "team": "LAL",
+  "option": "player"
+ },
+ {
+  "player": "Jerami Grant",
+  "team": "MEM",
+  "limited_until": "December 29",
+  "option": "player"
+ },
+ {
+  "player": "GG Jackson II",
+  "team": "MEM"
+ },
+ {
+  "player": "Scotty Pippen Jr.",
+  "team": "MEM",
+  "option": "team"
+ },
+ {
+  "player": "Isaiah Stewart",
+  "team": "MEM",
+  "limited_until": "January 8",
+  "option": "team"
+ },
+ {
+  "player": "Jaylen Wells",
+  "team": "MEM",
+  "option": "team"
+ },
+ {
+  "player": "Giannis Antetokounmpo",
+  "team": "MIA",
+  "limited_until": "January 6",
+  "option": "player"
+ },
+ {
+  "player": "Tyler Herro",
+  "team": "MIL",
+  "limited_until": "January 6"
+ },
+ {
+  "player": "Kyle Kuzma",
+  "team": "MIL"
+ },
+ {
+  "player": "Donte DiVincenzo",
+  "team": "MIN"
+ },
+ {
+  "player": "Rudy Gobert",
+  "team": "MIN",
+  "option": "player"
+ },
+ {
+  "player": "Jalen Green",
+  "team": "NOP",
+  "limited_until": "June 3",
+  "option": "player"
+ },
+ {
+  "player": "Karlo Matkovic",
+  "team": "NOP"
+ },
+ {
+  "player": "Michael Porter Jr.",
+  "team": "NOP",
+  "limited_until": "June 11"
+ },
+ {
+  "player": "Josh Hart",
+  "team": "NYK",
+  "option": "team"
+ },
+ {
+  "player": "Tyler Kolek",
+  "team": "NYK",
+  "option": "team"
+ },
+ {
+  "player": "Miles McBride",
+  "team": "NYK"
+ },
+ {
+  "player": "Karl-Anthony Towns",
+  "team": "NYK",
+  "option": "player"
+ },
+ {
+  "player": "Goga Bitadze",
+  "team": "ORL"
+ },
+ {
+  "player": "Adem Bona",
+  "team": "PHI",
+  "option": "team"
+ },
+ {
+  "player": "Miles Bridges",
+  "team": "PHX",
+  "limited_until": "January 13"
+ },
+ {
+  "player": "Dejounte Murray",
+  "team": "PHX",
+  "limited_until": "June 3",
+  "option": "player"
+ },
+ {
+  "player": "Vit Krejci",
+  "team": "POR",
+  "option": "team"
+ },
+ {
+  "player": "De'Andre Hunter",
+  "team": "SAC"
+ },
+ {
+  "player": "Zach LaVine",
+  "team": "SAC"
+ },
+ {
+  "player": "Malik Monk",
+  "team": "SAC",
+  "option": "player"
+ },
+ {
+  "player": "Keldon Johnson",
+  "team": "SAS"
+ },
+ {
+  "player": "Jamison Battle",
+  "team": "TOR",
+  "from": "February 7"
+ },
+ {
+  "player": "RJ Barrett",
+  "team": "TOR"
+ },
+ {
+  "player": "Trayce Jackson-Davis",
+  "team": "TOR"
+ },
+ {
+  "player": "Kyle Filipowski",
+  "team": "UTA",
+  "option": "team"
+ },
+ {
+  "player": "Josh Green",
+  "team": "UTA",
+  "limited_until": "March 1"
+ },
+ {
+  "player": "Svi Mykhailiuk",
+  "team": "UTA",
+  "option": "team"
+ },
+ {
+  "player": "Justin Champagnie",
+  "team": "WAS",
+  "from": "March 3"
+ },
+ {
+  "player": "Anthony Davis",
+  "team": "WAS",
+  "option": "player"
+ }
+]

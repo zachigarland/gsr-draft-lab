@@ -1,0 +1,482 @@
+[
+ {
+  "round": 1,
+  "team": "WAS",
+  "player": "AJ Dybantsa",
+  "pos": "F",
+  "from": "BYU",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "UTA",
+  "player": "Darryn Peterson",
+  "pos": "G",
+  "from": "Kansas",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "MEM",
+  "player": "Cameron Boozer",
+  "pos": "F",
+  "from": "Duke",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "CHI",
+  "player": "Caleb Wilson",
+  "pos": "F",
+  "from": "UNC",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "LAC",
+  "player": "Keaton Wagler",
+  "pos": "G",
+  "from": "Illinois",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "BKN",
+  "player": "Mikel Brown Jr.",
+  "pos": "G",
+  "from": "Louisville",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "SAC",
+  "player": "Darius Acuff Jr.",
+  "pos": "G",
+  "from": "Arkansas",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "ATL",
+  "player": "Kingston Flemings",
+  "pos": "G",
+  "from": "Houston",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "DAL",
+  "player": "Morez Johnson Jr.",
+  "pos": "F",
+  "from": "Michigan",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "MIL",
+  "player": "Brayden Burries",
+  "pos": "G",
+  "from": "Arizona",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "GSW",
+  "player": "Yaxel Lendeborg",
+  "pos": "F",
+  "from": "Michigan",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "OKC",
+  "player": "Aday Mara",
+  "pos": "C",
+  "from": "Michigan",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "MIL",
+  "player": "Nate Ament",
+  "pos": "F",
+  "from": "Tennessee",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "CHA",
+  "player": "Hannes Steinbach",
+  "pos": "C",
+  "from": "Washington",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "CHI",
+  "player": "Dailyn Swain",
+  "pos": "G/F",
+  "from": "Texas",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "OKC",
+  "player": "Bennett Stirtz",
+  "pos": "G",
+  "from": "Iowa",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "DET",
+  "player": "Ebuka Okorie",
+  "pos": "G",
+  "from": "Stanford",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "CHA",
+  "player": "Christian Anderson Jr.",
+  "pos": "G",
+  "from": "Texas Tech",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "TOR",
+  "player": "Allen Graves",
+  "pos": "F",
+  "from": "Santa Clara",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "SAS",
+  "player": "Jayden Quaintance",
+  "pos": "C",
+  "from": "Kentucky",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "MEM",
+  "player": "Karim Lopez",
+  "pos": "F",
+  "from": "New Zealand Breakers",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "PHI",
+  "player": "Labaron Philon Jr.",
+  "pos": "G",
+  "from": "Alabama",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "ATL",
+  "player": "Zuby Ejiofor",
+  "pos": "F/C",
+  "from": "St. John's",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "LAL",
+  "player": "Cameron Carr",
+  "pos": "G",
+  "from": "Baylor",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "DAL",
+  "player": "Sergio de Larrea",
+  "pos": "G",
+  "from": "Valencia",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "SAS",
+  "player": "Tarris Reed Jr.",
+  "pos": "F/C",
+  "from": "UConn",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "BOS",
+  "player": "Chris Cenac Jr.",
+  "pos": "F/C",
+  "from": "Houston",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "BKN",
+  "player": "Joshua Jefferson",
+  "pos": "F",
+  "from": "Iowa State",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "SAC",
+  "player": "Alex Karaban",
+  "pos": "F",
+  "from": "UConn",
+  "status": "Signed"
+ },
+ {
+  "round": 1,
+  "team": "PHX",
+  "player": "Koa Peat",
+  "pos": "F",
+  "from": "Arizona",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "HOU",
+  "player": "Bruce Thornton",
+  "pos": "G",
+  "from": "Ohio State",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "MEM",
+  "player": "Richie Saunders",
+  "pos": "G/F",
+  "from": "BYU",
+  "status": "Will play in G League"
+ },
+ {
+  "round": 2,
+  "team": "MIN",
+  "player": "Isaiah Evans",
+  "pos": "G",
+  "from": "Duke",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "CLE",
+  "player": "Meleek Thomas",
+  "pos": "G",
+  "from": "Arkansas",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "DEN",
+  "player": "Trevon Brazile",
+  "pos": "F/C",
+  "from": "Arkansas",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "LAC",
+  "player": "Baba Miller",
+  "pos": "F/C",
+  "from": "Cincinnati",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "MIA",
+  "player": "Ryan Conwell",
+  "pos": "G",
+  "from": "Louisville",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "IND",
+  "player": "Braden Smith",
+  "pos": "G",
+  "from": "Purdue",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "NYK",
+  "player": "Jack Kayil",
+  "pos": "G",
+  "from": "Alba Berlin",
+  "status": "Will play overseas"
+ },
+ {
+  "round": 2,
+  "team": "BOS",
+  "player": "Dillon Mitchell",
+  "pos": "F",
+  "from": "St. John's",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "OKC",
+  "player": "Otega Oweh",
+  "pos": "G/F",
+  "from": "Kentucky",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "SAS",
+  "player": "Ja'Kobi Gillespie",
+  "pos": "G",
+  "from": "Tennessee",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "BKN",
+  "player": "Tyler Bilodeau",
+  "pos": "F",
+  "from": "UCLA",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "SAS",
+  "player": "Maliq Brown",
+  "pos": "F/C",
+  "from": "Duke",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "SAC",
+  "player": "Emanuel Sharp",
+  "pos": "G",
+  "from": "Houston",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "WAS",
+  "player": "Felix Okpara",
+  "pos": "C",
+  "from": "Tennessee",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "NYK",
+  "player": "Tyler Nickel",
+  "pos": "G",
+  "from": "Vanderbilt",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "DAL",
+  "player": "Tobi Lawal",
+  "pos": "F",
+  "from": "Virginia Tech",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "DEN",
+  "player": "Bryce Hopkins",
+  "pos": "F",
+  "from": "St. John's",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "TOR",
+  "player": "Jaden Bradley",
+  "pos": "G",
+  "from": "Arizona",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "ORL",
+  "player": "Izaiyah Nelson",
+  "pos": "F/C",
+  "from": "South Florida",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "ATL",
+  "player": "Henri Veesaar",
+  "pos": "C",
+  "from": "UNC",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "DET",
+  "player": "Ugonna Onyenso",
+  "pos": "C",
+  "from": "Virginia",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "GSW",
+  "player": "Lajae Jones",
+  "pos": "G/F",
+  "from": "Florida State",
+  "status": "Will play overseas"
+ },
+ {
+  "round": 2,
+  "team": "LAC",
+  "player": "Nick Martinelli",
+  "pos": "F",
+  "from": "Northwestern",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "DAL",
+  "player": "Vsevolod Ishchenko",
+  "pos": "G/F",
+  "from": "Lokomotiv Kuban",
+  "status": "Will play overseas"
+ },
+ {
+  "round": 2,
+  "team": "LAC",
+  "player": "Narcisse Ngoy",
+  "pos": "C",
+  "from": "Poitiers Basket 86",
+  "status": "Will play for Auburn"
+ },
+ {
+  "round": 2,
+  "team": "NOP",
+  "player": "Jaron Pierre Jr.",
+  "pos": "G",
+  "from": "SMU",
+  "status": "Signed"
+ },
+ {
+  "round": 2,
+  "team": "MIN",
+  "player": "Trey Kaufman-Renn",
+  "pos": "F/C",
+  "from": "Purdue",
+  "status": "Will play for Kansas"
+ },
+ {
+  "round": 2,
+  "team": "MIL",
+  "player": "Malique Lewis",
+  "pos": "F",
+  "from": "South East Melbourne Phoenix",
+  "status": "Will play overseas"
+ }
+]

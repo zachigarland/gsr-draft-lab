@@ -1,0 +1,242 @@
+[
+ {
+  "arena": "American Airlines Center",
+  "city": "Dallas, Texas",
+  "team": "DAL",
+  "team_raw": "Dallas Mavericks",
+  "capacity": 19200,
+  "opened": "2001"
+ },
+ {
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "team": "DEN",
+  "team_raw": "Denver Nuggets",
+  "capacity": 19520,
+  "opened": "1999"
+ },
+ {
+  "arena": "Barclays Center",
+  "city": "Brooklyn, New York",
+  "team": "BKN",
+  "team_raw": "Brooklyn Nets",
+  "capacity": 17732,
+  "opened": "2012"
+ },
+ {
+  "arena": "Capital One Arena",
+  "city": "Washington, D.C.",
+  "team": "WAS",
+  "team_raw": "Washington Wizards",
+  "capacity": 20333,
+  "opened": "1997"
+ },
+ {
+  "arena": "Chase Center",
+  "city": "San Francisco, California",
+  "team": "GSW",
+  "team_raw": "Golden State Warriors",
+  "capacity": 18064,
+  "opened": "2019"
+ },
+ {
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "team": "LAL",
+  "team_raw": "Los Angeles Lakers",
+  "capacity": 18997,
+  "opened": "1999"
+ },
+ {
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "team": "UTA",
+  "team_raw": "Utah Jazz",
+  "capacity": 18306,
+  "opened": "1991"
+ },
+ {
+  "arena": "FedExForum",
+  "city": "Memphis, Tennessee",
+  "team": "MEM",
+  "team_raw": "Memphis Grizzlies",
+  "capacity": 17794,
+  "opened": "2004"
+ },
+ {
+  "arena": "Fiserv Forum",
+  "city": "Milwaukee, Wisconsin",
+  "team": "MIL",
+  "team_raw": "Milwaukee Bucks",
+  "capacity": 17341,
+  "opened": "2018"
+ },
+ {
+  "arena": "Frost Bank Center",
+  "city": "San Antonio, Texas",
+  "team": "SAS",
+  "team_raw": "San Antonio Spurs",
+  "capacity": 18354,
+  "opened": "2002"
+ },
+ {
+  "arena": "Gainbridge Fieldhouse",
+  "city": "Indianapolis, Indiana",
+  "team": "IND",
+  "team_raw": "Indiana Pacers",
+  "capacity": 17923,
+  "opened": "1999"
+ },
+ {
+  "arena": "Golden 1 Center",
+  "city": "Sacramento, California",
+  "team": "SAC",
+  "team_raw": "Sacramento Kings",
+  "capacity": 17611,
+  "opened": "2016"
+ },
+ {
+  "arena": "Intuit Dome",
+  "city": "Inglewood, California",
+  "team": "LAC",
+  "team_raw": "Los Angeles Clippers",
+  "capacity": 18000,
+  "opened": "2024"
+ },
+ {
+  "arena": "Kaseya Center",
+  "city": "Miami, Florida",
+  "team": "MIA",
+  "team_raw": "Miami Heat",
+  "capacity": 19600,
+  "opened": "1999"
+ },
+ {
+  "arena": "Kia Center",
+  "city": "Orlando, Florida",
+  "team": "ORL",
+  "team_raw": "Orlando Magic",
+  "capacity": 18846,
+  "opened": "2010"
+ },
+ {
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "team": "DET",
+  "team_raw": "Detroit Pistons",
+  "capacity": 20332,
+  "opened": "2017"
+ },
+ {
+  "arena": "Madison Square Garden",
+  "city": "New York City, New York",
+  "team": "NYK",
+  "team_raw": "New York Knicks",
+  "capacity": 19812,
+  "opened": "1968"
+ },
+ {
+  "arena": "Moda Center",
+  "city": "Portland, Oregon",
+  "team": "POR",
+  "team_raw": "Portland Trail Blazers",
+  "capacity": 19411,
+  "opened": "1995"
+ },
+ {
+  "arena": "Mortgage Matchup Center",
+  "city": "Phoenix, Arizona",
+  "team": "PHX",
+  "team_raw": "Phoenix Suns",
+  "capacity": 17071,
+  "opened": "1992"
+ },
+ {
+  "arena": "Paycom Center",
+  "city": "Oklahoma City, Oklahoma",
+  "team": "OKC",
+  "team_raw": "Oklahoma City Thunder",
+  "capacity": 18203,
+  "opened": "2002"
+ },
+ {
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "team": "CLE",
+  "team_raw": "Cleveland Cavaliers",
+  "capacity": 19432,
+  "opened": "1994"
+ },
+ {
+  "arena": "Scotiabank Arena",
+  "city": "Toronto, Ontario",
+  "team": "TOR",
+  "team_raw": "Toronto Raptors",
+  "capacity": 19800,
+  "opened": "1999"
+ },
+ {
+  "arena": "Smoothie King Center",
+  "city": "New Orleans, Louisiana",
+  "team": "NOP",
+  "team_raw": "New Orleans Pelicans",
+  "capacity": 16867,
+  "opened": "1999"
+ },
+ {
+  "arena": "Spectrum Center",
+  "city": "Charlotte, North Carolina",
+  "team": "CHA",
+  "team_raw": "Charlotte Hornets",
+  "capacity": 19077,
+  "opened": "2005"
+ },
+ {
+  "arena": "State Farm Arena",
+  "city": "Atlanta, Georgia",
+  "team": "ATL",
+  "team_raw": "Atlanta Hawks",
+  "capacity": 17044,
+  "opened": "1999"
+ },
+ {
+  "arena": "Target Center",
+  "city": "Minneapolis, Minnesota",
+  "team": "MIN",
+  "team_raw": "Minnesota Timberwolves",
+  "capacity": 18024,
+  "opened": "1990"
+ },
+ {
+  "arena": "TD Garden",
+  "city": "Boston, Massachusetts",
+  "team": "BOS",
+  "team_raw": "Boston Celtics",
+  "capacity": 19156,
+  "opened": "1995"
+ },
+ {
+  "arena": "Toyota Center",
+  "city": "Houston, Texas",
+  "team": "HOU",
+  "team_raw": "Houston Rockets",
+  "capacity": 18055,
+  "opened": "2003"
+ },
+ {
+  "arena": "United Center",
+  "city": "Chicago, Illinois",
+  "team": "CHI",
+  "team_raw": "Chicago Bulls",
+  "capacity": 20917,
+  "opened": "1994"
+ },
+ {
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "team": "PHI",
+  "team_raw": "Philadelphia 76ers",
+  "capacity": 20007,
+  "opened": "1996"
+ }
+]

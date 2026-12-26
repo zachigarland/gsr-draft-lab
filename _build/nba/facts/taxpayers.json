@@ -1,0 +1,53 @@
+{
+ "2026": [
+  "CLE",
+  "GSW",
+  "HOU",
+  "LAC",
+  "LAL",
+  "MIN",
+  "NYK"
+ ],
+ "2025": [
+  "BOS",
+  "DAL",
+  "DEN",
+  "GSW",
+  "LAL",
+  "MIA",
+  "MIL",
+  "MIN",
+  "NYK",
+  "PHX"
+ ],
+ "2024": [
+  "BOS",
+  "DEN",
+  "GSW",
+  "LAC",
+  "LAL",
+  "MIA",
+  "MIL",
+  "PHX"
+ ],
+ "2023": [
+  "BOS",
+  "BKN",
+  "DAL",
+  "DEN",
+  "GSW",
+  "LAC",
+  "LAL",
+  "MIL",
+  "PHX"
+ ],
+ "2027 repeaters": [
+  "BOS",
+  "DEN",
+  "GSW",
+  "LAC",
+  "LAL",
+  "MIL",
+  "PHX"
+ ]
+}

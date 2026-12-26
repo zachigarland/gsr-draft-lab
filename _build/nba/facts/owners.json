@@ -1,0 +1,272 @@
+[
+ {
+  "team": "ATL",
+  "owner": "Tony Ressler (50%)",
+  "minority": "Grant Hill, Steven Price, Rick Schnall, Sara Blakely, Jesse Itzler, Ted Virtue, Bob Goodman; Blue Owl Capital (6%); Michael Gearon, Jr. and Rutherford Seydel (1% combined)",
+  "governor": "Tony Ressler",
+  "entity": "Hawks Basketball, Inc.",
+  "value": 5.0,
+  "since": "2015"
+ },
+ {
+  "team": "BOS",
+  "owner": "William Chisholm (51%)",
+  "minority": "Wyc Grousbeck (49%), Aditya Mittal, Bruce Beal, Andrew Bialecki, Dom Ferrante, Rob Hale, Mario Ho, Ian Loring, and Sixth Street",
+  "governor": "William Chisholm",
+  "entity": "Boston Basketball Partners",
+  "value": 6.7,
+  "since": "2025"
+ },
+ {
+  "team": "BKN",
+  "owner": "Joe and Clara Wu Tsai (85%)",
+  "minority": "Julia, David Jr., Mary Julia, and John Koch (15%)",
+  "governor": "Joe Tsai",
+  "entity": "BSE Global",
+  "value": 5.6,
+  "since": "2019"
+ },
+ {
+  "team": "CHA",
+  "owner": "Gabe Plotkin, Rick Schnall",
+  "minority": "Michael Jordan, J. Cole, Eric Church, Chris Shumway, Dan Sundheim, Ian Loring, Andrew Schwartzberg, Dyal HomeCourt Partners, Amy Levine Dawson, and Damian Mills",
+  "governor": "Rick Schnall(rotates with Plotkin every 5 years)",
+  "entity": "Hornets Sports & Entertainment",
+  "value": 3.8,
+  "since": "2023"
+ },
+ {
+  "team": "CHI",
+  "owner": "Jerry Reinsdorf (63%)",
+  "minority": "Lester Crown and Lamar Hunt's estate",
+  "governor": "Jerry Reinsdorf",
+  "entity": "Chicago Professional Sports Limited Partnership",
+  "value": 6.0,
+  "since": "1985"
+ },
+ {
+  "team": "CLE",
+  "owner": "Dan Gilbert",
+  "minority": "",
+  "governor": "",
+  "entity": "Cavaliers Entertainment LLC",
+  "value": 4.8,
+  "since": "2005"
+ },
+ {
+  "team": "DAL",
+  "owner": "Miriam Adelson, Sivan Ochshorn, and Patrick Dumont (69%), Mark Cuban (27%), Mary Stanton (4%)",
+  "minority": "",
+  "governor": "Patrick Dumont",
+  "entity": "Dallas Basketball Limited",
+  "value": 5.1,
+  "since": "2023"
+ },
+ {
+  "team": "DEN",
+  "owner": "Ann Walton Kroenke",
+  "minority": "",
+  "governor": "",
+  "entity": "Kroenke Sports & Entertainment, Denver Nuggets Limited Partnership",
+  "value": 4.6,
+  "since": "2000"
+ },
+ {
+  "team": "DET",
+  "owner": "Tom Gores",
+  "minority": "",
+  "governor": "",
+  "entity": "Palace Sports & Entertainment, Detroit Pistons Basketball Company",
+  "value": 3.65,
+  "since": "2011"
+ },
+ {
+  "team": "GSW",
+  "owner": "Joe Lacob (25%), Peter Guber, Arctos Partners (13%)",
+  "minority": "",
+  "governor": "Joe Lacob",
+  "entity": "GSW Sports LLC",
+  "value": 11.0,
+  "since": "2010"
+ },
+ {
+  "team": "HOU",
+  "owner": "Tilman Fertitta",
+  "minority": "",
+  "governor": "",
+  "entity": "Fertitta Entertainment",
+  "value": 5.9,
+  "since": "2017"
+ },
+ {
+  "team": "IND",
+  "owner": "Herbert Simon (80%), Steven Rales (20%)",
+  "minority": "",
+  "governor": "",
+  "entity": "Pacers Sports & Entertainment, Pacers Basketball, LLC",
+  "value": 4.2,
+  "since": "1983"
+ },
+ {
+  "team": "LAC",
+  "owner": "Steve Ballmer (99%) Dennis J. Wong (1%)",
+  "minority": "",
+  "governor": "John Gibson (interim)",
+  "entity": "LAC Basketball Club, Inc.",
+  "value": 7.5,
+  "since": "2014"
+ },
+ {
+  "team": "LAL",
+  "owner": "Mark Walter",
+  "minority": "Jerry Buss Family Trusts (15%), Todd Boehly, Edward P. Roski, and Patrick Soon-Shiong",
+  "governor": "Jeanie Buss",
+  "entity": "The Los Angeles Lakers, Inc.",
+  "value": 10.0,
+  "since": "2025"
+ },
+ {
+  "team": "MEM",
+  "owner": "Robert J. Pera",
+  "minority": "",
+  "governor": "",
+  "entity": "Memphis Basketball LLC",
+  "value": 3.5,
+  "since": "2012"
+ },
+ {
+  "team": "MIA",
+  "owner": "Micky Arison (88%); Julio Iglesias, Raanan Katz, Robert Sturges, and Amancio Suarez (12%)",
+  "minority": "",
+  "governor": "Micky Arison",
+  "entity": "Miami Heat Limited Partnership",
+  "value": 3.6,
+  "since": "1995"
+ },
+ {
+  "team": "MIL",
+  "owner": "Wesley Edens, Jimmy and Dee Haslam (25%)",
+  "minority": "",
+  "governor": "",
+  "entity": "Milwaukee Bucks, Inc.",
+  "value": 4.3,
+  "since": "2014"
+ },
+ {
+  "team": "MIN",
+  "owner": "Alex Rodriguez and Marc Lore",
+  "minority": "",
+  "governor": "",
+  "entity": "Minnesota Timberwolves Basketball Limited Partnership",
+  "value": 3.6,
+  "since": "2025"
+ },
+ {
+  "team": "NOP",
+  "owner": "Gayle Benson",
+  "minority": "",
+  "governor": "",
+  "entity": "New Orleans Pelicans NBA Limited Partnership",
+  "value": 3.55,
+  "since": "2012"
+ },
+ {
+  "team": "NYK",
+  "owner": "James Dolan",
+  "minority": "",
+  "governor": "",
+  "entity": "The Madison Square Garden Company, New York Knicks, Inc.",
+  "value": 9.75,
+  "since": "1997"
+ },
+ {
+  "team": "OKC",
+  "owner": "Clay Bennett",
+  "minority": "",
+  "governor": "",
+  "entity": "Professional Basketball Club LLC",
+  "value": 4.35,
+  "since": "2006"
+ },
+ {
+  "team": "ORL",
+  "owner": "Dan DeVos",
+  "minority": "",
+  "governor": "",
+  "entity": "RDV Sports, Inc., Orlando Magic, Ltd.",
+  "value": 3.9,
+  "since": "1991"
+ },
+ {
+  "team": "PHI",
+  "owner": "Josh Harris and David Blitzer",
+  "minority": "",
+  "governor": "",
+  "entity": "Harris Blitzer Sports & Entertainment",
+  "value": 5.45,
+  "since": "2011"
+ },
+ {
+  "team": "PHX",
+  "owner": "Mat Ishbia and Justin Ishbia (57%), four minority shareholders, including Jahm Najafi",
+  "minority": "",
+  "governor": "Mat Ishbia (alternate: Justin Ishbia)",
+  "entity": "Unknown",
+  "value": 5.425,
+  "since": "2023"
+ },
+ {
+  "team": "POR",
+  "owner": "Tom Dundon",
+  "minority": "",
+  "governor": "",
+  "entity": "TBD",
+  "value": 4.25,
+  "since": "2026"
+ },
+ {
+  "team": "SAC",
+  "owner": "Vivek Ranadivé, Paul E. Jacobs, Gary E. Jacobs, Hal Jacobs, Jeffrey A. Jacobs",
+  "minority": "",
+  "governor": "",
+  "entity": "Sacramento Kings Partnership Group(operating entity yet to be named)",
+  "value": 4.45,
+  "since": "2013"
+ },
+ {
+  "team": "SAS",
+  "owner": "Peter J. Holt",
+  "minority": "",
+  "governor": "",
+  "entity": "Spurs Sports & Entertainment, San Antonio Spurs LLC",
+  "value": 4.4,
+  "since": "1993"
+ },
+ {
+  "team": "TOR",
+  "owner": "Rogers Communications (75%), Larry Tanenbaum (25%)",
+  "minority": "",
+  "governor": "Larry Tanenbaum",
+  "entity": "Maple Leaf Sports & Entertainment, Toronto Raptors Basketball Club",
+  "value": 5.4,
+  "since": "1998"
+ },
+ {
+  "team": "UTA",
+  "owner": "80%: Ryan Smith, Ashley Smith, Ryan Sweeney, Mike Cannon-Brookes; <20%: Miller Family; >1% Dwyane Wade",
+  "minority": "",
+  "governor": "Ryan Smith",
+  "entity": "Jazz Basketball Investors, Inc.",
+  "value": 4.1,
+  "since": "2021"
+ },
+ {
+  "team": "WAS",
+  "owner": "Ted Leonsis",
+  "minority": "",
+  "governor": "Ted Leonsis",
+  "entity": "Monumental Sports & Entertainment",
+  "value": 4.7,
+  "since": "2010"
+ }
+]

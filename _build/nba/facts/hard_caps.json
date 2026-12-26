@@ -1,0 +1,176 @@
+{
+ "ATL": {
+  "level": 1,
+  "why": [
+   "Used a trade exception generated last offseason (for Clint Capela) to acquire Devin Carter."
+  ]
+ },
+ "BOS": {
+  "level": 1,
+  "why": [
+   "Used the non-taxpayer mid-level exception to sign Mitchell Robinson."
+  ]
+ },
+ "CHA": {
+  "level": 1,
+  "why": [
+   "Used the non-taxpayer mid-level exception to acquire Dorian Finney-Smith."
+  ]
+ },
+ "CHI": {
+  "level": 1,
+  "why": [
+   "Used a trade exception generated last season (for Coby White) to acquire Kam Jones."
+  ]
+ },
+ "CLE": {
+  "level": 1,
+  "why": [
+   "Acquired Peyton Watson via sign-and-trade.",
+   "Used the expanded traded player exception to acquire Peyton Watson.",
+   "Used a trade exception generated last season (for De'Andre Hunter) to acquire Cam Whitmore."
+  ]
+ },
+ "DAL": {
+  "level": 1,
+  "why": [
+   "Used the expanded traded player exception to acquire Santi Aldama.",
+   "Used the bi-annual exception to acquire Marcus Sasser."
+  ]
+ },
+ "DET": {
+  "level": 1,
+  "why": [
+   "Used the non-taxpayer mid-level exception to acquire Isaiah Joe."
+  ]
+ },
+ "IND": {
+  "level": 1,
+  "why": [
+   "Used the non-taxpayer mid-level exception to sign Kelly Oubre Jr."
+  ]
+ },
+ "LAC": {
+  "level": 1,
+  "why": [
+   "Used the non-taxpayer mid-level exception to sign Rui Hachimura."
+  ]
+ },
+ "LAL": {
+  "level": 1,
+  "why": [
+   "Acquired Walker Kessler via sign-and-trade."
+  ]
+ },
+ "MEM": {
+  "level": 1,
+  "why": [
+   "Used the expanded traded player exception to acquire Isaiah Stewart, D'Angelo Russell, and AJ Johnson."
+  ]
+ },
+ "MIA": {
+  "level": 1,
+  "why": [
+   "Used the expanded traded player exception to acquire Giannis Antetokounmpo.",
+   "Used a trade exception generated last offseason (for Duncan Robinson) to acquire Bobby Portis."
+  ]
+ },
+ "MIL": {
+  "level": 1,
+  "why": [
+   "Used the expanded traded player exception to acquire Caris LeVert."
+  ]
+ },
+ "NOP": {
+  "level": 1,
+  "why": [
+   "Used the expanded traded player exception to acquire AJ Johnson."
+  ]
+ },
+ "PHI": {
+  "level": 1,
+  "why": [
+   "Used the non-taxpayer mid-level exception to sign Dean Wade."
+  ]
+ },
+ "POR": {
+  "level": 1,
+  "why": [
+   "Used the expanded traded player exception to acquire Ja Morant."
+  ]
+ },
+ "SAC": {
+  "level": 1,
+  "why": [
+   "Used the bi-annual exception to sign Precious Achiuwa."
+  ]
+ },
+ "SAS": {
+  "level": 1,
+  "why": [
+   "Used the non-taxpayer mid-level exception to sign Tobias Harris."
+  ]
+ },
+ "TOR": {
+  "level": 1,
+  "why": [
+   "Used the expanded traded player exception to acquire Kawhi Leonard."
+  ]
+ },
+ "UTA": {
+  "level": 1,
+  "why": [
+   "Used the non-taxpayer mid-level exception to sign Jaxson Hayes."
+  ]
+ },
+ "WAS": {
+  "level": 1,
+  "why": [
+   "Used a trade exception generated last offseason (for Kelly Olynyk) to acquire Deandre Ayton."
+  ]
+ },
+ "GSW": {
+  "level": 2,
+  "why": [
+   "Used the taxpayer mid-level exception to sign De'Anthony Melton."
+  ]
+ },
+ "HOU": {
+  "level": 2,
+  "why": [
+   "Used the taxpayer mid-level exception to sign Marcus Smart."
+  ]
+ },
+ "MIN": {
+  "level": 2,
+  "why": [
+   "Aggregated the salaries of Julius Randle and Naz Reid."
+  ]
+ },
+ "PHX": {
+  "level": 2,
+  "why": [
+   "Sent out cash in a trade."
+  ]
+ },
+ "BKN": {
+  "level": 0,
+  "why": []
+ },
+ "DEN": {
+  "level": 0,
+  "why": []
+ },
+ "NYK": {
+  "level": 0,
+  "why": []
+ },
+ "OKC": {
+  "level": 0,
+  "why": []
+ },
+ "ORL": {
+  "level": 0,
+  "why": []
+ }
+}

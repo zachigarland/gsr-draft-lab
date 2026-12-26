@@ -1,0 +1,534 @@
+[
+ {
+  "team": "ATL",
+  "amount": 1357994,
+  "player": "Trae Young",
+  "to": "WAS",
+  "expires": "2027-01-11"
+ },
+ {
+  "team": "ATL",
+  "amount": 2349578,
+  "player": "Vit Krejci",
+  "to": "POR",
+  "expires": "2027-02-01"
+ },
+ {
+  "team": "ATL",
+  "amount": 1971962,
+  "player": "Luke Kennard",
+  "to": "LAL",
+  "initial": 11000000,
+  "used": [
+   {
+    "player": "Aaron Wiggins",
+    "amount": 9028038
+   }
+  ],
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "ATL",
+  "amount": 2150917,
+  "player": "Ryan Nembhard",
+  "to": "CHA",
+  "expires": "2027-09-22"
+ },
+ {
+  "team": "BOS",
+  "amount": 27678571,
+  "player": "Anfernee Simons",
+  "to": "CHI",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "BOS",
+  "amount": 2296274,
+  "player": "Chris Boucher",
+  "to": "UTA",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "BOS",
+  "amount": 2378870,
+  "player": "Josh Minott",
+  "to": "BKN",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "BOS",
+  "amount": 2546675,
+  "player": "Xavier Tillman Sr.",
+  "to": "CHA",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "BOS",
+  "amount": 2952348,
+  "player": "Jaylen Brown",
+  "to": "PHI",
+  "expires": "2027-07-06"
+ },
+ {
+  "team": "CHA",
+  "amount": 2296274,
+  "player": "Mason Plumlee",
+  "to": "OKC",
+  "expires": "2027-02-04"
+ },
+ {
+  "team": "CHA",
+  "amount": 8200962,
+  "player": "Collin Sexton",
+  "to": "CHI",
+  "expires": "2027-02-04"
+ },
+ {
+  "team": "CHA",
+  "amount": 110680,
+  "player": "Tyus Jones",
+  "to": "DAL",
+  "initial": 7000000,
+  "used": [
+   {
+    "player": "Rob Dillingham",
+    "amount": 6889320
+   }
+  ],
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "CHA",
+  "amount": 40770520,
+  "player": "LaMelo Ball",
+  "to": "MIN",
+  "expires": "2027-07-12"
+ },
+ {
+  "team": "CHA",
+  "amount": 4538438,
+  "player": "Dorian Finney-Smith",
+  "to": "ATL",
+  "expires": "2027-09-22"
+ },
+ {
+  "team": "CHA",
+  "amount": 9658536,
+  "player": "Buddy Hield",
+  "to": "CHI",
+  "expires": "2027-09-27"
+ },
+ {
+  "team": "CLE",
+  "amount": 1439674,
+  "player": "De'Andre Hunter",
+  "to": "SAC",
+  "initial": 6897984,
+  "used": [
+   {
+    "player": "Cam Whitmore",
+    "amount": 5458310
+   }
+  ],
+  "expires": "2027-02-01"
+ },
+ {
+  "team": "CLE",
+  "amount": 10000000,
+  "player": "Lonzo Ball",
+  "to": "UTA",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "CLE",
+  "amount": 16660836,
+  "player": "Max Strus",
+  "to": "LAC",
+  "expires": "2027-08-20"
+ },
+ {
+  "team": "DAL",
+  "amount": 7004114,
+  "player": "Anthony Davis",
+  "to": "WAS",
+  "initial": 20830154,
+  "used": [
+   {
+    "player": "Zaccharie Risacher",
+    "amount": 13826040
+   }
+  ],
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "DAL",
+  "amount": 2909520,
+  "player": "Jaden Hardy",
+  "to": "WAS",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "DAL",
+  "amount": 2150917,
+  "player": "Ryan Nembhard",
+  "to": "ATL",
+  "expires": "2027-07-19"
+ },
+ {
+  "team": "DEN",
+  "amount": 2221677,
+  "player": "Hunter Tyson",
+  "to": "BKN",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "DEN",
+  "amount": 10232558,
+  "player": "Peyton Watson",
+  "to": "CLE",
+  "expires": "2027-08-20"
+ },
+ {
+  "team": "DEN",
+  "amount": 7466667,
+  "player": "Zeke Nnaji",
+  "to": "LAC",
+  "expires": "2027-12-16"
+ },
+ {
+  "team": "DEN",
+  "amount": 1464830,
+  "player": "Aaron Gordon",
+  "to": "LAC",
+  "expires": "2027-12-16"
+ },
+ {
+  "team": "DET",
+  "amount": 15000000,
+  "player": "Isaiah Stewart",
+  "to": "MEM",
+  "expires": "2027-07-08"
+ },
+ {
+  "team": "DET",
+  "amount": 5198983,
+  "player": "Marcus Sasser",
+  "to": "DAL",
+  "expires": "2027-07-08"
+ },
+ {
+  "team": "GSW",
+  "amount": 2221677,
+  "player": "Trayce Jackson-Davis",
+  "to": "TOR",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "HOU",
+  "amount": 13335000,
+  "player": "Dorian Finney-Smith",
+  "to": "CHA",
+  "expires": "2027-07-06"
+ },
+ {
+  "team": "IND",
+  "amount": 1075459,
+  "player": "Kam Jones",
+  "to": "CHI",
+  "expires": "2027-06-24"
+ },
+ {
+  "team": "LAC",
+  "amount": 145357,
+  "player": "Chris Paul",
+  "to": "TOR",
+  "initial": 2296274,
+  "used": [
+   {
+    "player": "Johni Broome",
+    "amount": 2150917
+   }
+  ],
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "LAC",
+  "amount": 2654880,
+  "player": "Kobe Brown",
+  "to": "IND",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "LAC",
+  "amount": 1314427,
+  "player": "Ivica Zubac",
+  "to": "IND",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "LAC",
+  "amount": 339164,
+  "player": "John Collins",
+  "to": "DET",
+  "initial": 17000000,
+  "used": [
+   {
+    "player": "Max Strus",
+    "amount": 16660836
+   }
+  ],
+  "expires": "2027-07-08"
+ },
+ {
+  "team": "LAC",
+  "amount": 3168490,
+  "player": "Kawhi Leonard",
+  "to": "TOR",
+  "expires": "2027-09-14"
+ },
+ {
+  "team": "MEM",
+  "amount": 28872920,
+  "player": "Jaren Jackson Jr.",
+  "to": "UTA",
+  "expires": "2027-02-03"
+ },
+ {
+  "team": "MEM",
+  "amount": 2163172,
+  "player": "Ja Morant",
+  "to": "POR",
+  "initial": 4314089,
+  "used": [
+   {
+    "player": "Micah Peavy",
+    "amount": 2150917
+   }
+  ],
+  "expires": "2027-06-29"
+ },
+ {
+  "team": "MIL",
+  "amount": 85673,
+  "player": "Bobby Portis",
+  "to": "MIA",
+  "expires": "2027-07-06"
+ },
+ {
+  "team": "MIL",
+  "amount": 25456566,
+  "player": "Giannis Antetokounmpo",
+  "to": "MIA",
+  "expires": "2027-07-06"
+ },
+ {
+  "team": "MIN",
+  "amount": 10774038,
+  "player": "Mike Conley",
+  "to": "CHI",
+  "expires": "2027-02-03"
+ },
+ {
+  "team": "MIN",
+  "amount": 6576120,
+  "player": "Rob Dillingham",
+  "to": "CHI",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "MIN",
+  "amount": 2498412,
+  "player": "Josh Green",
+  "to": "UTA",
+  "expires": "2027-08-30"
+ },
+ {
+  "team": "NOP",
+  "amount": 4500000,
+  "player": "Jose Alvarado",
+  "to": "NYK",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "NOP",
+  "amount": 7021895,
+  "player": "Jordan Hawkins",
+  "to": "MEM",
+  "expires": "2027-09-08"
+ },
+ {
+  "team": "NOP",
+  "amount": 11500000,
+  "player": "Trey Murphy III",
+  "to": "BKN",
+  "expires": "2027-12-13"
+ },
+ {
+  "team": "NYK",
+  "amount": 100882,
+  "player": "Guerschon Yabusele",
+  "to": "CHI",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "NYK",
+  "amount": 899118,
+  "player": "Dalen Terry",
+  "to": "NOP",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "OKC",
+  "amount": 2449522,
+  "player": "Ousmane Dieng",
+  "to": "CHA",
+  "initial": 6670882,
+  "used": [
+   {
+    "player": "Jared McCain",
+    "amount": 4221360
+   }
+  ],
+  "expires": "2027-02-04"
+ },
+ {
+  "team": "OKC",
+  "amount": 5764638,
+  "player": "Aaron Wiggins",
+  "to": "ATL",
+  "initial": 9028038,
+  "used": [
+   {
+    "player": "Nique Clifford",
+    "amount": 3263400
+   }
+  ],
+  "expires": "2027-07-06"
+ },
+ {
+  "team": "OKC",
+  "amount": 11323006,
+  "player": "Isaiah Joe",
+  "to": "DET",
+  "expires": "2027-07-06"
+ },
+ {
+  "team": "OKC",
+  "amount": 17722222,
+  "player": "Luguentz Dort",
+  "to": "ATL",
+  "expires": "2027-07-19"
+ },
+ {
+  "team": "ORL",
+  "amount": 7000000,
+  "player": "Tyus Jones",
+  "to": "CHA",
+  "expires": "2027-02-04"
+ },
+ {
+  "team": "PHI",
+  "amount": 4221360,
+  "player": "Jared McCain",
+  "to": "OKC",
+  "expires": "2027-02-04"
+ },
+ {
+  "team": "PHI",
+  "amount": 2296274,
+  "player": "Eric Gordon",
+  "to": "MEM",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "PHI",
+  "amount": 2150917,
+  "player": "Johni Broome",
+  "to": "LAC",
+  "expires": "2027-07-28"
+ },
+ {
+  "team": "PHX",
+  "amount": 5000000,
+  "player": "Nick Richards",
+  "to": "CHI",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "PHX",
+  "amount": 2048494,
+  "player": "Nigel Hayes-Davis",
+  "to": "MIL",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "PHX",
+  "amount": 3466095,
+  "player": "Jalen Green",
+  "to": "NOP",
+  "expires": "2027-12-03"
+ },
+ {
+  "team": "POR",
+  "amount": 3132000,
+  "player": "Kris Murray",
+  "to": "MEM",
+  "expires": "2027-06-29"
+ },
+ {
+  "team": "SAC",
+  "amount": 5426400,
+  "player": "Dario Saric",
+  "to": "CHI",
+  "expires": "2027-02-01"
+ },
+ {
+  "team": "SAC",
+  "amount": 4923720,
+  "player": "Devin Carter",
+  "to": "ATL",
+  "expires": "2027-06-30"
+ },
+ {
+  "team": "SAC",
+  "amount": 3263400,
+  "player": "Nique Clifford",
+  "to": "OKC",
+  "expires": "2027-11-08"
+ },
+ {
+  "team": "TOR",
+  "amount": 6383525,
+  "player": "Ochai Agbaji",
+  "to": "BKN",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "UTA",
+  "amount": 2296274,
+  "player": "Jock Landale",
+  "to": "ATL",
+  "expires": "2027-02-05"
+ },
+ {
+  "team": "UTA",
+  "amount": 15054411,
+  "player": "Walker Kessler",
+  "to": "LAL",
+  "expires": "2027-07-08"
+ },
+ {
+  "team": "WAS",
+  "amount": 6000000,
+  "player": "Jaden Hardy",
+  "to": "LAL",
+  "expires": "2027-07-07"
+ },
+ {
+  "team": "WAS",
+  "amount": 5969250,
+  "player": "D'Angelo Russell",
+  "to": "MEM",
+  "expires": "2027-07-08"
+ }
+]

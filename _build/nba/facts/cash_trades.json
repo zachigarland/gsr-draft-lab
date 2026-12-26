@@ -1,0 +1,183 @@
+{
+ "ATL": {
+  "send": 8345000,
+  "receive": 8495000,
+  "log": [
+   "Sent $150,000 to Hornets"
+  ]
+ },
+ "BOS": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "BKN": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "CHA": {
+  "send": 6385000,
+  "receive": 3995000,
+  "log": [
+   "Sent $110,000 to Rockets",
+   "Sent $2,000,000 to Bulls",
+   "Received $4,350,000 from Cavaliers",
+   "Received $150,000 from Hawks"
+  ]
+ },
+ "CHI": {
+  "send": 8495000,
+  "receive": 6495000,
+  "log": [
+   "Received $2,000,000 from Hornets"
+  ]
+ },
+ "CLE": {
+  "send": 1145000,
+  "receive": 8495000,
+  "log": [
+   "Sent $4,350,000 to Hornets",
+   "Sent $3,000,000 to Wizards"
+  ]
+ },
+ "DAL": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "DEN": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "DET": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "GSW": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "HOU": {
+  "send": 8495000,
+  "receive": 8385000,
+  "log": [
+   "Received $110,000 from Hornets"
+  ]
+ },
+ "IND": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "LAC": {
+  "send": 6395000,
+  "receive": 8495000,
+  "log": [
+   "Sent $1,100,000 to Bucks",
+   "Sent $1,000,000 to Sixers"
+  ]
+ },
+ "LAL": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "MEM": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "MIA": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "MIL": {
+  "send": 8495000,
+  "receive": 7395000,
+  "log": [
+   "Received $1,100,000 from Clippers"
+  ]
+ },
+ "MIN": {
+  "send": 4495000,
+  "receive": 8495000,
+  "log": [
+   "Sent $4,000,000 to Jazz"
+  ]
+ },
+ "NOP": {
+  "send": 8495000,
+  "receive": 5295000,
+  "log": [
+   "Received $3,200,000 from Suns"
+  ]
+ },
+ "NYK": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "OKC": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "ORL": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "PHI": {
+  "send": 8495000,
+  "receive": 7495000,
+  "log": [
+   "Received $1,000,000 from Clippers"
+  ]
+ },
+ "PHX": {
+  "send": 5295000,
+  "receive": 8495000,
+  "log": [
+   "Sent $3,200,000 to Pelicans"
+  ]
+ },
+ "POR": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "SAC": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "SAS": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "TOR": {
+  "send": 8495000,
+  "receive": 8495000,
+  "log": []
+ },
+ "UTA": {
+  "send": 8495000,
+  "receive": 4495000,
+  "log": [
+   "Received $4,000,000 from Timberwolves"
+  ]
+ },
+ "WAS": {
+  "send": 8495000,
+  "receive": 5495000,
+  "log": [
+   "Received $3,000,000 from Cavaliers"
+  ]
+ }
+}

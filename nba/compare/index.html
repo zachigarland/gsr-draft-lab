@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare NBA Players: Stats, Contracts and Impact | Gar&#x27;s Front Office</title>
+<meta name="description" content="Compare up to four NBA players side by side: salary, contract, stats, shooting and impact.">
+<link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/nba/compare/">
+<meta property="og:title" content="Compare NBA Players: Stats, Contracts and Impact | Gar&#x27;s Front Office">
+<meta property="og:description" content="Compare up to four NBA players side by side: salary, contract, stats, shooting and impact.">
+<meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/tools/gars-logo-1024.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../tools/tools.css?v=20261215c">
+<link rel="stylesheet" href="../../nba/nba.css?v=20261226b">
+<script src="../../tools/shell.js?v=20261226b" defer></script>
+<script src="../../nba/nba.js?v=20261226b" defer></script>
+</head>
+<body class="nbap">
+<div class="wrap">
+<nav class="nnav" aria-label="NBA sections"><a class="nh" href="../">NBA</a><a href="../scores/">Scores</a><a href="../rumors/">Rumors</a><a href="../teams/">Teams</a><a href="../players/" aria-current=true>Players</a><a href="../stats/">Stats</a><a href="../cap/">Salary cap</a><a href="../contracts/">Contracts</a><a href="../free-agents/">Free agents</a><a href="../trades/">Trades</a><a href="../draft/">Draft</a><a href="../tools/">Tools</a><a href="../cba/">CBA</a><a href="../history/">History</a></nav><nav class="nsub" aria-label="Players pages"><a href="../players/">All players</a><a href="../rankings/">Rankings</a><a href="../gm-ratings/">GM ratings</a><a href="../compare/" aria-current=page>Compare</a><a href="../bios/">Bios</a><a href="../colleges/">Colleges</a><a href="../countries/">Countries</a><a href="../jerseys/">Jersey numbers</a></nav>
+<main>
+<header class="nhd"><div class="kicker">Tools</div><h1>Compare players</h1><p>Put up to four players side by side. The link updates so you can share it.</p></header>
+<div class="frow" id="cmp-pick"></div><div id="cmp"><p class="empty">Pick two to four players.</p></div>
+<script>
+document.addEventListener("nba-ready",async()=>{const{esc,chip,BASE}=NBA;const D=await fetch(BASE+"data/players.json?v=1").then(r=>r.json()),by=Object.fromEntries(D.map(p=>[p.s,p]));
+const box=document.getElementById("cmp-pick"),out=document.getElementById("cmp");let sel=(new URLSearchParams(location.search).get("p")||"").split(",").filter(s=>by[s]).slice(0,4);
+const dl=document.createElement("datalist");dl.id="pls";dl.innerHTML=D.map(p=>`<option value="${esc(p.n)}">${p.t}</option>`).join("");document.body.appendChild(dl);
+const M=v=>v==null?"-":v>=1e6?"$"+(v/1e6).toFixed(1)+"M":"$"+Math.round(v/1e3)+"K",N=(v,n=1)=>v==null?"-":(+v).toFixed(n),P=v=>v==null?"-":(100*v).toFixed(1),S=v=>v==null?"-":(v>0?"+":"")+(+v).toFixed(1);
+const R=[["Team",p=>chip(p.t)],["Position",p=>p.p],["Age",p=>p.a,-1],["Height",p=>p.h||"-"],["Experience",p=>p.x||"Rookie"],["#","Contract"],["2026-27 salary",p=>M(p.sal),0,p=>p.sal],["Contract",p=>p.ct],["Free agent",p=>p.fa],["Career earnings",p=>M(p.e),0,p=>p.e],["Model price",p=>M(p.pr),1,p=>p.pr],["#","Impact"],["GFO rating",p=>p.g??"-",1,p=>p.g],["Wins added",p=>N(p.w),1,p=>p.w],["Offense per 100",p=>S(p.o),1,p=>p.o],["Defense per 100",p=>S(p.d),1,p=>p.d],["Net rating on court",p=>S(p.st&&p.st[14]),1,p=>p.st&&p.st[14]],["#","Per game"],...[["Games",0,0],["Minutes",1,1],["Points",2,1],["Rebounds",3,1],["Assists",4,1],["Steals",5,1],["Blocks",6,1],["Turnovers",7,1,-1]].map(([n,i,d,s])=>[n,p=>N(p.st&&p.st[i],d),s||1,p=>p.st&&p.st[i]]),["#","Shooting"],...[["FG%",8],["3PM",9,1],["3P%",10],["FT%",11],["True shooting",12],["Usage",13]].map(([n,i,r])=>[n,p=>r?N(p.st&&p.st[i]):P(p.st&&p.st[i]),n==="Usage"?0:1,p=>p.st&&p.st[i]])];
+const draw=()=>{history.replaceState(null,"",sel.length?"?p="+sel.join(","):location.pathname);
+box.innerHTML=[0,1,2,3].map(i=>`<label class="fld">Player ${i+1}<input list="pls" data-i="${i}" value="${sel[i]?esc(by[sel[i]].n):""}" placeholder="Type a name"></label>`).join("");
+box.querySelectorAll("input").forEach(x=>x.onchange=()=>{const i=+x.dataset.i,p=D.find(p=>p.n.toLowerCase()===x.value.trim().toLowerCase());if(p)sel[i]=p.s;else if(!x.value.trim())sel.splice(i,1);sel=[...new Set(sel.filter(Boolean))];draw()});
+const Q=sel.map(s=>by[s]);if(!Q.length){out.innerHTML='<p class="empty">Pick two to four players.</p>';return}
+out.innerHTML=`<div class="ntw"><table class="nt nosort"><thead><tr><th></th>${Q.map(p=>`<th class="n"><a class="pn" href="${BASE}players/${p.s}/" style="font-size:15px">${esc(p.n)}</a></th>`).join("")}</tr></thead><tbody>`+R.map(r=>{if(r[0]==="#")return`<tr class="sep"><td colspan="${Q.length+1}">${r[1]}</td></tr>`;let b=null;if(r[3]&&r[2]&&Q.length>1){const v=Q.map(r[3]).map(x=>x==null?-Infinity*r[2]:x);b=r[2]>0?Math.max(...v):Math.min(...v)}return`<tr><td>${r[0]}</td>${Q.map(p=>`<td class="n">${b!=null&&r[3](p)===b?`<b class="pos">${r[1](p)}</b>`:r[1](p)}</td>`).join("")}</tr>`}).join("")+"</tbody></table></div>"};draw()});
+</script>
+<p class="nfoot">Updated Dec 26, 2026. Stats through Dec 23, 2026. Sources: NBA.com, ESPN and Basketball Reference data.</p>
+</main>
+</div>
+</body>
+</html>

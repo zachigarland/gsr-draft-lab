@@ -1,0 +1,542 @@
+[
+ {
+  "player": "RayJ Dennis",
+  "team": "ATL",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Jalen Wilson",
+  "team": "ATL",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Rafael Castro",
+  "team": "ATL",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Amari Williams",
+  "team": "BOS",
+  "pos": "F/C",
+  "twoYears": false
+ },
+ {
+  "player": "Dillon Mitchell",
+  "team": "BOS",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Devin Carter",
+  "team": "BOS",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Chaney Johnson",
+  "team": "BKN",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Tyler Bilodeau",
+  "team": "BKN",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Grant Nelson",
+  "team": "BKN",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "PJ Hall",
+  "team": "CHA",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Michael Ajayi",
+  "team": "CHA",
+  "pos": "F",
+  "twoYears": true
+ },
+ {
+  "player": "Kylan Boswell",
+  "team": "CHA",
+  "pos": "G",
+  "twoYears": true
+ },
+ {
+  "player": "Tobe Awaka",
+  "team": "CHI",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Jaylin Sellers",
+  "team": "CHI",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Jordan Hawkins",
+  "team": "CHI",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Ernest Udeh Jr.",
+  "team": "CLE",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Norchad Omier",
+  "team": "CLE",
+  "pos": "F",
+  "twoYears": true
+ },
+ {
+  "player": "Zack Austin",
+  "team": "CLE",
+  "pos": "G/F",
+  "twoYears": true
+ },
+ {
+  "player": "Tobi Lawal",
+  "team": "DAL",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Jett Howard",
+  "team": "DAL",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Walter Clayton Jr.",
+  "team": "DAL",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Bryce Hopkins",
+  "team": "DEN",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Cam Whitmore",
+  "team": "DEN",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Ryan Nembhard",
+  "team": "DEN",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Isaac Jones",
+  "team": "DET",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Ugonna Onyenso",
+  "team": "DET",
+  "pos": "C",
+  "twoYears": true
+ },
+ {
+  "player": "Elijah Harkless",
+  "team": "DET",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "LJ Cryer",
+  "team": "GSW",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Malevy Leons",
+  "team": "GSW",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Graham Ike",
+  "team": "GSW",
+  "pos": "F",
+  "twoYears": true
+ },
+ {
+  "player": "Quadir Copeland",
+  "team": "HOU",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Oscar Tshiebwe",
+  "team": "HOU",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Julian Phillips",
+  "team": "HOU",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Kobe Brown",
+  "team": "IND",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Jalen Slawson",
+  "team": "IND",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Braden Smith",
+  "team": "IND",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Nick Martinelli",
+  "team": "LAC",
+  "pos": "F",
+  "twoYears": true
+ },
+ {
+  "player": "Jalen Pickett",
+  "team": "LAC",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Cam Christie",
+  "team": "LAC",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Chris Manon",
+  "team": "LAL",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Arthur Kaluma",
+  "team": "LAL",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Carson Cooper",
+  "team": "LAL",
+  "pos": "F/C",
+  "twoYears": false
+ },
+ {
+  "player": "Javon Small",
+  "team": "MEM",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Jahmai Mashack",
+  "team": "MEM",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Richie Saunders",
+  "team": "MEM",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Tre Donaldson",
+  "team": "MIA",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Vladislav Goldin",
+  "team": "MIA",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Keshad Johnson",
+  "team": "MIA",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Cormac Ryan",
+  "team": "MIL",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Kam Jones",
+  "team": "MIL",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Pete Nance",
+  "team": "MIL",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Rocco Zikarsky",
+  "team": "MIN",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Zyon Pullin",
+  "team": "MIN",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Johni Broome",
+  "team": "MIN",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Jaron Pierre Jr.",
+  "team": "NOP",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Malik Dia",
+  "team": "NOP",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Julian Reese",
+  "team": "NOP",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Tyler Nickel",
+  "team": "NYK",
+  "pos": "G/F",
+  "twoYears": true
+ },
+ {
+  "player": "Jaden Akins",
+  "team": "NYK",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Dalton Knecht",
+  "team": "NYK",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Brooks Barnhizer",
+  "team": "OKC",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Josh Dix",
+  "team": "OKC",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Micah Peavy",
+  "team": "OKC",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Colin Castleton",
+  "team": "ORL",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Alex Morales",
+  "team": "ORL",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Izaiyah Nelson",
+  "team": "ORL",
+  "pos": "F/C",
+  "twoYears": true
+ },
+ {
+  "player": "Caleb Love",
+  "team": "PHI",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Rayan Rupert",
+  "team": "PHI",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Tacko Fall",
+  "team": "PHI",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Pat Spencer",
+  "team": "PHX",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Duop Reath",
+  "team": "PHX",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Drew Timme",
+  "team": "PHX",
+  "pos": "F/C",
+  "twoYears": false
+ },
+ {
+  "player": "Chris Youngblood",
+  "team": "POR",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Jayson Kent",
+  "team": "POR",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "John Tonje",
+  "team": "POR",
+  "pos": "G",
+  "twoYears": true
+ },
+ {
+  "player": "Jonathan Mogbo",
+  "team": "SAC",
+  "pos": "F",
+  "twoYears": true
+ },
+ {
+  "player": "Leaky Black",
+  "team": "SAC",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Sean Pedulla",
+  "team": "SAC",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Ja'Kobi Gillespie",
+  "team": "SAS",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Maliq Brown",
+  "team": "SAS",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "David Jones Garcia",
+  "team": "SAS",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Malachi Smith",
+  "team": "TOR",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Nate Bittle",
+  "team": "TOR",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "Tyreke Key",
+  "team": "TOR",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Harrison Ingram",
+  "team": "UTA",
+  "pos": "F",
+  "twoYears": false
+ },
+ {
+  "player": "Kobe Bufkin",
+  "team": "UTA",
+  "pos": "G",
+  "twoYears": false
+ },
+ {
+  "player": "Jonas Aidoo",
+  "team": "UTA",
+  "pos": "C",
+  "twoYears": true
+ },
+ {
+  "player": "Jamir Watkins",
+  "team": "WAS",
+  "pos": "G/F",
+  "twoYears": false
+ },
+ {
+  "player": "Felix Okpara",
+  "team": "WAS",
+  "pos": "C",
+  "twoYears": false
+ },
+ {
+  "player": "John Ukomadu",
+  "team": "WAS",
+  "pos": "F",
+  "twoYears": true
+ }
+]

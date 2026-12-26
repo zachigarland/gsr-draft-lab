@@ -1,0 +1,415 @@
+[
+ {
+  "player": "Tidjane Salaun",
+  "team": "CHA",
+  "status": "declined",
+  "year": 4,
+  "amount": 10445632
+ },
+ {
+  "player": "Rob Dillingham",
+  "team": "CHA",
+  "status": "declined (waived)",
+  "year": 4,
+  "amount": 8763215
+ },
+ {
+  "player": "Cody Williams",
+  "team": "MIN",
+  "status": "declined",
+  "year": 4,
+  "amount": 7669890
+ },
+ {
+  "player": "Nikola Topic",
+  "team": "OKC",
+  "status": "declined",
+  "year": 4,
+  "amount": 7482209
+ },
+ {
+  "player": "Devin Carter",
+  "team": "ATL",
+  "status": "declined (waived)",
+  "year": 4,
+  "amount": 7370896
+ },
+ {
+  "player": "Dalton Knecht",
+  "team": "LAL",
+  "status": "declined (waived)",
+  "year": 4,
+  "amount": 6452859
+ },
+ {
+  "player": "DaRon Holmes",
+  "team": "DEN",
+  "status": "declined",
+  "year": 4,
+  "amount": 5547137
+ },
+ {
+  "player": "AJ Johnson",
+  "team": "NOP",
+  "status": "declined",
+  "year": 4,
+  "amount": 5493393
+ },
+ {
+  "player": "Pacome Dadiet",
+  "team": "NYK",
+  "status": "declined",
+  "year": 4,
+  "amount": 5373608
+ },
+ {
+  "player": "Isaiah Collier",
+  "team": "UTA",
+  "status": "declined",
+  "year": 4,
+  "amount": 4988948
+ },
+ {
+  "player": "Walter Clayton",
+  "team": "MEM",
+  "status": "declined (waived)",
+  "year": 3,
+  "amount": 4390320
+ },
+ {
+  "player": "Zaccharie Risacher",
+  "team": "DAL",
+  "status": "exercised",
+  "year": 4,
+  "amount": 17434636
+ },
+ {
+  "player": "Alex Sarr",
+  "team": "WAS",
+  "status": "exercised",
+  "year": 4,
+  "amount": 15611798
+ },
+ {
+  "player": "Reed Sheppard",
+  "team": "HOU",
+  "status": "exercised",
+  "year": 4,
+  "amount": 14041624
+ },
+ {
+  "player": "Stephon Castle",
+  "team": "SAS",
+  "status": "exercised",
+  "year": 4,
+  "amount": 12670139
+ },
+ {
+  "player": "Ron Holland",
+  "team": "DET",
+  "status": "exercised",
+  "year": 4,
+  "amount": 11491183
+ },
+ {
+  "player": "Donovan Clingan",
+  "team": "POR",
+  "status": "exercised",
+  "year": 4,
+  "amount": 9550298
+ },
+ {
+  "player": "Zach Edey",
+  "team": "MEM",
+  "status": "exercised",
+  "year": 4,
+  "amount": 8067936
+ },
+ {
+  "player": "Matas Buzelis",
+  "team": "CHI",
+  "status": "exercised",
+  "year": 4,
+  "amount": 7584283
+ },
+ {
+  "player": "Bub Carrington",
+  "team": "WAS",
+  "status": "exercised",
+  "year": 4,
+  "amount": 7257729
+ },
+ {
+  "player": "Kel'el Ware",
+  "team": "MIL",
+  "status": "exercised",
+  "year": 4,
+  "amount": 7135992
+ },
+ {
+  "player": "Jared McCain",
+  "team": "OKC",
+  "status": "exercised",
+  "year": 4,
+  "amount": 6784268
+ },
+ {
+  "player": "Tristan Da Silva",
+  "team": "ORL",
+  "status": "exercised",
+  "year": 4,
+  "amount": 6138466
+ },
+ {
+  "player": "Ja'Kobe Walter",
+  "team": "TOR",
+  "status": "exercised",
+  "year": 4,
+  "amount": 5870172
+ },
+ {
+  "player": "Jaylon Tyson",
+  "team": "CLE",
+  "status": "exercised",
+  "year": 4,
+  "amount": 5641500
+ },
+ {
+  "player": "Yves Missi",
+  "team": "NOP",
+  "status": "exercised",
+  "year": 4,
+  "amount": 5595827
+ },
+ {
+  "player": "Kyshawn George",
+  "team": "WAS",
+  "status": "exercised",
+  "year": 4,
+  "amount": 5435892
+ },
+ {
+  "player": "Terrence Shannon Jr.",
+  "team": "MIN",
+  "status": "exercised",
+  "year": 4,
+  "amount": 5054159
+ },
+ {
+  "player": "Ryan Dunn",
+  "team": "PHX",
+  "status": "exercised",
+  "year": 4,
+  "amount": 5025553
+ },
+ {
+  "player": "Baylor Scheierman",
+  "team": "BOS",
+  "status": "exercised",
+  "year": 4,
+  "amount": 4952992
+ },
+ {
+  "player": "Cooper Flagg",
+  "team": "DAL",
+  "status": "exercised",
+  "year": 3,
+  "amount": 15208680
+ },
+ {
+  "player": "Dylan Harper",
+  "team": "SAS",
+  "status": "exercised",
+  "year": 3,
+  "amount": 13607760
+ },
+ {
+  "player": "VJ Edgecombe",
+  "team": "PHI",
+  "status": "exercised",
+  "year": 3,
+  "amount": 12219840
+ },
+ {
+  "player": "Kon Knueppel",
+  "team": "CHA",
+  "status": "exercised",
+  "year": 3,
+  "amount": 11017560
+ },
+ {
+  "player": "Ace Bailey",
+  "team": "UTA",
+  "status": "exercised",
+  "year": 3,
+  "amount": 9976560
+ },
+ {
+  "player": "Tre Johnson",
+  "team": "WAS",
+  "status": "exercised",
+  "year": 3,
+  "amount": 9061680
+ },
+ {
+  "player": "Jeremiah Fears",
+  "team": "NOP",
+  "status": "exercised",
+  "year": 3,
+  "amount": 8271960
+ },
+ {
+  "player": "Egor Demin",
+  "team": "BKN",
+  "status": "exercised",
+  "year": 3,
+  "amount": 7578240
+ },
+ {
+  "player": "Collin Murray-Boyles",
+  "team": "TOR",
+  "status": "exercised",
+  "year": 3,
+  "amount": 6966000
+ },
+ {
+  "player": "Khaman Maluach",
+  "team": "PHX",
+  "status": "exercised",
+  "year": 3,
+  "amount": 6617160
+ },
+ {
+  "player": "Cedric Coward",
+  "team": "MEM",
+  "status": "exercised",
+  "year": 3,
+  "amount": 6286920
+ },
+ {
+  "player": "Noa Essengue",
+  "team": "CHI",
+  "status": "exercised",
+  "year": 3,
+  "amount": 5972760
+ },
+ {
+  "player": "Derik Queen",
+  "team": "NOP",
+  "status": "exercised",
+  "year": 3,
+  "amount": 5673840
+ },
+ {
+  "player": "Carter Bryant",
+  "team": "SAS",
+  "status": "exercised",
+  "year": 3,
+  "amount": 5390640
+ },
+ {
+  "player": "Thomas Sorber",
+  "team": "OKC",
+  "status": "exercised",
+  "year": 3,
+  "amount": 5120400
+ },
+ {
+  "player": "Yang Hansen",
+  "team": "POR",
+  "status": "exercised",
+  "year": 3,
+  "amount": 4864920
+ },
+ {
+  "player": "Joan Beringer",
+  "team": "MIN",
+  "status": "exercised",
+  "year": 3,
+  "amount": 4621200
+ },
+ {
+  "player": "Nolan Traore",
+  "team": "BKN",
+  "status": "exercised",
+  "year": 3,
+  "amount": 4193040
+ },
+ {
+  "player": "Kasparas Jakucionis",
+  "team": "MIL",
+  "status": "exercised",
+  "year": 3,
+  "amount": 4024440
+ },
+ {
+  "player": "Will Riley",
+  "team": "WAS",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3864000
+ },
+ {
+  "player": "Drake Powell",
+  "team": "BKN",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3709320
+ },
+ {
+  "player": "Asa Newell",
+  "team": "ATL",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3560880
+ },
+ {
+  "player": "Nique Clifford",
+  "team": "SAC",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3418800
+ },
+ {
+  "player": "Jase Richardson",
+  "team": "ORL",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3282000
+ },
+ {
+  "player": "Ben Saraf",
+  "team": "BKN",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3172920
+ },
+ {
+  "player": "Danny Wolf",
+  "team": "BKN",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3081840
+ },
+ {
+  "player": "Hugo Gonzalez",
+  "team": "BOS",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3062640
+ },
+ {
+  "player": "Liam McNeeley",
+  "team": "OKC",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3040320
+ },
+ {
+  "player": "Yanic Konan Niederhauser",
+  "team": "LAC",
+  "status": "exercised",
+  "year": 3,
+  "amount": 3018480
+ }
+]

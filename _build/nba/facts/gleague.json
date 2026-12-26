@@ -1,0 +1,312 @@
+[
+{
+"team": "Capital City Go-Go",
+"city": "Washington, D.C.",
+"pod": "East",
+"arena": "CareFirst Arena",
+"cap": 4200,
+"founded": "2018",
+"coach": "Cody Toppert",
+"nba": "WAS"
+},
+{
+"team": "Cleveland Charge",
+"city": "Cleveland, Ohio",
+"pod": "Central",
+"arena": "Public Auditorium",
+"cap": 10000,
+"founded": "2001",
+"coach": "Eli Kell-Abrams",
+"nba": "CLE"
+},
+{
+"team": "College Park Skyhawks",
+"city": "College Park, Georgia",
+"pod": "East",
+"arena": "Gateway Center Arena",
+"cap": 3500,
+"founded": "2017",
+"coach": "Steve Klei",
+"nba": "ATL"
+},
+{
+"team": "Delaware Blue Coats",
+"city": "Wilmington, Delaware",
+"pod": "East",
+"arena": "Chase Fieldhouse",
+"cap": 2500,
+"founded": "2007",
+"coach": "JP Clark",
+"nba": "PHI"
+},
+{
+"team": "Grand Rapids Gold",
+"city": "Grand Rapids, Michigan",
+"pod": "Central",
+"arena": "Van Andel Arena",
+"cap": 11500,
+"founded": "2006",
+"coach": "Ryan Bowen",
+"nba": "DEN"
+},
+{
+"team": "Greensboro Swarm",
+"city": "Greensboro, North Carolina",
+"pod": "South",
+"arena": "Novant Health Fieldhouse",
+"cap": 2500,
+"founded": "2016",
+"coach": "D.J. Bakker",
+"nba": "CHA"
+},
+{
+"team": "Laketown Squadron",
+"city": "Kenner, Louisiana",
+"pod": "South",
+"arena": "Pontchartrain Center",
+"cap": 4600,
+"founded": "2019",
+"coach": "Joe Barrer",
+"nba": "NOP"
+},
+{
+"team": "Long Island Nets",
+"city": "Uniondale, New York",
+"pod": "East",
+"arena": "Nassau Coliseum",
+"cap": 13500,
+"founded": "2016",
+"coach": "Mfon Udofia",
+"nba": "BKN"
+},
+{
+"team": "Maine Celtics",
+"city": "Portland, Maine",
+"pod": "East",
+"arena": "Portland Exposition Building",
+"cap": 3100,
+"founded": "2009",
+"coach": "Phil Pressey",
+"nba": "BOS"
+},
+{
+"team": "Motor City Cruise",
+"city": "Detroit, Michigan",
+"pod": "Central",
+"arena": "Wayne State Fieldhouse",
+"cap": 3000,
+"founded": "2003",
+"coach": "Steve Scalzi",
+"nba": "DET"
+},
+{
+"team": "Noblesville Boom",
+"city": "Noblesville, Indiana",
+"pod": "Central",
+"arena": "Riverview Health Arena at Innovation Mile",
+"cap": 3400,
+"founded": "2007",
+"coach": "Tom Hankins",
+"nba": "IND"
+},
+{
+"team": "Osceola Magic",
+"city": "Kissimmee, Florida",
+"pod": "South",
+"arena": "Silver Spurs Arena",
+"cap": 8000,
+"founded": "2008",
+"coach": "Dylan Murphy",
+"nba": "ORL"
+},
+{
+"team": "Raptors 905",
+"city": "Mississauga, Ontario",
+"pod": "East",
+"arena": "Mississauga Sports and Entertainment Centre",
+"cap": 5000,
+"founded": "2015",
+"coach": "Drew Jones",
+"nba": "TOR"
+},
+{
+"team": "Westchester Knicks",
+"city": "White Plains, New York",
+"pod": "East",
+"arena": "Westchester County Center",
+"cap": 5000,
+"founded": "2014",
+"coach": "DeSagana Diop",
+"nba": "NYK"
+},
+{
+"team": "Windy City Bulls",
+"city": "Hoffman Estates, Illinois",
+"pod": "Central",
+"arena": "Now Arena",
+"cap": 10000,
+"founded": "2016",
+"coach": "Quincy Pondexter",
+"nba": "CHI"
+},
+{
+"team": "Wisconsin Herd",
+"city": "Oshkosh, Wisconsin",
+"pod": "Central",
+"arena": "Oshkosh Arena",
+"cap": 3500,
+"founded": "2017",
+"coach": "Beno Udrih",
+"nba": "MIL"
+},
+{
+"team": "Austin Spurs",
+"city": "Cedar Park, Texas",
+"pod": "South",
+"arena": "H-E-B Center at Cedar Park",
+"cap": 7200,
+"founded": "2001",
+"coach": "Chris Kent",
+"nba": "SAS"
+},
+{
+"team": "Coachella Valley Lakers",
+"city": "Thousand Palms, California",
+"pod": "West",
+"arena": "Acrisure Arena",
+"cap": 11000,
+"founded": "2006",
+"coach": "Zach Guthrie",
+"nba": "LAL"
+},
+{
+"team": "Iowa Wolves",
+"city": "Des Moines, Iowa",
+"pod": "Central",
+"arena": "Casey's Center",
+"cap": 16110,
+"founded": "2007",
+"coach": "Ernest Scott",
+"nba": "MIN"
+},
+{
+"team": "Memphis Hustle",
+"city": "Southaven, Mississippi",
+"pod": "South",
+"arena": "Landers Center",
+"cap": 8362,
+"founded": "2017",
+"coach": "Rob Sanicola",
+"nba": "MEM"
+},
+{
+"team": "Mexico City Capitanes",
+"city": "Mexico City, Mexico",
+"pod": "South",
+"arena": "Mexico City Arena",
+"cap": 22300,
+"founded": "2017",
+"coach": "Vitor Galvani",
+"nba": null
+},
+{
+"team": "Oklahoma City Blue",
+"city": "Oklahoma City, Oklahoma",
+"pod": "West",
+"arena": "Paycom Center",
+"cap": 18203,
+"founded": "2001",
+"coach": "Daniel Dixon",
+"nba": "OKC"
+},
+{
+"team": "Rio Grande Valley Vipers",
+"city": "Edinburg, Texas",
+"pod": "South",
+"arena": "Bert Ogden Arena",
+"cap": 9000,
+"founded": "2007",
+"coach": "Joseph Blair",
+"nba": "HOU"
+},
+{
+"team": "Rip City Remix",
+"city": "Portland, Oregon",
+"pod": "West",
+"arena": "Chiles Center",
+"cap": 4852,
+"founded": "2023",
+"coach": "Jonah Herscu",
+"nba": "POR"
+},
+{
+"team": "Salt Lake City Stars",
+"city": "West Valley City, Utah",
+"pod": "West",
+"arena": "Maverik Center",
+"cap": 12500,
+"founded": "1997",
+"coach": "Rick Higgins",
+"nba": "UTA"
+},
+{
+"team": "San Diego Clippers",
+"city": "Oceanside, California",
+"pod": "West",
+"arena": "Frontwave Arena",
+"cap": 7500,
+"founded": "2017",
+"coach": "Paul Hewitt",
+"nba": "LAC"
+},
+{
+"team": "Santa Cruz Warriors",
+"city": "Santa Cruz, California",
+"pod": "West",
+"arena": "Kaiser Permanente Arena",
+"cap": 2505,
+"founded": "1995",
+"coach": "Lainn Wilson",
+"nba": "GSW"
+},
+{
+"team": "Sioux Falls Skyforce",
+"city": "Sioux Falls, South Dakota",
+"pod": "Central",
+"arena": "Sanford Pentagon",
+"cap": 3250,
+"founded": "1989",
+"coach": "Mario Casamajor",
+"nba": "MIA"
+},
+{
+"team": "Stockton Kings",
+"city": "Stockton, California",
+"pod": "West",
+"arena": "Adventist Health Arena",
+"cap": 11193,
+"founded": "2008",
+"coach": "Will Scott",
+"nba": "SAC"
+},
+{
+"team": "Texas Legends",
+"city": "Frisco, Texas",
+"pod": "South",
+"arena": "Comerica Center",
+"cap": 4500,
+"founded": "2006",
+"coach": "Max Hooper",
+"nba": "DAL"
+},
+{
+"team": "Valley Suns",
+"city": "Tempe, Arizona",
+"pod": "West",
+"arena": "Mullett Arena",
+"cap": 5000,
+"founded": "2024",
+"coach": "Paul Jesperson",
+"nba": "PHX"
+}
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "player": "Mouhamed Gueye",
+  "team": "ATL"
+ },
+ {
+  "player": "Craig Porter Jr.",
+  "team": "CLE"
+ },
+ {
+  "player": "Duncan Robinson",
+  "team": "DET"
+ },
+ {
+  "player": "Tolu Smith",
+  "team": "DET"
+ },
+ {
+  "player": "Georges Niang",
+  "team": "GSW",
+  "partial": 1838009
+ },
+ {
+  "player": "Charles Bassey",
+  "team": "GSW",
+  "partial": 1400000
+ },
+ {
+  "player": "Brandon Williams",
+  "team": "GSW",
+  "partial": 1400000
+ },
+ {
+  "player": "Isaiah Crawford",
+  "team": "HOU",
+  "partial": 1154325
+ },
+ {
+  "player": "Jae'Sean Tate",
+  "team": "HOU",
+  "partial": 1039669
+ },
+ {
+  "player": "Blake Wesley",
+  "team": "IND"
+ },
+ {
+  "player": "Myron Gardner",
+  "team": "MIA"
+ },
+ {
+  "player": "Trey Lyles",
+  "team": "MIN",
+  "partial": 1500000
+ },
+ {
+  "player": "Trendon Watford",
+  "team": "NOP"
+ },
+ {
+  "player": "James Wiseman",
+  "team": "NYK"
+ },
+ {
+  "player": "Kevin Porter Jr.",
+  "team": "ORL",
+  "partial": 350000
+ },
+ {
+  "player": "Jamal Cain",
+  "team": "ORL"
+ },
+ {
+  "player": "Jabari Walker",
+  "team": "PHI"
+ },
+ {
+  "player": "Jamaree Bouyea",
+  "team": "PHX"
+ },
+ {
+  "player": "Micah Potter",
+  "team": "POR"
+ },
+ {
+  "player": "Gabe Vincent",
+  "team": "SAC"
+ },
+ {
+  "player": "Mo Bamba",
+  "team": "UTA"
+ },
+ {
+  "player": "Cam Thomas",
+  "team": "UTA"
+ },
+ {
+  "player": "Justin Champagnie",
+  "team": "WAS"
+ },
+ {
+  "player": "Anthony Gill",
+  "team": "WAS"
+ }
+]

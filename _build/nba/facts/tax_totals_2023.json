@@ -1,0 +1,142 @@
+[
+ {
+  "team": "GSW",
+  "total": 501550833,
+  "seasons": 6
+ },
+ {
+  "team": "BKN",
+  "total": 310786219,
+  "seasons": 8
+ },
+ {
+  "team": "LAC",
+  "total": 258201679,
+  "seasons": 7
+ },
+ {
+  "team": "NYK",
+  "total": 248542987,
+  "seasons": 10
+ },
+ {
+  "team": "LAL",
+  "total": 207731219,
+  "seasons": 12
+ },
+ {
+  "team": "DAL",
+  "total": 207223704,
+  "seasons": 10
+ },
+ {
+  "team": "CLE",
+  "total": 179620897,
+  "seasons": 7
+ },
+ {
+  "team": "MIL",
+  "total": 141487261,
+  "seasons": 4
+ },
+ {
+  "team": "BOS",
+  "total": 120610902,
+  "seasons": 9
+ },
+ {
+  "team": "POR",
+  "total": 109148302,
+  "seasons": 6
+ },
+ {
+  "team": "OKC",
+  "total": 106443551,
+  "seasons": 5
+ },
+ {
+  "team": "PHX",
+  "total": 69069147,
+  "seasons": 5
+ },
+ {
+  "team": "MIA",
+  "total": 52903034,
+  "seasons": 7
+ },
+ {
+  "team": "PHI",
+  "total": 47312042,
+  "seasons": 4
+ },
+ {
+  "team": "ORL",
+  "total": 39951508,
+  "seasons": 3
+ },
+ {
+  "team": "DEN",
+  "total": 38459952,
+  "seasons": 4
+ },
+ {
+  "team": "TOR",
+  "total": 31962799,
+  "seasons": 3
+ },
+ {
+  "team": "UTA",
+  "total": 30854022,
+  "seasons": 4
+ },
+ {
+  "team": "SAC",
+  "total": 30518745,
+  "seasons": 2
+ },
+ {
+  "team": "MIN",
+  "total": 25155044,
+  "seasons": 4
+ },
+ {
+  "team": "SAS",
+  "total": 17513321,
+  "seasons": 6
+ },
+ {
+  "team": "MEM",
+  "total": 11297452,
+  "seasons": 2
+ },
+ {
+  "team": "IND",
+  "total": 8889087,
+  "seasons": 3
+ },
+ {
+  "team": "CHI",
+  "total": 8130677,
+  "seasons": 2
+ },
+ {
+  "team": "WAS",
+  "total": 6990177,
+  "seasons": 1
+ },
+ {
+  "team": "HOU",
+  "total": 5632243,
+  "seasons": 2
+ },
+ {
+  "team": "ATL",
+  "total": 4382199,
+  "seasons": 2
+ },
+ {
+  "team": "DET",
+  "total": 756627,
+  "seasons": 1
+ }
+]

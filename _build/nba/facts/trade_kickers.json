@@ -1,0 +1,266 @@
+[
+ {
+  "player": "Nickeil Alexander-Walker",
+  "team": "ATL",
+  "pct": "7.5%",
+  "status": "active"
+ },
+ {
+  "player": "OG Anunoby",
+  "team": "NYK",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Bradley Beal",
+  "team": "LAC",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Devin Booker",
+  "team": "PHX",
+  "pct": "10%",
+  "status": "active"
+ },
+ {
+  "player": "Mikal Bridges",
+  "team": "NYK",
+  "pct": "5.69%",
+  "status": "active"
+ },
+ {
+  "player": "Jalen Brunson",
+  "team": "NYK",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Clint Capela",
+  "team": "HOU",
+  "pct": "5%",
+  "status": "active"
+ },
+ {
+  "player": "Tari Eason",
+  "team": "HOU",
+  "pct": "10%",
+  "status": "active"
+ },
+ {
+  "player": "Anthony Edwards",
+  "team": "MIN",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Shai Gilgeous-Alexander",
+  "team": "OKC",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Rudy Gobert",
+  "team": "MIN",
+  "pct": "7.5%",
+  "status": "active"
+ },
+ {
+  "player": "Aaron Gordon",
+  "team": "DEN",
+  "pct": "3%",
+  "status": "triggered"
+ },
+ {
+  "player": "Draymond Green",
+  "team": "GSW",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Tyrese Haliburton",
+  "team": "IND",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "James Harden",
+  "team": "CLE",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Isaiah Hartenstein",
+  "team": "OKC",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Al Horford",
+  "team": "GSW",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Kyrie Irving",
+  "team": "DAL",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "LeBron James",
+  "team": "PHI",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Ty Jerome",
+  "team": "MEM",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Derrick Jones Jr.",
+  "team": "LAC",
+  "pct": "5%",
+  "status": "triggered"
+ },
+ {
+  "player": "Walker Kessler",
+  "team": "LAL",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Kawhi Leonard",
+  "team": "LAC",
+  "pct": "15%",
+  "status": "triggered"
+ },
+ {
+  "player": "Naji Marshall",
+  "team": "DAL",
+  "pct": "5%",
+  "status": "active"
+ },
+ {
+  "player": "CJ McCollum",
+  "team": "ATL",
+  "pct": "7.5%",
+  "status": "active"
+ },
+ {
+  "player": "Jordan Miller",
+  "team": "LAC",
+  "pct": "3%",
+  "status": "active"
+ },
+ {
+  "player": "Klay Thompson",
+  "team": "MIA",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Myles Turner",
+  "team": "MIL",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Peyton Watson",
+  "team": "CLE",
+  "pct": "7.5%",
+  "status": "active"
+ },
+ {
+  "player": "Derrick White",
+  "team": "BOS",
+  "pct": "15%",
+  "status": "active"
+ },
+ {
+  "player": "Scottie Barnes",
+  "team": "TOR",
+  "pct": "15%",
+  "status": "voided"
+ },
+ {
+  "player": "Stephen Curry",
+  "team": "GSW",
+  "pct": "15%",
+  "status": "voided"
+ },
+ {
+  "player": "Nikola Jokic",
+  "team": "DEN",
+  "pct": "15%",
+  "status": "voided"
+ },
+ {
+  "player": "Evan Mobley",
+  "team": "CLE",
+  "pct": "15%",
+  "status": "voided"
+ },
+ {
+  "player": "Jayson Tatum",
+  "team": "BOS",
+  "pct": "15%",
+  "status": "voided"
+ },
+ {
+  "player": "Trae Young",
+  "team": "WAS",
+  "pct": "7.5%",
+  "status": "voided"
+ },
+ {
+  "player": "Saddiq Bey",
+  "team": "NOP",
+  "pct": "lesser of $1MM or 15%",
+  "status": "future"
+ },
+ {
+  "player": "Donovan Mitchell",
+  "team": "CLE",
+  "pct": "15%",
+  "status": "future"
+ },
+ {
+  "player": "Aaron Nesmith",
+  "team": "IND",
+  "pct": "7.5%",
+  "status": "future"
+ },
+ {
+  "player": "Brandin Podziemski",
+  "team": "GSW",
+  "pct": "lesser of $1MM or 15%",
+  "status": "future"
+ },
+ {
+  "player": "Jakob Poeltl",
+  "team": "TOR",
+  "pct": "5%",
+  "status": "future"
+ },
+ {
+  "player": "Amen Thompson",
+  "team": "HOU",
+  "pct": "10%",
+  "status": "future"
+ },
+ {
+  "player": "Cason Wallace",
+  "team": "OKC",
+  "pct": "5%",
+  "status": "future"
+ },
+ {
+  "player": "Victor Wembanyama",
+  "team": "SAS",
+  "pct": "15%",
+  "status": "future"
+ }
+]

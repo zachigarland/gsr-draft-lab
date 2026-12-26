@@ -1,0 +1,740 @@
+[
+{
+"date": "2026-12-19",
+"who": "Milwaukee Bucks",
+"team": "MIL",
+"amount": 15000000,
+"games": null,
+"why": "Cap circumvention on the Gary Trent Jr. contract. Milwaukee also lost its 2031 and 2032 first-round picks",
+"url": "https://www.hoopsrumors.com/2026/12/bucks-found-guilty-of-salary-cap-circumvention-for-gary-trent-jr-s-contract.html"
+},
+{
+"date": "2026-12-19",
+"who": "Jon Horst (GM)",
+"team": "MIL",
+"amount": null,
+"games": "Through Aug 31, 2027",
+"why": "Cap circumvention on the Gary Trent Jr. contract. Milwaukee also lost its 2031 and 2032 first-round picks",
+"url": "https://www.hoopsrumors.com/2026/12/bucks-found-guilty-of-salary-cap-circumvention-for-gary-trent-jr-s-contract.html"
+},
+{
+"date": "2026-12-17",
+"who": "Nikola Jokic",
+"team": "DEN",
+"amount": 25000,
+"games": null,
+"why": "On-court altercation, Dec 15 in Portland",
+"url": "https://www.hoopsrumors.com/2026/12/nikola-jokic-ja-morant-fined-25k-by-nba.html"
+},
+{
+"date": "2026-12-17",
+"who": "Ja Morant",
+"team": "POR",
+"amount": 25000,
+"games": null,
+"why": "On-court altercation, Dec 15 in Portland",
+"url": "https://www.hoopsrumors.com/2026/12/nikola-jokic-ja-morant-fined-25k-by-nba.html"
+},
+{
+"date": "2026-12-16",
+"who": "Ryan Rollins",
+"team": "MIL",
+"amount": 25000,
+"games": null,
+"why": "Altercation that spilled into the stands",
+"url": "https://official.nba.com/bucks-ryan-rollins-and-mavericks-p-j-washington-fined/"
+},
+{
+"date": "2026-12-16",
+"who": "P.J. Washington",
+"team": "DAL",
+"amount": 25000,
+"games": null,
+"why": "Altercation that spilled into the stands",
+"url": "https://official.nba.com/bucks-ryan-rollins-and-mavericks-p-j-washington-fined/"
+},
+{
+"date": "2026-12-16",
+"who": "Ime Udoka (coach)",
+"team": "HOU",
+"amount": 50000,
+"games": null,
+"why": "Cursed at officials and was slow to leave after an ejection",
+"url": "https://official.nba.com/rockets-ime-udoka-fined/"
+},
+{
+"date": "2026-12-10",
+"who": "Isaiah Stewart",
+"team": "MEM",
+"amount": 60000,
+"games": null,
+"why": "Improper conduct toward an official",
+"url": "https://official.nba.com/grizzlies-stewart-fined/"
+},
+{
+"date": "2026-12-02",
+"who": "Darko Rajakovic (coach)",
+"team": "TOR",
+"amount": 25000,
+"games": null,
+"why": "Criticized the officiating in public",
+"url": "https://official.nba.com/raptors-darko-rajakovic-fined-2/"
+},
+{
+"date": "2026-12-02",
+"who": "Cam Spencer",
+"team": "MEM",
+"amount": 25000,
+"games": null,
+"why": "Kicked a water bottle into the stands",
+"url": "https://official.nba.com/grizzlies-cam-spencer-fined/"
+},
+{
+"date": "2026-11-16",
+"who": "Matas Buzelis",
+"team": "CHI",
+"amount": 25000,
+"games": null,
+"why": "Obscene gesture toward the stands",
+"url": "https://official.nba.com/bulls-buzelis-fined/"
+},
+{
+"date": "2026-11-16",
+"who": "Josh Minott",
+"team": "BKN",
+"amount": 25000,
+"games": null,
+"why": "Obscene gesture toward the stands",
+"url": "https://official.nba.com/nets-minott-fined/"
+},
+{
+"date": "2026-11-12",
+"who": "Marcus Smart",
+"team": "HOU",
+"amount": null,
+"games": 3,
+"why": "Punched Charles Bassey",
+"url": "https://official.nba.com/rockets-smart-suspended/"
+},
+{
+"date": "2026-11-01",
+"who": "Kingston Flemings",
+"team": "ATL",
+"amount": null,
+"games": 1,
+"why": "Elbowed Bryce McGowens in the head",
+"url": "https://official.nba.com/hawks-flemings-suspended/"
+},
+{
+"date": "2026-09-02",
+"who": "LA Clippers",
+"team": "LAC",
+"amount": 30000000,
+"games": null,
+"why": "Cap circumvention in the Leonard and Aspiration case. The Clippers also lost their first-round picks from 2029 through 2033",
+"url": "https://nba.com/news/nba-investigation-findings-la-clippers"
+},
+{
+"date": "2026-09-02",
+"who": "Kawhi Leonard",
+"team": "TOR",
+"amount": 700000,
+"games": null,
+"why": "Cap circumvention in the Leonard and Aspiration case. The Clippers also lost their first-round picks from 2029 through 2033",
+"url": "https://nba.com/news/nba-investigation-findings-la-clippers"
+},
+{
+"date": "2026-09-02",
+"who": "Steve Ballmer (owner)",
+"team": "LAC",
+"amount": null,
+"games": "One year",
+"why": "Cap circumvention in the Leonard and Aspiration case. The Clippers also lost their first-round picks from 2029 through 2033",
+"url": "https://nba.com/news/nba-investigation-findings-la-clippers"
+},
+{
+"date": "2026-09-02",
+"who": "Gillian Zucker (executive)",
+"team": "LAC",
+"amount": null,
+"games": "One year",
+"why": "Cap circumvention in the Leonard and Aspiration case. The Clippers also lost their first-round picks from 2029 through 2033",
+"url": "https://nba.com/news/nba-investigation-findings-la-clippers"
+},
+{
+"date": "2026-09-02",
+"who": "Lawrence Frank (executive)",
+"team": "LAC",
+"amount": null,
+"games": "Six months",
+"why": "Cap circumvention in the Leonard and Aspiration case. The Clippers also lost their first-round picks from 2029 through 2033",
+"url": "https://nba.com/news/nba-investigation-findings-la-clippers"
+},
+{
+"date": "2026-05-05",
+"who": "Jaylen Brown",
+"team": "BOS",
+"amount": 50000,
+"games": null,
+"why": "Criticized the officiating in public",
+"url": "https://official.nba.com/celtics-brown-fined/"
+},
+{
+"date": "2026-05-01",
+"who": "Dyson Daniels",
+"team": "ATL",
+"amount": 50000,
+"games": null,
+"why": "On-court altercation",
+"url": "https://official.nba.com/hawks-daniels-and-knicks-robinson-fined/"
+},
+{
+"date": "2026-05-01",
+"who": "Mitchell Robinson",
+"team": "NYK",
+"amount": 25000,
+"games": null,
+"why": "On-court altercation",
+"url": "https://official.nba.com/hawks-daniels-and-knicks-robinson-fined/"
+},
+{
+"date": "2026-04-27",
+"who": "Marcus Smart",
+"team": "LAL",
+"amount": 35000,
+"games": null,
+"why": "Smart questioned the integrity of officials. Kennard cursed at them",
+"url": "https://official.nba.com/lakers-smart-and-kennard-fined/"
+},
+{
+"date": "2026-04-27",
+"who": "Luke Kennard",
+"team": "LAL",
+"amount": 25000,
+"games": null,
+"why": "Smart questioned the integrity of officials. Kennard cursed at them",
+"url": "https://official.nba.com/lakers-smart-and-kennard-fined/"
+},
+{
+"date": "2026-04-26",
+"who": "Nikola Jokic",
+"team": "DEN",
+"amount": 50000,
+"games": null,
+"why": "On-court altercation",
+"url": "https://official.nba.com/nuggets-jokic-and-timberwolves-randle-fined/"
+},
+{
+"date": "2026-04-26",
+"who": "Julius Randle",
+"team": "MIN",
+"amount": 35000,
+"games": null,
+"why": "On-court altercation",
+"url": "https://official.nba.com/nuggets-jokic-and-timberwolves-randle-fined/"
+},
+{
+"date": "2026-04-23",
+"who": "Devin Booker",
+"team": "PHX",
+"amount": 35000,
+"games": null,
+"why": "Criticized the officiating in public",
+"url": "https://official.nba.com/suns-booker-fined/"
+},
+{
+"date": "2026-04-15",
+"who": "LaMelo Ball",
+"team": "CHA",
+"amount": 35000,
+"games": null,
+"why": "Reckless contact with Bam Adebayo",
+"url": "https://official.nba.com/hornets-lamelo-ball-fined-and-assessed-flagrant-foul/"
+},
+{
+"date": "2026-04-09",
+"who": "Orlando Magic",
+"team": "ORL",
+"amount": 25000,
+"games": null,
+"why": "Broke injury reporting rules",
+"url": "https://official.nba.com/orlando-magic-fined/"
+},
+{
+"date": "2026-03-27",
+"who": "Naz Reid",
+"team": "MIN",
+"amount": 50000,
+"games": null,
+"why": "Questioned the integrity of officials",
+"url": "https://official.nba.com/timberwolves-reid-fined/"
+},
+{
+"date": "2026-03-22",
+"who": "Ajay Mitchell",
+"team": "OKC",
+"amount": null,
+"games": 1,
+"why": "Fought in the Thunder and Wizards game",
+"url": "https://official.nba.com/nba-announces-penalties-from-thunder-wizards-game/"
+},
+{
+"date": "2026-03-22",
+"who": "Justin Champagnie",
+"team": "WAS",
+"amount": null,
+"games": 1,
+"why": "Fought in the Thunder and Wizards game",
+"url": "https://official.nba.com/nba-announces-penalties-from-thunder-wizards-game/"
+},
+{
+"date": "2026-03-21",
+"who": "Jalen Suggs",
+"team": "ORL",
+"amount": 25000,
+"games": null,
+"why": "Threw his mouthpiece toward the stands",
+"url": "https://official.nba.com/magics-suggs-fined/"
+},
+{
+"date": "2026-03-21",
+"who": "Andre Drummond",
+"team": "PHI",
+"amount": 25000,
+"games": null,
+"why": "Objectionable gesture on the court",
+"url": "https://official.nba.com/76ers-drummond-fined/"
+},
+{
+"date": "2026-03-10",
+"who": "Luka Doncic",
+"team": "LAL",
+"amount": 50000,
+"games": null,
+"why": "Unprofessional gesture toward an official",
+"url": "https://official.nba.com/lakers-doncic-fined/"
+},
+{
+"date": "2026-03-07",
+"who": "Khris Middleton",
+"team": "DAL",
+"amount": 25000,
+"games": null,
+"why": "Threw his mouthpiece toward the stands",
+"url": "https://official.nba.com/mavericks-middleton-fined/"
+},
+{
+"date": "2026-02-26",
+"who": "Desmond Bane",
+"team": "ORL",
+"amount": 25000,
+"games": null,
+"why": "Threw the ball into the stands",
+"url": "https://official.nba.com/magics-bane-fined/"
+},
+{
+"date": "2026-02-26",
+"who": "Anthony Edwards",
+"team": "MIN",
+"amount": 25000,
+"games": null,
+"why": "Threw the ball into the stands",
+"url": "https://official.nba.com/timberwolves-edwards-fined/"
+},
+{
+"date": "2026-02-23",
+"who": "Scotty Pippen Jr.",
+"team": "MEM",
+"amount": 35000,
+"games": null,
+"why": "On-court altercation",
+"url": "https://official.nba.com/memphis-pippen-jr-and-miamis-gardner-fined/"
+},
+{
+"date": "2026-02-23",
+"who": "Myron Gardner",
+"team": "MIA",
+"amount": 35000,
+"games": null,
+"why": "On-court altercation",
+"url": "https://official.nba.com/memphis-pippen-jr-and-miamis-gardner-fined/"
+},
+{
+"date": "2026-02-21",
+"who": "Rudy Gobert",
+"team": "MIN",
+"amount": null,
+"games": 1,
+"why": "Seventh flagrant foul point of the season",
+"url": "https://official.nba.com/timberwolves-gobert-suspended-2/"
+},
+{
+"date": "2026-02-12",
+"who": "Utah Jazz",
+"team": "UTA",
+"amount": 500000,
+"games": null,
+"why": "Conduct detrimental to the league in how they used players",
+"url": "https://official.nba.com/nba-fines-utah-jazz-and-indiana-pacers/"
+},
+{
+"date": "2026-02-12",
+"who": "Indiana Pacers",
+"team": "IND",
+"amount": 100000,
+"games": null,
+"why": "Conduct detrimental to the league in how they used players",
+"url": "https://official.nba.com/nba-fines-utah-jazz-and-indiana-pacers/"
+},
+{
+"date": "2026-02-12",
+"who": "Dillon Brooks",
+"team": "PHX",
+"amount": null,
+"games": 1,
+"why": "16th technical foul of the season",
+"url": "https://official.nba.com/suns-dillon-brooks-suspended/"
+},
+{
+"date": "2026-02-11",
+"who": "Mouhamed Gueye",
+"team": "ATL",
+"amount": 35000,
+"games": null,
+"why": "On-court altercation",
+"url": "https://official.nba.com/hawks-mouhamed-gueye-and-timberwolves-naz-reid-fined/"
+},
+{
+"date": "2026-02-11",
+"who": "Naz Reid",
+"team": "MIN",
+"amount": 35000,
+"games": null,
+"why": "On-court altercation",
+"url": "https://official.nba.com/hawks-mouhamed-gueye-and-timberwolves-naz-reid-fined/"
+},
+{
+"date": "2026-02-11",
+"who": "Isaiah Stewart",
+"team": "DET",
+"amount": null,
+"games": 7,
+"why": "Left the bench and fought in the Pistons and Hornets game",
+"url": "https://official.nba.com/nba-announces-penalties-from-pistons-hornets-game/"
+},
+{
+"date": "2026-02-10",
+"who": "Collin Sexton",
+"team": "CHI",
+"amount": 35000,
+"games": null,
+"why": "Inappropriate gesture on the court",
+"url": "https://official.nba.com/bulls-sexton-fined/"
+},
+{
+"date": "2026-02-04",
+"who": "Jaxson Hayes",
+"team": "LAL",
+"amount": null,
+"games": 1,
+"why": "Pushed the Wizards' mascot before a game",
+"url": "https://official.nba.com/lakers-hayes-suspended/"
+},
+{
+"date": "2026-02-02",
+"who": "Jason Kidd (coach)",
+"team": "DAL",
+"amount": 35000,
+"games": null,
+"why": "Criticized officials with profanity in an interview",
+"url": "https://official.nba.com/mavericks-kidd-fined/"
+},
+{
+"date": "2026-01-31",
+"who": "Kenny Atkinson (coach)",
+"team": "CLE",
+"amount": 50000,
+"games": null,
+"why": "Pursued and berated an official",
+"url": "https://official.nba.com/clevelands-atkinson-fined/"
+},
+{
+"date": "2026-01-31",
+"who": "Paul George",
+"team": "PHI",
+"amount": null,
+"games": 25,
+"why": "Violated the anti-drug program",
+"url": "https://official.nba.com/philadelphia-76ers-paul-george-suspended-25-games/"
+},
+{
+"date": "2026-01-12",
+"who": "Jaylen Brown",
+"team": "BOS",
+"amount": 35000,
+"games": null,
+"why": "Criticized the officiating in public",
+"url": "https://official.nba.com/bostons-brown-fined/"
+},
+{
+"date": "2026-01-12",
+"who": "Rudy Gobert",
+"team": "MIN",
+"amount": null,
+"games": 1,
+"why": "Sixth flagrant foul point of the season",
+"url": "https://official.nba.com/timberwolves-gobert-suspended/"
+},
+{
+"date": "2026-01-10",
+"who": "Dennis Schroder",
+"team": "SAC",
+"amount": null,
+"games": 3,
+"why": "Confronted and tried to hit another player",
+"url": "https://official.nba.com/kings-dennis-schroder-suspended/"
+},
+{
+"date": "2025-12-30",
+"who": "Jalen Green",
+"team": "PHX",
+"amount": 25000,
+"games": null,
+"why": "Cursed during a teammate's live TV interview",
+"url": "https://official.nba.com/suns-jalen-green-fined/"
+},
+{
+"date": "2025-12-21",
+"who": "David Adelman (coach)",
+"team": "DEN",
+"amount": 35000,
+"games": null,
+"why": "Cursed at officials and was slow to leave after an ejection",
+"url": "https://official.nba.com/nuggets-adelman-fined/"
+},
+{
+"date": "2025-12-21",
+"who": "Chris Finch (coach)",
+"team": "MIN",
+"amount": 35000,
+"games": null,
+"why": "Cursed at officials and was slow to leave after an ejection",
+"url": "https://official.nba.com/timberwolves-finch-fined/"
+},
+{
+"date": "2025-12-20",
+"who": "Marcus Smart",
+"team": "LAL",
+"amount": 35000,
+"games": null,
+"why": "Obscene gesture toward an official",
+"url": "https://official.nba.com/lakers-smart-fined/"
+},
+{
+"date": "2025-12-08",
+"who": "Desmond Bane",
+"team": "ORL",
+"amount": 35000,
+"games": null,
+"why": "Threw the ball at an opponent",
+"url": "https://official.nba.com/orlandos-bane-fined/"
+},
+{
+"date": "2025-12-04",
+"who": "Cleveland Cavaliers",
+"team": "CLE",
+"amount": 250000,
+"games": null,
+"why": "Broke the Player Participation Policy",
+"url": "https://official.nba.com/cleveland-cavaliers-fined/"
+},
+{
+"date": "2025-12-03",
+"who": "Philadelphia 76ers",
+"team": "PHI",
+"amount": 100000,
+"games": null,
+"why": "Misreported Joel Embiid's status",
+"url": "https://official.nba.com/philadelphia-76ers-fined-3/"
+},
+{
+"date": "2025-11-22",
+"who": "Dillon Brooks",
+"team": "PHX",
+"amount": 35000,
+"games": null,
+"why": "Confronted and cursed at officials",
+"url": "https://official.nba.com/phoenixs-brooks-fined-2/"
+},
+{
+"date": "2025-11-18",
+"who": "Cleveland Cavaliers",
+"team": "CLE",
+"amount": 100000,
+"games": null,
+"why": "Broke the Player Participation Policy",
+"url": "https://official.nba.com/cleveland-cavaliers-fined-100000/"
+},
+{
+"date": "2025-11-14",
+"who": "Dillon Brooks",
+"team": "PHX",
+"amount": 25000,
+"games": null,
+"why": "Lewd gesture on the court",
+"url": "https://official.nba.com/phoenixs-brooks-fined/"
+},
+{
+"date": "2025-11-10",
+"who": "Brandon Ingram",
+"team": "TOR",
+"amount": 25000,
+"games": null,
+"why": "Threw a water bottle from the bench",
+"url": "https://official.nba.com/torontos-brandon-ingram-fined/"
+},
+{
+"date": "2025-11-02",
+"who": "Joel Embiid",
+"team": "PHI",
+"amount": 50000,
+"games": null,
+"why": "Lewd gesture on the court",
+"url": "https://official.nba.com/philadelphias-embiid-fined-2/"
+},
+{
+"date": "2025-10-30",
+"who": "LaMelo Ball",
+"team": "CHA",
+"amount": 35000,
+"games": null,
+"why": "Obscene gesture on the court",
+"url": "https://official.nba.com/hornets-lamelo-ball-fined-2/"
+},
+{
+"date": "2025-10-16",
+"who": "Jonathan Kuminga",
+"team": "GSW",
+"amount": 35000,
+"games": null,
+"why": "Made contact with and pursued an official",
+"url": "https://official.nba.com/warriors-jonathan-kuminga-fined/"
+},
+{
+"date": "2025-05-21",
+"who": "Anthony Edwards",
+"team": "MIN",
+"amount": 50000,
+"games": null,
+"why": "Cursed in a media interview",
+"url": "https://official.nba.com/timberwolves-anthony-edwards-fined-5/"
+},
+{
+"date": "2025-05-19",
+"who": "Jalen Williams",
+"team": "OKC",
+"amount": 25000,
+"games": null,
+"why": "Wore clothing with profanity to a media session",
+"url": "https://official.nba.com/thunders-jalen-williams-fined/"
+},
+{
+"date": "2025-05-14",
+"who": "Draymond Green",
+"team": "GSW",
+"amount": 50000,
+"games": null,
+"why": "Questioned the integrity of officials",
+"url": "https://official.nba.com/warriors-draymond-green-fined/"
+},
+{
+"date": "2025-04-22",
+"who": "Anthony Edwards",
+"team": "MIN",
+"amount": 50000,
+"games": null,
+"why": "Cursed and gestured at a fan",
+"url": "https://official.nba.com/timberwolves-anthony-edwards-fined-4/"
+},
+{
+"date": "2025-04-04",
+"who": "Ja Morant",
+"team": "MEM",
+"amount": 75000,
+"games": null,
+"why": "Repeated an inappropriate gesture on the court",
+"url": "https://official.nba.com/grizzlies-ja-morant-fined-2/"
+},
+{
+"date": "2025-04-01",
+"who": "Isaiah Stewart",
+"team": "DET",
+"amount": null,
+"games": 2,
+"why": "Escalated an on-court altercation",
+"url": "https://official.nba.com/nba-announces-penalties-from-pistons-timberwolves-game/"
+},
+{
+"date": "2025-03-09",
+"who": "Pascal Siakam",
+"team": "IND",
+"amount": 25000,
+"games": null,
+"why": "Confronted and cursed at officials",
+"url": "https://official.nba.com/pacers-pascal-siakam-fined/"
+},
+{
+"date": "2025-03-08",
+"who": "Bam Adebayo",
+"team": "MIA",
+"amount": 50000,
+"games": null,
+"why": "Made contact with and cursed at an official",
+"url": "https://official.nba.com/miamis-bam-adebayo-fined/"
+},
+{
+"date": "2025-03-07",
+"who": "DeMar DeRozan",
+"team": "SAC",
+"amount": 25000,
+"games": null,
+"why": "Criticized the officiating in public",
+"url": "https://official.nba.com/kings-demar-derozan-fined/"
+},
+{
+"date": "2025-03-03",
+"who": "Ty Jerome",
+"team": "CLE",
+"amount": 25000,
+"games": null,
+"why": "Criticized the officiating in public",
+"url": "https://official.nba.com/cavaliers-ty-jerome-fined/"
+},
+{
+"date": "2025-03-02",
+"who": "Ja Morant",
+"team": "MEM",
+"amount": 25000,
+"games": null,
+"why": "Threw the ball into the stands",
+"url": "https://official.nba.com/grizzlies-ja-morant-fined/"
+},
+{
+"date": "2025-02-28",
+"who": "Anthony Edwards",
+"team": "MIN",
+"amount": null,
+"games": 1,
+"why": "16th technical foul of the season",
+"url": "https://official.nba.com/timberwolves-anthony-edwards-suspended/"
+},
+{
+"date": "2025-02-25",
+"who": "Nic Claxton",
+"team": "BKN",
+"amount": null,
+"games": 1,
+"why": "Sixth flagrant foul point of the season",
+"url": "https://official.nba.com/nets-nic-claxton-suspended/"
+}
+]

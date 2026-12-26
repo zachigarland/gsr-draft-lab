@@ -1,0 +1,98 @@
+{
+ "ATL": {
+  "status": "available"
+ },
+ "BOS": {
+  "status": "available"
+ },
+ "CLE": {
+  "status": "available"
+ },
+ "HOU": {
+  "status": "available"
+ },
+ "IND": {
+  "status": "available"
+ },
+ "LAC": {
+  "status": "available"
+ },
+ "MEM": {
+  "status": "available"
+ },
+ "MIA": {
+  "status": "available"
+ },
+ "MIL": {
+  "status": "available"
+ },
+ "NOP": {
+  "status": "available"
+ },
+ "POR": {
+  "status": "available"
+ },
+ "SAS": {
+  "status": "available"
+ },
+ "TOR": {
+  "status": "available"
+ },
+ "DAL": {
+  "status": "used",
+  "amount": 5198983,
+  "player": "Marcus Sasser"
+ },
+ "PHI": {
+  "status": "used",
+  "amount": 3400000,
+  "player": "Ariel Hukporti"
+ },
+ "SAC": {
+  "status": "used",
+  "amount": 5477000,
+  "player": "Precious Achiuwa"
+ },
+ "BKN": {
+  "status": "under cap"
+ },
+ "CHI": {
+  "status": "under cap"
+ },
+ "DEN": {
+  "status": "over first apron"
+ },
+ "GSW": {
+  "status": "over first apron"
+ },
+ "MIN": {
+  "status": "over first apron"
+ },
+ "NYK": {
+  "status": "over first apron"
+ },
+ "OKC": {
+  "status": "over first apron"
+ },
+ "ORL": {
+  "status": "over first apron"
+ },
+ "PHX": {
+  "status": "over first apron"
+ },
+ "CHA": {
+  "status": "used last year"
+ },
+ "DET": {
+  "status": "used last year"
+ },
+ "LAL": {
+  "status": "used last year"
+ },
+ "UTA": {
+  "status": "used last year"
+ },
+ "WAS": {
+  "status": "used last year"
+ }
+}

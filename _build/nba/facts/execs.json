@@ -1,0 +1,265 @@
+[
+ {
+  "team": "ATL",
+  "basketball": [
+   "Travis Schlenk"
+  ],
+  "business": [
+   "Steve Koonin",
+   "Thad Sheely"
+  ]
+ },
+ {
+  "team": "BOS",
+  "basketball": [
+   "Brad Stevens"
+  ],
+  "business": [
+   "Rich Gotham"
+  ]
+ },
+ {
+  "team": "BKN",
+  "basketball": [
+   "Sean Marks"
+  ],
+  "business": [
+   "John Abbamondi",
+   "Jeff Gewirtz"
+  ]
+ },
+ {
+  "team": "CHA",
+  "basketball": [
+   "Jeff Peterson"
+  ],
+  "business": [
+   "Fred Whitfield"
+  ]
+ },
+ {
+  "team": "CHI",
+  "basketball": [
+   "Bryson Graham"
+  ],
+  "business": [
+   "Michael Reinsdorf"
+  ]
+ },
+ {
+  "team": "CLE",
+  "basketball": [
+   "Koby Altman"
+  ],
+  "business": [
+   "Nic Barlage"
+  ]
+ },
+ {
+  "team": "DAL",
+  "basketball": [
+   "Ethan Casson Masai Ujiri"
+  ],
+  "business": [
+   "Rick Welts"
+  ]
+ },
+ {
+  "team": "DEN",
+  "basketball": [
+   "Calvin Booth"
+  ],
+  "business": [
+   "Josh Kroenke"
+  ]
+ },
+ {
+  "team": "DET",
+  "basketball": [
+   "Trajan Langdon"
+  ],
+  "business": [
+   "Melanie Harris",
+   "Arn Tellem"
+  ]
+ },
+ {
+  "team": "GSW",
+  "basketball": [
+   "Mike Dunleavy Jr."
+  ],
+  "business": [
+   "Brandon Schneider"
+  ]
+ },
+ {
+  "team": "HOU",
+  "basketball": [
+   "Rafael Stone"
+  ],
+  "business": []
+ },
+ {
+  "team": "IND",
+  "basketball": [
+   "Kevin Pritchard"
+  ],
+  "business": [
+   "Rick Fuson"
+  ]
+ },
+ {
+  "team": "LAC",
+  "basketball": [
+   "Lawrence Frank"
+  ],
+  "business": [
+   "Gillian Zucker"
+  ]
+ },
+ {
+  "team": "LAL",
+  "basketball": [
+   "Rob Pelinka"
+  ],
+  "business": [
+   "Jeanie Buss",
+   "Tim Harris"
+  ]
+ },
+ {
+  "team": "MEM",
+  "basketball": [
+   "Zachary Kleiman"
+  ],
+  "business": [
+   "Jason Wexler"
+  ]
+ },
+ {
+  "team": "MIA",
+  "basketball": [
+   "Pat Riley"
+  ],
+  "business": [
+   "Nick Arison"
+  ]
+ },
+ {
+  "team": "MIL",
+  "basketball": [
+   "Jon Horst"
+  ],
+  "business": [
+   "Raven Jemison",
+   "Peter Feigin"
+  ]
+ },
+ {
+  "team": "MIN",
+  "basketball": [
+   "Tim Connelly"
+  ],
+  "business": [
+   "Matthew Caldwell",
+   "Matt Lloyd"
+  ]
+ },
+ {
+  "team": "NOP",
+  "basketball": [],
+  "business": [
+   "Dennis Lauscha"
+  ]
+ },
+ {
+  "team": "NYK",
+  "basketball": [
+   "Leon Rose"
+  ],
+  "business": [
+   "David Hopkinson"
+  ]
+ },
+ {
+  "team": "OKC",
+  "basketball": [
+   "Sam Presti"
+  ],
+  "business": [
+   "Danny Barth"
+  ]
+ },
+ {
+  "team": "ORL",
+  "basketball": [
+   "Jeff Weltman"
+  ],
+  "business": [
+   "Alex Martins",
+   "Charles Freeman"
+  ]
+ },
+ {
+  "team": "PHI",
+  "basketball": [
+   "Mike Gansey"
+  ],
+  "business": [
+   "Josh Harris",
+   "Tad Brown"
+  ]
+ },
+ {
+  "team": "PHX",
+  "basketball": [
+   "Jeff Bower"
+  ],
+  "business": [
+   "Jason Rowley"
+  ]
+ },
+ {
+  "team": "POR",
+  "basketball": [],
+  "business": [
+   "Chris McGowan"
+  ]
+ },
+ {
+  "team": "SAC",
+  "basketball": [],
+  "business": [
+   "Matina Kolokotronis",
+   "John Rinehart"
+  ]
+ },
+ {
+  "team": "SAS",
+  "basketball": [
+   "Gregg Popovich"
+  ],
+  "business": [
+   "R. C. Buford"
+  ]
+ },
+ {
+  "team": "TOR",
+  "basketball": [
+   "Bobby Webster"
+  ],
+  "business": [
+   "Michael Friisdahl"
+  ]
+ },
+ {
+  "team": "UTA",
+  "basketball": [],
+  "business": []
+ },
+ {
+  "team": "WAS",
+  "basketball": [],
+  "business": []
+ }
+]

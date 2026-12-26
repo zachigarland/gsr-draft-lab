@@ -1,0 +1,229 @@
+{
+ "ATL": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Jock Landale",
+    "amount": 14100000
+   }
+  ]
+ },
+ "BOS": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Mitchell Robinson",
+    "amount": 15044000
+   }
+  ]
+ },
+ "CHA": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Dorian Finney-Smith",
+    "amount": 14196974
+   }
+  ]
+ },
+ "CLE": {
+  "type": "mle",
+  "used": []
+ },
+ "DAL": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Tarik Biberovic",
+    "amount": 3000000
+   }
+  ]
+ },
+ "DEN": {
+  "type": "taxpayer",
+  "used": []
+ },
+ "DET": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Isaiah Joe",
+    "amount": 11323006
+   }
+  ]
+ },
+ "GSW": {
+  "type": "taxpayer",
+  "used": [
+   {
+    "player": "De'Anthony Melton",
+    "amount": 6064000
+   }
+  ]
+ },
+ "HOU": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Marcus Smart",
+    "amount": 6064000
+   }
+  ]
+ },
+ "IND": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Kelly Oubre Jr.",
+    "amount": 8050000
+   }
+  ]
+ },
+ "LAC": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Rui Hachimura",
+    "amount": 14000000
+   }
+  ]
+ },
+ "MEM": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Quinten Post",
+    "amount": 10350000
+   }
+  ]
+ },
+ "MIA": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Tim Hardaway Jr.",
+    "amount": 6065000
+   },
+   {
+    "player": "Klay Thompson",
+    "amount": 5600000
+   }
+  ]
+ },
+ "MIL": {
+  "type": "mle",
+  "used": []
+ },
+ "MIN": {
+  "type": "taxpayer",
+  "used": [
+   {
+    "player": "Jonathan Kuminga",
+    "amount": 6064000
+   }
+  ]
+ },
+ "NOP": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Bennedict Mathurin",
+    "amount": 7500000
+   }
+  ]
+ },
+ "NYK": {
+  "type": "taxpayer",
+  "used": []
+ },
+ "OKC": {
+  "type": "taxpayer",
+  "used": []
+ },
+ "ORL": {
+  "type": "taxpayer",
+  "used": []
+ },
+ "PHI": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Dean Wade",
+    "amount": 9000000
+   },
+   {
+    "player": "Anfernee Simons",
+    "amount": 6000000
+   }
+  ]
+ },
+ "PHX": {
+  "type": "taxpayer",
+  "used": [
+   {
+    "player": "Luke Kennard",
+    "amount": 6064000
+   }
+  ]
+ },
+ "POR": {
+  "type": "mle",
+  "used": []
+ },
+ "SAC": {
+  "type": "mle",
+  "used": []
+ },
+ "SAS": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Tobias Harris",
+    "amount": 15044000
+   }
+  ]
+ },
+ "TOR": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Jaden Bradley",
+    "amount": 1357763
+   }
+  ]
+ },
+ "UTA": {
+  "type": "mle",
+  "used": [
+   {
+    "player": "Jaxson Hayes",
+    "amount": 6000000
+   },
+   {
+    "player": "Josh Okogie",
+    "amount": 6000000
+   }
+  ]
+ },
+ "WAS": {
+  "type": "mle",
+  "used": []
+ },
+ "BKN": {
+  "type": "room",
+  "used": []
+ },
+ "CHI": {
+  "type": "room",
+  "used": []
+ },
+ "LAL": {
+  "type": "room",
+  "used": [
+   {
+    "player": "Collin Sexton",
+    "amount": 9366000
+   }
+  ]
+ }
+}

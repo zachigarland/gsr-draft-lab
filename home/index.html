@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gar's Front Office | NBA Draft Big Board, NBA GM and CBB GM</title>
-<meta name="description" content="Gar's Front Office: the Gar's Scouting Report 2027 NBA Draft big board and draft tools, plus NBA GM and college basketball GM modes.">
+<title>Gar's Front Office | NBA Draft Big Board, NBA GM, CBB GM and NBA Salaries</title>
+<meta name="description" content="Gar's Front Office: the Gar's Scouting Report 2027 NBA Draft big board and draft tools, plus NBA GM, college basketball GM, and NBA salaries, rumors, stats and trade tools.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/home/">
 <meta property="og:title" content="Gar's Front Office">
 <meta property="og:description" content="2027 NBA Draft big board, mock draft and prospect reports. NBA GM and CBB GM are live.">
@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../tools/tools.css?v=20261215c">
-<script src="../tools/shell.js?v=20261224a" defer></script>
+<script src="../tools/shell.js?v=20261226b" defer></script>
 <script src="../tools/tools.js?v=20261219d" defer></script>
 <style>
 .fo-title{padding:26px 0 14px;border-bottom:2px solid var(--fg);margin-bottom:22px}
@@ -63,6 +63,12 @@ table.top .t{font:700 13px var(--display);font-style:italic;color:#fff;padding:2
 .follow{display:flex;flex-direction:column;gap:6px;margin-top:14px}
 .follow a{font-weight:600}
 .updated{font-size:13px;color:var(--muted);margin:8px 0 0}
+.nbag{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+@media (max-width:900px){.nbag{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nbag a{border:1px solid var(--line);padding:12px 14px;color:var(--fg);text-decoration:none;background:var(--ink)}
+.nbag a:hover{border-color:var(--fg)}
+.nbag b{display:block;font:italic 700 20px/1.05 var(--display);text-transform:uppercase;margin-bottom:4px}
+.nbag span{font-size:14px;color:var(--muted);line-height:1.4;display:block}
 </style>
 </head>
 <body>
@@ -71,7 +77,7 @@ table.top .t{font:700 13px var(--display);font-style:italic;color:#fff;padding:2
   <header class="fo-title">
     <div class="kicker">NBA Draft, NBA GM and CBB GM</div>
     <h1>Gar's Front Office</h1>
-    <p>My NBA Draft big board and scouting reports, plus front office games for the NBA and college hoops. By Gar (@GarsFrontOffice).</p>
+    <p>My NBA Draft big board and scouting reports, front office games for the NBA and college hoops, and NBA salaries, rumors, stats and tools. By Gar (@GarsFrontOffice).</p>
   </header>
 
   <section class="doors" aria-label="Sections">
@@ -122,6 +128,20 @@ table.top .t{font:700 13px var(--display);font-style:italic;color:#fff;padding:2
         </div>
       </div>
     </article>
+  </section>
+
+  <section style="margin-bottom:34px">
+    <div class="sec-hd"><h2>Around the NBA</h2><a href="../nba/">All NBA pages</a></div>
+    <div class="nbag">
+      <a href="../nba/cap/"><b>Salary cap</b><span>All 30 payrolls against the cap, tax and aprons</span></a>
+      <a href="../nba/contracts/"><b>Contracts</b><span>Every deal, option and extension</span></a>
+      <a href="../nba/trade-machine/"><b>Trade machine</b><span>Up to five teams with the real cap rules</span></a>
+      <a href="../nba/rumors/"><b>Rumors</b><span>Trade talk with a source on every item</span></a>
+      <a href="../nba/free-agents/"><b>Free agents</b><span>2027 class with model prices</span></a>
+      <a href="../nba/players/"><b>Players</b><span>A page for everyone on a roster</span></a>
+      <a href="../nba/scores/"><b>Scores</b><span>Live games and box scores</span></a>
+      <a href="../nba/playoff-odds/"><b>Playoff odds</b><span>20,000 season sims</span></a>
+    </div>
   </section>
 
   <div class="cols">

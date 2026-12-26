@@ -8,18 +8,21 @@
   const me = document.currentScript || [...document.scripts].find(s=>/tools\/shell\.js/.test(s.src));
   const BASE = me ? me.src.replace(/tools\/shell\.js.*$/,"") : "/";
   const path = location.href.split(/[?#]/)[0];
-  const NAV = [
-    ["home/", "Home"], ["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["games/", "Games"], ["compare/", "Compare"], ["teams/", "Teams"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["nba-gm/", "NBA GM"], ["cbb-gm/", "CBB GM"], ["request/", "Request"], ["about/", "About"]
-  ];
-  if(CONFIG.substack) NAV.push([CONFIG.substack, "Newsletter"]);
+  // First row: the three main sections, then the NBA section. Draft pages get a second row.
+  const MAIN = [["", "Scouting Report"], ["nba-gm/", "NBA GM"], ["cbb-gm/", "CBB GM"], ["nba/", "NBA"], ["home/", "Home"], ["about/", "About"]];
+  if(CONFIG.substack) MAIN.push([CONFIG.substack, "Newsletter"]);
+  const DRAFT = [["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["games/", "Games"], ["compare/", "Compare"], ["teams/", "Teams"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["request/", "Request"]];
+  const NBAL = [["nba/", "NBA home"], ["nba/cap/", "Salary cap"], ["nba/contracts/", "Contracts"], ["nba/free-agents/", "Free agents"], ["nba/rumors/", "Rumors"], ["nba/trade-machine/", "Trade machine"], ["nba/scores/", "Scores"], ["nba/teams/", "Teams"], ["nba/players/", "Players"]];
   const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const slug = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   const isCurrent = href => { if(/^https?:/.test(href)) return false; if(href==="") return path===BASE || path===BASE+"index.html"; return path.startsWith(BASE+href); };
+  const inNBA = path.startsWith(BASE+"nba/"), onDraft = DRAFT.some(([h])=>isCurrent(h));
+  const mainCurrent = h => h==="" ? onDraft : isCurrent(h);
 
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
   const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261215c"; document.head.appendChild(thc);
-  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261219a"; document.head.appendChild(brc);
+  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261226a"; document.head.appendChild(brc);
   if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
   const setTheme = t => { document.documentElement.style.background=""; if(t==="dark") document.documentElement.dataset.theme="dark"; else delete document.documentElement.dataset.theme;
@@ -33,13 +36,14 @@
   function mount(){
     const hd = document.createElement("header"); hd.className = "gsr-hd";
     hd.innerHTML = `<div class="gsr-in">
-      <a class="gsr-logo" href="${BASE}home/"><img src="${BASE}tools/gars-logo.svg" alt="" width="42" height="42"><span class="gsr-wm"><b>Gar's Scouting Report</b><span>@GarsFrontOffice</span></span></a>
+      <a class="gsr-logo" href="${BASE}home/"><img src="${BASE}tools/gars-logo.svg" alt="" width="42" height="42"><span class="gsr-wm"><b>Gar's Front Office</b><span>@GarsFrontOffice</span></span></a>
       <div class="gsr-search" role="search">
-        <input type="search" id="gsr-q" placeholder="Search prospects" aria-label="Search prospects" autocomplete="off">
+        <input type="search" id="gsr-q" placeholder="Search players, teams, pages" aria-label="Search players, teams and pages" autocomplete="off">
         <div class="gsr-res" id="gsr-res" role="listbox" hidden></div>
       </div>
       <button type="button" class="gsr-theme" aria-label="Dark mode" aria-pressed="false"></button>
-      <nav class="gsr-nav" aria-label="Site">${NAV.map(([h,t])=>{ const ext=/^https?:/.test(h); return `<a href="${ext?h:BASE+h}"${isCurrent(h)?' aria-current="page"':''}${ext?' rel="noopener"':''}>${t}</a>`; }).join("")}</nav>
+      <nav class="gsr-nav gsr-main" aria-label="Site">${MAIN.map(([h,t],i)=>{ const ext=/^https?:/.test(h); return `<a class="${i<3?"m":""}" href="${ext?h:BASE+h}"${mainCurrent(h)?' aria-current="page"':''}${ext?' rel="noopener"':''}>${t}</a>`; }).join("")}</nav>
+      ${onDraft?`<nav class="gsr-nav gsr-sub2" aria-label="Draft pages">${DRAFT.map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)?' aria-current="page"':''}>${t}</a>`).join("")}</nav>`:""}
     </div>`;
     document.body.insertBefore(hd, document.body.firstChild);
     // skip link for keyboard and screen reader users
@@ -50,11 +54,12 @@
     const tb = hd.querySelector(".gsr-theme"); tb.onclick = () => setTheme(getTheme()==="dark" ? "light" : "dark"); setTheme(getTheme());
     const ft = document.createElement("footer"); ft.className = "gsr-ft";
     ft.innerHTML = `<div class="gsr-in">
-      <div><b>Gar's Scouting Report</b><p>Independent NBA Draft scouting. Big boards, reports, comps and draft tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
-      <div><b>Draft</b>${NAV.slice(1,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
-      <div><b>Site</b><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}privacy/">Privacy</a><a href="${BASE}sitemap.xml">Sitemap</a></div>
+      <div><b>Gar's Front Office</b><p>NBA Draft scouting, front office games, and NBA salaries, stats and tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
+      <div><b>Scouting Report</b>${DRAFT.slice(0,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
+      <div><b>NBA</b>${NBAL.map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
+      <div><b>Site</b><a href="${BASE}nba-gm/">NBA GM</a><a href="${BASE}cbb-gm/">CBB GM</a><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}privacy/">Privacy</a><a href="${BASE}sitemap.xml">Sitemap</a></div>
       ${CONFIG.substack?`<form class="gsr-sub" action="${CONFIG.substack}/subscribe" method="get" target="_blank" rel="noopener"><label for="gsr-sub-e"><b>Newsletter</b><span>Board updates and draft notes by email. Free.</span></label><div><input type="email" id="gsr-sub-e" name="email" required placeholder="you@email.com" autocomplete="email"><button type="submit">Subscribe</button></div></form>`:""}
-      <p class="gsr-fine">Stats from ESPN, RealGM and league sites. Pick rules from the NBA, Hoops Rumors and RealGM. Not affiliated with the NBA or any team.</p>
+      <p class="gsr-fine">Stats and contracts from ESPN, Basketball Reference, RealGM, Spotrac and league sites. Pick rules from the NBA, Hoops Rumors and RealGM. Not affiliated with the NBA or any team.</p>
     </div>`;
     document.body.appendChild(ft);
     const fit = () => { const cs = getComputedStyle(document.body), l = cs.paddingLeft, r = cs.paddingRight;
@@ -65,12 +70,12 @@
     // wide tables that scroll sideways need to be reachable by keyboard
     const scrollRegions = () => document.querySelectorAll(".scrollx,.tablewrap").forEach(el=>{ if(el.scrollWidth>el.clientWidth+2 && !el.hasAttribute("tabindex")){ el.tabIndex = 0; el.setAttribute("role","region"); if(!el.getAttribute("aria-label")) el.setAttribute("aria-label","Scrollable table"); } });
     scrollRegions(); setTimeout(scrollRegions, 2500); addEventListener("resize", scrollRegions);
-    const cur = hd.querySelector('.gsr-nav a[aria-current]'); if(cur){ const nv = cur.parentElement; nv.scrollLeft = Math.max(0, cur.offsetLeft - 12); }
+     hd.querySelectorAll('.gsr-nav a[aria-current]').forEach(c=>{ c.parentElement.scrollLeft = Math.max(0, c.offsetLeft - 60); });
     if(CONFIG.goatcounter){
       const s=document.createElement("script"); s.async=true; s.src="https://gc.zgo.at/count.js";
       s.dataset.goatcounter=`https://${CONFIG.goatcounter}.goatcounter.com/count`; document.body.appendChild(s);
     }
-    const want = new URLSearchParams(location.search).get("p");
+    const want = inNBA ? null : new URLSearchParams(location.search).get("p");
     if(want) getList().then(L=>{ const p=L.find(x=>x.id===want); if(p) go(p, true); });
   }
 
@@ -109,21 +114,30 @@
       to(); if(fromLoad) setTimeout(to, 400);
       row.classList.add("gsr-flash"); setTimeout(()=>row.classList.remove("gsr-flash"),1600); }
   }
+  let IDX = null;
+  async function getIndex(){ // NBA players, teams and pages
+    if(IDX) return IDX;
+    try{ IDX = await fetch(BASE+"nba/data/search.json").then(r=>{ if(!r.ok) throw 0; return r.json(); }); }catch(e){ IDX = []; }
+    return IDX;
+  }
   function initSearch(){
     const q = document.getElementById("gsr-q"), res = document.getElementById("gsr-res");
     let hits = [], sel = 0;
     const draw = () => {
-      if(!hits.length){ res.innerHTML = q.value.trim() ? `<div class="gsr-empty">No prospects match</div>` : ""; res.hidden = !q.value.trim(); return; }
-      res.innerHTML = hits.map((p,i)=>`<button type="button" role="option" class="${i===sel?"on":""}" data-i="${i}"><span class="gsr-rk">${p.rank}</span><span class="gsr-nm">${esc(p.name)}</span><span class="gsr-mt">${esc(p.pos)} · ${esc(p.team)}</span></button>`).join("");
+      if(!hits.length){ res.innerHTML = q.value.trim() ? `<div class="gsr-empty">Nothing matches</div>` : ""; res.hidden = !q.value.trim(); return; }
+      res.innerHTML = hits.map((p,i)=>`<button type="button" role="option" class="${i===sel?"on":""}" data-i="${i}"><span class="gsr-rk">${esc(p.k)}</span><span class="gsr-nm">${esc(p.n)}</span><span class="gsr-mt">${esc(p.m)}</span></button>`).join("");
       res.hidden = false;
       res.querySelectorAll("button").forEach(b=>b.onmousedown = e=>{ e.preventDefault(); pick(+b.dataset.i); });
     };
-    const pick = i => { const p = hits[i]; if(!p) return; q.value=""; hits=[]; draw(); q.blur(); location.href = BASE + "players/" + p.id + "/"; };
-    q.addEventListener("focus", ()=>getList());
+    const pick = i => { const p = hits[i]; if(!p) return; q.value=""; hits=[]; draw(); q.blur(); location.href = BASE + p.u; };
+    q.addEventListener("focus", ()=>{ getList(); getIndex(); });
     q.addEventListener("input", async ()=>{
-      const L = await getList(), t = q.value.trim().toLowerCase();
-      const nz = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(); const tt = nz(t);
-      hits = t ? L.filter(p=>nz(p.name+" "+p.team+" "+p.pos).includes(tt)).slice(0,8) : []; sel = 0; draw();
+      const [L, X] = await Promise.all([getList(), getIndex()]);
+      const nz = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['.]/g,"").toLowerCase(), t = nz(q.value.trim());
+      if(!t){ hits = []; sel = 0; draw(); return; }
+      const all = L.map(p=>({k:p.rank, n:p.name, m:`2027 prospect, ${p.pos}, ${p.team}`, u:"players/"+p.id+"/", w:1})).concat(X.map(x=>({k:x[0], n:x[1], m:x[2], u:"nba/"+x[3], w:/^[A-Z]{3}$/.test(x[0])?0:2})));
+      const sc = p => { const n = nz(p.n), i = n.indexOf(t); if(i===0) return p.w; if(i>0 && n[i-1]===" ") return 3+p.w; if(i>0) return 8+p.w; return t.length>2 && nz(p.m).includes(t) ? 12+p.w : 99; };
+      hits = all.map(p=>[sc(p),p]).filter(x=>x[0]<99).sort((a,b)=>a[0]-b[0]).slice(0,10).map(x=>x[1]); sel = 0; draw();
     });
     q.addEventListener("keydown", e=>{
       if(e.key==="ArrowDown"){ sel=Math.min(sel+1,hits.length-1); draw(); e.preventDefault(); }
