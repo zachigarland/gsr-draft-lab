@@ -229,7 +229,7 @@ a{color:var(--blue)}
 .howto .legend{margin:10px 0}
 .howto .stamp{font-family:var(--body);font-size:13px;margin-top:8px}
 </style>
-<link rel="preload" href="data/board.js?v=907d8b99" as="script"><link rel="preload" href="data/extra.js?v=a5a21664" as="script">
+<link rel="preload" href="data/board.js?v=907d8b99" as="script"><link rel="preload" href="data/extra.js?v=b5626de5" as="script">
 </head>
 <body>
 <div class="wrap">
@@ -289,7 +289,7 @@ a{color:var(--blue)}
   </section>
 
   <section id="p-grades" role="tabpanel" aria-labelledby="t-grades" hidden>
-    <p class="note">My first-round grades from the 2026 draft. Grade is value at the slot, role is the rookie projection.</p>
+    <p class="note">My first-round grades from the 2026 draft, updated Dec 26. Draft night is what I gave the pick in June. Now is where it stands on what each player has shown. Players without real NBA minutes keep their draft-night grade unless something changed it.</p>
     <div class="controls">
       <button class="chip" aria-pressed="true" data-g="all">All</button>
       <button class="chip" aria-pressed="false" data-g="A">A range</button>
@@ -300,10 +300,12 @@ a{color:var(--blue)}
   </section>
 
   <section id="p-report" role="tabpanel" aria-labelledby="t-report" hidden>
-    <p class="note">How my 2026 board is holding up as of Dec 13, about seven weeks into the NBA season. "So far" ranks the drafted players I had on my board by an early composite: points + rebounds + 1.5 x assists per game, scaled down for missed games. Only rookies with real opportunity are graded: 6+ games and 15+ minutes a game (20 players). Everyone else is marked Too early, because a rookie stuck behind veterans or coming back from injury tells us about his depth chart, not his talent. GSR rank and draft slot are each compared against the early order inside the graded group. Most have 19 to 26 games, so this is a second read, not a verdict.</p>
+    <p class="note">How my 2026 board is holding up through Dec 25, about nine weeks into the NBA season. "So far" ranks the drafted players I had on my board by an early composite: points + rebounds + 1.5 x assists per game, scaled down for missed games. Only rookies with real opportunity are graded: 6+ games and 15+ minutes a game (21 players). Everyone else is marked Too early, because a rookie stuck behind veterans or coming back from injury tells us about his depth chart, not his talent. G League numbers are shown but do not count in the composite. GSR rank and draft slot are each compared against the early order inside the graded group.</p>
     <div class="strip" id="repStrip"></div>
     <h3 class="rephead">What it means for 2027</h3>
     <div class="lessons" id="lessons"></div>
+    <h3 class="rephead">In the G League</h3>
+    <div class="tbl panel"><table id="glTbl"></table></div>
     <h3 class="rephead">Player by player</h3>
     <div class="controls">
       <button class="chip" aria-pressed="true" data-v="all">All</button>
@@ -313,7 +315,7 @@ a{color:var(--blue)}
       <button class="chip" aria-pressed="false" data-v="Too early">Too early</button>
     </div>
     <div class="tbl panel"><table id="repTbl"></table></div>
-    <p class="facts">Rookie stats: Basketball-Reference 2026-27 rookie table, pulled Dec 13, 2026. Team games from ESPN standings the same day. Ladder context: NBA.com Kia Rookie Ladder (Nov 25). Spearman correlation with the early order, 20 graded rookies: my board 0.80, draft order 0.75. Graded lottery picks (13): my board 0.52, draft order 0.31. If you include every drafted player I ranked, even the ones who barely play, it is close to even: my board 0.67, draft order 0.67. Allen Graves, Karim Lopez, Sergio de Larrea and Joshua Jefferson are left out because their 2026 board ranks are not in the site data.</p>
+    <p class="facts">Rookie stats: ESPN box scores through Dec 25, 2026, NBA Cup final not counted. G League stats: Basketball Reference, Tip-Off Tournament and regular season combined, pulled Dec 26, players with 4+ games. Spearman correlation with the early order, 21 graded rookies: my board 0.71, draft order 0.68. Graded lottery picks (13): my board 0.37, draft order 0.16. If you include every drafted player I ranked, even the ones who barely play, it is close to even: my board 0.65, draft order 0.66. Both are down from Dec 13, mostly because of Caleb Wilson's injury. Without him it is 0.83 to 0.79. Allen Graves, Karim Lopez, Sergio de Larrea and Joshua Jefferson are left out because their 2026 board ranks are not in the site data.</p>
   </section>
 
   <footer>
@@ -324,45 +326,46 @@ a{color:var(--blue)}
 <div class="toast" id="toast" hidden></div>
 
 <script src="data/board.js?v=907d8b99"></script>
-<script src="data/extra.js?v=a5a21664"></script>
+<script src="data/extra.js?v=b5626de5"></script>
 <script>
 const BOARD = GSR_DATA.BOARD;
 const DB26 = GSR_DATA.DB26;
 const DB27 = GSR_DATA.DB27;
 const PICK26 = {"AJ Dybantsa": 1, "Cameron Boozer": 3, "Darryn Peterson": 2, "Caleb Wilson": 4, "Keaton Wagler": 5, "Darius Acuff Jr.": 7, "Hannes Steinbach": 14, "Yaxel Lendeborg": 11, "Aday Mara": 12, "Brayden Burries": 10, "Cameron Carr": 24, "Labaron Philon Jr.": 22, "Mikel Brown Jr.": 6, "Nate Ament": 13, "Meleek Thomas": 34, "Kingston Flemings": 8, "Bennett Stirtz": 16, "Morez Johnson Jr.": 9, "Ebuka Okorie": 17, "Christian Anderson": 18, "Henri Veesaar": 52, "Dailyn Swain": 15, "Koa Peat": 30, "Chris Cenac Jr.": 27, "Zuby Ejiofor": 23, "Tarris Reed Jr.": 26, "Ryan Conwell": 37, "Isaiah Evans": 33, "Richie Saunders": 32, "Ja'Kobi Gillespie": 42, "Baba Miller": 36, "Alex Karaban": 29, "Emanuel Sharp": 45, "Jayden Quaintance": 20, "Keyshawn Hall": null, "Tyler Bilodeau": 43, "Jaden Bradley": 50, "Braden Smith": 38, "Trevon Brazile": 35, "Quadir Copeland": null, "Dillon Mitchell": 40, "Milos Uzan": null, "Trey Kaufman-Renn": 59, "Tyler Nickel": 47, "Ugonna Onyenso": 53, "Izaiyah Nelson": 51, "Bruce Thornton": 31, "Kylan Boswell": null, "Bryce Hopkins": 49, "Maliq Brown": 44, "Felix Okpara": 46, "Malik Reneau": null, "Tamin Lipsey": null, "Tucker DeVries": null, "Michael Ajayi": null, "Peter Suder": null, "Rafael Castro": null, "Nick Boyd": null};
-const GRADES = [[1,"Washington Wizards","AJ Dybantsa","BYU","SF","A+","Star Upside","No trade"],
-[2,"Utah Jazz","Darryn Peterson","Kansas","SG","B+","Lead Guard","No trade"],
-[3,"Memphis Grizzlies","Cameron Boozer","Duke","PF","A","All-Star Upside","No trade"],
-[4,"Chicago Bulls","Caleb Wilson","UNC","PF","A","All-Star Upside","No trade"],
-[5,"LA Clippers","Keaton Wagler","Illinois","PG","B+","Starting PG","Via trade"],
-[6,"Brooklyn Nets","Mikel Brown Jr.","Louisville","PG","C+","Bad Starter","No trade"],
-[7,"Sacramento Kings","Darius Acuff Jr.","Arkansas","PG","A-","Starting PG","No trade"],
-[8,"Atlanta Hawks","Kingston Flemings","Houston","PG","B-","Fringe-Starting PG","Via trade"],
-[9,"Dallas Mavericks","Morez Johnson Jr.","Michigan","PF","B-","Fringe-Starting PF","No trade"],
-[10,"Milwaukee Bucks","Brayden Burries","Arizona","SG","B-","6th Man","No trade"],
-[11,"Golden State Warriors","Yaxel Lendeborg","Michigan","SF","B+","Starting Wing","No trade"],
-[12,"Oklahoma City Thunder","Aday Mara","Michigan","C","B+","Bench Center","Via trade"],
-[13,"Milwaukee Bucks","Nate Ament","Tennessee","SF","C+","Developmental Bench Piece","Via trade"],
-[14,"Charlotte Hornets","Hannes Steinbach","Washington","C","A+","Starting Center","No trade"],
-[15,"Chicago Bulls","Dailyn Swain","Texas","SG","B-","Bench SG/SF","Via trade"],
-[16,"Oklahoma City Thunder","Bennett Stirtz","Iowa","PG","B","Backup PG","Via trade"],
-[17,"Detroit Pistons","Ebuka Okorie","Stanford","PG","B","Backup PG","Via trade"],
-[18,"Charlotte Hornets","Christian Anderson","Texas Tech","PG","C+","Backup PG","Via trade"],
-[19,"Toronto Raptors","Allen Graves","Santa Clara","PF","C","Backup PF","No trade"],
-[20,"San Antonio Spurs","Jayden Quaintance","Kentucky","C","D","Developmental Center","Via trade"],
-[21,"Memphis Grizzlies","Karim Lopez","Mexico","SF","C","Developmental SF","Via trade"],
-[22,"Philadelphia 76ers","Labaron Philon Jr.","Alabama","PG","B+","Bench PG","Via trade"],
-[23,"Atlanta Hawks","Zuby Ejiofor","St. John's","C","B","Bench Center","No trade"],
-[24,"Los Angeles Lakers","Cameron Carr","Baylor","SG","A-","Bench G","Via trade"],
-[25,"Dallas Mavericks","Sergio De Larrea","Spain","SG","B","Draft Stash/Developmental Bench Piece","Via trade"],
-[26,"San Antonio Spurs","Tarris Reed Jr.","UConn","C","B","Bench Center","Via trade"],
-[27,"Boston Celtics","Chris Cenac Jr.","Houston","C","C+","Bench Center","No trade"],
-[28,"Brooklyn Nets","Joshua Jefferson","Iowa State","PF","C+","Bench PF","Via trade"],
-[29,"Sacramento Kings","Alex Karaban","UConn","SF","D+","Bench SF","Via trade"],
-[30,"Phoenix Suns","Koa Peat","Arizona","PF","C","Bench PF","Via trade"]]
+const GRADES = [[1, "Washington Wizards", "AJ Dybantsa", "BYU", "SF", "A+", "A", "17.1 points and 7.3 rebounds, third on my early order. 42% shooting and 29% from three keep it off an A+.", "Star Upside", "No trade"],
+[2, "Utah Jazz", "Darryn Peterson", "Kansas", "SG", "B+", "A-", "15.6 points and 3.9 assists. Out since Dec 14 with a groin strain.", "Lead Guard", "No trade"],
+[3, "Memphis Grizzlies", "Cameron Boozer", "Duke", "PF", "A", "A", "15.8 points, 8.8 rebounds and 5.2 assists when he plays. Only 18 of 32 games.", "All-Star Upside", "No trade"],
+[4, "Chicago Bulls", "Caleb Wilson", "UNC", "PF", "A", "A", "18.9 points in 10 games before he broke his hand. No reason to move it.", "All-Star Upside", "No trade"],
+[5, "LA Clippers", "Keaton Wagler", "Illinois", "PG", "B+", "B-", "32.7% from the field and 29.8% from three. He has to make shots.", "Starting PG", "Via trade"],
+[6, "Brooklyn Nets", "Mikel Brown Jr.", "Louisville", "PG", "C+", "B+", "14.9 points on 39.3% from three, and 19 a game over his last five. I was too low.", "Bad Starter", "No trade"],
+[7, "Sacramento Kings", "Darius Acuff Jr.", "Arkansas", "PG", "A-", "A+", "24.6 points and 7.3 assists. Best rookie so far.", "Starting PG", "No trade"],
+[8, "Atlanta Hawks", "Kingston Flemings", "Houston", "PG", "B-", "B", "14.8 points over his last five and shooting 47.8% on the year.", "Fringe-Starting PG", "Via trade"],
+[9, "Dallas Mavericks", "Morez Johnson Jr.", "Michigan", "PF", "B-", "B-", "7.4 points and 5.2 rebounds off the bench. About what I expected.", "Fringe-Starting PF", "No trade"],
+[10, "Milwaukee Bucks", "Brayden Burries", "Arizona", "SG", "B-", "A-", "12.3 points and 5.6 rebounds, and he has played all 32 games.", "6th Man", "No trade"],
+[11, "Golden State Warriors", "Yaxel Lendeborg", "Michigan", "SF", "B+", "A+", "18.2 points and 7.2 rebounds at pick 11. The steal of the lottery.", "Starting Wing", "No trade"],
+[12, "Oklahoma City Thunder", "Aday Mara", "Michigan", "C", "B+", "A", "11.8 points, 7.8 rebounds and 1.7 blocks on 63.5% shooting.", "Bench Center", "Via trade"],
+[13, "Milwaukee Bucks", "Nate Ament", "Tennessee", "SF", "C+", "C", "6.9 points on 41.3% shooting in 19 minutes.", "Developmental Bench Piece", "Via trade"],
+[14, "Charlotte Hornets", "Hannes Steinbach", "Washington", "C", "A+", "A+", "24.2 points and 14.4 rebounds a game in the G League. Too good for that level. Charlotte needs to play him.", "Starting Center", "No trade"],
+[15, "Chicago Bulls", "Dailyn Swain", "Texas", "SG", "B-", "B-", "20.8 points and 7 assists in the G League, but no NBA role yet.", "Bench SG/SF", "Via trade"],
+[16, "Oklahoma City Thunder", "Bennett Stirtz", "Iowa", "PG", "B", "B+", "Has played every game and shoots 41.7% from three for Oklahoma City.", "Backup PG", "Via trade"],
+[17, "Detroit Pistons", "Ebuka Okorie", "Stanford", "PG", "B", "B", "6.5 points in 12 minutes. Not enough to move it.", "Backup PG", "Via trade"],
+[18, "Charlotte Hornets", "Christian Anderson", "Texas Tech", "PG", "C+", "B", "39.4% from three in a steady bench role.", "Backup PG", "Via trade"],
+[19, "Toronto Raptors", "Allen Graves", "Santa Clara", "PF", "C", "B-", "In the rotation every night at 20 minutes, but 40.3% shooting.", "Backup PF", "No trade"],
+[20, "San Antonio Spurs", "Jayden Quaintance", "Kentucky", "C", "D", "D", "Has not played.", "Developmental Center", "Via trade"],
+[21, "Memphis Grizzlies", "Karim Lopez", "Mexico", "SF", "C", "C", "Seven NBA games. 16.6 points and 8.6 rebounds in the G League.", "Developmental SF", "Via trade"],
+[22, "Philadelphia 76ers", "Labaron Philon Jr.", "Alabama", "PG", "B+", "B+", "8 minutes a night behind a crowded backcourt. Not a verdict.", "Bench PG", "Via trade"],
+[23, "Atlanta Hawks", "Zuby Ejiofor", "St. John's", "C", "B", "B+", "6.1 points on 50% shooting, and 9.8 a game over his last five.", "Bench Center", "No trade"],
+[24, "Los Angeles Lakers", "Cameron Carr", "Baylor", "SG", "A-", "B+", "35% from the field in the NBA and 37% in the G League. Early, but down a notch.", "Bench G", "Via trade"],
+[25, "Dallas Mavericks", "Sergio De Larrea", "Spain", "SG", "B", "B", "Five NBA games. Too early.", "Draft Stash/Developmental Bench Piece", "Via trade"],
+[26, "San Antonio Spurs", "Tarris Reed Jr.", "UConn", "C", "B", "B", "8 minutes a night for a contender. Too early.", "Bench Center", "Via trade"],
+[27, "Boston Celtics", "Chris Cenac Jr.", "Houston", "C", "C+", "C+", "15.7 points and 10.9 rebounds in six G League games. No NBA role yet.", "Bench Center", "No trade"],
+[28, "Brooklyn Nets", "Joshua Jefferson", "Iowa State", "PF", "C+", "C+", "Three NBA games. 13.4 points and 7.3 rebounds in the G League.", "Bench PF", "Via trade"],
+[29, "Sacramento Kings", "Alex Karaban", "UConn", "SF", "D+", "D+", "0.7 points a game in the NBA. The three has fallen in the G League.", "Bench SF", "Via trade"],
+[30, "Phoenix Suns", "Koa Peat", "Arizona", "PF", "C", "C", "4 minutes a night. Too early.", "Bench PF", "Via trade"]]
 ;
 const REPORT = GSR_DATA.REPORT;
-const LESSONS = [["Older, proven producers showed up first", "Lendeborg (24 at the draft) topped the NBA.com Rookie Ladder in November and is second on my early order. Mara, Meleek Thomas, Stirtz and Conwell are all outplaying their slots, and I had four of them above where they went. On the 2027 board that keeps Krivas, Ngongba, Haugh and Kharchenkov high, with age still capping how high a senior can go."], ["Bigs who protect the rim played right away", "Mara earned a role because of size plus rim protection, 62.3 FG% in 23 minutes. Brazile did the same in Denver. Steinbach is up to 8 games behind veteran bigs, so his rebounding question stays open. 2027 bigs still need a named NBA skill: rim protection (Krivas, Ekezie, Moreno, Keita), passing (Ngongba, Condon) or spacing (Ekezie, Suigo)."], ["Small guards live on efficiency", "Flemings cooled to 42.4 FG% and 31.4% from three, and the early order slid back toward his draft slot. Wagler (33.7%) is still fighting for trust, while Brown climbed to 38.3% from three. Acuff gets minutes on volume. That is why shooting efficiency still decides where Coleman, Crowe and Jordan Smith Jr. sit, and why the Fears rule stays."], ["Opportunity is half the rookie story", "Steinbach, Philon and Carr are not misses yet. Charlotte has five bigs, Philly added LeBron, Jaylen Brown, Simons and KCP after the draft, and Carr opened the year hurt. They stay ungraded until they get real minutes. The same goes for 2027: role and depth chart get checked before any freshman is moved down for a slow start."], ["Where I beat the room so far", "GSR closer on Acuff, Lendeborg, Peterson, Burries, Mara, Meleek Thomas, Conwell and Christian Anderson Jr. Draft order closer on Boozer and Wilson (both hurt), Flemings and Brazile, plus Ament. Even on Dybantsa, Wagler, Brown, Morez Johnson, Stirtz, Sharp and Braden Smith."]];
+const LESSONS = [["Older, proven producers showed up first", "Lendeborg (24 at the draft) is second on my early order, and he, Mara, Meleek Thomas and Conwell are all outplaying their slots. I had all four above where they went. On the 2027 board that keeps Krivas, Ngongba, Haugh and Kharchenkov high, with age still capping how high a senior can go."], ["Big men need minutes before a verdict", "Mara earned a role with size and rim protection, 63.5 FG% and 1.7 blocks in 24 minutes. Steinbach is the other side of it. He is putting up 24.2 points and 14.4 rebounds in the G League on 72% shooting, so the production I bet on is real. The open question is spacing. He has not taken a three in an NBA game, which makes him hard to play next to another center. 2027 bigs still need a named NBA skill: rim protection (Krivas, Ekezie, Moreno, Keita), passing (Ngongba, Condon) or spacing (Ekezie, Suigo)."], ["Small guards live on efficiency", "Brown is the riser at 39.3% from three, and his minutes went up with it. Flemings is up to 47.8 FG%. Wagler (32.7 FG%) is still fighting for it, and Acuff gets there on volume. That is why shooting efficiency still decides where Coleman, Crowe and Jordan Smith Jr. sit, and why the Fears rule stays."], ["Opportunity is half the rookie story", "Steinbach, Philon and Carr still are not misses. None of them is playing 12 minutes a night in the NBA. They stay ungraded until they get real minutes. The same goes for 2027: role and depth chart get checked before any freshman is moved down for a slow start."], ["Where I beat the room so far", "GSR closer on Acuff, Lendeborg, Burries, Peterson, Mara, Meleek Thomas, Conwell and Ejiofor. Draft order closer on Brown, Boozer, Flemings, Morez Johnson, Christian Anderson Jr., Brazile and Ament. Even on Dybantsa, Wilson, Wagler, Stirtz, Sharp and Braden Smith."]];
+const GL26 = [["Hannes Steinbach", "Charlotte Hornets", 11, 35.0, 24.2, 14.4, 1.7, 72.3], ["Bryce Hopkins", "Denver Nuggets", 10, 36.0, 23.4, 7.0, 3.2, 48.3], ["Bruce Thornton", "Houston Rockets", 7, 34.9, 23.4, 4.9, 5.3, null], ["Dailyn Swain", "Chicago Bulls", 8, 29.9, 20.8, 5.8, 7.0, 47.3], ["Cameron Carr", "Los Angeles Lakers", 4, 25.0, 16.8, 2.8, 1.0, 37.3], ["Alex Karaban", "Sacramento Kings", 7, 36.0, 16.6, 4.4, 2.6, 46.7], ["Karim Lopez", "Memphis Grizzlies", 8, 31.4, 16.6, 8.6, 2.9, 42.6], ["Chris Cenac Jr.", "Boston Celtics", 6, 28.8, 15.7, 10.9, 2.0, 45.0], ["Joshua Jefferson", "Brooklyn Nets", 14, 29.0, 13.4, 7.3, 4.0, 41.7], ["Isaiah Evans", "Minnesota Timberwolves", 5, 26.4, 10.2, 4.6, 1.8, 29.8]];
 const TIERS = {S:"All-Star / starter",A:"Starter / rotational piece",B:"Rotational piece",C:"Bench player",D:"End of the roster",F:"Drafted / G League"};
 const TCOL = {S:"var(--tS)",A:"var(--tA)",B:"var(--tB)",C:"var(--tC)",D:"var(--tD)",E:"var(--tE)",F:"var(--tF)",W:"var(--tW)"};
 const MAXR = 100;
@@ -605,9 +608,9 @@ function runComp(){
 /* ---------- grades ---------- */
 function gcls(g){ return "g"+g[0]; }
 function renderGrades(f){
-  const rows = GRADES.filter(r=> f==="all" || (f==="C" ? /[CDF]/.test(r[5][0]) : r[5][0]===f));
-  $("#gradeTbl").innerHTML = `<thead><tr><th class="num">Pick</th><th>Team</th><th>Player</th><th>Pos</th><th>Grade</th><th>Rookie role</th><th>Trade</th></tr></thead><tbody>`+
-    rows.map(r=>`<tr><td class="num">${r[0]}</td><td>${esc(r[1])}</td><td><b>${esc(r[2])}</b><br><span class="facts">${esc(r[3])}</span></td><td class="facts">${r[4]}</td><td><span class="grade ${gcls(r[5])}">${r[5]}</span></td><td>${esc(r[6])}</td><td class="facts">${esc(r[7])}</td></tr>`).join("")+`</tbody>`;
+  const rows = GRADES.filter(r=> f==="all" || (f==="C" ? /[CDF]/.test(r[6][0]) : r[6][0]===f));
+  $("#gradeTbl").innerHTML = `<thead><tr><th class="num">Pick</th><th>Team</th><th>Player</th><th>Pos</th><th>Draft night</th><th>Now</th><th>Why</th><th>Role I projected</th><th>Trade</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td class="num">${r[0]}</td><td>${esc(r[1])}</td><td><b>${esc(r[2])}</b><br><span class="facts">${esc(r[3])}</span></td><td class="facts">${r[4]}</td><td><span class="grade ${gcls(r[5])}">${r[5]}</span></td><td><span class="grade ${gcls(r[6])}">${r[6]}</span></td><td class="facts" style="min-width:220px">${esc(r[7])}</td><td>${esc(r[8])}</td><td class="facts">${esc(r[9])}</td></tr>`).join("")+`</tbody>`;
 }
 document.querySelectorAll("#p-grades .chip").forEach(b=> b.addEventListener("click", ()=>{ document.querySelectorAll("#p-grades .chip").forEach(x=>x.setAttribute("aria-pressed", x===b)); renderGrades(b.dataset.g); }));
 renderGrades("all");
@@ -618,13 +621,14 @@ renderGrades("all");
   $("#repStrip").innerHTML = `
     <div><div class="lab">GSR closer</div><div class="val">${R.gsr_closer}</div><div class="sub">of ${played} graded rookies</div></div>
     <div><div class="lab">Draft order closer</div><div class="val">${R.draft_closer}</div><div class="sub">${R.even} even</div></div>
-    <div><div class="lab">Graded rookies</div><div class="val">0.80 vs 0.75</div><div class="sub">my board vs draft order, 20 players</div></div>
-    <div><div class="lab">Graded lottery picks</div><div class="val">0.52 vs 0.31</div><div class="sub">my board vs draft order, 13 players</div></div>`;
+    <div><div class="lab">Graded rookies</div><div class="val">0.71 vs 0.68</div><div class="sub">my board vs draft order, 21 players</div></div>
+    <div><div class="lab">Graded lottery picks</div><div class="val">0.37 vs 0.16</div><div class="sub">my board vs draft order, 13 players</div></div>`;
   $("#lessons").innerHTML = LESSONS.map(([t,b])=>`<div><b>${esc(t)}</b><p>${esc(b)}</p></div>`).join("");
   const pctf=v=>v==null?"-":(v*100).toFixed(1);
+  $("#glTbl").innerHTML = `<thead><tr><th>Player</th><th>NBA team</th><th class="num">G</th><th class="num">MIN</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th><th class="num">FG%</th></tr></thead><tbody>`+GL26.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td class="facts">${esc(r[1])}</td>${r.slice(2).map((v,i)=>`<td class="num">${v==null?"-":i?v.toFixed(1):v}</td>`).join("")}</tr>`).join("")+`</tbody>`;
   function render(f){
     const rows=R.rows.filter(r=> f==="all" || (f==="Too early" ? (r[13]==="Too early"||r[13]==="No minutes") : r[13]===f));
-    $("#repTbl").innerHTML = `<thead><tr><th class="num">Pick</th><th>Player</th><th class="num">GSR</th><th>Grade</th><th class="num">G</th><th class="num">MIN</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th><th class="num">FG%</th><th class="num">3P%</th><th class="num">So far</th><th>Closer</th><th>Read</th></tr></thead><tbody>`+
+    $("#repTbl").innerHTML = `<thead><tr><th class="num">Pick</th><th>Player</th><th class="num">GSR</th><th>Grade now</th><th class="num">G</th><th class="num">MIN</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th><th class="num">FG%</th><th class="num">3P%</th><th class="num">So far</th><th>Closer</th><th>Read</th></tr></thead><tbody>`+
       rows.map(r=>`<tr><td class="num">${r[0]}</td><td><b>${esc(r[1])}</b><br><span class="facts">${esc(r[2])}</span></td><td class="num">${r[3]}</td><td>${r[4]?`<span class="grade ${gcls(r[4])}">${r[4]}</span>`:'<span class="facts">-</span>'}</td><td class="num">${r[5]}</td><td class="num">${r[6]||"-"}</td><td class="num">${r[7]}</td><td class="num">${r[8]}</td><td class="num">${r[9]}</td><td class="num">${pctf(r[10])}</td><td class="num">${pctf(r[11])}</td><td class="num">${r[12]}</td><td><span class="vd ${r[13]==="GSR closer"?"g":r[13]==="Draft closer"?"d":"e"}">${r[13]}</span></td><td class="facts" style="min-width:220px">${esc(r[14])}</td></tr>`).join("")+`</tbody>`;
   }
   document.querySelectorAll("#p-report .chip").forEach(b=> b.addEventListener("click", ()=>{ document.querySelectorAll("#p-report .chip").forEach(x=>x.setAttribute("aria-pressed", x===b)); render(b.dataset.v); }));
