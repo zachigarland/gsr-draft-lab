@@ -15,3 +15,8 @@ def apply(h):
         assert m_new and m_old, pat
         h = h[:m_old.start()] + m_new.group(0) + h[m_old.end():]
     return h
+
+_carry = apply
+def apply(h):
+    import grades26  # newer report card and grades replace the Dec 13 carry-over
+    return grades26.apply(_carry(h))
