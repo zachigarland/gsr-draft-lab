@@ -3,6 +3,15 @@ from site_ import *
 import pages_fa as PFA, pages_teams as PT
 from collections import defaultdict
 POS=lambda p: p.get('npos') or p.get('pos') or '-'
+import numpy as np
+from pages_players import RAT
+_x=[(p['gfo']['r'],RAT[p['k']]) for p in PL.values() if p.get('gfo') and p['gfo'].get('r') is not None and p['gfo']['min']>=350 and p['k'] in RAT]
+_a,_b=np.polyfit(*zip(*_x),1)
+def score(p):
+    """Expansion draft order: how good he is (70% NBA GM overall, 30% GFO rating), then his salary against his model price, then age."""
+    o=RAT.get(p['k'],70); g=p.get('gfo') or {}; q=o if g.get('r') is None or g['min']<350 else .7*o+.3*(_a*g['r']+_b)
+    y=[z[1] for z in p['c']['y'][:4]]; sv=(p['prj']['price']-sum(y)/len(y))/1e6; ag=p.get('age') or 26
+    return round(float(q+max(-6,min(4,sv*.2))+(2 if ag<=22 else 1 if ag<=24 else -1 if ag in(33,34) else -3 if ag>=35 else 0)),1),round(float(q),1),round(float(sv),1)
 MIN28=[1448623,2331341,2613333,2707334,2801331,3036326,3271326,3506321,3741321,3759945,4135942]
 MAXY=lambda p: [41240250,49488300,57736350][0 if (p.get('exp') or 0)<7 else 1 if (p.get('exp') or 0)<10 else 2]
 def data():
@@ -18,7 +27,8 @@ def data():
     P=[]
     for p in sorted(PL.values(),key=lambda p:-(sal(p) or 0)):
         c=p.get('c'); d={'s':p['slug'],'n':p['name'],'t':p['team'],'p':POS(p),'a':p.get('age'),'x':p.get('exp') or 0,'g':(p.get('gfo') or {}).get('r'),'w':p['prj']['war'],'pr':p['prj']['price'],'v':(p.get('gfo') or {}).get('sur'),'av':p['prj']['av']}
-        if p['prj'].get('keep') is not None: d['kp']=p['prj']['keep']
+        d['ov']=RAT.get(p['k'])
+        if p.get('c'): d['kp'],d['q'],d['sv']=score(p)
         if c:
             d['y']=[[z[0],z[1],z[2]] if z[2] else [z[0],z[1]] for z in c['y']]; d['fa']=c['fa']
             if c.get('kick'): d['k']=float(re.sub(r'[^\d.]','',c['kick']) or 0)

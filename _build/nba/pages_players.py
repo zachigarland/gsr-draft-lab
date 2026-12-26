@@ -4,10 +4,8 @@ from collections import defaultdict,Counter
 import pages_league as PLG, pages_fa as PFA
 POS=lambda p: p.get('npos') or p.get('pos') or '-'
 PN={'G':'Guard','F':'Forward','C':'Center','G-F':'Guard-forward','F-G':'Forward-guard','F-C':'Forward-center','C-F':'Center-forward'}
-RAT={}
-for l in open(ROOT+'/_build/nba-gm/data/ratings_2627.txt',encoding='utf8'):
-    q=l.strip().split('|')
-    if len(q)>1 and q[1].strip().isdigit(): RAT[K(q[0])]=int(q[1])
+# displayed ratings read out of the NBA GM game itself (facts/gm_ovr.json, refreshed with gm_ovr.py)
+RAT={K(n):v for n,v in facts('gm_ovr').items()}
 NOCOL={'','None','none'}
 def college(p):
     s=p.get('school'); return s if s and s not in NOCOL else None
@@ -34,7 +32,7 @@ def build():
     # GM ratings
     begin('gm-ratings'); q=sorted([(RAT[k],p) for k,p in PL.items() if k in RAT],key=lambda x:(-x[0],-(sal(x[1]) or 0))); rows=[[pl(p['k']),tl(p['team']),POS(p),p.get('age'),v,(p.get('gfo') or {}).get('r'),sal(p) or 678882] for v,p in q]
     tm=[[tl(a)+' '+tn(a,1),num(sum(sorted([RAT[k] for k,p in PL.items() if p['team']==a and k in RAT],reverse=True)[:8])/8),pl(max((k for k,p in PL.items() if p['team']==a and k in RAT),key=lambda k:RAT[k])),max(RAT[k] for k,p in PL.items() if p['team']==a and k in RAT)] for a in TEAMS]; tm.sort(key=lambda r:-float(r[1]))
-    body='<p class="nnote">These are the overall ratings my <a href="'+CUR.up+'nba-gm/">NBA GM</a> game uses for every real player. They blend past seasons with 2026-27 production and run on a 25 to 99 scale.</p>'+table([('Player','h'),('Team','h'),('Pos','t'),('Age','n'),('Overall','n'),('GFO rating','n'),('2026-27','m')],rows,'gm',rank=True,search='Find a player',filters=[(1,'Any team'),(2,'Any position',['G','F','C','G-F','F-G','F-C','C-F'])],limit=100)+'<div class="nsec"><h2>Teams, best eight players</h2></div>'+table([('Team','h'),('Average','n'),('Best player','h'),('Overall','n')],tm,'gt',rank=True)
+    body='<p class="nnote">These are the overall ratings my <a href="'+CUR.up+'nba-gm/">NBA GM</a> game uses for every real player. They blend past seasons with 2026-27 production and top out at 99.</p>'+table([('Player','h'),('Team','h'),('Pos','t'),('Age','n'),('Overall','n'),('GFO rating','n'),('2026-27','m')],rows,'gm',rank=True,search='Find a player',filters=[(1,'Any team'),(2,'Any position',['G','F','C','G-F','F-G','F-C','C-F'])],limit=100)+'<div class="nsec"><h2>Teams, best eight players</h2></div>'+table([('Team','h'),('Average','n'),('Best player','h'),('Overall','n')],tm,'gt',rank=True)
     write('gm-ratings',"NBA GM Player Ratings 2026-27 | Gar's Front Office","Overall ratings for every NBA player in the NBA GM game, by player and team.",body,h1='NBA GM ratings',kicker='Player ratings',intro='Overall ratings for every player in my NBA GM game.',src='NBA GM ratings file, blended with ESPN production',pr=.5)
     # bios
     begin('bios'); ht=lambda p:int(p['ht'].split('-')[0])*12+int(p['ht'].split('-')[1]) if p.get('ht') else None; H=[p for p in PL.values() if ht(p)]; A=[p for p in PL.values() if p.get('dob')]

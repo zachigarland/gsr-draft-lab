@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About Gar's Scouting Report | How the 2027 Big Board Is Built</title>
-<meta name="description" content="Gar's Scouting Report is an independent NBA Draft scouting project. How the 2027 big board is ranked, where the data comes from and how the draft tools work.">
+<title>About Gar's Front Office | Big Board, NBA GM, CBB GM and NBA Salaries</title>
+<meta name="description" content="What is on Gar's Front Office, how the 2027 big board is ranked, how the NBA ratings and salary numbers work, and where the data comes from.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/about/">
-<meta property="og:title" content="About Gar's Scouting Report">
-<meta property="og:description" content="Independent NBA Draft scouting. How the board is built and where the data comes from.">
+<meta property="og:title" content="About Gar's Front Office">
+<meta property="og:description" content="NBA Draft scouting, two GM games, and NBA salaries, stats and tools. How it all works.">
 <meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/og-board.png?v=20261225">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../tools/tools.css?v=20261215c">
-<script src="../tools/shell.js?v=20261224a" defer></script>
+<script src="../tools/shell.js?v=20261226c" defer></script>
 <style>
 .cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:start}
 @media (max-width:860px){.cols{grid-template-columns:1fr}}
@@ -29,13 +29,21 @@
 <div class="wrap">
   <div class="hero">
     <div class="kicker">About</div>
-    <h1>Gar's Scouting Report</h1>
-    <p>An independent NBA Draft scouting project. One big board, a full report on every prospect, and free tools to mock the draft yourself.</p>
+    <h1>Gar's Front Office</h1>
+    <p>An independent basketball site. My NBA Draft scouting, two GM games, and NBA salaries, stats and tools. All of it is free.</p>
   </div>
 
   <div class="cols">
     <div class="prose">
-      <h2>How I rank players</h2>
+      <h2>What is here</h2>
+      <ul>
+        <li><b><a href="../">Gar's Scouting Report</a>.</b> My 2027 NBA Draft big board, a full report on every prospect, a mock draft, a board builder and a lottery sim.</li>
+        <li><b><a href="../nba-gm/">NBA GM</a>.</b> Run any NBA team with real rosters, contracts and cap rules.</li>
+        <li><b><a href="../cbb-gm/">CBB GM</a>.</b> Run any Division I program with NIL, recruiting and the transfer portal.</li>
+        <li><b><a href="../nba/">NBA</a>.</b> Salary cap, contracts, free agents, rumors, scores, stats, a page for every team and player, and tools like the <a href="../nba/trade-machine/">trade machine</a>, <a href="../nba/roster-manager/">roster manager</a> and <a href="../nba/expansion-draft/">expansion draft</a>.</li>
+      </ul>
+
+      <h2>How I rank draft prospects</h2>
       <ul>
         <li><b>Does it translate?</b> Every stat gets checked against whether it carries to the NBA. Assist volume from an undersized guard who can't get downhill is the classic example of a number that doesn't.</li>
         <li><b>Production over hype.</b> A player doesn't hold a high spot on age, recruiting rank or consensus alone. He has to produce.</li>
@@ -61,15 +69,30 @@
       <h2>The draft tools</h2>
       <p>The mock draft, board builder and lottery sim all read straight from the board, so they update with it. The lottery uses the new 3-2-1 rules that start with the 2027 draft. Traded picks follow the published protections and swaps, and team needs come from current NBA player stats.</p>
 
+      <h2>How the NBA numbers work</h2>
+      <ul>
+        <li><b>GFO rating.</b> My number for how much a player helps his team this season. 50 is an average player. It is 55 percent adjusted plus-minus and 45 percent box plus-minus, pulled toward average for players without many minutes. <a href="../nba/rankings/">See the rankings</a>.</li>
+        <li><b>Model price.</b> What a player should make a year on the open market, based on 775 real signings and extensions. It is usually within a few million dollars, and it is an estimate.</li>
+        <li><b>Salaries.</b> Checked against Basketball Reference, Spotrac and Hoops Rumors. Tax bills and any cap past 2027-28 are estimates.</li>
+        <li><b>Playoff odds.</b> 20,000 sims of the rest of the season.</li>
+        <li><b>What updates live.</b> Scores, standings, injuries and headlines come from ESPN when you open the page. Salaries, rumors, odds and player stats change when I update the site, and each page shows its date.</li>
+      </ul>
+
+      <h2>The newsletter</h2>
+      <p><a href="https://garsscoutingreport.substack.com" rel="noopener">Gar's Scouting Report on Substack</a> has my board updates, prospect deep dives and what is new on the site. It is free and always will be.</p>
+
       <h2>Privacy</h2>
-      <p>No accounts, no cookies, no ads. Your mocks and boards save only in your own browser.</p>
+      <p>No accounts, no cookies, no ads. Your mocks, boards, GM leagues and rosters save only in your own browser.</p>
     </div>
     <div>
-      <div class="card"><h3>Use the tools</h3>
+      <div class="card"><h3>Play</h3><a href="../nba-gm/">NBA GM</a><a href="../cbb-gm/">CBB GM</a></div>
+      <div class="card"><h3>NBA</h3><a href="../nba/">NBA home</a><a href="../nba/cap/">Salary cap</a><a href="../nba/cap/apron/">Aprons</a><a href="../nba/contracts/">Contracts</a><a href="../nba/free-agents/">Free agents</a><a href="../nba/stats/">Stats</a><a href="../nba/teams/">Teams</a><a href="../nba/trade-machine/">Trade machine</a><a href="../nba/expansion-draft/">Expansion draft</a><a href="../nba/tools/">All tools</a></div>
+      <div class="card"><h3>Draft</h3>
         <a href="../">2027 Big Board</a><a href="../2028/">2028 Board</a><a href="../players/">Prospect pages</a><a href="../stats/">Stats</a><a href="../compare/">Compare</a><a href="../needs/">Team Needs</a><a href="../teams/">Teams</a><a href="../draft-picks/">Pick Tracker</a><a href="../mock/">Mock Draft Simulator</a><a href="../bigboard/">Big Board Builder</a><a href="../lottery/">Lottery Simulator</a></div>
       <div class="card"><h3>Follow</h3>
         <a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a>
-        <div class="small">Board updates, mock drafts and prospect breakdowns.</div></div>
+        <div class="small">Board updates, mock drafts and what is new on the site.</div>
+        <a href="https://garsscoutingreport.substack.com" rel="noopener">Newsletter</a></div>
     </div>
   </div>
 </div>

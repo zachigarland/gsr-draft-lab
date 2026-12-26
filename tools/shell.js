@@ -58,7 +58,7 @@
       <div><b>Scouting Report</b>${DRAFT.slice(0,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
       <div><b>NBA</b>${NBAL.map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
       <div><b>Site</b><a href="${BASE}nba-gm/">NBA GM</a><a href="${BASE}cbb-gm/">CBB GM</a><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}privacy/">Privacy</a><a href="${BASE}sitemap.xml">Sitemap</a></div>
-      ${CONFIG.substack?`<form class="gsr-sub" action="${CONFIG.substack}/subscribe" method="get" target="_blank" rel="noopener"><label for="gsr-sub-e"><b>Newsletter</b><span>Board updates and draft notes by email. Free.</span></label><div><input type="email" id="gsr-sub-e" name="email" required placeholder="you@email.com" autocomplete="email"><button type="submit">Subscribe</button></div></form>`:""}
+      ${CONFIG.substack?`<form class="gsr-sub" action="${CONFIG.substack}/subscribe" method="get" target="_blank" rel="noopener"><label for="gsr-sub-e"><b>Newsletter</b><span>Board updates, prospect deep dives and new tools by email. Free.</span></label><div><input type="email" id="gsr-sub-e" name="email" required placeholder="you@email.com" autocomplete="email"><button type="submit">Subscribe</button></div></form>`:""}
       <p class="gsr-fine">Stats and contracts from ESPN, Basketball Reference, RealGM, Spotrac and league sites. Pick rules from the NBA, Hoops Rumors and RealGM. Not affiliated with the NBA or any team.</p>
     </div>`;
     document.body.appendChild(ft);
