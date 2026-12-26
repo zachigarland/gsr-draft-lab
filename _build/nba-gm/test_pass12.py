@@ -43,6 +43,13 @@ const overBefore = teamSalaryTotal(dodger) - CBA.TAX;
 while(STATE.day <= CPU_DODGE_DAY && g++ < 300) simulateDay();
 out.dodges = (STATE.lastDodges||[]).map(d=>`${d.name} ${d.from}->${d.to}`); out.dodger = [dodger, (overBefore/1e6).toFixed(1), ((teamSalaryTotal(dodger)-CBA.TAX)/1e6).toFixed(1)];
 ok(Array.isArray(STATE.lastDodges), 'deadline pass did not run');
+ok(Array.isArray(STATE.lastEarlyDodges), 'December pass did not run');
+ok((STATE.lastEarlyDodges||[]).every(d=>!isHuman(d.from) && !isHuman(d.to)), 'December move touched a team I run');
+out.early = (STATE.lastEarlyDodges||[]).map(d=>`${d.name} ${d.from}->${d.to}`);
+withTiers(()=>{ const bad = cpuK.filter(k=>{ const t = dodgeTarget(k), over = teamSalaryTotal(k) - CBA.TAX; return t===CBA.TAX && (over <= 0 || over > CBA.CAP*0.2001); }); ok(!bad.length, 'dodge target wrong for '+bad.join()); });
+// a two-way you convert in the season gets a prorated deal for the tax
+const tw = rosterOf('CHI').find(p=>p.two_way);
+if(tw && standardCount('CHI') < 15){ convertTwoWay(tw); ok(tw.midSign && tw.midSign.d===STATE.day, 'converted two-way not prorated'); }
 ok((STATE.lastDodges||[]).every(d=>!isHuman(d.from) && !isHuman(d.to)), 'deadline move touched a team I run');
 ok(teamSalaryTotal(dodger) <= CBA.TAX || (STATE.lastDodges||[]).length===0 || !(STATE.lastDodges||[]).some(d=>d.from===dodger), 'dodger stayed over the tax after a move');
 // in-season signings count prorated for the tax

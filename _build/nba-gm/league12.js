@@ -314,7 +314,7 @@ function cpuTaxOK(tk, p, salary){
   const after = teamSalaryTotal(tk) + pendingOfferSum(tk, p.uid) + salary;
   if(after <= CBA.TAX) return true;
   const rank = slotRank(tk, p), o = ovr2k(p);
-  if(rank <= 2 && o >= 85 && after <= CBA.APRON2 + CBA.CAP*0.03) return true;   // every team pays to keep a franchise player
+  if(rank <= 2 && o >= 85 && after <= CBA.APRON2 + (cpuTier(tk)==='contending' ? CBA.CAP*0.03 : 0)) return true;   // every team pays to keep a franchise player, but only contenders go past the second apron
   return taxRoomOK(cpuTier(tk), rank, o, after, {tax:CBA.TAX, a1:CBA.APRON1, a2:CBA.APRON2, cap:CBA.CAP});
 }
 // who a CPU team pays past the tax line: contenders keep their rotation, others only a real star

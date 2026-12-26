@@ -12,7 +12,7 @@ function nextYearBook(tk){
 }
 function cpuExtTaxOK(tk, p, ask){
   const b = nextYearBook(tk), rank = slotRank(tk, p), o = ovr2k(p);
-  if(rank <= 2 && o >= 85 && b.pay + ask <= b.a2 + b.cap*0.03) return true;   // franchise players get paid
+  if(rank <= 2 && o >= 85 && b.pay + ask <= b.a2 + (cpuTier(tk)==='contending' ? b.cap*0.03 : 0)) return true;   // franchise players get paid
   return taxRoomOK(cpuTier(tk), rank, o, b.pay + ask, b);
 }
 function cpuExtensionChance(p){
@@ -82,54 +82,79 @@ window.simulateDay = function(){
 };
 
 // deadline: teams a little over the tax try to get under before it's too late
-const CPU_DODGE_DAY = 104;
+const CPU_DODGE_DAY = 104, CPU_DODGE_DAY_EARLY = 60;   // late January and mid-December (summer signings become tradeable Dec 15)
 const __simDay13b = window.simulateDay;
 window.simulateDay = function(){
   const r = __simDay13b.apply(this, arguments);
-  try { if(STATE && STATE.phase==='regular' && STATE.day===CPU_DODGE_DAY && STATE.day < TRADE_DEADLINE_DAY){ const d = cpuDeadlineDodges(); STATE.lastDodges = d;
+  try { if(STATE && STATE.phase==='regular' && STATE.day===CPU_DODGE_DAY_EARLY){ const e = cpuDeadlineDodges(); STATE.lastEarlyDodges = e; if(e.length) logNews(`Money moves: ${e.slice(0,3).map(x=>`the ${teamName(x.from)} send ${x.name} to the ${teamName(x.to)}`).join(', ')}${e.length>3 ? ` and ${e.length-3} more` : ''}, mostly to get under the tax.`); }
+    if(STATE && STATE.phase==='regular' && STATE.day===CPU_DODGE_DAY && STATE.day < TRADE_DEADLINE_DAY){ const d = cpuDeadlineDodges(); STATE.lastDodges = d;
     if(d.length) logNews(`Deadline money moves: ${d.slice(0,3).map(x=>`the ${teamName(x.from)} send ${x.name} to the ${teamName(x.to)}`).join(', ')}${d.length>3 ? ` and ${d.length-3} more` : ''}, mostly to get under the tax.`); } } catch(e){ console.warn('deadline dodge', e); }
   return r;
 };
 
 // Most real deadline tax dodges are swaps: the taxpayer sends out a bigger salary and takes back a smaller one,
 // usually with a second-round pick attached. The other side has to stay under the tax and pass salary matching.
+// Who tries: rebuilding teams up to 20% of the cap over the tax, competitive teams 12%, contenders 5% (8% for
+// repeaters, who pay the most). Teams over the second apron by a little try to get back under it. A team can make
+// two moves when no single contract is big enough, but only when both are lined up before either goes through.
+function dodgeTarget(k){
+  const pay = teamSalaryTotal(k), t = cpuTier(k), over = pay - CBA.TAX;
+  const lim = CBA.CAP*(t==='contending' ? (isRepeater(k) ? 0.08 : 0.05) : t==='competitive' ? 0.12 : 0.20);
+  if(over > 0 && over <= lim) return CBA.TAX;
+  if(pay > CBA.APRON2 && pay - CBA.APRON2 <= CBA.CAP*0.06) return CBA.APRON2;
+  return null;
+}
 function cpuDeadlineDodges(){
   const done = [];
   if(!STATE || !STATE.teams) return done;
   withTiers(()=>{
     const fresh = p => p.signedFA!=null && p.signedFA>=STATE.seasonYear;
     const all = STATE.teams.map(t=>t.key).filter(k=>!isHuman(k));
-    const givers = all.filter(k=>{ const over = teamSalaryTotal(k) - CBA.TAX; return over > 0 && over <= CBA.CAP*(cpuTier(k)==='contending' ? (isRepeater(k) ? 0.06 : 0.04) : 0.12); })
-      .sort((a,b)=>(teamSalaryTotal(a)-CBA.TAX)-(teamSalaryTotal(b)-CBA.TAX));
-    const busy = new Set(givers);
-    givers.forEach(g=>{
-      const over = teamSalaryTotal(g) - CBA.TAX; if(over <= 0) return;
-      const ro = rosterOf(g).filter(p=>!p.two_way).sort((a,b)=>ovr2k(b)-ovr2k(a));
-      const keep = new Set(ro.slice(0, cpuTier(g)==='contending' ? 6 : 3).map(p=>p.uid));
-      const cands = ro.filter(p=>!keep.has(p.uid) && p.salary >= over && !fresh(p) && p.tradeStatus!=='untouchable' && !(p.rookie_scale && (p.yos||0) <= 2)).sort((a,b)=>a.salary-b.salary).slice(0, 8);
-      const recvs = all.filter(k=>k!==g && !busy.has(k)).sort((a,b)=>teamSalaryTotal(a)-teamSalaryTotal(b)).slice(0, 14);
-      for(const c of cands){
-        let deal = null;
-        for(const k of recvs){
-          const room = CBA.TAX - teamSalaryTotal(k);
-          if(room <= 0) continue;
-          const top = new Set(rosterOf(k).filter(x=>!x.two_way).sort((a,b)=>ovr2k(b)-ovr2k(a)).slice(0, 6).map(x=>x.uid));
-          const backs = [null, ...rosterOf(k).filter(x=>!x.two_way && !top.has(x.uid) && !fresh(x) && x.salary <= c.salary - over && !(x.rookie_scale && (x.yos||0) <= 1)).sort((a,b)=>a.salary-b.salary).slice(0, 4)];
-          for(const back of backs){
-            const net = c.salary - (back ? back.salary : 0);
-            if(net > room) continue;
-            if(!back && standardCount(k) >= 15) continue;
-            if(!tradeLegality(k, back ? [back] : [], [c]).legal || !tradeLegality(g, [c], back ? [back] : []).legal) continue;
-            deal = {k, back}; break;
-          }
-          if(deal) break;
+    const givers = all.filter(k=>dodgeTarget(k)!=null).sort((a,b)=>(teamSalaryTotal(a)-dodgeTarget(a))-(teamSalaryTotal(b)-dodgeTarget(b)));
+    const giverSet = new Set(givers);
+    const recvs = () => all.filter(k=>!giverSet.has(k) && CBA.TAX - teamSalaryTotal(k) > 0).sort((a,b)=>teamSalaryTotal(a)-teamSalaryTotal(b)).slice(0, 16);
+    // best deal for one contract: the receiver stays under the tax, both sides pass the trade rules, net savings >= need
+    const findDeal = (g, c, need, skip) => {
+      let best = null;
+      for(const k of recvs()){
+        if(skip && skip.has(k)) continue;
+        const room = CBA.TAX - teamSalaryTotal(k) - (skip && skip.get ? (skip.get(k)||0) : 0);
+        if(room <= 0) continue;
+        const top = new Set(rosterOf(k).filter(x=>!x.two_way).sort((a,b)=>ovr2k(b)-ovr2k(a)).slice(0, 6).map(x=>x.uid));
+        const backs = [null, ...rosterOf(k).filter(x=>!x.two_way && !top.has(x.uid) && !fresh(x) && x.salary <= c.salary - need && !(x.rookie_scale && (x.yos||0) <= 1)).sort((a,b)=>a.salary-b.salary).slice(0, 4)];
+        for(const back of backs){
+          const net = c.salary - (back ? back.salary : 0);
+          if(net < need || net > room) continue;
+          if(!back && standardCount(k) >= 15) continue;
+          if(!tradeLegality(k, back ? [back] : [], [c]).legal || !tradeLegality(g, [c], back ? [back] : []).legal) continue;
+          if(!best || net > best.net) best = {k, back, net, c};
+          break;
         }
-        if(!deal) continue;
-        const seconds = (STATE.teams.find(t=>t.key===g).picks||[]).filter(pk=>pk.round===2).sort((a,b)=>b.year-a.year).slice(0, 1);
-        executeTrade(g, deal.k, [c], deal.back ? [deal.back] : [], seconds, []);
-        busy.add(deal.k);
-        done.push({from:g, to:deal.k, name:c.name, back: deal.back ? deal.back.name : null, salary:c.salary, picks:seconds.length});
-        break;
+      }
+      return best;
+    };
+    const run = (g, d) => {
+      const seconds = (STATE.teams.find(t=>t.key===g).picks||[]).filter(pk=>pk.round===2).sort((a,b)=>b.year-a.year).slice(0, 1);
+      executeTrade(g, d.k, [d.c], d.back ? [d.back] : [], seconds, []);
+      done.push({from:g, to:d.k, name:d.c.name, back: d.back ? d.back.name : null, salary:d.c.salary, picks:seconds.length});
+    };
+    givers.forEach(g=>{
+      const target = dodgeTarget(g); if(target==null) return;
+      const over = teamSalaryTotal(g) - target; if(over <= 0) return;
+      const tier = cpuTier(g), ro = rosterOf(g).filter(p=>!p.two_way).sort((a,b)=>ovr2k(b)-ovr2k(a));
+      const keep = new Set(ro.slice(0, tier==='contending' ? 6 : tier==='competitive' ? 4 : 3).map(p=>p.uid));
+      const cands = ro.filter(p=>!keep.has(p.uid) && !fresh(p) && p.tradeStatus!=='untouchable' && !(p.rookie_scale && (p.yos||0) <= 2));
+      // one contract that clears it, smallest first
+      for(const c of cands.filter(c=>c.salary >= over).sort((a,b)=>a.salary-b.salary).slice(0, 8)){ const d = findDeal(g, c, over); if(d){ run(g, d); return; } }
+      // two contracts: the biggest workable move first, then one that covers the rest
+      const big = cands.slice().sort((a,b)=>b.salary-a.salary).slice(0, 6);
+      for(const c1 of big){
+        const d1 = findDeal(g, c1, Math.min(over, CBA.CAP*0.01)); if(!d1) continue;
+        const rest = over - d1.net; if(rest <= 0){ run(g, d1); return; }
+        const used = new Map([[d1.k, d1.net]]);
+        let d2 = null;
+        for(const c2 of cands.filter(x=>x.uid!==c1.uid && x.uid!==(d1.back && d1.back.uid) && x.salary >= rest).sort((a,b)=>a.salary-b.salary).slice(0, 6)){ d2 = findDeal(g, c2, rest, used); if(d2) break; }
+        if(d2){ run(g, d1); if(tradeLegality(d2.k, d2.back ? [d2.back] : [], [d2.c]).legal && CBA.TAX - teamSalaryTotal(d2.k) >= d2.net) run(g, d2); return; }
       }
     });
   });
@@ -203,3 +228,7 @@ window.cpuFreeAgencyPass = function(){
   if(STATE && STATE.phase==='freeagency' && (!STATE.faMarket || STATE.faMarket.day >= STATE.faMarket.maxDays)) try { lateMarket(); } catch(e){ console.warn('late market', e); }
   return __cfap13.apply(this, arguments);
 };
+
+// a two-way converted in the season gets a prorated deal, like any other in-season signing
+const __conv13 = window.convertTwoWay;
+window.convertTwoWay = function(p){ const was = p && p.two_way; const r = __conv13.apply(this, arguments); if(was && p && !p.two_way && STATE.phase==='regular') p.midSign = {s:STATE.seasonLabel, d:STATE.day||1}; return r; };
