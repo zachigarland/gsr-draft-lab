@@ -245,7 +245,7 @@ function makeSchedule(){
   // guarantee games stay at the bigger school every year; conference games and home-and-home series between similar programs swap
   D.sched.forEach((g,i)=>{ const [d,h,a,neu,conf]=g; const sw=flip&&!neu&&(conf||Math.abs((G.teams[h]?G.teams[h].pres:0)-(G.teams[a]?G.teams[a].pres:0))<=12);
     (days[d]=days[d]||[]).push({id:G.year+"-"+i, h:sw?a:h, a:sw?h:a, neutral:neu, conf, done:0, hs:0, as:0}); });
-  realign(days);
+  realign(days); applyNC(days);
   G.sched=Array.from({length:D.dates.length},(_,i)=>days[i]||[]);
   G.day=0;
   G.lgA=leagueAttr(); if(!G.lgA0) G.lgA0=G.lgA.slice();
@@ -254,6 +254,46 @@ function makeSchedule(){
   G.tacTbl=tbl;
   for(const T of TT) T.tac=aiTactics(T,tbl);
 }
+
+/* ---------- your non-conference schedule ----------
+   During the transfer portal you can swap the opponent in any of your non-conference games for next season. The date stays.
+   Anyone will host you. To bring a team to your gym, its prestige can be at most 10 above yours (big programs don't make return trips to small gyms).
+   Neutral-site games stay neutral. The plan is kept in G.ncPlan and re-applied whenever the schedule is rebuilt. */
+function ncWindow(){ return G.phase==="portal"; }
+function applyNC(days){
+  const P=G.ncPlan, U=G.user; if(!P||P.y!==G.year||P.t!==U) return;
+  for(const [i,v] of Object.entries(P.s)){
+    const g=D.sched[+i]; if(!g) continue; const d=g[0], L=days[d]||[], x=L.find(q=>q.id===G.year+"-"+i);
+    if(!x||x.conf||(x.h!==U&&x.a!==U)) continue;
+    const o=v.o, O=G.teams[o]; if(!O||o===U||O.conf===G.teams[U].conf) continue;
+    if(L.some(q=>q!==x&&(q.h===o||q.a===o))) continue;   // he picked up another game that day
+    x.h=v.site==="away"?o:U; x.a=v.site==="away"?U:o; x.neutral=v.site==="neutral"?1:0; x.nc=1;
+  }
+}
+function ncWinP(o, site){ const U=G.teams[G.user], O=G.teams[o]; const edge=em(U.id)-em(o)+(site==="home"?homeEdge(U):site==="away"?-homeEdge(O):0); return normCdf(edge/SD_REG); }
+function ncGames(){ const U=G.user, L=[]; G.sched.forEach((day,d)=>day.forEach(x=>{ if(!x.conf&&(x.h===U||x.a===U)){ const o=x.h===U?x.a:x.h, site=x.neutral?"neutral":x.h===U?"home":"away"; L.push({i:String(x.id).split("-")[1], d, date:G.dates[d], o, site, p:ncWinP(o,site), mine:!!x.nc}); } })); return L; }
+function strengthRanks(){ const ids=Object.keys(G.teams).sort((a,b)=>em(b)-em(a)); const r={}; ids.forEach((id,k)=>r[id]=k+1); return r; }
+function ncOptions(i, site){
+  const U=G.teams[G.user], g=D.sched[+i]; if(!g) return [];
+  const d=g[0], L=G.sched[d]||[], x=L.find(q=>q.id===G.year+"-"+i); if(!x) return [];
+  const cur=x.h===U.id?x.a:x.h, R=strengthRanks();
+  return Object.values(G.teams).filter(T=>T.id!==U.id&&T.conf!==U.conf&&(T.id===cur||!L.some(q=>q.h===T.id||q.a===T.id))).map(T=>{
+    let why=null; if(site==="home"&&T.pres>U.pres+10) why="Won't come to your gym"; if(site==="neutral"&&!g[3]) why="Not a neutral-site date";
+    return {id:T.id, rk:R[T.id], pres:T.pres, p:ncWinP(T.id,site), cur:T.id===cur, why};
+  }).sort((a,b)=>a.rk-b.rk);
+}
+function ncSet(i, o, site){
+  if(!ncWindow()) return "You can set your non-conference schedule during the transfer portal.";
+  const U=G.teams[G.user], g=D.sched[+i]; if(!g) return "Unknown game.";
+  if(!["home","away","neutral"].includes(site)) return "Pick home, away or neutral.";
+  const opt=ncOptions(i, site).find(x=>x.id===o); if(!opt) return "That team already has a game that day."; if(opt.why) return opt.why+".";
+  if(!G.ncPlan||G.ncPlan.y!==G.year||G.ncPlan.t!==U.id) G.ncPlan={y:G.year, t:U.id, s:{}};
+  G.ncPlan.s[i]={o, site}; makeSchedule(); save();
+  return (site==="away"?"At ":"Vs ")+G.teams[o].loc+" on "+fmtD(G.dates[g[0]])+" is set. "+Math.round(ncWinP(o,site)*100)+"% chance to win right now.";
+}
+function ncReset(){ if(!ncWindow()) return "You can change it during the transfer portal."; G.ncPlan=null; makeSchedule(); save(); return "Back to the original schedule."; }
+function ncSummary(){ const L=ncGames(), R=strengthRanks(); const avg=L.length?L.reduce((a,x)=>a+R[x.o],0)/L.length:0; return {n:L.length, w:L.reduce((a,x)=>a+x.p,0), avgRk:Math.round(avg), home:L.filter(x=>x.site==="home").length}; }
+function fmtD(iso){ const m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]; return m[+iso.slice(5,7)-1]+" "+(+iso.slice(8,10)); }
 
 /* ---------- conference moves ----------
    A school that changed leagues drops its old league games from the real 2026-27 schedule and gets a new league slate:
@@ -1237,7 +1277,7 @@ function achCheck(){
 }
 function takeJob(tid){
   const old=G.user; G.user=tid; G.bud=Object.assign(budNew(),{pts:G.bud?G.bud.pts:25}); G.job.fired=0; G.job.sec=DF().sec0-10; G.job.offers=[]; G.board=[]; G.rot=null; gradeCache=null;
-  addNews("You left "+tn(old)+" and took the "+tn(tid)+" job."); setGoals(); save();
+  G.ncPlan=null; addNews("You left "+tn(old)+" and took the "+tn(tid)+" job."); setGoals(); save();
 }
 
 /* ---------- offseason ---------- */
@@ -1723,14 +1763,16 @@ async function gunz(b64){
   const ds=new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"));
   return await new Response(ds).text();
 }
+let lastData=null, loadErr="";
 function save(){
   if(!G) return;
+  try{ if(navigator.storage&&navigator.storage.persist&&!save._p){ save._p=1; navigator.storage.persist(); } }catch(e){}   // ask the browser not to clear the save when space runs low
   if(saving){ again=true; return saving; }
   saving=(async()=>{
     try{
       const json=JSON.stringify({G,SEED},(k,v)=>k[0]==="_"?undefined:v);
       const data= typeof CompressionStream!=="undefined" ? "gz:"+await gz(json) : json;
-      await idbSet(SAVE_KEY, data); G.saveErr=0; G.saveKB=Math.round(data.length/1024);
+      await idbSet(SAVE_KEY, data); G.saveErr=0; G.saveKB=Math.round(data.length/1024); G.savedAt=Date.now(); lastData=data;
     }catch(e){ if(G) G.saveErr=1; }
     saving=null; if(again){ again=false; return save(); }
   })();
@@ -1748,9 +1790,19 @@ async function load(){
   try{
     let s=await idbGet(SAVE_KEY); if(!s) return false;
     if(s.startsWith("gz:")) s=await gunz(s.slice(3));
-    const o=JSON.parse(s); if(!o.G||o.G.v!==VERSION) return false; G=o.G; SEED=o.SEED; gradeCache=null; migrate(); return true;
-  }catch(e){ return false; }
+    const o=JSON.parse(s); if(!o.G||o.G.v!==VERSION){ loadErr="old"; await idbSet("cbbgmBroken", s); return false; } G=o.G; SEED=o.SEED; gradeCache=null; migrate(); return true;
+  }catch(e){ loadErr="bad"; try{ const raw=await idbGet(SAVE_KEY); if(raw) await idbSet("cbbgmBroken", raw); }catch(_){} return false; }
 }
+/* save slots and save files: a slot is a copy in this browser, a file is a copy you keep (and can open in another browser or on another device) */
+async function packSave(){ const json=JSON.stringify({G,SEED},(k,v)=>k[0]==="_"?undefined:v); return typeof CompressionStream!=="undefined" ? "gz:"+await gz(json) : json; }
+async function unpack(s){ s=String(s||"").trim(); if(s.startsWith("gz:")) s=await gunz(s.slice(3)); const o=JSON.parse(s); if(!o.G||!o.G.teams||!o.G.user) throw new Error("not a CBB GM save"); if(o.G.v!==VERSION) throw new Error("save from another version"); return o; }
+function saveMeta(g){ const T=g.teams[g.user]; return {team:T.loc+" "+T.nick, sh:T.sh, year:g.year, phase:g.phase, rec:T.rec.w+"-"+T.rec.l, diff:g.diff, at:Date.now()}; }
+async function slotSave(n){ if(!G) return "No game to save."; await save(); const data=await packSave(); await idbSet("cbbgmSlot"+n, JSON.stringify({m:saveMeta(G), d:data})); return "Saved to slot "+n+"."; }
+async function slotInfo(){ const out=[]; for(let n=1;n<=3;n++){ try{ const v=await idbGet("cbbgmSlot"+n); out.push(v?JSON.parse(v).m:null); }catch(e){ out.push(null); } } return out; }
+async function slotLoad(n){ try{ const v=await idbGet("cbbgmSlot"+n); if(!v) return "Slot "+n+" is empty."; const o=await unpack(JSON.parse(v).d); G=o.G; SEED=o.SEED; gradeCache=null; emCache=null; migrate(); await save(); return ""; }catch(e){ return "Couldn't load slot "+n+": "+e.message+"."; } }
+async function exportSave(){ if(!G) return null; await save(); return {name:"cbb-gm-"+G.teams[G.user].sh.replace(/[^A-Za-z0-9]+/g,"-")+"-"+(G.year-1)+"-"+String(G.year).slice(2)+".cbbgm", data:await packSave()}; }
+async function importSave(text){ try{ const o=await unpack(text); G=o.G; SEED=o.SEED; gradeCache=null; emCache=null; migrate(); await save(); return ""; }catch(e){ return "That file didn't load: "+(e instanceof SyntaxError||/JSON|atob|base64|gzip|decod/i.test(e.message)?"it isn't a CBB GM save file":e.message)+"."; } }
+async function brokenSave(){ try{ return await idbGet("cbbgmBroken")||null; }catch(e){ return null; } }
 function reset(){ try{ idbSet(SAVE_KEY,""); localStorage.removeItem("cbbgmSave1"); localStorage.removeItem("cbbgmSave2"); }catch(e){} G=null; gradeCache=null; }
 /* saves live in IndexedDB (room for every box score); falls back to localStorage */
 function idb(){ return new Promise((res,rej)=>{ if(typeof indexedDB==="undefined") return rej(new Error("no idb")); const r=indexedDB.open("cbbgm",1); r.onupgradeneeded=()=>r.result.createObjectStore("s"); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); }
@@ -1758,7 +1810,7 @@ async function idbSet(k,v){ try{ const db=await idb(); await new Promise((res,re
 async function idbGet(k){ try{ const db=await idb(); const v=await new Promise((res,rej)=>{ const r=db.transaction("s").objectStore("s").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); if(v) return v; }catch(e){} try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function tune(curve,sd){ if(curve) EMC=curve; if(sd) SD_GAME=sd; emCache=null; }
 
-window.CBB = {get invite(){return G.invite||null;}, confThe, cap, RWD, RWD_GROUPS, rwdPts, confOptions, moveConf, moveWindow, nextSeason, MOVE_FEE, POWER, confMembers, conf0, nilBooks, raise, userOffersOut, returningPay, stars, recommend, awardRace, awardScore, redshirt, canRedshirt, userPostNext, postResult, declinePost, canDeclinePost, nitMatchups, crownMatchups, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
+window.CBB = {get loadErr(){return loadErr;}, slotSave, slotInfo, slotLoad, exportSave, importSave, brokenSave, ncWindow, ncGames, ncOptions, ncSet, ncReset, ncSummary, strengthRanks, get invite(){return G.invite||null;}, confThe, cap, RWD, RWD_GROUPS, rwdPts, confOptions, moveConf, moveWindow, nextSeason, MOVE_FEE, POWER, confMembers, conf0, nilBooks, raise, userOffersOut, returningPay, stars, recommend, awardRace, awardScore, redshirt, canRedshirt, userPostNext, postResult, declinePost, canDeclinePost, nitMatchups, crownMatchups, get G(){return G;}, projectField, phaseDate, DIFF, DF, setDiff, budgetOf, openSpots, playToNextGame, userHasNext, budBuy, BUD, budNew, ACH, homeEdge, setDepth, autoDepth, POS, leaveOdds, classRankings, portalVisit, promise, PDATES, MAXPROM, portalBid, portalBoard, bidLoad, schemeFit, pPlay, PPRI, PROUNDS, get prd(){return G.prd||0;}, dscore, NBA, confRound, homeFit, AT, A, DEV, PRI, INJ, RNAMES, RORDER, newGame, load, save, reset, advance, simDay, simWeek, act, portalOffer, release, takeJob, setRotation, rotation,
   power, poll, confStandings, teamRating, depth, space, nextSpace, payroll, money, tn, marketValue, playerValue, interestRank, userRoundReached, ORDER,
   appeal, needAt, em, grades, letter, stage, inList, dealbreakerFails, archetype, badges, classRank, tourneyOdds, winP, findRecruit, tune,
   setPractice:(p)=>{ G.practice=p; save(); }, setTac:(k,v)=>{ G.tac=Object.assign({},tacOf(G.teams[G.user])); G.tac[k]=v; save(); }, staffPlan:()=>{ G.tac=null; save(); }, tacOf, teamProfile, aiTactics:(T)=>aiTactics(T,G.tacTbl), planEdge, setAuto:(v)=>{ G.autoRec=v?1:0; assignSuitors(); save(); }};

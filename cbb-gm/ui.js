@@ -36,6 +36,34 @@ function jersey(T, num, away){
   <text x="60" y="96" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-style="italic" font-weight="800" font-size="52" fill="${numc}" stroke="${trim}" stroke-width="1.5">${esc(num)}</text></svg>`;
 }
 
+/* ---------- saving: autosave, 3 slots, save files ---------- */
+function download(name, text){ const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([text],{type:"application/octet-stream"})); a.download=name; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },500); }
+function pickFile(cb){ const i=document.createElement("input"); i.type="file"; i.accept=".cbbgm,.txt,.json"; i.onchange=()=>{ const f=i.files[0]; if(!f) return; const r=new FileReader(); r.onload=()=>cb(String(r.result)); r.readAsText(f); }; i.click(); }
+function whenStr(t){ if(!t) return "never"; const d=new Date(t); return d.toLocaleDateString([], {month:"short", day:"numeric"})+" "+d.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"}); }
+const PHASE_NM={pre:"Preseason",reg:"Regular season",ctour:"Conference tournaments",sel:"Selection Sunday",ncaa:"NCAA Tournament",post:"Season over",draft:"NBA Draft",portal:"Transfer portal"};
+async function fillSlots(box, inGame){
+  if(!box) return; const info=await C.slotInfo();
+  box.innerHTML=info.map((m,k)=>{ const n=k+1; return `<div class="row" style="align-items:center;gap:8px;margin:4px 0"><b class="small" style="width:52px">Slot ${n}</b><span class="small" style="flex:1">${m?esc(m.team)+" · "+(m.year-1)+"-"+String(m.year).slice(2)+" · "+esc(PHASE_NM[m.phase]||m.phase)+" · "+esc(m.rec)+' <span class="muted">saved '+whenStr(m.at)+"</span>":'<span class="muted">Empty</span>'}</span>${inGame?`<button class="b sm" data-ssave="${n}">Save here</button>`:""}${m?`<button class="b sm" data-sload="${n}">Load</button>`:""}</div>`; }).join("");
+  box.querySelectorAll("[data-ssave]").forEach(b=>b.onclick=async()=>{ const n=b.dataset.ssave; if(info[n-1]&&!confirm("Replace what's in slot "+n+"?")) return; toast(await C.slotSave(n)); fillSlots(box, inGame); });
+  box.querySelectorAll("[data-sload]").forEach(b=>b.onclick=async()=>{ const n=b.dataset.sload; if(inGame&&!confirm("Load slot "+n+"? Your current game is replaced, so save it to a slot or a file first if you want to keep it.")) return; const err=await C.slotLoad(n); if(err) return toast(err); tab="home"; render(); toast("Loaded slot "+n+"."); });
+}
+async function loadFile(inGame){ pickFile(async text=>{ if(inGame&&!confirm("Load this save file? Your current game is replaced.")) return; const err=await C.importSave(text); if(err) return toast(err); tab="home"; render(); toast("Save file loaded."); }); }
+function saveCard(g){
+  return `<div class="card" style="margin-top:14px"><div class="hd">Save</div>
+   <p class="small" style="margin:4px 0 8px">The game saves itself in this browser after everything you do. <b>Last saved ${whenStr(g.savedAt)}</b>${g.saveKB?" ("+g.saveKB+" KB)":""}. Browsers can clear site data (Safari does after 7 days without a visit), so download a save file now and then. A save file also moves your game to another browser or device.</p>
+   ${g.saveErr?'<div class="flag">Your browser would not save the game. Download a save file so you don\'t lose it.</div>':""}
+   <div class="row" style="gap:6px;margin-bottom:6px"><button class="b sm red" id="svNow">Save now</button><button class="b sm" id="svDl">Download save file</button><button class="b sm" id="svUp">Load save file</button><button class="b sm" id="newg">New game</button></div>
+   <div id="slots" class="small muted">Loading slots…</div></div>`;
+}
+function wireSave(){
+  if($("#svNow")) $("#svNow").onclick=async()=>{ await C.save(); toast(C.G.saveErr?"Couldn't save in this browser. Download a save file.":"Saved."); render(); };
+  if($("#svDl")) $("#svDl").onclick=async()=>{ const f=await C.exportSave(); if(f){ download(f.name, f.data); toast("Downloaded "+f.name+"."); } };
+  if($("#svUp")) $("#svUp").onclick=()=>loadFile(true);
+  fillSlots($("#slots"), true);
+}
+window.addEventListener("pagehide",()=>{ try{ if(C.G) C.save(); }catch(e){} });
+document.addEventListener("visibilitychange",()=>{ try{ if(document.visibilityState==="hidden"&&C.G) C.save(); }catch(e){} });
+
 /* ---------- start ---------- */
 async function boot(){
   if(await C.load()) render(); else pickScreen();
@@ -50,6 +78,10 @@ function pickScreen(){
   <p class="muted" style="max-width:760px;font-size:17px">Pick any of the 365 Division I programs. Rosters, coaches and 2026-27 stats are real (ESPN, pulled ${D.pulled}). Recruit the real 2027 class, spend your NIL budget, work the transfer portal and chase a title in the new 76-team NCAA Tournament.</p>
   <div class="row" style="margin:14px 0 6px;gap:6px" role="radiogroup" aria-label="Difficulty"><b class="small" style="margin-right:4px">Difficulty</b>${Object.entries(C.DIFF).map(([k,x])=>`<button class="b sm${pickDiff===k?" red":""}" role="radio" aria-checked="${pickDiff===k}" data-diff="${k}">${x.t}</button>`).join("")}</div>
   <p class="small muted" style="max-width:760px;margin:0 0 8px">${esc(C.DIFF[pickDiff].d)} Only your program changes. You can switch later on the Program tab.</p>
+  <div class="card" style="margin:14px 0;max-width:760px"><div class="hd">Continue a saved game</div>
+   ${C.loadErr?`<div class="flag">Your last save couldn't be opened${C.loadErr==="old"?" (it's from an older version of the game)":""}. It's still kept in this browser. <button class="b sm" id="brokenDl">Download it</button></div>`:""}
+   <div id="slots" class="small muted">Loading slots…</div>
+   <div class="row" style="gap:6px;margin-top:6px"><button class="b sm" id="svUp">Load save file</button></div></div>
   <div class="row" style="margin:14px 0">
     <select id="pc" aria-label="Conference"><option value="all">All conferences</option>${confs.map(([k,v])=>`<option value="${k}" ${k===pickConf?"selected":""}>${esc(v)}</option>`).join("")}</select>
     <input id="pq" placeholder="Search schools" value="${esc(pickQ)}" aria-label="Search schools">
@@ -61,6 +93,8 @@ function pickScreen(){
     <span><span class="nm">${esc(t.sh)}</span><br><span class="small muted">${esc(D.confs[t.conf])} · ${t.w}-${t.l} now · NIL ${C.money(t.nil)}${t.nilsrc==="est."?" est.":""} · Prestige ${t.pres}</span></span></button>`).join("")}</div>
   <div class="flag" style="margin-top:20px">About the data: NIL budgets come from CBS Sports' Oct 2026 spending tiers where a school was tiered, and are estimates everywhere else (marked "est."). Player ratings are Gar's Front Office ratings built from 2026-27 box scores and level of competition. Recruits are ESPN's 2027 top 100 with our own ratings. Prestige, facilities and coach ratings are our estimates.</div>`;
   $("#pc").onchange=e=>{pickConf=e.target.value;pickScreen();};
+  fillSlots($("#slots"), false); $("#svUp").onclick=()=>loadFile(false);
+  if($("#brokenDl")) $("#brokenDl").onclick=async()=>{ const b=await C.brokenSave(); if(b) download("cbb-gm-old-save.cbbgm", b); };
   $("#pcar").onchange=e=>{pickCareer=e.target.checked;pickScreen();};
   app.querySelectorAll("[data-diff]").forEach(b=>b.onclick=()=>{ pickDiff=b.dataset.diff; pickScreen(); });
   $("#pq").oninput=e=>{pickQ=e.target.value; const pos=e.target.selectionStart; pickScreen(); const q=$("#pq"); q.focus(); q.setSelectionRange(pos,pos);};
@@ -143,9 +177,9 @@ function home(){
    <h2>Last games</h2>${last.length?`<div class="tw"><table class="t">${last.map(x=>`<tr><td>${x.us>x.them?"<b>W</b>":"L"}</td><td>${x.home>0?"vs":x.home<0?"at":"N"} ${tlink(x.o)}</td><td class="n">${score(x.id,x.us,x.them)}</td><td class="muted small">${esc(x.tag)}</td></tr>`).join("")}</table></div>`:'<p class="muted">No games yet.</p>'}
    ${inj.length?`<h2>Injuries</h2><div class="tw"><table class="t">${inj.map(P=>`<tr><td>${plink(P)}</td><td>${esc(P.injType||"")}</td><td class="n">${P.inj>=60?"Season":P.inj+" g"}</td></tr>`).join("")}</table></div>`:""}
   </div><div><h2>News</h2><ul class="news">${g.news.slice(0,18).map(n=>`<li>${esc(n.s)}</li>`).join("")}</ul>
-   ${g.saveErr?'<div class="flag">Your browser would not save the game. It will reset if you leave.</div>':""}
-   <p class="small muted" style="margin-top:14px"><button class="b sm" id="newg">New game</button> Saved in this browser${g.saveKB?" ("+g.saveKB+" KB)":""}.</p></div></div>`;
-  $("#newg").onclick=()=>{ if(confirm("Start over? This deletes your save.")){ C.reset(); pickScreen(); } };
+   ${saveCard(g)}</div></div>`;
+  $("#newg").onclick=()=>{ if(confirm("Start over? This deletes the autosave. Games in save slots and save files are kept.")){ C.reset(); pickScreen(); } };
+  wireSave();
   V().querySelectorAll("[data-take]").forEach(b=>b.onclick=()=>{ if(confirm("Leave for "+G().teams[b.dataset.take].sh+"?")){ C.takeJob(b.dataset.take); render(); } });
   if($("#declB")) $("#declB").onclick=()=>{ if(!confirm("Decline the bid? The next team in line takes your place.")) return; const r=C.declinePost(); if(r) toast(r); render(); };
   V().querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{ tab=b.dataset.tab; sortKey=null; render(); });
@@ -253,13 +287,45 @@ function rotEditor(){
     C.setDepth(out, mn); document.querySelector(".modal").remove(); toast("Depth chart saved."); render(); };
   $("#dcAuto").onclick=()=>{ C.setDepth(null,{}); document.querySelector(".modal").remove(); toast("Back to the auto rotation."); render(); };
 }
+let ncSlot=null, ncSite="home", ncSort="rk", ncQ="";
+function ncCard(g,U){
+  if(!C.ncWindow()) return "";
+  const L=C.ncGames(), S=C.ncSummary(), R=C.strengthRanks(), pct=p=>Math.round(p*100)+"%";
+  let ed="";
+  if(ncSlot!=null){ const cur=L.find(x=>x.i===ncSlot); if(cur){
+    let O=C.ncOptions(ncSlot, ncSite); if(ncQ) O=O.filter(o=>(g.teams[o.id].loc+" "+g.teams[o.id].sh).toLowerCase().includes(ncQ.toLowerCase()));
+    O.sort(ncSort==="easy"?(a,b)=>b.p-a.p:ncSort==="even"?(a,b)=>Math.abs(a.p-0.5)-Math.abs(b.p-0.5):(a,b)=>a.rk-b.rk);
+    const neutralOK=cur.site==="neutral";
+    ed=`<div class="card" style="margin-top:10px;border-left:4px solid #D71920"><div class="hd">Change ${fmtDate(cur.date)}: now ${cur.site==="away"?"at":"vs"} ${esc(g.teams[cur.o].sh)}</div>
+    <div class="row" style="gap:6px;margin:6px 0;align-items:center"><b class="small">Site</b>${(neutralOK?["neutral"]:["home","away"]).map(k=>`<button class="b sm${ncSite===k?" red":""}" data-ncsite="${k}">${k==="home"?"Home":k==="away"?"Away":"Neutral"}</button>`).join("")}
+     <b class="small" style="margin-left:10px">Sort</b>${[["rk","Toughest"],["even","Closest to even"],["easy","Easiest"]].map(([k,v])=>`<button class="b sm${ncSort===k?" red":""}" data-ncsort="${k}">${v}</button>`).join("")}
+     <input id="ncq" placeholder="Search schools" value="${esc(ncQ)}" style="margin-left:10px"><button class="b sm" id="ncx">Close</button></div>
+    <div class="tw" style="max-height:420px"><table class="t"><thead><tr><th class="n">Rating rank</th><th>Team</th><th class="n">Prestige</th><th class="n">Your win chance</th><th></th></tr></thead><tbody>${O.slice(0,60).map(o=>`<tr><td class="n">${o.rk}</td><td>${chip(o.id)} ${esc(g.teams[o.id].sh)} <span class="small muted">${esc(D.confs[g.teams[o.id].conf])}</span></td><td class="n">${o.pres}</td><td class="n">${pct(o.p)}</td><td class="small">${o.cur?"Current":o.why?esc(o.why):`<button class="b sm red" data-ncpick="${o.id}">Schedule</button>`}</td></tr>`).join("")}</tbody></table></div>
+    <p class="small muted">Teams that already play that day aren't listed. Showing ${Math.min(60,O.length)} of ${O.length}.</p></div>`; } }
+  return `<div class="card" style="margin-bottom:14px"><div class="hd">Set your non-conference schedule</div>
+   <p class="small" style="margin:4px 0 8px">Until the transfer portal closes you can swap the opponent in any non-conference game. Dates stay the same. Anyone will host you, but a team will only come to your gym if its prestige is no more than 10 above yours. Tough games help your power rating when you win them, easy ones pad your record. Your AD's wins goal is set from this schedule when the portal closes, so a tougher slate means a lower target.</p>
+   <p class="small"><b>${S.n} games · ${S.home} at home · about ${S.w.toFixed(1)} expected wins · average opponent rating rank ${S.avgRk}</b></p>
+   <div class="tw"><table class="t"><thead><tr><th>Date</th><th>Opponent</th><th class="n">Rating rank</th><th class="n">Your win chance</th><th></th></tr></thead><tbody>${L.map(x=>`<tr${ncSlot===x.i?' style="background:var(--soft,#f6f6f6)"':""}><td>${fmtDate(x.date)}</td><td>${x.site==="neutral"?"vs (N)":x.site==="home"?"vs":"at"} ${chip(x.o)} ${esc(g.teams[x.o].sh)}${x.mine?' <span class="small muted">your pick</span>':""}</td><td class="n">${R[x.o]}</td><td class="n">${pct(x.p)}</td><td><button class="b sm" data-ncslot="${x.i}">Change</button></td></tr>`).join("")}</tbody></table></div>
+   <div class="row" style="margin-top:6px"><button class="b sm" id="ncreset">Back to the original schedule</button></div>
+   ${ed}</div>`;
+}
+function wireNC(){
+  V().querySelectorAll("[data-ncslot]").forEach(b=>b.onclick=()=>{ ncSlot=b.dataset.ncslot; const cur=C.ncGames().find(x=>x.i===ncSlot); ncSite=cur&&cur.site==="neutral"?"neutral":"home"; ncQ=""; render(); });
+  V().querySelectorAll("[data-ncsite]").forEach(b=>b.onclick=()=>{ ncSite=b.dataset.ncsite; render(); });
+  V().querySelectorAll("[data-ncsort]").forEach(b=>b.onclick=()=>{ ncSort=b.dataset.ncsort; render(); });
+  V().querySelectorAll("[data-ncpick]").forEach(b=>b.onclick=()=>{ toast(C.ncSet(ncSlot, b.dataset.ncpick, ncSite)); ncSlot=null; render(); });
+  if($("#ncx")) $("#ncx").onclick=()=>{ ncSlot=null; render(); };
+  if($("#ncreset")) $("#ncreset").onclick=()=>{ if(confirm("Undo all your non-conference changes?")){ toast(C.ncReset()); ncSlot=null; render(); } };
+  if($("#ncq")) $("#ncq").oninput=e=>{ ncQ=e.target.value; const pos=e.target.selectionStart; render(); const q=$("#ncq"); q.focus(); q.setSelectionRange(pos,pos); };
+}
 function sched(){
   const g=G(), U=g.teams[g.user];
   const rows=[]; g.sched.forEach((day,d)=>{ const x=day.find(q=>q.h===U.id||q.a===U.id); if(x) rows.push([d,x]); });
-  V().innerHTML=`<h2>${g.year-1}-${String(g.year).slice(2)} schedule</h2><p class="small muted">${g.year===2027?"The real 2026-27 schedule from ESPN (games against non-Division I schools are left out).":"Future schedules don't exist yet, so this season reuses the 2026-27 matchups with home and away flipped."} Click a result for the box score.</p>
+  V().innerHTML=ncCard(g,U)+`<h2>${g.year-1}-${String(g.year).slice(2)} schedule</h2><p class="small muted">${g.year===2027?"The real 2026-27 schedule from ESPN (games against non-Division I schools are left out).":"Future schedules don't exist yet, so this season reuses the 2026-27 matchups with home and away flipped."} Click a result for the box score.</p>
   <div class="tw"><table class="t"><thead><tr><th>Date</th><th>Opponent</th><th></th><th class="n">Result</th></tr></thead><tbody>${rows.map(([d,x])=>{ const home=x.h===U.id, o=home?x.a:x.h; const us=home?x.hs:x.as, th=home?x.as:x.hs;
     return `<tr><td>${fmtDate(g.dates[d])}</td><td>${x.neutral?"vs (N)":home?"vs":"at"} ${chip(o)} ${rank(o)}${tlink(o)} <span class="muted small">${G().teams[o].rec.w}-${G().teams[o].rec.l}</span></td><td class="small muted">${x.conf?"Conf":""}</td><td class="n">${x.done?score(x.id,us,th):""}</td></tr>`; }).join("")}
   ${(U.games||[]).filter(x=>x.y===g.year&&x.tag).map(x=>`<tr><td class="small muted">Postseason</td><td>${x.home>0?"vs":x.home<0?"at":"vs (N)"} ${chip(x.o)} ${tlink(x.o)}</td><td class="small muted">${esc(x.tag)}</td><td class="n">${score(x.id,x.us,x.them)}</td></tr>`).join("")}</tbody></table></div>`;
+  wireNC();
 }
 function rankings(){
   const g=G(); const top=C.poll(); const R=C.power();
@@ -614,6 +680,8 @@ function hist(){
   <p><b>Recommended recruits and NIL:</b> the Recommended list weighs your appeal against the other schools on his list, open minutes at his spot, how close he lives and what he wants most. NIL money is counted by season: raises come out of this season's money, and recruit offers come out of next season's, after returning players and commits. Every offer out counts until the recruit decides, so offers can't add up past the budget. Other schools follow the same limits.</p>
   <p><b>Program budget and rewards:</b> after each season the AD pays 15 points, plus 7 for each goal met, 4 for each NCAA round reached and prestige divided by 8 (Easy x1.3, Hard x0.8). Rewards pay the moment they happen: the No. 1 recruit +25, a top-5 recruit +16, top-10 +11, a 5-star +7, a 4-star +3, a gem +5, a top-25 class +4 to +18, draft picks by tier (top 5 +22, top 10 +16, lottery +12, first round +8, second round +4), national awards, league titles and achievements. Brand push adds 2 prestige, twice a season. These values are our design.</p>
   <p><b>Conference moves:</b> after the season, through the end of the transfer portal, you can join any league whose lowest member's prestige you match, for a 15-point exit fee. Leagues top out at 20 schools, the Ivy League doesn't add members, and a league can't drop below 7, the NCAA's minimum for an automatic bid in basketball (Bylaw 31.3.4.4). Your league schedule is rebuilt with as many league games as your new league plays, spread over its real conference window. Around the country, a power league with room adds a school in about one offseason in three, and a league left with fewer than 9 schools adds one from a weaker league. In 2024 alone, 13 schools joined the SEC, Big Ten, Big 12 and ACC. The NIL effect of a move and the realignment odds are our model.</p>
+  <p><b>Saving:</b> the game saves in this browser (IndexedDB) after every action and when you leave the page, and asks the browser to keep the data. Home has Save now, three save slots and save files you can download and load in any browser. Browsers can still clear site data (Safari does after 7 days without a visit), so a save file is the safe copy.</p>
+  <p><b>Non-conference schedule:</b> during the transfer portal you can swap the opponent in any non-conference game for the coming season on the Schedule tab. Dates stay the same, anyone will host you, and a team only visits your gym if its prestige is at most 10 above yours. That rule is our model of buy games, not a published one.</p>
   <p><b>NIT and College Basketball Crown:</b> the NIT follows the 2027 format the NCAA announced on Oct 1, 2026: 24 teams, the NCAA's First Four Out as No. 1 seeds, exempt bids for the top 10 conferences (two for the ACC and SEC), automatic bids for regular-season champions ranked in the top 125, at-large picks for the rest, campus sites through the March 30 semifinals and the title game April 4 at Detroit Mercy. The NCAA didn't give dates for the first three rounds, so the game uses the 2026 pattern (March 16-17, 20-21 and 23-24). Conference strength stands in for KenPom's league rankings and the game's power rating stands in for the NIT's averaged metrics. The College Basketball Crown (FOX Sports and AEG) runs April 1-4, 2027 in Las Vegas with eight teams: the top two non-NCAA teams from the Big Ten, Big 12 and Big East plus two wild cards, which the game takes from the ACC and SEC as in 2026. Real teams sometimes turn down these bids. In the game, only you can.</p>
   <p><b>Calendar:</b> 2026-27 game dates are ESPN's. Postseason dates follow the NCAA's 2027 schedule (Selection Sunday March 14, Opening Round March 16-17, Final Four April 3 and 5 in Detroit); later years use the same weekdays. The transfer portal runs on the NCAA's 15-day window that opens the day after the title game, with its three-day dead period.</p>
   <p><b>NBA GM link:</b> each simulated NBA Draft is saved in your browser, and NBA GM uses that class when its season reaches the same draft. 2027 uses the Gar's Scouting Report big board in both games.</p>
