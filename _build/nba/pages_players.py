@@ -6,9 +6,23 @@ POS=lambda p: p.get('npos') or p.get('pos') or '-'
 PN={'G':'Guard','F':'Forward','C':'Center','G-F':'Guard-forward','F-G':'Forward-guard','F-C':'Forward-center','C-F':'Center-forward'}
 # displayed ratings read out of the NBA GM game itself (facts/gm_ovr.json, refreshed with gm_ovr.py)
 RAT={K(n):v for n,v in facts('gm_ovr').items()}
-NOCOL={'','None','none'}
+CN={'UNC':'North Carolina','North Carolina State':'NC State','Louisiana State':'LSU','Southern California':'USC','Connecticut':'UConn','Brigham Young':'BYU','Southern Methodist':'SMU','Virginia Commonwealth':'VCU','Mississippi':'Ole Miss','Pitt':'Pittsburgh','Illinois-Urbana-Champaign':'Illinois','Arkansas-Little Rock':'Little Rock','California-Santa Barbara':'UC Santa Barbara','Miami (FL)':'Miami','Loyola-Maryland':'Loyola Maryland','Loyola (MD)':'Loyola Maryland','St. Joseph\'s (PA)':"Saint Joseph's",'St. Louis':'Saint Louis',"St. Mary's":"Saint Mary's",'Central Florida':'UCF','Lewis (IL)':'Lewis','University of the Pacific':'Pacific','Iona College':'Iona','Siena College':'Siena','Wagner College':'Wagner','Texas A&amp;M':'Texas A&M','University of California Riverside':'UC Riverside','Colorado-Colorado Springs':'UCCS'}
+def cn(x):
+    x=x.strip(); x=CN.get(x,x); x=re.sub(r'^University of ','',x); x=re.sub(r' University$','',x); return CN.get(x,x)
+HIST={K(n):v for n,v in facts('college_history').items()}
+def schools(p):
+    """Every college a player suited up for, oldest first."""
+    if p.get('colleges'): l=p['colleges'].replace('University of California, Riverside','University of California Riverside').split(', ')
+    elif p['k'] in HIST: l=HIST[p['k']]
+    else: l=[p['school']] if p.get('school') and cn(p['school']) in REAL else []
+    return list(dict.fromkeys(cn(x) for x in l if x.strip()))
+REAL=set()
+REAL={c for p in PL.values() if p.get('colleges') or p['k'] in HIST for c in schools(p)}|{'Eastern Kentucky','George Washington','South Florida','Pittsburgh','Kentucky','Miami'}
 def college(p):
-    s=p.get('school'); return s if s and s not in NOCOL else None
+    l=schools(p)
+    if l: return l[-1]
+    s=re.sub(r' \(.*\)$','',(p.get('school') or '').strip()); s={'Tarik Biberovic':'Fenerbahce','Karim Lopez':'New Zealand Breakers'}.get(p['name'],s); s={'Spain':'Real Madrid','Valencia, Spain':'Valencia','Serbia':'Mega Basket','Washington Wizards':'Perth Wildcats','NBA G League Ignite':'G League Ignite'}.get(s,s)
+    return s if s and s!='None' else None
 def country(p):
     c=p.get('country') or ''; return {'United States':'USA'}.get(c,c)
 def build():
@@ -47,11 +61,14 @@ def build():
     for path,f,h1,col,t,ds in (('colleges',college,'NBA players by college','College',"NBA Players by College 2026-27 | Gar's Front Office","Which colleges have the most NBA players in 2026-27, with salaries and names."),('countries',country,'NBA players by country','Country',"NBA Players by Country 2026-27 | Gar's Front Office","Every country with an NBA player in 2026-27, with names and salaries.")):
         begin(path); g=defaultdict(list)
         for p in PL.values():
-            v=f(p)
-            if v: g[v].append(p)
-        rows=[[esc(c),len(v),sum(sal(p) or 678882 for p in v),(f"{sum((p.get('gfo') or {}).get('war') or 0 for p in v):.1f}",sum((p.get('gfo') or {}).get('war') or 0 for p in v)),', '.join(pl(p['k']) for p in sorted(v,key=lambda p:-(sal(p) or 0)))] for c,v in sorted(g.items(),key=lambda x:(-len(x[1]),-sum(sal(p) or 0 for p in x[1])))]
-        body=tiles([(('Colleges' if path=='colleges' else 'Countries')+' represented',len(rows)),('Most players',rows[0][0],f'{rows[0][1]} players'),('Highest payroll',max(rows,key=lambda r:r[2])[0],mm(max(r[2] for r in rows)))])+re.sub(r'<td>(<a class="pn")',r'<td class="w">\1',table([(col,'h'),('Players','n'),('2026-27 pay','m'),('Wins added','n','82-game pace'),('Who','h')],rows,'cl',rank=True,search='Find a '+col.lower()+' or player'))
-        write(path,t,ds,body,h1=h1,kicker='Players',intro=('The last school each player attended.' if path=='colleges' else 'Where today’s NBA players were born.'),src='NBA.com and ESPN',pr=.4,stats=True)
+            for v in (schools(p) if path=='colleges' else [f(p)]):
+                if v: g[v].append(p)
+        rows=[[esc(c),len(v),', '.join(pl(p['k']) for p in sorted(v,key=lambda p:-(sal(p) or 0))),sum(sal(p) or 678882 for p in v),(f"{sum((p.get('gfo') or {}).get('war') or 0 for p in v):.1f}",sum((p.get('gfo') or {}).get('war') or 0 for p in v))] for c,v in sorted(g.items(),key=lambda x:(-len(x[1]),-sum(sal(p) or 0 for p in x[1])))]
+        body=tiles([(('Colleges' if path=='colleges' else 'Countries')+' represented',len(rows)),('Most players',rows[0][0],f'{rows[0][1]} players'),('Highest payroll',max(rows,key=lambda r:r[3])[0],mm(max(r[3] for r in rows)))])+re.sub(r'<td>(<a class="pn")',r'<td class="w">\1',table([(col,'h'),('Players','n'),('Who','h'),('2026-27 pay','m'),('Wins added','n','82-game pace')],rows,'cl',rank=True,search='Find a '+col.lower()+' or player'))
+        if path=='colleges':
+            n=[[pl(p['k']),tl(p['team']),esc(college(p) or '-'),esc(country(p) or '-'),sal(p) or 678882] for p in sorted((p for p in PL.values() if not schools(p)),key=lambda p:-(sal(p) or 0))]
+            body+=f'<div class="nsec"><h2>No college</h2></div><p class="nnote">{len(n)} players came straight from a pro club, the G League Ignite, Overtime Elite or high school.</p>'+table([('Player','h'),('Team','h'),('Came from','t'),('Country','t'),('2026-27','m')],n,'nc',search='Find a player or club')
+        write(path,t,ds,body,h1=h1,kicker='Players',intro=('Every player counts for every college he played for, so transfers show up more than once.' if path=='colleges' else 'Where today’s NBA players were born.'),src='NBA.com and ESPN',pr=.4,stats=True)
     begin('jerseys'); g=defaultdict(list)
     for p in PL.values():
         if p.get('num'): g[p['num']].append(p)
@@ -96,7 +113,7 @@ def player(p,srank,prank,lost,inj):
     if dd: o+='<p class="nnote">'+' '.join(f'{TNAME(x["team"])} still carries {money(x["y"][0][1])} for him this season.' for x in dd)+'</p>'
     if c: o+=f'<p class="nnote">Model price on the open market in 2027: <b>{mm(p["prj"]["price"])}</b> a year.{(" His production this season is worth "+mm(g["worth"])+" at the going rate, "+mm(abs(g["sur"]))+(" more" if g["sur"]>=0 else " less")+" than he is paid.") if g and "worth" in g and g["min"]>=200 else ""} <a href="{CUR.nba("contracts/value/")}">How values work</a>.</p>'
     o+='</section><section><div class="nsec"><h2>Profile</h2></div><dl class="dl">'
-    dr=p.get('draft'); fx=[('Team',tn(a)),('Position',pos),('Born',(dfmt(p['dob']) if p.get('dob') else '')+(f"<br>{esc(p['born'])}{', '+esc(country(p)) if country(p) and country(p)!='USA' else ''}" if p.get('born') else '')),('College',esc(college(p) or '')),('Drafted',(f'<a href="{CUR.nba("draft/" if dr[0]==2026 else f"draft/history/{dr[0]}/")}">{dr[0]}</a>, round {dr[1]}, No. {dr[2]}' if dr else 'Undrafted')),('Experience',('Rookie' if not p.get('exp') else f"{p['exp']} years")),('Joined team',esc(p.get('acq') or '')),('NBA GM overall',RAT.get(p['k'],'')),('Injury absences',f"{lost[p['k']][2]} game{'s' if lost[p['k']][2]!=1 else ''} this season" if p['k'] in lost else '')]
+    dr=p.get('draft'); fx=[('Team',tn(a)),('Position',pos),('Born',(dfmt(p['dob']) if p.get('dob') else '')+(f"<br>{esc(p['born'])}{', '+esc(country(p)) if country(p) and country(p)!='USA' else ''}" if p.get('born') else '')),('College' if len(schools(p))<2 else 'Colleges',esc(', '.join(schools(p)))),('Before the NBA','' if schools(p) else esc(college(p) or '')),('Drafted',(f'<a href="{CUR.nba("draft/" if dr[0]==2026 else f"draft/history/{dr[0]}/")}">{dr[0]}</a>, round {dr[1]}, No. {dr[2]}' if dr else 'Undrafted')),('Experience',('Rookie' if not p.get('exp') else f"{p['exp']} years")),('Joined team',esc(p.get('acq') or '')),('NBA GM overall',RAT.get(p['k'],'')),('Injury absences',f"{lost[p['k']][2]} game{'s' if lost[p['k']][2]!=1 else ''} this season" if p['k'] in lost else '')]
     o+=''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k,v in fx if v not in('',None))+'</dl>'
     if p.get('aw'):
         w=Counter(x[0] for x in p['aw']); o+='<h3>Honors</h3><p style="font-size:14.5px;margin:0">'+'<br>'.join(f"{n}x {k}" if n>1 else f"{k} ({[x[1] for x in p['aw'] if x[0]==k][0]})" for k,n in sorted(w.items(),key=lambda x:({'MVP':0,'Finals MVP':1,'All-NBA 1st Team':2,'All-NBA 2nd Team':3,'All-NBA 3rd Team':4,'All-Star':5}.get(x[0],9),-x[1])))+'</p>'

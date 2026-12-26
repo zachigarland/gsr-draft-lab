@@ -1,7 +1,7 @@
 """Page builder helpers for the /nba/ section."""
 import json,os,re,html,shutil
 from common import *
-V='20261226c'
+V='20261226d'
 SITE='https://zachigarland.github.io/gsr-draft-lab/'
 OUT=ROOT+'/nba/'
 DB=json.load(open(W+'/nba_db.json')); LG=json.load(open(W+'/nba_league.json')); PL=DB['players']; DEAD=DB['dead']; TM=LG['teams']

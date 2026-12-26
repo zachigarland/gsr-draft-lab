@@ -7,11 +7,18 @@ import numpy as np
 from pages_players import RAT
 _x=[(p['gfo']['r'],RAT[p['k']]) for p in PL.values() if p.get('gfo') and p['gfo'].get('r') is not None and p['gfo']['min']>=350 and p['k'] in RAT]
 _a,_b=np.polyfit(*zip(*_x),1)
+POT=facts('gm_pot'); POT={K(n):v for n,v in POT.items()}
+def lott(p): d=p.get('draft'); return bool(d and d[0]>=2025 and d[2] and d[2]<=14)
 def score(p):
-    """Expansion draft order: how good he is (70% NBA GM overall, 30% GFO rating), then his salary against his model price, then age."""
+    """Expansion draft order: how good he is (70% NBA GM overall, 30% GFO rating), room to grow through age 24, then salary against model price and age."""
     o=RAT.get(p['k'],70); g=p.get('gfo') or {}; q=o if g.get('r') is None or g['min']<350 else .7*o+.3*(_a*g['r']+_b)
     y=[z[1] for z in p['c']['y'][:4]]; sv=(p['prj']['price']-sum(y)/len(y))/1e6; ag=p.get('age') or 26
-    return round(float(q+max(-6,min(4,sv*.2))+(2 if ag<=22 else 1 if ag<=24 else -1 if ag in(33,34) else -3 if ag>=35 else 0)),1),round(float(q),1),round(float(sv),1)
+    up=.5*max(0,POT.get(p['k'],o)-o) if ag<=24 else 0
+    return round(float(q+up+max(-6,min(4,sv*.2))+(-1 if ag in(33,34) else -3 if ag>=35 else 0)),1),round(float(q),1),round(float(sv),1)
+def keep(p):
+    """What a team protects: talent and upside first, salary counts half as much, and a lottery pick from the last two drafts is never left open."""
+    o=RAT.get(p['k'],70); _,q,sv=score(p); ag=p.get('age') or 26
+    return round(q+(.6*max(0,POT.get(p['k'],o)-o) if ag<=24 else 0)+max(-3,min(2,sv*.1))+(-1 if ag in(33,34) else -3 if ag>=35 else 0)+(100 if lott(p) else 0),1)
 MIN28=[1448623,2331341,2613333,2707334,2801331,3036326,3271326,3506321,3741321,3759945,4135942]
 MAXY=lambda p: [41240250,49488300,57736350][0 if (p.get('exp') or 0)<7 else 1 if (p.get('exp') or 0)<10 else 2]
 def data():
@@ -28,7 +35,7 @@ def data():
     for p in sorted(PL.values(),key=lambda p:-(sal(p) or 0)):
         c=p.get('c'); d={'s':p['slug'],'n':p['name'],'t':p['team'],'p':POS(p),'a':p.get('age'),'x':p.get('exp') or 0,'g':(p.get('gfo') or {}).get('r'),'w':p['prj']['war'],'pr':p['prj']['price'],'v':(p.get('gfo') or {}).get('sur'),'av':p['prj']['av']}
         d['ov']=RAT.get(p['k'])
-        if p.get('c'): d['kp'],d['q'],d['sv']=score(p)
+        if p.get('c'): d['kp'],d['q'],d['sv']=score(p); d['pt']=POT.get(p['k']); d['pv']=keep(p)
         if c:
             d['y']=[[z[0],z[1],z[2]] if z[2] else [z[0],z[1]] for z in c['y']]; d['fa']=c['fa']
             if c.get('kick'): d['k']=float(re.sub(r'[^\d.]','',c['kick']) or 0)
