@@ -494,16 +494,24 @@ function findTradesForTarget(targetUid){
     getOptions.forEach(getP=>{
       if(salaryMatchReasons(salA, giveP, getP).length || salaryMatchReasons(salB, getP, giveP).length) return;
       const std = a => a.filter(p=>!p.two_way).length;
-      if(standardCount(teamA) - std(giveP) + std(getP) > 15 || standardCount(teamB) - std(getP) + std(giveP) > 15) return;
+      if(standardCount(teamA) - std(giveP) + std(getP) > rosterCap() || standardCount(teamB) - std(getP) + std(giveP) > rosterCap()) return;
       const cpuRatio = cpuDealRatio(teamB, giveP, giveK, getP, []);
       if(cpuRatio < tradeAcceptMin()) return;
       const give = sideValue(giveP, giveK, teamA), get = sideValue(getP, [], teamA);
       out.push({teamB, giveP, giveK, getP, getK:[], cost:give, gradeA:{ratio:give>0.05?get/give:2, label:tradeGradeLabel(give>0.05?get/give:2)}, gradeB:{ratio:cpuRatio, label:tradeGradeLabel(cpuRatio)}});
     });
   });
+  return pickFinderResults(out);
+}
+// cheapest deals first, plus a couple that cost you more than they should, marked as overpays
+function pickFinderResults(out){
   out.sort((a,b)=>a.cost-b.cost);
-  const seen = new Set(), res = [];
-  out.forEach(r=>{ const k = r.giveP.map(p=>p.uid).sort().join()+'|'+r.giveK.map(k=>k.id).sort().join()+'|'+r.getP.length; if(!seen.has(k) && res.length<8){ seen.add(k); res.push(r); } });
+  const seen = new Set(), uniq = [];
+  out.forEach(r=>{ const k = r.giveP.map(p=>p.uid).sort().join()+'|'+r.giveK.map(k=>k.id).sort().join()+'|'+r.getP.length; if(!seen.has(k)){ seen.add(k); uniq.push(r); } });
+  uniq.forEach(r=>{ if(r.gradeA.ratio < 0.8) r.overpay = true; });
+  const res = uniq.slice(0, 6), rest = uniq.slice(6);
+  rest.filter(r=>r.gradeA.ratio < 0.9).slice(-2).forEach(r=>{ r.overpay = true; res.push(r); });
+  if(res.length < 8) rest.filter(r=>!res.includes(r)).slice(0, 8-res.length).forEach(r=>{ if(r.gradeA.ratio < 0.9) r.overpay = true; res.push(r); });
   return res;
 }
 function tfCard(r){
@@ -515,7 +523,7 @@ function tfCard(r){
   return `<div class="card"><h3 class="flexrow" style="gap:8px">${teamCrest(r.teamB,26)} ${info.city} ${info.name}</h3>
     <p>You send: <b>${send}</b> <span class="muted small">(${fmtM(sum(r.giveP,p=>p.salary))})</span></p>
     <p>You receive: <b>${get}</b> <span class="muted small">(${fmtM(sum(r.getP,p=>p.salary))})</span></p>
-    <p class="small">Your grade: <b>${r.gradeA.label}</b> · ${info.abbr}'s grade: <b>${r.gradeB.label}</b></p>
+    <p class="small">Your grade: <b>${r.gradeA.label}</b> · ${info.abbr}'s grade: <b>${r.gradeB.label}</b>${r.overpay ? ' <span class="badge" style="color:var(--gm-bad);border-color:var(--gm-bad)">OVERPAY</span>' : ''}</p>
     <button class="primary" data-tfload='${cfg}'>Open in Trade Machine</button></div>`;
 }
 function targetFinderCard(){

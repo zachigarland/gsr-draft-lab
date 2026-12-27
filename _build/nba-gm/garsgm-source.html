@@ -1928,7 +1928,7 @@ function cpuOfferTradeToUserTick(){
   if(STATE.tradeOffers.length >= USER_OFFER_MAX_PENDING) return;
   const isDeadlineDay = STATE.day === USER_OFFER_DEADLINE_DAY;
   const progress = (STATE.day - USER_OFFER_WINDOW_START) / (USER_OFFER_DEADLINE_DAY - USER_OFFER_WINDOW_START);
-  const baseChance = 0.015 + progress*0.05; // ramps up toward the deadline, like a real GM-mode inbox
+  const baseChance = 0.06 + progress*0.12; // ramps up toward the deadline, like a real GM-mode inbox
   if(!isDeadlineDay && Math.random() >= baseChance) return;
   // try a sweetened comeback on a previously-declined offer first, before shopping for a fresh one
   if(STATE.declinedOffers && STATE.declinedOffers.length && Math.random()<SWEETEN_CHANCE){
@@ -3553,7 +3553,7 @@ function renderTradeFinder(){
       <p>You send: <b>${sendList}</b> <span class="muted small">(${fmtM(sum(r.giveP,p=>p.salary))})</span></p>
       <p>You receive: <b>${getList}</b> <span class="muted small">(${fmtM(sum(r.getP,p=>p.salary))})</span></p>
       <p class="small">Your grade: <b class="ratingbar rt-${gradeColor(r.gradeA.ratio)}">${r.gradeA.label}</b>
-        &nbsp;·&nbsp; ${info.abbr}'s grade: <b class="ratingbar rt-${gradeColor(r.gradeB.ratio)}">${r.gradeB.label}</b></p>
+        &nbsp;·&nbsp; ${info.abbr}'s grade: <b class="ratingbar rt-${gradeColor(r.gradeB.ratio)}">${r.gradeB.label}</b>${r.overpay ? ' <span class="badge" style="color:var(--gm-bad);border-color:var(--gm-bad)" title="Not in your favor, shown so you can see what it would take">OVERPAY</span>' : ''}</p>
       <button class="primary" data-tfload='${cfg}'>Open in Trade Machine</button>
     </div>`;
   }

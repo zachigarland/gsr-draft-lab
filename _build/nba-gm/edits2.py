@@ -494,7 +494,7 @@ rep("""/* ---------- BOOT ---------- */""", (HERE / "league.js").read_text() + "
 rep("""  const shuffled = cpuTeams.slice().sort(()=>Math.random()-0.5);
   for(const cpuTeam of shuffled){
     const deal = buildCpuOfferForUser(cpuTeam);""", """  const shuffled = cpuTeams.slice().sort(()=>Math.random()-0.5);
-  for(const cpuTeam of shuffled.slice(0, 6)){   // a handful of teams shop you each time, not all 29
+  for(const cpuTeam of shuffled.slice(0, 10)){   // a handful of teams shop you each time, not all 29
     const deal = buildCpuOfferForUser(cpuTeam);""")
 
 # ---------- Dec 20 pass 4 ----------
@@ -574,7 +574,7 @@ rep("""      ${playerAvatar(p,20)} ${p.name} <span class="muted small">${p.pos} 
 _i = doc.index("""    ${(()=>{ const tags = playerScoutingTags(p); if(!tags.length) return ''; return `<div class="muted small" style="margin-top:10px">Scouting tags</div>""")
 _j = doc.index("})()}", _i) + len("})()}")
 doc = doc[:_i] + doc[_j:]
-rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + (HERE / "league10.js").read_text() + (HERE / "league11.js").read_text() + (HERE / "league12.js").read_text() + (HERE / "league13.js").read_text() + (HERE / "league14.js").read_text() + """
+rep("""/* ---------- BOOT ---------- */""", (HERE / "league2.js").read_text() + (HERE / "league3.js").read_text() + (HERE / "league4.js").read_text() + (HERE / "league5.js").read_text() + (HERE / "league6.js").read_text() + (HERE / "league7.js").read_text() + (HERE / "league8.js").read_text() + (HERE / "league9.js").read_text() + (HERE / "league10.js").read_text() + (HERE / "league11.js").read_text() + (HERE / "league12.js").read_text() + (HERE / "league13.js").read_text() + (HERE / "league14.js").read_text() + (HERE / "league15.js").read_text() + """
 /* ---------- BOOT ---------- */""")
 # after year one, stacked teams stop running away: margins past 8 points count half (keeps wins near the real 15-68 range)
 rep("""  const margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR + homeCourt;""", """  let margin = (H.ovr - A.ovr)*TEAM_PTS_PER_OVR;

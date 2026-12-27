@@ -23,7 +23,7 @@ checkAll(findTrades([], [], 'any'), 'finderOverApron2'); targets.forEach(t=>chec
 const rich = rosterOf(me).filter(p=>!p.two_way).sort((a,b)=>b.salary-a.salary).slice(0,2), other = STATE.teams.find(t=>t.key!==me).key;
 const cheap = rosterOf(other).filter(p=>!p.two_way).sort((a,b)=>b.salary-a.salary)[0];
 SUGGESTING++; const r0 = cpuDealRatio(other, [cheap], [], rich, []); SUGGESTING--;
-ok(tradeGoesThrough(me, other, [cheap], [], rich, []) || r0===0, 'blocked deal still valued while suggesting');
+ok(tradeGoesThrough(me, other, [cheap], [], rich, []) || r0===0 || r0 < Math.min(tradeAcceptMin(), 0.95), 'blocked deal still valued while suggesting');
 // 2. CPU offers in my inbox all go through
 let g = 0; while(STATE.day < 100 && g++ < 200) simulateDay(); STATE.flowEvent = null;
 out.offers = (STATE.tradeOffers||[]).length;

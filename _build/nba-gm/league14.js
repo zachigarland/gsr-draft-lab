@@ -14,7 +14,7 @@ function tradeGoesThrough(tA, tB, outA, outAK, outB, outBK){
   if([...outA, ...outB].some(p=>!p || recentlySigned(p))) return false;
   if(!tradeLegality(tA, outA, outB).legal || !tradeLegality(tB, outB, outA).legal) return false;
   const std = a => a.filter(p=>!p.two_way).length;
-  if(standardCount(tA) - std(outA) + std(outB) > 15 || standardCount(tB) - std(outB) + std(outA) > 15) return false;
+  if(standardCount(tA) - std(outA) + std(outB) > rosterCap() || standardCount(tB) - std(outB) + std(outA) > rosterCap()) return false;
   if([...outAK, ...outBK].some(pk=>!pk || pk.frozen)) return false;
   if(stepienBreaks(tA, outAK.map(p=>p.id), outBK) || stepienBreaks(tB, outBK.map(p=>p.id), outAK)) return false;
   return true;

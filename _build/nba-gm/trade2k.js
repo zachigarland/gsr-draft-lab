@@ -194,17 +194,17 @@ function findTrades(offerUids, offerPickIds, needFilter){
       ...teamAObj.picks.filter(pk=>!must.some(a=>a.item===pk)).slice(0,3).map(pk=>({type:'pick',item:pk}))] : [];
   const offerCombos = picked ? [must, ...extras.map(e=>[...must, e])] : assetCombos(offerAssets, 2);
   const salA = teamSalaryTotal(teamA);
-  const results = [];
+  const results = [], fallbacks = [];
   TEAMS.filter(t=>t.key!==teamA).forEach(t=>{
     const teamB = t.key, teamBObj = STATE.teams.find(x=>x.key===teamB), ctxB = tradeContext(teamB);
     let incomingPlayers = tradeablePoolFor(teamB);
-    let incomingPicks = tradeablePicks(teamBObj).sort((a,b)=>pickTradeValue(b)-pickTradeValue(a)).slice(0,3);
+    let incomingPicks = tradeablePicks(teamBObj).sort((a,b)=>pickTradeValue(b)-pickTradeValue(a)).slice(0, needFilter==='picks' ? 5 : 3);
     if(needFilter==='picks') incomingPlayers = [];
     else if(needFilter && needFilter!=='any'){ incomingPlayers = incomingPlayers.filter(p=>p.pos===needFilter); incomingPicks = []; }
     const incomingAssets = [...incomingPlayers.map(p=>({type:'player',item:p})), ...incomingPicks.map(pk=>({type:'pick',item:pk}))];
     if(!incomingAssets.length) return;
     const incomingCombos = assetCombos(incomingAssets, 2);
-    let best = null;
+    let best = null, worse = null;
     offerCombos.forEach(giveCombo=>{
       const giveP = giveCombo.filter(a=>a.type==='player').map(a=>a.item), giveK = giveCombo.filter(a=>a.type==='pick').map(a=>a.item);
       incomingCombos.forEach(getCombo=>{
@@ -215,7 +215,11 @@ function findTrades(offerUids, offerPickIds, needFilter){
         if(cpuRatio < CPU_TRADE_ACCEPT_MIN) return;           // they say no
         const youGet = sideValue(getP, getK, teamA), youGive = sideValue(giveP, giveK, teamA);
         const userRatio = youGive>0.05 ? youGet/youGive : 2;
-        if(userRatio < 0.8) return;                            // not worth showing you
+        if(userRatio < 0.8){                                   // not in your favor: keep the closest one as a fallback
+          if(userRatio >= 0.45 && (!worse || userRatio > worse.gradeA.ratio)) worse = {teamB, giveP, giveK, getP, getK, valueA:youGive, valueB:youGet, overpay:true,
+            gradeA:{ratio:userRatio, label:tradeGradeLabel(userRatio)}, gradeB:{ratio:cpuRatio, label:tradeGradeLabel(cpuRatio)}, score:userRatio-1};
+          return;
+        }
         const score = userRatio - Math.max(0, cpuRatio-1.6)*0.2;
         if(!best || score>best.score){
           best = {teamB, giveP, giveK, getP, getK, valueA:youGive, valueB:youGet,
@@ -223,8 +227,9 @@ function findTrades(offerUids, offerPickIds, needFilter){
         }
       });
     });
-    if(best) results.push(best);
+    if(best) results.push(best); else if(worse) fallbacks.push(worse);
   });
   results.sort((a,b)=>b.score-a.score);
-  return results.slice(0,15);
+  fallbacks.sort((a,b)=>b.score-a.score);
+  return [...results.slice(0,13), ...fallbacks.slice(0, results.length ? 2 : 4)].slice(0, 15);
 }
