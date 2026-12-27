@@ -18,7 +18,7 @@ FIX = {
   "why": "Suigo is one of my biggest gaps above the outlets. They mostly have him in the 20s. I'm betting on the size and the skill: a 7-3, 289-pound center with touch, passing and a three-point shot is rare. The concern is real, though. His production drops a lot against the best teams on Villanova's schedule, and that's what he has to fix to stay here."
  },
  "Nasir Meyer": {
-  "why": "Meyer is a 6-7 sophomore who scores, rebounds and makes plays, and few wings his age fill the box score like this. Sam Vecenie has him 61st, and Owen Jury is far higher. I moved him up into Tier D this week."
+  "why": "Meyer is a 6-7 sophomore who scores, rebounds and makes plays, and few wings his age fill the box score like this. Sam Vecenie has him 61st, and Owen Jury is far higher. I moved him up to the top of Tier D this week."
  },
  "Darius Ratliff": {
   "why": "Ratliff is a 7-footer who blocks shots and has made threes off USC's bench. The TPM consensus has him 103rd, and FanSided had him 41st in early December. His production drops against good teams, and he needs strength, but he's a 7-footer, so he's in Tier D for me."
@@ -124,5 +124,8 @@ FIX = {
  },
  "Somto Cyril": {
   "why": "Cyril is an athletic rim protector with a 7-7 wingspan, and B/R has him 60th. I'm lower because he rarely passes, plays limited minutes and gets in foul trouble."
+ },
+ "Davis Fogle": {
+  "why": "Fogle has first-round tools. B/R has him 35th and NBA Draft Room has him 20th. I'm at 94 because his efficiency has dropped hard as Gonzaga's main option, especially against good teams. The passing and the defense are real."
  }
 }
