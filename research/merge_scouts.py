@@ -24,5 +24,12 @@ for k,v in sz['board'].items(): P['Jakub Szumert'][k]=v
 for k,v in sz['report'].items():
     R['Jakub Szumert'][k]=v
     if k in V['Jakub Szumert']: V['Jakub Szumert'][k]=v
+# keep "I'm at N" in each why line equal to the player's current rank (moves happen often)
+import re as _re
+_rk={p['name']:p['rank'] for p in b}
+for _n,_r in R.items():
+    if _n in _rk and isinstance(_r.get('why'),str):
+        _r['why']=_re.sub(r"I'm at \d+\b",f"I'm at {_rk[_n]}",_r['why'])
+        if _n in V and isinstance(V[_n].get('why'),str): V[_n]['why']=_r['why']
 json.dump(b,open(W+'board_current.json','w'),indent=0); json.dump(R,open(W+'reports_all.json','w'),indent=1,ensure_ascii=False); json.dump(V,open(W+'research/reports_v2.json','w'),indent=1,ensure_ascii=False)
 print('scouts for',len(S),'players; field fixes for',len(FIX))

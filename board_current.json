@@ -10,9 +10,7 @@
   "wt": "180",
   "age": 18.9,
   "espn": 2,
-  "br": 2,
   "cbs": 2,
-  "ndr": 1,
   "note": "Starting-caliber off-ball SG. Knockdown shooter (50.6% from three as a senior), relentless offensive rebounder, and a plus athlete who finishes above the rim. Led Team USA U18 in rebounding. CBS (Sept 2026): 'Coleman has no off switch.' An excellent offensive rebounder who adds takeaways to a defense that usually lacks them.",
   "swing": "Can he keep the high-volume three-point shooting against Big Ten length now that Mirkovic is back and the touches spread out?",
   "boom": "Jamal Murray",
@@ -38,7 +36,6 @@
    "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 2,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -63,6 +60,9 @@
   "sv": 2,
   "tpm": 5,
   "ret": false,
+  "br": 2,
+  "tk": 2,
+  "ndr": 1,
   "adv": {
    "g": 11,
    "mp": 27.1,
@@ -178,9 +178,7 @@
   "wt": "200",
   "age": 19.6,
   "espn": 4,
-  "br": 3,
   "cbs": 3,
-  "ndr": 2,
   "note": "Physical two-way combo guard. Rebounds, defends multiple spots, fills the box score. Highest floor among freshmen. CBS compares his mature approach to Brayden Burries. Will take tough defensive assignments and rebound hard.",
   "swing": "Jumper. CBS and B/R both say the shot is the question. He can still go top five as a secondary option because of the defense, rebounding and athleticism.",
   "boom": "Dwyane Wade",
@@ -209,7 +207,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 3,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -234,6 +231,9 @@
   "sv": 3,
   "tpm": 2,
   "ret": false,
+  "br": 3,
+  "tk": 3,
+  "ndr": 2,
   "adv": {
    "g": 13,
    "mp": 29.1,
@@ -353,9 +353,7 @@
   "wt": "230",
   "age": 19.7,
   "espn": 1,
-  "br": 1,
   "cbs": 1,
-  "ndr": 3,
   "note": "Point forward with a strong frame. Gets to the paint on his own, elite in transition, real vision on the move. CBS (Sept 2026): Bill Self believes he has the best player in the country. A 6-8, 230 jumbo guard who can pass, dribble, shoot, rebound and defend.",
   "swing": "Maturity and efficiency. CBS says he has to prove he is ready to be a face-of-the-franchise player. B/R flags decision-making and scoring efficiency.",
   "boom": "Jalen Johnson",
@@ -379,7 +377,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 1,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -404,6 +401,9 @@
   "sv": 1,
   "tpm": 1,
   "ret": false,
+  "br": 1,
+  "tk": 1,
+  "ndr": 3,
   "adv": {
    "g": 10,
    "mp": 26.7,
@@ -523,9 +523,7 @@
   "wt": "",
   "age": 20.8,
   "espn": 7,
-  "br": 8,
   "cbs": 7,
-  "ndr": 8,
   "note": "Versatile, tough defender. Breakout candidate with more usage.",
   "swing": "Lack of creation and low three-point volume cap the upside.",
   "boom": "Deni Avdija",
@@ -545,7 +543,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 7,
   "ts": 0.575,
   "usg": 17.6,
   "bpm": 9.3,
@@ -571,6 +568,9 @@
   "tpm": 13,
   "ret": false,
   "inj": "Sprained right foot (Dec 12), missed the last two games",
+  "br": 9,
+  "tk": 8,
+  "ndr": 8,
   "adv": {
    "g": 10,
    "mp": 33.4,
@@ -690,9 +690,7 @@
   "wt": "260",
   "age": 22.6,
   "espn": 6,
-  "br": 6,
   "cbs": 6,
-  "ndr": 9,
   "note": "Rock solid center. Rebounds, anchors the paint, efficient finisher, good free-throw shooter for a big. Very safe.",
   "swing": "Not a run-and-jump athlete. Ceiling is a starting-caliber backup big.",
   "boom": "Walker Kessler",
@@ -711,7 +709,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 9,
   "ts": 0.638,
   "usg": 17.9,
   "bpm": 10.9,
@@ -736,6 +733,9 @@
   "sv": 5,
   "tpm": 7,
   "ret": false,
+  "br": 4,
+  "tk": 7,
+  "ndr": 9,
   "adv": {
    "g": 13,
    "mp": 28.8,
@@ -847,9 +847,7 @@
   "wt": "200",
   "age": 20.3,
   "espn": 9,
-  "br": 5,
   "cbs": 12,
-  "ndr": 7,
   "note": "Size, handle, and shot creation pass the NBA eye test.",
   "swing": "Translation audit: poor three-point shooting as a guard and bad shot selection. Downgraded until the efficiency shows up.",
   "boom": "Zach LaVine",
@@ -867,7 +865,6 @@
    "https://www.thedailyhoosier.com/big-ten-mens-basketball-2026-27-outlooks-usc",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 10,
   "ts": 0.453,
   "usg": 31.5,
   "bpm": 0.9,
@@ -893,6 +890,9 @@
   "tpm": 24,
   "ret": false,
   "inj": "Shoulder injury, missed the Dec 22 game against Western Michigan. Musselman isn't sure when he'll be back.",
+  "br": 7,
+  "tk": 10,
+  "ndr": 7,
   "adv": {
    "g": 13,
    "mp": 31.5,
@@ -1016,9 +1016,7 @@
   "wt": "190",
   "age": 18.9,
   "espn": 33,
-  "br": 27,
   "cbs": null,
-  "ndr": 21,
   "note": "The sharpest freshman scorer. Creates off the bounce, deep range, gets hot fast. Missouri runs its offense through him. Vecenie has him 31st and flags his efficiency and turnovers against top competition.",
   "swing": "Playmaking. CBS expects one of the highest usage rates in the SEC on a forward-heavy roster. His growth as a passer decides top-five or not.",
   "boom": "D'Angelo Russell",
@@ -1040,7 +1038,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 15,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -1065,6 +1062,9 @@
   "sv": 31,
   "tpm": 20,
   "ret": false,
+  "br": 32,
+  "tk": 20,
+  "ndr": 21,
   "adv": {
    "g": 14,
    "mp": 30.5,
@@ -1180,9 +1180,7 @@
   "wt": "190",
   "age": 18.7,
   "espn": 8,
-  "br": 9,
   "cbs": 8,
-  "ndr": 4,
   "note": "Prototype wing tools with a 7'1\" wingspan. Can lock up when engaged, and the shot is still a projection. Very young for the class. 7-1 wingspan on a 6-7 frame (CBS). Profiles as a 3-and-D wing next to paint-touch PG Rob Wright.",
   "swing": "Floats through games. Needs to assert himself as a top option in the BYU role Dybantsa left behind.",
   "boom": "Khris Middleton",
@@ -1203,7 +1201,6 @@
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas",
    "deseret.com (BYU offseason takeaways, 9/15/26)"
   ],
-  "tk": 5,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -1228,6 +1225,9 @@
   "sv": 9,
   "tpm": 4,
   "ret": false,
+  "br": 10,
+  "tk": 6,
+  "ndr": 6,
   "adv": {
    "g": 14,
    "mp": 26.9,
@@ -1347,9 +1347,7 @@
   "wt": "",
   "age": 18.6,
   "espn": 3,
-  "br": 7,
   "cbs": 5,
-  "ndr": 5,
   "note": "Big playmaker with pace and vision. Eurocamp MVP and U18 Euro MVP. Changes speeds well for his size.",
   "swing": "Efficiency. The minutes came: he's a real part of Baskonia's rotation in EuroLeague and ACB play. Now he has to make shots. Shooting dips are normal for a EuroLeague teenager, but he needs his good ACB nights to become the norm before scouts buy a top-10 grade. The U18 MVP says the talent is real.",
   "boom": "Manu Ginobili",
@@ -1374,7 +1372,6 @@
    "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 6,
   "ts": 0.421,
   "usg": null,
   "bpm": null,
@@ -1398,7 +1395,10 @@
   },
   "sv": 7,
   "tpm": 9,
-  "ret": false
+  "ret": false,
+  "br": 6,
+  "tk": 5,
+  "ndr": 4
  },
  {
   "rank": 10,
@@ -1411,9 +1411,7 @@
   "wt": "200",
   "age": 19.6,
   "espn": 29,
-  "br": 23,
   "cbs": 24,
-  "ndr": null,
   "note": "Rim pressure and defensive pressure guard. Season-ending ACL injury.",
   "swing": "Torn ACL in a summer exhibition. Out for 2026-27 and likely a 2028 prospect.",
   "boom": "Jrue Holiday",
@@ -1438,7 +1436,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -1452,7 +1449,8 @@
   "inj": "Torn ACL, out for the season",
   "sv": 20,
   "tpm": 30,
-  "ret": true
+  "ret": true,
+  "br": 21
  },
  {
   "rank": 11,
@@ -1465,9 +1463,7 @@
   "wt": "200",
   "age": 19.8,
   "espn": 5,
-  "br": 4,
   "cbs": 4,
-  "ndr": 6,
   "note": "Explosive downhill guard and a disruptive on-ball defender. Naismith HS Player of the Year. Plays way bigger than 6-2 with a long wingspan. Projects as a takeaway machine on defense.",
   "swing": "Offensive translation. Is he a true point guard, and are the pull-up strides real? With Acuff and Meleek Thomas gone, Arkansas hands him the offense. CBS: that is the path to a no-doubt top-three pick.",
   "boom": "Eric Bledsoe",
@@ -1493,7 +1489,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 4,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -1518,6 +1513,9 @@
   "sv": 4,
   "tpm": 3,
   "ret": false,
+  "br": 5,
+  "tk": 4,
+  "ndr": 5,
   "adv": {
    "g": 11,
    "mp": 31.2,
@@ -1637,9 +1635,7 @@
   "wt": "206",
   "age": 21.4,
   "espn": 13,
-  "br": 14,
   "cbs": 10,
-  "ndr": 14,
   "note": "High-IQ big wing with a clean stroke. One of the smartest players in college hoops.",
   "swing": "Has to grow as an on-ball weapon. The athleticism is there (42.5-inch max vertical at the 2026 combine), so the question is creation, not tools.",
   "boom": "Dillon Brooks",
@@ -1658,7 +1654,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 8,
   "ts": 0.57,
   "usg": 18.6,
   "bpm": 7.8,
@@ -1683,6 +1678,9 @@
   "sv": 11,
   "tpm": 10,
   "ret": false,
+  "br": 15,
+  "tk": 9,
+  "ndr": 12,
   "adv": {
    "g": 13,
    "mp": 30.5,
@@ -1792,9 +1790,7 @@
   "wt": "",
   "age": 22.9,
   "espn": 44,
-  "br": 37,
   "cbs": 20,
-  "ndr": 15,
   "note": "Tough shot-maker wing on his third school. Tankathon has him 22nd. Draws fouls and scores at all three levels.",
   "swing": "Age and usage. He took over as the lead scorer while Mirkovic was out. Now he has to stay efficient with Mirkovic back and the touches split.",
   "boom": "Jimmy Butler",
@@ -1809,7 +1805,6 @@
   ],
   "rank": 13,
   "tier": "B",
-  "tk": 22,
   "ts": 0.578,
   "usg": 25.0,
   "bpm": 6.4,
@@ -1838,6 +1833,9 @@
   "sv": 16,
   "tpm": 53,
   "ret": false,
+  "br": 19,
+  "tk": 28,
+  "ndr": 14,
   "adv": {
    "g": 11,
    "mp": 27.7,
@@ -1953,9 +1951,7 @@
   "wt": "289",
   "age": 20.4,
   "espn": 21,
-  "br": 25,
   "cbs": null,
-  "ndr": null,
   "note": "Measured 7'3\" barefoot at 289. An elite offensive rebounder and finisher at the rim in Europe who can hit a three. Vecenie (52nd) flags his efficiency against Villanova's best opponents.",
   "swing": "Mobility in space against modern offenses. The shot is the path to the lottery.",
   "boom": "Marc Gasol",
@@ -1976,7 +1972,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 12,
   "ts": 0.607,
   "usg": 19.0,
   "bpm": null,
@@ -2001,6 +1996,9 @@
   "sv": 52,
   "tpm": 29,
   "ret": false,
+  "br": 31,
+  "tk": 18,
+  "ndr": 16,
   "adv": {
    "g": 12,
    "mp": 27.0,
@@ -2116,9 +2114,7 @@
   "wt": "235",
   "age": 19.3,
   "espn": 10,
-  "br": null,
   "cbs": 17,
-  "ndr": 12,
   "note": "Pro-level footwork, finishing craft, and shotmaking. Eye test says surefire pro wing.",
   "swing": "Underwhelmed at U18 AmeriCup. Minutes at UConn depend on his jumper and defense.",
   "boom": "Stephon Castle",
@@ -2140,7 +2136,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 13,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -2165,6 +2160,9 @@
   "sv": 25,
   "tpm": 8,
   "ret": false,
+  "br": 8,
+  "tk": 11,
+  "ndr": 11,
   "adv": {
    "g": 13,
    "mp": 30.8,
@@ -2284,9 +2282,7 @@
   "wt": "",
   "age": 21.2,
   "espn": 18,
-  "br": 15,
   "cbs": 15,
-  "ndr": 35,
   "note": "Athleticism, defensive motor, and mid-range flashes.",
   "swing": "Stock is tied to the three-point shot.",
   "boom": "Caris LeVert",
@@ -2307,7 +2303,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 29,
   "ts": 0.612,
   "usg": 18.0,
   "bpm": 6.7,
@@ -2332,6 +2327,9 @@
   "sv": 14,
   "tpm": 17,
   "ret": false,
+  "br": 14,
+  "tk": 17,
+  "ndr": 35,
   "adv": {
    "g": 13,
    "mp": 31.0,
@@ -2451,9 +2449,7 @@
   "wt": "",
   "age": 22.1,
   "espn": 46,
-  "br": 30,
   "cbs": null,
-  "ndr": null,
   "note": "Size, shooting, and playmaking. Strong World Cup qualifier games for Estonia.",
   "swing": "Needs a bigger role in a crowded backcourt.",
   "boom": "Kevin Huerter",
@@ -2470,7 +2466,6 @@
    "https://www.usatoday.com/story/sports/ncaab/2026/08/04/david-mirkovic-injury-update-illinois-basketball-stats/91175225007",
    "https://www.cbssports.com/college-basketball/news/illinois-basketball-roster-breakdown-starting-lineup-prediction-bench-rotation-2026-27-outlook"
   ],
-  "tk": 43,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -2495,6 +2490,8 @@
   "sv": 49,
   "tpm": 55,
   "ret": false,
+  "br": 28,
+  "tk": 43,
   "adv": {
    "g": 12,
    "mp": 23.6,
@@ -2618,9 +2615,7 @@
   "wt": "196",
   "age": 21.2,
   "espn": 17,
-  "br": 12,
   "cbs": 14,
-  "ndr": 20,
   "note": "One of the best shooters in the class. Great off-ball mover. NCAA tournament shotmaking gave him momentum.",
   "swing": "Has to show he is more than a shooting specialist.",
   "boom": "Klay Thompson",
@@ -2641,7 +2636,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 17,
   "ts": 0.544,
   "usg": 22.4,
   "bpm": 6.8,
@@ -2666,6 +2660,9 @@
   "sv": 13,
   "tpm": 16,
   "ret": false,
+  "br": 13,
+  "tk": 14,
+  "ndr": 29,
   "adv": {
    "g": 13,
    "mp": 29.1,
@@ -2789,9 +2786,7 @@
   "wt": "219",
   "age": 18.9,
   "espn": 19,
-  "br": 24,
   "cbs": null,
-  "ndr": null,
   "note": "Long forward with two-way tools. ESPN is highest on him at 11.",
   "swing": "Skill level and role on a rebuilding Miami roster. Stat line will decide where he settles.",
   "boom": "Dillon Brooks",
@@ -2813,7 +2808,6 @@
    "bleacherreport.com (2027 mock)",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -2953,9 +2947,7 @@
   "wt": "",
   "age": 21.5,
   "espn": 25,
-  "br": 31,
   "cbs": 16,
-  "ndr": 19,
   "note": "Shoot-dribble-pass rebounding forward. CBS is highest at 11.",
   "swing": "Getting back to last year's level. He returned Dec. 4 after foot surgery and an appendectomy, and Illinois is easing his minutes.",
   "boom": "Boris Diaw",
@@ -2976,7 +2968,6 @@
    "si.com/nba/draft (2027 mock)",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 30,
   "ts": 0.592,
   "usg": 22.6,
   "bpm": 9.6,
@@ -3001,6 +2992,9 @@
   "sv": 15,
   "tpm": 27,
   "ret": true,
+  "br": 18,
+  "tk": 16,
+  "ndr": 19,
   "adv": {
    "g": 4,
    "mp": 21.5,
@@ -3121,9 +3115,7 @@
   "age": 19.6,
   "age_est": false,
   "espn": null,
-  "br": 20,
   "cbs": null,
-  "ndr": 17,
   "note": "6-8 freshman from Perth, Australia, putting up huge scoring and rebounding numbers at Siena. Scores inside and out and finishes everything on the glass. Sam Vecenie watched him and is more skeptical of him as an NBA prospect than Draft Twitter. Vecenie thinks Pace Prosser matters more to Siena.",
   "swing": "Mid-major production. How much of the scoring holds up against bigger, faster frontcourts?",
   "boom": "Paul Millsap",
@@ -3139,7 +3131,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5455089"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -3164,6 +3155,7 @@
   "sv": null,
   "tpm": null,
   "ret": true,
+  "ndr": 17,
   "adv": {
    "g": 14,
    "mp": 32.3,
@@ -3287,9 +3279,7 @@
   "wt": "215",
   "age": 24.0,
   "espn": 11,
-  "br": 13,
   "cbs": 11,
-  "ndr": 10,
   "note": "Ready-made rotation forward. Motor, size, versatility. 58 threes and 41 dunks last year with a low turnover rate.",
   "swing": "Age (24 on draft night) and an average three. Floor is high, ceiling is capped.",
   "boom": "Chandler Parsons",
@@ -3308,7 +3298,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 14,
   "ts": 0.586,
   "usg": 22.0,
   "bpm": 11.0,
@@ -3333,6 +3322,9 @@
   "sv": 12,
   "tpm": 18,
   "ret": false,
+  "br": 17,
+  "tk": 13,
+  "ndr": 10,
   "adv": {
    "g": 13,
    "mp": 33.1,
@@ -3436,6 +3428,161 @@
  {
   "rank": 23,
   "tier": "C",
+  "name": "Michael Ruzic",
+  "team": "LSU",
+  "cls": "Fr",
+  "pos": "C",
+  "ht": "7'0\"",
+  "wt": "235",
+  "age": 20.7,
+  "age_est": false,
+  "espn": 23,
+  "cbs": 23,
+  "note": "7-0 freshman from Zadar, Croatia. Scores, rebounds and blocks shots in limited minutes off LSU's bench, and he's very efficient.",
+  "swing": "Can he hold up for starter minutes against SEC size?",
+  "boom": "Brook Lopez",
+  "proj": "Jakob Poeltl",
+  "bust": "Mo Bamba",
+  "stats": "Freshman. First college season.",
+  "outlets": 7,
+  "consensus": 38.1,
+  "delta": 13.1,
+  "depth": "Comes off the bench.",
+  "prev": "2025-26 (Joventut, Spain): 7.0 PPG, 4.0 RPG, 56.7 FG% in 17.8 minutes over 29 games. Played for Croatia's senior team in World Cup qualifiers in November 2025.",
+  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/player/_/id/5458830"
+  ],
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": 46,
+  "fs": 15,
+  "early": "ESPN through Dec 23: 12.1 pts, 7.1 reb, 1.4 ast, 1.6 blk, 67.5 FG%, 40.0% from three (8-20), 75.4 TS% (13 GP, 23.1 min).",
+  "move": "Up 23 since Nov 18. Up 21 since the Dec 6 board (was No. 46). Down 1 in the Dec 27 update.",
+  "sl": {
+   "g": 13,
+   "pts": 12.1,
+   "reb": 7.1,
+   "ast": 1.4,
+   "blk": 1.6,
+   "stl": 0.2,
+   "fg": 67.5,
+   "ft": 77.1,
+   "tp": 40.0,
+   "lg": "NCAA"
+  },
+  "sv": 47,
+  "tpm": 93,
+  "ret": true,
+  "br": 23,
+  "tk": 23,
+  "ndr": 36,
+  "adv": {
+   "g": 13,
+   "mp": 23.1,
+   "gsc": 12.1,
+   "tov": 1.2,
+   "ts": 75.4,
+   "efg": 72.3,
+   "tpar": 24.1,
+   "ftr": 57.8,
+   "ato": 1.12,
+   "tpa": 20,
+   "tpm": 8,
+   "fta": 48,
+   "p36pts": 18.8,
+   "p36reb": 11.0,
+   "p36ast": 2.2,
+   "p36stl": 0.4,
+   "p36blk": 2.5,
+   "p36to": 1.9
+  },
+  "sw": {
+   "all": [
+    [
+     "True shooting %",
+     97
+    ],
+    [
+     "Rebounding (per 36)",
+     78
+    ],
+    [
+     "Scoring (pts per 36)",
+     73
+    ],
+    [
+     "3-point %",
+     73
+    ],
+    [
+     "Blocks (per 36)",
+     71
+    ],
+    [
+     "Free throw %",
+     70
+    ],
+    [
+     "Turnovers (per 36)",
+     68
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     67
+    ],
+    [
+     "Assist to turnover",
+     63
+    ],
+    [
+     "3-point volume (3PA rate)",
+     57
+    ],
+    [
+     "Passing (ast per 36)",
+     54
+    ],
+    [
+     "Steals (per 36)",
+     3
+    ]
+   ],
+   "grp": "bigs",
+   "n": 64,
+   "str": [
+    [
+     "True shooting %",
+     97
+    ],
+    [
+     "Rebounding (per 36)",
+     78
+    ],
+    [
+     "Scoring (pts per 36)",
+     73
+    ],
+    [
+     "3-point %",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     3
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 24,
+  "tier": "C",
   "name": "Tounde Yessoufou",
   "team": "St. John's",
   "cls": "So",
@@ -3444,9 +3591,7 @@
   "wt": "220",
   "age": 21.1,
   "espn": 20,
-  "br": 26,
   "cbs": 26,
-  "ndr": 33,
   "note": "Powerhouse athlete with a 6'10\" wingspan. Ball skills have improved.",
   "swing": "Court vision and feel. Not a creative on-ball player yet.",
   "boom": "Kentavious Caldwell-Pope",
@@ -3464,7 +3609,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 19,
   "ts": 0.55,
   "usg": 26.9,
   "bpm": 6.1,
@@ -3473,7 +3617,7 @@
   "prev_rank": 16,
   "fs": 13,
   "early": "ESPN through Dec 23: 13.5 pts, 5.6 reb, 1.4 ast, 1.0 blk, 43.3 FG%, 30.9% from three (21-68), 55.1 TS% (14 GP, 25.9 min).",
-  "move": "Down 7 since Nov 18. Down 6 since the Dec 6 board (was No. 16). Down 3 in the Dec 27 update.",
+  "move": "Down 8 since Nov 18. Down 6 since the Dec 6 board (was No. 16). Down 3 in the Dec 27 update.",
   "sl": {
    "g": 14,
    "pts": 13.5,
@@ -3489,6 +3633,9 @@
   "sv": 17,
   "tpm": 21,
   "ret": true,
+  "br": 30,
+  "tk": 21,
+  "ndr": 27,
   "adv": {
    "g": 14,
    "mp": 25.9,
@@ -3602,9 +3749,7 @@
   "wt": "",
   "age": 21.2,
   "espn": 74,
-  "br": null,
   "cbs": null,
-  "ndr": 18,
   "note": "Seven-foot-three rim protector returning from an injury-shortened freshman year. Tankathon has him 57th.",
   "swing": "Needs a healthy full season and a real role to show he is more than size.",
   "boom": "Ryan Kalkbrenner",
@@ -3617,9 +3762,8 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "rank": 24,
+  "rank": 25,
   "tier": "C",
-  "tk": 57,
   "ts": 0.658,
   "usg": 19.2,
   "bpm": 6.5,
@@ -3632,7 +3776,7 @@
   "prev_rank": 33,
   "fs": 23,
   "early": "ESPN through Dec 23: 13.9 pts, 6.2 reb, 2.3 ast, 1.6 blk, 66.3 FG%, 12.5% from three (1-8), 72.4 TS% (14 GP, 28.8 min).",
-  "move": "Up 9 since Nov 18. Up 19 since the Dec 6 board (was No. 33). Down 2 in the Dec 27 update.",
+  "move": "Up 8 since Nov 18. Up 19 since the Dec 6 board (was No. 33). Down 2 in the Dec 27 update.",
   "sl": {
    "g": 14,
    "pts": 13.9,
@@ -3648,6 +3792,7 @@
   "sv": 81,
   "tpm": 49,
   "ret": true,
+  "ndr": 18,
   "adv": {
    "g": 14,
    "mp": 28.8,
@@ -3753,161 +3898,6 @@
   }
  },
  {
-  "rank": 25,
-  "tier": "C",
-  "name": "Michael Ruzic",
-  "team": "LSU",
-  "cls": "Fr",
-  "pos": "C",
-  "ht": "7'0\"",
-  "wt": "235",
-  "age": 20.7,
-  "age_est": false,
-  "espn": 23,
-  "br": null,
-  "cbs": 23,
-  "ndr": 43,
-  "note": "7-0 freshman from Zadar, Croatia. Scores, rebounds and blocks shots in limited minutes off LSU's bench, and he's very efficient.",
-  "swing": "Can he hold up for starter minutes against SEC size?",
-  "boom": "Brook Lopez",
-  "proj": "Jakob Poeltl",
-  "bust": "Mo Bamba",
-  "stats": "Freshman. First college season.",
-  "outlets": 7,
-  "consensus": 38.1,
-  "delta": 13.1,
-  "depth": "Comes off the bench.",
-  "prev": "2025-26 (Joventut, Spain): 7.0 PPG, 4.0 RPG, 56.7 FG% in 17.8 minutes over 29 games. Played for Croatia's senior team in World Cup qualifiers in November 2025.",
-  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/player/_/id/5458830"
-  ],
-  "tk": 23,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": 46,
-  "fs": 15,
-  "early": "ESPN through Dec 23: 12.1 pts, 7.1 reb, 1.4 ast, 1.6 blk, 67.5 FG%, 40.0% from three (8-20), 75.4 TS% (13 GP, 23.1 min).",
-  "move": "Up 21 since Nov 18. Up 21 since the Dec 6 board (was No. 46). Down 1 in the Dec 27 update.",
-  "sl": {
-   "g": 13,
-   "pts": 12.1,
-   "reb": 7.1,
-   "ast": 1.4,
-   "blk": 1.6,
-   "stl": 0.2,
-   "fg": 67.5,
-   "ft": 77.1,
-   "tp": 40.0,
-   "lg": "NCAA"
-  },
-  "sv": 47,
-  "tpm": 93,
-  "ret": true,
-  "adv": {
-   "g": 13,
-   "mp": 23.1,
-   "gsc": 12.1,
-   "tov": 1.2,
-   "ts": 75.4,
-   "efg": 72.3,
-   "tpar": 24.1,
-   "ftr": 57.8,
-   "ato": 1.12,
-   "tpa": 20,
-   "tpm": 8,
-   "fta": 48,
-   "p36pts": 18.8,
-   "p36reb": 11.0,
-   "p36ast": 2.2,
-   "p36stl": 0.4,
-   "p36blk": 2.5,
-   "p36to": 1.9
-  },
-  "sw": {
-   "all": [
-    [
-     "True shooting %",
-     97
-    ],
-    [
-     "Rebounding (per 36)",
-     78
-    ],
-    [
-     "Scoring (pts per 36)",
-     73
-    ],
-    [
-     "3-point %",
-     73
-    ],
-    [
-     "Blocks (per 36)",
-     71
-    ],
-    [
-     "Free throw %",
-     70
-    ],
-    [
-     "Turnovers (per 36)",
-     68
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     67
-    ],
-    [
-     "Assist to turnover",
-     63
-    ],
-    [
-     "3-point volume (3PA rate)",
-     57
-    ],
-    [
-     "Passing (ast per 36)",
-     54
-    ],
-    [
-     "Steals (per 36)",
-     3
-    ]
-   ],
-   "grp": "bigs",
-   "n": 64,
-   "str": [
-    [
-     "True shooting %",
-     97
-    ],
-    [
-     "Rebounding (per 36)",
-     78
-    ],
-    [
-     "Scoring (pts per 36)",
-     73
-    ],
-    [
-     "3-point %",
-     73
-    ]
-   ],
-   "weak": [
-    [
-     "Steals (per 36)",
-     3
-    ]
-   ],
-   "small": false
-  }
- },
- {
   "rank": 26,
   "tier": "C",
   "name": "Matas Vokietaitis",
@@ -3918,9 +3908,7 @@
   "wt": "",
   "age": 22.6,
   "espn": 45,
-  "br": 40,
   "cbs": 18,
-  "ndr": 28,
   "note": "CBS late-first center.",
   "swing": "Mobility. Big outlet split, from CBS at 18 to Tankathon at 50.",
   "boom": "Joakim Noah",
@@ -3939,7 +3927,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 50,
   "ts": 0.645,
   "usg": 27.0,
   "bpm": 4.8,
@@ -3964,6 +3951,9 @@
   "sv": 22,
   "tpm": 48,
   "ret": false,
+  "br": 34,
+  "tk": 41,
+  "ndr": 28,
   "adv": {
    "g": 13,
    "mp": 26.2,
@@ -4083,9 +4073,7 @@
   "wt": "185",
   "age": 19.6,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Three-star freshman from Rolla, Mo. (On3 No. 197 nationally) who won a starting job on a top-10 Illinois team. Shoots it, moves the ball and rebounds well for a guard.",
   "swing": "Sample size and competition. A lot of his scoring came in blowouts. He has to keep this up against Big Ten defenses and real length.",
   "boom": "JJ Redick",
@@ -4104,7 +4092,6 @@
    "https://www.si.com/college/illinois/basketball/illinois-freshman-ethan-brown-embraces-selfless-role",
    "https://www.on3.com/rivals/ethan-brown-260483/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -4129,6 +4116,7 @@
   "sv": 21,
   "tpm": 91,
   "ret": true,
+  "tk": 22,
   "adv": {
    "g": 12,
    "mp": 26.0,
@@ -4234,19 +4222,167 @@
   }
  },
  {
+  "name": "Jordan Scott",
+  "boom": "Danny Green",
+  "proj": "Spencer Jones",
+  "bust": "Vic Law",
+  "stats": "",
+  "prev": "New add, Nov 2026. Prior-season line not pulled yet.",
+  "src": [],
+  "ho": null,
+  "cbs": 19,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ws": null,
+  "team": "Michigan State",
+  "cls": "So",
+  "pos": "SF",
+  "ht": "6'7\"",
+  "wt": "",
+  "age": 20.4,
+  "note": "Two-way wing on a top-five Michigan State team. Six blocks and two steals in the Champions Classic win over Duke. Rangy help defender who also spaces and attacks closeouts.",
+  "swing": "Shot creation. Right now he is a play-finisher on offense, so the jumper has to hold up for a role-player projection to stick.",
+  "depth": "Starter at the 3/4 for Tom Izzo. Fears runs the offense, Scott is the defensive playmaker.",
+  "outlook": "Michigan State on SI graded his Duke game A+ for shot-blocking.",
+  "rank": 28,
+  "tier": "C",
+  "prev_rank": 69,
+  "espn": 14,
+  "fs": 12,
+  "outlets": 6,
+  "consensus": 24.0,
+  "delta": -12.0,
+  "early": "ESPN through Dec 23: 11.3 pts, 5.1 reb, 2.2 ast, 1.5 blk, 50.0 FG%, 42.6% from three (23-54), 64.1 TS% (12 GP, 27.2 min). 6 blocks vs No. 2 Duke.",
+  "move": "Up 41 since Nov 18.",
+  "sl": {
+   "g": 12,
+   "pts": 11.3,
+   "reb": 5.1,
+   "ast": 2.2,
+   "blk": 1.5,
+   "stl": 1.2,
+   "fg": 50.0,
+   "ft": 73.9,
+   "tp": 42.6,
+   "lg": "NCAA"
+  },
+  "sv": 18,
+  "tpm": 63,
+  "ret": true,
+  "br": 24,
+  "tk": 24,
+  "adv": {
+   "g": 12,
+   "mp": 27.2,
+   "gsc": 11.2,
+   "tov": 0.9,
+   "ts": 64.1,
+   "efg": 62.0,
+   "tpar": 56.2,
+   "ftr": 24.0,
+   "ato": 2.36,
+   "tpa": 54,
+   "tpm": 23,
+   "fta": 23,
+   "p36pts": 15.0,
+   "p36reb": 6.7,
+   "p36ast": 2.9,
+   "p36stl": 1.5,
+   "p36blk": 2.0,
+   "p36to": 1.2
+  },
+  "sw": {
+   "all": [
+    [
+     "Blocks (per 36)",
+     97
+    ],
+    [
+     "Turnovers (per 36)",
+     97
+    ],
+    [
+     "Assist to turnover",
+     91
+    ],
+    [
+     "3-point %",
+     86
+    ],
+    [
+     "3-point volume (3PA rate)",
+     84
+    ],
+    [
+     "True shooting %",
+     67
+    ],
+    [
+     "Passing (ast per 36)",
+     64
+    ],
+    [
+     "Free throw %",
+     55
+    ],
+    [
+     "Steals (per 36)",
+     50
+    ],
+    [
+     "Rebounding (per 36)",
+     34
+    ],
+    [
+     "Scoring (pts per 36)",
+     33
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     17
+    ]
+   ],
+   "grp": "wings",
+   "n": 59,
+   "str": [
+    [
+     "Blocks (per 36)",
+     97
+    ],
+    [
+     "Turnovers (per 36)",
+     97
+    ],
+    [
+     "Assist to turnover",
+     91
+    ],
+    [
+     "3-point %",
+     86
+    ]
+   ],
+   "weak": [
+    [
+     "Getting to the line (FTA rate)",
+     17
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
   "wt": "",
   "age": 18.6,
   "espn": 30,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "Reclassified from the 2027 high school class. 247Sports composite No. 22 in 2027, No. 5 point guard.",
   "outlets": 1,
   "consensus": 30.0,
   "delta": 2.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -4283,9 +4419,10 @@
   "boom": "Brandon Knight",
   "proj": "Devonte' Graham",
   "bust": "Kendrick Nunn",
-  "rank": 28,
+  "rank": 29,
   "tier": "C",
   "age_est": false,
+  "ndr": 34,
   "adv": {
    "g": 13,
    "mp": 29.3,
@@ -4399,7 +4536,7 @@
   }
  },
  {
-  "rank": 29,
+  "rank": 30,
   "tier": "C",
   "name": "Brady Koehler",
   "team": "Notre Dame",
@@ -4410,9 +4547,7 @@
   "age": 20.8,
   "age_est": false,
   "espn": 22,
-  "br": null,
   "cbs": 21,
-  "ndr": null,
   "note": "6-10 sophomore at Notre Dame. Scores inside and out, blocks shots and is shooting it well from three.",
   "swing": "Strength inside. Can he guard bigger centers?",
   "boom": "Franz Wagner",
@@ -4428,7 +4563,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5312256"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -4437,7 +4571,7 @@
   "prev_rank": 51,
   "fs": 29,
   "early": "ESPN through Dec 23: 14.6 pts, 7.0 reb, 2.4 ast, 1.6 blk, 45.3 FG%, 44.6% from three (29-65), 63.4 TS% (14 GP, 29.7 min).",
-  "move": "Up 22 since Nov 18.",
+  "move": "Up 21 since Nov 18.",
   "sl": {
    "g": 14,
    "pts": 14.6,
@@ -4453,6 +4587,8 @@
   "sv": 29,
   "tpm": 84,
   "ret": true,
+  "tk": 45,
+  "ndr": 23,
   "adv": {
    "g": 14,
    "mp": 29.7,
@@ -4554,7 +4690,7 @@
   }
  },
  {
-  "rank": 30,
+  "rank": 31,
   "tier": "C",
   "name": "Matt Able",
   "team": "North Carolina",
@@ -4564,9 +4700,7 @@
   "wt": "",
   "age": 20.0,
   "espn": 70,
-  "br": null,
   "cbs": null,
-  "ndr": 54,
   "note": "Shooter with guard size. ESPN had him 16th in September and has him 70th now.",
   "swing": "Needs a bigger on-ball role to show more than spot-up value.",
   "boom": "Malcolm Brogdon",
@@ -4585,7 +4719,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 42,
   "ts": 0.544,
   "usg": 21.0,
   "bpm": 4.5,
@@ -4594,7 +4727,7 @@
   "prev_rank": 32,
   "fs": null,
   "early": "ESPN through Dec 23: 12.5 pts, 2.2 reb, 2.6 ast, 0.1 blk, 43.1 FG%, 38.7% from three (29-75), 58.9 TS% (13 GP, 27.8 min).",
-  "move": "Up 2 since Nov 18. Up 3 since the Dec 6 board (was No. 32). Down 2 in the Dec 27 update.",
+  "move": "Up 1 since Nov 18. Up 3 since the Dec 6 board (was No. 32). Down 2 in the Dec 27 update.",
   "sl": {
    "g": 13,
    "pts": 12.5,
@@ -4610,6 +4743,8 @@
   "sv": 64,
   "tpm": 51,
   "ret": true,
+  "tk": 50,
+  "ndr": 54,
   "adv": {
    "g": 13,
    "mp": 27.8,
@@ -4719,7 +4854,7 @@
   }
  },
  {
-  "rank": 31,
+  "rank": 32,
   "tier": "C",
   "name": "Malachi Moreno",
   "team": "Kentucky",
@@ -4729,9 +4864,7 @@
   "wt": "243",
   "age": 20.7,
   "espn": 16,
-  "br": 29,
   "cbs": 13,
-  "ndr": 22,
   "note": "Rising fast. Size, mobility, good hands, and improving ball skills. Defensive instincts and passing.",
   "swing": "Needs a bigger role to prove the production.",
   "boom": "Jakob Poeltl",
@@ -4752,7 +4885,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 24,
   "ts": 0.623,
   "usg": 16.4,
   "bpm": 7.7,
@@ -4761,7 +4893,7 @@
   "prev_rank": 28,
   "fs": 9,
   "early": "ESPN through Dec 23: 16.3 pts, 9.8 reb, 3.2 ast, 2.0 blk, 66.1 FG%, 0.0% from three (0-1), 69.1 TS% (12 GP, 29.4 min).",
-  "move": "Down 3 since Nov 18. Down 1 in the Dec 27 update.",
+  "move": "Down 4 since Nov 18. Down 1 in the Dec 27 update.",
   "sl": {
    "g": 12,
    "pts": 16.3,
@@ -4777,6 +4909,9 @@
   "sv": 19,
   "tpm": 15,
   "ret": true,
+  "br": 20,
+  "tk": 15,
+  "ndr": 22,
   "adv": {
    "g": 12,
    "mp": 29.4,
@@ -4874,7 +5009,7 @@
   }
  },
  {
-  "rank": 32,
+  "rank": 33,
   "tier": "C",
   "name": "Hugo Yimga-Moukouri",
   "team": "Nanterre 92 (France)",
@@ -4884,9 +5019,7 @@
   "wt": "219",
   "age": 19.0,
   "espn": 41,
-  "br": 28,
   "cbs": 27,
-  "ndr": 11,
   "note": "Big-time athlete with strength and agility. Scores inside and has a catch-and-shoot jumper, but the creation hasn't come.",
   "swing": "Already a good three-point shooter in the French top league at 17. Needs a bigger role and more creation to push into the top five.",
   "boom": "OG Anunoby",
@@ -4910,7 +5043,6 @@
    "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 18,
   "ts": 0.648,
   "usg": 19.9,
   "bpm": null,
@@ -4919,7 +5051,7 @@
   "prev_rank": 19,
   "fs": null,
   "early": "RealGM through Dec 9: 10.9 pts, 5.0 reb, 44.7 FG%, 33.3% from three, 76.0 FT% in 22.4 min (17 GP, Betclic ELITE, Basketball Champions League and cups). Betclic ELITE alone: 12.1 pts and 5.8 reb with 38.9% from three in 10 games. France senior team debut in the late-November World Cup qualifiers: started both games, 4 points vs Estonia, then 17 points and 5 rebounds on 6-13 in a team-high 55 minutes in the triple-overtime win over Sweden on Nov 30.",
-  "move": "Down 13 since Nov 18. Down 1 in the Dec 27 update.",
+  "move": "Down 14 since Nov 18. Down 1 in the Dec 27 update.",
   "sl": {
    "g": 17,
    "pts": 10.9,
@@ -4934,10 +5066,13 @@
   },
   "sv": 28,
   "tpm": 28,
-  "ret": true
+  "ret": true,
+  "br": 29,
+  "tk": 19,
+  "ndr": 13
  },
  {
-  "rank": 33,
+  "rank": 34,
   "tier": "D",
   "name": "Christian Collins",
   "team": "USC",
@@ -4947,9 +5082,7 @@
   "wt": "200",
   "age": 19.8,
   "espn": 15,
-  "br": 11,
   "cbs": null,
-  "ndr": 34,
   "note": "Wiry forward with a motor, defensive versatility, and three-level flashes. Coming on lately (No Ceilings).",
   "swing": "Raw skill level. Not a lock to be one-and-done.",
   "boom": "De'Andre Hunter",
@@ -4970,7 +5103,6 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 32,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -4979,7 +5111,7 @@
   "prev_rank": 41,
   "fs": null,
   "early": "ESPN through Dec 23: 7.8 pts, 4.5 reb, 1.2 ast, 0.6 blk, 42.6 FG%, 46.2% from three (12-26), 56.9 TS% (11 GP, 20.6 min). Debuted after missing the first games with a foot injury. 12 minutes so far.",
-  "move": "Up 8 since Nov 18. Down 1 in the Dec 27 update.",
+  "move": "Up 7 since Nov 18. Down 1 in the Dec 27 update.",
   "sl": {
    "g": 11,
    "pts": 7.8,
@@ -4995,6 +5127,9 @@
   "sv": null,
   "tpm": 43,
   "ret": true,
+  "br": 12,
+  "tk": 29,
+  "ndr": 15,
   "adv": {
    "g": 11,
    "mp": 20.6,
@@ -5104,7 +5239,7 @@
   }
  },
  {
-  "rank": 34,
+  "rank": 35,
   "tier": "D",
   "name": "Asim Djulovic",
   "team": "Butler",
@@ -5115,9 +5250,7 @@
   "age": 21.9,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-8 freshman from Novi Pazar, Serbia, starting for Butler after four pro seasons with Mega. A big scorer who is shooting it great from three.",
   "swing": "Can he defend in space well enough to stay on the floor as a shooter?",
   "boom": "Chandler Parsons",
@@ -5133,7 +5266,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5459441"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -5142,7 +5274,7 @@
   "prev_rank": 35,
   "fs": null,
   "early": "ESPN through Dec 23: 15.1 pts, 4.8 reb, 2.1 ast, 0.7 blk, 51.0 FG%, 53.6% from three (37-69), 65.1 TS% (14 GP, 27.9 min).",
-  "move": "Up 1 since Nov 18. Down 2 since the Dec 6 board (was No. 35). Down 1 in the Dec 27 update.",
+  "move": "Holds since Nov 18. Down 2 since the Dec 6 board (was No. 35). Down 1 in the Dec 27 update.",
   "sl": {
    "g": 14,
    "pts": 15.1,
@@ -5267,158 +5399,6 @@
   }
  },
  {
-  "name": "Jordan Scott",
-  "boom": "Danny Green",
-  "proj": "Spencer Jones",
-  "bust": "Vic Law",
-  "stats": "",
-  "prev": "New add, Nov 2026. Prior-season line not pulled yet.",
-  "src": [],
-  "tk": null,
-  "ho": null,
-  "cbs": 19,
-  "ndr": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ws": null,
-  "team": "Michigan State",
-  "cls": "So",
-  "pos": "SF",
-  "ht": "6'7\"",
-  "wt": "",
-  "age": 20.4,
-  "note": "Two-way wing on a top-five Michigan State team. Six blocks and two steals in the Champions Classic win over Duke. Rangy help defender who also spaces and attacks closeouts.",
-  "swing": "Shot creation. Right now he is a play-finisher on offense, so the jumper has to hold up for a role-player projection to stick.",
-  "depth": "Starter at the 3/4 for Tom Izzo. Fears runs the offense, Scott is the defensive playmaker.",
-  "outlook": "Michigan State on SI graded his Duke game A+ for shot-blocking.",
-  "rank": 35,
-  "tier": "D",
-  "prev_rank": 69,
-  "espn": 14,
-  "br": 18,
-  "fs": 12,
-  "outlets": 6,
-  "consensus": 24.0,
-  "delta": -12.0,
-  "early": "ESPN through Dec 23: 11.3 pts, 5.1 reb, 2.2 ast, 1.5 blk, 50.0 FG%, 42.6% from three (23-54), 64.1 TS% (12 GP, 27.2 min). 6 blocks vs No. 2 Duke.",
-  "move": "Up 34 since Nov 18.",
-  "sl": {
-   "g": 12,
-   "pts": 11.3,
-   "reb": 5.1,
-   "ast": 2.2,
-   "blk": 1.5,
-   "stl": 1.2,
-   "fg": 50.0,
-   "ft": 73.9,
-   "tp": 42.6,
-   "lg": "NCAA"
-  },
-  "sv": 18,
-  "tpm": 63,
-  "ret": true,
-  "adv": {
-   "g": 12,
-   "mp": 27.2,
-   "gsc": 11.2,
-   "tov": 0.9,
-   "ts": 64.1,
-   "efg": 62.0,
-   "tpar": 56.2,
-   "ftr": 24.0,
-   "ato": 2.36,
-   "tpa": 54,
-   "tpm": 23,
-   "fta": 23,
-   "p36pts": 15.0,
-   "p36reb": 6.7,
-   "p36ast": 2.9,
-   "p36stl": 1.5,
-   "p36blk": 2.0,
-   "p36to": 1.2
-  },
-  "sw": {
-   "all": [
-    [
-     "Blocks (per 36)",
-     97
-    ],
-    [
-     "Turnovers (per 36)",
-     97
-    ],
-    [
-     "Assist to turnover",
-     91
-    ],
-    [
-     "3-point %",
-     86
-    ],
-    [
-     "3-point volume (3PA rate)",
-     84
-    ],
-    [
-     "True shooting %",
-     67
-    ],
-    [
-     "Passing (ast per 36)",
-     64
-    ],
-    [
-     "Free throw %",
-     55
-    ],
-    [
-     "Steals (per 36)",
-     50
-    ],
-    [
-     "Rebounding (per 36)",
-     34
-    ],
-    [
-     "Scoring (pts per 36)",
-     33
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     17
-    ]
-   ],
-   "grp": "wings",
-   "n": 59,
-   "str": [
-    [
-     "Blocks (per 36)",
-     97
-    ],
-    [
-     "Turnovers (per 36)",
-     97
-    ],
-    [
-     "Assist to turnover",
-     91
-    ],
-    [
-     "3-point %",
-     86
-    ]
-   ],
-   "weak": [
-    [
-     "Getting to the line (FTA rate)",
-     17
-    ]
-   ],
-   "small": false
-  }
- },
- {
   "rank": 36,
   "tier": "D",
   "name": "Adonis Ratliff",
@@ -5430,9 +5410,7 @@
   "age": 20.3,
   "age_est": false,
   "espn": 31,
-  "br": null,
   "cbs": null,
-  "ndr": 27,
   "note": "6-11 freshman starter at USC. Scores, rebounds and blocks shots in limited minutes and has hit threes. Vecenie wants to see him against good teams: he was quiet against Oregon, Utah State, South Carolina and Cal.",
   "swing": "Minutes and rebounding. He plays limited minutes.",
   "boom": "Wendell Carter Jr.",
@@ -5448,7 +5426,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5210968"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -5473,6 +5450,7 @@
   "sv": null,
   "tpm": 72,
   "ret": true,
+  "ndr": 40,
   "adv": {
    "g": 14,
    "mp": 18.7,
@@ -5577,9 +5555,7 @@
   "age": 20.3,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "7-0 freshman at USC. A bench big who scores and rebounds a little.",
   "swing": "Strength and rebounding.",
   "boom": "DeAndre Jordan",
@@ -5595,7 +5571,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -5731,9 +5706,7 @@
   "wt": "220",
   "age": 19.4,
   "espn": 36,
-  "br": null,
   "cbs": null,
-  "ndr": 40,
   "note": "Wing prospect at UNC. Rebounds well for his size and has hit threes.",
   "swing": "Minutes on a new-look UNC roster and efficiency inside the arc.",
   "boom": "Dorian Finney-Smith",
@@ -5756,7 +5729,6 @@
    "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
    "goheels.com/sports/mens-basketball/roster/maximo-adams/28594"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -5781,6 +5753,7 @@
   "sv": 45,
   "tpm": 42,
   "ret": true,
+  "ndr": 33,
   "adv": {
    "g": 13,
    "mp": 24.3,
@@ -5897,10 +5870,7 @@
   "rank": 39,
   "tier": "D",
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "fs": null,
   "ho": null,
   "ts": null,
@@ -6048,16 +6018,13 @@
   "wt": "",
   "age": 20.3,
   "espn": 78,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "2025-26 at Colorado: 16.9 PPG, 37.8% from three, honorable mention All-Big 12.",
   "outlets": 1,
   "consensus": 78.0,
   "delta": 13.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -6196,6 +6163,171 @@
  {
   "rank": 41,
   "tier": "D",
+  "name": "Toni Bryant",
+  "team": "Missouri",
+  "cls": "Fr",
+  "pos": "PF/C",
+  "ht": "6'10\"",
+  "wt": "215",
+  "age": 20.6,
+  "age_est": false,
+  "espn": 37,
+  "cbs": null,
+  "note": "6-10 freshman starter at Missouri. Blocks shots and finishes almost everything around the rim.",
+  "swing": "Rebounding. His numbers are low for his size.",
+  "boom": "Myles Turner",
+  "proj": "Daniel Gafford",
+  "bust": "Ekpe Udoh",
+  "stats": "Freshman. First college season.",
+  "outlets": 5,
+  "consensus": 35.8,
+  "delta": 3.8,
+  "depth": "Starter.",
+  "prev": "Freshman. First college season.",
+  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/player/_/id/5144572"
+  ],
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": 61,
+  "fs": 20,
+  "early": "ESPN through Dec 23: 10.6 pts, 4.4 reb, 1.1 ast, 2.2 blk, 64.4 FG%, 31.2% from three (10-32), 72.8 TS% (14 GP, 26.1 min).",
+  "move": "Up 20 since Nov 18. Up 34 since the Dec 6 board (was No. 61). Down 1 in the Dec 27 update.",
+  "sl": {
+   "g": 14,
+   "pts": 10.6,
+   "reb": 4.4,
+   "ast": 1.1,
+   "blk": 2.2,
+   "stl": 0.6,
+   "fg": 64.4,
+   "ft": 82.1,
+   "tp": 31.2,
+   "lg": "NCAA"
+  },
+  "sv": 23,
+  "tpm": 80,
+  "ret": true,
+  "br": 27,
+  "adv": {
+   "g": 14,
+   "mp": 26.1,
+   "gsc": 10.7,
+   "tov": 0.8,
+   "ts": 72.8,
+   "efg": 70.0,
+   "tpar": 35.6,
+   "ftr": 31.1,
+   "ato": 1.45,
+   "tpa": 32,
+   "tpm": 10,
+   "fta": 28,
+   "p36pts": 14.7,
+   "p36reb": 6.0,
+   "p36ast": 1.6,
+   "p36stl": 0.8,
+   "p36blk": 3.1,
+   "p36to": 1.1
+  },
+  "sw": {
+   "all": [
+    [
+     "Turnovers (per 36)",
+     94
+    ],
+    [
+     "True shooting %",
+     89
+    ],
+    [
+     "Free throw %",
+     88
+    ],
+    [
+     "Blocks (per 36)",
+     84
+    ],
+    [
+     "Assist to turnover",
+     79
+    ],
+    [
+     "3-point volume (3PA rate)",
+     73
+    ],
+    [
+     "3-point %",
+     35
+    ],
+    [
+     "Passing (ast per 36)",
+     33
+    ],
+    [
+     "Steals (per 36)",
+     29
+    ],
+    [
+     "Scoring (pts per 36)",
+     27
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     19
+    ],
+    [
+     "Rebounding (per 36)",
+     2
+    ]
+   ],
+   "grp": "bigs",
+   "n": 64,
+   "str": [
+    [
+     "Turnovers (per 36)",
+     94
+    ],
+    [
+     "True shooting %",
+     89
+    ],
+    [
+     "Free throw %",
+     88
+    ],
+    [
+     "Blocks (per 36)",
+     84
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     2
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     19
+    ],
+    [
+     "Scoring (pts per 36)",
+     27
+    ],
+    [
+     "Steals (per 36)",
+     29
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 42,
+  "tier": "D",
   "name": "Mantas Juzenas",
   "team": "Saint Mary's",
   "cls": "So",
@@ -6205,9 +6337,7 @@
   "age": 20.6,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-6 sophomore at Saint Mary's. A big scorer who rebounds and shoots it.",
   "swing": "Creating against athletes.",
   "boom": "Joe Harris",
@@ -6223,7 +6353,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -6357,7 +6486,7 @@
   }
  },
  {
-  "rank": 42,
+  "rank": 43,
   "tier": "D",
   "name": "Christian Gibson",
   "team": "Utah Tech",
@@ -6368,9 +6497,7 @@
   "age": 19.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 freshman guard at Utah Tech. Former four-star UCF commit. A big, efficient scorer who is shooting it well from three.",
   "swing": "Free throws (9-16) and creating against high-major length, likely after a transfer.",
   "boom": "Cameron Johnson",
@@ -6384,7 +6511,6 @@
   "prev": "",
   "outlook": "Added in the Dec 15 update. Needs another year, probably at a bigger school.",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -6514,174 +6640,158 @@
   }
  },
  {
-  "rank": 43,
+  "rank": 44,
   "tier": "D",
-  "name": "Toni Bryant",
-  "team": "Missouri",
-  "cls": "Fr",
-  "pos": "PF/C",
-  "ht": "6'10\"",
-  "wt": "215",
-  "age": 20.6,
-  "age_est": false,
-  "espn": 37,
-  "br": 19,
+  "name": "Najai Hines",
+  "team": "UConn",
+  "cls": "So",
+  "pos": "C",
+  "ht": "6'11\"",
+  "wt": "278",
+  "age": 20.2,
+  "espn": 42,
   "cbs": null,
-  "ndr": null,
-  "note": "6-10 freshman starter at Missouri. Blocks shots and finishes almost everything around the rim.",
-  "swing": "Rebounding. His numbers are low for his size.",
-  "boom": "Myles Turner",
-  "proj": "Daniel Gafford",
-  "bust": "Ekpe Udoh",
-  "stats": "Freshman. First college season.",
-  "outlets": 5,
-  "consensus": 35.8,
-  "delta": 3.8,
-  "depth": "Starter.",
-  "prev": "Freshman. First college season.",
-  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+  "note": "16.3 BLK% and 15.3 OREB% as a freshman. Physical post game and paint presence.",
+  "swing": "Spacing and mobility on the perimeter. ESPN now has him 42nd after leaving him off its September top 60.",
+  "boom": "Jakob Poeltl",
+  "proj": "Kai Jones",
+  "bust": "Donta Hall",
+  "stats": "2025-26 (Fr., Seton Hall): 6.5 PPG, 5.5 RPG, 2.2 BPG in limited minutes. 16.3 BLK%, 15.3 OREB%.",
+  "outlets": 2,
+  "consensus": 30.5,
+  "delta": -8.5,
+  "depth": "Starting C, replacing Tarris Reed Jr. UConn still hunting a second rotation center.",
+  "prev": "2025-26 (Fr., Seton Hall): 6.5 PPG, 5.5 RPG, 2.2 BPG in limited minutes. 16.3 BLK%, 15.3 OREB%.",
+  "outlook": "RotoWire: most interesting piece on the roster, upside is high given how Hurley develops bigs.",
   "src": [
-   "https://www.espn.com/mens-college-basketball/player/_/id/5144572"
+   "https://www.rotowire.com/cbasketball/article/college-basketball-team-preview-no-3-uconn-huskies-135858",
+   "https://www.ctinsider.com/sports/uconn-mens-basketball/article/uconn-huskies-basketball-roster-transfer-portal-22217757.php",
+   "https://sports.yahoo.com/articles/where-uconn-men-basketball-roster-212500991.html",
+   "https://uconnhuskies.com/sports/mens-basketball/roster/colben-landrew/15799"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
   "ho": null,
   "ws": "",
-  "prev_rank": 61,
-  "fs": 20,
-  "early": "ESPN through Dec 23: 10.6 pts, 4.4 reb, 1.1 ast, 2.2 blk, 64.4 FG%, 31.2% from three (10-32), 72.8 TS% (14 GP, 26.1 min).",
-  "move": "Up 18 since Nov 18. Up 34 since the Dec 6 board (was No. 61). Down 1 in the Dec 27 update.",
+  "prev_rank": 52,
+  "fs": null,
+  "early": "ESPN through Dec 23: 11.6 pts, 6.3 reb, 1.2 ast, 1.9 blk, 67.9 FG%, no threes attempted, 73.3 TS% (13 GP, 24.4 min).",
+  "move": "Up 8 since Nov 18. Up 22 since the Dec 6 board (was No. 52).",
   "sl": {
-   "g": 14,
-   "pts": 10.6,
-   "reb": 4.4,
-   "ast": 1.1,
-   "blk": 2.2,
-   "stl": 0.6,
-   "fg": 64.4,
-   "ft": 82.1,
-   "tp": 31.2,
+   "g": 13,
+   "pts": 11.6,
+   "reb": 6.3,
+   "ast": 1.2,
+   "blk": 1.9,
+   "stl": 0.8,
+   "fg": 67.9,
+   "ft": 82.0,
+   "tp": null,
    "lg": "NCAA"
   },
-  "sv": 23,
-  "tpm": 80,
+  "sv": null,
+  "tpm": 19,
   "ret": true,
+  "tk": 38,
   "adv": {
-   "g": 14,
-   "mp": 26.1,
-   "gsc": 10.7,
-   "tov": 0.8,
-   "ts": 72.8,
-   "efg": 70.0,
-   "tpar": 35.6,
-   "ftr": 31.1,
-   "ato": 1.45,
-   "tpa": 32,
-   "tpm": 10,
-   "fta": 28,
-   "p36pts": 14.7,
-   "p36reb": 6.0,
-   "p36ast": 1.6,
-   "p36stl": 0.8,
-   "p36blk": 3.1,
-   "p36to": 1.1
+   "g": 13,
+   "mp": 24.4,
+   "gsc": 12.3,
+   "tov": 1.2,
+   "ts": 73.3,
+   "efg": 67.9,
+   "tpar": 0.0,
+   "ftr": 61.7,
+   "ato": 1.0,
+   "tpa": 0,
+   "tpm": 0,
+   "fta": 50,
+   "p36pts": 17.1,
+   "p36reb": 9.3,
+   "p36ast": 1.8,
+   "p36stl": 1.1,
+   "p36blk": 2.8,
+   "p36to": 1.8
   },
   "sw": {
    "all": [
     [
-     "Turnovers (per 36)",
-     94
-    ],
-    [
      "True shooting %",
-     89
+     92
     ],
     [
      "Free throw %",
-     88
+     87
     ],
     [
      "Blocks (per 36)",
-     84
-    ],
-    [
-     "Assist to turnover",
-     79
-    ],
-    [
-     "3-point volume (3PA rate)",
-     73
-    ],
-    [
-     "3-point %",
-     35
-    ],
-    [
-     "Passing (ast per 36)",
-     33
-    ],
-    [
-     "Steals (per 36)",
-     29
-    ],
-    [
-     "Scoring (pts per 36)",
-     27
+     78
     ],
     [
      "Getting to the line (FTA rate)",
-     19
+     75
+    ],
+    [
+     "Turnovers (per 36)",
+     71
+    ],
+    [
+     "Scoring (pts per 36)",
+     51
+    ],
+    [
+     "Assist to turnover",
+     49
     ],
     [
      "Rebounding (per 36)",
-     2
+     46
+    ],
+    [
+     "Steals (per 36)",
+     44
+    ],
+    [
+     "Passing (ast per 36)",
+     43
+    ],
+    [
+     "3-point volume (3PA rate)",
+     0
     ]
    ],
    "grp": "bigs",
    "n": 64,
    "str": [
     [
-     "Turnovers (per 36)",
-     94
-    ],
-    [
      "True shooting %",
-     89
+     92
     ],
     [
      "Free throw %",
-     88
+     87
     ],
     [
      "Blocks (per 36)",
-     84
+     78
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     75
     ]
    ],
    "weak": [
     [
-     "Rebounding (per 36)",
-     2
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     19
-    ],
-    [
-     "Scoring (pts per 36)",
-     27
-    ],
-    [
-     "Steals (per 36)",
-     29
+     "3-point volume (3PA rate)",
+     0
     ]
    ],
    "small": false
   }
  },
  {
-  "rank": 44,
+  "rank": 45,
   "tier": "D",
   "name": "Pryce Sandfort",
   "team": "Nebraska",
@@ -6691,9 +6801,7 @@
   "wt": "215",
   "age": 23.0,
   "espn": 43,
-  "br": 42,
   "cbs": 22,
-  "ndr": 47,
   "note": "One of the best shooters in college with NBA wing size.",
   "swing": "Age and defense.",
   "boom": "Dorian Finney-Smith",
@@ -6711,7 +6819,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 49,
   "ts": 0.644,
   "usg": 23.3,
   "bpm": 11.7,
@@ -6720,7 +6827,7 @@
   "prev_rank": 36,
   "fs": 21,
   "early": "ESPN through Dec 23: 18.7 pts, 4.8 reb, 2.9 ast, 0.4 blk, 45.7 FG%, 38.7% from three (46-119), 63.5 TS% (13 GP, 31.6 min).",
-  "move": "Down 8 since Nov 18. Up 2 since the Dec 6 board (was No. 36).",
+  "move": "Down 9 since Nov 18. Up 2 since the Dec 6 board (was No. 36).",
   "sl": {
    "g": 13,
    "pts": 18.7,
@@ -6736,6 +6843,9 @@
   "sv": 32,
   "tpm": 31,
   "ret": false,
+  "br": 36,
+  "tk": 46,
+  "ndr": 47,
   "adv": {
    "g": 13,
    "mp": 31.6,
@@ -6845,7 +6955,7 @@
   }
  },
  {
-  "rank": 45,
+  "rank": 46,
   "tier": "D",
   "name": "Tyler Tanner",
   "team": "Vanderbilt",
@@ -6855,9 +6965,7 @@
   "wt": "167",
   "age": 21.4,
   "espn": 38,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Quickness and handle create advantages every trip. One of the faces of college hoops.",
   "swing": "Production is All-American level. Size (6-0, 181) is the only thing holding him down.",
   "boom": "Payton Pritchard",
@@ -6876,7 +6984,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 26,
   "ts": 0.612,
   "usg": 26.3,
   "bpm": 12.3,
@@ -6885,7 +6992,7 @@
   "prev_rank": 30,
   "fs": 24,
   "early": "ESPN through Dec 23: 18.1 pts, 5.0 reb, 3.7 ast, 0.2 blk, 52.6 FG%, 34.6% from three (18-52), 63.2 TS% (13 GP, 31.3 min).",
-  "move": "Down 15 since Nov 18.",
+  "move": "Down 16 since Nov 18.",
   "sl": {
    "g": 13,
    "pts": 18.1,
@@ -6901,6 +7008,7 @@
   "sv": 33,
   "tpm": 11,
   "ret": true,
+  "tk": 25,
   "adv": {
    "g": 13,
    "mp": 31.3,
@@ -7002,159 +7110,6 @@
   }
  },
  {
-  "rank": 46,
-  "tier": "D",
-  "name": "Najai Hines",
-  "team": "UConn",
-  "cls": "So",
-  "pos": "C",
-  "ht": "6'11\"",
-  "wt": "278",
-  "age": 20.2,
-  "espn": 42,
-  "br": null,
-  "cbs": null,
-  "ndr": null,
-  "note": "16.3 BLK% and 15.3 OREB% as a freshman. Physical post game and paint presence.",
-  "swing": "Spacing and mobility on the perimeter. ESPN now has him 42nd after leaving him off its September top 60.",
-  "boom": "Jakob Poeltl",
-  "proj": "Kai Jones",
-  "bust": "Donta Hall",
-  "stats": "2025-26 (Fr., Seton Hall): 6.5 PPG, 5.5 RPG, 2.2 BPG in limited minutes. 16.3 BLK%, 15.3 OREB%.",
-  "outlets": 2,
-  "consensus": 30.5,
-  "delta": -8.5,
-  "depth": "Starting C, replacing Tarris Reed Jr. UConn still hunting a second rotation center.",
-  "prev": "2025-26 (Fr., Seton Hall): 6.5 PPG, 5.5 RPG, 2.2 BPG in limited minutes. 16.3 BLK%, 15.3 OREB%.",
-  "outlook": "RotoWire: most interesting piece on the roster, upside is high given how Hurley develops bigs.",
-  "src": [
-   "https://www.rotowire.com/cbasketball/article/college-basketball-team-preview-no-3-uconn-huskies-135858",
-   "https://www.ctinsider.com/sports/uconn-mens-basketball/article/uconn-huskies-basketball-roster-transfer-portal-22217757.php",
-   "https://sports.yahoo.com/articles/where-uconn-men-basketball-roster-212500991.html",
-   "https://uconnhuskies.com/sports/mens-basketball/roster/colben-landrew/15799"
-  ],
-  "tk": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": 52,
-  "fs": null,
-  "early": "ESPN through Dec 23: 11.6 pts, 6.3 reb, 1.2 ast, 1.9 blk, 67.9 FG%, no threes attempted, 73.3 TS% (13 GP, 24.4 min).",
-  "move": "Up 6 since Nov 18. Up 22 since the Dec 6 board (was No. 52).",
-  "sl": {
-   "g": 13,
-   "pts": 11.6,
-   "reb": 6.3,
-   "ast": 1.2,
-   "blk": 1.9,
-   "stl": 0.8,
-   "fg": 67.9,
-   "ft": 82.0,
-   "tp": null,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": 19,
-  "ret": true,
-  "adv": {
-   "g": 13,
-   "mp": 24.4,
-   "gsc": 12.3,
-   "tov": 1.2,
-   "ts": 73.3,
-   "efg": 67.9,
-   "tpar": 0.0,
-   "ftr": 61.7,
-   "ato": 1.0,
-   "tpa": 0,
-   "tpm": 0,
-   "fta": 50,
-   "p36pts": 17.1,
-   "p36reb": 9.3,
-   "p36ast": 1.8,
-   "p36stl": 1.1,
-   "p36blk": 2.8,
-   "p36to": 1.8
-  },
-  "sw": {
-   "all": [
-    [
-     "True shooting %",
-     92
-    ],
-    [
-     "Free throw %",
-     87
-    ],
-    [
-     "Blocks (per 36)",
-     78
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     75
-    ],
-    [
-     "Turnovers (per 36)",
-     71
-    ],
-    [
-     "Scoring (pts per 36)",
-     51
-    ],
-    [
-     "Assist to turnover",
-     49
-    ],
-    [
-     "Rebounding (per 36)",
-     46
-    ],
-    [
-     "Steals (per 36)",
-     44
-    ],
-    [
-     "Passing (ast per 36)",
-     43
-    ],
-    [
-     "3-point volume (3PA rate)",
-     0
-    ]
-   ],
-   "grp": "bigs",
-   "n": 64,
-   "str": [
-    [
-     "True shooting %",
-     92
-    ],
-    [
-     "Free throw %",
-     87
-    ],
-    [
-     "Blocks (per 36)",
-     78
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     75
-    ]
-   ],
-   "weak": [
-    [
-     "3-point volume (3PA rate)",
-     0
-    ]
-   ],
-   "small": false
-  }
- },
- {
   "rank": 47,
   "tier": "D",
   "name": "Jeremy Fears Jr.",
@@ -7165,9 +7120,7 @@
   "wt": "",
   "age": 22.2,
   "espn": 39,
-  "br": 53,
   "cbs": 28,
-  "ndr": 58,
   "note": "NPOY candidate and likely national assists leader.",
   "swing": "Led the nation in assists last season and made AP second-team All-American. Translation audit still applies: shaky three and below-average finishing for a 6-2 guard.",
   "boom": "Reggie Jackson",
@@ -7185,7 +7138,6 @@
    "https://www.sports-reference.com/cbb/players/jeremy-fears-jr-1.html",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 40,
   "ts": 0.576,
   "usg": 24.3,
   "bpm": 11.6,
@@ -7211,6 +7163,9 @@
   "sv": 26,
   "tpm": 40,
   "ret": true,
+  "br": 53,
+  "tk": 32,
+  "ndr": 58,
   "adv": {
    "g": 13,
    "mp": 29.8,
@@ -7327,9 +7282,7 @@
   "age": 20.3,
   "age_est": true,
   "espn": null,
-  "br": 36,
   "cbs": null,
-  "ndr": null,
   "note": "6-4 sophomore guard at New Mexico. One of the top scorers in the country.",
   "swing": "Size and defense for a 6-4 scorer.",
   "boom": "Will Barton",
@@ -7345,7 +7298,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5254338"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -7490,9 +7442,7 @@
   "age": 20.5,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-4 sophomore at McNeese. One of the top scorers in the country.",
   "swing": "Shooting from three.",
   "boom": "Cameron Payne",
@@ -7508,7 +7458,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -7640,9 +7589,7 @@
   "wt": "255",
   "age": 23.9,
   "espn": 75,
-  "br": null,
   "cbs": null,
-  "ndr": 60,
   "note": "Croatian 7-footer in his fifth college season, twin brother of Zvonimir. Shoots on volume and passes well for his size. NBA Draft Room calls him very skilled for a 7-1 center but heavy-footed.",
   "swing": "Defending in space. If he cannot guard pick-and-rolls at the NBA level he is a two-way contract at best.",
   "boom": "Kelly Olynyk",
@@ -7661,7 +7608,6 @@
    "https://nbadraftroom.com/tomislav-ivisic/",
    "https://sports.yahoo.com/articles/5-illinois-players-wont-back-012241133.html"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -7686,6 +7632,7 @@
   "sv": 55,
   "tpm": 111,
   "ret": false,
+  "ndr": 60,
   "adv": {
    "g": 12,
    "mp": 21.8,
@@ -7805,9 +7752,7 @@
   "wt": "202",
   "age": 18.5,
   "espn": 47,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Smooth big wing with deep range and the size to shoot over defenders. Makes the game look easy. Playing his best ball in Big Ten play.",
   "swing": "Frame and spacing. CBS: needs muscle on a 6-10, 195 frame and a knockdown jumper. Maryland's double-big lineup means a tough shot diet. Could be a multi-year college player.",
   "boom": "Brandon Ingram",
@@ -7829,7 +7774,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 39,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -7854,6 +7798,7 @@
   "sv": null,
   "tpm": 45,
   "ret": true,
+  "tk": 40,
   "adv": {
    "g": 13,
    "mp": 18.2,
@@ -7970,9 +7915,7 @@
   "age": 19.2,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-4 freshman at Michigan State. A bench scorer.",
   "swing": "Inside-the-arc scoring.",
   "boom": "Austin Rivers",
@@ -7988,7 +7931,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -8128,9 +8070,7 @@
   "age": 21.8,
   "age_est": false,
   "espn": 55,
-  "br": 22,
   "cbs": null,
-  "ndr": null,
   "note": "6-4 SG at Houston. A scorer who is shooting it well from three.",
   "swing": "Whether the jump shot holds up at this volume.",
   "boom": "Donte DiVincenzo",
@@ -8146,7 +8086,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -8171,6 +8110,7 @@
   "sv": 27,
   "tpm": null,
   "ret": true,
+  "br": 22,
   "adv": {
    "g": 13,
    "mp": 27.5,
@@ -8283,9 +8223,7 @@
   "age": 20.5,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-4 sophomore point guard at Southern Illinois. A big scorer who creates and shoots it great from three.",
   "swing": "Whether the scoring holds up against high-major size, likely after a transfer.",
   "boom": "Alec Burks",
@@ -8302,7 +8240,6 @@
    "https://x.com/KJScouting/status/2132281620690526402",
    "https://www.espn.com/mens-college-basketball/player/_/id/5313875/jalen-haynes"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -8447,9 +8384,7 @@
   "age": 19.5,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-8 freshman forward at Northern Arizona, from Bafoussam, Cameroon. An efficient scorer and rebounder.",
   "swing": "The jumper and adding strength at 205 pounds.",
   "boom": "Robert Covington",
@@ -8463,7 +8398,6 @@
   "prev": "",
   "outlook": "Added in the Dec 15 update. Productive and efficient as a freshman in the Big Sky. Needs another year, likely at a bigger program.",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -8605,9 +8539,7 @@
   "age": 22.6,
   "age_est": true,
   "espn": 62,
-  "br": 44,
   "cbs": null,
-  "ndr": null,
   "note": "6-7 SF at Virginia. A scorer who shoots it from three.",
   "swing": "Turnovers.",
   "boom": "Taurean Prince",
@@ -8623,7 +8555,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -8648,6 +8579,7 @@
   "sv": 76,
   "tpm": 128,
   "ret": false,
+  "br": 44,
   "adv": {
    "g": 13,
    "mp": 28.1,
@@ -8761,10 +8693,7 @@
   "wt": "170",
   "age": 20.0,
   "espn": 52,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -8811,6 +8740,7 @@
   "sv": 30,
   "tpm": 32,
   "ret": true,
+  "br": 26,
   "adv": {
    "g": 14,
    "mp": 29.4,
@@ -8921,10 +8851,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -9087,10 +9014,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -9171,9 +9095,7 @@
   "wt": "",
   "age": 21.7,
   "espn": 90,
-  "br": 35,
   "cbs": null,
-  "ndr": null,
   "note": "Forward-sized ball handler who creates at all three levels.",
   "swing": "Maturity and mid-major competition.",
   "boom": "Obi Toppin",
@@ -9190,7 +9112,6 @@
    "https://www.sports-reference.com/cbb/players/roman-domon-1.html",
    "https://hoopssicko.substack.com/p/way-too-early-2027-nba-draft-big"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -9215,6 +9136,7 @@
   "sv": 95,
   "tpm": 113,
   "ret": true,
+  "br": 37,
   "adv": {
    "g": 14,
    "mp": 31.6,
@@ -9339,9 +9261,7 @@
   "age": 24.1,
   "age_est": false,
   "espn": 100,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "7-2 senior at Wichita State. A big scorer and rebounder who doesn't pass much.",
   "swing": "Mobility on defense.",
   "boom": "Jay Huff",
@@ -9357,7 +9277,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -9502,9 +9421,7 @@
   "age": 20.7,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-11 sophomore at Iowa. A skilled big who passes.",
   "swing": "Rebounding for a 6-11 big.",
   "boom": "Jakob Poeltl",
@@ -9520,7 +9437,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -9665,9 +9581,7 @@
   "age": 21.2,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-10 sophomore at Eastern Michigan. Scores, rebounds and passes.",
   "swing": "Strength and level of competition.",
   "boom": "Richaun Holmes",
@@ -9683,7 +9597,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -9814,9 +9727,7 @@
   "age": 23.0,
   "age_est": false,
   "espn": 80,
-  "br": 46,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 PG at UConn. Scores and runs the offense, but the three is shaky.",
   "swing": "Shooting efficiency as a lead guard.",
   "boom": "Norman Powell",
@@ -9832,7 +9743,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -9857,6 +9767,7 @@
   "sv": 50,
   "tpm": 79,
   "ret": false,
+  "br": 46,
   "adv": {
    "g": 12,
    "mp": 32.1,
@@ -9973,9 +9884,7 @@
   "age": 22.7,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 senior at Georgia. A scorer who rebounds and makes plays.",
   "swing": "Shot creation.",
   "boom": "Joe Harris",
@@ -9991,7 +9900,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -10131,9 +10039,7 @@
   "wt": "250",
   "age": 21.4,
   "espn": 12,
-  "br": 10,
   "cbs": 9,
-  "ndr": 24,
   "note": "Rim-protecting length, passing touch, and first signs of range (8 of 31 from three).",
   "swing": "Health. Has to stay on the floor for a full season.",
   "boom": "Joakim Noah",
@@ -10153,7 +10059,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 11,
   "ts": 0.645,
   "usg": 21.1,
   "bpm": 10.9,
@@ -10179,6 +10084,9 @@
   "tpm": 6,
   "ret": true,
   "inj": "High ankle sprain (Dec 15), missed the last two games",
+  "br": 11,
+  "tk": 12,
+  "ndr": 24,
   "adv": {
    "g": 11,
    "mp": 25.4,
@@ -10299,9 +10207,7 @@
   "age": 19.1,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 freshman guard at Illinois, from Kankakee. Illinois' top in-state recruit and Kankakee's all-time leading scorer. Very efficient in a bench role.",
   "swing": "Strength and a bigger role. He is 180 pounds and plays behind a deep Illinois backcourt.",
   "boom": "Jeremy Lamb",
@@ -10315,7 +10221,6 @@
   "prev": "",
   "outlook": "Added in the Dec 15 update. Long, bouncy wing with defensive tools. Needs another year and a bigger role.",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -10461,9 +10366,7 @@
   "age": 20.6,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-8 sophomore forward at South Dakota State, from Eagan, Minn. Barely played at Colorado State last year. An efficient scorer and rebounder who shoots it well everywhere.",
   "swing": "Doing it against better competition. Summit League schedule and he barely passes.",
   "boom": "Kenneth Faried",
@@ -10477,7 +10380,6 @@
   "prev": "",
   "outlook": "Added in the Dec 15 update. Big breakout after transferring from Colorado State. Needs another year to prove it.",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -10617,10 +10519,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -10782,10 +10681,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -10948,10 +10844,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -11124,9 +11017,7 @@
   "age": 19.7,
   "age_est": false,
   "espn": 53,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-11 freshman starter at Wake Forest. Scores, rebounds and gets steals and blocks.",
   "swing": "The jumper and his frame at 225 pounds.",
   "boom": "Dwight Powell",
@@ -11142,7 +11033,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5144551"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -11263,9 +11153,7 @@
   "age": 24.4,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-9 sophomore from Antwerp, Belgium, starting at Virginia. Scores, rebounds, gets steals and hits threes.",
   "swing": "Speed. Can he guard wings?",
   "boom": "Bobby Portis",
@@ -11281,7 +11169,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5311846"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -11425,9 +11312,7 @@
   "wt": "205",
   "age": 19.6,
   "espn": 26,
-  "br": null,
   "cbs": 30,
-  "ndr": 37,
   "note": "6-5 with a 6-9 wingspan (CBS). Plays on or off the ball and already has chemistry with high school teammate Marcus Spears Jr.",
   "swing": "Efficiency. The outlets have him in the 20s, and HoopObsession has him 14th. He needs his shooting to come up to prove them right.",
   "boom": "Evan Turner",
@@ -11448,7 +11333,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 28,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -11473,6 +11357,7 @@
   "sv": 24,
   "tpm": 22,
   "ret": true,
+  "tk": 27,
   "adv": {
    "g": 13,
    "mp": 27.7,
@@ -11581,9 +11466,7 @@
   "age": 20.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-10 sophomore big at Rutgers. A productive scorer and rebounder.",
   "swing": "Defense in space and range.",
   "boom": "Jordan Hill",
@@ -11599,7 +11482,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5101850"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -11736,9 +11618,7 @@
   "age": 20.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-6 sophomore at Vanderbilt. An efficient wing scorer.",
   "swing": "Volume.",
   "boom": "Taurean Prince",
@@ -11754,7 +11634,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -11894,9 +11773,7 @@
   "wt": "",
   "age": 20.6,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-7 redshirt sophomore wing at Nebraska. An efficient scorer who shoots it well from three. Big Ten Sixth Man of the Year and All-Freshman as a redshirt freshman.",
   "swing": "Defense and rebounding.",
   "boom": "Joe Harris",
@@ -11912,7 +11789,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -12051,10 +11927,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -12222,9 +12095,7 @@
   "wt": "230",
   "age": 22.5,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": 59,
   "note": "Moves like an NBA big with upside to grow into.",
   "swing": "Older for the class. Still raw offensively.",
   "boom": "Jakob Poeltl",
@@ -12241,7 +12112,6 @@
    "https://www.swxlocalsports.com/spokane/gonzaga/mens-basketball/how-massamba-diop-elevates-gonzaga-s-2026-27-outlook-expectations-roster/article_022c715b-897a-409f-ba46-b253d691fd6f.html",
    "https://www.si.com/college/gonzaga/basketball/ranking-gonzaga-11-newcomers-projected-impact-2026-27"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -12266,6 +12136,7 @@
   "sv": null,
   "tpm": 57,
   "ret": true,
+  "ndr": 59,
   "adv": {
    "g": 12,
    "mp": 23.7,
@@ -12368,9 +12239,7 @@
   "wt": "240",
   "age": 19.1,
   "espn": 34,
-  "br": 21,
   "cbs": null,
-  "ndr": 13,
   "note": "7'2\" freshman who reclassified into 2026 and joined Louisville a year early. Weak-side rim protector who has already made some threes. Had shoulder surgery earlier in 2026 (ESPN). Vecenie (44th) sees him as a multi-year player.",
   "swing": "Minutes. He is behind Bidunga, and the offense beyond lobs, putbacks and spot threes is unproven.",
   "boom": "Jakob Poeltl",
@@ -12390,7 +12259,6 @@
    "espn.com (Ekezie commit)",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "tk": 25,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -12415,6 +12283,7 @@
   "sv": 44,
   "tpm": 26,
   "ret": true,
+  "tk": 37,
   "adv": {
    "g": 13,
    "mp": 13.5,
@@ -12521,10 +12390,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -12693,9 +12559,7 @@
   "age": 22.5,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-4 junior at UCLA. A guard who scores and creates for others.",
   "swing": "Shooting efficiency.",
   "boom": "Ayo Dosunmu",
@@ -12711,7 +12575,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -12851,9 +12714,7 @@
   "wt": "210",
   "age": 19.7,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Big-time tools. Runs the floor, faces up, and the shot has improved. Could defend 1 through 5.",
   "swing": "Path to minutes. CBS: in a dogfight with Boumtje-Boumtje to start at the 4 and competing with Belmont transfer Drew Scharnowski off the bench. Can he be a one-and-done lottery pick without being a focal point?",
   "boom": "Andre Drummond",
@@ -12876,7 +12737,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 16,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -12901,6 +12761,7 @@
   "sv": null,
   "tpm": 39,
   "ret": true,
+  "tk": 31,
   "adv": {
    "g": 11,
    "mp": 12.7,
@@ -13017,10 +12878,8 @@
   "stats": "",
   "prev": "New add, Nov 2026. Prior-season line not pulled yet.",
   "src": [],
-  "tk": 53,
   "ho": null,
   "cbs": null,
-  "ndr": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -13039,7 +12898,6 @@
   "tier": "F",
   "prev_rank": 89,
   "espn": 72,
-  "br": null,
   "fs": null,
   "outlets": 4,
   "consensus": 74.2,
@@ -13062,6 +12920,7 @@
   "sv": 83,
   "tpm": 89,
   "ret": true,
+  "tk": 58,
   "adv": {
    "g": 3,
    "mp": 18.7,
@@ -13173,9 +13032,7 @@
   "wt": "205",
   "age": 20.8,
   "espn": 67,
-  "br": null,
   "cbs": 29,
-  "ndr": 31,
   "note": "Power guard who scores in bunches.",
   "swing": "Streaky from three. Needs more than scoring bursts.",
   "boom": "Luke Kennard",
@@ -13195,7 +13052,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 33,
   "ts": 0.632,
   "usg": 19.2,
   "bpm": 7.8,
@@ -13220,6 +13076,8 @@
   "sv": 43,
   "tpm": 33,
   "ret": true,
+  "tk": 42,
+  "ndr": 31,
   "adv": {
    "g": 13,
    "mp": 31.8,
@@ -13336,9 +13194,7 @@
   "age": 21.9,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 junior at Indiana. A scorer who shoots it.",
   "swing": "Creating his own shot.",
   "boom": "Anthony Morrow",
@@ -13354,7 +13210,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -13499,9 +13354,7 @@
   "age": 26.0,
   "age_est": true,
   "espn": 73,
-  "br": 49,
   "cbs": null,
-  "ndr": null,
   "note": "6-3 SG at Utah State. A big scorer, but the three hasn't fallen.",
   "swing": "Size and shooting at the NBA level.",
   "boom": "Norman Powell",
@@ -13517,7 +13370,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -13542,6 +13394,7 @@
   "sv": 65,
   "tpm": 104,
   "ret": false,
+  "br": 49,
   "adv": {
    "g": 13,
    "mp": 31.3,
@@ -13665,9 +13518,7 @@
   "wt": "265",
   "age": 23.7,
   "espn": 68,
-  "br": 50,
   "cbs": null,
-  "ndr": 36,
   "note": "Rim-protecting enforcer with a 7'7\" wingspan and switch agility.",
   "swing": "Translation audit: capped as a rotational big by every outlet. No offensive creation.",
   "boom": "Tyler Zeller",
@@ -13686,7 +13537,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 46,
   "ts": 0.61,
   "usg": 19.4,
   "bpm": 8.6,
@@ -13711,6 +13561,9 @@
   "sv": 53,
   "tpm": 37,
   "ret": false,
+  "br": 50,
+  "tk": 49,
+  "ndr": 49,
   "adv": {
    "g": 13,
    "mp": 26.2,
@@ -13823,9 +13676,7 @@
   "age": 21.7,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-9 junior at Texas A&M. A forward who scores, rebounds and spaces the floor.",
   "swing": "Free throws.",
   "boom": "Glen Davis",
@@ -13841,7 +13692,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -13989,9 +13839,7 @@
   "wt": "",
   "age": 22.9,
   "espn": 24,
-  "br": 39,
   "cbs": 25,
-  "ndr": 44,
   "note": "Skilled, high-feel big who passes and handles.",
   "swing": "Age and athleticism. Role player ceiling.",
   "boom": "Mason Plumlee",
@@ -14010,7 +13858,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 36,
   "ts": 0.594,
   "usg": 22.6,
   "bpm": 10.8,
@@ -14035,6 +13882,9 @@
   "sv": 48,
   "tpm": 50,
   "ret": false,
+  "br": 40,
+  "tk": 33,
+  "ndr": 44,
   "adv": {
    "g": 13,
    "mp": 29.7,
@@ -14158,9 +14008,7 @@
   "wt": "",
   "age": 22.8,
   "espn": 58,
-  "br": 41,
   "cbs": null,
-  "ndr": 39,
   "note": "Shooting specialist forward.",
   "swing": "Elite shooter. Defense and athleticism decide whether he is a first-round specialist or a second-rounder.",
   "boom": "Chandler Parsons",
@@ -14180,7 +14028,6 @@
    "https://en.wikipedia.org/wiki/Malachi_Moreno",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 45,
   "ts": 0.693,
   "usg": 21.2,
   "bpm": 11.4,
@@ -14205,6 +14052,9 @@
   "sv": 58,
   "tpm": 52,
   "ret": false,
+  "br": 41,
+  "tk": 48,
+  "ndr": 39,
   "adv": {
    "g": 13,
    "mp": 34.2,
@@ -14328,9 +14178,7 @@
   "wt": "205",
   "age": 18.9,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": 42,
   "note": "Long wing with size (7'3\" wingspan per NDR). Came in billed as a shooter, but the three has not fallen yet.",
   "swing": "The jumper. He came in billed as a shooter at 6-8, and it has to show up. CBS also wants to see his handle and his competitiveness on defense.",
   "boom": "Franz Wagner",
@@ -14352,7 +14200,6 @@
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas",
    "247sports.com (Diebler first practice)"
   ],
-  "tk": 21,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -14377,6 +14224,7 @@
   "sv": null,
   "tpm": 12,
   "ret": true,
+  "tk": 34,
   "adv": {
    "g": 14,
    "mp": 18.4,
@@ -14488,9 +14336,7 @@
   "wt": "230",
   "age": 22.1,
   "espn": 35,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Defensive-minded forward.",
   "swing": "Offense.",
   "boom": "Justin Holiday",
@@ -14508,7 +14354,6 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": 51,
   "ts": 0.601,
   "usg": 18.1,
   "bpm": 10.5,
@@ -14533,6 +14378,8 @@
   "sv": 41,
   "tpm": 65,
   "ret": false,
+  "br": 47,
+  "tk": 54,
   "adv": {
    "g": 13,
    "mp": 26.5,
@@ -14644,9 +14491,7 @@
   "wt": "200",
   "age": 21.0,
   "espn": 50,
-  "br": 17,
   "cbs": null,
-  "ndr": 16,
   "note": "Athleticism, shotmaking, and passing IQ should pop in a larger role.",
   "swing": "Unproven as a primary option.",
   "boom": "Naji Marshall",
@@ -14665,7 +14510,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 20,
   "ts": 0.584,
   "usg": 23.6,
   "bpm": 9.8,
@@ -14690,6 +14534,9 @@
   "sv": 34,
   "tpm": 23,
   "ret": true,
+  "br": 35,
+  "tk": 26,
+  "ndr": 20,
   "adv": {
    "g": 12,
    "mp": 31.8,
@@ -14813,9 +14660,7 @@
   "wt": "220",
   "age": 20.6,
   "espn": 32,
-  "br": null,
   "cbs": null,
-  "ndr": 32,
   "note": "Big, strong wing with special tools.",
   "swing": "Skill refinement. Just starting to figure it out.",
   "boom": "Will Barton",
@@ -14835,7 +14680,6 @@
    "https://www.sourcehoops.com/miami-columbus-standout-caleb-gaskins-named-mr-basketball",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 31,
   "ts": 0.59,
   "usg": 21.2,
   "bpm": 5.4,
@@ -14860,6 +14704,8 @@
   "sv": 35,
   "tpm": 47,
   "ret": true,
+  "tk": 30,
+  "ndr": 32,
   "adv": {
    "g": 14,
    "mp": 28.1,
@@ -14979,9 +14825,7 @@
   "wt": "198",
   "age": 19.5,
   "espn": 28,
-  "br": 32,
   "cbs": null,
-  "ndr": 26,
   "note": "Backcourt versatility and defense. Started last year in first-round projections.",
   "swing": "Consistency. A monster opener, then a 1-7 night against his old team. A full NBL season will tell whether the jump is real.",
   "boom": "Dyson Daniels",
@@ -15004,7 +14848,6 @@
    "nbl.com.au (Beatdown: United vs Phoenix, 9/25/26)",
    "melbourneutd.com.au (Round 2 preview)"
   ],
-  "tk": 37,
   "ts": 0.5,
   "usg": 22.9,
   "bpm": null,
@@ -15028,7 +14871,10 @@
   },
   "sv": 37,
   "tpm": 44,
-  "ret": true
+  "ret": true,
+  "br": 39,
+  "tk": 35,
+  "ndr": 26
  },
  {
   "rank": 97,
@@ -15041,9 +14887,7 @@
   "wt": "190",
   "age": 18.7,
   "espn": 59,
-  "br": null,
   "cbs": null,
-  "ndr": 23,
   "note": "Quick, wiry combo guard with scoring and playmaking instincts.",
   "swing": "Shooting. He's healthy and on the floor at Baylor, and CBS and the Star-Telegram both call the Mingo brothers slashers first. The jumper decides how high he goes.",
   "boom": "Bruce Brown",
@@ -15065,7 +14909,6 @@
    "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 27,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -15090,6 +14933,8 @@
   "sv": 56,
   "tpm": 25,
   "ret": true,
+  "tk": 36,
+  "ndr": 37,
   "adv": {
    "g": 12,
    "mp": 24.0,
@@ -15214,9 +15059,7 @@
   "age": 23.4,
   "age_est": false,
   "espn": 93,
-  "br": 45,
   "cbs": null,
-  "ndr": null,
   "note": "6-8 PF at Arizona State. One of the biggest scorers in the country, but the three hasn't fallen.",
   "swing": "Shooting. The three hasn't fallen so far.",
   "boom": "Kyle Singler",
@@ -15232,7 +15075,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -15257,6 +15099,7 @@
   "sv": 87,
   "tpm": 123,
   "ret": false,
+  "br": 45,
   "adv": {
    "g": 13,
    "mp": 37.8,
@@ -15377,9 +15220,7 @@
   "age": 23.4,
   "age_est": false,
   "espn": 69,
-  "br": 34,
   "cbs": null,
-  "ndr": 29,
   "note": "6-5 SG at BYU. A scorer who is shooting it great from three.",
   "swing": "Can he do more than shoot against NBA athletes?",
   "boom": "Donte DiVincenzo",
@@ -15395,7 +15236,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -15421,6 +15261,8 @@
   "tpm": 95,
   "ret": true,
   "inj": "Broken left wrist, had surgery Dec 9, out 4-6 weeks",
+  "br": 38,
+  "ndr": 25,
   "adv": {
    "g": 9,
    "mp": 28.2,
@@ -15536,9 +15378,7 @@
   "wt": "190",
   "age": 21.2,
   "espn": 56,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Shooting specialist.",
   "swing": "Everything else.",
   "boom": "Arron Afflalo",
@@ -15555,7 +15395,6 @@
    "https://www.sports-reference.com/cbb/players/paul-mcneil-jr-1.html",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 60,
   "ts": 0.635,
   "usg": 20.0,
   "bpm": 7.6,
@@ -15580,6 +15419,8 @@
   "sv": 68,
   "tpm": 69,
   "ret": true,
+  "br": 42,
+  "tk": 60,
   "adv": {
    "g": 14,
    "mp": 33.6,
@@ -15696,9 +15537,7 @@
   "age": 20.9,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "7-0 sophomore from Zagreb, Croatia. An efficient scorer and elite rebounder as Penn State's starting center.",
   "swing": "Mobility in ball screens against Big Ten guards.",
   "boom": "Jakob Poeltl",
@@ -15714,7 +15553,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5312025"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -15851,9 +15689,7 @@
   "age": 21.8,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-2 junior at Ohio State. A big scorer who also runs the offense.",
   "swing": "Size and defense.",
   "boom": "Seth Curry",
@@ -15869,7 +15705,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -15894,6 +15729,7 @@
   "sv": 73,
   "tpm": null,
   "ret": true,
+  "br": 25,
   "adv": {
    "g": 14,
    "mp": 32.6,
@@ -16014,9 +15850,7 @@
   "age": 22.8,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-11 senior at Michigan. An efficient scorer and solid rebounder.",
   "swing": "Rim protection.",
   "boom": "Mason Plumlee",
@@ -16032,7 +15866,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -16057,6 +15890,7 @@
   "sv": 69,
   "tpm": null,
   "ret": false,
+  "br": 58,
   "adv": {
    "g": 12,
    "mp": 26.6,
@@ -16172,9 +16006,7 @@
   "wt": "262",
   "age": 20.0,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": 45,
   "note": "Skilled lefty big with touch and a three-ball. Was #25 on the 2026 GSR board.",
   "swing": "Slow on defense. NDR has him 15th, no other outlet in range.",
   "boom": "Nikola Vucevic",
@@ -16196,7 +16028,6 @@
    "aba-liga.com (preseason 9/9/26)",
    "aba-liga.com (U19 Final Tournament MVP)"
   ],
-  "tk": null,
   "ts": 0.603,
   "usg": 26.5,
   "bpm": null,
@@ -16220,7 +16051,8 @@
   },
   "sv": null,
   "tpm": 101,
-  "ret": true
+  "ret": true,
+  "ndr": 45
  },
  {
   "rank": 105,
@@ -16234,9 +16066,7 @@
   "age": 20.3,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-2 freshman guard at South Carolina, from Cleveland. Ohio's Mr. Basketball and an ESPN top-20 recruit. A scorer who is shooting it well from three.",
   "swing": "Size and some playmaking for a 6-2 guard.",
   "boom": "Avery Bradley",
@@ -16250,7 +16080,6 @@
   "prev": "",
   "outlook": "Added in the Dec 15 update. Scorer with a real recruiting pedigree. Needs another year to grow as a lead guard.",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -16382,10 +16211,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -16549,9 +16375,7 @@
   "wt": "280",
   "age": 19.6,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Enormous frame with passing flashes.",
   "swing": "Defensive discipline has to earn him minutes with Kelvin Sampson.",
   "boom": "Steven Adams",
@@ -16569,7 +16393,6 @@
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -16699,9 +16522,7 @@
   "wt": "",
   "age": 22.0,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "All-American big with huge production. Tankathon has him 59th. Back to non-contact work as of Dec 8, not yet practicing full-go.",
   "swing": "Torn ACL. Return date unclear, and age caps the upside even when healthy.",
   "boom": "John Collins",
@@ -16717,7 +16538,6 @@
   ],
   "rank": 108,
   "tier": "F",
-  "tk": 59,
   "ts": 0.571,
   "usg": 31.3,
   "bpm": 9.8,
@@ -16735,22 +16555,20 @@
   "inj": "Torn ACL. Return pushed back, likely into Big 12 play",
   "sv": null,
   "tpm": 81,
-  "ret": false
+  "ret": false,
+  "tk": 59
  },
  {
   "wt": "",
   "age": 22.8,
   "espn": 91,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "Started his career at Auburn before transferring to Alabama.",
   "outlets": 1,
   "consensus": 91.0,
   "delta": 7.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -16909,9 +16727,7 @@
   "wt": "",
   "age": 18.8,
   "espn": 51,
-  "br": 16,
   "cbs": null,
-  "ndr": 30,
   "note": "Explosive leaper who covers ground fast.",
   "swing": "Handle and outside shot need work.",
   "boom": "VJ Edgecombe",
@@ -16930,7 +16746,6 @@
    "twowayhoops.substack.com (LBA 2026-27 preview)",
    "takingthecharge.substack.com (EuroCup power rankings)"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -16954,7 +16769,9 @@
   },
   "sv": 36,
   "tpm": 86,
-  "ret": true
+  "ret": true,
+  "br": 16,
+  "ndr": 30
  },
  {
   "rank": 111,
@@ -16967,9 +16784,7 @@
   "wt": "215",
   "age": 19.3,
   "espn": 27,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Pogo-stick big. Lob threat, shot-blocker, rebounder.",
   "swing": "Weight (205) and rawness. Fens gives UNC a veteran fallback if Keita is not ready.",
   "boom": "DeAndre Jordan",
@@ -16990,7 +16805,6 @@
    "cbssports.com (UNC roster breakdown)",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 38,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -17015,6 +16829,7 @@
   "sv": null,
   "tpm": 62,
   "ret": true,
+  "tk": 51,
   "adv": {
    "g": 13,
    "mp": 20.7,
@@ -17115,16 +16930,13 @@
   "wt": "",
   "age": 23.2,
   "espn": 99,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "Previously at Tulsa and Memphis.",
   "outlets": 1,
   "consensus": 99.0,
   "delta": 10.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -17288,9 +17100,7 @@
   "age": 24.5,
   "age_est": false,
   "espn": 92,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-9 senior at Pittsburgh. A productive scorer and rebounder.",
   "swing": "Range and free throws.",
   "boom": "Trevor Booker",
@@ -17306,7 +17116,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -17331,6 +17140,7 @@
   "sv": 75,
   "tpm": null,
   "ret": false,
+  "br": 54,
   "adv": {
    "g": 14,
    "mp": 28.9,
@@ -17438,9 +17248,7 @@
   "wt": "201",
   "age": 19.2,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": 48,
   "note": "6-8 shooting wing. Can handle and run some offense. NextGen EuroLeague All-Star Five, BWB Global in LA.",
   "swing": "Health first, then minutes. He needs a real role on a Betclic ELITE playoff team in the second half to give scouts adult tape. If he gets it, the shooting and size make him a second-round to late-first name. If not, he is a 2028 prospect.",
   "boom": "Evan Fournier",
@@ -17462,7 +17270,6 @@
    "tonicradio.fr",
    "fiba.basketball"
   ],
-  "tk": 47,
   "ts": 0.576,
   "usg": 27.7,
   "bpm": null,
@@ -17475,7 +17282,9 @@
   "sl": null,
   "sv": null,
   "tpm": 66,
-  "ret": true
+  "ret": true,
+  "tk": 52,
+  "ndr": 48
  },
  {
   "rank": 115,
@@ -17488,9 +17297,7 @@
   "wt": "",
   "age": 20.3,
   "espn": 54,
-  "br": 38,
   "cbs": null,
-  "ndr": null,
   "note": "Seven-footer with explosive finishes and a stretch-big skill set. The three has been cold so far.",
   "swing": "Cleared Sept 24 after missing the Bahamas trip. Needs to earn the stretch-four job quickly after sitting out the summer games.",
   "boom": "Spencer Hawes",
@@ -17512,7 +17319,6 @@
    "proballers.com",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 35,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -17537,6 +17343,8 @@
   "sv": null,
   "tpm": 56,
   "ret": true,
+  "br": 48,
+  "tk": 47,
   "adv": {
    "g": 13,
    "mp": 17.5,
@@ -17649,9 +17457,7 @@
   "age": 24.2,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-6, 235-pound fifth-year forward at St. John's. Averaged 19.3 points and 7.1 rebounds at Auburn in 2025-26, went undrafted in June, played Summer League for Miami on an Exhibit 10 deal, then won a court ruling for a fifth college season.",
   "swing": "Defense and an off-ball role. He will not be a go-to scorer in the NBA, so he has to guard and fit.",
   "boom": "Taurean Prince",
@@ -17669,7 +17475,6 @@
    "https://www.si.com/college/auburn/basketball/former-auburn-forward-granted-5th-year-eligibility-exploring-transfer-options",
    "https://www.espn.com/mens-college-basketball/player/_/id/5075625/keyshawn-hall"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -17809,9 +17614,7 @@
   "wt": "225",
   "age": 19.3,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "2025 Nike EYBL MVP and back-to-back Peach Jam champ. Physical inside-out scorer with an improving perimeter game.",
   "swing": "Summer production says starter. CBS says sixth man. Minutes decide whether B/R (5th) or ESPN (outside 60) is right.",
   "boom": "Naji Marshall",
@@ -17834,7 +17637,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 34,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -17859,6 +17661,7 @@
   "sv": null,
   "tpm": 35,
   "ret": true,
+  "tk": 39,
   "adv": {
    "g": 13,
    "mp": 20.8,
@@ -17967,10 +17770,7 @@
   "rank": 118,
   "tier": "F",
   "espn": null,
-  "br": 52,
   "cbs": null,
-  "ndr": 50,
-  "tk": null,
   "fs": null,
   "ho": null,
   "ts": null,
@@ -18016,22 +17816,21 @@
   },
   "sv": null,
   "tpm": 99,
-  "ret": true
+  "ret": true,
+  "br": 52,
+  "ndr": 50
  },
  {
   "wt": "",
   "age": 24.6,
   "espn": 98,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "Previously at Virginia Tech and Maryland.",
   "outlets": 1,
   "consensus": 98.0,
   "delta": -3.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -18192,9 +17991,7 @@
   "age": 23.0,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-2 senior at Oregon State. A lead guard who scores and creates.",
   "swing": "Size at the point.",
   "boom": "Langston Galloway",
@@ -18210,7 +18007,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -18341,9 +18137,7 @@
   "wt": "200",
   "age": 19.9,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "High-flying wing, great cutter, long wingspan. CBS: 'it's going to be hard to keep Toure off the floor.' Chiseled 6-5, 200 frame and takes defense seriously.",
   "swing": "Jumper. CBS and B/R agree: if the shot pops, he is a one-and-done prospect. Starts the year pushing Wilkinson at the 2.",
   "boom": "Lance Stephenson",
@@ -18367,7 +18161,6 @@
    "hoopobsession.com/2027NBADraft.html",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -18503,9 +18296,7 @@
   "wt": "243",
   "age": 19.5,
   "espn": 49,
-  "br": null,
   "cbs": null,
-  "ndr": 25,
   "note": "Wildly athletic forward with strength and elite bounce. Constant threat at the rim.",
   "swing": "Zero made threes in 2025-26 and 13 mpg in the ABA League. Athleticism alone keeps him in the first round for now.",
   "boom": "Brandon Clarke",
@@ -18528,7 +18319,6 @@
    "cedevita.olimpija.com (Round 1 postponed)",
    "ekipa.svet24.si"
   ],
-  "tk": 48,
   "ts": 0.551,
   "usg": 23.7,
   "bpm": null,
@@ -18552,7 +18342,9 @@
   },
   "sv": null,
   "tpm": 75,
-  "ret": true
+  "ret": true,
+  "tk": 57,
+  "ndr": 42
  },
  {
   "rank": 123,
@@ -18566,9 +18358,7 @@
   "age": 23.7,
   "age_est": false,
   "espn": null,
-  "br": 47,
   "cbs": null,
-  "ndr": null,
   "note": "6-2 PG at Texas Tech. Scores and runs the offense, but the three is shaky.",
   "swing": "Scoring efficiency at his size.",
   "boom": "Kris Dunn",
@@ -18584,7 +18374,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -18609,6 +18398,7 @@
   "sv": 92,
   "tpm": null,
   "ret": false,
+  "br": 56,
   "adv": {
    "g": 12,
    "mp": 34.3,
@@ -18713,16 +18503,13 @@
   "wt": "",
   "age": 22.9,
   "espn": 76,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "2025-26: 4.6 PPG off the bench, 39% from three.",
   "outlets": 1,
   "consensus": 76.0,
   "delta": -35.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -18875,10 +18662,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -19051,9 +18835,7 @@
   "age": 20.5,
   "age_est": true,
   "espn": 71,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-4 sophomore at Miami. A strong guard who scores, rebounds and makes plays.",
   "swing": "Three-point volume.",
   "boom": "E'Twaun Moore",
@@ -19069,7 +18851,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -19205,9 +18986,7 @@
   "wt": "190",
   "age": 21.1,
   "espn": 40,
-  "br": null,
   "cbs": null,
-  "ndr": 49,
   "note": "Long, versatile defender who guards up and down. His three got better late last season.",
   "swing": "Not creative with the ball. Needs to threaten off the dribble.",
   "boom": "Wesley Johnson",
@@ -19227,7 +19006,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 41,
   "ts": 0.514,
   "usg": 15.7,
   "bpm": 5.7,
@@ -19252,6 +19030,8 @@
   "sv": 42,
   "tpm": 36,
   "ret": true,
+  "tk": 44,
+  "ndr": 43,
   "adv": {
    "g": 13,
    "mp": 26.2,
@@ -19367,9 +19147,7 @@
   "wt": "187",
   "age": 21.4,
   "espn": 82,
-  "br": null,
   "cbs": null,
-  "ndr": 38,
   "note": "Big playmaking wing. UNC offense will run through him. Broke his wrist in mid-November and hasn't played since. Expected out about two months, though UNC hopes for an early return.",
   "swing": "Separation, finishing, and very low steal/block rates flag athletic limits.",
   "boom": "Kyle Anderson",
@@ -19387,7 +19165,6 @@
    "https://sports.yahoo.com/articles/3-unc-basketball-bench-players-103001311.html",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 52,
   "ts": 0.491,
   "usg": 23.3,
   "bpm": 2.7,
@@ -19413,6 +19190,7 @@
   "sv": null,
   "tpm": 73,
   "ret": true,
+  "ndr": 38,
   "adv": {
    "g": 4,
    "mp": 23.8,
@@ -19521,9 +19299,7 @@
   "age": 21.8,
   "age_est": false,
   "espn": 63,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-1 senior at Houston. A lead guard who scores and creates.",
   "swing": "Size and shooting volume.",
   "boom": "Payton Pritchard",
@@ -19539,7 +19315,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -19688,9 +19463,7 @@
   "age": 22.8,
   "age_est": false,
   "espn": 96,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-9 senior at Maryland. A productive scorer and rebounder.",
   "swing": "Any range outside the paint.",
   "boom": "Jericho Sims",
@@ -19706,7 +19479,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -19839,10 +19611,7 @@
   "rank": 131,
   "tier": "F",
   "espn": null,
-  "br": 59,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "fs": null,
   "ho": null,
   "ts": null,
@@ -19890,6 +19659,7 @@
   "sv": null,
   "tpm": 70,
   "ret": true,
+  "br": 60,
   "adv": {
    "g": 14,
    "mp": 19.6,
@@ -20002,9 +19772,7 @@
   "age": 24.4,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-3 senior at Oklahoma State. Scores, rebounds and makes plays.",
   "swing": "Shooting consistency at his size.",
   "boom": "Kris Dunn",
@@ -20020,7 +19788,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -20147,10 +19914,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -20318,9 +20082,7 @@
   "wt": "",
   "age": 22.1,
   "espn": 65,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Rim-runner and shot-blocker. Worked out for Atlanta and Milwaukee in the 2026 cycle.",
   "swing": "Undersized for a non-shooting center.",
   "boom": "Dante Cunningham",
@@ -20338,7 +20100,6 @@
    "https://www.cbssports.com/college-basketball/news/louisville-basketball-2026-27-roster-starting-lineup",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 54,
   "ts": 0.647,
   "usg": 19.1,
   "bpm": 10.7,
@@ -20464,10 +20225,8 @@
   "stats": "",
   "prev": "New add, Nov 2026. Prior-season line not pulled yet.",
   "src": [],
-  "tk": null,
   "ho": null,
   "cbs": null,
-  "ndr": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -20486,7 +20245,6 @@
   "tier": "F",
   "prev_rank": 73,
   "espn": null,
-  "br": 48,
   "fs": null,
   "outlets": 2,
   "consensus": 58.0,
@@ -20628,9 +20386,7 @@
   "age": 20.4,
   "age_est": false,
   "espn": 57,
-  "br": null,
   "cbs": null,
-  "ndr": 46,
   "note": "6-1 sophomore at Baylor. A scoring point guard.",
   "swing": "Size and finishing.",
   "boom": "Payton Pritchard",
@@ -20646,7 +20402,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -20671,6 +20426,7 @@
   "sv": 57,
   "tpm": 64,
   "ret": true,
+  "ndr": 46,
   "adv": {
    "g": 12,
    "mp": 28.3,
@@ -20777,10 +20533,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -20931,10 +20684,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -21081,10 +20831,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -21248,9 +20995,7 @@
   "wt": "",
   "age": 21.3,
   "espn": 79,
-  "br": null,
   "cbs": null,
-  "ndr": 53,
   "note": "Size, shot-blocking, and floor-spacing flashes.",
   "swing": "Consistency and strength.",
   "boom": "Mason Plumlee",
@@ -21269,7 +21014,6 @@
    "https://www.usatoday.com/story/sports/ncaab/bigten/2026/06/26/elliot-cadeau-trey-mckenney-return-michigan-basketball/90708278007",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": 56,
   "ts": 0.565,
   "usg": 23.3,
   "bpm": 5.8,
@@ -21294,6 +21038,8 @@
   "sv": null,
   "tpm": 74,
   "ret": true,
+  "tk": 53,
+  "ndr": 53,
   "adv": {
    "g": 9,
    "mp": 24.1,
@@ -21402,9 +21148,7 @@
   "age": 24.2,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 senior at St. John's. A big point guard who creates for others.",
   "swing": "Any kind of three-point shot.",
   "boom": "Alex Caruso",
@@ -21420,7 +21164,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -21569,9 +21312,7 @@
   "age": 21.6,
   "age_est": false,
   "espn": 48,
-  "br": 33,
   "cbs": null,
-  "ndr": 55,
   "note": "6-9 PF at Florida State. A big scorer who can hit threes.",
   "swing": "Defense and foot speed against NBA forwards.",
   "boom": "Carl Landry",
@@ -21587,7 +21328,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -21612,6 +21352,8 @@
   "sv": 66,
   "tpm": 121,
   "ret": true,
+  "br": 33,
+  "ndr": 55,
   "adv": {
    "g": 14,
    "mp": 31.5,
@@ -21724,16 +21466,13 @@
   "wt": "",
   "age": 22.9,
   "espn": 87,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "Previously at Arizona and Georgetown.",
   "outlets": 1,
   "consensus": 87.0,
   "delta": -47.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -21883,10 +21622,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -22055,9 +21791,7 @@
   "age": 21.9,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "7-0 senior at DePaul. A bench big who blocks shots.",
   "swing": "Strength and staying on the floor.",
   "boom": "Tyler Zeller",
@@ -22073,7 +21807,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -22210,9 +21943,7 @@
   "age": 20.6,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-8 sophomore at Iowa State. An efficient wing scorer who rebounds.",
   "swing": "Three-point volume.",
   "boom": "Dante Cunningham",
@@ -22228,7 +21959,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -22360,9 +22090,7 @@
   "age": 21.2,
   "age_est": true,
   "espn": 88,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-1 junior at BYU. A scoring point guard.",
   "swing": "Size and defense.",
   "boom": "Payton Pritchard",
@@ -22378,7 +22106,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -22517,10 +22244,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -22671,10 +22395,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -22723,6 +22444,7 @@
    "tp": 33.3,
    "lg": "NCAA"
   },
+  "br": 51,
   "adv": {
    "g": 13,
    "mp": 22.0,
@@ -22831,10 +22553,7 @@
   "rank": 150,
   "tier": "F",
   "espn": 95,
-  "br": 57,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "fs": null,
   "ho": null,
   "ts": null,
@@ -22880,7 +22599,8 @@
   },
   "sv": null,
   "tpm": 149,
-  "ret": true
+  "ret": true,
+  "br": 57
  },
  {
   "rank": 151,
@@ -22894,9 +22614,7 @@
   "age": 19.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 freshman at Siena. A scorer who rebounds and gets to the line.",
   "swing": "Three-point shooting.",
   "boom": "Danuel House Jr.",
@@ -22912,7 +22630,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -23057,9 +22774,7 @@
   "age": 23.1,
   "age_est": false,
   "espn": 85,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-8, 252-pound senior forward at TCU. Came from Salt Lake CC as the top-ranked JUCO player. Scores, rebounds and blocks shots.",
   "swing": "Shooting volume. He made 43.6% from three as a junior on low volume, and the three has to come back.",
   "boom": "Trevor Booker",
@@ -23075,7 +22790,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -23217,9 +22931,7 @@
   "wt": "",
   "age": 19.9,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Best pure facilitator on Duke's roster per CBS. Twin brother of Cameron Boozer.",
   "swing": "Has to beat out Caleb Foster to start. Bench role would cap his one-year case.",
   "boom": "Andrew Nembhard",
@@ -23234,7 +22946,6 @@
   ],
   "rank": 153,
   "tier": "F",
-  "tk": 58,
   "ts": 0.592,
   "usg": 17.3,
   "bpm": 6.6,
@@ -23263,6 +22974,7 @@
   "sv": 71,
   "tpm": 78,
   "ret": true,
+  "tk": 56,
   "adv": {
    "g": 13,
    "mp": 24.5,
@@ -23373,10 +23085,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -23535,10 +23244,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -23707,9 +23413,7 @@
   "age": 22.9,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-10 senior at Tennessee. A rotation big.",
   "swing": "Free throws and offense.",
   "boom": "Miles Plumlee",
@@ -23725,7 +23429,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -23858,16 +23561,13 @@
   "wt": "",
   "age": 20.1,
   "espn": 83,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "2025-26 (age 18): 8.7 PPG, 2.2 APG, 37.8% from three across Betclic Elite, BCL and the Espoirs (RealGM).",
   "outlets": 1,
   "consensus": 83.0,
   "delta": -66.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -23905,14 +23605,12 @@
   "proj": "Theo Maledon",
   "bust": "Killian Hayes",
   "rank": 157,
-  "tier": "F"
+  "tier": "F",
+  "br": 59
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -24077,9 +23775,7 @@
   "age": 20.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-3 sophomore guard at Valparaiso, from Rockford, Ill. A scorer who makes plays and gets steals. Scored 35 at Purdue.",
   "swing": "The jumper and his size as a scorer.",
   "boom": "Patty Mills",
@@ -24093,7 +23789,6 @@
   "prev": "",
   "outlook": "Added in the Dec 15 update. Needs another year, likely at a bigger program.",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -24221,10 +23916,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -24384,9 +24076,7 @@
   "wt": "175",
   "age": 22.8,
   "espn": 77,
-  "br": 58,
   "cbs": null,
-  "ndr": null,
   "note": "Bounce-back candidate.",
   "swing": "Shot and consistency slipped last year.",
   "boom": "Alex Caruso",
@@ -24403,7 +24093,6 @@
    "https://friars.com/sports/mens-basketball/roster/miles-byrd/11654",
    "tankathon.com/2027/mock_draft"
   ],
-  "tk": null,
   "ts": 0.528,
   "usg": 21.2,
   "bpm": 8.5,
@@ -24551,9 +24240,7 @@
   "wt": "",
   "age": 21.9,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Big scorer at Wake Forest. Starring role at Tennessee.",
   "swing": "Scouts were not sold on the scoring translating. Winning at Tennessee helps.",
   "boom": "Luc Mbah a Moute",
@@ -24572,7 +24259,6 @@
    "tankathon.com/2027/mock_draft",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": 44,
   "ts": 0.581,
   "usg": 28.8,
   "bpm": 7.1,
@@ -24598,6 +24284,7 @@
   "tpm": 54,
   "ret": true,
   "age_est": false,
+  "tk": 55,
   "adv": {
    "g": 13,
    "mp": 24.5,
@@ -24710,9 +24397,7 @@
   "age": 23.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-7 fifth-year forward at FGCU, from Clarksburg, W.Va. Came from Division II Cal U, where he put up big numbers. Scores, gets steals and blocks shots this year.",
   "swing": "The three and doing it against Division I size after five years in Division II.",
   "boom": "Kenneth Faried",
@@ -24726,7 +24411,6 @@
   "prev": "",
   "outlook": "Added in the Dec 15 update. Out of eligibility after this season, so he heads to the draft or the G League.",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -24854,10 +24538,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -25022,9 +24703,7 @@
   "age": 22.5,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-3 senior at Florida State. A guard who scores and makes plays.",
   "swing": "Shooting from three.",
   "boom": "Kent Bazemore",
@@ -25040,7 +24719,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -25185,9 +24863,7 @@
   "age": 20.5,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-7 sophomore at Arizona State. A wing who rebounds like a big.",
   "swing": "Scoring efficiency.",
   "boom": "Christian Braun",
@@ -25203,7 +24879,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -25344,10 +25019,8 @@
   "stats": "",
   "prev": "New add, Nov 2026. Prior-season line not pulled yet.",
   "src": [],
-  "tk": null,
   "ho": null,
   "cbs": null,
-  "ndr": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -25366,7 +25039,6 @@
   "tier": "F",
   "prev_rank": 71,
   "espn": 64,
-  "br": 43,
   "fs": null,
   "outlets": 4,
   "consensus": 63.0,
@@ -25388,6 +25060,7 @@
   "sv": 78,
   "tpm": 67,
   "ret": true,
+  "br": 43,
   "adv": {
    "g": 14,
    "mp": 31.6,
@@ -25485,10 +25158,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -25656,9 +25326,7 @@
   "wt": "175",
   "age": 22.5,
   "espn": 81,
-  "br": null,
   "cbs": null,
-  "ndr": 56,
   "note": "Duke's top scoring option after transferring from Wisconsin. A big scorer who shoots it well from three.",
   "swing": "Age and size.",
   "boom": "Ochai Agbaji",
@@ -25676,7 +25344,6 @@
    "https://balldurham.com/duke-basketball-s-projected-starting-lineup-and-rotation-ahead-of-2026-27-season",
    "https://www.si.com/college/duke/blue-devils-basketball-projected-starting-five-2026-27-season"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -25701,6 +25368,7 @@
   "sv": 90,
   "tpm": 102,
   "ret": false,
+  "ndr": 56,
   "adv": {
    "g": 13,
    "mp": 28.5,
@@ -25812,9 +25480,7 @@
   "wt": "205",
   "age": 19.7,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "ESPN top-25 freshman wing.",
   "swing": "Shooting. 16% from three and 54% FT on the EYBL circuit. Defense and cutting carry him until the jumper comes.",
   "boom": "Terance Mann",
@@ -25835,7 +25501,6 @@
    "247sports.com/player/jaxon-richardson-46140739",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -25968,9 +25633,7 @@
   "age": 22.7,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": 57,
   "note": "6-6 SF at Michigan State. A bench wing who has hit threes.",
   "swing": "Any kind of jump shot.",
   "boom": "Jeff Adrien",
@@ -25986,7 +25649,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": 55,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -26011,6 +25673,7 @@
   "sv": 88,
   "tpm": 145,
   "ret": false,
+  "ndr": 57,
   "adv": {
    "g": 12,
    "mp": 24.0,
@@ -26123,9 +25786,7 @@
   "age": 23.2,
   "age_est": true,
   "espn": 97,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-10 senior at Gonzaga. A productive post scorer.",
   "swing": "Can he guard in space at the NBA level?",
   "boom": "Lavoy Allen",
@@ -26141,7 +25802,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -26282,9 +25942,7 @@
   "age": 22.8,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-1 senior at Michigan. A lead guard who creates for others.",
   "swing": "Shooting efficiency and turnovers.",
   "boom": "Monte Morris",
@@ -26300,7 +25958,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -26442,10 +26099,7 @@
   "wt": "190",
   "age": 21.6,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -26600,10 +26254,7 @@
  },
  {
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -26764,16 +26415,13 @@
   "wt": "",
   "age": 21.0,
   "espn": 60,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "Played as a freshman on UConn's 2025-26 national runner-up team. Former ESPN No. 2 center in the 2025 class.",
   "outlets": 1,
   "consensus": 60.0,
   "delta": -114.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -26814,9 +26462,7 @@
   "age": 21.9,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-4 senior at Boston College. A scorer who rebounds and makes plays.",
   "swing": "Efficiency.",
   "boom": "Garrett Temple",
@@ -26832,7 +26478,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -26965,9 +26610,7 @@
   "age": 22.7,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-8 senior at Virginia Tech. Scores, rebounds and passes.",
   "swing": "Free throws.",
   "boom": "Dean Wade",
@@ -26983,7 +26626,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -27007,6 +26649,7 @@
   },
   "tpm": 92,
   "ret": false,
+  "br": 55,
   "adv": {
    "g": 14,
    "mp": 28.7,
@@ -27131,9 +26774,7 @@
   "age": 19.5,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-0 freshman at Saint Mary's. A lead guard who scores and creates.",
   "swing": "Size.",
   "boom": "Payton Pritchard",
@@ -27149,7 +26790,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -27286,9 +26926,7 @@
   "age": 23.0,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-8 senior at Auburn. A glue forward who rebounds.",
   "swing": "Scoring volume.",
   "boom": "Dean Wade",
@@ -27304,7 +26942,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -27453,9 +27090,7 @@
   "age": 24.6,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-9 forward from Zagreb, Croatia, starting at Penn State in his first college season at 24. A former Cibona captain who played pro ball in Croatia, Spain and France.",
   "swing": "The jumper. He has to space the floor as a forward.",
   "boom": "Naz Reid",
@@ -27471,7 +27106,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5458318"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -27607,9 +27241,7 @@
   "wt": "205",
   "age": 19.5,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": 51,
   "note": "B/R #49 international guard (Sept).",
   "swing": "Shooting and strength. His three has to get more consistent against pros.",
   "boom": "Jordan Poole",
@@ -27629,7 +27261,6 @@
    "basketball-world.news (BBL transfer ticker)",
    "ratiopharmulm.com"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -27653,7 +27284,8 @@
   },
   "sv": null,
   "tpm": 108,
-  "ret": true
+  "ret": true,
+  "ndr": 51
  },
  {
   "rank": 183,
@@ -27667,9 +27299,7 @@
   "age": 19.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-9 freshman at Pittsburgh. A scoring forward who rebounds but rarely passes.",
   "swing": "Efficiency.",
   "boom": "Bobby Portis",
@@ -27685,7 +27315,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -27834,9 +27463,7 @@
   "age": 20.1,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-10 sophomore at SMU. An efficient big who scores and rebounds.",
   "swing": "Free throws and range.",
   "boom": "Josh McRoberts",
@@ -27852,7 +27479,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -27993,9 +27619,7 @@
   "age": 22.1,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-2 junior point guard at McNeese, from Erie, Pa. Transferred from Mississippi State. An elite passer who gets a lot of steals.",
   "swing": "Scoring. His shooting is poor everywhere.",
   "boom": "Ramon Sessions",
@@ -28009,7 +27633,6 @@
   "prev": "",
   "outlook": "Added in the Dec 15 update. Elite passer and defender for his level. Needs another year to become a scoring threat.",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -28151,9 +27774,7 @@
   "age": 20.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "5-10 sophomore at Virginia. A small guard who scores and creates.",
   "swing": "Size at 5-10.",
   "boom": "Shane Larkin",
@@ -28169,7 +27790,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -28309,9 +27929,7 @@
   "age": 23.2,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-10 junior at South Florida. An efficient big who scores and rebounds.",
   "swing": "Turnovers and range.",
   "boom": "Andrew Nicholson",
@@ -28327,7 +27945,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -28471,9 +28088,7 @@
   "wt": "250",
   "age": 21.9,
   "espn": 66,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "German 7-footer who started 36 games as a freshman. Rim protector who can pass.",
   "swing": "His three hasn't fallen. He was billed as a floor-spacing big coming over from Germany.",
   "boom": "Nic Claxton",
@@ -28490,7 +28105,6 @@
    "https://virginiasports.com/player/johann-grunloh/",
    "https://www.nbadraft.net/?p=1261279"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -28635,9 +28249,7 @@
   "age": 19.9,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-6 freshman wing starting at Dayton. Scores, rebounds and makes plays.",
   "swing": "The three.",
   "boom": "Solomon Hill",
@@ -28653,7 +28265,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/player/_/id/5210401"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -28798,9 +28409,7 @@
   "age": 20.9,
   "age_est": false,
   "espn": 61,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-7 junior at Texas. An efficient forward who rebounds.",
   "swing": "Shooting.",
   "boom": "DeMarre Carroll",
@@ -28816,7 +28425,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -28950,9 +28558,7 @@
   "wt": "190",
   "age": 19.3,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Two-way wing scorer with a strong frame. Texas Gatorade POY, billed as a shooter, cold start in limited minutes.",
   "swing": "Minutes. B/R calls him more of a 2028 prospect, but CBS says he has had an excellent summer. He has to earn wing minutes behind Sarr and Blackwell.",
   "boom": "Max Strus",
@@ -28976,7 +28582,6 @@
   "outlets": 1,
   "consensus": 41.0,
   "delta": -148.0,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -29118,9 +28723,7 @@
   "age": 21.0,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 junior guard at Marquette from Brookfield, Wis. Transferred from St. Thomas, where he was the main scorer.",
   "swing": "A bigger role. 19 points against Mississippi State on Dec 12 is a start.",
   "boom": "Andrew Nembhard",
@@ -29137,7 +28740,6 @@
    "https://x.com/KJScouting/status/2132193515912544361",
    "https://www.espn.com/mens-college-basketball/player/_/id/5241415/nolan-minessale"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -29262,16 +28864,13 @@
   "wt": "",
   "age": 19.4,
   "espn": 86,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "Played for the Paris U18 and Espoirs team in 2024-25 before joining Le Mans for 2025-26. BWB Europe 2025.",
   "outlets": 1,
   "consensus": 86.0,
   "delta": -106.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -29312,9 +28911,7 @@
   "age": 21.6,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-11 sophomore at Missouri. A scorer and rebounder who blocks shots.",
   "swing": "Consistency as a shooter.",
   "boom": "Nic Claxton",
@@ -29330,7 +28927,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -29467,9 +29063,7 @@
   "age": 20.6,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-8 sophomore at Tennessee. A double-double forward.",
   "swing": "Size and range.",
   "boom": "Patrick Patterson",
@@ -29485,7 +29079,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -29617,9 +29210,7 @@
   "wt": "",
   "age": 21.5,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-0 sophomore point guard at Marquette. Productive as a freshman, but his efficiency has dropped off this season.",
   "swing": "An average three on real volume. Size.",
   "boom": "Davion Mitchell",
@@ -29636,7 +29227,6 @@
    "https://anonymouseagle.com/marquette-player-reviews/36625/golden-eagles-mens-basketball-nigel-james",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -29773,9 +29363,7 @@
   "wt": "",
   "age": 20.9,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Special on-ball defensive pressure.",
   "swing": "Shoulder surgery. Half a season to build a case.",
   "boom": "Iman Shumpert",
@@ -29794,7 +29382,6 @@
    "si.com/college/iowa-state (Toure update)",
    "247sports.com (Iowa State)"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -29822,9 +29409,7 @@
   "age": 20.7,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-3 freshman at Stanford. A freshman scorer.",
   "swing": "Defense and size.",
   "boom": "Malik Beasley",
@@ -29840,7 +29425,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -29972,9 +29556,7 @@
   "age": 21.3,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-2 junior at Siena. A lead guard who scores, rebounds and creates.",
   "swing": "Size and athleticism.",
   "boom": "Bobby Brown",
@@ -29990,7 +29572,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -30123,9 +29704,7 @@
   "age": 19.4,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-5 freshman at Oklahoma State. An athletic wing who rebounds.",
   "swing": "Shooting.",
   "boom": "Patrick Williams",
@@ -30141,7 +29720,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -30285,9 +29863,7 @@
   "age": 21.9,
   "age_est": false,
   "espn": 89,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-9 junior at Georgia. A big wing scorer.",
   "swing": "Efficiency.",
   "boom": "Corey Brewer",
@@ -30303,7 +29879,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -30437,10 +30012,7 @@
   "wt": "185",
   "age": 19.9,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -30597,9 +30169,7 @@
   "age": 19.4,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-3 freshman at Kansas. A pass-first point guard.",
   "swing": "Shooting from the field.",
   "boom": "Kris Dunn",
@@ -30615,7 +30185,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -30763,9 +30332,7 @@
   "age": 20.2,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-7 sophomore at Tennessee. A rotation wing.",
   "swing": "Shooting. No threes yet.",
   "boom": "Taurean Prince",
@@ -30781,7 +30348,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -30905,9 +30471,7 @@
   "wt": "232",
   "age": 21.4,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Frontcourt athlete.",
   "swing": "Role.",
   "boom": "Gorgui Dieng",
@@ -30924,7 +30488,6 @@
    "https://www.si.com/college/usc/basketball/usc-basketball-starting-lineup-prediction-new-recruits-transfers",
    "https://www.thedailyhoosier.com/big-ten-mens-basketball-2026-27-outlooks-usc"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -31069,9 +30632,7 @@
   "age": 21.5,
   "age_est": true,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-7 junior guard at Florida State. Transferred from UNC Asheville, where he led the Big South in scoring. Scores and rarely turns it over.",
   "swing": "The three. His three has been shaky, but his free-throw shooting says it can come.",
   "boom": "Luc Mbah a Moute",
@@ -31087,7 +30648,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -31232,9 +30792,7 @@
   "age": 21.9,
   "age_est": false,
   "espn": null,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "6-1 junior at Auburn. An explosive scorer off the bench.",
   "swing": "Size and shooting efficiency.",
   "boom": "Monte Morris",
@@ -31250,7 +30808,6 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/"
   ],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -31392,9 +30949,7 @@
   "wt": "",
   "age": 22.1,
   "espn": 84,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "note": "Floor-spacing wing with size. Tankathon had him 61st.",
   "swing": "Starting spot is a coin flip with Adrian Wooley. Needs to shoot it well enough to be a 3-and-D wing.",
   "boom": "Alonzo Gee",
@@ -31409,7 +30964,6 @@
   ],
   "rank": 208,
   "tier": "F",
-  "tk": null,
   "ts": 0.575,
   "usg": 17.4,
   "bpm": 4.5,
@@ -31538,10 +31092,8 @@
   "stats": "",
   "prev": "New add, Nov 2026. Prior-season line not pulled yet.",
   "src": [],
-  "tk": null,
   "ho": null,
   "cbs": null,
-  "ndr": null,
   "ts": null,
   "usg": null,
   "bpm": null,
@@ -31560,7 +31112,6 @@
   "tier": "F",
   "prev_rank": 91,
   "espn": null,
-  "br": null,
   "fs": null,
   "outlets": 1,
   "consensus": 114.0,
@@ -31690,16 +31241,13 @@
   "wt": "",
   "age": 23.9,
   "espn": 94,
-  "br": null,
   "cbs": null,
-  "ndr": null,
   "stats": "Previously at Kentucky and Arkansas.",
   "outlets": 1,
   "consensus": 94.0,
   "delta": -99.0,
   "prev": "",
   "src": [],
-  "tk": null,
   "ts": null,
   "usg": null,
   "bpm": null,

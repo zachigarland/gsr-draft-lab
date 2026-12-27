@@ -182,17 +182,17 @@ h = h.replace('No. 1 on all seven outlets.', 'No. 1 or 2 on every outlet.')
 _i = h.find('Sources (Nov):'); _j = h.find('Depth charts checked against', _i)
 if _i > 0 and _j > 0:
     h = h[:_i] + ('Outlet sources (Dec): <a href="https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects" target="_blank" rel="noopener">ESPN top 100 (Woo, Dec 17)</a> · '
-        '<a href="https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions" target="_blank" rel="noopener">Bleacher Report mock (Wasserman, Dec 8)</a> · '
+        '<a href="https://bleacherreport.com/articles/25545939-new-2027-nba-mock-draft-full-2-round-predictions" target="_blank" rel="noopener">Bleacher Report mock (Wasserman, Dec 22)</a> · '
         '<a href="https://fansided.com/nba/2027-nba-mock-draft-clippers-cash-in-after-kawhi-trade-okc-reloads" target="_blank" rel="noopener">FanSided mock (Kline, Dec 18)</a> · '
-        '<a href="https://www.tankathon.com/mock_draft" target="_blank" rel="noopener">Tankathon mock</a> · '
+        '<a href="https://www.tankathon.com/mock_draft" target="_blank" rel="noopener">Tankathon mock (Dec 27)</a> · '
         '<a href="https://www.youtube.com/watch?v=ND4B6wvOf68" target="_blank" rel="noopener">Sam Vecenie top 100 (Game Theory, Dec 11)</a> · <a href="https://tawnyparkmetrics.com" target="_blank" rel="noopener">TPM consensus of 71 boards (Dec)</a> · '
-        'Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room</a> (Nov 11), '
+        'Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room mock (Dec 17)</a> (Nov 11), '
         '<a href="https://www.cbssports.com/nba/news/2027-nba-mock-draft-tyran-stokes-jordan-smith" target="_blank" rel="noopener">CBS Sports</a> and '
         '<a href="https://hoopobsession.com/2027NBADraft.html" target="_blank" rel="noopener">HoopObsession</a> (Sept). '
         'Stats: <a href="https://www.espn.com/mens-college-basketball/team/stats/_/id/12" target="_blank" rel="noopener">ESPN team stats</a> and box scores, '
         '<a href="https://basketball.realgm.com/" target="_blank" rel="noopener">RealGM</a> for international players. ') + h[_j:]
 h = h.replace('NBA Draft Room ranks come from its Nov 11 first-round mock. Players it had inside 30 in September who fell out of that mock are left blank, and its September ranks past 30 are kept.', 'NBA Draft Room ranks come from its Dec 3 two-round mock, and CBS ranks from Adam Finkelstein\'s Dec 18 mock.')
-h = h.replace('Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room</a> (Nov 11), <a href="https://www.cbssports.com/nba/news/2027-nba-mock-draft-tyran-stokes-jordan-smith" target="_blank" rel="noopener">CBS Sports</a> and ', '<a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room mock (Dec 3)</a> · <a href="https://www.cbssports.com/nba/draft/mock-draft/" target="_blank" rel="noopener">CBS Sports mock (Finkelstein, Dec 18)</a>. Older: ')
+h = h.replace('Older outlet ranks still in use: <a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room mock (Dec 17)</a> (Nov 11), <a href="https://www.cbssports.com/nba/news/2027-nba-mock-draft-tyran-stokes-jordan-smith" target="_blank" rel="noopener">CBS Sports</a> and ', '<a href="https://nbadraftroom.com/2027-nba-mock-draft" target="_blank" rel="noopener">NBA Draft Room mock (Dec 3)</a> · <a href="https://www.cbssports.com/nba/draft/mock-draft/" target="_blank" rel="noopener">CBS Sports mock (Finkelstein, Dec 18)</a>. Older: ')
 h = h.replace('Report written Nov 22 to 24. The row above has the live stat line.', 'Reports update as the board changes. The row above has the live stat line.')
 h = h.replace('How my 2026 board is holding up four weeks into the NBA season.', 'How my 2026 board was holding up as of Nov 23, four weeks into the NBA season.')
 # remove the summary strip (Dec 11, Zach)

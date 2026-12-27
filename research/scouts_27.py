@@ -63,7 +63,7 @@ FIX = {
   "why": "Jones is a long 6-10 sophomore who blocks shots, gets steals and rarely turns it over. No outlet has him yet. He's in the 130s because he's 200 pounds, his finishing has been poor and he doesn't rebound like a big."
  },
  "Alvaro Folgueiras": {
-  "why": "Folgueiras is a 6-10 shooter who passes, and B/R has him 48th. He's in the 130s because his role at Louisville is small. He scores little and doesn't rebound or block shots like a big."
+  "why": "Folgueiras is a 6-10 shooter who passes, and B/R had him 48th in early December. He's in the 130s because his role at Louisville is small. He scores little and doesn't rebound or block shots like a big."
  },
  "Quinn Ellis": {
   "why": "Ellis is a big English point guard who creates for others and almost never turns it over. No outlet I track has him. He can't shoot, which is why he's in the 140s."
@@ -93,12 +93,36 @@ FIX = {
   "why": "Ndongo is a productive scorer and rebounder who gets steals at an elite rate for a big. The outlets have him in the 70s to 90s, and I'm a little lower. B/R likes his defensive tools."
  },
  "Toni Bryant": {
-  "why": "Bryant is an efficient, shot-blocking freshman big who has made some threes. The outlets mostly have him between 19th and 37th, and the TPM consensus has him 80th. I'm in that range. His rebounding is low for a 6-10 big, and that's the main reason he sits in Tier D instead of Tier C."
+  "why": "Bryant is an efficient, shot-blocking freshman big who has made some threes. The outlets mostly have him between 19th and 37th, and the TPM consensus has him 80th. I'm a little lower. His rebounding is low for a 6-10 big, and that's the main reason he sits in Tier D instead of Tier C."
  },
  "Pryce Sandfort": {
   "why": "Sandfort is one of the best shooters in college basketball, and his shooting holds up against good teams. The outlets have him between 21st and 49th, and I'm in that range. His age and his defense are why he's in Tier D instead of higher."
  },
  "Silas Demary Jr.": {
   "why": "Demary is a 6-5 point guard who runs a top program and plays his best against good teams, including 25 against Duke. B/R has him 46th. I'm a bit higher because big guards who defend and make good decisions tend to stick. His shooting efficiency keeps him in the 60s."
+ },
+ "Najai Hines": {
+  "why": "Hines is an efficient, physical big who protects the rim, and he's been good against strong teams. ESPN has him 42nd. I'm in the 40s because he doesn't stretch the floor and teams will want proof of his conditioning. He has a lot of upside for a sophomore center."
+ },
+ "Jordan Scott": {
+  "role": "A 3-and-D wing off the bench who guards the other team's best scorer and hits open threes."
+ },
+ "Matas Vokietaitis": {
+  "why": "Vokietaitis is one of the most productive centers in the country. He scores, rebounds and draws fouls against everyone. CBS has him 18th and Tankathon has him 41st. I'm in the 20s because his production is real, but traditional centers who don't block shots tend to slide on draft night."
+ },
+ "Jake Hall": {
+  "why": "Hall is one of the top scorers in the country, and he scores just as much against good teams. B/R had him 36th in its Dec. 8 mock. I'm at 59 because he's a 6-4 scorer who doesn't pass or defend much yet."
+ },
+ "Roman Domon": {
+  "why": "Domon is a forward-sized ball handler who creates his own shot, and B/R has him 37th. I'm well below that because his three-point shooting has dropped off and his efficiency comes and goes against good teams."
+ },
+ "Cameron Houindo": {
+  "why": "Houindo is a wildly athletic forward, and NBA Draft Room has him 42nd. I'm at 107 because he's raw and playing limited minutes for Cedevita. His tools are first-round level. His skill isn't yet."
+ },
+ "Cruz Davis": {
+  "why": "Davis runs Texas Tech's offense in big minutes, and B/R has him 56th. I'm much lower because his shooting has been poor, especially against good teams."
+ },
+ "Somto Cyril": {
+  "why": "Cyril is an athletic rim protector with a 7-7 wingspan, and B/R has him 60th. I'm lower because he rarely passes, plays limited minutes and gets in foul trouble."
  }
 }
