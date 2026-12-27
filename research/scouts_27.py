@@ -11,20 +11,20 @@ FIX = {
   "why": "Stojakovic plays his best against the best teams. He scores more, and more efficiently, against the top of Illinois' schedule, including 46 at Duke. The outlets have him anywhere from 15th to 53rd. I'm above that range because a 6-7 wing who drives, draws fouls and makes the right pass can play in the NBA right away. His age and his three-point shot keep him from going higher."
  },
  "Stefan Vaaks": {
-  "why": "Vaaks has size, shooting and passing, and he's been one of the best scorers per minute on the board. The outlets have him between 30th and 55th. I'm well above that range because his size and shooting at 6-7 fit any team. His defense has gotten better this season, but he's been inconsistent, and his efficiency drops against good defenses. The Duke game is the example. That keeps him from going higher than the top of Tier C.",
-  "role": "A bench connector wing who shoots, passes and keeps the ball moving."
+  "why": "Vaaks has size, shooting and passing, and he's been one of the best scorers per minute on the board. The outlets have him between 30th and 55th. I'm well above that range because his size and shooting at 6-7 fit any team. His defense has gotten better this season, but he's been inconsistent, and his efficiency drops against good defenses. The Duke game is the example. His size and shooting are why he's in Tier B anyway.",
+  "role": "A rotation connector wing who shoots, passes and keeps the ball moving."
  },
  "Luigi Suigo": {
   "why": "Suigo is one of my biggest gaps above the outlets. They mostly have him in the 20s. I'm betting on the size and the skill: a 7-3, 289-pound center with touch, passing and a three-point shot is rare. The concern is real, though. His production drops a lot against the best teams on Villanova's schedule, and that's what he has to fix to stay here."
  },
  "Nasir Meyer": {
-  "why": "Meyer is a 6-7 sophomore who scores, rebounds and makes plays, and few wings his age fill the box score like this. Sam Vecenie has him 61st, and Owen Jury is far higher. I moved him up into the 40s this week."
+  "why": "Meyer is a 6-7 sophomore who scores, rebounds and makes plays, and few wings his age fill the box score like this. Sam Vecenie has him 61st, and Owen Jury is far higher. I moved him up into Tier D this week."
  },
  "Darius Ratliff": {
-  "why": "Ratliff is a 7-footer who blocks shots and has made threes off USC's bench. The TPM consensus has him 103rd, and FanSided had him 41st in early December. His production drops against good teams, and he needs strength, but he's a 7-footer, so he's around 50 for me."
+  "why": "Ratliff is a 7-footer who blocks shots and has made threes off USC's bench. The TPM consensus has him 103rd, and FanSided had him 41st in early December. His production drops against good teams, and he needs strength, but he's a 7-footer, so he's in Tier D for me."
  },
  "Lucas Toukam": {
-  "why": "Toukam is a 6-8 freshman producing efficiently in the Big Sky at 19. No outlet has him yet. He scores inside, rebounds and gets to the line, and he held up in his games against strong opponents. The missing jumper and his frame are what keep him in the late 50s and not higher."
+  "why": "Toukam is a 6-8 freshman producing efficiently in the Big Sky at 19. No outlet has him yet. He scores inside, rebounds and gets to the line, and he held up in his games against strong opponents. The missing jumper and his frame are what keep him in the mid-50s and not higher."
  },
  "Sam Lewis": {
   "why": "Lewis is a 6-7 wing who shoots it, and B/R has him 44th. I'm at 99 because his efficiency drops against good teams and he turns it over a lot for his role. Wings with size who shoot stay on boards, so he's in my top 60."
@@ -42,16 +42,16 @@ FIX = {
   "why": "Gurdak is a productive Big Ten big who scores and rebounds. No outlet has him yet. His efficiency drops against good teams, and he doesn't pass much, so he's in the 70s for now."
  },
  "Blake Harper": {
-  "why": "Harper is an efficient scorer who gets to the line a ton, and he's scored even more against good teams. No outlet has him yet. He's in the 80s because he doesn't rebound or defend at a high level for a wing."
+  "why": "Harper is an efficient scorer who gets to the line a ton, and he's scored even more against good teams. No outlet has him yet. He's in the high 70s because he doesn't rebound or defend at a high level for a wing."
  },
  "Tae Simmons": {
-  "why": "Simmons is a strong forward who scores inside, rebounds and gets steals, and he's been hot lately. No outlet has him yet. He barely shoots threes and he's 6-6, which keeps him around 90."
+  "why": "Simmons is a strong forward who scores inside, rebounds and gets steals, and he's been hot lately. No outlet has him yet. He barely shoots threes and he's 6-6, which keeps him in the 80s."
  },
  "Trent Perry": {
-  "why": "Perry scores and creates for others, and Sam Vecenie has him 85th. He's in the 90s because his efficiency drops against good teams and his free-throw shooting doesn't match his three-point shooting."
+  "why": "Perry scores and creates for others, and Sam Vecenie has him 85th. He's in the 80s because his efficiency drops against good teams and his free-throw shooting doesn't match his three-point shooting."
  },
  "Jalen Shelley": {
-  "why": "Shelley is a forward who scores, rebounds and spaces the floor, and he's been better against good teams. No outlet has him yet. He rebounds little for a forward, but he's 6-9, so he's in the 90s."
+  "why": "Shelley is a forward who scores, rebounds and spaces the floor, and he's been better against good teams. No outlet has him yet. He rebounds little for a forward, but he's 6-9, so he's in the 80s."
  },
  "Dedan Thomas Jr.": {
   "why": "Thomas is a senior lead guard who has played his best against the best teams on Houston's schedule, including 30 at Florida. ESPN and Sam Vecenie both have him 63rd. I have him in the 120s because he's 6-1 and he rarely shoots threes, which is a hard profile for a backup guard to win with in the NBA."
@@ -91,5 +91,14 @@ FIX = {
  },
  "Baye Ndongo": {
   "why": "Ndongo is a productive scorer and rebounder who gets steals at an elite rate for a big. The outlets have him in the 70s to 90s, and I'm a little lower. B/R likes his defensive tools."
+ },
+ "Toni Bryant": {
+  "why": "Bryant is an efficient, shot-blocking freshman big who has made some threes. The outlets mostly have him between 19th and 37th, and the TPM consensus has him 80th. I'm in that range. His rebounding is low for a 6-10 big, and that's the main reason he sits in Tier D instead of Tier C."
+ },
+ "Pryce Sandfort": {
+  "why": "Sandfort is one of the best shooters in college basketball, and his shooting holds up against good teams. The outlets have him between 21st and 49th, and I'm in that range. His age and his defense are why he's in Tier D instead of higher."
+ },
+ "Silas Demary Jr.": {
+  "why": "Demary is a 6-5 point guard who runs a top program and plays his best against good teams, including 25 against Duke. B/R has him 46th. I'm a bit higher because big guards who defend and make good decisions tend to stick. His shooting efficiency keeps him in the 60s."
  }
 }
