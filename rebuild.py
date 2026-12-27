@@ -15,7 +15,7 @@ shutil.copy(W + 'site/index.html', MAIN + 'index.html')
 shutil.copytree(W + 'site/data', MAIN + 'data', dirs_exist_ok=True)
 shutil.copytree(W + 'site/players', MAIN + 'players', dirs_exist_ok=True)
 shutil.copytree(W + 'site/stats', MAIN + 'stats', dirs_exist_ok=True)
-shutil.copy(W + 'site/sitemap.xml', MAIN + 'sitemap.xml')
+import sitemap_merge; sitemap_merge.merge(W + 'site/sitemap.xml', MAIN + 'sitemap.xml')
 board = json.load(open(W + 'board_current.json'))
 hist = json.load(open(W + 'history.json'))
 hist[iso] = {p['name']: {'rank': p['rank'], 'tier': p['tier'], **({k: p['sl'][k] for k in ('g','pts','reb','ast') if k in p['sl']} if p.get('sl') else {})} for p in board}
