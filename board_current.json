@@ -4752,7 +4752,7 @@
   "prev_rank": 19,
   "fs": null,
   "early": "RealGM through Dec 9: 10.9 pts, 5.0 reb, 44.7 FG%, 33.3% from three, 76.0 FT% in 22.4 min (17 GP, Betclic ELITE, Basketball Champions League and cups). Betclic ELITE alone: 12.1 pts and 5.8 reb with 38.9% from three in 10 games. France senior team debut in the late-November World Cup qualifiers: started both games, 4 points vs Estonia, then 17 points and 5 rebounds on 6-13 in a team-high 55 minutes in the triple-overtime win over Sweden on Nov 30.",
-  "move": "Down 12 since Nov 18. Down 8 in the Dec 26 update.",
+  "move": "Down 12 since Nov 18.",
   "sl": {
    "g": 17,
    "pts": 10.9,
@@ -8492,61 +8492,6 @@
  {
   "rank": 55,
   "tier": "F",
-  "espn": null,
-  "br": 52,
-  "cbs": null,
-  "ndr": 50,
-  "tk": null,
-  "fs": null,
-  "ho": null,
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ws": "",
-  "prev_rank": null,
-  "outlets": 3,
-  "consensus": 67.0,
-  "delta": -106.0,
-  "prev": "",
-  "move": "New on the board since the Dec 6 board.",
-  "name": "Marc-Owen Fodzo Dada",
-  "team": "ASVEL (France)",
-  "cls": "Intl",
-  "pos": "PG",
-  "ht": "5'10\"",
-  "wt": "",
-  "age": 20.6,
-  "note": "French guard starting for ASVEL in the EuroLeague at 20. Long, strong defender at the point of attack who keeps growing as a passer.",
-  "swing": "Size. RealGM lists him at 5-10.",
-  "boom": "T.J. Ford",
-  "proj": "Ish Smith",
-  "bust": "Yogi Ferrell",
-  "stats": "International. 2026-27 season with ASVEL: 27 games across the EuroLeague and French league.",
-  "depth": "Starter for ASVEL.",
-  "outlook": "Added in the Dec 11 update. On ESPN, B/R and FanSided boards.",
-  "src": [
-   "https://basketball.realgm.com/player/Marc-Owen-Fodzo-Dada/Summary/221366"
-  ],
-  "early": "RealGM through Dec 10: 8.0 pts, 1.7 reb, 2.3 ast, 0.7 stl, 50.7 FG%, 27.3% from three, 67.0 FT% in 16.4 min (27 GP). EuroLeague: 6.7 pts in 15 games.",
-  "sl": {
-   "g": 27,
-   "pts": 8.0,
-   "reb": 1.7,
-   "ast": 2.3,
-   "blk": 0.1,
-   "stl": 0.7,
-   "fg": 50.7,
-   "ft": 67.0,
-   "tp": 27.3,
-   "lg": "EuroLeague/France"
-  },
-  "sv": null,
-  "tpm": 99,
-  "ret": true
- },
- {
-  "rank": 56,
-  "tier": "F",
   "name": "Alex Condon",
   "team": "Florida",
   "cls": "Sr",
@@ -8585,7 +8530,7 @@
   "prev_rank": 38,
   "fs": null,
   "early": "ESPN through Dec 23: 12.5 pts, 8.3 reb, 4.8 ast, 1.3 blk, 49.5 FG%, 39.1% from three (9-23), 57.6 TS% (13 GP, 29.7 min).",
-  "move": "Down 18 since Nov 18. Down 6 since the Dec 6 board (was No. 38).",
+  "move": "Down 17 since Nov 18. Down 6 since the Dec 6 board (was No. 38).",
   "sl": {
    "g": 13,
    "pts": 12.5,
@@ -8714,7 +8659,7 @@
   }
  },
  {
-  "rank": 57,
+  "rank": 56,
   "tier": "F",
   "name": "Milan Momcilovic",
   "team": "Kentucky",
@@ -8755,7 +8700,7 @@
   "prev_rank": 39,
   "fs": null,
   "early": "ESPN through Dec 23: 14.8 pts, 4.2 reb, 2.2 ast, 0.2 blk, 44.1 FG%, 40.0% from three (42-105), 61.2 TS% (13 GP, 34.2 min).",
-  "move": "Down 18 since Nov 18. Down 10 since the Dec 6 board (was No. 39). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 17 since Nov 18. Down 10 since the Dec 6 board (was No. 39). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 14.8,
@@ -8884,7 +8829,7 @@
   }
  },
  {
-  "rank": 58,
+  "rank": 57,
   "tier": "F",
   "name": "Anthony Thompson",
   "team": "Ohio State",
@@ -8927,7 +8872,7 @@
   "prev_rank": 42,
   "fs": null,
   "early": "ESPN through Dec 23: 6.0 pts, 3.9 reb, 0.3 ast, 0.4 blk, 38.2 FG%, 26.1% from three (12-46), 49.3 TS% (14 GP, 18.4 min).",
-  "move": "Down 16 since Nov 18. Down 8 since the Dec 6 board (was No. 42).",
+  "move": "Down 15 since Nov 18. Down 8 since the Dec 6 board (was No. 42).",
   "sl": {
    "g": 14,
    "pts": 6.0,
@@ -9044,7 +8989,7 @@
   }
  },
  {
-  "rank": 59,
+  "rank": 58,
   "tier": "F",
   "name": "Joseph Tugler",
   "team": "Houston",
@@ -9083,7 +9028,7 @@
   "prev_rank": 92,
   "fs": null,
   "early": "ESPN through Dec 23: 9.5 pts, 6.5 reb, 2.0 ast, 1.6 blk, 51.0 FG%, 40.0% from three (2-5), 56.5 TS% (13 GP, 26.5 min).",
-  "move": "Up 33 since Nov 18. Up 41 since the Dec 6 board (was No. 92).",
+  "move": "Up 34 since Nov 18. Up 41 since the Dec 6 board (was No. 92).",
   "sl": {
    "g": 13,
    "pts": 9.5,
@@ -9200,7 +9145,7 @@
   }
  },
  {
-  "rank": 60,
+  "rank": 59,
   "tier": "F",
   "name": "Jake Hall",
   "team": "New Mexico",
@@ -9238,7 +9183,7 @@
   "prev_rank": 57,
   "fs": null,
   "early": "ESPN through Dec 23: 25.6 pts, 3.8 reb, 2.4 ast, 0.2 blk, 47.9 FG%, 36.5% from three (38-104), 64.5 TS% (13 GP, 32.8 min).",
-  "move": "Down 3 since Nov 18. Up 5 since the Dec 6 board (was No. 57).",
+  "move": "Down 2 since Nov 18. Up 5 since the Dec 6 board (was No. 57).",
   "sl": {
    "g": 13,
    "pts": 25.6,
@@ -9363,7 +9308,7 @@
   }
  },
  {
-  "rank": 61,
+  "rank": 60,
   "tier": "F",
   "name": "Davis Fogle",
   "team": "Gonzaga",
@@ -9403,7 +9348,7 @@
   "prev_rank": 31,
   "fs": null,
   "early": "ESPN through Dec 23: 15.0 pts, 6.2 reb, 3.3 ast, 0.3 blk, 41.6 FG%, 23.1% from three (12-52), 49.4 TS% (12 GP, 31.8 min).",
-  "move": "Down 30 since Nov 18. Down 15 since the Dec 6 board (was No. 31). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 29 since Nov 18. Down 15 since the Dec 6 board (was No. 31). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 12,
    "pts": 15.0,
@@ -9532,7 +9477,7 @@
   }
  },
  {
-  "rank": 62,
+  "rank": 61,
   "tier": "F",
   "name": "Shelton Henderson",
   "team": "Miami",
@@ -9573,7 +9518,7 @@
   "prev_rank": 68,
   "fs": 30,
   "early": "ESPN through Dec 23: 16.2 pts, 6.6 reb, 3.4 ast, 0.3 blk, 54.3 FG%, 23.5% from three (4-17), 59.5 TS% (14 GP, 28.1 min).",
-  "move": "Up 6 since Nov 18. Up 15 since the Dec 6 board (was No. 68).",
+  "move": "Up 7 since Nov 18. Up 15 since the Dec 6 board (was No. 68).",
   "sl": {
    "g": 14,
    "pts": 16.2,
@@ -9698,7 +9643,7 @@
   }
  },
  {
-  "rank": 63,
+  "rank": 62,
   "tier": "F",
   "name": "Tomislav Ivisic",
   "team": "Illinois",
@@ -9738,7 +9683,7 @@
   "prev_rank": 100,
   "fs": null,
   "early": "ESPN through Dec 23: 10.6 pts, 4.3 reb, 3.2 ast, 1.4 blk, 48.5 FG%, 32.8% from three (19-58), 59.7 TS% (12 GP, 21.8 min).",
-  "move": "Up 37 since Nov 18. Up 45 since the Dec 6 board (was No. 100).",
+  "move": "Up 38 since Nov 18. Up 45 since the Dec 6 board (was No. 100).",
   "sl": {
    "g": 12,
    "pts": 10.6,
@@ -9863,7 +9808,7 @@
   }
  },
  {
-  "rank": 64,
+  "rank": 63,
   "tier": "F",
   "name": "Babatunde Oladotun",
   "team": "Maryland",
@@ -9906,7 +9851,7 @@
   "prev_rank": 44,
   "fs": null,
   "early": "ESPN through Dec 23: 7.1 pts, 2.8 reb, 2.2 ast, 0.5 blk, 45.6 FG%, 21.1% from three (4-19), 49.2 TS% (13 GP, 18.2 min).",
-  "move": "Down 20 since Nov 18. Down 14 since the Dec 6 board (was No. 44). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 19 since Nov 18. Down 14 since the Dec 6 board (was No. 44). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 7.1,
@@ -10027,7 +9972,7 @@
   }
  },
  {
-  "rank": 65,
+  "rank": 64,
   "tier": "F",
   "espn": null,
   "br": null,
@@ -10227,7 +10172,7 @@
   "boom": "Gary Harris",
   "proj": "Wayne Ellington",
   "bust": "Tre Mann",
-  "rank": 66,
+  "rank": 65,
   "tier": "F",
   "age_est": true,
   "adv": {
@@ -10327,7 +10272,7 @@
   }
  },
  {
-  "rank": 67,
+  "rank": 66,
   "tier": "F",
   "name": "Dash Daniels",
   "team": "South East Melbourne Phoenix",
@@ -10371,7 +10316,7 @@
   "prev_rank": 34,
   "fs": null,
   "early": "RealGM through Dec 5: 12.3 pts, 5.1 reb, 2.6 ast, 1.0 stl, 47.1 FG%, 34.1% from three, 63.2 FT% in 25.1 min (19 GP, NBL and NBL Blitz). Career-high 24 and 12 in the NBL opener.",
-  "move": "Down 33 since Nov 18. Down 22 since the Dec 6 board (was No. 34). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 32 since Nov 18. Down 22 since the Dec 6 board (was No. 34). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 19,
    "pts": 12.3,
@@ -10389,7 +10334,7 @@
   "ret": true
  },
  {
-  "rank": 68,
+  "rank": 67,
   "tier": "F",
   "name": "Dylan Mingo",
   "team": "Baylor",
@@ -10432,7 +10377,7 @@
   "prev_rank": 29,
   "fs": null,
   "early": "ESPN through Dec 23: 10.2 pts, 5.7 reb, 3.2 ast, 0.4 blk, 43.6 FG%, 19.0% from three (4-21), 50.2 TS% (12 GP, 24.0 min).",
-  "move": "Down 39 since Nov 18. Down 28 since the Dec 6 board (was No. 29). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 38 since Nov 18. Down 28 since the Dec 6 board (was No. 29). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 12,
    "pts": 10.2,
@@ -10561,7 +10506,7 @@
   }
  },
  {
-  "rank": 69,
+  "rank": 68,
   "tier": "F",
   "name": "Paulius Murauskas",
   "team": "Arizona State",
@@ -10724,7 +10669,7 @@
   }
  },
  {
-  "rank": 70,
+  "rank": 69,
   "tier": "F",
   "name": "Christian Gibson",
   "team": "Utah Tech",
@@ -10881,7 +10826,7 @@
   }
  },
  {
-  "rank": 71,
+  "rank": 70,
   "tier": "F",
   "name": "Collin Chandler",
   "team": "BYU",
@@ -11041,7 +10986,7 @@
   }
  },
  {
-  "rank": 72,
+  "rank": 71,
   "tier": "F",
   "name": "Jalen Haynes",
   "team": "Southern Illinois",
@@ -11205,7 +11150,7 @@
   }
  },
  {
-  "rank": 73,
+  "rank": 72,
   "tier": "F",
   "name": "Paul McNeil",
   "team": "NC State",
@@ -11243,7 +11188,7 @@
   "prev_rank": 37,
   "fs": null,
   "early": "ESPN through Dec 23: 20.4 pts, 4.9 reb, 2.4 ast, 0.4 blk, 45.7 FG%, 45.3% from three (63-139), 67.7 TS% (14 GP, 33.6 min).",
-  "move": "Down 36 since Nov 18. Down 29 since the Dec 6 board (was No. 37). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 35 since Nov 18. Down 29 since the Dec 6 board (was No. 37). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
    "pts": 20.4,
@@ -11364,7 +11309,7 @@
   }
  },
  {
-  "rank": 74,
+  "rank": 73,
   "tier": "F",
   "name": "Ivan Juric",
   "team": "Penn State",
@@ -11402,7 +11347,7 @@
   "prev_rank": 43,
   "fs": null,
   "early": "ESPN through Dec 23: 14.8 pts, 11.4 reb, 2.0 ast, 0.6 blk, 58.0 FG%, 50.0% from three (7-14), 68.1 TS% (12 GP, 27.2 min).",
-  "move": "Down 31 since Nov 18.",
+  "move": "Down 30 since Nov 18.",
   "sl": {
    "g": 12,
    "pts": 14.8,
@@ -11519,7 +11464,7 @@
   }
  },
  {
-  "rank": 75,
+  "rank": 74,
   "tier": "F",
   "name": "John Mobley Jr.",
   "team": "Ohio State",
@@ -11682,7 +11627,7 @@
   }
  },
  {
-  "rank": 76,
+  "rank": 75,
   "tier": "F",
   "name": "J.P. Estrella",
   "team": "Michigan",
@@ -11841,7 +11786,7 @@
   }
  },
  {
-  "rank": 77,
+  "rank": 76,
   "tier": "F",
   "name": "Pavle Backo",
   "team": "KK Mega Basket",
@@ -11884,7 +11829,7 @@
   "prev_rank": 59,
   "fs": null,
   "early": "RealGM through Dec 9: 13.3 pts, 3.8 reb, 53.6 FG%, 43.5% from three, 69.0 FT% in 19.9 min (9 GP, ABA League for Mega). 13 points at Zadar on Dec 7.",
-  "move": "Down 18 since Nov 18. Down 21 since the Dec 6 board (was No. 59). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 17 since Nov 18. Down 21 since the Dec 6 board (was No. 59). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 13.3,
@@ -11902,7 +11847,7 @@
   "ret": true
  },
  {
-  "rank": 78,
+  "rank": 77,
   "tier": "F",
   "name": "Marcus Johnson",
   "team": "South Carolina",
@@ -12060,7 +12005,7 @@
   }
  },
  {
-  "rank": 79,
+  "rank": 78,
   "tier": "F",
   "name": "Lincoln Williams",
   "team": "Illinois",
@@ -12222,7 +12167,7 @@
   }
  },
  {
-  "rank": 80,
+  "rank": 79,
   "tier": "F",
   "name": "Jon Mekonnen",
   "team": "South Dakota State",
@@ -12426,7 +12371,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 81,
+  "rank": 80,
   "tier": "F",
   "early": "ESPN through Dec 23: 12.2 pts, 7.1 reb, 1.1 ast, 1.1 blk, 50.9 FG%, 41.0% from three (16-39), 63.3 TS% (14 GP, 27.6 min).",
   "sl": {
@@ -12546,7 +12491,7 @@
   }
  },
  {
-  "rank": 82,
+  "rank": 81,
   "tier": "F",
   "name": "Arafan Diane",
   "team": "Houston",
@@ -12585,7 +12530,7 @@
   "prev_rank": 83,
   "fs": null,
   "early": "ESPN through Dec 23: 5.3 pts, 3.1 reb, 0.6 ast, 0.7 blk, 71.4 FG%, no threes attempted, 71.0 TS% (13 GP, 15.2 min).",
-  "move": "Up 1 since Nov 18. Up 22 since the Dec 6 board (was No. 83).",
+  "move": "Up 2 since Nov 18. Up 22 since the Dec 6 board (was No. 83).",
   "sl": {
    "g": 13,
    "pts": 5.3,
@@ -12698,7 +12643,7 @@
   }
  },
  {
-  "rank": 83,
+  "rank": 82,
   "tier": "F",
   "name": "Mantas Juzenas",
   "team": "Saint Mary's",
@@ -12885,7 +12830,7 @@
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "rank": 84,
+  "rank": 83,
   "tier": "F",
   "tk": 59,
   "ts": 0.571,
@@ -12900,7 +12845,7 @@
   "prev_rank": 97,
   "fs": null,
   "early": "Has not played. Texas Tech hoped to have him back around the start of Big 12 play on Jan. 2, but coach Grant McCasland said Dec. 21 the timeline has probably moved back, possibly farther into conference play.",
-  "move": "Up 13 since Nov 18. Up 35 since the Dec 6 board (was No. 97).",
+  "move": "Up 14 since Nov 18. Up 35 since the Dec 6 board (was No. 97).",
   "sl": null,
   "inj": "Torn ACL. Return pushed back, likely into Big 12 play",
   "sv": null,
@@ -12957,7 +12902,7 @@
   "boom": "Seth Curry",
   "proj": "Toney Douglas",
   "bust": "Chasson Randle",
-  "rank": 85,
+  "rank": 84,
   "tier": "F",
   "age_est": false,
   "adv": {
@@ -13069,7 +13014,7 @@
   }
  },
  {
-  "rank": 86,
+  "rank": 85,
   "tier": "F",
   "name": "Cheickh Niang",
   "team": "Trento (Italy)",
@@ -13109,7 +13054,7 @@
   "prev_rank": 80,
   "fs": 26,
   "early": "RealGM through Dec 9: 7.8 pts, 2.6 reb, 0.8 ast, 45.5 FG%, 31.4% from three in 18.3 min (19 GP, Serie A and EuroCup). 8 points, 4 rebounds, 3 assists and 2 steals against Slask Wroclaw on Dec 9.",
-  "move": "Down 6 since Nov 18. Up 12 since the Dec 6 board (was No. 80).",
+  "move": "Down 5 since Nov 18. Up 12 since the Dec 6 board (was No. 80).",
   "sl": {
    "g": 19,
    "pts": 7.8,
@@ -13127,7 +13072,7 @@
   "ret": true
  },
  {
-  "rank": 87,
+  "rank": 86,
   "tier": "F",
   "name": "Larry Johnson",
   "team": "McNeese",
@@ -13278,7 +13223,7 @@
   }
  },
  {
-  "rank": 88,
+  "rank": 87,
   "tier": "F",
   "name": "Jasiah Jervis",
   "team": "Michigan State",
@@ -13436,7 +13381,7 @@
   }
  },
  {
-  "rank": 89,
+  "rank": 88,
   "tier": "F",
   "name": "Sayon Keita",
   "team": "North Carolina",
@@ -13478,7 +13423,7 @@
   "prev_rank": 50,
   "fs": null,
   "early": "ESPN through Dec 23: 5.2 pts, 5.3 reb, 0.6 ast, 1.6 blk, 53.4 FG%, no threes attempted, 53.0 TS% (13 GP, 20.7 min).",
-  "move": "Down 39 since Nov 18. Down 41 since the Dec 6 board (was No. 50). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 38 since Nov 18. Down 41 since the Dec 6 board (was No. 50). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 5.2,
@@ -13640,7 +13585,7 @@
   "boom": "MarShon Brooks",
   "proj": "Javon Freeman-Liberty",
   "bust": "J.P. Macura",
-  "rank": 90,
+  "rank": 89,
   "tier": "F",
   "age_est": false,
   "adv": {
@@ -13756,7 +13701,7 @@
   }
  },
  {
-  "rank": 91,
+  "rank": 90,
   "tier": "F",
   "name": "Baye Ndongo",
   "team": "Pittsburgh",
@@ -13907,7 +13852,7 @@
   }
  },
  {
-  "rank": 92,
+  "rank": 91,
   "tier": "F",
   "name": "Klark Reithauser",
   "team": "Chalon (France)",
@@ -13950,14 +13895,14 @@
   "prev_rank": 56,
   "fs": null,
   "early": "No 2026-27 games. Hurt his thigh in a preseason game at Ludwigsburg in September and has not played since. On Nov 24 Chalon kept his medical replacement, Jacob Grandison, through the end of the season. Swiss outlet Watson had pointed to a return around the end of 2026. No return date announced.",
-  "move": "Down 36 since Nov 18. Down 33 since the Dec 6 board (was No. 56). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 35 since Nov 18. Down 33 since the Dec 6 board (was No. 56). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": null,
   "sv": null,
   "tpm": 66,
   "ret": true
  },
  {
-  "rank": 93,
+  "rank": 92,
   "tier": "F",
   "name": "Lucas Toukam",
   "team": "Northern Arizona",
@@ -14115,7 +14060,7 @@
   }
  },
  {
-  "rank": 94,
+  "rank": 93,
   "tier": "F",
   "name": "Miikka Muurinen",
   "team": "Arkansas",
@@ -14158,7 +14103,7 @@
   "prev_rank": 45,
   "fs": null,
   "early": "ESPN through Dec 23: 7.4 pts, 3.9 reb, 1.0 ast, 0.7 blk, 37.8 FG%, 27.0% from three (10-37), 51.7 TS% (13 GP, 17.5 min).",
-  "move": "Down 49 since Nov 18. Down 47 since the Dec 6 board (was No. 45). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 48 since Nov 18. Down 47 since the Dec 6 board (was No. 45). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 7.4,
@@ -14313,7 +14258,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 95,
+  "rank": 94,
   "tier": "F",
   "early": "ESPN through Dec 23: 7.4 pts, 4.2 reb, 0.7 ast, 0.8 blk, 62.3 FG%, 41.2% from three (7-17), 66.7 TS% (13 GP, 20.6 min).",
   "sl": {
@@ -14441,7 +14386,7 @@
   }
  },
  {
-  "rank": 96,
+  "rank": 95,
   "tier": "F",
   "name": "Darius Ratliff",
   "team": "USC",
@@ -14596,7 +14541,7 @@
   }
  },
  {
-  "rank": 97,
+  "rank": 96,
   "tier": "F",
   "name": "Keyshawn Hall",
   "team": "St. John's",
@@ -14757,7 +14702,7 @@
   }
  },
  {
-  "rank": 98,
+  "rank": 97,
   "tier": "F",
   "name": "Gavin Placide",
   "team": "Wake Forest",
@@ -14795,7 +14740,7 @@
   "prev_rank": 55,
   "fs": null,
   "early": "ESPN through Dec 23: 15.1 pts, 8.1 reb, 1.4 ast, 1.4 blk, 59.4 FG%, 35.7% from three (5-14), 61.6 TS% (14 GP, 30.4 min).",
-  "move": "Down 43 since Nov 18. Down 49 since the Dec 6 board (was No. 55). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 42 since Nov 18. Down 49 since the Dec 6 board (was No. 55). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
    "pts": 15.1,
@@ -14896,7 +14841,7 @@
   }
  },
  {
-  "rank": 99,
+  "rank": 98,
   "tier": "F",
   "name": "JJ Andrews",
   "team": "Arkansas",
@@ -14940,7 +14885,7 @@
   "prev_rank": 54,
   "fs": null,
   "early": "ESPN through Dec 23: 4.7 pts, 4.8 reb, 0.8 ast, 0.4 blk, 41.7 FG%, 35.3% from three (6-17), 54.1 TS% (13 GP, 20.8 min).",
-  "move": "Down 45 since Nov 18. Down 22 since the Dec 6 board (was No. 54). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 44 since Nov 18. Down 22 since the Dec 6 board (was No. 54). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 4.7,
@@ -15061,7 +15006,7 @@
   }
  },
  {
-  "rank": 100,
+  "rank": 99,
   "tier": "F",
   "name": "Sam Lewis",
   "team": "Virginia",
@@ -15218,6 +15163,61 @@
    ],
    "small": false
   }
+ },
+ {
+  "rank": 100,
+  "tier": "F",
+  "espn": null,
+  "br": 52,
+  "cbs": null,
+  "ndr": 50,
+  "tk": null,
+  "fs": null,
+  "ho": null,
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ws": "",
+  "prev_rank": null,
+  "outlets": 3,
+  "consensus": 67.0,
+  "delta": -106.0,
+  "prev": "",
+  "move": "New on the board since the Dec 6 board.",
+  "name": "Marc-Owen Fodzo Dada",
+  "team": "ASVEL (France)",
+  "cls": "Intl",
+  "pos": "PG",
+  "ht": "5'10\"",
+  "wt": "",
+  "age": 20.6,
+  "note": "French guard starting for ASVEL in the EuroLeague at 20. Long, strong defender at the point of attack who keeps growing as a passer.",
+  "swing": "Size. RealGM lists him at 5-10.",
+  "boom": "T.J. Ford",
+  "proj": "Ish Smith",
+  "bust": "Yogi Ferrell",
+  "stats": "International. 2026-27 season with ASVEL: 27 games across the EuroLeague and French league.",
+  "depth": "Starter for ASVEL.",
+  "outlook": "Added in the Dec 11 update. On ESPN, B/R and FanSided boards.",
+  "src": [
+   "https://basketball.realgm.com/player/Marc-Owen-Fodzo-Dada/Summary/221366"
+  ],
+  "early": "RealGM through Dec 10: 8.0 pts, 1.7 reb, 2.3 ast, 0.7 stl, 50.7 FG%, 27.3% from three, 67.0 FT% in 16.4 min (27 GP). EuroLeague: 6.7 pts in 15 games.",
+  "sl": {
+   "g": 27,
+   "pts": 8.0,
+   "reb": 1.7,
+   "ast": 2.3,
+   "blk": 0.1,
+   "stl": 0.7,
+   "fg": 50.7,
+   "ft": 67.0,
+   "tp": 27.3,
+   "lg": "EuroLeague/France"
+  },
+  "sv": null,
+  "tpm": 99,
+  "ret": true
  },
  {
   "espn": null,
