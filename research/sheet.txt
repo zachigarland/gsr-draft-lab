@@ -344,7 +344,7 @@
   pct(bigs): top Steals 100, Scoring 89, Rebounding 83, True shooting % 62 | low Passing 33, Assist to turnover 33, 3-point % 5 | 3PAr11.6 FTr47.1 ATO0.78 p36 22.0/11.8/1.6 stl2.3 blk1.6 to2.0
   vs top-quarter opp: 5g 17.4p TS62 3P2-7 | others: 9g 17.9p TS69 3P2-11 | last5 15.8p | best: Nov 20 vs Central Michigan 30p 9r 0a 11-16 FG 1-1 3P
   prior: Senior. Stats above are his 2026-27 season. | outlook: Added in the Dec 11 update from X scouting chatter. | depth: Starter.
-#91 Klark Reithauser | Intl SF 6'8" 201lb age19.2 | cons 53.7 {'NDR': 48, 'TK': 47, 'TPM': 66}
+#91 Klark Riethauser | Intl SF 6'8" 201lb age19.2 | cons 53.7 {'NDR': 48, 'TK': 47, 'TPM': 66}
   prior: 2025-26 (Chalon U21, France): 18.6 PPG, 7.0 RPG, 2.5 APG, 2.0 SPG, 1.5 TOV, 44.4 FG%, 37.4% from three (68-182), 74.4 FT% in 26 games (RealGM). About  | outlook: B/R No. 38 (Sept). Swiss outlets (watson.ch) call him the next Swiss player in line for the NBA after Sefolosha, Capela and Kyshawn George, all Chalon | depth: Out with a thigh hematoma since September. When healthy he is a young wing behin
 #92 Lucas Toukam | Fr PF 6'8" 205lb age19.5 | cons None {}
   pct(bigs): top Getting to the line 76, Scoring 70, True shooting % 52, Turnovers 46 | low Assist to turnover 19, Passing 16, 3-point % 0 | 3PAr15.5 FTr62.8 ATO0.56 p36 18.5/8.1/1.2 stl1.0 blk1.3 to2.2

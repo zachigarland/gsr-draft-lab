@@ -16,7 +16,7 @@ FIX = {
  "Cameron Houindo": {
   "scouts": "@Layup_Scouting calls the 18-year-old a mobile 6-9 big for Cedevita Olimpija, and @PDTScouting has praised his versatility, going back to a debut against Real Madrid. Owen Jury floated a less athletic John Collins who can't shoot and flagged him as a low-feel profile worth a deeper look."
  },
- "Klark Reithauser": {
+ "Klark Riethauser": {
   "scouts": "@nbadraftpoint made him his biggest riser this fall and ranked him 11th, citing a real NBA skill set for a 6-8 wing. Owen Jury hears he'll likely end up a top-30 player and is waiting to see more games this season."
  },
  "Pavle Backo": {

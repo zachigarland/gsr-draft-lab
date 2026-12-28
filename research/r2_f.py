@@ -83,8 +83,8 @@ R = {
  weak="He has no range, and his free throws need work.",
  improve="Add a face-up jumper.",
  extra="Jamie Shaw calls him one of the most impactful transfers in the country."),
-'Klark Reithauser': dict(
- why="Reithauser is a 6-8 shooting wing who has produced at every youth level. I'm at 91 because a thigh injury has kept him out all season. The outlets have him in the 40s to 60s.",
+'Klark Riethauser': dict(
+ why="Riethauser is a 6-8 shooting wing who has produced at every youth level. I'm at 91 because a thigh injury has kept him out all season. The outlets have him in the 40s to 60s.",
  role="A shooting wing who needs a healthy pro season.",
  str="He shot it well on volume as a youth player at 6-8, and he can handle and run some offense.",
  weak="He hasn't played since September, and at about 200 pounds he's thin.",
