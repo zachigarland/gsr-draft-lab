@@ -1,5 +1,7 @@
 """Rumor log. Each line: date | kind | teams | players | outlet that reported it | start of the Hoops Rumors headline (for the link) | summary in our own words."""
 R='''
+12-29|Trade|GSW,WAS|Anthony Davis, Draymond Green, Kristaps Porzingis, Moses Moody|ESPN|Wizards To Trade Anthony Davis|Golden State agreed to get Davis from Washington for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick. The trade is not official yet, so rosters and cap sheets here have not changed.
+12-29|Trade|GSW,WAS|Kristaps Porzingis, Draymond Green|Hoops Rumors|Wizards To Trade Anthony Davis|As it stands, Washington would have to waive two players to finish the Davis deal. The Wizards may also look to add another team and send out Porzingis or Green.
 12-25|Trade|DEN|DeMar DeRozan|ESPN|DeMar DeRozan Away From|DeRozan did not travel for the Christmas game in San Francisco. He and the Nuggets are talking about parting ways after he left Wednesday's game in the second quarter, unhappy with his role.
 12-25|Trade|DEN|DeMar DeRozan|Denver Post|David Adelman Addresses|David Adelman called DeRozan's exit surprising and left the next step to the front office.
 12-25|Signing|POR,MIL|Gary Trent Jr.|ESPN|Gary Trent Jr. To Sign With Blazers|Milwaukee cut Trent, and Portland signed him the same day. The Bucks still carry the full $64 million on their cap through 2029-30.
@@ -58,6 +60,8 @@ R='''
 12-16|Trade|NYK,CHI,LAC,NOP|Jalen Smith, Brook Lopez, Yves Missi|SNY|Jalen Smith, Brook Lopez Among|The Knicks are looking for a center and a guard. Smith, Lopez and the Pelicans' Yves Missi are on their list, and one team called New York aggressive.
 12-16|League|NOP|| Pelicans|Gayle Benson Reiterates|Gayle Benson says the Pelicans are staying in New Orleans.
 '''
+# links for stories newer than the saved hr_news.json
+LINKS={'Wizards To Trade Anthony Davis':'/2026/12/wizards-to-trade-anthony-davis-to-warriors.html'}
 def rows():
     import json
     from common import W
@@ -65,6 +69,7 @@ def rows():
     for l in R.strip().split('\n'):
         d,k,t,p,src,h,x=[s.strip() for s in l.split('|',6)]
         u=next((z['u'] for z in n if z['t'].startswith(h)),None)
+        u=u or LINKS.get(h)
         if not u: print('no link for',h)
         o.append({'date':'2026-'+d,'kind':k,'teams':[a for a in t.split(',') if a],'players':[q.strip() for q in p.split(',') if q.strip()],'src':src,'url':'https://www.hoopsrumors.com'+(u or ''),'text':x})
     return o
