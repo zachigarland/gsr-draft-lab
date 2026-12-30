@@ -23,11 +23,11 @@ FIX = {
   "why": "Ivisic is a 7-2 shot-blocker who takes threes, and ESPN has him 94th. I watch every Illinois game, and some nights he's hard to watch. If I were an NBA team, I wouldn't touch him right now. He plays limited minutes and scores little, so he's near the bottom of my board. He's played better lately after a rough start, so I moved him up a little."
  },
  "Malachi Moreno": {
-  "why": "Moreno is playing the best basketball of his career, including 31 and 13 at North Carolina, and he's been good against strong teams. The outlets have him around 20th. I'm lower because I want spacing from my centers, and he has one three-point attempt all season. He also tested as a below-average leaper at the combine. That's why he's just outside Tier C.",
+  "why": "Moreno is playing the best basketball of his career, including 31 and 13 at North Carolina, and he's been good against strong teams. The outlets have him around 20th. I'm lower because I want spacing from my centers, and he has one three-point attempt all season. He also tested as a below-average leaper at the combine. That's why he's in the back half of Tier C.",
   "scouts": "Finkelstein says he's plug-and-play on offense for a team that needs a center but has to prove his physicality and defense. Woo sees a best case like Isaiah Hartenstein, and Wasserman compares him to Oso Ighodaro. @drewxnorton points out how much his usage, efficiency and passing jumped from his freshman year, and @mcfNBA calls him one of the smartest bigs in recent memory. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 7.7%."
  },
  "Hugo Yimga-Moukouri": {
-  "why": "Hugo is an explosive athlete who has scored against grown men in France's top league since he was 17. The outlets have him anywhere from 7th to 41st. I have him just outside Tier C because he went backward this year when a jump was expected. He still hasn't added creation or passing, and his shooting dipped early this season. The athleticism and the catch-and-shoot jumper keep him near Tier C."
+  "why": "Hugo is an explosive athlete who has scored against grown men in France's top league since he was 17. The outlets have him anywhere from 7th to 41st. I have him at the end of Tier C because he went backward this year when a jump was expected. He still hasn't added creation or passing, and his shooting dipped early this season. The athleticism and the catch-and-shoot jumper keep him in Tier C."
  },
  "Najai Hines": {
   "why": "Hines is an efficient, physical big who protects the rim, and he's been good against strong teams. ESPN has him 42nd. I'm a little lower because he doesn't stretch the floor and teams will want proof of his conditioning. He has a lot of upside for a sophomore center."
@@ -147,7 +147,7 @@ FIX = {
   "why": "Mirkovic averaged 13 and 8 for a Final Four team as a freshman, and that's most of why he's here. He missed the first month after foot surgery and an emergency appendectomy, and he's working his way back on limited minutes. The outlets have him between 15th and 31st. I'm at the back of that range until I see him back at full strength."
  },
  "Christian Gurdak": {
-  "why": "Gurdak is a productive Big Ten big who scores and rebounds. No outlet has him yet. His efficiency drops against good teams, and he doesn't pass much, so he's in the 60s for now."
+  "why": "Gurdak is a productive Big Ten big who scores and rebounds. No outlet has him yet. His efficiency drops against good teams, and he doesn't pass much, so he's at the top of Tier F for now."
  },
  "Ivan Juric": {
   "scouts": "@Layup_Scouting has tracked the Croatian 7-footer since his freshman year, and @WCEHoops lists him among the 50 best rebounders in college basketball. The SPYDR draft model rates him as the best rebounder in the class for his position."
@@ -160,5 +160,14 @@ FIX = {
  },
  "Mo Dioubate": {
   "scouts": "NBA Draft on SI picked his game against High Point as the top performance by a 2027 prospect that night. NBA Draft Room calls him a very good cutter with a knack for scoring in the lane and says his arrow is pointing up if the jumper develops."
+ },
+ "Gavin Placide": {
+  "why": "Placide is a 6-11 freshman starter who scores, rebounds and creates turnovers, and he's held up against good teams. The outlets have him between 39th and 105th. His free-throw shooting and lack of range keep him in the 60s."
+ },
+ "Tounde Yessoufou": {
+  "why": "Yessoufou has first-round tools: strength, a 6-10 wingspan and defensive playmaking. The outlets have him between 13th and 37th. I'm toward the back of that range because his efficiency drops against the best teams on St. John's schedule, and his hot shooting start has cooled. His defense gives him a real floor."
+ },
+ "Daniel Jacobsen": {
+  "why": "Jacobsen is my biggest disagreement with the outlets in the top 35. They average out around 50th, with NBA Draft Room at 18 and Sam Vecenie at 81. I trust what I see: a 7-3 center who scores efficiently against good teams, takes care of the ball and makes his free throws. Size and touch like his don't come around often."
  }
 }
