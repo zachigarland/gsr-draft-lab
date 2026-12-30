@@ -436,15 +436,15 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     79
+     78
     ],
     [
      "Passing (ast per 36)",
-     67
+     68
     ],
     [
      "Steals (per 36)",
-     59
+     58
     ],
     [
      "3-point %",
@@ -452,18 +452,18 @@
     ],
     [
      "Blocks (per 36)",
-     48
+     47
     ],
     [
      "3-point volume (3PA rate)",
-     36
-    ],
-    [
-     "True shooting %",
-     29
+     37
     ],
     [
      "Free throw %",
+     30
+    ],
+    [
+     "True shooting %",
      29
     ],
     [
@@ -476,7 +476,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Rebounding (per 36)",
@@ -488,7 +488,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     79
+     78
     ]
    ],
    "weak": [
@@ -501,12 +501,12 @@
      12
     ],
     [
-     "Free throw %",
+     "True shooting %",
      29
     ],
     [
-     "True shooting %",
-     29
+     "Free throw %",
+     30
     ]
    ],
    "small": false
@@ -603,7 +603,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     84
+     85
     ],
     [
      "3-point %",
@@ -615,7 +615,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     60
+     59
     ],
     [
      "Rebounding (per 36)",
@@ -627,11 +627,11 @@
     ],
     [
      "Free throw %",
-     43
+     44
     ],
     [
      "3-point volume (3PA rate)",
-     17
+     19
     ],
     [
      "Blocks (per 36)",
@@ -643,7 +643,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Passing (ast per 36)",
@@ -655,7 +655,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     84
+     85
     ],
     [
      "3-point %",
@@ -673,7 +673,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     17
+     19
     ]
    ],
    "small": false
@@ -1092,35 +1092,35 @@
     ],
     [
      "Blocks (per 36)",
-     78
+     76
     ],
     [
      "Rebounding (per 36)",
-     74
+     73
     ],
     [
      "Scoring (pts per 36)",
-     57
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     57
+     56
     ],
     [
      "3-point volume (3PA rate)",
-     55
+     56
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     56
     ],
     [
      "Steals (per 36)",
-     50
+     49
     ],
     [
      "Assist to turnover",
-     43
+     44
     ],
     [
      "Turnovers (per 36)",
-     16
+     15
     ],
     [
      "True shooting %",
@@ -1136,7 +1136,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Passing (ast per 36)",
@@ -1144,11 +1144,11 @@
     ],
     [
      "Blocks (per 36)",
-     78
+     76
     ],
     [
      "Rebounding (per 36)",
-     74
+     73
     ]
    ],
    "weak": [
@@ -1166,7 +1166,7 @@
     ],
     [
      "Turnovers (per 36)",
-     16
+     15
     ]
    ],
    "small": false
@@ -1553,15 +1553,15 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     88
+     86
     ],
     [
      "3-point volume (3PA rate)",
-     74
+     75
     ],
     [
      "Scoring (pts per 36)",
-     64
+     63
     ],
     [
      "3-point %",
@@ -1569,11 +1569,11 @@
     ],
     [
      "True shooting %",
-     55
+     54
     ],
     [
      "Rebounding (per 36)",
-     47
+     46
     ],
     [
      "Turnovers (per 36)",
@@ -1589,7 +1589,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Passing (ast per 36)",
@@ -1605,7 +1605,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     88
+     86
     ]
    ],
    "weak": [
@@ -1699,11 +1699,11 @@
      100
     ],
     [
-     "Getting to the line (FTA rate)",
-     95
+     "Passing (ast per 36)",
+     93
     ],
     [
-     "Passing (ast per 36)",
+     "Getting to the line (FTA rate)",
      93
     ],
     [
@@ -1712,19 +1712,19 @@
     ],
     [
      "True shooting %",
-     81
+     80
     ],
     [
      "Free throw %",
-     73
+     74
     ],
     [
      "Blocks (per 36)",
-     48
+     47
     ],
     [
      "Turnovers (per 36)",
-     43
+     42
     ],
     [
      "Rebounding (per 36)",
@@ -1736,7 +1736,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     16
+     17
     ],
     [
      "Steals (per 36)",
@@ -1744,18 +1744,18 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Scoring (pts per 36)",
      100
     ],
     [
-     "Getting to the line (FTA rate)",
-     95
+     "Passing (ast per 36)",
+     93
     ],
     [
-     "Passing (ast per 36)",
+     "Getting to the line (FTA rate)",
      93
     ],
     [
@@ -1770,7 +1770,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     16
+     17
     ]
    ],
    "small": false
@@ -2198,7 +2198,7 @@
     ],
     [
      "Blocks (per 36)",
-     78
+     76
     ],
     [
      "3-point %",
@@ -2206,11 +2206,11 @@
     ],
     [
      "True shooting %",
-     60
+     59
     ],
     [
      "Turnovers (per 36)",
-     59
+     58
     ],
     [
      "Scoring (pts per 36)",
@@ -2218,15 +2218,15 @@
     ],
     [
      "Free throw %",
-     48
+     49
     ],
     [
      "3-point volume (3PA rate)",
-     21
+     22
     ],
     [
      "Getting to the line (FTA rate)",
-     21
+     20
     ],
     [
      "Rebounding (per 36)",
@@ -2234,7 +2234,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Assist to turnover",
@@ -2250,7 +2250,7 @@
     ],
     [
      "Blocks (per 36)",
-     78
+     76
     ]
    ],
    "weak": [
@@ -2260,11 +2260,11 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     21
+     20
     ],
     [
      "3-point volume (3PA rate)",
-     21
+     22
     ]
    ],
    "small": false
@@ -2364,15 +2364,15 @@
     ],
     [
      "Assist to turnover",
-     60
+     61
     ],
     [
      "True shooting %",
-     57
+     56
     ],
     [
      "Rebounding (per 36)",
-     33
+     32
     ],
     [
      "Turnovers (per 36)",
@@ -2384,11 +2384,11 @@
     ],
     [
      "Steals (per 36)",
-     16
+     15
     ],
     [
      "Blocks (per 36)",
-     9
+     8
     ],
     [
      "Getting to the line (FTA rate)",
@@ -2396,7 +2396,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Scoring (pts per 36)",
@@ -2422,11 +2422,11 @@
     ],
     [
      "Blocks (per 36)",
-     9
+     8
     ],
     [
      "Steals (per 36)",
-     16
+     15
     ],
     [
      "Free throw %",
@@ -2519,44 +2519,44 @@
   "sw": {
    "all": [
     [
-     "Rebounding (per 36)",
-     86
-    ],
-    [
      "Steals (per 36)",
      86
     ],
     [
-     "Blocks (per 36)",
-     72
+     "Rebounding (per 36)",
+     85
     ],
     [
      "Free throw %",
+     72
+    ],
+    [
+     "Blocks (per 36)",
      71
     ],
     [
      "3-point volume (3PA rate)",
-     52
+     53
     ],
     [
      "Assist to turnover",
-     45
+     46
     ],
     [
      "Getting to the line (FTA rate)",
-     43
+     42
     ],
     [
      "Turnovers (per 36)",
-     43
+     42
     ],
     [
      "Passing (ast per 36)",
-     38
+     39
     ],
     [
      "Scoring (pts per 36)",
-     28
+     27
     ],
     [
      "True shooting %",
@@ -2568,22 +2568,22 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
-    [
-     "Rebounding (per 36)",
-     86
-    ],
     [
      "Steals (per 36)",
      86
     ],
     [
-     "Blocks (per 36)",
-     72
+     "Rebounding (per 36)",
+     85
     ],
     [
      "Free throw %",
+     72
+    ],
+    [
+     "Blocks (per 36)",
      71
     ]
    ],
@@ -2598,7 +2598,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     28
+     27
     ]
    ],
    "small": false
@@ -2684,11 +2684,11 @@
     ],
     [
      "Assist to turnover",
-     84
+     85
     ],
     [
      "Scoring (pts per 36)",
-     74
+     73
     ],
     [
      "3-point %",
@@ -2696,7 +2696,7 @@
     ],
     [
      "Blocks (per 36)",
-     60
+     59
     ],
     [
      "Free throw %",
@@ -2704,7 +2704,7 @@
     ],
     [
      "True shooting %",
-     52
+     51
     ],
     [
      "Rebounding (per 36)",
@@ -2712,11 +2712,11 @@
     ],
     [
      "Steals (per 36)",
-     40
+     39
     ],
     [
      "3-point volume (3PA rate)",
-     34
+     36
     ],
     [
      "Getting to the line (FTA rate)",
@@ -2728,7 +2728,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Passing (ast per 36)",
@@ -2736,11 +2736,11 @@
     ],
     [
      "Assist to turnover",
-     84
+     85
     ],
     [
      "Scoring (pts per 36)",
-     74
+     73
     ]
    ],
    "weak": [
@@ -3000,7 +3000,7 @@
    "all": [
     [
      "Rebounding (per 36)",
-     74
+     73
     ],
     [
      "3-point %",
@@ -3011,24 +3011,24 @@
      66
     ],
     [
-     "Turnovers (per 36)",
-     66
-    ],
-    [
      "3-point volume (3PA rate)",
      64
     ],
     [
+     "Turnovers (per 36)",
+     64
+    ],
+    [
      "Passing (ast per 36)",
-     45
+     46
     ],
     [
      "Scoring (pts per 36)",
-     40
+     39
     ],
     [
      "True shooting %",
-     38
+     37
     ],
     [
      "Free throw %",
@@ -3044,15 +3044,15 @@
     ],
     [
      "Blocks (per 36)",
-     9
+     8
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Rebounding (per 36)",
-     74
+     73
     ],
     [
      "3-point %",
@@ -3062,7 +3062,7 @@
    "weak": [
     [
      "Blocks (per 36)",
-     9
+     8
     ],
     [
      "Steals (per 36)",
@@ -3166,15 +3166,15 @@
     ],
     [
      "Assist to turnover",
-     74
+     75
     ],
     [
      "Getting to the line (FTA rate)",
-     62
+     61
     ],
     [
      "Blocks (per 36)",
-     60
+     59
     ],
     [
      "Steals (per 36)",
@@ -3186,11 +3186,11 @@
     ],
     [
      "Scoring (pts per 36)",
-     26
+     25
     ],
     [
      "3-point volume (3PA rate)",
-     19
+     20
     ],
     [
      "Rebounding (per 36)",
@@ -3198,7 +3198,7 @@
     ],
     [
      "True shooting %",
-     9
+     8
     ],
     [
      "3-point %",
@@ -3210,7 +3210,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Passing (ast per 36)",
@@ -3218,7 +3218,7 @@
     ],
     [
      "Assist to turnover",
-     74
+     75
     ]
    ],
    "weak": [
@@ -3232,7 +3232,7 @@
     ],
     [
      "True shooting %",
-     9
+     8
     ],
     [
      "Rebounding (per 36)",
@@ -3323,23 +3323,23 @@
     ],
     [
      "Scoring (pts per 36)",
-     91
+     92
     ],
     [
      "Blocks (per 36)",
-     88
+     86
     ],
     [
      "Getting to the line (FTA rate)",
-     74
+     73
     ],
     [
      "Passing (ast per 36)",
-     60
+     61
     ],
     [
      "True shooting %",
-     59
+     58
     ],
     [
      "3-point %",
@@ -3347,15 +3347,15 @@
     ],
     [
      "Free throw %",
-     41
+     42
+    ],
+    [
+     "3-point volume (3PA rate)",
+     14
     ],
     [
      "Assist to turnover",
      14
-    ],
-    [
-     "3-point volume (3PA rate)",
-     12
     ],
     [
      "Steals (per 36)",
@@ -3367,7 +3367,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Rebounding (per 36)",
@@ -3375,15 +3375,15 @@
     ],
     [
      "Scoring (pts per 36)",
-     91
+     92
     ],
     [
      "Blocks (per 36)",
-     88
+     86
     ],
     [
      "Getting to the line (FTA rate)",
-     74
+     73
     ]
    ],
    "weak": [
@@ -3396,11 +3396,11 @@
      10
     ],
     [
-     "3-point volume (3PA rate)",
-     12
+     "Assist to turnover",
+     14
     ],
     [
-     "Assist to turnover",
+     "3-point volume (3PA rate)",
      14
     ]
    ],
@@ -3661,15 +3661,15 @@
     ],
     [
      "True shooting %",
-     76
+     75
     ],
     [
      "Turnovers (per 36)",
-     72
+     73
     ],
     [
      "Getting to the line (FTA rate)",
-     71
+     69
     ],
     [
      "3-point volume (3PA rate)",
@@ -3681,19 +3681,19 @@
     ],
     [
      "Rebounding (per 36)",
-     57
+     56
     ],
     [
      "Passing (ast per 36)",
-     45
+     46
     ],
     [
      "Scoring (pts per 36)",
-     40
+     39
     ],
     [
      "Blocks (per 36)",
-     40
+     39
     ],
     [
      "Steals (per 36)",
@@ -3701,7 +3701,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point %",
@@ -3713,11 +3713,11 @@
     ],
     [
      "True shooting %",
-     76
+     75
     ],
     [
      "Turnovers (per 36)",
-     72
+     73
     ]
    ],
    "weak": [
@@ -3972,27 +3972,27 @@
     ],
     [
      "Blocks (per 36)",
-     84
+     83
     ],
     [
      "Free throw %",
      70
     ],
     [
-     "Rebounding (per 36)",
-     67
+     "3-point volume (3PA rate)",
+     68
     ],
     [
-     "3-point volume (3PA rate)",
-     67
+     "Rebounding (per 36)",
+     66
     ],
     [
      "Scoring (pts per 36)",
-     60
+     59
     ],
     [
      "Assist to turnover",
-     57
+     58
     ],
     [
      "3-point %",
@@ -4004,15 +4004,15 @@
     ],
     [
      "True shooting %",
-     26
+     25
     ],
     [
      "Passing (ast per 36)",
-     22
+     24
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Steals (per 36)",
@@ -4024,7 +4024,7 @@
     ],
     [
      "Blocks (per 36)",
-     84
+     83
     ],
     [
      "Free throw %",
@@ -4034,11 +4034,11 @@
    "weak": [
     [
      "Passing (ast per 36)",
-     22
+     24
     ],
     [
      "True shooting %",
-     26
+     25
     ]
    ],
    "small": false
@@ -4288,7 +4288,7 @@
     ],
     [
      "Blocks (per 36)",
-     93
+     92
     ],
     [
      "Steals (per 36)",
@@ -4300,7 +4300,7 @@
     ],
     [
      "Passing (ast per 36)",
-     31
+     32
     ],
     [
      "Scoring (pts per 36)",
@@ -4312,7 +4312,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     10
+     12
     ],
     [
      "Free throw %",
@@ -4320,7 +4320,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Assist to turnover",
@@ -4336,7 +4336,7 @@
     ],
     [
      "Blocks (per 36)",
-     93
+     92
     ]
    ],
    "weak": [
@@ -4346,7 +4346,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     10
+     12
     ],
     [
      "Getting to the line (FTA rate)",
@@ -4593,16 +4593,16 @@
   "sw": {
    "all": [
     [
-     "Blocks (per 36)",
-     97
-    ],
-    [
      "Turnovers (per 36)",
      97
     ],
     [
+     "Blocks (per 36)",
+     95
+    ],
+    [
      "Assist to turnover",
-     91
+     92
     ],
     [
      "3-point %",
@@ -4610,23 +4610,23 @@
     ],
     [
      "3-point volume (3PA rate)",
-     84
+     85
     ],
     [
      "True shooting %",
-     67
+     66
     ],
     [
      "Passing (ast per 36)",
-     60
+     61
     ],
     [
      "Free throw %",
-     57
+     58
     ],
     [
      "Steals (per 36)",
-     50
+     49
     ],
     [
      "Rebounding (per 36)",
@@ -4634,27 +4634,27 @@
     ],
     [
      "Scoring (pts per 36)",
-     33
+     32
     ],
     [
      "Getting to the line (FTA rate)",
-     16
+     15
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
-    [
-     "Blocks (per 36)",
-     97
-    ],
     [
      "Turnovers (per 36)",
      97
     ],
     [
+     "Blocks (per 36)",
+     95
+    ],
+    [
      "Assist to turnover",
-     91
+     92
     ],
     [
      "3-point %",
@@ -4664,7 +4664,7 @@
    "weak": [
     [
      "Getting to the line (FTA rate)",
-     16
+     15
     ]
    ],
    "small": false
@@ -5623,31 +5623,31 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     78
-    ],
-    [
-     "Blocks (per 36)",
      76
     ],
     [
+     "Blocks (per 36)",
+     75
+    ],
+    [
      "Rebounding (per 36)",
-     67
+     66
     ],
     [
      "3-point volume (3PA rate)",
-     60
+     61
     ],
     [
      "Turnovers (per 36)",
-     40
+     39
     ],
     [
      "True shooting %",
-     33
+     32
     ],
     [
      "Passing (ast per 36)",
-     26
+     27
     ],
     [
      "Free throw %",
@@ -5663,11 +5663,11 @@
     ],
     [
      "Scoring (pts per 36)",
-     21
+     20
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point %",
@@ -5675,17 +5675,17 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     78
+     76
     ],
     [
      "Blocks (per 36)",
-     76
+     75
     ]
    ],
    "weak": [
     [
      "Scoring (pts per 36)",
-     21
+     20
     ],
     [
      "Assist to turnover",
@@ -6105,7 +6105,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     71
+     69
     ],
     [
      "3-point %",
@@ -6113,15 +6113,15 @@
     ],
     [
      "True shooting %",
-     66
+     64
     ],
     [
      "Passing (ast per 36)",
-     52
+     53
     ],
     [
      "Getting to the line (FTA rate)",
-     45
+     44
     ],
     [
      "Steals (per 36)",
@@ -6129,7 +6129,7 @@
     ],
     [
      "Blocks (per 36)",
-     40
+     39
     ],
     [
      "Rebounding (per 36)",
@@ -6145,7 +6145,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Free throw %",
@@ -6154,10 +6154,6 @@
     [
      "3-point volume (3PA rate)",
      76
-    ],
-    [
-     "Scoring (pts per 36)",
-     71
     ]
    ],
    "weak": [
@@ -6260,7 +6256,7 @@
    "all": [
     [
      "Rebounding (per 36)",
-     97
+     95
     ],
     [
      "3-point %",
@@ -6272,15 +6268,15 @@
     ],
     [
      "3-point volume (3PA rate)",
-     79
+     80
     ],
     [
      "Blocks (per 36)",
-     60
+     59
     ],
     [
      "Scoring (pts per 36)",
-     38
+     37
     ],
     [
      "True shooting %",
@@ -6288,7 +6284,7 @@
     ],
     [
      "Assist to turnover",
-     28
+     27
     ],
     [
      "Free throw %",
@@ -6300,7 +6296,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     9
+     8
     ],
     [
      "Steals (per 36)",
@@ -6308,11 +6304,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Rebounding (per 36)",
-     97
+     95
     ],
     [
      "3-point %",
@@ -6324,7 +6320,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     79
+     80
     ]
    ],
    "weak": [
@@ -6334,7 +6330,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     9
+     8
     ],
     [
      "Passing (ast per 36)",
@@ -6428,35 +6424,35 @@
     ],
     [
      "True shooting %",
-     79
+     78
     ],
     [
      "Assist to turnover",
-     74
-    ],
-    [
-     "Turnovers (per 36)",
-     71
+     75
     ],
     [
      "3-point volume (3PA rate)",
      69
     ],
     [
+     "Turnovers (per 36)",
+     69
+    ],
+    [
      "Scoring (pts per 36)",
-     67
+     66
     ],
     [
      "Blocks (per 36)",
-     60
+     59
     ],
     [
      "Passing (ast per 36)",
-     52
+     53
     ],
     [
      "Free throw %",
-     38
+     39
     ],
     [
      "Rebounding (per 36)",
@@ -6472,7 +6468,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point %",
@@ -6480,15 +6476,11 @@
     ],
     [
      "True shooting %",
-     79
+     78
     ],
     [
      "Assist to turnover",
-     74
-    ],
-    [
-     "Turnovers (per 36)",
-     71
+     75
     ]
    ],
    "weak": [
@@ -7272,7 +7264,7 @@
  },
  {
   "rank": 48,
-  "tier": "F",
+  "tier": "D",
   "name": "Roman Domon",
   "team": "Murray State",
   "cls": "So",
@@ -7359,23 +7351,23 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     83
+     81
     ],
     [
      "Assist to turnover",
-     55
-    ],
-    [
-     "Steals (per 36)",
-     50
+     56
     ],
     [
      "3-point volume (3PA rate)",
-     50
+     51
+    ],
+    [
+     "Steals (per 36)",
+     49
     ],
     [
      "True shooting %",
-     45
+     44
     ],
     [
      "3-point %",
@@ -7383,7 +7375,7 @@
     ],
     [
      "Rebounding (per 36)",
-     26
+     25
     ],
     [
      "Turnovers (per 36)",
@@ -7391,11 +7383,11 @@
     ],
     [
      "Blocks (per 36)",
-     9
+     8
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Scoring (pts per 36)",
@@ -7411,13 +7403,13 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     83
+     81
     ]
    ],
    "weak": [
     [
      "Blocks (per 36)",
-     9
+     8
     ],
     [
      "Turnovers (per 36)",
@@ -7425,7 +7417,7 @@
     ],
     [
      "Rebounding (per 36)",
-     26
+     25
     ],
     [
      "3-point %",
@@ -7855,11 +7847,11 @@
     ],
     [
      "True shooting %",
-     64
+     63
     ],
     [
      "Steals (per 36)",
-     60
+     59
     ],
     [
      "Blocks (per 36)",
@@ -7875,7 +7867,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Free throw %",
@@ -9316,19 +9308,19 @@
     ],
     [
      "True shooting %",
-     76
+     75
     ],
     [
      "Assist to turnover",
-     72
+     73
     ],
     [
      "Turnovers (per 36)",
-     71
+     69
     ],
     [
      "Scoring (pts per 36)",
-     66
+     64
     ],
     [
      "3-point volume (3PA rate)",
@@ -9336,11 +9328,11 @@
     ],
     [
      "Passing (ast per 36)",
-     52
+     53
     ],
     [
      "Rebounding (per 36)",
-     21
+     20
     ],
     [
      "Blocks (per 36)",
@@ -9356,7 +9348,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Free throw %",
@@ -9368,11 +9360,11 @@
     ],
     [
      "True shooting %",
-     76
+     75
     ],
     [
      "Assist to turnover",
-     72
+     73
     ]
    ],
    "weak": [
@@ -9390,7 +9382,7 @@
     ],
     [
      "Rebounding (per 36)",
-     21
+     20
     ]
    ],
    "small": false
@@ -10265,27 +10257,27 @@
     ],
     [
      "Passing (ast per 36)",
-     84
+     85
     ],
     [
      "Steals (per 36)",
-     76
+     75
     ],
     [
      "Getting to the line (FTA rate)",
-     57
+     56
     ],
     [
      "Scoring (pts per 36)",
-     48
+     47
     ],
     [
      "3-point volume (3PA rate)",
-     45
+     46
     ],
     [
      "Rebounding (per 36)",
-     40
+     39
     ],
     [
      "Blocks (per 36)",
@@ -10305,7 +10297,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Assist to turnover",
@@ -10317,11 +10309,11 @@
     ],
     [
      "Passing (ast per 36)",
-     84
+     85
     ],
     [
      "Steals (per 36)",
-     76
+     75
     ]
    ],
    "weak": [
@@ -10751,7 +10743,7 @@
     ],
     [
      "Rebounding (per 36)",
-     88
+     86
     ],
     [
      "Free throw %",
@@ -10759,11 +10751,11 @@
     ],
     [
      "True shooting %",
-     74
+     73
     ],
     [
      "Turnovers (per 36)",
-     59
+     58
     ],
     [
      "Getting to the line (FTA rate)",
@@ -10775,7 +10767,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     29
+     31
     ],
     [
      "Blocks (per 36)",
@@ -10791,7 +10783,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point %",
@@ -10803,7 +10795,7 @@
     ],
     [
      "Rebounding (per 36)",
-     88
+     86
     ],
     [
      "Free throw %",
@@ -10822,10 +10814,6 @@
     [
      "Blocks (per 36)",
      19
-    ],
-    [
-     "3-point volume (3PA rate)",
-     29
     ]
    ],
    "small": false
@@ -11060,15 +11048,15 @@
    "all": [
     [
      "Getting to the line (FTA rate)",
-     97
+     95
     ],
     [
      "Blocks (per 36)",
-     86
+     85
     ],
     [
      "Rebounding (per 36)",
-     84
+     83
     ],
     [
      "Free throw %",
@@ -11076,23 +11064,23 @@
     ],
     [
      "True shooting %",
-     60
+     59
     ],
     [
      "3-point %",
      59
     ],
     [
+     "3-point volume (3PA rate)",
+     32
+    ],
+    [
      "Scoring (pts per 36)",
      31
     ],
     [
-     "3-point volume (3PA rate)",
-     31
-    ],
-    [
      "Passing (ast per 36)",
-     24
+     25
     ],
     [
      "Steals (per 36)",
@@ -11108,19 +11096,19 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Getting to the line (FTA rate)",
-     97
+     95
     ],
     [
      "Blocks (per 36)",
-     86
+     85
     ],
     [
      "Rebounding (per 36)",
-     84
+     83
     ],
     [
      "Free throw %",
@@ -11142,7 +11130,7 @@
     ],
     [
      "Passing (ast per 36)",
-     24
+     25
     ]
    ],
    "small": false
@@ -11840,7 +11828,7 @@
     ],
     [
      "True shooting %",
-     91
+     90
     ],
     [
      "Assist to turnover",
@@ -11851,32 +11839,32 @@
      86
     ],
     [
-     "Getting to the line (FTA rate)",
-     74
+     "Passing (ast per 36)",
+     73
     ],
     [
-     "Passing (ast per 36)",
-     72
+     "Getting to the line (FTA rate)",
+     73
     ],
     [
      "Steals (per 36)",
-     60
+     59
     ],
     [
      "Blocks (per 36)",
-     60
+     59
     ],
     [
      "3-point volume (3PA rate)",
-     48
+     49
     ],
     [
      "Scoring (pts per 36)",
-     43
+     42
     ],
     [
      "Rebounding (per 36)",
-     26
+     25
     ],
     [
      "Free throw %",
@@ -11884,7 +11872,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point %",
@@ -11892,7 +11880,7 @@
     ],
     [
      "True shooting %",
-     91
+     90
     ],
     [
      "Assist to turnover",
@@ -11910,7 +11898,7 @@
     ],
     [
      "Rebounding (per 36)",
-     26
+     25
     ]
    ],
    "small": false
@@ -12015,15 +12003,15 @@
     ],
     [
      "Steals (per 36)",
-     60
+     59
     ],
     [
      "Getting to the line (FTA rate)",
-     50
+     49
     ],
     [
      "Assist to turnover",
-     28
+     27
     ],
     [
      "Passing (ast per 36)",
@@ -12039,7 +12027,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point %",
@@ -12073,7 +12061,7 @@
     ],
     [
      "Assist to turnover",
-     28
+     27
     ]
    ],
    "small": false
@@ -12154,7 +12142,7 @@
    "all": [
     [
      "Getting to the line (FTA rate)",
-     98
+     97
     ],
     [
      "Scoring (pts per 36)",
@@ -12162,7 +12150,7 @@
     ],
     [
      "True shooting %",
-     86
+     85
     ],
     [
      "Free throw %",
@@ -12174,19 +12162,19 @@
     ],
     [
      "Assist to turnover",
-     79
+     80
     ],
     [
      "Passing (ast per 36)",
-     72
+     73
     ],
     [
      "3-point volume (3PA rate)",
-     62
+     63
     ],
     [
      "Turnovers (per 36)",
-     59
+     58
     ],
     [
      "Steals (per 36)",
@@ -12202,11 +12190,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Getting to the line (FTA rate)",
-     98
+     97
     ],
     [
      "Scoring (pts per 36)",
@@ -12214,7 +12202,7 @@
     ],
     [
      "True shooting %",
-     86
+     85
     ],
     [
      "Free throw %",
@@ -12321,11 +12309,11 @@
     ],
     [
      "True shooting %",
-     86
+     85
     ],
     [
      "Blocks (per 36)",
-     78
+     76
     ],
     [
      "3-point %",
@@ -12333,19 +12321,19 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     55
+     54
     ],
     [
      "Rebounding (per 36)",
-     50
-    ],
-    [
-     "Assist to turnover",
-     28
+     49
     ],
     [
      "3-point volume (3PA rate)",
-     26
+     27
+    ],
+    [
+     "Assist to turnover",
+     27
     ],
     [
      "Scoring (pts per 36)",
@@ -12361,7 +12349,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Steals (per 36)",
@@ -12373,11 +12361,11 @@
     ],
     [
      "True shooting %",
-     86
+     85
     ],
     [
      "Blocks (per 36)",
-     78
+     76
     ]
    ],
    "weak": [
@@ -12394,8 +12382,8 @@
      14
     ],
     [
-     "3-point volume (3PA rate)",
-     26
+     "Assist to turnover",
+     27
     ]
    ],
    "small": false
@@ -12784,39 +12772,39 @@
     ],
     [
      "Rebounding (per 36)",
-     91
+     90
     ],
     [
      "True shooting %",
-     86
+     85
     ],
     [
      "Scoring (pts per 36)",
-     79
+     80
     ],
     [
      "Getting to the line (FTA rate)",
-     72
+     71
     ],
     [
      "Turnovers (per 36)",
-     59
+     58
     ],
     [
      "Blocks (per 36)",
-     48
+     47
     ],
     [
      "Free throw %",
-     32
+     33
     ],
     [
      "Assist to turnover",
-     28
+     27
     ],
     [
      "Passing (ast per 36)",
-     17
+     19
     ],
     [
      "3-point volume (3PA rate)",
@@ -12824,7 +12812,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Steals (per 36)",
@@ -12832,15 +12820,15 @@
     ],
     [
      "Rebounding (per 36)",
-     91
+     90
     ],
     [
      "True shooting %",
-     86
+     85
     ],
     [
      "Scoring (pts per 36)",
-     79
+     80
     ]
    ],
    "weak": [
@@ -12850,11 +12838,11 @@
     ],
     [
      "Passing (ast per 36)",
-     17
+     19
     ],
     [
      "Assist to turnover",
-     28
+     27
     ]
    ],
    "small": false
@@ -13575,11 +13563,11 @@
     ],
     [
      "Scoring (pts per 36)",
-     71
+     69
     ],
     [
      "Passing (ast per 36)",
-     45
+     46
     ],
     [
      "Blocks (per 36)",
@@ -13607,7 +13595,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "True shooting %",
@@ -13616,10 +13604,6 @@
     [
      "3-point volume (3PA rate)",
      81
-    ],
-    [
-     "Scoring (pts per 36)",
-     71
     ]
    ],
    "weak": [
@@ -14714,26 +14698,26 @@
     ],
     [
      "Turnovers (per 36)",
-     66
+     64
     ],
     [
      "Rebounding (per 36)",
-     62
+     61
     ],
     [
      "Steals (per 36)",
-     60
+     59
     ],
     [
      "Blocks (per 36)",
-     40
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     26
+     39
     ],
     [
      "Free throw %",
+     25
+    ],
+    [
+     "Getting to the line (FTA rate)",
      25
     ],
     [
@@ -14758,7 +14742,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point volume (3PA rate)",
@@ -15030,7 +15014,7 @@
     ],
     [
      "Rebounding (per 36)",
-     81
+     80
     ],
     [
      "Steals (per 36)",
@@ -15038,19 +15022,19 @@
     ],
     [
      "Scoring (pts per 36)",
-     74
+     73
     ],
     [
      "Turnovers (per 36)",
-     71
+     69
     ],
     [
      "Free throw %",
-     55
+     56
     ],
     [
      "True shooting %",
-     48
+     47
     ],
     [
      "Getting to the line (FTA rate)",
@@ -15070,7 +15054,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Assist to turnover",
@@ -15082,7 +15066,7 @@
     ],
     [
      "Rebounding (per 36)",
-     81
+     80
     ],
     [
      "Steals (per 36)",
@@ -17822,24 +17806,24 @@
      82
     ],
     [
-     "True shooting %",
-     71
-    ],
-    [
      "3-point %",
      71
     ],
     [
+     "True shooting %",
+     69
+    ],
+    [
      "Passing (ast per 36)",
-     67
+     68
     ],
     [
      "Getting to the line (FTA rate)",
-     67
+     66
     ],
     [
      "Rebounding (per 36)",
-     57
+     56
     ],
     [
      "Assist to turnover",
@@ -17847,7 +17831,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     40
+     41
     ],
     [
      "Blocks (per 36)",
@@ -17863,7 +17847,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Scoring (pts per 36)",
@@ -17872,10 +17856,6 @@
     [
      "Free throw %",
      82
-    ],
-    [
-     "True shooting %",
-     71
     ],
     [
      "3-point %",
@@ -17982,19 +17962,19 @@
     ],
     [
      "Rebounding (per 36)",
-     79
+     78
     ],
     [
      "Free throw %",
-     73
+     74
     ],
     [
      "Steals (per 36)",
-     50
+     49
     ],
     [
      "Getting to the line (FTA rate)",
-     50
+     49
     ],
     [
      "3-point volume (3PA rate)",
@@ -18006,11 +17986,11 @@
     ],
     [
      "Assist to turnover",
-     41
+     42
     ],
     [
      "Blocks (per 36)",
-     40
+     39
     ],
     [
      "True shooting %",
@@ -18026,7 +18006,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Turnovers (per 36)",
@@ -18034,11 +18014,11 @@
     ],
     [
      "Rebounding (per 36)",
-     79
+     78
     ],
     [
      "Free throw %",
-     73
+     74
     ]
    ],
    "weak": [
@@ -18060,6 +18040,167 @@
  },
  {
   "rank": 120,
+  "tier": "F",
+  "name": "Mo Dioubate",
+  "team": "LSU",
+  "cls": "Sr",
+  "pos": "SF/PF",
+  "ht": "6'7\"",
+  "wt": "220",
+  "age": 23.0,
+  "age_est": true,
+  "espn": null,
+  "cbs": null,
+  "br": null,
+  "ndr": null,
+  "tk": null,
+  "note": "6-7, 220-pound senior forward at LSU after two years at Alabama and one at Kentucky. A physical finisher, rebounder and defender.",
+  "swing": "A reliable jumper.",
+  "boom": "Jae'Sean Tate",
+  "proj": "Justin Champagnie",
+  "bust": "Darius Days",
+  "stats": "Senior. 2025-26 at Kentucky: 8.8 PPG, 5.5 RPG, 1.0 BPG in 31 games. 2024-25 at Alabama: 7.2 PPG, 5.9 RPG.",
+  "outlets": 0,
+  "consensus": null,
+  "delta": null,
+  "depth": "Bench.",
+  "prev": "2025-26 (Kentucky): 8.8 PPG, 5.5 RPG in 31 games. 2024-25 (Alabama): 7.2 PPG, 5.9 RPG.",
+  "outlook": "Added in the Dec 30 update.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/player/_/id/4895780/mo-dioubate"
+  ],
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "move": "Added in the Dec 30 update.",
+  "ret": false,
+  "early": "ESPN through Dec 28: 14.6 pts, 7.1 reb, 1.1 ast, 1.4 blk, 65.7 FG%, 27.3% from three (3-11), 69.7 TS% (14 GP, 25.0 min).",
+  "sl": {
+   "g": 14,
+   "pts": 14.6,
+   "reb": 7.1,
+   "ast": 1.1,
+   "blk": 1.4,
+   "stl": 1.3,
+   "fg": 65.7,
+   "ft": 67.0,
+   "tp": 27.3,
+   "lg": "NCAA"
+  },
+  "adv": {
+   "g": 14,
+   "mp": 25.0,
+   "gsc": 14.4,
+   "tov": 1.1,
+   "ts": 69.7,
+   "efg": 67.1,
+   "tpar": 10.5,
+   "ftr": 89.5,
+   "ato": 1.0,
+   "tpa": 11,
+   "tpm": 3,
+   "fta": 94,
+   "p36pts": 21.0,
+   "p36reb": 10.3,
+   "p36ast": 1.5,
+   "p36stl": 1.9,
+   "p36blk": 2.1,
+   "p36to": 1.5
+  },
+  "sw": {
+   "all": [
+    [
+     "Getting to the line (FTA rate)",
+     98
+    ],
+    [
+     "Rebounding (per 36)",
+     97
+    ],
+    [
+     "Blocks (per 36)",
+     97
+    ],
+    [
+     "True shooting %",
+     92
+    ],
+    [
+     "Scoring (pts per 36)",
+     78
+    ],
+    [
+     "Steals (per 36)",
+     75
+    ],
+    [
+     "Turnovers (per 36)",
+     73
+    ],
+    [
+     "Free throw %",
+     28
+    ],
+    [
+     "Assist to turnover",
+     27
+    ],
+    [
+     "Passing (ast per 36)",
+     14
+    ],
+    [
+     "3-point volume (3PA rate)",
+     8
+    ]
+   ],
+   "grp": "wings",
+   "n": 60,
+   "str": [
+    [
+     "Getting to the line (FTA rate)",
+     98
+    ],
+    [
+     "Rebounding (per 36)",
+     97
+    ],
+    [
+     "Blocks (per 36)",
+     97
+    ],
+    [
+     "True shooting %",
+     92
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     8
+    ],
+    [
+     "Passing (ast per 36)",
+     14
+    ],
+    [
+     "Assist to turnover",
+     27
+    ],
+    [
+     "Free throw %",
+     28
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 121,
   "tier": "F",
   "espn": null,
   "cbs": null,
@@ -18159,7 +18300,7 @@
   "boom": "Matthew Dellavedova",
   "proj": "Cory Higgins",
   "bust": "Jarron Cumberland",
-  "rank": 121,
+  "rank": 122,
   "tier": "F",
   "inj": "Bone bruise in his knee, missed the Dec 22 game against Western Michigan. Musselman isn't sure when he'll be back.",
   "age_est": false,
@@ -18272,7 +18413,7 @@
   }
  },
  {
-  "rank": 122,
+  "rank": 123,
   "tier": "F",
   "name": "Josiah Lake II",
   "team": "Oregon State",
@@ -18419,7 +18560,7 @@
   }
  },
  {
-  "rank": 123,
+  "rank": 124,
   "tier": "F",
   "name": "Abdou Toure",
   "team": "Arkansas",
@@ -18461,7 +18602,7 @@
   "prev_rank": 48,
   "fs": null,
   "early": "ESPN through Dec 28: 6.3 pts, 2.2 reb, 0.8 ast, 0.5 blk, 51.7 FG%, 17.6% from three (3-17), 58.5 TS% (13 GP, 13.1 min).",
-  "move": "Down 75 since Nov 18. Down 35 since the Dec 6 board (was No. 48). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 76 since Nov 18. Down 35 since the Dec 6 board (was No. 48). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 6.3,
@@ -18501,27 +18642,27 @@
    "all": [
     [
      "Blocks (per 36)",
-     78
+     76
     ],
     [
      "Turnovers (per 36)",
-     66
+     64
     ],
     [
      "Free throw %",
-     57
+     58
     ],
     [
      "Scoring (pts per 36)",
-     50
+     49
     ],
     [
      "Assist to turnover",
-     48
+     49
     ],
     [
      "Getting to the line (FTA rate)",
-     47
+     46
     ],
     [
      "True shooting %",
@@ -18529,11 +18670,11 @@
     ],
     [
      "3-point volume (3PA rate)",
-     28
+     29
     ],
     [
      "Passing (ast per 36)",
-     26
+     27
     ],
     [
      "Steals (per 36)",
@@ -18549,11 +18690,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Blocks (per 36)",
-     78
+     76
     ]
    ],
    "weak": [
@@ -18571,14 +18712,14 @@
     ],
     [
      "Passing (ast per 36)",
-     26
+     27
     ]
    ],
    "small": true
   }
  },
  {
-  "rank": 124,
+  "rank": 125,
   "tier": "F",
   "name": "Cameron Houindo",
   "team": "Cedevita",
@@ -18619,7 +18760,7 @@
   "prev_rank": 66,
   "fs": null,
   "early": "RealGM through Dec 9: 4.9 pts, 2.5 reb, 0.9 blk, 50.0 FG% in 13.5 min (8 GP, EuroCup and ABA). 10 points, 2 rebounds and a block against Hapoel Jerusalem in EuroCup on Dec 9.",
-  "move": "Down 58 since Nov 18. Down 18 since the Dec 6 board (was No. 66). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 59 since Nov 18. Down 18 since the Dec 6 board (was No. 66). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 8,
    "pts": 4.9,
@@ -18639,7 +18780,7 @@
   "ndr": 42
  },
  {
-  "rank": 125,
+  "rank": 126,
   "tier": "F",
   "name": "Cruz Davis",
   "team": "Texas Tech",
@@ -18838,7 +18979,7 @@
   "boom": "Joe Harris",
   "proj": "Darius Miller",
   "bust": "Jamison Battle",
-  "rank": 126,
+  "rank": 127,
   "tier": "F",
   "adv": {
    "g": 13,
@@ -18872,11 +19013,11 @@
     ],
     [
      "3-point volume (3PA rate)",
-     91
+     92
     ],
     [
      "True shooting %",
-     72
+     71
     ],
     [
      "3-point %",
@@ -18884,11 +19025,11 @@
     ],
     [
      "Assist to turnover",
-     53
+     54
     ],
     [
      "Getting to the line (FTA rate)",
-     28
+     27
     ],
     [
      "Scoring (pts per 36)",
@@ -18900,11 +19041,11 @@
     ],
     [
      "Passing (ast per 36)",
-     16
+     17
     ],
     [
      "Steals (per 36)",
-     16
+     15
     ],
     [
      "Rebounding (per 36)",
@@ -18912,7 +19053,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Turnovers (per 36)",
@@ -18924,11 +19065,11 @@
     ],
     [
      "3-point volume (3PA rate)",
-     91
+     92
     ],
     [
      "True shooting %",
-     72
+     71
     ]
    ],
    "weak": [
@@ -18938,11 +19079,11 @@
     ],
     [
      "Steals (per 36)",
-     16
+     15
     ],
     [
      "Passing (ast per 36)",
-     16
+     17
     ],
     [
      "Blocks (per 36)",
@@ -18988,7 +19129,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": false,
-  "rank": 127,
+  "rank": 128,
   "tier": "F",
   "early": "ESPN through Dec 28: 17.1 pts, 3.2 reb, 2.6 ast, 0.1 blk, 51.0 FG%, 43.9% from three (47-107), 67.0 TS% (13 GP, 31.5 min).",
   "sl": {
@@ -19116,7 +19257,7 @@
   }
  },
  {
-  "rank": 128,
+  "rank": 129,
   "tier": "F",
   "name": "Dante Allen",
   "team": "Miami",
@@ -19268,7 +19409,7 @@
   }
  },
  {
-  "rank": 129,
+  "rank": 130,
   "tier": "F",
   "name": "Dame Sarr",
   "team": "Duke",
@@ -19306,7 +19447,7 @@
   "prev_rank": 65,
   "fs": null,
   "early": "ESPN through Dec 28: 9.7 pts, 3.9 reb, 1.8 ast, 0.6 blk, 45.8 FG%, 26.7% from three (12-45), 59.3 TS% (13 GP, 26.2 min).",
-  "move": "Down 64 since Nov 18. Down 21 since the Dec 6 board (was No. 65). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 65 since Nov 18. Down 21 since the Dec 6 board (was No. 65). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 9.7,
@@ -19348,7 +19489,7 @@
    "all": [
     [
      "Getting to the line (FTA rate)",
-     86
+     85
     ],
     [
      "3-point volume (3PA rate)",
@@ -19356,27 +19497,27 @@
     ],
     [
      "Steals (per 36)",
-     72
+     71
     ],
     [
      "Blocks (per 36)",
-     48
-    ],
-    [
-     "True shooting %",
      47
     ],
     [
+     "True shooting %",
+     46
+    ],
+    [
      "Passing (ast per 36)",
-     43
+     44
     ],
     [
      "Free throw %",
-     43
+     44
     ],
     [
      "Assist to turnover",
-     38
+     39
     ],
     [
      "Turnovers (per 36)",
@@ -19392,15 +19533,15 @@
     ],
     [
      "Rebounding (per 36)",
-     9
+     8
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Getting to the line (FTA rate)",
-     86
+     85
     ],
     [
      "3-point volume (3PA rate)",
@@ -19408,13 +19549,13 @@
     ],
     [
      "Steals (per 36)",
-     72
+     71
     ]
    ],
    "weak": [
     [
      "Rebounding (per 36)",
-     9
+     8
     ],
     [
      "Scoring (pts per 36)",
@@ -19429,7 +19570,7 @@
   }
  },
  {
-  "rank": 130,
+  "rank": 131,
   "tier": "F",
   "name": "Neoklis Avdalas",
   "team": "North Carolina",
@@ -19465,7 +19606,7 @@
   "prev_rank": 90,
   "fs": null,
   "early": "ESPN through Dec 28: 9.0 pts, 3.5 reb, 3.8 ast, 0.2 blk, 40.6 FG%, 20.0% from three (2-10), 46.6 TS% (4 GP, 23.8 min).",
-  "move": "Down 40 since Nov 18. Down 34 since the Dec 6 board (was No. 90). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 41 since Nov 18. Down 34 since the Dec 6 board (was No. 90). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 4,
    "pts": 9.0,
@@ -19511,15 +19652,15 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     69
+     68
     ],
     [
      "Assist to turnover",
-     62
+     63
     ],
     [
      "3-point volume (3PA rate)",
-     38
+     39
     ],
     [
      "Steals (per 36)",
@@ -19527,7 +19668,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     21
+     20
     ],
     [
      "Blocks (per 36)",
@@ -19551,7 +19692,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Passing (ast per 36)",
@@ -19580,7 +19721,7 @@
   }
  },
  {
-  "rank": 131,
+  "rank": 132,
   "tier": "F",
   "name": "Dedan Thomas Jr.",
   "team": "Houston",
@@ -19744,7 +19885,7 @@
   }
  },
  {
-  "rank": 132,
+  "rank": 133,
   "tier": "F",
   "name": "Pharrel Payne",
   "team": "Maryland",
@@ -19900,7 +20041,7 @@
   }
  },
  {
-  "rank": 133,
+  "rank": 134,
   "tier": "F",
   "espn": null,
   "cbs": null,
@@ -20053,7 +20194,7 @@
   }
  },
  {
-  "rank": 134,
+  "rank": 135,
   "tier": "F",
   "name": "Kashie Natt",
   "team": "Oklahoma State",
@@ -20240,7 +20381,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 135,
+  "rank": 136,
   "tier": "F",
   "early": "ESPN through Dec 28: 13.8 pts, 6.3 reb, 1.3 ast, 2.5 blk, 47.6 FG%, 25.0% from three (2-8), 53.7 TS% (11 GP, 32.1 min).",
   "sl": {
@@ -20364,7 +20505,7 @@
   }
  },
  {
-  "rank": 136,
+  "rank": 137,
   "tier": "F",
   "name": "Flory Bidunga",
   "team": "Louisville",
@@ -20400,7 +20541,7 @@
   "prev_rank": 63,
   "fs": null,
   "early": "ESPN through Dec 28: 13.4 pts, 8.5 reb, 1.5 ast, 1.6 blk, 64.2 FG%, 0.0% from three (0-2), 65.9 TS% (13 GP, 29.6 min).",
-  "move": "Down 73 since Nov 18. Down 31 since the Dec 6 board (was No. 63). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 74 since Nov 18. Down 31 since the Dec 6 board (was No. 63). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 13.4,
@@ -20533,7 +20674,7 @@
   "swing": "Age and athleticism. A senior stretch four needs to shoot it at a high clip to stick.",
   "depth": "Projected starting PF at Louisville alongside Bidunga, with Ekezie behind them.",
   "outlook": "B/R mocks him 40, FanSided ranks him 48.",
-  "rank": 137,
+  "rank": 138,
   "tier": "F",
   "prev_rank": 73,
   "espn": null,
@@ -20542,7 +20683,7 @@
   "consensus": 58.0,
   "delta": -66.0,
   "early": "ESPN through Dec 28: 6.5 pts, 4.5 reb, 2.8 ast, 0.2 blk, 45.8 FG%, 40.0% from three (18-45), 61.9 TS% (13 GP, 25.5 min).",
-  "move": "Down 64 since Nov 18. Down 23 since the Dec 6 board (was No. 73). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 65 since Nov 18. Down 23 since the Dec 6 board (was No. 73). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 6.5,
@@ -20667,7 +20808,7 @@
   }
  },
  {
-  "rank": 138,
+  "rank": 139,
   "tier": "F",
   "name": "Kayden Mingo",
   "team": "Baylor",
@@ -20859,7 +21000,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 139,
+  "rank": 140,
   "tier": "F",
   "early": "ESPN through Dec 28: 7.6 pts, 8.6 reb, 0.1 ast, 1.0 blk, 62.5 FG%, no threes attempted, 67.6 TS% (14 GP, 19.4 min).",
   "sl": {
@@ -20975,7 +21116,7 @@
   }
  },
  {
-  "rank": 140,
+  "rank": 141,
   "tier": "F",
   "name": "Abdi Bashir Jr.",
   "team": "LSU",
@@ -21175,7 +21316,7 @@
   "ws": "",
   "move": "New on the board in the Dec 24 update.",
   "ret": true,
-  "rank": 141,
+  "rank": 142,
   "tier": "F",
   "early": "ESPN through Dec 28: 10.7 pts, 8.2 reb, 0.9 ast, 1.9 blk, 73.6 FG%, 0.0% from three (0-1), 73.9 TS% (14 GP, 22.6 min).",
   "sl": {
@@ -21295,7 +21436,7 @@
   }
  },
  {
-  "rank": 142,
+  "rank": 143,
   "tier": "F",
   "name": "Moustapha Thiam",
   "team": "Michigan",
@@ -21332,7 +21473,7 @@
   "prev_rank": 78,
   "fs": null,
   "early": "ESPN through Dec 28: 11.1 pts, 8.6 reb, 1.7 ast, 2.3 blk, 52.2 FG%, 35.3% from three (6-17), 60.8 TS% (9 GP, 24.1 min).",
-  "move": "Down 64 since Nov 18. Down 21 since the Dec 6 board (was No. 78). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 65 since Nov 18. Down 21 since the Dec 6 board (was No. 78). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 11.1,
@@ -21447,7 +21588,7 @@
   }
  },
  {
-  "rank": 143,
+  "rank": 144,
   "tier": "F",
   "name": "Quinn Ellis",
   "team": "St. John's",
@@ -21611,7 +21752,7 @@
   }
  },
  {
-  "rank": 144,
+  "rank": 145,
   "tier": "F",
   "name": "Sebastian Rancik",
   "team": "Florida State",
@@ -21819,7 +21960,7 @@
   "boom": "Terence Davis",
   "proj": "Lamar Patterson",
   "bust": "J.P. Macura",
-  "rank": 145,
+  "rank": 146,
   "tier": "F",
   "age_est": false,
   "adv": {
@@ -21966,7 +22107,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 146,
+  "rank": 147,
   "tier": "F",
   "early": "ESPN through Dec 28: 9.7 pts, 4.2 reb, 1.5 ast, 0.2 blk, 34.1 FG%, 27.9% from three (17-61), 54.7 TS% (13 GP, 20.0 min).",
   "sl": {
@@ -22013,7 +22154,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     81
+     80
     ],
     [
      "Passing (ast per 36)",
@@ -22025,11 +22166,11 @@
     ],
     [
      "Scoring (pts per 36)",
-     50
+     49
     ],
     [
      "Steals (per 36)",
-     50
+     49
     ],
     [
      "3-point %",
@@ -22037,7 +22178,7 @@
     ],
     [
      "True shooting %",
-     21
+     20
     ],
     [
      "Assist to turnover",
@@ -22049,11 +22190,11 @@
     ],
     [
      "Blocks (per 36)",
-     9
+     8
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point volume (3PA rate)",
@@ -22065,13 +22206,13 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     81
+     80
     ]
    ],
    "weak": [
     [
      "Blocks (per 36)",
-     9
+     8
     ],
     [
      "Turnovers (per 36)",
@@ -22083,14 +22224,14 @@
     ],
     [
      "True shooting %",
-     21
+     20
     ]
    ],
    "small": false
   }
  },
  {
-  "rank": 147,
+  "rank": 148,
   "tier": "F",
   "name": "Magoon Gwath",
   "team": "DePaul",
@@ -22242,7 +22383,7 @@
   }
  },
  {
-  "rank": 148,
+  "rank": 149,
   "tier": "F",
   "name": "Tre Singleton",
   "team": "Iowa State",
@@ -22317,23 +22458,23 @@
    "all": [
     [
      "Scoring (pts per 36)",
-     69
+     68
     ],
     [
      "True shooting %",
-     69
+     68
     ],
     [
      "Getting to the line (FTA rate)",
-     64
+     63
     ],
     [
      "Steals (per 36)",
-     60
+     59
     ],
     [
      "Blocks (per 36)",
-     60
+     59
     ],
     [
      "3-point %",
@@ -22345,7 +22486,7 @@
     ],
     [
      "Passing (ast per 36)",
-     31
+     32
     ],
     [
      "Turnovers (per 36)",
@@ -22353,7 +22494,7 @@
     ],
     [
      "Free throw %",
-     20
+     19
     ],
     [
      "Assist to turnover",
@@ -22361,16 +22502,16 @@
     ],
     [
      "3-point volume (3PA rate)",
-     9
+     10
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [],
    "weak": [
     [
      "3-point volume (3PA rate)",
-     9
+     10
     ],
     [
      "Assist to turnover",
@@ -22378,7 +22519,7 @@
     ],
     [
      "Free throw %",
-     20
+     19
     ],
     [
      "Turnovers (per 36)",
@@ -22389,7 +22530,7 @@
   }
  },
  {
-  "rank": 149,
+  "rank": 150,
   "tier": "F",
   "name": "Robert Wright III",
   "team": "BYU",
@@ -22588,7 +22729,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 150,
+  "rank": 151,
   "tier": "F",
   "early": "ESPN through Dec 28: 8.4 pts, 5.6 reb, 0.4 ast, 1.1 blk, 64.0 FG%, 33.3% from three (1-3), 67.0 TS% (14 GP, 19.1 min).",
   "sl": {
@@ -22704,7 +22845,7 @@
   }
  },
  {
-  "rank": 151,
+  "rank": 152,
   "tier": "F",
   "name": "Bryson Lucas",
   "team": "Florida Gulf Coast",
@@ -22782,7 +22923,7 @@
     ],
     [
      "Blocks (per 36)",
-     93
+     92
     ],
     [
      "Assist to turnover",
@@ -22790,23 +22931,23 @@
     ],
     [
      "Passing (ast per 36)",
-     67
+     68
     ],
     [
      "Turnovers (per 36)",
-     66
+     64
     ],
     [
      "Scoring (pts per 36)",
-     55
+     54
     ],
     [
      "Rebounding (per 36)",
-     47
+     46
     ],
     [
      "3-point volume (3PA rate)",
-     41
+     42
     ],
     [
      "True shooting %",
@@ -22814,7 +22955,7 @@
     ],
     [
      "Free throw %",
-     30
+     32
     ],
     [
      "Getting to the line (FTA rate)",
@@ -22826,7 +22967,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Steals (per 36)",
@@ -22834,7 +22975,7 @@
     ],
     [
      "Blocks (per 36)",
-     93
+     92
     ],
     [
      "Assist to turnover",
@@ -22849,10 +22990,6 @@
     [
      "Getting to the line (FTA rate)",
      24
-    ],
-    [
-     "Free throw %",
-     30
     ]
    ],
    "small": false
@@ -22894,7 +23031,7 @@
   "ws": "",
   "move": "New on the board in the Dec 24 update.",
   "ret": false,
-  "rank": 152,
+  "rank": 153,
   "tier": "F",
   "early": "ESPN through Dec 28: 13.3 pts, 5.8 reb, 1.8 ast, 0.1 blk, 72.6 FG%, 25.0% from three (2-8), 72.9 TS% (14 GP, 21.9 min).",
   "sl": {
@@ -22938,7 +23075,7 @@
     ],
     [
      "Rebounding (per 36)",
-     95
+     93
     ],
     [
      "Steals (per 36)",
@@ -22950,19 +23087,19 @@
     ],
     [
      "Assist to turnover",
-     67
+     68
     ],
     [
      "Getting to the line (FTA rate)",
-     66
+     64
     ],
     [
      "Passing (ast per 36)",
-     60
+     61
     ],
     [
      "Turnovers (per 36)",
-     47
+     46
     ],
     [
      "Free throw %",
@@ -22978,7 +23115,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "True shooting %",
@@ -22986,7 +23123,7 @@
     ],
     [
      "Rebounding (per 36)",
-     95
+     93
     ],
     [
      "Steals (per 36)",
@@ -23015,7 +23152,7 @@
   }
  },
  {
-  "rank": 153,
+  "rank": 154,
   "tier": "F",
   "espn": 95,
   "cbs": null,
@@ -23068,7 +23205,7 @@
   "br": 57
  },
  {
-  "rank": 154,
+  "rank": 155,
   "tier": "F",
   "name": "Trent Egbiremolen",
   "team": "Siena",
@@ -23228,7 +23365,7 @@
   }
  },
  {
-  "rank": 155,
+  "rank": 156,
   "tier": "F",
   "name": "Xavier Edmonds",
   "team": "TCU",
@@ -23409,7 +23546,7 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "rank": 156,
+  "rank": 157,
   "tier": "F",
   "ts": 0.592,
   "usg": 17.3,
@@ -23423,7 +23560,7 @@
   "prev_rank": 88,
   "fs": null,
   "early": "ESPN through Dec 28: 9.8 pts, 4.1 reb, 4.4 ast, 0.0 blk, 51.7 FG%, 36.8% from three (7-19), 61.6 TS% (13 GP, 24.5 min).",
-  "move": "Down 68 since Nov 18. Down 20 since the Dec 6 board (was No. 88). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 69 since Nov 18. Down 20 since the Dec 6 board (was No. 88). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 9.8,
@@ -23584,7 +23721,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 157,
+  "rank": 158,
   "tier": "F",
   "early": "ESPN through Dec 28: 14.0 pts, 4.6 reb, 3.0 ast, 0.1 blk, 46.0 FG%, 42.4% from three (28-66), 60.9 TS% (12 GP, 30.2 min).",
   "sl": {
@@ -23743,7 +23880,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": false,
-  "rank": 158,
+  "rank": 159,
   "tier": "F",
   "early": "ESPN through Dec 28: 14.7 pts, 2.4 reb, 8.5 ast, 1.0 blk, 41.6 FG%, 26.7% from three (8-30), 49.0 TS% (14 GP, 34.6 min).",
   "sl": {
@@ -23871,7 +24008,7 @@
   }
  },
  {
-  "rank": 159,
+  "rank": 160,
   "tier": "F",
   "name": "Miles Rubin",
   "team": "Tennessee",
@@ -24073,7 +24210,7 @@
   "boom": "Nikola Topic",
   "proj": "Theo Maledon",
   "bust": "Killian Hayes",
-  "rank": 160,
+  "rank": 161,
   "tier": "F",
   "br": 59
  },
@@ -24113,7 +24250,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 161,
+  "rank": 162,
   "tier": "F",
   "early": "ESPN through Dec 28: 17.2 pts, 3.1 reb, 4.4 ast, 0.1 blk, 44.7 FG%, 41.1% from three (37-90), 61.4 TS% (14 GP, 29.9 min).",
   "sl": {
@@ -24233,7 +24370,7 @@
   }
  },
  {
-  "rank": 162,
+  "rank": 163,
   "tier": "F",
   "name": "Rakim Chaney",
   "team": "Valparaiso",
@@ -24419,7 +24556,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 163,
+  "rank": 164,
   "tier": "F",
   "early": "ESPN through Dec 28: 9.9 pts, 1.4 reb, 2.5 ast, 0.1 blk, 45.1 FG%, 36.5% from three (19-52), 56.7 TS% (14 GP, 24.0 min).",
   "sl": {
@@ -24530,7 +24667,7 @@
   }
  },
  {
-  "rank": 164,
+  "rank": 165,
   "tier": "F",
   "name": "Miles Byrd",
   "team": "Providence",
@@ -24565,7 +24702,7 @@
   "prev_rank": 96,
   "fs": null,
   "early": "ESPN through Dec 28: 7.6 pts, 4.3 reb, 2.1 ast, 1.4 blk, 32.1 FG%, 24.0% from three (18-75), 44.0 TS% (14 GP, 28.1 min). 4.8 steals a game.",
-  "move": "Down 68 since Nov 18. Down 15 since the Dec 6 board (was No. 96). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 69 since Nov 18. Down 15 since the Dec 6 board (was No. 96). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
    "pts": 7.6,
@@ -24617,15 +24754,15 @@
     ],
     [
      "Blocks (per 36)",
-     88
+     86
     ],
     [
      "Passing (ast per 36)",
-     52
+     53
     ],
     [
      "Assist to turnover",
-     26
+     25
     ],
     [
      "Turnovers (per 36)",
@@ -24653,7 +24790,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Steals (per 36)",
@@ -24669,7 +24806,7 @@
     ],
     [
      "Blocks (per 36)",
-     88
+     86
     ]
    ],
    "weak": [
@@ -24694,7 +24831,7 @@
   }
  },
  {
-  "rank": 165,
+  "rank": 166,
   "tier": "F",
   "name": "Juke Harris",
   "team": "Tennessee",
@@ -24731,7 +24868,7 @@
   "prev_rank": 86,
   "fs": null,
   "early": "ESPN through Dec 28: 9.5 pts, 5.0 reb, 1.5 ast, 0.2 blk, 38.2 FG%, 28.8% from three (15-52), 48.2 TS% (13 GP, 24.5 min).",
-  "move": "Down 79 since Nov 18. Down 27 since the Dec 6 board (was No. 86). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 80 since Nov 18. Down 27 since the Dec 6 board (was No. 86). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 9.5,
@@ -24777,23 +24914,23 @@
     ],
     [
      "Turnovers (per 36)",
-     59
+     58
     ],
     [
      "Rebounding (per 36)",
-     50
+     49
     ],
     [
      "Assist to turnover",
-     48
+     49
     ],
     [
      "Getting to the line (FTA rate)",
-     40
+     39
     ],
     [
      "Passing (ast per 36)",
-     31
+     32
     ],
     [
      "3-point %",
@@ -24813,7 +24950,7 @@
     ],
     [
      "Blocks (per 36)",
-     9
+     8
     ],
     [
      "True shooting %",
@@ -24821,7 +24958,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point volume (3PA rate)",
@@ -24835,7 +24972,7 @@
     ],
     [
      "Blocks (per 36)",
-     9
+     8
     ],
     [
      "Free throw %",
@@ -24885,7 +25022,7 @@
   "ws": "",
   "move": "New on the board in the Dec 24 update.",
   "ret": true,
-  "rank": 166,
+  "rank": 167,
   "tier": "F",
   "early": "ESPN through Dec 28: 12.1 pts, 4.1 reb, 1.1 ast, 0.6 blk, 59.6 FG%, 35.3% from three (6-17), 71.5 TS% (8 GP, 22.9 min).",
   "sl": {
@@ -24928,7 +25065,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     93
+     92
     ],
     [
      "Turnovers (per 36)",
@@ -24940,19 +25077,19 @@
     ],
     [
      "Steals (per 36)",
-     72
+     71
     ],
     [
      "Blocks (per 36)",
-     72
+     71
     ],
     [
      "Scoring (pts per 36)",
-     62
+     61
     ],
     [
      "Assist to turnover",
-     52
+     53
     ],
     [
      "3-point %",
@@ -24960,7 +25097,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     41
+     42
     ],
     [
      "Rebounding (per 36)",
@@ -24968,11 +25105,11 @@
     ],
     [
      "Passing (ast per 36)",
-     17
+     19
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "True shooting %",
@@ -24980,7 +25117,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     93
+     92
     ],
     [
      "Turnovers (per 36)",
@@ -24994,7 +25131,7 @@
    "weak": [
     [
      "Passing (ast per 36)",
-     17
+     19
     ],
     [
      "Rebounding (per 36)",
@@ -25005,7 +25142,7 @@
   }
  },
  {
-  "rank": 167,
+  "rank": 168,
   "tier": "F",
   "name": "Anthony Robinson II",
   "team": "Florida State",
@@ -25161,7 +25298,7 @@
   }
  },
  {
-  "rank": 168,
+  "rank": 169,
   "tier": "F",
   "name": "Dillan Shaw",
   "team": "Arizona State",
@@ -25236,7 +25373,7 @@
    "all": [
     [
      "Rebounding (per 36)",
-     93
+     92
     ],
     [
      "Turnovers (per 36)",
@@ -25252,11 +25389,11 @@
     ],
     [
      "Blocks (per 36)",
-     60
+     59
     ],
     [
      "Free throw %",
-     52
+     53
     ],
     [
      "3-point %",
@@ -25268,7 +25405,7 @@
     ],
     [
      "Passing (ast per 36)",
-     31
+     32
     ],
     [
      "Scoring (pts per 36)",
@@ -25284,11 +25421,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Rebounding (per 36)",
-     93
+     92
     ],
     [
      "Turnovers (per 36)",
@@ -25344,7 +25481,7 @@
   "swing": "Whether his production holds up in Big Ten play against size.",
   "depth": "Starting PF for Jake Diebler.",
   "outlook": "ESPN ranks him 49, B/R mocks him 35.",
-  "rank": 169,
+  "rank": 170,
   "tier": "F",
   "prev_rank": 71,
   "espn": 64,
@@ -25353,7 +25490,7 @@
   "consensus": 63.0,
   "delta": -100.0,
   "early": "ESPN through Dec 28: 16.1 pts, 5.5 reb, 1.4 ast, 0.9 blk, 55.8 FG%, 27.7% from three (13-47), 62.4 TS% (14 GP, 31.6 min).",
-  "move": "Down 98 since Nov 18. Down 45 since the Dec 6 board (was No. 71). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 99 since Nov 18. Down 45 since the Dec 6 board (was No. 71). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
    "pts": 16.1,
@@ -25501,7 +25638,7 @@
   "ws": "",
   "move": "New on the board in the Dec 23 update.",
   "ret": true,
-  "rank": 170,
+  "rank": 171,
   "tier": "F",
   "early": "ESPN through Dec 28: 5.9 pts, 3.7 reb, 0.5 ast, 0.4 blk, 42.6 FG%, 23.1% from three (3-13), 58.0 TS% (13 GP, 16.7 min).",
   "sl": {
@@ -25552,7 +25689,7 @@
     ],
     [
      "Rebounding (per 36)",
-     72
+     71
     ],
     [
      "Free throw %",
@@ -25560,19 +25697,19 @@
     ],
     [
      "Blocks (per 36)",
-     48
+     47
     ],
     [
      "True shooting %",
-     40
+     39
     ],
     [
      "Assist to turnover",
-     28
+     27
     ],
     [
      "3-point volume (3PA rate)",
-     24
+     25
     ],
     [
      "Scoring (pts per 36)",
@@ -25584,7 +25721,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Getting to the line (FTA rate)",
@@ -25600,7 +25737,7 @@
     ],
     [
      "Rebounding (per 36)",
-     72
+     71
     ]
    ],
    "weak": [
@@ -25614,18 +25751,18 @@
     ],
     [
      "3-point volume (3PA rate)",
-     24
+     25
     ],
     [
      "Assist to turnover",
-     28
+     27
     ]
    ],
    "small": false
   }
  },
  {
-  "rank": 171,
+  "rank": 172,
   "tier": "F",
   "name": "John Blackwell",
   "team": "Duke",
@@ -25661,7 +25798,7 @@
   "prev_rank": 85,
   "fs": null,
   "early": "ESPN through Dec 28: 12.6 pts, 3.7 reb, 1.2 ast, 0.2 blk, 39.8 FG%, 35.8% from three (29-81), 56.6 TS% (13 GP, 28.5 min).",
-  "move": "Down 86 since Nov 18. Down 33 since the Dec 6 board (was No. 85). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 87 since Nov 18. Down 33 since the Dec 6 board (was No. 85). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 12.6,
@@ -25779,7 +25916,7 @@
   }
  },
  {
-  "rank": 172,
+  "rank": 173,
   "tier": "F",
   "name": "Jaxon Richardson",
   "team": "Alabama",
@@ -25818,7 +25955,7 @@
   "prev_rank": 84,
   "fs": null,
   "early": "ESPN through Dec 28: 3.7 pts, 2.5 reb, 0.7 ast, 0.7 blk, 60.7 FG%, 18.2% from three (2-11), 60.4 TS% (10 GP, 13.9 min).",
-  "move": "Down 88 since Nov 18. Down 35 since the Dec 6 board (was No. 84). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 89 since Nov 18. Down 35 since the Dec 6 board (was No. 84). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
    "pts": 3.7,
@@ -25858,7 +25995,7 @@
    "all": [
     [
      "Blocks (per 36)",
-     91
+     90
     ],
     [
      "Steals (per 36)",
@@ -25866,15 +26003,15 @@
     ],
     [
      "Turnovers (per 36)",
-     59
+     58
     ],
     [
      "3-point volume (3PA rate)",
-     53
+     54
     ],
     [
      "True shooting %",
-     50
+     49
     ],
     [
      "Rebounding (per 36)",
@@ -25882,11 +26019,11 @@
     ],
     [
      "Assist to turnover",
-     28
+     27
     ],
     [
      "Passing (ast per 36)",
-     17
+     19
     ],
     [
      "Getting to the line (FTA rate)",
@@ -25898,11 +26035,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Blocks (per 36)",
-     91
+     90
     ],
     [
      "Steals (per 36)",
@@ -25920,18 +26057,18 @@
     ],
     [
      "Passing (ast per 36)",
-     17
+     19
     ],
     [
      "Assist to turnover",
-     28
+     27
     ]
    ],
    "small": true
   }
  },
  {
-  "rank": 173,
+  "rank": 174,
   "tier": "F",
   "name": "Coen Carr",
   "team": "Michigan State",
@@ -26010,16 +26147,16 @@
      98
     ],
     [
-     "Turnovers (per 36)",
-     59
+     "Assist to turnover",
+     58
     ],
     [
-     "Assist to turnover",
-     57
+     "Turnovers (per 36)",
+     58
     ],
     [
      "Free throw %",
-     50
+     51
     ],
     [
      "3-point %",
@@ -26027,11 +26164,11 @@
     ],
     [
      "Passing (ast per 36)",
-     38
+     39
     ],
     [
      "Getting to the line (FTA rate)",
-     38
+     37
     ],
     [
      "Rebounding (per 36)",
@@ -26039,7 +26176,7 @@
     ],
     [
      "True shooting %",
-     28
+     27
     ],
     [
      "Steals (per 36)",
@@ -26047,15 +26184,15 @@
     ],
     [
      "Scoring (pts per 36)",
-     16
+     15
     ],
     [
      "3-point volume (3PA rate)",
-     14
+     15
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Blocks (per 36)",
@@ -26065,11 +26202,11 @@
    "weak": [
     [
      "3-point volume (3PA rate)",
-     14
+     15
     ],
     [
      "Scoring (pts per 36)",
-     16
+     15
     ],
     [
      "Steals (per 36)",
@@ -26077,14 +26214,14 @@
     ],
     [
      "True shooting %",
-     28
+     27
     ]
    ],
    "small": false
   }
  },
  {
-  "rank": 174,
+  "rank": 175,
   "tier": "F",
   "name": "Braden Huff",
   "team": "Gonzaga",
@@ -26240,7 +26377,7 @@
   }
  },
  {
-  "rank": 175,
+  "rank": 176,
   "tier": "F",
   "name": "Elliot Cadeau",
   "team": "Michigan",
@@ -26427,7 +26564,7 @@
    "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
    "hoopobsession.com/2027NBADraft.html"
   ],
-  "rank": 176,
+  "rank": 177,
   "tier": "F",
   "ho": null,
   "ws": "",
@@ -26437,7 +26574,7 @@
   "prev_rank": 95,
   "fs": null,
   "early": "ESPN through Dec 28: 9.9 pts, 6.9 reb, 1.5 ast, 1.1 blk, 44.5 FG%, 23.3% from three (10-43), 51.6 TS% (13 GP, 25.8 min).",
-  "move": "Down 81 since Nov 18. Down 30 since the Dec 6 board (was No. 95). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 82 since Nov 18. Down 30 since the Dec 6 board (was No. 95). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 9.9,
@@ -26597,7 +26734,7 @@
   "ws": "",
   "move": "Down 36 in the Dec 24 update.",
   "ret": true,
-  "rank": 177,
+  "rank": 178,
   "tier": "F",
   "early": "ESPN through Dec 28: 18.0 pts, 2.6 reb, 6.4 ast, 0.1 blk, 44.5 FG%, 31.1% from three (19-61), 56.6 TS% (11 GP, 35.9 min).",
   "sl": {
@@ -26756,11 +26893,11 @@
   "boom": "Isaiah Hartenstein",
   "proj": "Moritz Wagner",
   "bust": "Daniel Theis",
-  "rank": 178,
+  "rank": 179,
   "tier": "F"
  },
  {
-  "rank": 179,
+  "rank": 180,
   "tier": "F",
   "name": "Money Williams",
   "team": "Boston College",
@@ -26908,7 +27045,7 @@
   }
  },
  {
-  "rank": 180,
+  "rank": 181,
   "tier": "F",
   "name": "Amani Hansberry",
   "team": "Virginia Tech",
@@ -27072,7 +27209,7 @@
   }
  },
  {
-  "rank": 181,
+  "rank": 182,
   "tier": "F",
   "name": "Darius Bivins",
   "team": "Saint Mary's",
@@ -27216,7 +27353,7 @@
   }
  },
  {
-  "rank": 182,
+  "rank": 183,
   "tier": "F",
   "name": "Thomas Dowd",
   "team": "Auburn",
@@ -27380,7 +27517,7 @@
   }
  },
  {
-  "rank": 183,
+  "rank": 184,
   "tier": "F",
   "name": "Roko Prkacin",
   "team": "Penn State",
@@ -27415,7 +27552,7 @@
   "prev_rank": 49,
   "fs": null,
   "early": "ESPN through Dec 28: 12.0 pts, 6.4 reb, 1.9 ast, 0.4 blk, 62.6 FG%, 33.3% from three (1-3), 66.5 TS% (14 GP, 25.6 min).",
-  "move": "Down 134 since Nov 18. Down 86 since the Dec 6 board (was No. 49). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 135 since Nov 18. Down 86 since the Dec 6 board (was No. 49). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
    "pts": 12.0,
@@ -27455,23 +27592,23 @@
    "all": [
     [
      "Rebounding (per 36)",
-     88
+     86
     ],
     [
      "True shooting %",
-     84
-    ],
-    [
-     "Getting to the line (FTA rate)",
      83
     ],
     [
+     "Getting to the line (FTA rate)",
+     81
+    ],
+    [
      "Scoring (pts per 36)",
-     47
+     46
     ],
     [
      "Passing (ast per 36)",
-     45
+     46
     ],
     [
      "Steals (per 36)",
@@ -27479,7 +27616,7 @@
     ],
     [
      "Free throw %",
-     34
+     35
     ],
     [
      "Blocks (per 36)",
@@ -27499,19 +27636,19 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Rebounding (per 36)",
-     88
+     86
     ],
     [
      "True shooting %",
-     84
+     83
     ],
     [
      "Getting to the line (FTA rate)",
-     83
+     81
     ]
    ],
    "weak": [
@@ -27532,7 +27669,7 @@
   }
  },
  {
-  "rank": 184,
+  "rank": 185,
   "tier": "F",
   "name": "Adam Atamna",
   "team": "Ratiopharm Ulm",
@@ -27570,7 +27707,7 @@
   "prev_rank": 98,
   "fs": null,
   "early": "RealGM through Dec 9: 7.5 pts, 2.3 reb, 3.1 ast, 1.0 stl, 38.3 FG%, 29.1% from three in 19.5 min (21 GP, BBL, EuroCup and German Cup). Starting point guard for Ulm. 5 points and 6 assists against Manresa on Dec 9.",
-  "move": "Down 86 since Nov 18. Down 38 since the Dec 6 board (was No. 98). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 87 since Nov 18. Down 38 since the Dec 6 board (was No. 98). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 21,
    "pts": 7.5,
@@ -27589,7 +27726,7 @@
   "ndr": 51
  },
  {
-  "rank": 185,
+  "rank": 186,
   "tier": "F",
   "name": "Chase Foster",
   "team": "Pittsburgh",
@@ -27753,7 +27890,7 @@
   }
  },
  {
-  "rank": 186,
+  "rank": 187,
   "tier": "F",
   "name": "Jaden Toombs",
   "team": "SMU",
@@ -27909,7 +28046,7 @@
   }
  },
  {
-  "rank": 187,
+  "rank": 188,
   "tier": "F",
   "name": "Dellquan Warren",
   "team": "McNeese",
@@ -28064,7 +28201,7 @@
   }
  },
  {
-  "rank": 188,
+  "rank": 189,
   "tier": "F",
   "name": "Chance Mallory",
   "team": "Virginia",
@@ -28219,7 +28356,7 @@
   }
  },
  {
-  "rank": 189,
+  "rank": 190,
   "tier": "F",
   "name": "Zayden High",
   "team": "South Florida",
@@ -28379,7 +28516,7 @@
   }
  },
  {
-  "rank": 190,
+  "rank": 191,
   "tier": "F",
   "name": "Johann Grünloh",
   "team": "Virginia",
@@ -28414,7 +28551,7 @@
   "prev_rank": 82,
   "fs": null,
   "early": "ESPN through Dec 28: 11.3 pts, 7.5 reb, 2.0 ast, 3.2 blk, 51.9 FG%, 18.8% from three (6-32), 57.1 TS% (13 GP, 29.8 min).",
-  "move": "Down 108 since Nov 18. Down 62 since the Dec 6 board (was No. 82). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 109 since Nov 18. Down 62 since the Dec 6 board (was No. 82). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 11.3,
@@ -28539,7 +28676,7 @@
   }
  },
  {
-  "rank": 191,
+  "rank": 192,
   "tier": "F",
   "name": "Aiden Derkack",
   "team": "Dayton",
@@ -28574,7 +28711,7 @@
   "prev_rank": 67,
   "fs": null,
   "early": "ESPN through Dec 28: 12.3 pts, 6.4 reb, 2.4 ast, 0.2 blk, 57.0 FG%, 33.3% from three (9-27), 66.0 TS% (14 GP, 28.7 min).",
-  "move": "Down 124 since Nov 18. Down 78 since the Dec 6 board (was No. 67). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 125 since Nov 18. Down 78 since the Dec 6 board (was No. 67). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
    "pts": 12.3,
@@ -28614,15 +28751,15 @@
    "all": [
     [
      "Getting to the line (FTA rate)",
-     91
+     90
     ],
     [
      "True shooting %",
-     83
+     81
     ],
     [
      "Rebounding (per 36)",
-     74
+     73
     ],
     [
      "Passing (ast per 36)",
@@ -28630,7 +28767,7 @@
     ],
     [
      "Steals (per 36)",
-     60
+     59
     ],
     [
      "3-point %",
@@ -28638,7 +28775,7 @@
     ],
     [
      "Free throw %",
-     39
+     40
     ],
     [
      "Scoring (pts per 36)",
@@ -28646,7 +28783,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     22
+     24
     ],
     [
      "Assist to turnover",
@@ -28658,29 +28795,29 @@
     ],
     [
      "Blocks (per 36)",
-     9
+     8
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Getting to the line (FTA rate)",
-     91
+     90
     ],
     [
      "True shooting %",
-     83
+     81
     ],
     [
      "Rebounding (per 36)",
-     74
+     73
     ]
    ],
    "weak": [
     [
      "Blocks (per 36)",
-     9
+     8
     ],
     [
      "Turnovers (per 36)",
@@ -28692,14 +28829,14 @@
     ],
     [
      "3-point volume (3PA rate)",
-     22
+     24
     ]
    ],
    "small": false
   }
  },
  {
-  "rank": 192,
+  "rank": 193,
   "tier": "F",
   "name": "David Punch",
   "team": "Texas",
@@ -28865,7 +29002,7 @@
   "boom": "Max Strus",
   "proj": "Tre Mann",
   "bust": "Ron Harper Jr.",
-  "rank": 193,
+  "rank": 194,
   "tier": "F",
   "depth": "Top reserve (CBS, Sept 2026). Duke's wing rotation is deep.",
   "prev": "HS senior (Frisco Heritage): 22.9 PPG, 8.6 RPG, 3.3 APG, 3.2 SPG. Texas Gatorade POY. Son of Josh Howard.",
@@ -28891,7 +29028,7 @@
   "prev_rank": 81,
   "fs": null,
   "early": "ESPN through Dec 28: 6.4 pts, 3.1 reb, 0.4 ast, 0.3 blk, 39.2 FG%, 26.5% from three (9-34), 51.5 TS% (9 GP, 14.8 min).",
-  "move": "Down 112 since Nov 18. Down 67 since the Dec 6 board (was No. 81). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 113 since Nov 18. Down 67 since the Dec 6 board (was No. 81). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 9,
    "pts": 6.4,
@@ -28940,15 +29077,15 @@
     ],
     [
      "Free throw %",
-     62
+     63
     ],
     [
      "Rebounding (per 36)",
-     57
+     56
     ],
     [
      "Blocks (per 36)",
-     48
+     47
     ],
     [
      "Steals (per 36)",
@@ -28964,7 +29101,7 @@
     ],
     [
      "True shooting %",
-     16
+     15
     ],
     [
      "Getting to the line (FTA rate)",
@@ -28980,7 +29117,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point volume (3PA rate)",
@@ -29006,14 +29143,14 @@
     ],
     [
      "True shooting %",
-     16
+     15
     ]
    ],
    "small": true
   }
  },
  {
-  "rank": 194,
+  "rank": 195,
   "tier": "F",
   "name": "Nolan Minessale",
   "team": "Marquette",
@@ -29197,11 +29334,11 @@
   "boom": "Bilal Coulibaly",
   "proj": "Noah Penda",
   "bust": "Rayan Rupert",
-  "rank": 195,
+  "rank": 196,
   "tier": "F"
  },
  {
-  "rank": 196,
+  "rank": 197,
   "tier": "F",
   "name": "Bryson Tiller",
   "team": "Missouri",
@@ -29403,7 +29540,7 @@
   "boom": "Mason Plumlee",
   "proj": "Hamady Ndiaye",
   "bust": "Jesse Edwards",
-  "rank": 197,
+  "rank": 198,
   "tier": "F",
   "age_est": false,
   "adv": {
@@ -29515,7 +29652,7 @@
   }
  },
  {
-  "rank": 198,
+  "rank": 199,
   "tier": "F",
   "name": "DeWayne Brown II",
   "team": "Tennessee",
@@ -29663,7 +29800,7 @@
   }
  },
  {
-  "rank": 199,
+  "rank": 200,
   "tier": "F",
   "name": "Nigel James",
   "team": "Marquette",
@@ -29698,7 +29835,7 @@
   "prev_rank": 93,
   "fs": null,
   "early": "ESPN through Dec 28: 9.8 pts, 2.8 reb, 5.8 ast, 0.2 blk, 38.3 FG%, 27.5% from three (11-40), 44.6 TS% (13 GP, 25.8 min).",
-  "move": "Down 106 since Nov 18. Down 64 since the Dec 6 board (was No. 93). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 107 since Nov 18. Down 64 since the Dec 6 board (was No. 93). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 9.8,
@@ -29816,7 +29953,7 @@
   }
  },
  {
-  "rank": 200,
+  "rank": 201,
   "tier": "F",
   "name": "Killyan Toure",
   "team": "Iowa State",
@@ -29853,7 +29990,7 @@
   "prev_rank": 99,
   "fs": null,
   "early": "Out until January with a shoulder injury.",
-  "move": "Down 101 since Nov 18. Down 59 since the Dec 6 board (was No. 99). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 102 since Nov 18. Down 59 since the Dec 6 board (was No. 99). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": null,
   "inj": "Cleared for contact Dec 20 after August shoulder surgery. Iowa State had expected him back in mid to late January.",
   "sv": 72,
@@ -29861,7 +29998,7 @@
   "ret": true
  },
  {
-  "rank": 201,
+  "rank": 202,
   "tier": "F",
   "name": "Julius Price",
   "team": "Stanford",
@@ -30008,7 +30145,7 @@
   }
  },
  {
-  "rank": 202,
+  "rank": 203,
   "tier": "F",
   "name": "Pace Prosser",
   "team": "Siena",
@@ -30152,7 +30289,7 @@
   }
  },
  {
-  "rank": 203,
+  "rank": 204,
   "tier": "F",
   "name": "Anthony Felesi",
   "team": "Oklahoma State",
@@ -30311,7 +30448,7 @@
   }
  },
  {
-  "rank": 204,
+  "rank": 205,
   "tier": "F",
   "name": "Kanon Catchings",
   "team": "Georgia",
@@ -30390,39 +30527,39 @@
     ],
     [
      "Scoring (pts per 36)",
-     74
+     73
     ],
     [
      "3-point volume (3PA rate)",
-     72
+     73
     ],
     [
      "Rebounding (per 36)",
-     62
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     48
+     61
     ],
     [
      "Free throw %",
-     46
+     47
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     47
     ],
     [
      "3-point %",
      41
     ],
     [
-     "Turnovers (per 36)",
-     40
-    ],
-    [
      "Passing (ast per 36)",
-     38
+     39
     ],
     [
      "Assist to turnover",
-     38
+     39
+    ],
+    [
+     "Turnovers (per 36)",
+     39
     ],
     [
      "True shooting %",
@@ -30434,7 +30571,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Steals (per 36)",
@@ -30442,11 +30579,11 @@
     ],
     [
      "Scoring (pts per 36)",
-     74
+     73
     ],
     [
      "3-point volume (3PA rate)",
-     72
+     73
     ]
    ],
    "weak": [
@@ -30490,7 +30627,7 @@
    "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
    "cbssports.com/college-basketball/news/freshman-class-of-2026-practice-tyran-stokes-kansas-marcus-spears-texas"
   ],
-  "rank": 205,
+  "rank": 206,
   "tier": "F",
   "ho": null,
   "ws": "",
@@ -30500,7 +30637,7 @@
   "prev_rank": 87,
   "fs": null,
   "early": "ESPN through Dec 28: 2.7 pts, 0.8 reb, 1.8 ast, 0.1 blk, 34.4 FG%, 29.4% from three (5-17), 45.6 TS% (12 GP, 12.0 min).",
-  "move": "Down 118 since Nov 18. Down 77 since the Dec 6 board (was No. 87). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 119 since Nov 18. Down 77 since the Dec 6 board (was No. 87). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 12,
    "pts": 2.7,
@@ -30617,7 +30754,7 @@
   }
  },
  {
-  "rank": 206,
+  "rank": 207,
   "tier": "F",
   "name": "Taylen Kinney",
   "team": "Kansas",
@@ -30780,7 +30917,7 @@
   }
  },
  {
-  "rank": 207,
+  "rank": 208,
   "tier": "F",
   "name": "Jalen Haralson",
   "team": "Tennessee",
@@ -30855,7 +30992,7 @@
    "all": [
     [
      "Getting to the line (FTA rate)",
-     90
+     88
     ],
     [
      "Passing (ast per 36)",
@@ -30867,19 +31004,19 @@
     ],
     [
      "Rebounding (per 36)",
-     62
+     61
     ],
     [
      "Steals (per 36)",
-     60
+     59
     ],
     [
      "Scoring (pts per 36)",
-     45
+     44
     ],
     [
      "True shooting %",
-     43
+     42
     ],
     [
      "Turnovers (per 36)",
@@ -30887,7 +31024,7 @@
     ],
     [
      "Free throw %",
-     34
+     35
     ],
     [
      "Blocks (per 36)",
@@ -30899,11 +31036,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Getting to the line (FTA rate)",
-     90
+     88
     ],
     [
      "Passing (ast per 36)",
@@ -30920,7 +31057,7 @@
   }
  },
  {
-  "rank": 208,
+  "rank": 209,
   "tier": "F",
   "name": "Jacob Cofie",
   "team": "USC",
@@ -30955,7 +31092,7 @@
   "prev_rank": 94,
   "fs": null,
   "early": "ESPN through Dec 28: 6.1 pts, 4.7 reb, 2.1 ast, 1.6 blk, 50.0 FG%, 20.0% from three (4-20), 55.0 TS% (14 GP, 21.9 min).",
-  "move": "Down 114 since Nov 18. Down 74 since the Dec 6 board (was No. 94). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 115 since Nov 18. Down 74 since the Dec 6 board (was No. 94). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
    "pts": 6.1,
@@ -31007,11 +31144,11 @@
     ],
     [
      "Rebounding (per 36)",
-     67
+     66
     ],
     [
      "Turnovers (per 36)",
-     47
+     46
     ],
     [
      "Steals (per 36)",
@@ -31023,7 +31160,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     33
+     34
     ],
     [
      "True shooting %",
@@ -31043,7 +31180,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Blocks (per 36)",
@@ -31080,7 +31217,7 @@
   }
  },
  {
-  "rank": 209,
+  "rank": 210,
   "tier": "F",
   "name": "Tahaad Pettiford",
   "team": "Auburn",
@@ -31261,7 +31398,7 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "rank": 210,
+  "rank": 211,
   "tier": "F",
   "ts": 0.575,
   "usg": 17.4,
@@ -31275,7 +31412,7 @@
   "prev_rank": 75,
   "fs": null,
   "early": "ESPN through Dec 28: 13.3 pts, 6.3 reb, 1.5 ast, 0.5 blk, 46.3 FG%, 29.1% from three (16-55), 56.6 TS% (13 GP, 26.5 min).",
-  "move": "Down 135 since Nov 18. Down 100 since the Dec 6 board (was No. 75). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 136 since Nov 18. Down 100 since the Dec 6 board (was No. 75). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 13.3,
@@ -31315,23 +31452,23 @@
    "all": [
     [
      "Rebounding (per 36)",
-     83
+     81
     ],
     [
      "Free throw %",
-     66
+     67
     ],
     [
      "Scoring (pts per 36)",
-     59
+     58
     ],
     [
      "3-point volume (3PA rate)",
-     57
+     58
     ],
     [
      "Blocks (per 36)",
-     40
+     39
     ],
     [
      "Steals (per 36)",
@@ -31343,7 +31480,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     33
+     32
     ],
     [
      "True shooting %",
@@ -31355,7 +31492,7 @@
     ],
     [
      "Passing (ast per 36)",
-     26
+     27
     ],
     [
      "Assist to turnover",
@@ -31363,11 +31500,11 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "Rebounding (per 36)",
-     83
+     81
     ]
    ],
    "weak": [
@@ -31377,7 +31514,7 @@
     ],
     [
      "Passing (ast per 36)",
-     26
+     27
     ]
    ],
    "small": false
@@ -31407,7 +31544,7 @@
   "swing": "Strength and role. He needs minutes on an Alabama roster built around Amari Allen.",
   "depth": "Rotation wing for Nate Oats.",
   "outlook": "B/R's tip-off mock has him 26th. No other outlet has him in a top 60 yet.",
-  "rank": 211,
+  "rank": 212,
   "tier": "F",
   "prev_rank": 91,
   "espn": null,
@@ -31416,7 +31553,7 @@
   "consensus": 114.0,
   "delta": -96.0,
   "early": "ESPN through Dec 28: 6.0 pts, 2.2 reb, 0.5 ast, 0.4 blk, 30.7 FG%, 28.1% from three (16-57), 46.3 TS% (13 GP, 18.1 min).",
-  "move": "Down 120 since Nov 18. Down 85 since the Dec 6 board (was No. 91). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Down 121 since Nov 18. Down 85 since the Dec 6 board (was No. 91). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
    "pts": 6.0,
@@ -31464,11 +31601,11 @@
     ],
     [
      "Free throw %",
-     64
+     65
     ],
     [
      "Blocks (per 36)",
-     48
+     47
     ],
     [
      "Getting to the line (FTA rate)",
@@ -31484,7 +31621,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     9
+     8
     ],
     [
      "Rebounding (per 36)",
@@ -31504,7 +31641,7 @@
     ]
    ],
    "grp": "wings",
-   "n": 59,
+   "n": 60,
    "str": [
     [
      "3-point volume (3PA rate)",

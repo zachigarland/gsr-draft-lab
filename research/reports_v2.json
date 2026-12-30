@@ -807,7 +807,7 @@
   "extra": "He played at Virginia Tech and Maryland before USC."
  },
  "Roman Domon": {
-  "why": "Domon is a forward-sized ball handler who creates his own shot, and B/R has him 37th. I'm a little below that because his three-point shooting has dropped off and his efficiency comes and goes against good teams.",
+  "why": "Domon is a forward-sized ball handler who creates his own shot, and B/R has him 37th. I'm a little below that, at the end of Tier D, because his three-point shooting has dropped off and his efficiency comes and goes against good teams.",
   "role": "A scoring forward who needs another year, ideally at a higher level.",
   "str": "He creates at all three levels, gets to the line often and makes his free throws. He passes well for a 6-9 scorer.",
   "weak": "He's been inefficient from three, he lacks explosion and his rebounding is low for his size.",
@@ -838,7 +838,7 @@
   "extra": "He scored 34 with 13 rebounds at Coastal Carolina in the opener."
  },
  "Abdou Toure": {
-  "why": "Toure has first-round athleticism, and the TPM consensus has him 14th. I'm at 123 because he's barely produced in limited minutes and hasn't made threes. He's a classic bet on tools, and I need to see more.",
+  "why": "Toure has first-round athleticism, and the TPM consensus has him 14th. I'm at 124 because he's barely produced in limited minutes and hasn't made threes. He's a classic bet on tools, and I need to see more.",
   "role": "An athletic wing prospect who likely stays another year.",
   "str": "He's a high-flying wing with a long wingspan who cuts well, blocks shots and takes defense seriously.",
   "weak": "He hasn't made threes, he rebounds little for his athleticism and he plays limited minutes.",
@@ -846,7 +846,7 @@
   "extra": "CBS and B/R both say he's a one-and-done prospect if the shot pops."
  },
  "Cameron Houindo": {
-  "why": "Houindo is a wildly athletic forward, and NBA Draft Room has him 42nd. I'm at 124 because he's raw and playing limited minutes for Cedevita. His tools are first-round level. His skill isn't yet.",
+  "why": "Houindo is a wildly athletic forward, and NBA Draft Room has him 42nd. I'm at 125 because he's raw and playing limited minutes for Cedevita. His tools are first-round level. His skill isn't yet.",
   "role": "An athletic forward prospect who needs a bigger pro role.",
   "str": "He has strength and elite bounce, and he's a constant threat at the rim.",
   "weak": "He made no threes last season, and his feel is still developing.",
@@ -902,7 +902,7 @@
   "extra": "He scored 23 at Alabama."
  },
  "Dame Sarr": {
-  "why": "Sarr is a long, versatile defender, and the outlets have him around 40th. I'm at 129 because his shooting has gone cold and he's been quiet against good teams.",
+  "why": "Sarr is a long, versatile defender, and the outlets have him around 40th. I'm at 130 because his shooting has gone cold and he's been quiet against good teams.",
   "role": "A defensive wing prospect.",
   "str": "He guards up and down the lineup, gets to the line and takes threes. He reshaped his body and his shot over the summer.",
   "weak": "His three has been cold, he rebounds little and his scoring is low.",
@@ -966,7 +966,7 @@
   "extra": "He scored 19 against Rutgers on Nov. 19. He's a sophomore at UNLV."
  },
  "Flory Bidunga": {
-  "why": "Bidunga is one of the best interior defenders in the country, and the outlets have him between 38th and 65th. I'm at 136 because he's undersized for a center who doesn't shoot.",
+  "why": "Bidunga is one of the best interior defenders in the country, and the outlets have him between 38th and 65th. I'm at 137 because he's undersized for a center who doesn't shoot.",
   "role": "A backup center who protects the rim and runs the floor.",
   "str": "He protects the rim, rebounds, gets steals and runs the floor.",
   "weak": "He's 6-9 with no range, and his free throws are shaky.",
@@ -1246,7 +1246,7 @@
   "extra": "He transferred to UConn from Duke."
  },
  "Juke Harris": {
-  "why": "Harris was a big scorer at Wake Forest last season, and HoopObsession still has him 20th. I'm at 165 because his first season at Tennessee has been rough. His shooting and his efficiency have both dropped, though he's been better against good teams than bad ones.",
+  "why": "Harris was a big scorer at Wake Forest last season, and HoopObsession still has him 20th. I'm at 166 because his first season at Tennessee has been rough. His shooting and his efficiency have both dropped, though he's been better against good teams than bad ones.",
   "role": "A scoring wing who needs to rebuild his stock, likely with another college season.",
   "str": "He scored at a high level in the ACC last season and can create his own shot at 6-7. He's been more productive against good opponents this year.",
   "weak": "He's been one of the least efficient wings on my board, and his free throws have slipped badly.",
@@ -1676,11 +1676,19 @@
   "extra": "He early-enrolled at NC State and redshirted before transferring to Alabama. Philon singled him out for his shooting."
  },
  "Abdi Bashir Jr.": {
-  "why": "Bashir is one of the best three-point shooters in college basketball, and he does it at 6-7. NBA Draft Room has him 154th. I'm at 140 because size plus shooting is what I bet on. He's 23 and thin, and almost all his shots are threes, so he has to prove there's more to his game.",
+  "why": "Bashir is one of the best three-point shooters in college basketball, and he does it at 6-7. NBA Draft Room has him 154th. I'm at 141 because size plus shooting is what I bet on. He's 23 and thin, and almost all his shots are threes, so he has to prove there's more to his game.",
   "role": "A second-round or two-way shooting specialist who spaces the floor off the bench.",
   "str": "He's one of the best shooters in the country on volume, with a quick release and range, and he's reliable at the line.",
   "weak": "He's very thin, he rarely gets to the rim or the line, and he doesn't create for others. He's 23.",
   "improve": "Add strength, attack closeouts and defend NBA wings.",
   "extra": "He averaged 20.1 points at Monmouth and made the All-CAA First Team before transferring to Kansas State, where a foot injury ended his season in January. He's from Omaha and has a twin brother, Abdul, who also plays college basketball."
+ },
+ "Mo Dioubate": {
+  "why": "Dioubate is having his best season after three years in the SEC, scoring efficiently, rebounding and defending as LSU's best frontcourt player. No outlet has him yet. I'm at 120 because the motor and the finishing are real, but he doesn't shoot, and I want spacing from my forwards.",
+  "role": "A two-way or second-round energy forward who defends, rebounds and finishes.",
+  "str": "He finishes at an elite rate around the rim, rebounds well for a forward, gets to the line and makes plays on defense. He's a three-year SEC veteran.",
+  "weak": "He barely shoots threes, his free throws are shaky and he doesn't create for others. He'll be 23 on draft night.",
+  "improve": "Make open threes and his free throws.",
+  "extra": "He's from Queens, N.Y., and played two seasons at Alabama and one at Kentucky before LSU. He had 23 points on 9 of 10 against High Point and 28 against SMU."
  }
 }

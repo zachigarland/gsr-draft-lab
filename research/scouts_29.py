@@ -14,7 +14,7 @@ FIX = {
   "why": "Haynes is one of the most efficient high-volume scorers in the country, and KJ Scouting flagged his athleticism. No outlet has him yet, but the scoring and athleticism are enough for me to move him into Tier D. He hasn't played a strong opponent, so I expect him at a bigger school next season."
  },
  "Roman Domon": {
-  "why": "Domon is a forward-sized ball handler who creates his own shot, and B/R has him 37th. I'm a little below that because his three-point shooting has dropped off and his efficiency comes and goes against good teams."
+  "why": "Domon is a forward-sized ball handler who creates his own shot, and B/R has him 37th. I'm a little below that, at the end of Tier D, because his three-point shooting has dropped off and his efficiency comes and goes against good teams."
  },
  "Marcus Johnson": {
   "scouts": "Owen Jury keeps calling him a first-round pick and one of the craftiest downhill guards in the class. He scored 28 against Maryland and followed it with 20 against North Carolina."
@@ -157,5 +157,8 @@ FIX = {
  },
  "Abdi Bashir Jr.": {
   "scouts": "NBA Draft Room calls him an electric scorer who is wiry-thin but can light it up, and says he'll have to add a lot of strength to guard at the next level. Kansas State's coach called him the best shooter in America. An SI preseason piece said he'd have to show an NBA skill besides shooting."
+ },
+ "Mo Dioubate": {
+  "scouts": "NBA Draft on SI picked his game against High Point as the top performance by a 2027 prospect that night. NBA Draft Room calls him a very good cutter with a knack for scoring in the lane and says his arrow is pointing up if the jumper develops."
  }
 }
