@@ -71,6 +71,10 @@ details.add summary{cursor:pointer;color:var(--accent);font-weight:600}
 .tside label.ck .v{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted)}
 .tside label.ck .nt{display:block}
 .tside h4{margin:10px 0 2px}
+.capbox{margin-top:10px;border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.capbox.no{border-color:var(--down)}
+.capbox label.ck{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer;margin-bottom:4px}
+.capbox .tmsg{margin:0;font-size:inherit}
 .tlist{max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:6px;padding:2px 8px}
 .tval{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:6px}
 .tbar{height:8px;border-radius:4px;background:var(--panel-2);overflow:hidden;margin:10px 0 4px;display:flex}
@@ -238,6 +242,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
 <dialog class="pm" id="pmodal" aria-label="Prospect"></dialog>
 <script src="../tools/shell.js?v=20261224a" defer></script>
 <script src="../tools/tools.js?v=20261219d"></script>
+<script src="../nba/js/trade.js?v=20261226d"></script>
 <script>
 (async function(){
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -585,13 +590,69 @@ let T = null, TD = null, TDfail = false;
 async function loadTradeData(){
   if(TD) return TD;
   try{
-    const r = await fetch(GSR.BASE+"nba/data/tool.json"), j = await r.json();
+    const [j, mv] = await Promise.all([fetch(GSR.BASE+"nba/data/tool.json").then(r=>r.json()), loadMoves()]);
+    applyMoves(j, mv);
     const pl = {}, fu = {};
     j.P.forEach(p=>{ pl[p.s] = {id:p.s, n:p.n, t:p.t, p:p.p, a:p.a, sal:((p.y||[]).find(y=>y[0]===2027)||[])[1]||0, exp:!!(p.fa&&p.fa[0]===2027), two:!!p.two, v:playerVal(p)}; });
-    Object.keys(j.T).forEach(tm=>j.T[tm].pk.forEach(k=>{ if(k[1]<=2027 || !(FV[k[2]]||{})[k[1]]) return; const id = k[0]+"@"+tm; fu[id] = {id, t:tm, y:k[1], r:k[2], og:k[3], note:k[4]||"", v:FV[k[2]][k[1]]}; }));
-    TD = {asof:j.asof, pl, fu}; TDfail = false;
+    Object.keys(j.T).forEach(tm=>j.T[tm].pk.forEach(k=>{ if(k[1]<=2027 || !(FV[k[2]]||{})[k[1]]) return; const id = k[0]+"@"+tm; fu[id] = {id, t:tm, y:k[1], r:k[2], og:k[3], note:k[4]||"", v:Math.max(1,Math.round(FV[k[2]][k[1]]*pickShare(k,tm,j.T[tm].pk)))}; }));
+    TD = {asof:mv&&mv.asof>j.asof?mv.asof:j.asof, note:mv?mv.note:"", pl, fu, raw:j}; TDfail = false;
   }catch(e){ TDfail = true; }
   return TD;
+}
+/* signings, cuts and trades since the last full NBA build: tools/moves.json */
+let MOVES = null;
+const loadMoves = () => MOVES ? Promise.resolve(MOVES) : fetch(GSR.BASE+"tools/moves.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>MOVES=j).catch(()=>null);
+function capCheck(D, a, b, ma, mb){
+  if(!window.TRADE || !(ma.length||mb.length)) return null;
+  const m = {}, P = Object.fromEntries(D.P.map(p=>[p.s,p]));
+  ma.forEach(s=>{ if(P[s]&&P[s].t===a) m[s]=b; }); mb.forEach(s=>{ if(P[s]&&P[s].t===b) m[s]=a; });
+  if(!Object.keys(m).length) return null;
+  TRADE.load(D); const R = TRADE.check({t:[a,b], m, k:{}, c:{}, w:0, d:"now"});
+  // sides that only send or only get picks are fine in this tool
+  [a,b].forEach(x=>{ R.teams[x].bad = R.teams[x].bad.filter(s=>!/^Has to (send|get)/.test(s)); });
+  return R.teams;
+}
+function applyDeal(D, x){
+  const ids = l => (l||[]).map(p=>p[0]), pa = ids(x.pa), pb = ids(x.pb), r = capCheck(D, x.a, x.b, pa, pb);
+  if(r) [x.a,x.b].forEach(k=>{ D.T[k].pay = r[k].pay1; D.T[k].hc = r[k].hc; });
+  D.P.forEach(p=>{ if(pa.includes(p.s)) p.t = x.b; else if(pb.includes(p.s)) p.t = x.a; });
+}
+function applyMoves(j, mv){
+  j.P.forEach(p=>{ delete p.r; delete p.nt; });
+  if(!mv) return;
+  (mv.waived||[]).forEach(w=>{ j.P = j.P.filter(p=>!(p.s===w[0] && p.t===w[1])); });
+  (mv.trades||[]).forEach(x=>{
+    if((x.pa||[]).some(p=>(j.P.find(q=>q.s===p[0])||{}).t!==x.a)) return; // the main data already has it
+    applyDeal(j, x);
+    const mvp = (ids,from,to)=>(ids||[]).forEach(id=>{ const i = j.T[from].pk.findIndex(k=>k[0]===id); if(i>=0) j.T[to].pk.push(j.T[from].pk.splice(i,1)[0]); });
+    mvp(x.xa,x.a,x.b); mvp(x.xb,x.b,x.a); });
+}
+/* salaries, payrolls and hard caps after every trade in this mock */
+function capState(){
+  const D = {...TD.raw, asof:"2027-06-24", P:TD.raw.P.map(p=>({...p})), T:{}};
+  for(const k in TD.raw.T) D.T[k] = {...TD.raw.T[k]};
+  (M.trades||[]).forEach(x=>applyDeal(D, x));
+  return D;
+}
+/* how much of a full pick a team really holds: protections, swaps and "best of" groups */
+function pickShare(k, tm, all){
+  const [id,y,r,og,note] = k; if(!note) return 1;
+  const lo = r===1?1:31, hi = r===1?30:60, sum = (a,b)=>{ let s=0; for(let p=Math.max(a,lo);p<=Math.min(b,hi);p++) s+=1000/Math.sqrt(p); return s; }, full = sum(lo,hi);
+  let v = 1, m;
+  if(m = note.match(/^Top-(\d+) protected/)){
+    const n = +m[1];
+    v = og===tm ? sum(1,n)/full : sum(n+1,30)/full;                       // the owner keeps it inside the protection, the other team gets it outside
+    if(/not already settled/.test(note)) v *= Math.pow(n/30, y-2028);        // only matters if the earlier years did not convey
+  } else if(m = note.match(/protected (\d+)-(\d+)/)) v = 1 - sum(+m[1],+m[2])/full;
+  else if(/ pool: /.test(note)){
+    const slots = [...note.split(" pool: ")[1].split(".")[0].matchAll(/to ([A-Z]{3})/g)].map(x=>x[1]), n = slots.length;
+    const mine = slots.map((s,i)=>s===tm?i+1:0).filter(Boolean), same = all.filter(q=>q[1]===y&&q[2]===r&&/ pool: /.test(q[4]||"")&&q[4].split(" pool: ")[0]===note.split(" pool: ")[0]);
+    const rank = mine[Math.max(0,same.findIndex(q=>q[0]===id))] || mine[0];
+    if(rank) v = 1000/Math.sqrt(30*rank/(n+1)) / (full/30);
+  }
+  (note.match(/[A-Z]{3} can swap for it/g)||[]).forEach(()=>v*=0.8);        // someone else can take the better pick
+  (note.match(/Can swap for/g)||[]).forEach(()=>v*=1.2);                    // this team can take the better pick
+  return Math.min(1.8, v);
 }
 /* what a player is worth in draft picks: how good he is (and can be), his age, and his salary against his play */
 function playerVal(p){
@@ -649,25 +710,31 @@ function renderTrade(){
       ${TD?`<div class="tlist" data-l="${s}f">${fu.map(x=>row(s,"f",x.id,sideSet(s,"f").has(x.id),`${x.y} ${x.r===1?"1st":"2nd"}${x.og&&x.og!==t?` <span class="small">via ${x.og}</span>`:""}${x.note?`<span class="small nt">${e(x.note)}</span>`:""}`,x.v)).join("")||`<div class="small">No future picks to send.</div>`}</div>`:wait}
       <div class="tval">Value sent: ${Math.round(sideVal(s))}${sideSet(s,"p").size?` · Salary sent: ${money(sideSal(s))}`:""}</div></div>`;
   };
-  const va = sideVal("a"), vb = sideVal("b"), tot = va+vb || 1;
+  const va = sideVal("a"), vb = sideVal("b"), tot = va+vb || 1, cap = capNow(), capBad = CAPON && cap && [T.a,T.b].some(x=>cap[x].bad.length);
+  const capHtml = !cap ? "" : `<div class="capbox ${capBad?"no":""}"><label class="ck"><input type="checkbox" id="capon" ${CAPON?"checked":""}><span>Follow the salary cap rules</span></label>${CAPON?[T.a,T.b].map(x=>{ const r=cap[x]; return `<div class="small"><b>${GSR.NBA[x][1]}:</b> sends ${money(r.so)}, takes back ${money(r.si)}. ${r.bad.length?`<span class="tmsg no">${r.bad.map(e).join(" ")}</span>`:`Works. Payroll after: ${money(r.pay1)}.`}</div>`; }).join(""):""}</div>`;
   let verdict = "Pick what each side sends.";
   if(va && vb){ const d = (vb-va)/Math.max(va,vb); verdict = Math.abs(d)<0.06 ? "Fair trade." : d>0 ? `${T.a} wins this trade by about ${Math.round(Math.abs(d)*100)}%.` : `${T.b} wins this trade by about ${Math.round(Math.abs(d)*100)}%.`; }
   $("#tradebox").innerHTML = `<div class="row" style="justify-content:space-between"><h3 style="margin:0">Trade builder</h3><button class="ib" id="tclose" aria-label="Close trade builder">✕</button></div>
     <div class="tsides">${side("a")}${side("b")}</div>
+    ${capHtml}
     <div class="tbar"><span style="width:${va/tot*100}%;background:${(GSR.NBA[T.a]||[])[2]}"></span><span style="width:${vb/tot*100}%;background:${(GSR.NBA[T.b]||[])[2]}"></span></div>
-    <div class="row" style="justify-content:space-between"><div class="small" style="flex:1 1 260px"><b>${verdict}</b> No. 1 is worth 1000 and No. 30 about 180. Players count by how good they are, age and contract. Salary matching and cap rules are not checked here. <a href="../nba/trade-machine/">Trade machine</a>${TD?` · rosters as of ${new Date(TD.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}`:""}</div>
-    <button class="btn primary" id="tgo" ${va||vb?"":"disabled"}>${M.team==="ALL"?"Make trade":"Propose trade"}</button></div>
+    <div class="row" style="justify-content:space-between"><div class="small" style="flex:1 1 260px"><b>${verdict}</b> No. 1 is worth 1000 and No. 30 about 180. Players count by how good they are, age and contract. Protected picks count for less.${TD?` Rosters as of ${new Date(TD.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}. ${e(TD.note||"")}`:""}</div>
+    <button class="btn primary" id="tgo" ${(va||vb)&&!capBad?"":"disabled"}>${M.team==="ALL"?"Make trade":"Propose trade"}</button></div>
     ${T.msg?`<div class="tmsg ${T.ok?"ok":"no"}" role="status">${T.msg}</div>`:""}`;
   $$("#tradebox .tlist").forEach(x=>{ if(keep[x.dataset.l]) x.scrollTop = keep[x.dataset.l]; });
   $("#tclose").onclick = ()=>{ $("#tradebox").hidden = true; T=null; };
   $$("#tradebox select").forEach(x=>x.onchange=()=>{ const s=x.dataset.s; T[s]=x.value; ["g","f","p"].forEach(k=>sideSet(s,k).clear()); keep[s+"p"]=keep[s+"f"]=0; $$("#tradebox .tlist").forEach(l=>{ if(l.dataset.l[0]===s) l.scrollTop=0; }); T.msg=""; renderTrade(); });
-  $$("#tradebox input[type=checkbox]").forEach(c=>c.onchange=()=>{
+  $("#capon") && ($("#capon").onchange = ev=>{ CAPON = ev.target.checked; renderTrade(); $("#capon") && $("#capon").focus({preventScroll:true}); });
+  $$("#tradebox input[data-kind]").forEach(c=>c.onchange=()=>{
     const d=c.dataset, set=sideSet(d.s,d.kind), key=d.kind==="g"?+d.id:d.id;
     c.checked ? set.add(key) : set.delete(key); T.msg=""; renderTrade();
-    const again = $$("#tradebox input[type=checkbox]").find(x=>x.dataset.s===d.s&&x.dataset.kind===d.kind&&x.dataset.id===d.id); again && again.focus({preventScroll:true}); });
+    const again = $$("#tradebox input[data-kind]").find(x=>x.dataset.s===d.s&&x.dataset.kind===d.kind&&x.dataset.id===d.id); again && again.focus({preventScroll:true}); });
   $("#tgo").onclick = proposeTrade;
 }
+let CAPON = true;
+const capNow = () => TD && (sideSet("a","p").size||sideSet("b","p").size) ? capCheck(capState(), T.a, T.b, [...sideSet("a","p")], [...sideSet("b","p")]) : null;
 function proposeTrade(){
+  const cap = CAPON && capNow(); if(cap && [T.a,T.b].some(x=>cap[x].bad.length)) return;
   const va = sideVal("a"), vb = sideVal("b");
   if(M.team!=="ALL" && vb > va*0.97){
     const need = vb - va*0.97;
@@ -704,12 +771,14 @@ function renderTradeLog(){
 /* a team's roster after the trades in this mock */
 const nkey = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z]/g,"");
 function mockRoster(t){
-  const own = {}; (M.trades||[]).forEach(x=>{ (x.pa||[]).forEach(p=>own[nkey(p[1])]={t:x.b,n:p[1]}); (x.pb||[]).forEach(p=>own[nkey(p[1])]={t:x.a,n:p[1]}); });
+  const own = {}, put = (x,mk)=>{ (x.pa||[]).forEach(p=>own[nkey(p[1])]={t:x.b,n:p[1],mk}); (x.pb||[]).forEach(p=>own[nkey(p[1])]={t:x.a,n:p[1],mk}); };
+  if(MOVES && ROST && ROST.asof<=MOVES.asof){ (MOVES.waived||[]).forEach(w=>own[nkey(w[2])]={t:"",n:w[2]}); (MOVES.trades||[]).forEach(x=>put(x,0)); }
+  (M.trades||[]).forEach(x=>put(x,1));
   if(!ROST) return [];
   const all = {}; for(const a in ROST.teams) ROST.teams[a].forEach(r=>all[nkey(r.n)]={...r,from:a});
   const base = (ROST.teams[t]||[]).filter(r=>!own[nkey(r.n)] || own[nkey(r.n)].t===t);
   const have = new Set(base.map(r=>nkey(r.n)));
-  const add = Object.keys(own).filter(k=>own[k].t===t && !have.has(k)).map(k=>({...(all[k]||{n:own[k].n,h:"",p:"",a:null,g:0,m:0,pts:"-",reb:"-",ast:"-"}), added:1}));
+  const add = Object.keys(own).filter(k=>own[k].t===t && !have.has(k)).map(k=>({...(all[k]||{n:own[k].n,h:"",p:"",a:null,g:0,m:0,pts:"-",reb:"-",ast:"-"}), added:own[k].mk}));
   return add.concat(base);
 }
 
@@ -851,6 +920,7 @@ $("#o-team").addEventListener("change", ()=>{ renderMulti(); if($("#o-team").val
 $("#start").onclick = ()=>start();
 $("#savedone").onclick = ()=>{ openSave(); $("#savebar").scrollIntoView({behavior:"smooth",block:"center"}); };
 fetch(GSR.BASE+"tools/rosters.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{ ROST=j; if(M) renderTeam(); }).catch(()=>{});
+loadMoves().then(()=>{ if(M) renderTeam(); });
 $("#ownasof").textContent = GSR.OWN_ASOF;
 
 /* boot */
