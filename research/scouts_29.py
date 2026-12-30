@@ -169,5 +169,8 @@ FIX = {
  },
  "Daniel Jacobsen": {
   "why": "Jacobsen is my biggest disagreement with the outlets in the top 35. They average out around 50th, with NBA Draft Room at 18 and Sam Vecenie at 81. I trust what I see: a 7-3 center who scores efficiently against good teams, takes care of the ball and makes his free throws. Size and touch like his don't come around often."
+ },
+ "Motiejus Krivas": {
+  "why": "Krivas is the best big in the country right now, and he's doing it against everyone. His production holds up against the best teams on Arizona's schedule. I'm higher than most outlets because a 7-2 center who scores this efficiently, rebounds and protects the rim is an NBA starter. That's why he's in Tier S. His age and his trouble switching are why he's fourth and not higher."
  }
 }
