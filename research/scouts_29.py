@@ -39,7 +39,8 @@ FIX = {
   "why": "Fears is one of the best point guards in college basketball, and he's on pace for a record assist rate. The outlets have him between 26th and 58th. I have him just outside Tier D because of my translation check: big assist numbers from a 6-2 guard who isn't explosive don't always carry to the NBA."
  },
  "Kam Taylor": {
-  "scouts": "KJ Scouting calls him one of the most intriguing prospects in college basketball and said over the summer that he has lottery potential. He had 30 points, 7 rebounds, 2 steals and 2 blocks in a win over Syracuse, and Owen Jury says he's really starting to come into his own."
+  "scouts": "KJ Scouting calls him one of the most intriguing prospects in college basketball and said over the summer that he has lottery potential. He had 30 points, 7 rebounds, 2 steals and 2 blocks in a win over Syracuse, and Owen Jury says he's really starting to come into his own.",
+  "why": "Taylor led the Big South in scoring at UNC Asheville before he transferred to Florida State. He's a 6-7, 20-year-old athlete who is starting to put it together, capped by 30 points against Syracuse. Owen Jury called him his top breakout candidate in the class, and the TPM consensus has him 87th. His three is still shaky, but his free throws say it can come, so I moved him into the top 100."
  },
  "Billy Richmond III": {
   "scouts": "Finkelstein calls him an elite athlete and defender who's great in the open floor, and Kline loves his lob radius and cutting. Sweeney calls him one of the most athletic players in the class. Wasserman compares him to Andre Iguodala and says real three-point shooting could unlock his role. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 4.5%."
@@ -118,5 +119,14 @@ FIX = {
  },
  "Jalen Shelley": {
   "why": "Shelley is a forward who scores, rebounds and spaces the floor, and he's been better against good teams. No outlet has him yet. He rebounds little for a forward, but he's 6-9, so he's in the top 100."
+ },
+ "Joe Philon III": {
+  "why": "Philon is a long 3-and-D freshman who creates turnovers in limited minutes off UCLA's bench. No outlet has him yet. He's been efficient, even against good teams, but the sample is small, his minutes have been up and down, and his free throws say the jumper isn't there yet."
+ },
+ "Tristan Reed": {
+  "why": "Reed is a 6-10, 250-pound freshman who rebounds and blocks shots in his minutes, and he's been one of the best rebounders on the board for his playing time. No outlet has him yet. He's a productive young big with a simple game, so he needs another year, but I moved him up because that kind of size and rebounding translates."
+ },
+ "Bryson Lucas": {
+  "why": "Lucas was a Division II star at Cal U, and he's producing right away in Division I, especially on defense. He's out of eligibility after this season, so he'll be in the draft. His age and shooting keep him from moving higher, but he keeps filling the box score."
  }
 }
