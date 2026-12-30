@@ -67,13 +67,18 @@ details.add summary{cursor:pointer;color:var(--accent);font-weight:600}
 @media (max-width:640px){.tsides{grid-template-columns:1fr}}
 .tside{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px}
 .tside label.ck{display:flex;align-items:center;gap:8px;padding:5px 2px;font-size:14px;cursor:pointer}
-.tside label.ck input{width:18px;height:18px}
+.tside label.ck input{width:18px;height:18px;flex:none}
+.tside label.ck .v{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.tside label.ck .nt{display:block}
+.tside h4{margin:10px 0 2px}
+.tlist{max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:6px;padding:2px 8px}
 .tval{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:6px}
 .tbar{height:8px;border-radius:4px;background:var(--panel-2);overflow:hidden;margin:10px 0 4px;display:flex}
 .tbar span{display:block;height:100%}
 .tmsg{margin-top:8px;font-size:14px}
 .tmsg.ok{color:var(--up)}.tmsg.no{color:var(--down)}
 #tradelog .tl{background:#FFF7F2;border:1px solid #F3D3BF;border-radius:8px;padding:7px 10px;font-size:13px;margin-bottom:6px}
+#tradelog .tl .btn{margin-top:6px;padding:4px 10px;font-size:13px}
 .grades{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .gc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
 .gc.mine{border:2px solid var(--accent)}
@@ -148,7 +153,7 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
   <div class="hero">
     <div class="kicker">2027 NBA Draft</div>
     <h1>Mock Draft Simulator</h1>
-    <p>Pick for one team and let the CPU handle the rest, or make every pick yourself. The player pool is my 176-player board with stats through <span id="bdate">the latest update</span>. Traded picks resolve to the right owner for whatever order you use.</p>
+    <p>Pick for one team and let the CPU handle the rest, or make every pick yourself. The player pool is my 212-player board with stats through <span id="bdate">the latest update</span>. Traded picks resolve to the right owner for whatever order you use.</p>
   </div>
 
   <div class="viewbanner" id="viewbanner" hidden></div>
@@ -489,7 +494,7 @@ function renderTeam(){
   const inDraft = [...new Set(M.order.map(o=>o.owner))];
   const mine = M.order.map((o,k)=>({o,k})).filter(x=>x.o.owner===t);
   const nd = NEEDS && NEEDS[t];
-  const roster = (ROST && ROST.teams[t]) || [];
+  const roster = mockRoster(t);
   const rookies = mine.filter(x=>M.picks[x.k]).map(x=>({x, p:P(M.picks[x.k])}));
   box.innerHTML = `<div class="tvhead"><select id="tvsel" aria-label="Pick a team">${Object.keys(GSR.NBA).sort().map(x=>`<option value="${x}" ${x===t?"selected":""}>${GSR.teamName(x)}</option>`).join("")}</select>
       <button class="btn" id="tvall">All teams</button></div>
@@ -505,7 +510,7 @@ function renderTeam(){
     ${showRoster?`<h4>Current roster${ROST?` <span style="text-transform:none;letter-spacing:0">· ESPN, games through ${new Date(ROST.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:""}</h4>
     ${ROST ? `<div class="scrollx"><table class="tbl rtbl"><tr><th>Player</th><th>Pos</th><th class="num">Age</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th></tr>
       ${rookies.map(({x,p})=>`<tr class="rook"><td><button class="plink" data-pid="${p.id}">${e(p.name)}</button>${GSR.injTag(p)}${GSR.retTag(p)}<span class="rk-tag">No. ${x.o.pick}</span></td><td>${e(p.pos||"")}</td><td class="num">${p.age!=null?(+p.age).toFixed(1):""}</td><td class="num" colspan="3"><span class="small">2027 pick</span></td></tr>`).join("")}
-      ${roster.map(r=>`<tr><td title="${e(r.h)}, ${r.g} games, ${r.m} min a game">${e(r.n)}</td><td>${e(r.p)}</td><td class="num">${r.a!=null?Math.floor(r.a):""}</td><td class="num">${r.pts}</td><td class="num">${r.reb}</td><td class="num">${r.ast}</td></tr>`).join("")}</table></div>
+      ${roster.map(r=>`<tr><td title="${e(r.h)}, ${r.g} games, ${r.m} min a game">${e(r.n)}${r.added?`<span class="rk-tag">Trade</span>`:""}</td><td>${e(r.p)}</td><td class="num">${r.a!=null?Math.floor(r.a):""}</td><td class="num">${r.pts}</td><td class="num">${r.reb}</td><td class="num">${r.ast}</td></tr>`).join("")}</table></div>
       <div class="small" style="margin-top:6px">Everyone who has played for them this season, sorted by minutes. Per-game points, rebounds and assists. Players who have not played yet do not show up.</div>`
       : `<div class="small">Rosters did not load. Try a refresh.</div>`}${!WIDE.matches?`<button class="btn" id="tvhide" style="margin-top:8px">Hide roster</button>`:""}`:""}`;
   $("#tvfollow").onchange = ev=>{ TV.follow = ev.target.checked; renderTeam(); };
@@ -573,68 +578,139 @@ function renderSaved(){
 
 /* ---------- trades ---------- */
 const PV = p => 1000/Math.sqrt(p) * (p>30 ? 0.55 : 1);
-const FUT = {"2028 1st":267, "2029 1st":240, "2028 2nd":45, "2029 2nd":40};
-let T = null;
+// future picks on the same scale: a little less for every year you wait
+const FV = {1:{2028:267,2029:240,2030:220,2031:205,2032:195,2033:185}, 2:{2028:45,2029:40,2030:36,2031:33,2032:30,2033:28}};
+let T = null, TD = null, TDfail = false;
+/* players, contracts and every team's future picks, shared with the NBA trade machine */
+async function loadTradeData(){
+  if(TD) return TD;
+  try{
+    const r = await fetch(GSR.BASE+"nba/data/tool.json"), j = await r.json();
+    const pl = {}, fu = {};
+    j.P.forEach(p=>{ pl[p.s] = {id:p.s, n:p.n, t:p.t, p:p.p, a:p.a, sal:((p.y||[]).find(y=>y[0]===2027)||[])[1]||0, exp:!!(p.fa&&p.fa[0]===2027), two:!!p.two, v:playerVal(p)}; });
+    Object.keys(j.T).forEach(tm=>j.T[tm].pk.forEach(k=>{ if(k[1]<=2027 || !(FV[k[2]]||{})[k[1]]) return; const id = k[0]+"@"+tm; fu[id] = {id, t:tm, y:k[1], r:k[2], og:k[3], note:k[4]||"", v:FV[k[2]][k[1]]}; }));
+    TD = {asof:j.asof, pl, fu}; TDfail = false;
+  }catch(e){ TDfail = true; }
+  return TD;
+}
+/* what a player is worth in draft picks: how good he is (and can be), his age, and his salary against his play */
+function playerVal(p){
+  if(p.two || !p.ov) return 8;
+  const a = p.a||26, up = a<=24 && p.pt ? 0.6*Math.max(0,p.pt-p.ov) : 0;
+  let v = 1000*Math.exp((p.ov+up-86)/6);
+  v *= a<=27?1 : a<=30?0.9 : a<=32?0.7 : a<=34?0.45 : 0.25;
+  v += Math.max(-250, Math.min(250, (p.sv||0)*12));
+  if(p.fa && p.fa[0]===2027) v *= 0.3; // his deal is up this summer
+  return Math.max(5, Math.round(v));
+}
+const money = n => "$"+(n/1e6).toFixed(1)+"M";
+const futLabel = x => `${x.y} ${x.r===1?"1st":"2nd"}${x.og&&x.og!==x.t?` (${x.og})`:""}`;
 const teamPicks = t => M.order.map((o,k)=>({o,k})).filter(x=>x.k>=cur() && x.o.owner===t);
+/* who holds each player and future pick right now, after the trades in this mock */
+function holdings(){
+  const pl = {}, fu = {}; if(!TD) return {pl,fu};
+  for(const k in TD.pl) pl[k] = TD.pl[k].t; for(const k in TD.fu) fu[k] = TD.fu[k].t;
+  (M.trades||[]).forEach(x=>{ (x.pa||[]).forEach(p=>pl[p[0]]=x.b); (x.pb||[]).forEach(p=>pl[p[0]]=x.a); (x.xa||[]).forEach(k=>fu[k]=x.b); (x.xb||[]).forEach(k=>fu[k]=x.a); });
+  return {pl,fu};
+}
 function pickEquiv(v){ let best=1, d=1e9; for(let p=1;p<=60;p++){ const e=Math.abs(PV(p)-v); if(e<d){d=e;best=p;} } return best; }
 function openTrade(){
   if(M.view) return;
   const onClock = cur()<total() ? M.order[cur()].owner : null;
   const owners = [...new Set(M.order.slice(cur()).map(o=>o.owner))].sort();
   const a = M.team!=="ALL" ? (onClock && myTeams().includes(onClock) ? onClock : myTeams()[0]) : (onClock||owners[0]);
-  const b = owners.find(t=>t!==a) || owners[0];
-  T = {a, b, ga:new Set(), gb:new Set(), fa:new Set(), fb:new Set(), msg:""};
+  const b = owners.find(t=>t!==a) || Object.keys(GSR.NBA).sort().find(t=>t!==a);
+  T = {a, b, ga:new Set(), gb:new Set(), fa:new Set(), fb:new Set(), pa:new Set(), pb:new Set(), msg:""};
   $("#tradebox").hidden = false; renderTrade(); $("#tradebox").scrollIntoView({behavior:"smooth",block:"nearest"});
+  if(!TD) loadTradeData().then(()=>{ if(T) renderTrade(); });
 }
-function sideVal(side){
-  const g = side==="a"?T.ga:T.gb, f = side==="a"?T.fa:T.fb;
-  let v=0; g.forEach(k=>v+=PV(k+1)); f.forEach(n=>v+=FUT[n]); return v;
+const sideSet = (s,kind) => T[kind+s];
+function sideVal(s){
+  let v=0; sideSet(s,"g").forEach(k=>v+=PV(k+1)); if(TD){ sideSet(s,"f").forEach(k=>v+=TD.fu[k].v); sideSet(s,"p").forEach(k=>v+=TD.pl[k].v); } return v;
 }
+const sideSal = s => TD ? [...sideSet(s,"p")].reduce((x,k)=>x+TD.pl[k].sal,0) : 0;
 function renderTrade(){
-  const owners = [...new Set([...Object.keys(GSR.NBA)])].sort();
+  const keep = {}; $$("#tradebox .tlist").forEach(x=>keep[x.dataset.l]=x.scrollTop);
+  const owners = Object.keys(GSR.NBA).sort(), H = holdings(), e = GSR.esc;
+  const row = (s,kind,id,on,html,v) => `<label class="ck"><input type="checkbox" data-s="${s}" data-kind="${kind}" data-id="${e(id)}" ${on?"checked":""}><span>${html}</span><span class="v">${Math.round(v)}</span></label>`;
   const side = s => {
-    const t = T[s], g = s==="a"?T.ga:T.gb, f = s==="a"?T.fa:T.fb;
-    const lock = s==="a" && M.team!=="ALL";
+    const t = T[s], my = myTeams(), mineSide = s==="a" && M.team!=="ALL", opts = (mineSide?my:owners).filter(o=>o!==T[s==="a"?"b":"a"]);
     const picks = teamPicks(t);
-    return `<div class="tside"><div class="ctl"><label>${s==="a"?(lock?"You":"Team 1"):"Team 2"} send</label>
-      <select data-s="${s}" ${lock?"disabled":""}>${owners.filter(o=>o!==T[s==="a"?"b":"a"]).map(o=>`<option value="${o}" ${o===t?"selected":""}>${GSR.teamName(o)}</option>`).join("")}</select></div>
-      ${picks.length?picks.map(x=>`<label class="ck"><input type="checkbox" data-s="${s}" data-k="${x.k}" ${g.has(x.k)?"checked":""}> Pick ${x.o.pick}${x.o.orig!==t?` <span class="small">(via ${x.o.orig})</span>`:""}</label>`).join(""):`<div class="small" style="margin:6px 0">No picks left in this draft.</div>`}
-      ${Object.keys(FUT).map(n=>`<label class="ck"><input type="checkbox" data-s="${s}" data-f="${n}" ${f.has(n)?"checked":""}> ${n} <span class="small">(future)</span></label>`).join("")}
-      <div class="tval">Value sent: ${Math.round(sideVal(s))}</div></div>`;
+    const pl = TD ? Object.values(TD.pl).filter(p=>H.pl[p.id]===t).sort((x,y)=>y.sal-x.sal) : [];
+    const fu = TD ? Object.values(TD.fu).filter(x=>H.fu[x.id]===t).sort((x,y)=>x.r-y.r||x.y-y.y) : [];
+    const wait = `<div class="small" style="margin:6px 0">${TDfail?"Players and future picks did not load. Try a refresh.":"Loading players and future picks."}</div>`;
+    return `<div class="tside"><div class="ctl"><label for="tsel-${s}">${s==="a"?(mineSide?"You":"Team 1"):"Team 2"} send</label>
+      <select id="tsel-${s}" data-s="${s}" ${opts.length<2?"disabled":""}>${opts.map(o=>`<option value="${o}" ${o===t?"selected":""}>${GSR.teamName(o)}</option>`).join("")}</select></div>
+      <h4>2027 picks</h4>
+      ${picks.length?picks.map(x=>row(s,"g",x.k,sideSet(s,"g").has(x.k),`Pick ${x.o.pick}${x.o.orig!==t?` <span class="small">via ${x.o.orig}</span>`:""}`,PV(x.k+1))).join(""):`<div class="small" style="margin:6px 0">No picks left in this draft.</div>`}
+      <h4>Players</h4>
+      ${TD?`<div class="tlist" data-l="${s}p">${pl.map(p=>row(s,"p",p.id,sideSet(s,"p").has(p.id),`${e(p.n)} <span class="small">${e(p.p)}${p.a?", "+p.a:""}${p.two?" · two-way":" · "+money(p.sal)}${p.exp?" · deal is up in 2027":""}</span>`,p.v)).join("")||`<div class="small">No players left.</div>`}</div>`:wait}
+      <h4>Future picks</h4>
+      ${TD?`<div class="tlist" data-l="${s}f">${fu.map(x=>row(s,"f",x.id,sideSet(s,"f").has(x.id),`${x.y} ${x.r===1?"1st":"2nd"}${x.og&&x.og!==t?` <span class="small">via ${x.og}</span>`:""}${x.note?`<span class="small nt">${e(x.note)}</span>`:""}`,x.v)).join("")||`<div class="small">No future picks to send.</div>`}</div>`:wait}
+      <div class="tval">Value sent: ${Math.round(sideVal(s))}${sideSet(s,"p").size?` · Salary sent: ${money(sideSal(s))}`:""}</div></div>`;
   };
   const va = sideVal("a"), vb = sideVal("b"), tot = va+vb || 1;
   let verdict = "Pick what each side sends.";
-  if(va && vb){ const d = (vb-va)/Math.max(va,vb); verdict = Math.abs(d)<0.06 ? "Fair trade" : d>0 ? `${T.a} wins this trade by about ${Math.round(Math.abs(d)*100)}%` : `${T.b} wins this trade by about ${Math.round(Math.abs(d)*100)}%`; }
+  if(va && vb){ const d = (vb-va)/Math.max(va,vb); verdict = Math.abs(d)<0.06 ? "Fair trade." : d>0 ? `${T.a} wins this trade by about ${Math.round(Math.abs(d)*100)}%.` : `${T.b} wins this trade by about ${Math.round(Math.abs(d)*100)}%.`; }
   $("#tradebox").innerHTML = `<div class="row" style="justify-content:space-between"><h3 style="margin:0">Trade builder</h3><button class="ib" id="tclose" aria-label="Close trade builder">✕</button></div>
     <div class="tsides">${side("a")}${side("b")}</div>
     <div class="tbar"><span style="width:${va/tot*100}%;background:${(GSR.NBA[T.a]||[])[2]}"></span><span style="width:${vb/tot*100}%;background:${(GSR.NBA[T.b]||[])[2]}"></span></div>
-    <div class="row" style="justify-content:space-between"><div class="small">${verdict}. Values use a standard draft pick curve where No. 1 is 1000 and No. 30 is about 180.</div>
-    <button class="btn primary" id="tgo" ${(T.ga.size||T.gb.size)&&(va||vb)?"":"disabled"}>${M.team==="ALL"?"Make trade":"Propose trade"}</button></div>
-    ${T.msg?`<div class="tmsg ${T.ok?"ok":"no"}">${T.msg}</div>`:""}`;
+    <div class="row" style="justify-content:space-between"><div class="small" style="flex:1 1 260px"><b>${verdict}</b> No. 1 is worth 1000 and No. 30 about 180. Players count by how good they are, age and contract. Salary matching and cap rules are not checked here. <a href="../nba/trade-machine/">Trade machine</a>${TD?` · rosters as of ${new Date(TD.asof+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}`:""}</div>
+    <button class="btn primary" id="tgo" ${va||vb?"":"disabled"}>${M.team==="ALL"?"Make trade":"Propose trade"}</button></div>
+    ${T.msg?`<div class="tmsg ${T.ok?"ok":"no"}" role="status">${T.msg}</div>`:""}`;
+  $$("#tradebox .tlist").forEach(x=>{ if(keep[x.dataset.l]) x.scrollTop = keep[x.dataset.l]; });
   $("#tclose").onclick = ()=>{ $("#tradebox").hidden = true; T=null; };
-  $$("#tradebox select").forEach(s=>s.onchange=()=>{ T[s.dataset.s]=s.value; (s.dataset.s==="a"?T.ga:T.gb).clear(); (s.dataset.s==="a"?T.fa:T.fb).clear(); T.msg=""; renderTrade(); });
+  $$("#tradebox select").forEach(x=>x.onchange=()=>{ const s=x.dataset.s; T[s]=x.value; ["g","f","p"].forEach(k=>sideSet(s,k).clear()); keep[s+"p"]=keep[s+"f"]=0; $$("#tradebox .tlist").forEach(l=>{ if(l.dataset.l[0]===s) l.scrollTop=0; }); T.msg=""; renderTrade(); });
   $$("#tradebox input[type=checkbox]").forEach(c=>c.onchange=()=>{
-    const s=c.dataset.s, set = c.dataset.f ? (s==="a"?T.fa:T.fb) : (s==="a"?T.ga:T.gb), key = c.dataset.f || +c.dataset.k;
-    c.checked ? set.add(key) : set.delete(key); T.msg=""; renderTrade(); });
+    const d=c.dataset, set=sideSet(d.s,d.kind), key=d.kind==="g"?+d.id:d.id;
+    c.checked ? set.add(key) : set.delete(key); T.msg=""; renderTrade();
+    const again = $$("#tradebox input[type=checkbox]").find(x=>x.dataset.s===d.s&&x.dataset.kind===d.kind&&x.dataset.id===d.id); again && again.focus({preventScroll:true}); });
   $("#tgo").onclick = proposeTrade;
 }
 function proposeTrade(){
   const va = sideVal("a"), vb = sideVal("b");
   if(M.team!=="ALL" && vb > va*0.97){
     const need = vb - va*0.97;
-    T.ok=false; T.msg = `${GSR.teamName(T.b)} said no. They want about ${Math.round(need)} more in value, roughly a No. ${pickEquiv(need)} pick.`;
+    T.ok=false; T.msg = `${GSR.teamName(T.b)} said no. They want about ${Math.max(1,Math.round(need))} more in value, ${need>1000?"more than a No. 1 pick":`roughly a No. ${pickEquiv(need)} pick`}.`;
     renderTrade(); return;
   }
   T.ga.forEach(k=>M.order[k].owner=T.b); T.gb.forEach(k=>M.order[k].owner=T.a);
-  (M.trades ||= []).push({a:T.a, b:T.b, ga:[...T.ga].map(k=>k+1), gb:[...T.gb].map(k=>k+1), fa:[...T.fa], fb:[...T.fb], va:Math.round(va), vb:Math.round(vb)});
+  const pls = s=>[...sideSet(s,"p")].map(k=>[k,TD.pl[k].n]), fus = s=>[...sideSet(s,"f")];
+  (M.trades ||= []).push({a:T.a, b:T.b, ga:[...T.ga].map(k=>k+1), gb:[...T.gb].map(k=>k+1), fa:fus("a").map(k=>futLabel({...TD.fu[k],t:T.a})), fb:fus("b").map(k=>futLabel({...TD.fu[k],t:T.b})), xa:fus("a"), xb:fus("b"), pa:pls("a"), pb:pls("b"), va:Math.round(va), vb:Math.round(vb)});
   const done = `${GSR.teamName(T.a)} and ${GSR.teamName(T.b)} made a deal.`;
-  $("#tradebox").hidden = true; T=null; save(); render(); GSR.toast(done);
+  PENDING = null; $("#tradebox").hidden = true; T=null; save(); render(); GSR.toast(done);
   if(M.team!=="ALL" && cur()<total() && !isMine(cur())) runCpu(false);
 }
-const tradeTxt = tr => { const s = (picks,f)=>[...picks.map(n=>"No. "+n), ...f].join(" + ") || "nothing"; return `${tr.a} sends ${s(tr.ga,tr.fa)} to ${tr.b} for ${s(tr.gb,tr.fb)}`; };
+/* put everything in trade i back. A later trade that moved the same pick or player has to be undone first.
+   If a traded pick was already used, the draft goes back to that pick. */
+function undoTrade(i, btn){
+  const tr = M.trades[i]; if(!tr || M.view) return;
+  const keys = x => [...x.ga, ...x.gb].map(n=>"g"+n).concat(x.xa||[], x.xb||[], [...(x.pa||[]), ...(x.pb||[])].map(p=>"p"+p[0]));
+  const mine = new Set(keys(tr)), clash = M.trades.slice(i+1).find(x=>keys(x).some(k=>mine.has(k)));
+  if(clash){ GSR.toast(`Undo the later ${clash.a} and ${clash.b} trade first`); return; }
+  const used = [...tr.ga, ...tr.gb].map(n=>n-1).filter(k=>k<cur()), back = used.length ? Math.min(...used) : -1;
+  if(back>=0 && btn.dataset.sure!=="1"){ btn.dataset.sure="1"; btn.textContent=`Goes back to pick ${back+1}. Tap again`; setTimeout(()=>{ if(btn.isConnected){ btn.dataset.sure=""; btn.textContent="Undo trade"; } },4000); return; }
+  tr.ga.forEach(n=>{ if(M.order[n-1]) M.order[n-1].owner=tr.a; }); tr.gb.forEach(n=>{ if(M.order[n-1]) M.order[n-1].owner=tr.b; });
+  if(back>=0) M.picks = M.picks.slice(0,back);
+  M.trades.splice(i,1);
+  PENDING = null; $("#tradebox").hidden = true; T = null; save(); render(); GSR.toast("Trade undone");
+}
+const tradeTxt = tr => { const s = (picks,pl,f)=>[...picks.map(n=>"No. "+n), ...(pl||[]).map(p=>p[1]), ...(f||[])].join(" + ") || "nothing"; return `${tr.a} sends ${s(tr.ga,tr.pa,tr.fa)} to ${tr.b} for ${s(tr.gb,tr.pb,tr.fb)}`; };
 function renderTradeLog(){
   const tr = M.trades||[];
-  $("#tradelog").innerHTML = tr.length ? `<h3 style="font-size:20px;margin:4px 0 6px">Trades</h3>` + tr.map(t=>`<div class="tl">${tradeTxt(t)}</div>`).join("") : "";
+  $("#tradelog").innerHTML = tr.length ? `<h3 style="font-size:20px;margin:4px 0 6px">Trades</h3>` + tr.map((t,i)=>`<div class="tl"><div>${GSR.esc(tradeTxt(t))}</div>${M.view?"":`<button class="btn" data-ut="${i}">Undo trade</button>`}</div>`).join("") : "";
+  $$("#tradelog [data-ut]").forEach(b=>b.onclick=()=>undoTrade(+b.dataset.ut, b));
+}
+/* a team's roster after the trades in this mock */
+const nkey = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z]/g,"");
+function mockRoster(t){
+  const own = {}; (M.trades||[]).forEach(x=>{ (x.pa||[]).forEach(p=>own[nkey(p[1])]={t:x.b,n:p[1]}); (x.pb||[]).forEach(p=>own[nkey(p[1])]={t:x.a,n:p[1]}); });
+  if(!ROST) return [];
+  const all = {}; for(const a in ROST.teams) ROST.teams[a].forEach(r=>all[nkey(r.n)]={...r,from:a});
+  const base = (ROST.teams[t]||[]).filter(r=>!own[nkey(r.n)] || own[nkey(r.n)].t===t);
+  const have = new Set(base.map(r=>nkey(r.n)));
+  const add = Object.keys(own).filter(k=>own[k].t===t && !have.has(k)).map(k=>({...(all[k]||{n:own[k].n,h:"",p:"",a:null,g:0,m:0,pts:"-",reb:"-",ast:"-"}), added:1}));
+  return add.concat(base);
 }
 
 /* ---------- draft grades ---------- */
@@ -678,7 +754,7 @@ function renderGrades(){
   $("#gradesec").hidden = !fin; if(!fin) return;
   const G = gradeTeams();
   if(M.team!=="ALL") G.sort((a,b)=>(myTeams().includes(b.t))-(myTeams().includes(a.t)));
-  $("#gradenote").textContent = `Grades compare each pick to my board, adjusted for where it was made (a 5-spot reach at No. 3 hurts more than at No. 40). Landing a Tier S, A or B player helps, filling a team need adds a little${NEEDS?"":" when needs load"}, and trades count by pick value.`;
+  $("#gradenote").textContent = `Grades compare each pick to my board, adjusted for where it was made (a 5-spot reach at No. 3 hurts more than at No. 40). Landing a Tier S, A or B player helps, filling a team need adds a little${NEEDS?"":" when needs load"}, and trades count by the value of what was sent and received.`;
   $("#grades").innerHTML = G.map(x=>`<div class="gc ${x.t===M.team?"mine":""}"><div class="gh">${GSR.nbaChip(x.t)}<b>${GSR.teamName(x.t)}</b><span class="gl ${x.g[0]}">${x.g}</span></div>
     <ul>${x.rows.map(r=>`<li>${r.k+1}. ${GSR.esc(r.p.name)} <span class="small">${GSR.esc(r.p.pos||"")}${r.p.custom?"":" · my No. "+r.p.rank}</span></li>`).join("")}</ul>
     ${x.why.map(w=>`<p>${GSR.esc(w)}</p>`).join("")}</div>`).join("");
