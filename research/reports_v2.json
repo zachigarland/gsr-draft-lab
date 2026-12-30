@@ -1246,7 +1246,7 @@
   "extra": "He transferred to UConn from Duke."
  },
  "Juke Harris": {
-  "why": "Harris was a big scorer at Wake Forest last season, and HoopObsession still has him 20th. I'm at 164 because his first season at Tennessee has been rough. His shooting and his efficiency have both dropped, though he's been better against good teams than bad ones.",
+  "why": "Harris was a big scorer at Wake Forest last season, and HoopObsession still has him 20th. I'm at 165 because his first season at Tennessee has been rough. His shooting and his efficiency have both dropped, though he's been better against good teams than bad ones.",
   "role": "A scoring wing who needs to rebuild his stock, likely with another college season.",
   "str": "He scored at a high level in the ACC last season and can create his own shot at 6-7. He's been more productive against good opponents this year.",
   "weak": "He's been one of the least efficient wings on my board, and his free throws have slipped badly.",
@@ -1674,5 +1674,13 @@
   "weak": "He's been inefficient, and he rarely passes.",
   "improve": "Make shots. A 6-8 wing who shoots it has a clear NBA role, and his free-throw shooting says the touch is there.",
   "extra": "He early-enrolled at NC State and redshirted before transferring to Alabama. Philon singled him out for his shooting."
+ },
+ "Abdi Bashir Jr.": {
+  "why": "Bashir is one of the best three-point shooters in college basketball, and he does it at 6-7. NBA Draft Room has him 154th. I'm at 140 because size plus shooting is what I bet on. He's 23 and thin, and almost all his shots are threes, so he has to prove there's more to his game.",
+  "role": "A second-round or two-way shooting specialist who spaces the floor off the bench.",
+  "str": "He's one of the best shooters in the country on volume, with a quick release and range, and he's reliable at the line.",
+  "weak": "He's very thin, he rarely gets to the rim or the line, and he doesn't create for others. He's 23.",
+  "improve": "Add strength, attack closeouts and defend NBA wings.",
+  "extra": "He averaged 20.1 points at Monmouth and made the All-CAA First Team before transferring to Kansas State, where a foot injury ended his season in January. He's from Omaha and has a twin brother, Abdul, who also plays college basketball."
  }
 }

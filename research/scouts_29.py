@@ -154,5 +154,8 @@ FIX = {
  },
  "Brandon Benjamin": {
   "scouts": "No Ceilings' Corey Tulaba is intrigued by him as a versatile defender who can switch onto the perimeter. He went 10 for 10 for 25 points against UMass Lowell. The SPYDR draft model rates him as the second-best rebounder in the class for his position."
+ },
+ "Abdi Bashir Jr.": {
+  "scouts": "NBA Draft Room calls him an electric scorer who is wiry-thin but can light it up, and says he'll have to add a lot of strength to guard at the next level. Kansas State's coach called him the best shooter in America. An SI preseason piece said he'd have to show an NBA skill besides shooting."
  }
 }

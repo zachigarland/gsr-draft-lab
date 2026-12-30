@@ -1342,7 +1342,7 @@
   "swing": "Getting his efficiency back.",
   "why_comp": "Moute is the ceiling: a defensive forward who guards multiple spots. Adel is the likely outcome: a 6'7\" forward out of Louisville who played 18 NBA games. McGriff is the floor: a 6'7\" forward out of Oklahoma State who played three NBA games.",
   "outlets": "Tankathon 55, TPM 54, HoopObsession 20. Consensus 39.3.",
-  "why": "Harris was a big scorer at Wake Forest last season, and HoopObsession still has him 20th. I'm at 164 because his first season at Tennessee has been rough. His shooting and his efficiency have both dropped, though he's been better against good teams than bad ones.",
+  "why": "Harris was a big scorer at Wake Forest last season, and HoopObsession still has him 20th. I'm at 165 because his first season at Tennessee has been rough. His shooting and his efficiency have both dropped, though he's been better against good teams than bad ones.",
   "role": "A scoring wing who needs to rebuild his stock, likely with another college season.",
   "improve": "Get his shot back and find his role on a winning team.",
   "extra": "He averaged 21.4 points at Wake Forest last season and was a top-five player in the 2026 transfer portal.",
@@ -3884,5 +3884,23 @@
   "improve": "Add weight and show it over a full season.",
   "extra": "He's the son of former NBA All-Star Jermaine O'Neal.",
   "scouts": "@Scouting_Col called him a 3-and-D wing who fits SMU perfectly after he shot 37% from three last season."
+ },
+ "Abdi Bashir Jr.": {
+  "badges": [
+   "Shooter",
+   "Wing"
+  ],
+  "off": "High-volume shooter who lives behind the arc.",
+  "def": "Length, but he's thin and doesn't create events.",
+  "str": "He's one of the best shooters in the country on volume, with a quick release and range, and he's reliable at the line.",
+  "weak": "He's very thin, he rarely gets to the rim or the line, and he doesn't create for others. He's 23.",
+  "swing": "Strength and anything besides the catch-and-shoot three.",
+  "why_comp": "Robinson is the ceiling: a 6'7\" shooter who went undrafted out of Michigan in 2018 and became a Heat starter on his movement shooting. Merrill is the likely outcome: a shooting specialist from Utah State who went 60th in 2020 and earned rotation minutes in Cleveland. Magee is the floor: Wofford's record-setting shooter who went undrafted in 2019 and never stuck in the NBA.",
+  "outlets": "NDR 154. Consensus 154.",
+  "why": "Bashir is one of the best three-point shooters in college basketball, and he does it at 6-7. NBA Draft Room has him 154th. I'm at 140 because size plus shooting is what I bet on. He's 23 and thin, and almost all his shots are threes, so he has to prove there's more to his game.",
+  "role": "A second-round or two-way shooting specialist who spaces the floor off the bench.",
+  "improve": "Add strength, attack closeouts and defend NBA wings.",
+  "extra": "He averaged 20.1 points at Monmouth and made the All-CAA First Team before transferring to Kansas State, where a foot injury ended his season in January. He's from Omaha and has a twin brother, Abdul, who also plays college basketball.",
+  "scouts": "NBA Draft Room calls him an electric scorer who is wiry-thin but can light it up, and says he'll have to add a lot of strength to guard at the next level. Kansas State's coach called him the best shooter in America. An SI preseason piece said he'd have to show an NBA skill besides shooting."
  }
 }
