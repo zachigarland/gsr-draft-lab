@@ -43,7 +43,7 @@ FIX = {
   "why": "Taylor led the Big South in scoring at UNC Asheville before he transferred to Florida State. He's a 6-7, 20-year-old athlete who is starting to put it together, capped by 30 points against Syracuse. Owen Jury called him his top breakout candidate in the class, and the TPM consensus has him 87th. His three is still shaky, but his free throws say it can come, so I moved him into the top 100."
  },
  "Billy Richmond III": {
-  "scouts": "Finkelstein calls him an elite athlete and defender who's great in the open floor, and Kline loves his lob radius and cutting. Sweeney calls him one of the most athletic players in the class. Wasserman compares him to Andre Iguodala and says real three-point shooting could unlock his role. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 4.5%."
+  "scouts": "Finkelstein calls him an elite athlete and defender who's great in the open floor, and Kline loves his lob radius and cutting. Sweeney calls him one of the most athletic players in the class. Wasserman compares him to Andre Iguodala and says real three-point shooting could unlock his role. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 4.5%. WCEHoops ranks him near the top of all Division I wings in box impact and points to his passing, which has jumped since last season."
  },
  "Quentin Coleman": {
   "scouts": "CBS's Adam Finkelstein calls him a skilled, smart playmaker with defensive numbers to match, and says size is his only real question. ESPN's Jeremy Woo thinks he has the best shooting mechanics of the top group and projects him as a Derrick White-type guard. B/R's Jonathan Wasserman compares him to Tyrese Maxey and flags the 180-pound frame. Owen Jury calls him a potential No. 1 pick. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 4.6%. CBB Analytics has him among the top scorers in the country against ranked teams."
@@ -64,7 +64,7 @@ FIX = {
   "scouts": "@Scouting_Col says his frame is the biggest concern: he's skinny, gets bumped off his spots and could struggle on defense. @TVC_Scouting's preseason report listed him at 6-5 with a 6-8 wingspan and projected him as a late first-round pick. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 7.5%."
  },
  "Colben Landrew": {
-  "scouts": "Finkelstein calls him a strong, physical wing who broke out against Kansas after a slow start. Kline likes how simple and effective he is and points to the linebacker build of a former football player. Wasserman compares him to Tobias Harris. Woo and Sweeney both say the three decides how high he goes. On X, @Scouting_Col thinks his handle could carry him into the top five. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 7.8%."
+  "scouts": "Finkelstein calls him a strong, physical wing who broke out against Kansas after a slow start. Kline likes how simple and effective he is and points to the linebacker build of a former football player. Wasserman compares him to Tobias Harris. Woo and Sweeney both say the three decides how high he goes. On X, @Scouting_Col thinks his handle could carry him into the top five. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 7.8%. @mcfNBA says he's already made a killing as a play-finishing wing who rebounds and forces turnovers, and he'd confidently call him a top-10 pick if the shooting comes around."
  },
  "Austin Goosby": {
   "scouts": "Finkelstein sees an athletic guard with size and feel who isn't a polished shooter or creator yet and may not be NBA-ready. Woo calls him unselfish and versatile but says he's had trouble scoring. @DukeEchoes says he can finish with modest numbers and still look like the best player on the floor because he rarely wastes a dribble. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 8.3%."
@@ -73,7 +73,8 @@ FIX = {
   "scouts": "Wasserman likes a 7-footer with rim athleticism and shooting but flags a mixed start, maturity questions and a high turnover rate. Draft Day HQ had him eighth on its preseason board. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 41.6%."
  },
  "Jason Crowe Jr.": {
-  "scouts": "Woo calls him an elite shooter and a prolific scorer who projects as a bench scorer because of his defense and handle. Wasserman flags turnovers, shot selection, effort and defense. SI's Kevin Sweeney questions his efficiency and whether he lifts his teammates. He answered with 29 points against No. 1 Illinois. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 33.3%."
+  "scouts": "Woo calls him an elite shooter and a prolific scorer who projects as a bench scorer because of his defense and handle. Wasserman flags turnovers, shot selection, effort and defense. SI's Kevin Sweeney questions his efficiency and whether he lifts his teammates. He answered with 29 points against No. 1 Illinois. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 33.3%.",
+  "why": "Crowe is my biggest bet above the outlets, who have him in the 20s and 30s. An 18-year-old who already creates his own shot and shoots like this is rare, and he's one of the youngest players in the class. The concern is real, though. His efficiency drops hard against the best teams on Missouri's schedule. I'm betting on the age and the shot, but I moved him just outside my top 10 until his efficiency holds up."
  },
  "Adonis Ratliff": {
   "scouts": "Kline likes his shooting and his switchable help-side rim protection but wants more strength. Woo says scouts question his motor and consistency. Owen Jury is intrigued but still on the fence because a lot of his production came against weak competition. He's Theo Ratliff's son and scored 25 in his debut against Milwaukee. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 32.6%."
@@ -106,7 +107,7 @@ FIX = {
   "scouts": "Finkelstein calls him polarizing: a strong defender, competitor and decision-maker who isn't a pure point guard or a reliable shooter. Kline says he's the best point-of-attack defender in the draft. Wasserman compares him to Ayo Dosunmu. Owen Jury has questioned how much scoring to expect from him. CBB Analytics has him among the top scorers in the country against ranked teams."
  },
  "Tyran Stokes": {
-  "scouts": "Most outlets still have Stokes first. Finkelstein likes the long, powerful frame, the playmaking and the rebounding, but flags his finishing and turnovers. Woo worries about his free throws and his finishing in traffic. Wasserman compares him to Jalen Johnson. @WCEHoops points out that only four wings in college basketball rebound better than he does. CBB Analytics has him among the top scorers in the country against ranked teams."
+  "scouts": "Most outlets still have Stokes first. Finkelstein likes the long, powerful frame, the playmaking and the rebounding, but flags his finishing and turnovers. Woo worries about his free throws and his finishing in traffic. Wasserman compares him to Jalen Johnson. @WCEHoops points out that only four wings in college basketball rebound better than he does. CBB Analytics has him among the top scorers in the country against ranked teams. The SPYDR draft model rates him as the third-best rebounder in the class for his position."
  },
  "J.P. Estrella": {
   "scouts": "Wasserman has him 58th in his Dec. 22 mock: a 6-11 finisher with timing and touch around the rim, though his game is simple. @PAKA_FLOCKA calls him a good portal find for Michigan's two-big lineups. CBB Analytics has him among the top scorers in the country against ranked teams."
@@ -128,5 +129,30 @@ FIX = {
  },
  "Bryson Lucas": {
   "why": "Lucas was a Division II star at Cal U, and he's producing right away in Division I, especially on defense. He's out of eligibility after this season, so he'll be in the draft. His age and shooting keep him from moving higher, but he keeps filling the box score."
+ },
+ "Stefan Joksimovic": {
+  "why": "The outlets have Joksimovic between 3rd and 9th, and I have him 8th, at the end of Tier A. His shooting has been rough in his first real EuroLeague minutes, which is normal for a teenager in Europe's best league. The talent is real, and he can move up fast once the shot comes."
+ },
+ "Nasir Meyer": {
+  "why": "Meyer is a 6-7 sophomore who scores, rebounds and makes plays, and few wings his age fill the box score like this. Sam Vecenie has him 61st, and Owen Jury is far higher. I moved him into Tier B, right ahead of Braylon Mullins, because few wings his age do this much.",
+  "role": "A playmaking wing who fits in a rotation early and can grow into a starter."
+ },
+ "Davion Thompson": {
+  "why": "Thompson is already one of the best pure point guards in the class, and he's doing it a year early. ESPN has him 30th, and I'm a few spots lower. He's shooting it well and taking care of the ball. His size and his free-throw shooting keep him from moving higher."
+ },
+ "Sam Lewis": {
+  "why": "Lewis is a 6-7 wing who shoots it on volume, and B/R has him 44th. I'm at 40 and moved him into Tier D because wings with size who can shoot stay on boards. His efficiency drops against good teams, and he turns it over a lot for his role."
+ },
+ "David Mirkovic": {
+  "why": "Mirkovic averaged 13 and 8 for a Final Four team as a freshman, and that's most of why he's here. He missed the first month after foot surgery and an emergency appendectomy, and he's working his way back on limited minutes. The outlets have him between 15th and 31st. I'm at the back of that range until I see him back at full strength."
+ },
+ "Christian Gurdak": {
+  "why": "Gurdak is a productive Big Ten big who scores and rebounds. No outlet has him yet. His efficiency drops against good teams, and he doesn't pass much, so he's in the 60s for now."
+ },
+ "Ivan Juric": {
+  "scouts": "@Layup_Scouting has tracked the Croatian 7-footer since his freshman year, and @WCEHoops lists him among the 50 best rebounders in college basketball. The SPYDR draft model rates him as the best rebounder in the class for his position."
+ },
+ "Brandon Benjamin": {
+  "scouts": "No Ceilings' Corey Tulaba is intrigued by him as a versatile defender who can switch onto the perimeter. He went 10 for 10 for 25 points against UMass Lowell. The SPYDR draft model rates him as the second-best rebounder in the class for his position."
  }
 }
