@@ -4503,6 +4503,317 @@
  {
   "rank": 30,
   "tier": "B",
+  "name": "Malachi Moreno",
+  "team": "Kentucky",
+  "cls": "So",
+  "pos": "C",
+  "ht": "7'0.25\"",
+  "wt": "243",
+  "age": 20.7,
+  "espn": 16,
+  "cbs": 13,
+  "note": "Rising fast. Size, mobility, good hands, and improving ball skills. Defensive instincts and passing.",
+  "swing": "Needs a bigger role to prove the production.",
+  "boom": "Jakob Poeltl",
+  "proj": "Miles Plumlee",
+  "bust": "Alex Kirk",
+  "stats": "2025-26 (Fr.): 7.8 PPG, 6.3 RPG, 1.8 APG, 1.5 BPG, 58.2 FG%. Team leader in rebounds and blocks.",
+  "outlets": 9,
+  "consensus": 19.6,
+  "delta": -11.4,
+  "depth": "Starting C for Kentucky in every fan projection (A Sea of Blue, Kentucky On SI). Five: Zoom Diallo, Alex Wilkins, Milan Momcilovic, Ousmane N'Diaye/Mark Mitchell, Moreno.",
+  "prev": "2025-26 (Fr.): 7.8 PPG, 6.3 RPG, 1.8 APG, 1.5 BPG, 58.2 FG%. Team leader in rebounds and blocks.",
+  "outlook": "NBA Draft Room: rising fast with size, mobility, and quickly developing ball skills. A Sea of Blue: locked in at center.",
+  "src": [
+   "https://www.aseaofblue.com/178732/2026-27-kentucky-basketball-roster-starting-lineup-key-bench-players",
+   "https://www.si.com/college/kentucky/men-s-basketball/predicting-the-starting-five-for-kentucky-after-landing-milan-momcilovic",
+   "https://www.cbssports.com/college-basketball/news/kentucky-roster-breakdown-starting-lineup-2026-27-prediction-bench-rotation-outlook",
+   "https://en.wikipedia.org/wiki/Malachi_Moreno",
+   "tankathon.com/2027/mock_draft",
+   "hoopobsession.com/2027NBADraft.html"
+  ],
+  "ts": 0.623,
+  "usg": 16.4,
+  "bpm": 7.7,
+  "ho": 29,
+  "ws": "7'1.5\"",
+  "prev_rank": 28,
+  "fs": 9,
+  "early": "ESPN through Dec 30: 15.9 pts, 10.0 reb, 3.3 ast, 1.8 blk, 66.9 FG%, 0.0% from three (0-1), 69.4 TS% (13 GP, 29.5 min).",
+  "move": "Down 2 since Nov 18.",
+  "sl": {
+   "g": 13,
+   "pts": 15.9,
+   "reb": 10.0,
+   "ast": 3.3,
+   "blk": 1.8,
+   "stl": 1.0,
+   "fg": 66.9,
+   "ft": 69.0,
+   "tp": 0.0,
+   "lg": "NCAA"
+  },
+  "sv": 19,
+  "tpm": 15,
+  "ret": true,
+  "br": 20,
+  "tk": 15,
+  "ndr": 22,
+  "adv": {
+   "g": 13,
+   "mp": 29.5,
+   "gsc": 17.7,
+   "tov": 2.1,
+   "ts": 69.4,
+   "efg": 66.9,
+   "tpar": 0.8,
+   "ftr": 60.2,
+   "ato": 1.59,
+   "tpa": 1,
+   "tpm": 0,
+   "fta": 71,
+   "p36pts": 19.4,
+   "p36reb": 12.2,
+   "p36ast": 4.0,
+   "p36stl": 1.2,
+   "p36blk": 2.2,
+   "p36to": 2.5
+  },
+  "sw": {
+   "all": [
+    [
+     "Passing (ast per 36)",
+     90
+    ],
+    [
+     "Assist to turnover",
+     87
+    ],
+    [
+     "Rebounding (per 36)",
+     86
+    ],
+    [
+     "Scoring (pts per 36)",
+     78
+    ],
+    [
+     "True shooting %",
+     76
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     73
+    ],
+    [
+     "Blocks (per 36)",
+     62
+    ],
+    [
+     "Steals (per 36)",
+     56
+    ],
+    [
+     "Free throw %",
+     40
+    ],
+    [
+     "Turnovers (per 36)",
+     37
+    ],
+    [
+     "3-point volume (3PA rate)",
+     13
+    ]
+   ],
+   "grp": "bigs",
+   "n": 64,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     90
+    ],
+    [
+     "Assist to turnover",
+     87
+    ],
+    [
+     "Rebounding (per 36)",
+     86
+    ],
+    [
+     "Scoring (pts per 36)",
+     78
+    ]
+   ],
+   "weak": [
+    [
+     "3-point volume (3PA rate)",
+     13
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 31,
+  "tier": "B",
+  "name": "Mantas Juzenas",
+  "team": "Saint Mary's",
+  "cls": "So",
+  "pos": "SG",
+  "ht": "6'6\"",
+  "wt": "",
+  "age": 20.6,
+  "age_est": false,
+  "espn": null,
+  "cbs": null,
+  "note": "6-6 sophomore at Saint Mary's. A big scorer who rebounds and shoots it.",
+  "swing": "Creating against athletes.",
+  "boom": "Joe Harris",
+  "proj": "Corey Kispert",
+  "bust": "Jabari Brown",
+  "stats": "Sophomore. Stats above are his 2026-27 season.",
+  "outlets": 2,
+  "consensus": 101.5,
+  "delta": 19.5,
+  "depth": "Starter.",
+  "prev": "",
+  "outlook": "Added in the Dec 11 update from outlet boards.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/"
+  ],
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 30: 19.0 pts, 7.5 reb, 3.3 ast, 0.4 blk, 44.2 FG%, 39.0% from three (46-118), 61.9 TS% (16 GP, 35.8 min).",
+  "move": "New on the board since the Dec 6 board. Up 47 in the Dec 23 update.",
+  "sl": {
+   "g": 16,
+   "pts": 19.0,
+   "reb": 7.5,
+   "ast": 3.3,
+   "blk": 0.4,
+   "stl": 1.0,
+   "fg": 44.2,
+   "ft": 87.1,
+   "tp": 39.0,
+   "lg": "NCAA"
+  },
+  "sv": 51,
+  "tpm": 152,
+  "ret": true,
+  "adv": {
+   "g": 16,
+   "mp": 35.8,
+   "gsc": 15.4,
+   "tov": 2.1,
+   "ts": 61.9,
+   "efg": 55.3,
+   "tpar": 56.7,
+   "ftr": 40.9,
+   "ato": 1.61,
+   "tpa": 118,
+   "tpm": 46,
+   "fta": 85,
+   "p36pts": 19.1,
+   "p36reb": 7.6,
+   "p36ast": 3.3,
+   "p36stl": 1.0,
+   "p36blk": 0.4,
+   "p36to": 2.1
+  },
+  "sw": {
+   "all": [
+    [
+     "Rebounding (per 36)",
+     93
+    ],
+    [
+     "Free throw %",
+     84
+    ],
+    [
+     "3-point volume (3PA rate)",
+     81
+    ],
+    [
+     "True shooting %",
+     69
+    ],
+    [
+     "Turnovers (per 36)",
+     63
+    ],
+    [
+     "Blocks (per 36)",
+     61
+    ],
+    [
+     "3-point %",
+     60
+    ],
+    [
+     "Scoring (pts per 36)",
+     59
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     59
+    ],
+    [
+     "Assist to turnover",
+     26
+    ],
+    [
+     "Passing (ast per 36)",
+     23
+    ],
+    [
+     "Steals (per 36)",
+     16
+    ]
+   ],
+   "grp": "guards",
+   "n": 71,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     93
+    ],
+    [
+     "Free throw %",
+     84
+    ],
+    [
+     "3-point volume (3PA rate)",
+     81
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     16
+    ],
+    [
+     "Passing (ast per 36)",
+     23
+    ],
+    [
+     "Assist to turnover",
+     26
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 32,
+  "tier": "C",
   "name": "David Mirkovic",
   "team": "Illinois",
   "cls": "So",
@@ -4540,7 +4851,7 @@
   "prev_rank": 47,
   "fs": 22,
   "early": "ESPN through Dec 30: 10.6 pts, 3.6 reb, 3.2 ast, 0.2 blk, 53.8 FG%, 33.3% from three (6-18), 60.4 TS% (5 GP, 19.8 min).",
-  "move": "Up 17 since Nov 18. Up 24 since the Dec 6 board (was No. 47).",
+  "move": "Up 15 since Nov 18. Up 24 since the Dec 6 board (was No. 47).",
   "sl": {
    "g": 5,
    "pts": 10.6,
@@ -4668,8 +4979,8 @@
   }
  },
  {
-  "rank": 31,
-  "tier": "B",
+  "rank": 33,
+  "tier": "C",
   "name": "Brady Koehler",
   "team": "Notre Dame",
   "cls": "So",
@@ -4703,7 +5014,7 @@
   "prev_rank": 51,
   "fs": 29,
   "early": "ESPN through Dec 30: 14.7 pts, 7.1 reb, 2.4 ast, 1.5 blk, 45.5 FG%, 43.7% from three (31-71), 62.5 TS% (15 GP, 29.8 min).",
-  "move": "Up 20 since Nov 18.",
+  "move": "Up 18 since Nov 18.",
   "sl": {
    "g": 15,
    "pts": 14.7,
@@ -4817,162 +5128,7 @@
   }
  },
  {
-  "rank": 32,
-  "tier": "C",
-  "name": "Malachi Moreno",
-  "team": "Kentucky",
-  "cls": "So",
-  "pos": "C",
-  "ht": "7'0.25\"",
-  "wt": "243",
-  "age": 20.7,
-  "espn": 16,
-  "cbs": 13,
-  "note": "Rising fast. Size, mobility, good hands, and improving ball skills. Defensive instincts and passing.",
-  "swing": "Needs a bigger role to prove the production.",
-  "boom": "Jakob Poeltl",
-  "proj": "Miles Plumlee",
-  "bust": "Alex Kirk",
-  "stats": "2025-26 (Fr.): 7.8 PPG, 6.3 RPG, 1.8 APG, 1.5 BPG, 58.2 FG%. Team leader in rebounds and blocks.",
-  "outlets": 9,
-  "consensus": 19.6,
-  "delta": -11.4,
-  "depth": "Starting C for Kentucky in every fan projection (A Sea of Blue, Kentucky On SI). Five: Zoom Diallo, Alex Wilkins, Milan Momcilovic, Ousmane N'Diaye/Mark Mitchell, Moreno.",
-  "prev": "2025-26 (Fr.): 7.8 PPG, 6.3 RPG, 1.8 APG, 1.5 BPG, 58.2 FG%. Team leader in rebounds and blocks.",
-  "outlook": "NBA Draft Room: rising fast with size, mobility, and quickly developing ball skills. A Sea of Blue: locked in at center.",
-  "src": [
-   "https://www.aseaofblue.com/178732/2026-27-kentucky-basketball-roster-starting-lineup-key-bench-players",
-   "https://www.si.com/college/kentucky/men-s-basketball/predicting-the-starting-five-for-kentucky-after-landing-milan-momcilovic",
-   "https://www.cbssports.com/college-basketball/news/kentucky-roster-breakdown-starting-lineup-2026-27-prediction-bench-rotation-outlook",
-   "https://en.wikipedia.org/wiki/Malachi_Moreno",
-   "tankathon.com/2027/mock_draft",
-   "hoopobsession.com/2027NBADraft.html"
-  ],
-  "ts": 0.623,
-  "usg": 16.4,
-  "bpm": 7.7,
-  "ho": 29,
-  "ws": "7'1.5\"",
-  "prev_rank": 28,
-  "fs": 9,
-  "early": "ESPN through Dec 30: 15.9 pts, 10.0 reb, 3.3 ast, 1.8 blk, 66.9 FG%, 0.0% from three (0-1), 69.4 TS% (13 GP, 29.5 min).",
-  "move": "Down 4 since Nov 18.",
-  "sl": {
-   "g": 13,
-   "pts": 15.9,
-   "reb": 10.0,
-   "ast": 3.3,
-   "blk": 1.8,
-   "stl": 1.0,
-   "fg": 66.9,
-   "ft": 69.0,
-   "tp": 0.0,
-   "lg": "NCAA"
-  },
-  "sv": 19,
-  "tpm": 15,
-  "ret": true,
-  "br": 20,
-  "tk": 15,
-  "ndr": 22,
-  "adv": {
-   "g": 13,
-   "mp": 29.5,
-   "gsc": 17.7,
-   "tov": 2.1,
-   "ts": 69.4,
-   "efg": 66.9,
-   "tpar": 0.8,
-   "ftr": 60.2,
-   "ato": 1.59,
-   "tpa": 1,
-   "tpm": 0,
-   "fta": 71,
-   "p36pts": 19.4,
-   "p36reb": 12.2,
-   "p36ast": 4.0,
-   "p36stl": 1.2,
-   "p36blk": 2.2,
-   "p36to": 2.5
-  },
-  "sw": {
-   "all": [
-    [
-     "Passing (ast per 36)",
-     90
-    ],
-    [
-     "Assist to turnover",
-     87
-    ],
-    [
-     "Rebounding (per 36)",
-     86
-    ],
-    [
-     "Scoring (pts per 36)",
-     78
-    ],
-    [
-     "True shooting %",
-     76
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     73
-    ],
-    [
-     "Blocks (per 36)",
-     62
-    ],
-    [
-     "Steals (per 36)",
-     56
-    ],
-    [
-     "Free throw %",
-     40
-    ],
-    [
-     "Turnovers (per 36)",
-     37
-    ],
-    [
-     "3-point volume (3PA rate)",
-     13
-    ]
-   ],
-   "grp": "bigs",
-   "n": 64,
-   "str": [
-    [
-     "Passing (ast per 36)",
-     90
-    ],
-    [
-     "Assist to turnover",
-     87
-    ],
-    [
-     "Rebounding (per 36)",
-     86
-    ],
-    [
-     "Scoring (pts per 36)",
-     78
-    ]
-   ],
-   "weak": [
-    [
-     "3-point volume (3PA rate)",
-     13
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 33,
+  "rank": 34,
   "tier": "C",
   "name": "Jalen Haynes",
   "team": "Southern Illinois",
@@ -5126,162 +5282,6 @@
     ],
     [
      "Rebounding (per 36)",
-     26
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 34,
-  "tier": "C",
-  "name": "Mantas Juzenas",
-  "team": "Saint Mary's",
-  "cls": "So",
-  "pos": "SG",
-  "ht": "6'6\"",
-  "wt": "",
-  "age": 20.6,
-  "age_est": false,
-  "espn": null,
-  "cbs": null,
-  "note": "6-6 sophomore at Saint Mary's. A big scorer who rebounds and shoots it.",
-  "swing": "Creating against athletes.",
-  "boom": "Joe Harris",
-  "proj": "Corey Kispert",
-  "bust": "Jabari Brown",
-  "stats": "Sophomore. Stats above are his 2026-27 season.",
-  "outlets": 2,
-  "consensus": 101.5,
-  "delta": 19.5,
-  "depth": "Starter.",
-  "prev": "",
-  "outlook": "Added in the Dec 11 update from outlet boards.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/"
-  ],
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 30: 19.0 pts, 7.5 reb, 3.3 ast, 0.4 blk, 44.2 FG%, 39.0% from three (46-118), 61.9 TS% (16 GP, 35.8 min).",
-  "move": "New on the board since the Dec 6 board. Up 47 in the Dec 23 update.",
-  "sl": {
-   "g": 16,
-   "pts": 19.0,
-   "reb": 7.5,
-   "ast": 3.3,
-   "blk": 0.4,
-   "stl": 1.0,
-   "fg": 44.2,
-   "ft": 87.1,
-   "tp": 39.0,
-   "lg": "NCAA"
-  },
-  "sv": 51,
-  "tpm": 152,
-  "ret": true,
-  "adv": {
-   "g": 16,
-   "mp": 35.8,
-   "gsc": 15.4,
-   "tov": 2.1,
-   "ts": 61.9,
-   "efg": 55.3,
-   "tpar": 56.7,
-   "ftr": 40.9,
-   "ato": 1.61,
-   "tpa": 118,
-   "tpm": 46,
-   "fta": 85,
-   "p36pts": 19.1,
-   "p36reb": 7.6,
-   "p36ast": 3.3,
-   "p36stl": 1.0,
-   "p36blk": 0.4,
-   "p36to": 2.1
-  },
-  "sw": {
-   "all": [
-    [
-     "Rebounding (per 36)",
-     93
-    ],
-    [
-     "Free throw %",
-     84
-    ],
-    [
-     "3-point volume (3PA rate)",
-     81
-    ],
-    [
-     "True shooting %",
-     69
-    ],
-    [
-     "Turnovers (per 36)",
-     63
-    ],
-    [
-     "Blocks (per 36)",
-     61
-    ],
-    [
-     "3-point %",
-     60
-    ],
-    [
-     "Scoring (pts per 36)",
-     59
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     59
-    ],
-    [
-     "Assist to turnover",
-     26
-    ],
-    [
-     "Passing (ast per 36)",
-     23
-    ],
-    [
-     "Steals (per 36)",
-     16
-    ]
-   ],
-   "grp": "guards",
-   "n": 71,
-   "str": [
-    [
-     "Rebounding (per 36)",
-     93
-    ],
-    [
-     "Free throw %",
-     84
-    ],
-    [
-     "3-point volume (3PA rate)",
-     81
-    ]
-   ],
-   "weak": [
-    [
-     "Steals (per 36)",
-     16
-    ],
-    [
-     "Passing (ast per 36)",
-     23
-    ],
-    [
-     "Assist to turnover",
      26
     ]
    ],
