@@ -7415,6 +7415,171 @@
  {
   "rank": 49,
   "tier": "C",
+  "name": "Jeremy Fears Jr.",
+  "team": "Michigan State",
+  "cls": "Jr",
+  "pos": "PG",
+  "ht": "6'2\"",
+  "wt": "",
+  "age": 22.2,
+  "espn": 39,
+  "cbs": 28,
+  "note": "NPOY candidate and likely national assists leader.",
+  "swing": "Led the nation in assists last season and made AP second-team All-American. Translation audit still applies: shaky three and below-average finishing for a 6-2 guard.",
+  "boom": "Reggie Jackson",
+  "proj": "Jorge Gutierrez",
+  "bust": "Cassius Winston",
+  "stats": "2025-26 (R-So.): 15.2 PPG, 9.4 APG (No. 1 in the country), 2.4 RPG, 43.1 FG%, 32.1 3P%, 88.5 FT% in 32.4 mpg. AP second-team All-American, All-Big Ten first team, Wooden All-America team.",
+  "outlets": 8,
+  "consensus": 39.0,
+  "delta": -1.0,
+  "depth": "Returning starting PG and captain at Michigan State.",
+  "prev": "2025-26 (R-So.): 15.2 PPG, 9.4 APG (No. 1 in the country), 2.4 RPG, 43.1 FG%, 32.1 3P%, 88.5 FT% in 32.4 mpg. AP second-team All-American, All-Big Ten first team, Wooden All-America team.",
+  "outlook": "Fox Sports: could average a double-double if healthy. Your translation audit still applies: assist volume for a 6-2 below-average finisher is system-driven, and he made only 32% from three.",
+  "src": [
+   "https://msuspartans.com/sports/mens-basketball/roster/jeremy-fears-jr/17807",
+   "https://www.sports-reference.com/cbb/players/jeremy-fears-jr-1.html",
+   "tankathon.com/2027/mock_draft"
+  ],
+  "ts": 0.576,
+  "usg": 24.3,
+  "bpm": 11.6,
+  "ho": null,
+  "ws": "6'4\"",
+  "prev_rank": 76,
+  "fs": 28,
+  "early": "ESPN through Dec 30: 16.1 pts, 2.6 reb, 9.9 ast, 0.2 blk, 52.7 FG%, 40.5% from three (15-37), 69.8 TS% (14 GP, 29.6 min). 18, 11 ast, 7 reb in the win over No. 2 Duke.",
+  "move": "Up 27 since Nov 18.",
+  "sl": {
+   "g": 14,
+   "pts": 16.1,
+   "reb": 2.6,
+   "ast": 9.9,
+   "blk": 0.2,
+   "stl": 1.4,
+   "fg": 52.7,
+   "ft": 80.5,
+   "tp": 40.5,
+   "lg": "NCAA"
+  },
+  "age_est": false,
+  "sv": 26,
+  "tpm": 40,
+  "ret": true,
+  "br": 53,
+  "tk": 32,
+  "ndr": 58,
+  "adv": {
+   "g": 14,
+   "mp": 29.6,
+   "gsc": 18.2,
+   "tov": 2.3,
+   "ts": 69.8,
+   "efg": 59.5,
+   "tpar": 33.6,
+   "ftr": 107.3,
+   "ato": 4.34,
+   "tpa": 37,
+   "tpm": 15,
+   "fta": 118,
+   "p36pts": 19.7,
+   "p36reb": 3.1,
+   "p36ast": 12.1,
+   "p36stl": 1.7,
+   "p36blk": 0.3,
+   "p36to": 2.8
+  },
+  "sw": {
+   "all": [
+    [
+     "Passing (ast per 36)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Assist to turnover",
+     97
+    ],
+    [
+     "True shooting %",
+     91
+    ],
+    [
+     "3-point %",
+     74
+    ],
+    [
+     "Scoring (pts per 36)",
+     63
+    ],
+    [
+     "Blocks (per 36)",
+     51
+    ],
+    [
+     "Free throw %",
+     46
+    ],
+    [
+     "Steals (per 36)",
+     44
+    ],
+    [
+     "3-point volume (3PA rate)",
+     29
+    ],
+    [
+     "Turnovers (per 36)",
+     23
+    ],
+    [
+     "Rebounding (per 36)",
+     14
+    ]
+   ],
+   "grp": "guards",
+   "n": 71,
+   "str": [
+    [
+     "Passing (ast per 36)",
+     100
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     100
+    ],
+    [
+     "Assist to turnover",
+     97
+    ],
+    [
+     "True shooting %",
+     91
+    ]
+   ],
+   "weak": [
+    [
+     "Rebounding (per 36)",
+     14
+    ],
+    [
+     "Turnovers (per 36)",
+     23
+    ],
+    [
+     "3-point volume (3PA rate)",
+     29
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 50,
+  "tier": "C",
   "name": "Darius Ratliff",
   "team": "USC",
   "cls": "Fr",
@@ -7565,8 +7730,8 @@
   }
  },
  {
-  "rank": 50,
-  "tier": "C",
+  "rank": 51,
+  "tier": "D",
   "name": "Adonis Ratliff",
   "team": "USC",
   "cls": "Fr",
@@ -7600,7 +7765,7 @@
   "prev_rank": 70,
   "fs": 27,
   "early": "ESPN through Dec 30: 8.7 pts, 4.3 reb, 1.0 ast, 1.1 blk, 41.1 FG%, 35.1% from three (20-57), 57.1 TS% (15 GP, 18.1 min).",
-  "move": "Up 20 since Nov 18. Up 34 since the Dec 6 board (was No. 70).",
+  "move": "Up 19 since Nov 18. Up 34 since the Dec 6 board (was No. 70).",
   "sl": {
    "g": 15,
    "pts": 8.7,
@@ -7708,171 +7873,6 @@
     [
      "Rebounding (per 36)",
      27
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 51,
-  "tier": "D",
-  "name": "Jeremy Fears Jr.",
-  "team": "Michigan State",
-  "cls": "Jr",
-  "pos": "PG",
-  "ht": "6'2\"",
-  "wt": "",
-  "age": 22.2,
-  "espn": 39,
-  "cbs": 28,
-  "note": "NPOY candidate and likely national assists leader.",
-  "swing": "Led the nation in assists last season and made AP second-team All-American. Translation audit still applies: shaky three and below-average finishing for a 6-2 guard.",
-  "boom": "Reggie Jackson",
-  "proj": "Jorge Gutierrez",
-  "bust": "Cassius Winston",
-  "stats": "2025-26 (R-So.): 15.2 PPG, 9.4 APG (No. 1 in the country), 2.4 RPG, 43.1 FG%, 32.1 3P%, 88.5 FT% in 32.4 mpg. AP second-team All-American, All-Big Ten first team, Wooden All-America team.",
-  "outlets": 8,
-  "consensus": 39.0,
-  "delta": -1.0,
-  "depth": "Returning starting PG and captain at Michigan State.",
-  "prev": "2025-26 (R-So.): 15.2 PPG, 9.4 APG (No. 1 in the country), 2.4 RPG, 43.1 FG%, 32.1 3P%, 88.5 FT% in 32.4 mpg. AP second-team All-American, All-Big Ten first team, Wooden All-America team.",
-  "outlook": "Fox Sports: could average a double-double if healthy. Your translation audit still applies: assist volume for a 6-2 below-average finisher is system-driven, and he made only 32% from three.",
-  "src": [
-   "https://msuspartans.com/sports/mens-basketball/roster/jeremy-fears-jr/17807",
-   "https://www.sports-reference.com/cbb/players/jeremy-fears-jr-1.html",
-   "tankathon.com/2027/mock_draft"
-  ],
-  "ts": 0.576,
-  "usg": 24.3,
-  "bpm": 11.6,
-  "ho": null,
-  "ws": "6'4\"",
-  "prev_rank": 76,
-  "fs": 28,
-  "early": "ESPN through Dec 30: 16.1 pts, 2.6 reb, 9.9 ast, 0.2 blk, 52.7 FG%, 40.5% from three (15-37), 69.8 TS% (14 GP, 29.6 min). 18, 11 ast, 7 reb in the win over No. 2 Duke.",
-  "move": "Up 25 since Nov 18.",
-  "sl": {
-   "g": 14,
-   "pts": 16.1,
-   "reb": 2.6,
-   "ast": 9.9,
-   "blk": 0.2,
-   "stl": 1.4,
-   "fg": 52.7,
-   "ft": 80.5,
-   "tp": 40.5,
-   "lg": "NCAA"
-  },
-  "age_est": false,
-  "sv": 26,
-  "tpm": 40,
-  "ret": true,
-  "br": 53,
-  "tk": 32,
-  "ndr": 58,
-  "adv": {
-   "g": 14,
-   "mp": 29.6,
-   "gsc": 18.2,
-   "tov": 2.3,
-   "ts": 69.8,
-   "efg": 59.5,
-   "tpar": 33.6,
-   "ftr": 107.3,
-   "ato": 4.34,
-   "tpa": 37,
-   "tpm": 15,
-   "fta": 118,
-   "p36pts": 19.7,
-   "p36reb": 3.1,
-   "p36ast": 12.1,
-   "p36stl": 1.7,
-   "p36blk": 0.3,
-   "p36to": 2.8
-  },
-  "sw": {
-   "all": [
-    [
-     "Passing (ast per 36)",
-     100
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     100
-    ],
-    [
-     "Assist to turnover",
-     97
-    ],
-    [
-     "True shooting %",
-     91
-    ],
-    [
-     "3-point %",
-     74
-    ],
-    [
-     "Scoring (pts per 36)",
-     63
-    ],
-    [
-     "Blocks (per 36)",
-     51
-    ],
-    [
-     "Free throw %",
-     46
-    ],
-    [
-     "Steals (per 36)",
-     44
-    ],
-    [
-     "3-point volume (3PA rate)",
-     29
-    ],
-    [
-     "Turnovers (per 36)",
-     23
-    ],
-    [
-     "Rebounding (per 36)",
-     14
-    ]
-   ],
-   "grp": "guards",
-   "n": 71,
-   "str": [
-    [
-     "Passing (ast per 36)",
-     100
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     100
-    ],
-    [
-     "Assist to turnover",
-     97
-    ],
-    [
-     "True shooting %",
-     91
-    ]
-   ],
-   "weak": [
-    [
-     "Rebounding (per 36)",
-     14
-    ],
-    [
-     "Turnovers (per 36)",
-     23
-    ],
-    [
-     "3-point volume (3PA rate)",
-     29
     ]
    ],
    "small": false

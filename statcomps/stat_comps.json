@@ -3788,6 +3788,90 @@
    }
   ]
  },
+ "Jeremy Fears Jr.": {
+  "status": "ok",
+  "season": "2026-27",
+  "season_line": "16.1 pts, 2.6 reb, 9.9 ast, 70 TS%",
+  "games": 14,
+  "mpg": 29.6,
+  "comps": [
+   {
+    "name": "Tyler Kolek",
+    "college": "Marquette",
+    "season": 2023,
+    "ht": "6'2\"",
+    "age": 22.2,
+    "line": "12.9 pts, 4.1 reb, 7.5 ast, 58 TS%",
+    "pick": null,
+    "nba_g": 132,
+    "nba_ppg": 3.5,
+    "nba_mpg": 10.1,
+    "best_ppg": 4.6,
+    "tier": "Early career",
+    "sim": 64.0
+   },
+   {
+    "name": "Cassius Winston",
+    "college": "Michigan State",
+    "season": 2019,
+    "ht": "6'1\"",
+    "age": 21.3,
+    "line": "18.8 pts, 3.0 reb, 7.5 ast, 60 TS%",
+    "pick": 53,
+    "nba_g": 29,
+    "nba_ppg": 2.0,
+    "nba_mpg": 4.9,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 63.0
+   },
+   {
+    "name": "Yuri Collins",
+    "college": "Saint Louis",
+    "season": 2023,
+    "ht": "6'0\"",
+    "age": 22.3,
+    "line": "11.2 pts, 3.3 reb, 10.1 ast, 52 TS%",
+    "pick": null,
+    "nba_g": 2,
+    "nba_ppg": 1.0,
+    "nba_mpg": 8.0,
+    "best_ppg": null,
+    "tier": "Early career",
+    "sim": 59.0
+   },
+   {
+    "name": "Justin Robinson",
+    "college": "Virginia Tech",
+    "season": 2019,
+    "ht": "6'1\"",
+    "age": 21.7,
+    "line": "14.0 pts, 3.3 reb, 5.2 ast, 64 TS%",
+    "pick": null,
+    "nba_g": 43,
+    "nba_ppg": 2.6,
+    "nba_mpg": 10.2,
+    "best_ppg": null,
+    "tier": "Fringe",
+    "sim": 57.0
+   },
+   {
+    "name": "Jordan McLaughlin",
+    "college": "USC",
+    "season": 2018,
+    "ht": "6'0\"",
+    "age": 22.2,
+    "line": "12.8 pts, 3.7 reb, 7.8 ast, 57 TS%",
+    "pick": null,
+    "nba_g": 371,
+    "nba_ppg": 3.6,
+    "nba_mpg": 12.6,
+    "best_ppg": 5.0,
+    "tier": "Bench",
+    "sim": 55.0
+   }
+  ]
+ },
  "Darius Ratliff": {
   "status": "ok",
   "season": "2026-27",
@@ -3953,90 +4037,6 @@
     "best_ppg": 7.4,
     "tier": "Bench",
     "sim": 73.0
-   }
-  ]
- },
- "Jeremy Fears Jr.": {
-  "status": "ok",
-  "season": "2026-27",
-  "season_line": "16.1 pts, 2.6 reb, 9.9 ast, 70 TS%",
-  "games": 14,
-  "mpg": 29.6,
-  "comps": [
-   {
-    "name": "Tyler Kolek",
-    "college": "Marquette",
-    "season": 2023,
-    "ht": "6'2\"",
-    "age": 22.2,
-    "line": "12.9 pts, 4.1 reb, 7.5 ast, 58 TS%",
-    "pick": null,
-    "nba_g": 132,
-    "nba_ppg": 3.5,
-    "nba_mpg": 10.1,
-    "best_ppg": 4.6,
-    "tier": "Early career",
-    "sim": 64.0
-   },
-   {
-    "name": "Cassius Winston",
-    "college": "Michigan State",
-    "season": 2019,
-    "ht": "6'1\"",
-    "age": 21.3,
-    "line": "18.8 pts, 3.0 reb, 7.5 ast, 60 TS%",
-    "pick": 53,
-    "nba_g": 29,
-    "nba_ppg": 2.0,
-    "nba_mpg": 4.9,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 63.0
-   },
-   {
-    "name": "Yuri Collins",
-    "college": "Saint Louis",
-    "season": 2023,
-    "ht": "6'0\"",
-    "age": 22.3,
-    "line": "11.2 pts, 3.3 reb, 10.1 ast, 52 TS%",
-    "pick": null,
-    "nba_g": 2,
-    "nba_ppg": 1.0,
-    "nba_mpg": 8.0,
-    "best_ppg": null,
-    "tier": "Early career",
-    "sim": 59.0
-   },
-   {
-    "name": "Justin Robinson",
-    "college": "Virginia Tech",
-    "season": 2019,
-    "ht": "6'1\"",
-    "age": 21.7,
-    "line": "14.0 pts, 3.3 reb, 5.2 ast, 64 TS%",
-    "pick": null,
-    "nba_g": 43,
-    "nba_ppg": 2.6,
-    "nba_mpg": 10.2,
-    "best_ppg": null,
-    "tier": "Fringe",
-    "sim": 57.0
-   },
-   {
-    "name": "Jordan McLaughlin",
-    "college": "USC",
-    "season": 2018,
-    "ht": "6'0\"",
-    "age": 22.2,
-    "line": "12.8 pts, 3.7 reb, 7.8 ast, 57 TS%",
-    "pick": null,
-    "nba_g": 371,
-    "nba_ppg": 3.6,
-    "nba_mpg": 12.6,
-    "best_ppg": 5.0,
-    "tier": "Bench",
-    "sim": 55.0
    }
   ]
  },
