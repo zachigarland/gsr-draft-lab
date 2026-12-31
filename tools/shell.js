@@ -9,7 +9,7 @@
   const BASE = me ? me.src.replace(/tools\/shell\.js.*$/,"") : "/";
   const path = location.href.split(/[?#]/)[0];
   // First row: the three main sections, then the NBA section. Draft pages get a second row.
-  const MAIN = [["", "Scouting Report"], ["nba-gm/", "NBA GM"], ["cbb-gm/", "CBB GM"], ["nba/", "NBA"], ["home/", "Home"], ["about/", "About"]];
+  const MAIN = [["", "NBA Draft"], ["nba-gm/", "NBA GM"], ["cbb-gm/", "CBB GM"], ["nba/", "NBA"], ["home/", "Home"], ["about/", "About"]];
   if(CONFIG.substack) MAIN.push([CONFIG.substack, "Newsletter"]);
   const DRAFT = [["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["games/", "Games"], ["compare/", "Compare"], ["teams/", "Teams"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["request/", "Request"]];
   const NBAL = [["nba/", "NBA home"], ["nba/cap/", "Salary cap"], ["nba/contracts/", "Contracts"], ["nba/free-agents/", "Free agents"], ["nba/rumors/", "Rumors"], ["nba/trade-machine/", "Trade machine"], ["nba/scores/", "Scores"], ["nba/teams/", "Teams"], ["nba/players/", "Players"]];
@@ -55,7 +55,7 @@
     const ft = document.createElement("footer"); ft.className = "gsr-ft";
     ft.innerHTML = `<div class="gsr-in">
       <div><b>Gar's Front Office</b><p>NBA Draft scouting, front office games, and NBA salaries, stats and tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
-      <div><b>Scouting Report</b>${DRAFT.slice(0,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
+      <div><b>NBA Draft</b>${DRAFT.slice(0,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
       <div><b>NBA</b>${NBAL.map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
       <div><b>Site</b><a href="${BASE}nba-gm/">NBA GM</a><a href="${BASE}cbb-gm/">CBB GM</a><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}privacy/">Privacy</a><a href="${BASE}sitemap.xml">Sitemap</a></div>
       ${CONFIG.substack?`<form class="gsr-sub" action="${CONFIG.substack}/subscribe" method="get" target="_blank" rel="noopener"><label for="gsr-sub-e"><b>Newsletter</b><span>Board updates, prospect deep dives and new tools by email. Free.</span></label><div><input type="email" id="gsr-sub-e" name="email" required placeholder="you@email.com" autocomplete="email"><button type="submit">Subscribe</button></div></form>`:""}
