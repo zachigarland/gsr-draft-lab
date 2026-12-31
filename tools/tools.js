@@ -292,7 +292,10 @@ GSR.gfx = function(){ return GSR.gfxDark
   ? {bg:"#0E0E0E", fg:"#F2F2F3", sub:"#A3A6AB", soft:"#1A1A1C", line:"#2E2E33", foot:"#161618", footFg:"#A3A6AB", red:"#FF3B41"}
   : {bg:"#FFFFFF", fg:"#111111", sub:"#5F6368", soft:"#F5F5F6", line:"#DCDCE0", foot:"#F5F5F6", footFg:"#5F6368", red:"#D71920"}; };
 GSR.COND = "'GFO Cond', 'Barlow Condensed', 'Arial Narrow', sans-serif";
-GSR.loadGfxFonts = function(){ try{ return Promise.all(["italic 800 40px 'GFO Cond'","italic 700 20px 'GFO Cond'"].map(f=>document.fonts.load(f))).then(()=>document.fonts.ready); }catch(e){ return Promise.resolve(); } };
+GSR.loadGfxFonts = function(){ try{ return Promise.all(["italic 800 40px 'GFO Cond'","italic 700 20px 'GFO Cond'"].map(f=>document.fonts.load(f)).concat(GSR._logo.decode().catch(()=>{}))).then(()=>document.fonts.ready); }catch(e){ return Promise.resolve(); } };
+// site address printed on images. It follows whatever address the site is on, so a new domain shows up by itself.
+GSR.SITE = new URL(GSR.BASE, location.href).href.replace(/^https?:\/\//,"").replace(/\/$/,"");
+GSR._logo = new Image(); GSR._logo.src = GSR.BASE+"tools/gars-logo-1024.png";
 GSR.drawHeader = function(ctx, W, title, sub){
   ctx.fillStyle="#0E0E0E"; ctx.fillRect(0,0,W,120);
   ctx.fillStyle="#D71920"; ctx.fillRect(0,120,W,6);
@@ -300,8 +303,10 @@ GSR.drawHeader = function(ctx, W, title, sub){
   ctx.fillText(String(title).toUpperCase(), 40, 70);
   ctx.font="500 19px 'IBM Plex Mono', monospace"; ctx.fillStyle="#C8C9CC"; ctx.fillText(sub, 40, 102);
   ctx.textAlign="right"; ctx.font="italic 800 32px "+GSR.COND; ctx.fillStyle="#fff";
-  ctx.fillText("GAR'S SCOUTING REPORT", W-40, 62);
-  ctx.font="500 18px 'IBM Plex Mono', monospace"; ctx.fillStyle="#FF3B41"; ctx.fillText("@GarsFrontOffice", W-40, 92);
+  const lg = GSR._logo && GSR._logo.complete && GSR._logo.naturalWidth, rx = lg ? W-40-92 : W-40;
+  if(lg) ctx.drawImage(GSR._logo, W-40-80, 20, 80, 80);
+  ctx.fillText("GAR'S FRONT OFFICE", rx, 62);
+  ctx.font="500 18px 'IBM Plex Mono', monospace"; ctx.fillStyle="#FF3B41"; ctx.fillText("@GarsFrontOffice", rx, 92);
   ctx.textAlign="left";
 };
 GSR.drawFooter = function(ctx, W, H){
@@ -309,7 +314,8 @@ GSR.drawFooter = function(ctx, W, H){
   ctx.fillStyle=c.foot; ctx.fillRect(0,H-54,W,54);
   ctx.fillStyle=c.red; ctx.fillRect(0,H-54,W,3);
   ctx.fillStyle=c.footFg; ctx.font="500 17px 'IBM Plex Mono', monospace";
-  ctx.fillText("zachigarland.github.io/gsr-draft-lab", 40, H-21);
+  ctx.fillText(GSR.SITE, 40, H-21);
+  ctx.textAlign="right"; ctx.font="italic 700 22px "+GSR.COND; ctx.fillStyle=c.fg; ctx.fillText("RUN THE DRAFT. RUN THE TEAM.", W-40, H-19); ctx.textAlign="left";
 };
 GSR.roundRect = function(ctx,x,y,w,h,r){ r = 0; /* square corners, per the brand */ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); };
 })();

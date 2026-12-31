@@ -36,7 +36,7 @@
   function mount(){
     const hd = document.createElement("header"); hd.className = "gsr-hd";
     hd.innerHTML = `<div class="gsr-in">
-      <a class="gsr-logo" href="${BASE}home/"><img src="${BASE}tools/gars-logo.svg" alt="" width="42" height="42"><span class="gsr-wm"><b>Gar's Front Office</b><span>@GarsFrontOffice</span></span></a>
+      <a class="gsr-logo" href="${BASE}home/"><img src="${BASE}tools/gars-logo.svg" alt="" width="42" height="42"><span class="gsr-wm"><b>Gar's Front Office</b><span>Run the draft. Run the team.</span></span></a>
       <div class="gsr-search" role="search">
         <input type="search" id="gsr-q" placeholder="Search players, teams, pages" aria-label="Search players, teams and pages" autocomplete="off">
         <div class="gsr-res" id="gsr-res" role="listbox" hidden></div>
@@ -54,7 +54,7 @@
     const tb = hd.querySelector(".gsr-theme"); tb.onclick = () => setTheme(getTheme()==="dark" ? "light" : "dark"); setTheme(getTheme());
     const ft = document.createElement("footer"); ft.className = "gsr-ft";
     ft.innerHTML = `<div class="gsr-in">
-      <div><b>Gar's Front Office</b><p>NBA Draft scouting, front office games, and NBA salaries, stats and tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
+      <div><b>Gar's Front Office</b><p><b>Run the draft. Run the team.</b><br>Free 2027 NBA mock draft simulator, big board, GM games and NBA salary tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
       <div><b>NBA Draft</b>${DRAFT.slice(0,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
       <div><b>NBA</b>${NBAL.map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
       <div><b>Site</b><a href="${BASE}nba-gm/">NBA GM</a><a href="${BASE}cbb-gm/">CBB GM</a><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}privacy/">Privacy</a><a href="${BASE}sitemap.xml">Sitemap</a></div>

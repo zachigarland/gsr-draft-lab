@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2027 NBA Big Board Builder | Gar's Scouting Report</title>
+<title>2027 NBA Big Board Builder | Gar's Front Office</title>
 <meta name="description" content="Build your own 2027 NBA Draft big board. Start from Gar's board or consensus, drag to reorder, add tiers and your own sleepers, then share it or download an image.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/bigboard/">
-<meta property="og:title" content="2027 NBA Big Board Builder | Gar's Scouting Report">
+<meta property="og:title" content="2027 NBA Big Board Builder | Gar's Front Office">
 <meta property="og:description" content="Drag, tier and share your own 2027 big board. 212 prospects with stats.">
 <meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/og-board.png?v=20261231">
 <meta name="twitter:card" content="summary_large_image">
@@ -217,7 +217,7 @@ $("#img").onclick = async ()=>{
   const colW = (W-80-(cols-1)*20)/cols, H = 126+30+per*rowH+24+54;
   const c=document.createElement("canvas"); c.width=W; c.height=H; const g=c.getContext("2d");
   g.fillStyle="#fff"; g.fillRect(0,0,W,H);
-  GSR.drawHeader(g,W,S.title.toUpperCase().slice(0,40),"2027 NBA Draft · built at Gar's Scouting Report");
+  GSR.drawHeader(g,W,S.title.toUpperCase().slice(0,40),"2027 NBA Draft · built at Gar's Front Office");
   rows.forEach((row,k)=>{
     const col=Math.floor(k/per), rr=k%per, x=40+col*(colW+20), y=156+rr*rowH;
     if(row.t){ g.fillStyle="#0B2239"; g.fillRect(x,y,colW,rowH-6); g.fillStyle="#fff"; g.font=(cols===3?"22px":"28px")+" 'Bebas Neue', Impact"; g.fillText(row.t.toUpperCase().slice(0,30),x+12,y+(cols===3?24:35)); return; }

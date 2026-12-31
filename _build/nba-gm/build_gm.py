@@ -58,10 +58,10 @@ HEAD = """<!doctype html>
 <meta charset="utf-8">
 <script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>NBA GM | Gar's Front Office</title>
+<title>NBA GM: Free Game With Real Rosters and Cap Rules | Gar's Front Office</title>
 <meta name="description" content="Run an NBA team with real 2026-27 rosters and contracts, the salary cap, tax and both aprons, trades, free agency, a full season sim and a draft built on the Gar's Scouting Report 2027 big board.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/nba-gm/">
-<meta property="og:title" content="NBA GM | Gar's Front Office">
+<meta property="og:title" content="NBA GM: Free Game With Real Rosters and Cap Rules | Gar's Front Office">
 <meta property="og:description" content="Run any NBA team: real rosters, contracts, cap and aprons, trades, free agency and a draft on the Gar's Scouting Report big board.">
 <meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/tools/gars-logo-1024.png">
 <meta name="twitter:card" content="summary">

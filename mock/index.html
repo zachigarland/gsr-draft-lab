@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2027 NBA Mock Draft Simulator With Trades (Free)</title>
+<title>2027 NBA Mock Draft Simulator With Trades (Free) | Gar's Front Office</title>
 <meta name="description" content="Free 2027 NBA mock draft simulator with trades. Run the new lottery, pick for any team through two rounds, make deals and get a grade you can share.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/mock/">
 <meta property="og:title" content="2027 NBA Mock Draft Simulator With Trades (Free)">
@@ -857,7 +857,7 @@ function renderGrades(){
     const mine = G.find(x=>x.t===M.team);
     const t = mine ? `My 2027 mock: ${GSR.teamName(mine.t)} get ${/^[AF]/.test(mine.g)?"an":"a"} ${mine.g}.\n${mine.rows.map(r=>`${r.k+1}. ${r.p.name}`).join("\n")}\n${mine.why[0]}`
       : `2027 mock draft grades:\n` + G.slice().sort((a,b)=>b.score-a.score).slice(0,6).map(x=>`${x.t}: ${x.g}`).join("\n");
-    GSR.copy(t + `\n\nMock your own: https://zachigarland.github.io/gsr-draft-lab/mock/`, "Grades copied");
+    GSR.copy(t + `\n\nMock your own: ${new URL("./", location.href).href}`, "Grades copied");
   };
 }
 
