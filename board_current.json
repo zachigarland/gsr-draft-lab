@@ -7250,163 +7250,155 @@
  {
   "rank": 48,
   "tier": "C",
-  "name": "Toni Bryant",
-  "team": "Missouri",
-  "cls": "Fr",
-  "pos": "PF/C",
-  "ht": "6'10\"",
-  "wt": "215",
-  "age": 20.6,
+  "name": "Mercy Miller",
+  "team": "Houston",
+  "cls": "Jr",
+  "pos": "SG",
+  "ht": "6'4\"",
+  "wt": "200",
+  "age": 21.8,
   "age_est": false,
-  "espn": 37,
+  "espn": 55,
   "cbs": null,
-  "note": "6-10 freshman starter at Missouri. Blocks shots and finishes almost everything around the rim.",
-  "swing": "Rebounding. His numbers are low for his size.",
-  "boom": "Myles Turner",
-  "proj": "Daniel Gafford",
-  "bust": "Ekpe Udoh",
-  "stats": "Freshman. First college season.",
-  "outlets": 5,
-  "consensus": 35.8,
-  "delta": 3.8,
+  "note": "6-4 SG at Houston. A scorer who is shooting it well from three.",
+  "swing": "Whether the jump shot holds up at this volume.",
+  "boom": "Donte DiVincenzo",
+  "proj": "Allen Crabbe",
+  "bust": "Kendrick Nunn",
+  "stats": "Junior. Stats above are his 2026-27 season.",
+  "outlets": 3,
+  "consensus": 34.7,
+  "delta": -6.3,
   "depth": "Starter.",
-  "prev": "Freshman. First college season.",
-  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+  "prev": "",
+  "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
   "src": [
-   "https://www.espn.com/mens-college-basketball/player/_/id/5144572"
+   "https://www.espn.com/mens-college-basketball/"
   ],
   "ts": null,
   "usg": null,
   "bpm": null,
   "ho": null,
   "ws": "",
-  "prev_rank": 61,
-  "fs": 20,
-  "early": "ESPN through Dec 30: 10.6 pts, 4.4 reb, 1.1 ast, 2.2 blk, 64.4 FG%, 31.2% from three (10-32), 72.8 TS% (14 GP, 26.1 min).",
-  "move": "Up 13 since Nov 18. Up 34 since the Dec 6 board (was No. 61).",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 30: 14.9 pts, 4.4 reb, 2.6 ast, 0.2 blk, 52.6 FG%, 42.6% from three (23-54), 66.3 TS% (14 GP, 27.2 min).",
+  "move": "New on the board since the Dec 6 board. Down 5 in the Dec 24 update.",
   "sl": {
    "g": 14,
-   "pts": 10.6,
+   "pts": 14.9,
    "reb": 4.4,
-   "ast": 1.1,
-   "blk": 2.2,
-   "stl": 0.6,
-   "fg": 64.4,
-   "ft": 82.1,
-   "tp": 31.2,
+   "ast": 2.6,
+   "blk": 0.2,
+   "stl": 1.8,
+   "fg": 52.6,
+   "ft": 83.3,
+   "tp": 42.6,
    "lg": "NCAA"
   },
-  "sv": 23,
-  "tpm": 80,
+  "sv": 27,
+  "tpm": null,
   "ret": true,
-  "br": 27,
+  "br": 22,
   "adv": {
    "g": 14,
-   "mp": 26.1,
-   "gsc": 10.7,
-   "tov": 0.8,
-   "ts": 72.8,
-   "efg": 70.0,
-   "tpar": 35.6,
-   "ftr": 31.1,
-   "ato": 1.45,
-   "tpa": 32,
-   "tpm": 10,
-   "fta": 28,
-   "p36pts": 14.7,
-   "p36reb": 6.0,
-   "p36ast": 1.6,
-   "p36stl": 0.8,
-   "p36blk": 3.1,
-   "p36to": 1.1
+   "mp": 27.2,
+   "gsc": 13.2,
+   "tov": 1.6,
+   "ts": 66.3,
+   "efg": 61.3,
+   "tpar": 40.6,
+   "ftr": 40.6,
+   "ato": 1.64,
+   "tpa": 54,
+   "tpm": 23,
+   "fta": 54,
+   "p36pts": 19.7,
+   "p36reb": 5.9,
+   "p36ast": 3.4,
+   "p36stl": 2.4,
+   "p36blk": 0.3,
+   "p36to": 2.1
   },
   "sw": {
    "all": [
     [
-     "Turnovers (per 36)",
-     94
-    ],
-    [
      "True shooting %",
      87
-    ],
-    [
-     "Free throw %",
-     87
-    ],
-    [
-     "Blocks (per 36)",
-     83
-    ],
-    [
-     "Assist to turnover",
-     78
-    ],
-    [
-     "3-point volume (3PA rate)",
-     73
     ],
     [
      "3-point %",
-     35
-    ],
-    [
-     "Passing (ast per 36)",
-     33
-    ],
-    [
-     "Steals (per 36)",
-     25
-    ],
-    [
-     "Scoring (pts per 36)",
-     24
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     22
+     83
     ],
     [
      "Rebounding (per 36)",
-     2
-    ]
-   ],
-   "grp": "bigs",
-   "n": 64,
-   "str": [
+     79
+    ],
+    [
+     "Steals (per 36)",
+     77
+    ],
+    [
+     "Scoring (pts per 36)",
+     63
+    ],
     [
      "Turnovers (per 36)",
-     94
+     63
     ],
+    [
+     "Free throw %",
+     60
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     57
+    ],
+    [
+     "Blocks (per 36)",
+     51
+    ],
+    [
+     "3-point volume (3PA rate)",
+     50
+    ],
+    [
+     "Passing (ast per 36)",
+     27
+    ],
+    [
+     "Assist to turnover",
+     27
+    ]
+   ],
+   "grp": "guards",
+   "n": 71,
+   "str": [
     [
      "True shooting %",
      87
     ],
     [
-     "Free throw %",
-     87
+     "3-point %",
+     83
     ],
     [
-     "Blocks (per 36)",
-     83
+     "Rebounding (per 36)",
+     79
+    ],
+    [
+     "Steals (per 36)",
+     77
     ]
    ],
    "weak": [
     [
-     "Rebounding (per 36)",
-     2
+     "Assist to turnover",
+     27
     ],
     [
-     "Getting to the line (FTA rate)",
-     22
-    ],
-    [
-     "Scoring (pts per 36)",
-     24
-    ],
-    [
-     "Steals (per 36)",
-     25
+     "Passing (ast per 36)",
+     27
     ]
    ],
    "small": false
@@ -7743,155 +7735,163 @@
  {
   "rank": 51,
   "tier": "D",
-  "name": "Mercy Miller",
-  "team": "Houston",
-  "cls": "Jr",
-  "pos": "SG",
-  "ht": "6'4\"",
-  "wt": "200",
-  "age": 21.8,
+  "name": "Toni Bryant",
+  "team": "Missouri",
+  "cls": "Fr",
+  "pos": "PF/C",
+  "ht": "6'10\"",
+  "wt": "215",
+  "age": 20.6,
   "age_est": false,
-  "espn": 55,
+  "espn": 37,
   "cbs": null,
-  "note": "6-4 SG at Houston. A scorer who is shooting it well from three.",
-  "swing": "Whether the jump shot holds up at this volume.",
-  "boom": "Donte DiVincenzo",
-  "proj": "Allen Crabbe",
-  "bust": "Kendrick Nunn",
-  "stats": "Junior. Stats above are his 2026-27 season.",
-  "outlets": 3,
-  "consensus": 34.7,
-  "delta": -6.3,
+  "note": "6-10 freshman starter at Missouri. Blocks shots and finishes almost everything around the rim.",
+  "swing": "Rebounding. His numbers are low for his size.",
+  "boom": "Myles Turner",
+  "proj": "Daniel Gafford",
+  "bust": "Ekpe Udoh",
+  "stats": "Freshman. First college season.",
+  "outlets": 5,
+  "consensus": 35.8,
+  "delta": 3.8,
   "depth": "Starter.",
-  "prev": "",
-  "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
+  "prev": "Freshman. First college season.",
+  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
   "src": [
-   "https://www.espn.com/mens-college-basketball/"
+   "https://www.espn.com/mens-college-basketball/player/_/id/5144572"
   ],
   "ts": null,
   "usg": null,
   "bpm": null,
   "ho": null,
   "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 30: 14.9 pts, 4.4 reb, 2.6 ast, 0.2 blk, 52.6 FG%, 42.6% from three (23-54), 66.3 TS% (14 GP, 27.2 min).",
-  "move": "New on the board since the Dec 6 board. Down 5 in the Dec 24 update.",
+  "prev_rank": 61,
+  "fs": 20,
+  "early": "ESPN through Dec 30: 10.6 pts, 4.4 reb, 1.1 ast, 2.2 blk, 64.4 FG%, 31.2% from three (10-32), 72.8 TS% (14 GP, 26.1 min).",
+  "move": "Up 10 since Nov 18. Up 34 since the Dec 6 board (was No. 61).",
   "sl": {
    "g": 14,
-   "pts": 14.9,
+   "pts": 10.6,
    "reb": 4.4,
-   "ast": 2.6,
-   "blk": 0.2,
-   "stl": 1.8,
-   "fg": 52.6,
-   "ft": 83.3,
-   "tp": 42.6,
+   "ast": 1.1,
+   "blk": 2.2,
+   "stl": 0.6,
+   "fg": 64.4,
+   "ft": 82.1,
+   "tp": 31.2,
    "lg": "NCAA"
   },
-  "sv": 27,
-  "tpm": null,
+  "sv": 23,
+  "tpm": 80,
   "ret": true,
-  "br": 22,
+  "br": 27,
   "adv": {
    "g": 14,
-   "mp": 27.2,
-   "gsc": 13.2,
-   "tov": 1.6,
-   "ts": 66.3,
-   "efg": 61.3,
-   "tpar": 40.6,
-   "ftr": 40.6,
-   "ato": 1.64,
-   "tpa": 54,
-   "tpm": 23,
-   "fta": 54,
-   "p36pts": 19.7,
-   "p36reb": 5.9,
-   "p36ast": 3.4,
-   "p36stl": 2.4,
-   "p36blk": 0.3,
-   "p36to": 2.1
+   "mp": 26.1,
+   "gsc": 10.7,
+   "tov": 0.8,
+   "ts": 72.8,
+   "efg": 70.0,
+   "tpar": 35.6,
+   "ftr": 31.1,
+   "ato": 1.45,
+   "tpa": 32,
+   "tpm": 10,
+   "fta": 28,
+   "p36pts": 14.7,
+   "p36reb": 6.0,
+   "p36ast": 1.6,
+   "p36stl": 0.8,
+   "p36blk": 3.1,
+   "p36to": 1.1
   },
   "sw": {
    "all": [
     [
+     "Turnovers (per 36)",
+     94
+    ],
+    [
      "True shooting %",
      87
-    ],
-    [
-     "3-point %",
-     83
-    ],
-    [
-     "Rebounding (per 36)",
-     79
-    ],
-    [
-     "Steals (per 36)",
-     77
-    ],
-    [
-     "Scoring (pts per 36)",
-     63
-    ],
-    [
-     "Turnovers (per 36)",
-     63
     ],
     [
      "Free throw %",
-     60
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     57
+     87
     ],
     [
      "Blocks (per 36)",
-     51
-    ],
-    [
-     "3-point volume (3PA rate)",
-     50
-    ],
-    [
-     "Passing (ast per 36)",
-     27
+     83
     ],
     [
      "Assist to turnover",
-     27
+     78
+    ],
+    [
+     "3-point volume (3PA rate)",
+     73
+    ],
+    [
+     "3-point %",
+     35
+    ],
+    [
+     "Passing (ast per 36)",
+     33
+    ],
+    [
+     "Steals (per 36)",
+     25
+    ],
+    [
+     "Scoring (pts per 36)",
+     24
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     22
+    ],
+    [
+     "Rebounding (per 36)",
+     2
     ]
    ],
-   "grp": "guards",
-   "n": 71,
+   "grp": "bigs",
+   "n": 64,
    "str": [
+    [
+     "Turnovers (per 36)",
+     94
+    ],
     [
      "True shooting %",
      87
     ],
     [
-     "3-point %",
+     "Free throw %",
+     87
+    ],
+    [
+     "Blocks (per 36)",
      83
-    ],
-    [
-     "Rebounding (per 36)",
-     79
-    ],
-    [
-     "Steals (per 36)",
-     77
     ]
    ],
    "weak": [
     [
-     "Assist to turnover",
-     27
+     "Rebounding (per 36)",
+     2
     ],
     [
-     "Passing (ast per 36)",
-     27
+     "Getting to the line (FTA rate)",
+     22
+    ],
+    [
+     "Scoring (pts per 36)",
+     24
+    ],
+    [
+     "Steals (per 36)",
+     25
     ]
    ],
    "small": false
@@ -7899,158 +7899,6 @@
  },
  {
   "rank": 52,
-  "tier": "D",
-  "name": "Darius Ratliff",
-  "team": "USC",
-  "cls": "Fr",
-  "pos": "C",
-  "ht": "7'0\"",
-  "wt": "",
-  "age": 20.3,
-  "age_est": false,
-  "espn": null,
-  "cbs": null,
-  "note": "7-0 freshman at USC. A bench big who scores and rebounds a little.",
-  "swing": "Strength and rebounding.",
-  "boom": "DeAndre Jordan",
-  "proj": "Chet Holmgren",
-  "bust": "Dereck Lively II",
-  "stats": "Freshman. Stats above are his 2026-27 season.",
-  "outlets": 1,
-  "consensus": 103.0,
-  "delta": 8.0,
-  "depth": "Bench big.",
-  "prev": "",
-  "outlook": "Added in the Dec 11 update from outlet boards.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/"
-  ],
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 30: 6.7 pts, 4.5 reb, 0.9 ast, 1.7 blk, 50.0 FG%, 47.6% from three (10-21), 62.9 TS% (15 GP, 18.7 min).",
-  "move": "New on the board since the Dec 6 board.",
-  "sl": {
-   "g": 15,
-   "pts": 6.7,
-   "reb": 4.5,
-   "ast": 0.9,
-   "blk": 1.7,
-   "stl": 0.9,
-   "fg": 50.0,
-   "ft": 82.1,
-   "tp": 47.6,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": 103,
-  "ret": true,
-  "adv": {
-   "g": 15,
-   "mp": 18.7,
-   "gsc": 7.0,
-   "tov": 1.0,
-   "ts": 62.9,
-   "efg": 57.4,
-   "tpar": 30.9,
-   "ftr": 41.2,
-   "ato": 0.87,
-   "tpa": 21,
-   "tpm": 10,
-   "fta": 28,
-   "p36pts": 13.0,
-   "p36reb": 8.7,
-   "p36ast": 1.7,
-   "p36stl": 1.8,
-   "p36blk": 3.3,
-   "p36to": 1.9
-  },
-  "sw": {
-   "all": [
-    [
-     "3-point %",
-     97
-    ],
-    [
-     "Steals (per 36)",
-     87
-    ],
-    [
-     "Free throw %",
-     87
-    ],
-    [
-     "Blocks (per 36)",
-     86
-    ],
-    [
-     "Turnovers (per 36)",
-     67
-    ],
-    [
-     "3-point volume (3PA rate)",
-     65
-    ],
-    [
-     "True shooting %",
-     43
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     43
-    ],
-    [
-     "Passing (ast per 36)",
-     38
-    ],
-    [
-     "Assist to turnover",
-     38
-    ],
-    [
-     "Rebounding (per 36)",
-     33
-    ],
-    [
-     "Scoring (pts per 36)",
-     11
-    ]
-   ],
-   "grp": "bigs",
-   "n": 64,
-   "str": [
-    [
-     "3-point %",
-     97
-    ],
-    [
-     "Steals (per 36)",
-     87
-    ],
-    [
-     "Free throw %",
-     87
-    ],
-    [
-     "Blocks (per 36)",
-     86
-    ]
-   ],
-   "weak": [
-    [
-     "Scoring (pts per 36)",
-     11
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 53,
   "tier": "D",
   "name": "Pryce Sandfort",
   "team": "Nebraska",
@@ -8086,7 +7934,7 @@
   "prev_rank": 36,
   "fs": 21,
   "early": "ESPN through Dec 30: 18.2 pts, 4.8 reb, 2.8 ast, 0.4 blk, 45.1 FG%, 39.1% from three (50-128), 63.0 TS% (14 GP, 31.1 min).",
-  "move": "Down 17 since Nov 18. Up 2 since the Dec 6 board (was No. 36).",
+  "move": "Down 16 since Nov 18. Up 2 since the Dec 6 board (was No. 36).",
   "sl": {
    "g": 14,
    "pts": 18.2,
@@ -8214,7 +8062,7 @@
   }
  },
  {
-  "rank": 54,
+  "rank": 53,
   "tier": "D",
   "name": "Jake Hall",
   "team": "New Mexico",
@@ -8249,7 +8097,7 @@
   "prev_rank": 57,
   "fs": null,
   "early": "ESPN through Dec 30: 25.0 pts, 3.8 reb, 2.4 ast, 0.1 blk, 48.2 FG%, 35.8% from three (39-109), 64.5 TS% (14 GP, 31.6 min).",
-  "move": "Up 3 since Nov 18. Up 5 since the Dec 6 board (was No. 57).",
+  "move": "Up 4 since Nov 18. Up 5 since the Dec 6 board (was No. 57).",
   "sl": {
    "g": 14,
    "pts": 25.0,
@@ -8374,7 +8222,7 @@
   }
  },
  {
-  "rank": 55,
+  "rank": 54,
   "tier": "D",
   "name": "Larry Johnson",
   "team": "McNeese",
@@ -8530,7 +8378,7 @@
   }
  },
  {
-  "rank": 56,
+  "rank": 55,
   "tier": "D",
   "name": "Jasiah Jervis",
   "team": "Michigan State",
@@ -8693,7 +8541,7 @@
   }
  },
  {
-  "rank": 57,
+  "rank": 56,
   "tier": "D",
   "name": "Mohammad Habhab",
   "team": "Eastern Michigan",
@@ -8844,7 +8692,7 @@
   }
  },
  {
-  "rank": 58,
+  "rank": 57,
   "tier": "D",
   "name": "Najai Hines",
   "team": "UConn",
@@ -8881,7 +8729,7 @@
   "prev_rank": 52,
   "fs": null,
   "early": "ESPN through Dec 30: 11.6 pts, 6.3 reb, 1.2 ast, 1.9 blk, 67.9 FG%, no threes attempted, 73.3 TS% (13 GP, 24.4 min).",
-  "move": "Down 6 since Nov 18. Up 22 since the Dec 6 board (was No. 52).",
+  "move": "Down 5 since Nov 18. Up 22 since the Dec 6 board (was No. 52).",
   "sl": {
    "g": 13,
    "pts": 11.6,
@@ -8995,149 +8843,312 @@
   }
  },
  {
-  "rank": 59,
+  "rank": 58,
   "tier": "D",
-  "name": "Adonis Ratliff",
-  "team": "USC",
-  "cls": "Fr",
-  "pos": "PF/C",
-  "ht": "6'11\"",
+  "name": "William Berg",
+  "team": "Wichita State",
+  "cls": "Sr",
+  "pos": "C",
+  "ht": "7'2\"",
   "wt": "",
-  "age": 20.3,
+  "age": 24.1,
   "age_est": false,
-  "espn": 31,
+  "espn": 100,
   "cbs": null,
-  "note": "6-11 freshman starter at USC. Scores, rebounds and blocks shots in limited minutes and has hit threes. Vecenie wants to see him against good teams: he was quiet against Oregon, Utah State, South Carolina and Cal.",
-  "swing": "Minutes and rebounding. He plays limited minutes.",
-  "boom": "Wendell Carter Jr.",
-  "proj": "Quincy Miller",
-  "bust": "Diamond Stone",
-  "stats": "Freshman. First college season.",
-  "outlets": 4,
-  "consensus": 39.2,
-  "delta": -2.8,
+  "note": "7-2 senior at Wichita State. A big scorer and rebounder who doesn't pass much.",
+  "swing": "Mobility on defense.",
+  "boom": "Jay Huff",
+  "proj": "AJ Hammons",
+  "bust": "Vladislav Goldin",
+  "stats": "Senior. Stats above are his 2026-27 season.",
+  "outlets": 2,
+  "consensus": 91.0,
+  "delta": 47.0,
   "depth": "Starter.",
-  "prev": "Freshman. First college season.",
-  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
+  "prev": "",
+  "outlook": "Added in the Dec 11 update from Sam Vecenie's top 100.",
   "src": [
-   "https://www.espn.com/mens-college-basketball/player/_/id/5210968"
+   "https://www.espn.com/mens-college-basketball/"
   ],
   "ts": null,
   "usg": null,
   "bpm": null,
   "ho": null,
   "ws": "",
-  "prev_rank": 70,
-  "fs": 27,
-  "early": "ESPN through Dec 30: 8.7 pts, 4.3 reb, 1.0 ast, 1.1 blk, 41.1 FG%, 35.1% from three (20-57), 57.1 TS% (15 GP, 18.1 min).",
-  "move": "Up 11 since Nov 18. Up 34 since the Dec 6 board (was No. 70).",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 30: 17.7 pts, 12.2 reb, 0.8 ast, 1.6 blk, 62.1 FG%, 50.0% from three (6-12), 70.6 TS% (10 GP, 26.8 min).",
+  "move": "New on the board since the Dec 6 board. Down 1 in the Dec 22 update.",
   "sl": {
-   "g": 15,
-   "pts": 8.7,
-   "reb": 4.3,
-   "ast": 1.0,
-   "blk": 1.1,
-   "stl": 1.1,
-   "fg": 41.1,
-   "ft": 74.4,
-   "tp": 35.1,
+   "g": 10,
+   "pts": 17.7,
+   "reb": 12.2,
+   "ast": 0.8,
+   "blk": 1.6,
+   "stl": 0.5,
+   "fg": 62.1,
+   "ft": 84.3,
+   "tp": 50.0,
    "lg": "NCAA"
   },
-  "sv": null,
-  "tpm": 72,
-  "ret": true,
-  "ndr": 40,
+  "sv": 82,
+  "tpm": null,
+  "ret": false,
   "adv": {
-   "g": 15,
-   "mp": 18.1,
-   "gsc": 7.7,
-   "tov": 1.0,
-   "ts": 57.1,
-   "efg": 51.6,
-   "tpar": 60.0,
-   "ftr": 45.3,
-   "ato": 1.0,
-   "tpa": 57,
-   "tpm": 20,
-   "fta": 43,
-   "p36pts": 17.3,
-   "p36reb": 8.5,
-   "p36ast": 2.0,
-   "p36stl": 2.1,
-   "p36blk": 2.3,
-   "p36to": 2.0
+   "g": 10,
+   "mp": 26.8,
+   "gsc": 17.5,
+   "tov": 2.1,
+   "ts": 70.6,
+   "efg": 65.0,
+   "tpar": 11.7,
+   "ftr": 49.5,
+   "ato": 0.38,
+   "tpa": 12,
+   "tpm": 6,
+   "fta": 51,
+   "p36pts": 23.8,
+   "p36reb": 16.4,
+   "p36ast": 1.1,
+   "p36stl": 0.7,
+   "p36blk": 2.1,
+   "p36to": 2.8
   },
   "sw": {
    "all": [
     [
-     "3-point volume (3PA rate)",
-     97
-    ],
-    [
-     "Steals (per 36)",
-     95
-    ],
-    [
-     "Blocks (per 36)",
-     67
+     "Rebounding (per 36)",
+     100
     ],
     [
      "Free throw %",
-     67
-    ],
-    [
-     "3-point %",
-     65
-    ],
-    [
-     "Turnovers (per 36)",
-     57
+     97
     ],
     [
      "Scoring (pts per 36)",
-     52
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     52
-    ],
-    [
-     "Assist to turnover",
-     51
-    ],
-    [
-     "Passing (ast per 36)",
-     48
-    ],
-    [
-     "Rebounding (per 36)",
-     27
+     94
     ],
     [
      "True shooting %",
+     79
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     62
+    ],
+    [
+     "Blocks (per 36)",
+     59
+    ],
+    [
+     "3-point volume (3PA rate)",
+     37
+    ],
+    [
+     "Turnovers (per 36)",
+     22
+    ],
+    [
+     "Steals (per 36)",
      16
+    ],
+    [
+     "Passing (ast per 36)",
+     10
+    ],
+    [
+     "Assist to turnover",
+     6
     ]
    ],
    "grp": "bigs",
    "n": 64,
    "str": [
     [
-     "3-point volume (3PA rate)",
+     "Rebounding (per 36)",
+     100
+    ],
+    [
+     "Free throw %",
      97
     ],
     [
-     "Steals (per 36)",
-     95
+     "Scoring (pts per 36)",
+     94
+    ],
+    [
+     "True shooting %",
+     79
     ]
    ],
    "weak": [
     [
-     "True shooting %",
+     "Assist to turnover",
+     6
+    ],
+    [
+     "Passing (ast per 36)",
+     10
+    ],
+    [
+     "Steals (per 36)",
      16
     ],
     [
+     "Turnovers (per 36)",
+     22
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 59,
+  "tier": "D",
+  "name": "Darius Ratliff",
+  "team": "USC",
+  "cls": "Fr",
+  "pos": "C",
+  "ht": "7'0\"",
+  "wt": "",
+  "age": 20.3,
+  "age_est": false,
+  "espn": null,
+  "cbs": null,
+  "note": "7-0 freshman at USC. A bench big who scores and rebounds a little.",
+  "swing": "Strength and rebounding.",
+  "boom": "DeAndre Jordan",
+  "proj": "Chet Holmgren",
+  "bust": "Dereck Lively II",
+  "stats": "Freshman. Stats above are his 2026-27 season.",
+  "outlets": 1,
+  "consensus": 103.0,
+  "delta": 8.0,
+  "depth": "Bench big.",
+  "prev": "",
+  "outlook": "Added in the Dec 11 update from outlet boards.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/"
+  ],
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 30: 6.7 pts, 4.5 reb, 0.9 ast, 1.7 blk, 50.0 FG%, 47.6% from three (10-21), 62.9 TS% (15 GP, 18.7 min).",
+  "move": "New on the board since the Dec 6 board.",
+  "sl": {
+   "g": 15,
+   "pts": 6.7,
+   "reb": 4.5,
+   "ast": 0.9,
+   "blk": 1.7,
+   "stl": 0.9,
+   "fg": 50.0,
+   "ft": 82.1,
+   "tp": 47.6,
+   "lg": "NCAA"
+  },
+  "sv": null,
+  "tpm": 103,
+  "ret": true,
+  "adv": {
+   "g": 15,
+   "mp": 18.7,
+   "gsc": 7.0,
+   "tov": 1.0,
+   "ts": 62.9,
+   "efg": 57.4,
+   "tpar": 30.9,
+   "ftr": 41.2,
+   "ato": 0.87,
+   "tpa": 21,
+   "tpm": 10,
+   "fta": 28,
+   "p36pts": 13.0,
+   "p36reb": 8.7,
+   "p36ast": 1.7,
+   "p36stl": 1.8,
+   "p36blk": 3.3,
+   "p36to": 1.9
+  },
+  "sw": {
+   "all": [
+    [
+     "3-point %",
+     97
+    ],
+    [
+     "Steals (per 36)",
+     87
+    ],
+    [
+     "Free throw %",
+     87
+    ],
+    [
+     "Blocks (per 36)",
+     86
+    ],
+    [
+     "Turnovers (per 36)",
+     67
+    ],
+    [
+     "3-point volume (3PA rate)",
+     65
+    ],
+    [
+     "True shooting %",
+     43
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     43
+    ],
+    [
+     "Passing (ast per 36)",
+     38
+    ],
+    [
+     "Assist to turnover",
+     38
+    ],
+    [
      "Rebounding (per 36)",
-     27
+     33
+    ],
+    [
+     "Scoring (pts per 36)",
+     11
+    ]
+   ],
+   "grp": "bigs",
+   "n": 64,
+   "str": [
+    [
+     "3-point %",
+     97
+    ],
+    [
+     "Steals (per 36)",
+     87
+    ],
+    [
+     "Free throw %",
+     87
+    ],
+    [
+     "Blocks (per 36)",
+     86
+    ]
+   ],
+   "weak": [
+    [
+     "Scoring (pts per 36)",
+     11
     ]
    ],
    "small": false
@@ -9301,158 +9312,147 @@
  {
   "rank": 61,
   "tier": "F",
-  "name": "William Berg",
-  "team": "Wichita State",
-  "cls": "Sr",
-  "pos": "C",
-  "ht": "7'2\"",
+  "name": "Adonis Ratliff",
+  "team": "USC",
+  "cls": "Fr",
+  "pos": "PF/C",
+  "ht": "6'11\"",
   "wt": "",
-  "age": 24.1,
+  "age": 20.3,
   "age_est": false,
-  "espn": 100,
+  "espn": 31,
   "cbs": null,
-  "note": "7-2 senior at Wichita State. A big scorer and rebounder who doesn't pass much.",
-  "swing": "Mobility on defense.",
-  "boom": "Jay Huff",
-  "proj": "AJ Hammons",
-  "bust": "Vladislav Goldin",
-  "stats": "Senior. Stats above are his 2026-27 season.",
-  "outlets": 2,
-  "consensus": 91.0,
-  "delta": 47.0,
+  "note": "6-11 freshman starter at USC. Scores, rebounds and blocks shots in limited minutes and has hit threes. Vecenie wants to see him against good teams: he was quiet against Oregon, Utah State, South Carolina and Cal.",
+  "swing": "Minutes and rebounding. He plays limited minutes.",
+  "boom": "Wendell Carter Jr.",
+  "proj": "Quincy Miller",
+  "bust": "Diamond Stone",
+  "stats": "Freshman. First college season.",
+  "outlets": 4,
+  "consensus": 39.2,
+  "delta": -2.8,
   "depth": "Starter.",
-  "prev": "",
-  "outlook": "Added in the Dec 11 update from Sam Vecenie's top 100.",
+  "prev": "Freshman. First college season.",
+  "outlook": "Added in the Dec 6 update after a strong start. Not on outlet boards yet.",
   "src": [
-   "https://www.espn.com/mens-college-basketball/"
+   "https://www.espn.com/mens-college-basketball/player/_/id/5210968"
   ],
   "ts": null,
   "usg": null,
   "bpm": null,
   "ho": null,
   "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 30: 17.7 pts, 12.2 reb, 0.8 ast, 1.6 blk, 62.1 FG%, 50.0% from three (6-12), 70.6 TS% (10 GP, 26.8 min).",
-  "move": "New on the board since the Dec 6 board. Down 1 in the Dec 22 update.",
+  "prev_rank": 70,
+  "fs": 27,
+  "early": "ESPN through Dec 30: 8.7 pts, 4.3 reb, 1.0 ast, 1.1 blk, 41.1 FG%, 35.1% from three (20-57), 57.1 TS% (15 GP, 18.1 min).",
+  "move": "Up 9 since Nov 18. Up 34 since the Dec 6 board (was No. 70).",
   "sl": {
-   "g": 10,
-   "pts": 17.7,
-   "reb": 12.2,
-   "ast": 0.8,
-   "blk": 1.6,
-   "stl": 0.5,
-   "fg": 62.1,
-   "ft": 84.3,
-   "tp": 50.0,
+   "g": 15,
+   "pts": 8.7,
+   "reb": 4.3,
+   "ast": 1.0,
+   "blk": 1.1,
+   "stl": 1.1,
+   "fg": 41.1,
+   "ft": 74.4,
+   "tp": 35.1,
    "lg": "NCAA"
   },
-  "sv": 82,
-  "tpm": null,
-  "ret": false,
+  "sv": null,
+  "tpm": 72,
+  "ret": true,
+  "ndr": 40,
   "adv": {
-   "g": 10,
-   "mp": 26.8,
-   "gsc": 17.5,
-   "tov": 2.1,
-   "ts": 70.6,
-   "efg": 65.0,
-   "tpar": 11.7,
-   "ftr": 49.5,
-   "ato": 0.38,
-   "tpa": 12,
-   "tpm": 6,
-   "fta": 51,
-   "p36pts": 23.8,
-   "p36reb": 16.4,
-   "p36ast": 1.1,
-   "p36stl": 0.7,
-   "p36blk": 2.1,
-   "p36to": 2.8
+   "g": 15,
+   "mp": 18.1,
+   "gsc": 7.7,
+   "tov": 1.0,
+   "ts": 57.1,
+   "efg": 51.6,
+   "tpar": 60.0,
+   "ftr": 45.3,
+   "ato": 1.0,
+   "tpa": 57,
+   "tpm": 20,
+   "fta": 43,
+   "p36pts": 17.3,
+   "p36reb": 8.5,
+   "p36ast": 2.0,
+   "p36stl": 2.1,
+   "p36blk": 2.3,
+   "p36to": 2.0
   },
   "sw": {
    "all": [
     [
-     "Rebounding (per 36)",
-     100
-    ],
-    [
-     "Free throw %",
+     "3-point volume (3PA rate)",
      97
     ],
     [
-     "Scoring (pts per 36)",
-     94
-    ],
-    [
-     "True shooting %",
-     79
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     62
+     "Steals (per 36)",
+     95
     ],
     [
      "Blocks (per 36)",
-     59
+     67
     ],
     [
-     "3-point volume (3PA rate)",
-     37
+     "Free throw %",
+     67
+    ],
+    [
+     "3-point %",
+     65
     ],
     [
      "Turnovers (per 36)",
-     22
+     57
     ],
     [
-     "Steals (per 36)",
-     16
+     "Scoring (pts per 36)",
+     52
     ],
     [
-     "Passing (ast per 36)",
-     10
+     "Getting to the line (FTA rate)",
+     52
     ],
     [
      "Assist to turnover",
-     6
+     51
+    ],
+    [
+     "Passing (ast per 36)",
+     48
+    ],
+    [
+     "Rebounding (per 36)",
+     27
+    ],
+    [
+     "True shooting %",
+     16
     ]
    ],
    "grp": "bigs",
    "n": 64,
    "str": [
     [
-     "Rebounding (per 36)",
-     100
-    ],
-    [
-     "Free throw %",
+     "3-point volume (3PA rate)",
      97
     ],
     [
-     "Scoring (pts per 36)",
-     94
-    ],
-    [
-     "True shooting %",
-     79
+     "Steals (per 36)",
+     95
     ]
    ],
    "weak": [
     [
-     "Assist to turnover",
-     6
-    ],
-    [
-     "Passing (ast per 36)",
-     10
-    ],
-    [
-     "Steals (per 36)",
+     "True shooting %",
      16
     ],
     [
-     "Turnovers (per 36)",
-     22
+     "Rebounding (per 36)",
+     27
     ]
    ],
    "small": false
