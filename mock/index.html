@@ -149,6 +149,11 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
 .savebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}
 .savebar input{flex:1 1 220px}
 .r2{font-family:var(--display);font-size:24px;color:var(--navy);margin:14px 0 4px;border-top:3px solid var(--navy);padding-top:8px}
+.about{margin-top:44px;max-width:760px;line-height:1.55;font-size:15px}
+.about h2{font-size:27px;line-height:1.05;margin:0 0 12px}
+.about h3{font-size:18px;line-height:1.2;margin:20px 0 4px}
+.about p{margin:0 0 8px}.about ul{margin:0;padding-left:20px}.about li{margin:0 0 6px}
+.about a{text-decoration:underline;text-underline-offset:2px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2027 NBA Mock Draft Simulator", "description": "Build a 2027 NBA mock draft with the 3-2-1 lottery, traded picks, team needs, pick trades and draft grades.", "url": "https://zachigarland.github.io/gsr-draft-lab/mock/", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"}, "isPartOf": {"@type": "WebSite", "name": "Gar's Scouting Report", "url": "https://zachigarland.github.io/gsr-draft-lab/"}}</script>
 </head>
@@ -235,6 +240,27 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
     <div class="small" id="gradenote"></div>
     <div class="row" style="margin:10px 0"><button class="btn" id="gtxt">Copy grades for X</button></div>
     <div class="grades" id="grades"></div>
+  </section>
+  <section class="about" id="about">
+  <h2>What you can do in this mock draft simulator</h2>
+  <ul>
+    <li><b>Trade players and picks.</b> Offer players on current rosters, 2027 picks, and future firsts and seconds through 2033.</li>
+    <li><b>Undo any trade.</b> If a traded pick was already used, the draft goes back to that pick.</li>
+    <li><b>Follow the salary cap or turn it off.</b> With the rules on, trades are checked for salary matching, both aprons and hard caps.</li>
+    <li><b>Run the 3-2-1 lottery.</b> You can also draft by record or set your own order.</li>
+    <li><b>Draft for one team or all 30.</b> Go 16, 30 or 60 picks. The CPU can pick off my board, your board, the consensus or team need.</li>
+    <li><b>Share it.</b> Copy a link, download an image, and get a grade for every team.</li>
+  </ul>
+  <h3>Is this 2027 NBA mock draft simulator free?</h3>
+  <p>Yes, all of it. There is no account and no limit on how many mocks you run. Saved mocks stay in your browser.</p>
+  <h3>Can I trade players, or only picks?</h3>
+  <p>Both. A trade can include players, 2027 picks and future picks.</p>
+  <h3>How far out can I trade picks?</h3>
+  <p>Through the 2033 draft, first and second round. Picks with protections or swaps count for less in the trade value.</p>
+  <h3>Will CPU teams take any trade?</h3>
+  <p>No. They turn down offers that fall short on value.</p>
+  <h3>Who is in the player pool?</h3>
+  <p>The 212 prospects on my <a href="../">2027 big board</a>, each with a <a href="../players/">scouting report</a>. You can also add anyone who is missing.</p>
   </section>
   <div class="pagenote">Gar's Scouting Report · Draft order uses the 3-2-1 lottery rules and ESPN standings. Traded-pick rules as of <span id="ownasof"></span>. "Value" and "reach" compare the pick number to my board rank. Team needs come from ESPN player stats.</div>
 </div>

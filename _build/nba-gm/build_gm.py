@@ -210,5 +210,8 @@ doc, _n = _re.subn(r"<p>Player ratings \(0-99\) are derived from real 2025-26[^<
 assert _n == 1, "about ratings text"
 doc = doc.replace("<p>Player ratings started from 2025-26", """<p><b>Season and leagues (Dec. 19, 2026).</b> Each league has a name and a difficulty, and several can be saved in one browser. The season is 82 games in the real NBA format, the trade deadline is Feb. 4 and the sim stops for it, and prompts walk you from the deadline to the playoffs, the draft and free agency. Team strength comes from player overalls like 2K, and in 2026-27 each team also carries how far its real point differential (ESPN, Dec. 19) sits above or below what its ratings predict, for the share of that rotation still together. Trades follow the 2023 CBA salary rules, and CPU teams ask more for their three best players. Free agents can be signed all year with cap space, the mid-level exception or a minimum deal. Head coaches are the real 2026-27 coaches. The 2028 draft class comes from the Gar's Scouting Report 2028 board, 2029 and 2030 from NBA Draft Room's running mocks, and later classes are generated.</p>
     <p>Player ratings started from 2025-26""", 1)
+# plain text about the game under the start screen, so search engines and AI assistants can read it
+assert doc.count('<div id="root"></div>') == 1
+doc = doc.replace('<div id="root"></div>', '<div id="root"></div>\n' + (HERE / "about.html").read_text().rstrip("\n"), 1)
 Path(out_path).write_text(doc, encoding="utf-8")
 print("wrote", out_path, len(doc))
