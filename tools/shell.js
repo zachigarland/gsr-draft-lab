@@ -11,7 +11,7 @@
   // First row: the three main sections, then the NBA section. Draft pages get a second row.
   const MAIN = [["", "NBA Draft"], ["nba-gm/", "NBA GM"], ["cbb-gm/", "CBB GM"], ["nba/", "NBA"], ["home/", "Home"], ["about/", "About"]];
   if(CONFIG.substack) MAIN.push([CONFIG.substack, "Newsletter"]);
-  const DRAFT = [["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["games/", "Games"], ["compare/", "Compare"], ["teams/", "Teams"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["request/", "Request"]];
+  const DRAFT = [["mock/", "Mock Draft"], ["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["games/", "Games"], ["compare/", "Compare"], ["teams/", "Teams"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["request/", "Request"]];
   const NBAL = [["nba/", "NBA home"], ["nba/cap/", "Salary cap"], ["nba/contracts/", "Contracts"], ["nba/free-agents/", "Free agents"], ["nba/rumors/", "Rumors"], ["nba/trade-machine/", "Trade machine"], ["nba/scores/", "Scores"], ["nba/teams/", "Teams"], ["nba/players/", "Players"]];
   const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const slug = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
