@@ -1,5 +1,14 @@
 # Short, plain role lines for NBA comps, used in why_comp. Anyone not here gets a line built from his career length.
 ROLE = {
+"Day'Ron Sharpe": "a physical backup center who lives on the offensive glass",
+"Kelly Olynyk": "a skilled 7-footer who passes, handles and spaces the floor",
+"Moritz Wagner": "an energetic backup big who can stretch the floor",
+"Jalen Smith": "a 6'10\" backup big who blocks shots and has made threes",
+"Immanuel Quickley": "a 6'3\" scoring guard who shoots on volume and can run an offense",
+"Tyus Jones": "a smart, steady point guard who almost never turns it over",
+"Jock Landale": "a 6'11\" backup center who can step out and hit a three",
+"Shake Milton": "a long 6'5\" combo guard who can play on or off the ball",
+"Rodney Hood": "a smooth 6'8\" scoring wing who started for years",
 "Collin Sexton": "a strong scoring guard who gets downhill and shoots it well",
 "Tobias Harris": "a 6'8\" forward who scores from all three levels",
 "Brandon Knight": "a scoring guard who started early in his career",
