@@ -1454,7 +1454,7 @@
  },
  {
   "rank": 11,
-  "tier": "A",
+  "tier": "B",
   "name": "Amari Allen",
   "team": "Alabama",
   "cls": "So",
@@ -1632,7 +1632,7 @@
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
   "rank": 12,
-  "tier": "A",
+  "tier": "B",
   "ts": 0.578,
   "usg": 25.0,
   "bpm": 6.4,
@@ -1770,7 +1770,7 @@
  },
  {
   "rank": 13,
-  "tier": "A",
+  "tier": "B",
   "name": "Jason Crowe Jr.",
   "team": "Missouri",
   "cls": "Fr",
@@ -1934,7 +1934,7 @@
  },
  {
   "rank": 14,
-  "tier": "A",
+  "tier": "B",
   "name": "Billy Richmond III",
   "team": "Arkansas",
   "cls": "Jr",
@@ -2101,7 +2101,7 @@
  },
  {
   "rank": 15,
-  "tier": "A",
+  "tier": "B",
   "name": "Stefan Vaaks",
   "team": "Illinois",
   "cls": "So",
@@ -2267,7 +2267,7 @@
  },
  {
   "rank": 16,
-  "tier": "A",
+  "tier": "B",
   "espn": null,
   "cbs": null,
   "fs": null,
@@ -2590,7 +2590,7 @@
  },
  {
   "rank": 18,
-  "tier": "B",
+  "tier": "C",
   "name": "Colben Landrew",
   "team": "UConn",
   "cls": "Fr",
@@ -2754,7 +2754,7 @@
  },
  {
   "rank": 19,
-  "tier": "B",
+  "tier": "C",
   "name": "Luigi Suigo",
   "team": "Villanova",
   "cls": "Fr",
@@ -2913,7 +2913,7 @@
  },
  {
   "rank": 20,
-  "tier": "B",
+  "tier": "C",
   "name": "Braylon Mullins",
   "team": "UConn",
   "cls": "So",
@@ -3084,7 +3084,7 @@
  },
  {
   "rank": 21,
-  "tier": "B",
+  "tier": "C",
   "name": "Caleb Gaskins",
   "team": "Miami",
   "cls": "Fr",
@@ -3241,7 +3241,7 @@
  },
  {
   "rank": 22,
-  "tier": "B",
+  "tier": "C",
   "name": "Babatunde Oladotun",
   "team": "Maryland",
   "cls": "Fr",
@@ -3407,7 +3407,7 @@
  },
  {
   "rank": 23,
-  "tier": "B",
+  "tier": "C",
   "name": "Tim Ibukunoluwa",
   "team": "Siena",
   "cls": "Fr",
@@ -3572,7 +3572,7 @@
  },
  {
   "rank": 24,
-  "tier": "B",
+  "tier": "C",
   "name": "Matas Vokietaitis",
   "team": "Texas",
   "cls": "Jr",
@@ -3737,7 +3737,7 @@
  },
  {
   "rank": 25,
-  "tier": "B",
+  "tier": "C",
   "name": "Thomas Haugh",
   "team": "Florida",
   "cls": "Sr",
@@ -3886,7 +3886,7 @@
  },
  {
   "rank": 26,
-  "tier": "B",
+  "tier": "C",
   "name": "Michael Ruzic",
   "team": "LSU",
   "cls": "Fr",
@@ -4041,7 +4041,7 @@
  },
  {
   "rank": 27,
-  "tier": "B",
+  "tier": "C",
   "name": "Lincoln Williams",
   "team": "Illinois",
   "cls": "Fr",
@@ -4192,7 +4192,7 @@
  },
  {
   "rank": 28,
-  "tier": "B",
+  "tier": "C",
   "name": "Ethan Brown",
   "team": "Illinois",
   "cls": "Fr",
@@ -4374,7 +4374,7 @@
   "depth": "Starter at the 3/4 for Tom Izzo. Fears runs the offense, Scott is the defensive playmaker.",
   "outlook": "Michigan State on SI graded his Duke game A+ for shot-blocking.",
   "rank": 29,
-  "tier": "B",
+  "tier": "C",
   "prev_rank": 69,
   "espn": 14,
   "fs": 12,
@@ -4502,7 +4502,7 @@
  },
  {
   "rank": 30,
-  "tier": "B",
+  "tier": "C",
   "name": "Malachi Moreno",
   "team": "Kentucky",
   "cls": "So",
@@ -4657,7 +4657,7 @@
  },
  {
   "rank": 31,
-  "tier": "B",
+  "tier": "C",
   "name": "Mantas Juzenas",
   "team": "Saint Mary's",
   "cls": "So",
@@ -4813,7 +4813,7 @@
  },
  {
   "rank": 32,
-  "tier": "C",
+  "tier": "D",
   "name": "David Mirkovic",
   "team": "Illinois",
   "cls": "So",
@@ -4980,7 +4980,7 @@
  },
  {
   "rank": 33,
-  "tier": "C",
+  "tier": "D",
   "name": "Brady Koehler",
   "team": "Notre Dame",
   "cls": "So",
@@ -5129,7 +5129,7 @@
  },
  {
   "rank": 34,
-  "tier": "C",
+  "tier": "D",
   "name": "Jalen Haynes",
   "team": "Southern Illinois",
   "cls": "So",
@@ -5290,7 +5290,7 @@
  },
  {
   "rank": 35,
-  "tier": "C",
+  "tier": "D",
   "name": "Asim Djulovic",
   "team": "Butler",
   "cls": "Fr",
@@ -5446,7 +5446,7 @@
  },
  {
   "rank": 36,
-  "tier": "C",
+  "tier": "D",
   "name": "Christian Gibson",
   "team": "Utah Tech",
   "cls": "Fr",
@@ -5600,7 +5600,7 @@
  },
  {
   "rank": 37,
-  "tier": "C",
+  "tier": "D",
   "name": "Christian Gurdak",
   "team": "Rutgers",
   "cls": "So",
@@ -5756,7 +5756,7 @@
  },
  {
   "rank": 38,
-  "tier": "C",
+  "tier": "D",
   "name": "Braden Frager",
   "team": "Nebraska",
   "cls": "So",
@@ -5936,7 +5936,7 @@
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
   "rank": 39,
-  "tier": "C",
+  "tier": "D",
   "ts": 0.658,
   "usg": 19.2,
   "bpm": 6.5,
@@ -6072,7 +6072,7 @@
  },
  {
   "rank": 40,
-  "tier": "C",
+  "tier": "D",
   "name": "Matt Able",
   "team": "North Carolina",
   "cls": "So",
@@ -6236,7 +6236,7 @@
  },
  {
   "rank": 41,
-  "tier": "C",
+  "tier": "D",
   "name": "Tounde Yessoufou",
   "team": "St. John's",
   "cls": "So",
@@ -6396,7 +6396,7 @@
  },
  {
   "rank": 42,
-  "tier": "C",
+  "tier": "D",
   "name": "Hugo Yimga-Moukouri",
   "team": "Nanterre 92 (France)",
   "cls": "Intl",
@@ -6505,7 +6505,7 @@
   "proj": "Devonte' Graham",
   "bust": "Kendrick Nunn",
   "rank": 43,
-  "tier": "C",
+  "tier": "D",
   "age_est": false,
   "ndr": 34,
   "adv": {
@@ -6622,7 +6622,7 @@
  },
  {
   "rank": 44,
-  "tier": "C",
+  "tier": "D",
   "name": "Christian Collins",
   "team": "USC",
   "cls": "Fr",
@@ -6785,7 +6785,7 @@
  },
  {
   "rank": 45,
-  "tier": "C",
+  "tier": "D",
   "name": "Sam Lewis",
   "team": "Virginia",
   "cls": "Sr",
@@ -6992,7 +6992,7 @@
   "proj": "Wayne Ellington",
   "bust": "Tre Mann",
   "rank": 46,
-  "tier": "C",
+  "tier": "D",
   "age_est": true,
   "adv": {
    "g": 14,
@@ -7088,7 +7088,7 @@
  },
  {
   "rank": 47,
-  "tier": "C",
+  "tier": "D",
   "name": "Roman Domon",
   "team": "Murray State",
   "cls": "So",
@@ -7249,7 +7249,7 @@
  },
  {
   "rank": 48,
-  "tier": "C",
+  "tier": "D",
   "name": "Toni Bryant",
   "team": "Missouri",
   "cls": "Fr",
@@ -7414,7 +7414,7 @@
  },
  {
   "rank": 49,
-  "tier": "C",
+  "tier": "D",
   "name": "Jeremy Fears Jr.",
   "team": "Michigan State",
   "cls": "Jr",
@@ -7579,7 +7579,7 @@
  },
  {
   "rank": 50,
-  "tier": "C",
+  "tier": "D",
   "name": "Darius Ratliff",
   "team": "USC",
   "cls": "Fr",
@@ -7731,7 +7731,7 @@
  },
  {
   "rank": 51,
-  "tier": "D",
+  "tier": "E",
   "name": "Adonis Ratliff",
   "team": "USC",
   "cls": "Fr",
@@ -7880,7 +7880,7 @@
  },
  {
   "rank": 52,
-  "tier": "D",
+  "tier": "E",
   "name": "Pryce Sandfort",
   "team": "Nebraska",
   "cls": "Sr",
@@ -8044,7 +8044,7 @@
  },
  {
   "rank": 53,
-  "tier": "D",
+  "tier": "E",
   "name": "Jake Hall",
   "team": "New Mexico",
   "cls": "So",
@@ -8204,7 +8204,7 @@
  },
  {
   "rank": 54,
-  "tier": "D",
+  "tier": "E",
   "name": "Larry Johnson",
   "team": "McNeese",
   "cls": "So",
@@ -8360,7 +8360,7 @@
  },
  {
   "rank": 55,
-  "tier": "D",
+  "tier": "E",
   "name": "Tomislav Ivisic",
   "team": "Illinois",
   "cls": "Sr",
@@ -8523,7 +8523,7 @@
  },
  {
   "rank": 56,
-  "tier": "D",
+  "tier": "E",
   "name": "Jasiah Jervis",
   "team": "Michigan State",
   "cls": "Fr",
@@ -8686,7 +8686,7 @@
  },
  {
   "rank": 57,
-  "tier": "D",
+  "tier": "E",
   "name": "Mercy Miller",
   "team": "Houston",
   "cls": "Jr",
@@ -8843,7 +8843,7 @@
  },
  {
   "rank": 58,
-  "tier": "D",
+  "tier": "E",
   "name": "Mohammad Habhab",
   "team": "Eastern Michigan",
   "cls": "So",
@@ -8994,7 +8994,7 @@
  },
  {
   "rank": 59,
-  "tier": "D",
+  "tier": "E",
   "name": "Tyler Tanner",
   "team": "Vanderbilt",
   "cls": "Jr",
@@ -9149,7 +9149,7 @@
  },
  {
   "rank": 60,
-  "tier": "D",
+  "tier": "E",
   "name": "Najai Hines",
   "team": "UConn",
   "cls": "So",

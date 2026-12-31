@@ -14,7 +14,7 @@ b = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])[:
 try: last = json.load(open(W + 'og/last_top30.json'))
 except Exception: last = {}
 TC = {'S': '#B5172E', 'A': '#E2500A', 'B': '#1F5FA8', 'C': '#2E8B57', 'D': '#B07D2B', 'E': '#0F8B8D', 'F': '#0F8B8D', 'W': '#7B61C9'}
-TD = {'S': 'All-Star / starter', 'A': 'Rotational piece', 'B': 'Bench player', 'C': 'End of the roster', 'D': 'Drafted', 'E': 'G League', 'F': 'G League', 'W': 'Watchlist'}
+TD = {'S': 'All-Star / starter', 'A': 'Starter potential', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted', 'F': 'G League', 'W': 'Watchlist'}
 e = html.escape
 def team(t):
     c = TEAMS.get(t)

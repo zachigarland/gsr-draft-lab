@@ -15,7 +15,7 @@ b = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])[:
 try: last = json.load(open(W + 'og/last_bigboard.json'))
 except Exception: last = {}
 TC = {'S': '#D71920', 'A': '#111111', 'B': '#36373B', 'C': '#55575C', 'D': '#6E7177', 'E': '#8F9297', 'F': '#8F9297', 'W': '#B0B2B6'}
-TD = {'S': 'All-Star / starter', 'A': 'Rotational piece', 'B': 'Bench player', 'C': 'End of the roster', 'D': 'Drafted', 'E': 'G League', 'F': 'G League', 'W': 'Watchlist'}
+TD = {'S': 'All-Star / starter', 'A': 'Starter potential', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted', 'F': 'G League', 'W': 'Watchlist'}
 e = html.escape
 def short(t): return t.replace(' (Spain)', '').replace(' (France)', '').replace(' (Italy)', '').replace('South East Melbourne Phoenix', 'SE Melbourne')
 def mv(p):
