@@ -75,7 +75,8 @@ FIX = {
  },
  "Jason Crowe Jr.": {
   "scouts": "Woo calls him an elite shooter and a prolific scorer who projects as a bench scorer because of his defense and handle. Wasserman flags turnovers, shot selection, effort and defense. SI's Kevin Sweeney questions his efficiency and whether he lifts his teammates. He answered with 29 points against No. 1 Illinois. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 33.3%.",
-  "why": "Crowe is my biggest bet above the outlets, who have him in the 20s and 30s. An 18-year-old who already creates his own shot and shoots like this is rare, and he's one of the youngest players in the class. The concern is real, though. His efficiency drops hard against the best teams on Missouri's schedule. I'm betting on the age and the shot, but I moved him just outside my top 10 until his efficiency holds up."
+  "why": "Crowe is my biggest bet above the outlets, who have him in the 20s and 30s. An 18-year-old who already creates his own shot and shoots like this is rare, and he's one of the youngest players in the class. The concern is real, though. His efficiency drops hard against the best teams on Missouri's schedule. I'm betting on the age and the shot, but I moved him just outside my top 10 until his efficiency holds up.",
+  "swing": "Passing. If he becomes a real point guard, his ceiling goes way up."
  },
  "Adonis Ratliff": {
   "scouts": "Kline likes his shooting and his switchable help-side rim protection but wants more strength. Woo says scouts question his motor and consistency. Owen Jury is intrigued but still on the fence because a lot of his production came against weak competition. He's Theo Ratliff's son and scored 25 in his debut against Milwaukee. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 32.6%."
