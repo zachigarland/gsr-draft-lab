@@ -5,7 +5,7 @@
 <script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy | Gar's Front Office</title>
-<meta name="description" content="What Gar's Scouting Report and Gar's Front Office store, what they count and what they share. No accounts, no ad tracking.">
+<meta name="description" content="What Gar's Scouting Report and Gar's Front Office store, what they count and what they share. Optional free accounts, no ad tracking.">
 <link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/privacy/">
 <meta property="og:title" content="Privacy | Gar's Front Office">
 <meta property="og:description" content="What the site stores, what it counts and what it shares.">
@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../tools/tools.css?v=20261215c">
-<script src="../tools/shell.js?v=20261224a" defer></script>
+<script src="../tools/shell.js?v=20261231a" defer></script>
 <style>
 .prose{max-width:760px}
 .prose p,.prose li{font-size:16px;line-height:1.6}
@@ -27,10 +27,10 @@
 <div class="wrap">
 <main id="main" class="prose">
   <h1>Privacy</h1>
-  <p class="small">Last updated December 19, 2026. This covers Gar's Scouting Report and Gar's Front Office (NBA GM and the draft tools).</p>
+  <p class="small">Last updated December 31, 2026. This covers Gar's Scouting Report and Gar's Front Office (NBA GM and the draft tools).</p>
 
   <h2>The short version</h2>
-  <p>There are no accounts, no logins and no ad tracking. Your mocks, boards and GM saves stay in your own browser. If visit counting is turned on, it uses GoatCounter, which does not use cookies and does not track you across sites.</p>
+  <p>There is no ad tracking. Accounts are optional and free. Without one, your mocks, boards and GM saves stay in your own browser. With one, the saves you choose to keep in your account are stored so you can open them on any device. If visit counting is turned on, it uses GoatCounter, which does not use cookies and does not track you across sites.</p>
 
   <h2>What stays in your browser</h2>
   <p>The site saves a few things in your browser's local storage so they are there when you come back:</p>
@@ -41,6 +41,15 @@
     <li>NBA GM saved games</li>
   </ul>
   <p>None of this is sent to me or anyone else. Clearing your browser's site data deletes it. A share link you copy holds your mock inside the link itself, so whoever you send it to can see that mock.</p>
+
+  <h2>Accounts</h2>
+  <p>You can make a free account with an email and password. It is optional. Everything on the site works without one.</p>
+  <ul>
+    <li>What is stored: your email, a scrambled (hashed) version of your password, when you signed up and last signed in, and the saves you choose to put in your account (mock drafts, boards, NBA GM leagues and CBB GM games).</li>
+    <li>Where: <a href="https://supabase.com/privacy" rel="noopener">Supabase</a> hosts the accounts and saves on servers in the United States. Your browser keeps a sign-in token in local storage so you stay signed in.</li>
+    <li>Who can see your saves: only you. Each save is locked to your account. I don't sell or share your email, and I only email you about your account (confirming it or resetting your password).</li>
+    <li>Deleting: the account page has a button that deletes your account and every save in it right away.</li>
+  </ul>
 
   <h2>Visit counts</h2>
   <p>To see which pages people use, the site may count visits with <a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a>. It records the page, the referring site, the browser and screen size and a rough country. It sets no cookies and keeps no IP addresses. It is used only to see what is popular, never to identify anyone.</p>

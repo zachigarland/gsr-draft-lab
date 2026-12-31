@@ -21,7 +21,7 @@
 
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
-  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261215c"; document.head.appendChild(thc);
+  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261231a"; document.head.appendChild(thc);
   const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261226a"; document.head.appendChild(brc);
   if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
@@ -33,6 +33,7 @@
     : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>Dark';
   if(getTheme()==="dark") document.documentElement.dataset.theme="dark";
 
+  const signedIn = () => { try{ return !!localStorage.getItem("sb-migxykxxjsmltgbvusif-auth-token"); }catch(e){ return false; } };
   function mount(){
     const hd = document.createElement("header"); hd.className = "gsr-hd";
     hd.innerHTML = `<div class="gsr-in">
@@ -42,6 +43,7 @@
         <div class="gsr-res" id="gsr-res" role="listbox" hidden></div>
       </div>
       <button type="button" class="gsr-theme" aria-label="Dark mode" aria-pressed="false"></button>
+      <a class="gsr-acct" href="${BASE}account/">${signedIn()?"My saves":"Sign in"}</a>
       <nav class="gsr-nav gsr-main" aria-label="Site">${MAIN.map(([h,t],i)=>{ const ext=/^https?:/.test(h); return `<a class="${i<3?"m":""}" href="${ext?h:BASE+h}"${mainCurrent(h)?' aria-current="page"':''}${ext?' rel="noopener"':''}>${t}</a>`; }).join("")}</nav>
       ${onDraft?`<nav class="gsr-nav gsr-sub2" aria-label="Draft pages">${DRAFT.map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)?' aria-current="page"':''}>${t}</a>`).join("")}</nav>`:""}
     </div>`;

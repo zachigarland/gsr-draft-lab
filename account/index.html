@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your account | Gar's Front Office</title>
+<meta name="description" content="Sign in to Gar's Front Office to keep your mock drafts, big boards and NBA GM and CBB GM saves in your account and open them on any device. Free.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/tools.css?v=20261215c">
+<script src="../tools/shell.js?v=20261231a" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<style>
+.acct{max-width:760px}
+.acct p{font-size:16px;line-height:1.55}
+.acct .card{margin:14px 0;padding:16px 18px}
+.acct form{display:grid;gap:10px;max-width:380px}
+.acct label{display:grid;gap:4px;font-weight:600;font-size:14px}
+.acct input[type=email],.acct input[type=password],.acct input[type=text]{font:inherit;padding:9px 10px;border:1px solid var(--line,#cfd5dc);border-radius:6px;background:var(--card,#fff);color:inherit}
+.acct button{font:inherit;font-weight:600;padding:8px 14px;border-radius:6px;border:1px solid #0B2239;background:#0B2239;color:#fff;cursor:pointer}
+.acct button.ghost{background:transparent;color:inherit;border-color:var(--line,#cfd5dc)}
+.acct button.danger{background:transparent;color:#B42318;border-color:#B42318}
+.acct button:disabled{opacity:.55;cursor:default}
+.acct .tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.acct .tabs button{background:transparent;color:inherit;border-color:var(--line,#cfd5dc)}
+.acct .tabs button[aria-pressed=true]{background:#0B2239;color:#fff;border-color:#0B2239}
+.acct .msg{min-height:1.4em;font-size:14px}
+.acct .msg.err{color:#B42318}
+.acct .msg.ok{color:#067647}
+.acct h2{margin:6px 0 4px}
+.acct .row{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line,#e3e7ec);flex-wrap:wrap}
+.acct .row:first-of-type{border-top:0}
+.acct .row .nm{font-weight:600}
+.acct .row .sm{font-size:13px;opacity:.75}
+.acct .btns{display:flex;gap:6px;flex-wrap:wrap}
+.acct .local{background:var(--soft,#F3F5F8);border-radius:6px;padding:10px 12px;margin:8px 0}
+[data-theme=dark] .acct .local{background:#17191c}
+[data-theme=dark] .acct button{border-color:#5B8DEF;background:#1D3A66}
+</style>
+</head>
+<body>
+<div class="wrap">
+<main id="main" class="acct">
+  <h1>Your account</h1>
+  <p id="lede">Free account. Keep your mock drafts, big boards and NBA GM and CBB GM saves in one place and open them on any device.</p>
+
+  <div id="out" class="card" hidden>
+    <div class="tabs" role="group" aria-label="Account">
+      <button type="button" data-tab="in" aria-pressed="true">Sign in</button>
+      <button type="button" data-tab="up" aria-pressed="false">Create account</button>
+      <button type="button" data-tab="forgot" aria-pressed="false">Forgot password</button>
+    </div>
+    <form id="f-in">
+      <label>Email <input type="email" name="email" required autocomplete="email"></label>
+      <label>Password <input type="password" name="password" required autocomplete="current-password" minlength="8"></label>
+      <button type="submit">Sign in</button>
+    </form>
+    <form id="f-up" hidden>
+      <label>Email <input type="email" name="email" required autocomplete="email"></label>
+      <label>Password (8 characters or more) <input type="password" name="password" required autocomplete="new-password" minlength="8"></label>
+      <button type="submit">Create account</button>
+      <p class="small">I'll send a link to confirm your email. Your saves are private to you. See the <a href="../privacy/">privacy page</a>.</p>
+    </form>
+    <form id="f-forgot" hidden>
+      <label>Email <input type="email" name="email" required autocomplete="email"></label>
+      <button type="submit">Send reset link</button>
+    </form>
+    <p class="msg" id="msg-out" role="status"></p>
+  </div>
+
+  <div id="reset" class="card" hidden>
+    <h2>Set a new password</h2>
+    <form id="f-reset">
+      <label>New password (8 characters or more) <input type="password" name="password" required autocomplete="new-password" minlength="8"></label>
+      <button type="submit">Save password</button>
+    </form>
+    <p class="msg" id="msg-reset" role="status"></p>
+  </div>
+
+  <div id="in" hidden>
+    <div class="card">
+      <p style="margin:0">Signed in as <b id="who"></b></p>
+      <div class="btns" style="margin-top:10px"><button type="button" class="ghost" id="signout">Sign out</button></div>
+    </div>
+    <p class="msg" id="msg-in" role="status"></p>
+    <div id="kinds"></div>
+    <div class="card">
+      <h2>Delete account</h2>
+      <p class="small">Deletes your account and every save in it. Anything still in this browser stays here.</p>
+      <button type="button" class="danger" id="delacct">Delete my account</button>
+    </div>
+  </div>
+
+  <p id="loading">Loading…</p>
+</main>
+</div>
+<script>
+(function(){
+const SB_URL = "https://migxykxxjsmltgbvusif.supabase.co";
+const SB_KEY = "sb_publishable_BfQ4aTvlp6la7m_v6iiLgw_X6mQzImp";
+const HERE = location.origin + location.pathname;
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const when = t => { const d=new Date(t); return d.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})+" "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"}); };
+if(!window.supabase){ $("#loading").textContent = "Accounts couldn't load. Check your connection or turn off a blocker for this page, then reload."; return; }
+const sb = window.supabase.createClient(SB_URL, SB_KEY, {auth:{persistSession:true, detectSessionInUrl:true, flowType:"pkce"}});
+
+/* ---------- gzip helpers (big GM saves) ---------- */
+async function gz(str){ const cs=new Blob([str]).stream().pipeThrough(new CompressionStream("gzip")); const buf=new Uint8Array(await new Response(cs).arrayBuffer()); let bin=""; for(let i=0;i<buf.length;i+=32768) bin+=String.fromCharCode.apply(null,buf.subarray(i,i+32768)); return btoa(bin); }
+async function gunz(b64){ const bin=atob(b64); const buf=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) buf[i]=bin.charCodeAt(i); const ds=new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip")); return await new Response(ds).text(); }
+function idbOpen(name, store){ return new Promise((res,rej)=>{ const r=indexedDB.open(name,1); r.onupgradeneeded=()=>r.result.createObjectStore(store); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); }
+async function idbGet(name, store, k){ const db=await idbOpen(name,store); return new Promise((res,rej)=>{ const q=db.transaction(store).objectStore(store).get(k); q.onsuccess=()=>res(q.result); q.onerror=()=>rej(q.error); }); }
+async function idbPut(name, store, k, v){ const db=await idbOpen(name,store); return new Promise((res,rej)=>{ const t=db.transaction(store,"readwrite"); t.objectStore(store).put(v,k); t.oncomplete=()=>res(); t.onerror=()=>rej(t.error); }); }
+const lsGet = k => { try{ return localStorage.getItem(k); }catch(e){ return null; } };
+const lsSet = (k,v) => { try{ if(v==null) localStorage.removeItem(k); else localStorage.setItem(k,v); }catch(e){} };
+
+/* ---------- what each tool keeps in this browser, and how to put it back ---------- */
+const KINDS = {
+  mock: { title:"Mock drafts", page:"../mock/", open:"Open Mock Draft",
+    async local(){ const m=lsGet("gsrMock"); if(!m) return []; let n=0; try{ const o=JSON.parse(m); n=(o.picks||o.board||[]).length||0; }catch(e){}
+      return [{name:"Mock draft in this browser", sub:n?n+" picks":"", get:async()=>({gsrMock:m, gsrCustomOrder:lsGet("gsrCustomOrder"), gsrLottery:lsGet("gsrLottery")})}]; },
+    async restore(d){ lsSet("gsrMock",d.gsrMock); if(d.gsrCustomOrder!=null) lsSet("gsrCustomOrder",d.gsrCustomOrder); if(d.gsrLottery!=null) lsSet("gsrLottery",d.gsrLottery); },
+    warn:"This replaces the mock draft in this browser." },
+  board: { title:"Big boards (Board Builder)", page:"../bigboard/", open:"Open Board Builder",
+    async local(){ const b=lsGet("gsrBoard"); if(!b) return []; let n=0; try{ const o=JSON.parse(b); n=Array.isArray(o)?o.length:(o.order||o.ids||[]).length; }catch(e){}
+      return [{name:"Board in this browser", sub:n?n+" players":"", get:async()=>({gsrBoard:b})}]; },
+    async restore(d){ lsSet("gsrBoard",d.gsrBoard); },
+    warn:"This replaces the board in this browser." },
+  nbagm: { title:"NBA GM leagues", page:"../nba-gm/", open:"Open NBA GM",
+    async local(){ let idx=[]; try{ idx=JSON.parse(lsGet("gfo_nbagm_slots")||"[]"); }catch(e){}
+      return idx.map(s=>({name:s.name||"League", sub:[s.season,s.record,s.difficulty].filter(Boolean).join(" · "),
+        get:async()=>{ const st=await idbGet("gfo_nbagm","saves","slot:"+s.id); if(!st) throw new Error("That league isn't in this browser anymore."); return {meta:s, z:await gz(JSON.stringify(st))}; }})); },
+    async restore(d){ const st=JSON.parse(await gunz(d.z)); const id=d.meta&&d.meta.id || st.slotId || ("L"+Date.now().toString(36)); st.slotId=id;
+      await idbPut("gfo_nbagm","saves","slot:"+id, st); let idx=[]; try{ idx=JSON.parse(lsGet("gfo_nbagm_slots")||"[]"); }catch(e){}
+      lsSet("gfo_nbagm_slots", JSON.stringify([{...(d.meta||{}), id, updated:Date.now()}, ...idx.filter(x=>x.id!==id)])); },
+    warn:"If this league is already in this browser, the account copy replaces it." },
+  cbbgm: { title:"CBB GM games", page:"../cbb-gm/", open:"Open CBB GM",
+    async local(){ let s=null; try{ s=await idbGet("cbbgm","s","cbbgmSave3"); }catch(e){} if(!s) try{ s=lsGet("cbbgmSave3"); }catch(e){} if(!s) return [];
+      let name="CBB GM game in this browser", sub="";
+      try{ const j=JSON.parse(s.startsWith("gz:")?await gunz(s.slice(3)):s); const g=j.G, T=g.teams[g.user]; name=T.loc+" "+T.nick; sub=[(g.year-1)+"-"+String(g.year).slice(2), T.rec?T.rec.w+"-"+T.rec.l:""].filter(Boolean).join(" · "); }catch(e){}
+      return [{name, sub, get:async()=>({z:s})}]; },
+    async restore(d){ await idbPut("cbbgm","s","cbbgmSave3", d.z); },
+    warn:"This replaces the CBB GM game in this browser." }
+};
+
+/* ---------- auth screens ---------- */
+let USER = null, RECOVERY = false;
+function show(id){ ["#out","#in","#reset","#loading"].forEach(s=>$(s).hidden = s!==id); }
+function msg(el, text, kind){ const m=$(el); m.textContent=text||""; m.className="msg"+(kind?" "+kind:""); }
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed", x===b));
+  ["in","up","forgot"].forEach(t=>$("#f-"+t).hidden = t!==b.dataset.tab); msg("#msg-out","");
+});
+const busy = (form, on) => form.querySelectorAll("button,input").forEach(x=>x.disabled=on);
+const nice = e => { const m=(e&&e.message)||String(e); if(/invalid login/i.test(m)) return "That email and password don't match."; if(/not confirmed/i.test(m)) return "Confirm your email first. Check your inbox for the link."; if(/rate limit|too many/i.test(m)) return "Too many tries. Wait a few minutes and try again."; if(/already registered/i.test(m)) return "That email already has an account. Sign in instead."; return m; };
+
+$("#f-in").onsubmit = async e => { e.preventDefault(); const f=e.target; busy(f,true); msg("#msg-out","Signing in…");
+  const {error} = await sb.auth.signInWithPassword({email:f.email.value.trim(), password:f.password.value}); busy(f,false);
+  if(error) msg("#msg-out", nice(error), "err"); };
+$("#f-up").onsubmit = async e => { e.preventDefault(); const f=e.target; busy(f,true); msg("#msg-out","Creating your account…");
+  const {data, error} = await sb.auth.signUp({email:f.email.value.trim(), password:f.password.value, options:{emailRedirectTo:HERE}}); busy(f,false);
+  if(error) return msg("#msg-out", nice(error), "err");
+  if(data.user && data.user.identities && data.user.identities.length===0) return msg("#msg-out","That email already has an account. Sign in instead.","err");
+  msg("#msg-out","Check your email for a link to confirm your account. Then come back and sign in.","ok"); f.reset(); };
+$("#f-forgot").onsubmit = async e => { e.preventDefault(); const f=e.target; busy(f,true);
+  const {error} = await sb.auth.resetPasswordForEmail(f.email.value.trim(), {redirectTo:HERE}); busy(f,false);
+  msg("#msg-out", error ? nice(error) : "If that email has an account, a reset link is on its way.", error?"err":"ok"); };
+$("#f-reset").onsubmit = async e => { e.preventDefault(); const f=e.target; busy(f,true);
+  const {error} = await sb.auth.updateUser({password:f.password.value}); busy(f,false);
+  if(error) return msg("#msg-reset", nice(error), "err"); RECOVERY=false; msg("#msg-in","Password saved.","ok"); render(); };
+$("#signout").onclick = async () => { await sb.auth.signOut(); };
+$("#delacct").onclick = async () => {
+  if(!confirm("Delete your account and every save in it? This can't be undone.")) return;
+  const {error} = await sb.rpc("delete_my_account"); if(error) return msg("#msg-in","Couldn't delete the account: "+nice(error),"err");
+  await sb.auth.signOut(); msg("#msg-out","Your account and saves are deleted.","ok"); };
+
+/* ---------- saves ---------- */
+async function listSaves(){ const {data, error} = await sb.from("saves").select("id,kind,name,size_bytes,updated_at").order("updated_at",{ascending:false}); if(error) throw error; return data; }
+async function render(){
+  if(RECOVERY){ show("#reset"); return; }
+  if(!USER){ show("#out"); $("#lede").hidden=false; return; }
+  show("#in"); $("#who").textContent = USER.email;
+  const box = $("#kinds"); box.innerHTML = '<p class="small">Loading your saves…</p>';
+  let saves=[]; try{ saves = await listSaves(); }catch(e){ box.innerHTML = '<p class="msg err">Couldn\'t load your saves: '+esc(nice(e))+'</p>'; return; }
+  box.innerHTML = "";
+  for(const [kind, K] of Object.entries(KINDS)){
+    const mine = saves.filter(s=>s.kind===kind);
+    let local = []; try{ local = await K.local(); }catch(e){}
+    const card = document.createElement("div"); card.className="card";
+    card.innerHTML = `<h2>${K.title}</h2>
+      ${mine.length ? mine.map(s=>`<div class="row" data-id="${s.id}"><div><div class="nm">${esc(s.name||"Untitled")}</div><div class="sm">Saved ${when(s.updated_at)} · ${Math.max(1,Math.round(s.size_bytes/1024))} KB</div></div>
+        <div class="btns"><button type="button" data-act="load">Open here</button><button type="button" class="ghost" data-act="rename">Rename</button><button type="button" class="danger" data-act="del">Delete</button></div></div>`).join("")
+        : '<p class="small" style="margin:6px 0">Nothing saved to your account yet.</p>'}
+      ${local.length ? `<div class="local"><div class="small" style="font-weight:600;margin-bottom:4px">In this browser</div>${local.map((l,i)=>`<div class="row"><div><div class="nm">${esc(l.name)}</div><div class="sm">${esc(l.sub)}</div></div><div class="btns"><button type="button" data-act="up" data-i="${i}">Save to account</button></div></div>`).join("")}</div>` : ""}
+      <p class="small" style="margin:8px 0 0"><a href="${K.page}">${K.open}</a></p>`;
+    card.addEventListener("click", async ev => {
+      const b = ev.target.closest("button[data-act]"); if(!b) return;
+      const row = b.closest(".row"), id = row && row.dataset.id, act = b.dataset.act;
+      b.disabled = true;
+      try{
+        if(act==="up"){
+          const l = local[+b.dataset.i]; const data = await l.get();
+          const name = prompt("Name this save", l.name); if(name===null){ b.disabled=false; return; }
+          const {error} = await sb.from("saves").insert({kind, name:name.trim()||l.name, data}); if(error) throw error;
+          msg("#msg-in","Saved to your account.","ok"); render(); return;
+        }
+        if(act==="load"){
+          if(!confirm(K.warn+" Continue?")){ b.disabled=false; return; }
+          const {data, error} = await sb.from("saves").select("data").eq("id",id).single(); if(error) throw error;
+          await K.restore(data.data); location.href = K.page; return;
+        }
+        if(act==="rename"){
+          const cur = row.querySelector(".nm").textContent; const name = prompt("New name", cur); if(name===null||!name.trim()){ b.disabled=false; return; }
+          const {error} = await sb.from("saves").update({name:name.trim()}).eq("id",id); if(error) throw error; render(); return;
+        }
+        if(act==="del"){
+          if(!confirm("Delete this save from your account?")){ b.disabled=false; return; }
+          const {error} = await sb.from("saves").delete().eq("id",id); if(error) throw error; render(); return;
+        }
+      }catch(e){ msg("#msg-in", nice(e), "err"); b.disabled=false; }
+    });
+    box.appendChild(card);
+  }
+}
+sb.auth.onAuthStateChange((event, session) => {
+  if(event==="PASSWORD_RECOVERY") RECOVERY = true;
+  USER = session ? session.user : null;
+  setTimeout(render, 0);   // keep auth calls out of the listener itself
+});
+sb.auth.getSession().then(({data}) => { USER = data.session ? data.session.user : null; render(); });
+})();
+</script>
+</body>
+</html>

@@ -45,7 +45,10 @@ html[data-theme="dark"] #seo-list h2{color:var(--fg)!important}
 /* charts and images keep a light card so their colors still read */
 html[data-theme="dark"] img{background:transparent}
 .gsr-hd .gsr-theme{order:2}
-@media (max-width:720px){.gsr-hd .gsr-theme{order:1;margin-left:auto;height:30px;padding:0 10px}}
+.gsr-acct{display:inline-flex;align-items:center;height:34px;padding:0 12px;border:1px solid var(--line,#DCE3EB);border-radius:999px;color:inherit;font:600 13px/1 var(--body,system-ui);white-space:nowrap;text-decoration:none}
+.gsr-acct:hover{border-color:var(--accent,#E2500A)}
+.gsr-hd .gsr-acct{order:2}
+@media (max-width:720px){.gsr-hd .gsr-theme{order:1;margin-left:auto;height:30px;padding:0 10px}.gsr-hd .gsr-acct{order:1;height:30px;padding:0 10px}}
 
 /* site header and footer (tools/shell.css uses fixed colors) */
 html[data-theme="dark"] .gsr-logo,html[data-theme="dark"] .gsr-nav a,html[data-theme="dark"] .gsr-rk{color:var(--fg)}
