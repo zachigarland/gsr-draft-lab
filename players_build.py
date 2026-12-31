@@ -7,7 +7,7 @@ W = os.path.dirname(os.path.abspath(__file__)) + '/'
 SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
 V = '20261224a'
 TIERNAME = {'S': 'Tier S', 'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
-TIERDESC = {'S': 'All-Star / starter', 'A': 'Starter potential', 'B': 'Rotational piece', 'C': 'Bench player', 'D': 'End of the roster', 'E': 'Drafted', 'F': 'G League', 'W': 'Watchlist'}
+TIERDESC = {'S': 'All-Star / starter', 'A': 'Potential / rotational piece', 'B': 'Bench player', 'C': 'End of the roster', 'D': 'Drafted', 'E': 'G League', 'F': 'G League', 'W': 'Watchlist'}
 OUTLETS = [('espn', 'ESPN'), ('br', 'Bleacher Report'), ('cbs', 'CBS Sports'), ('ndr', 'NBA Draft Room'),
            ('tk', 'Tankathon'), ('fs', 'FanSided'), ('ho', 'HoopObsession'), ('sv', 'Sam Vecenie'), ('tpm', 'TPM consensus (71 boards)')]
 
