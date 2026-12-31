@@ -4,7 +4,7 @@ The pick rules below are written out as text so Google can read them. The live n
 tools/teams.js in the browser from ESPN standings and stats.
 Usage: python3 teams_build.py <out_root>"""
 import json, os, sys, html
-SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
+SITE = 'https://garsfrontoffice.com/'
 V = '20261224a'
 esc = lambda s: html.escape(str(s), quote=True)
 

@@ -17,9 +17,9 @@ def apply(h, board, date_iso="2026-11-23", date_txt="Nov 23, 2026"):
           "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"},
           "publisher": {"@type": "Organization", "name": "Gar's Scouting Report"},
           "datePublished": "2026-09-10", "dateModified": date_iso,
-          "image": "https://zachigarland.github.io/gsr-draft-lab/og-board.png",
-          "mainEntityOfPage": "https://zachigarland.github.io/gsr-draft-lab/"}
-    head_add = ('<link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/">\n'
+          "image": "https://garsfrontoffice.com/og-board.png",
+          "mainEntityOfPage": "https://garsfrontoffice.com/"}
+    head_add = ('<link rel="canonical" href="https://garsfrontoffice.com/">\n'
                 '<meta name="robots" content="index, follow">\n'
                 '<script type="application/ld+json">' + json.dumps(ld) + '</script>\n')
     h = sub('<link rel="preconnect" href="https://fonts.googleapis.com">', head_add + '<link rel="preconnect" href="https://fonts.googleapis.com">')

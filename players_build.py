@@ -4,7 +4,7 @@ Usage: python3 players_build.py <out_root> "<Nov 25, 2026>" <2026-11-25>
 <out_root> is the site folder (the one that holds index.html)."""
 import json, os, re, sys, html, unicodedata
 W = os.path.dirname(os.path.abspath(__file__)) + '/'
-SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
+SITE = 'https://garsfrontoffice.com/'
 V = '20261224a'
 TIERNAME = {'S': 'Tier S', 'A': 'Tier A', 'B': 'Tier B', 'C': 'Tier C', 'D': 'Tier D', 'E': 'Tier E', 'F': 'Tier F', 'W': 'Watchlist'}
 TIERDESC = {'S': 'All-Star / starter', 'A': 'Potential / rotational piece', 'B': 'Bench player', 'C': 'End of the roster', 'D': 'Drafted', 'E': 'G League', 'F': 'G League', 'W': 'Watchlist'}

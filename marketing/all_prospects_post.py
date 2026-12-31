@@ -4,7 +4,7 @@ then lints the text against Zach's writing rules."""
 import json, re, html, unicodedata
 
 W = '/home/claude/work/'
-SITE = 'https://zachigarland.github.io/gsr-draft-lab/'
+SITE = 'https://garsfrontoffice.com/'
 board = sorted(json.load(open(W + 'board_current.json')), key=lambda p: p['rank'])
 REP = json.load(open(W + 'reports_all.json'))
 SEC = [('why', "Why he's here"), ('role', 'NBA role'), ('str', 'Strengths'), ('weak', 'Weaknesses'), ('improve', 'Needs to improve'), ('swing', 'Swing skill'), ('extra', 'Worth knowing'), ('scouts', 'What others say')]

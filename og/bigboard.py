@@ -95,7 +95,7 @@ h1 span{{color:#E2500A}}
 </style></head><body><div class="top"></div>
 <div class="hd"><div><div class="k">GAR'S SCOUTING REPORT</div><h1>2027 BIG BOARD <span>{('TOP ' + str(N)) if START == 1 else f'{START}-{END}'}</span></h1></div><div class="dt">UPDATED<b>{e(date.upper())}</b></div></div>
 <div class="cols">{colhtml}</div>
-<div class="ft"><span>@GarsFrontOffice</span><span>Full board: zachigarland.github.io/gsr-draft-lab</span></div></body></html>'''
+<div class="ft"><span>@GarsFrontOffice</span><span>Full board: garsfrontoffice.com</span></div></body></html>'''
 hp = '/tmp/claude-0/og/bigboard.html'; open(hp, 'w').write(page)
 FIT = '' if START == 1 else "const hh=await p.evaluate(()=>{const m=Math.max(...[...document.querySelectorAll('.col')].map(c=>c.getBoundingClientRect().bottom));const h=Math.ceil(m+56+66);document.body.style.height=h+'px';return h});await p.setViewportSize({width:1440,height:hh});"
 js = f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1440,height:1800}},deviceScaleFactor:2}});await p.goto('file://{hp}');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);{FIT}await p.screenshot({{path:'{out}'}});

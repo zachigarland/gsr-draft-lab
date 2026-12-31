@@ -6,7 +6,7 @@ Welcome to the first Gar's Scouting Report newsletter. Every week I'll do a deep
 
 To start, here's my full 2027 NBA Draft big board. All 210 players are here, from No. 1 to No. 210, with a write-up and three NBA comps for each one.
 
-Stats are through the games on Dec 23. The live board on the site keeps updating as the season goes: <a href="https://zachigarland.github.io/gsr-draft-lab/">zachigarland.github.io/gsr-draft-lab/</a>
+Stats are through the games on Dec 23. The live board on the site keeps updating as the season goes: <a href="https://garsfrontoffice.com/">garsfrontoffice.com/</a>
 
 ## How to read it
 
@@ -1696,6 +1696,6 @@ Projected NBA outcome: drafted, with time in the G League. Past 60, these are pl
 
 ## More on the site
 
-Every player has his own page with game logs, his rank history and his closest statistical matches from past college seasons. The [games page](https://zachigarland.github.io/gsr-draft-lab/games/) lists every game with a prospect in the next week. If you think I'm missing someone, send a [prospect request](https://zachigarland.github.io/gsr-draft-lab/request/) and I'll take a look.
+Every player has his own page with game logs, his rank history and his closest statistical matches from past college seasons. The [games page](https://garsfrontoffice.com/games/) lists every game with a prospect in the next week. If you think I'm missing someone, send a [prospect request](https://garsfrontoffice.com/request/) and I'll take a look.
 
 Subscribe for the weekly deep dives. Each one takes a single prospect through the film, the numbers and the comps.

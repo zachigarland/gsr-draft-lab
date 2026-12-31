@@ -1,7 +1,7 @@
 """Copy the pipeline's sitemap into the site without dropping sections other chats own (nba/, cbb-gm/, ...).
 Old entries are kept when their first path segment is one the pipeline's sitemap doesn't cover."""
 import re
-BASE = 'https://zachigarland.github.io/gsr-draft-lab/'
+BASE = 'https://garsfrontoffice.com/'
 def _urls(t): return re.findall(r'<url>.*?</url>', t, re.S)
 def _seg(u):
     loc = re.search(r'<loc>([^<]*)', u).group(1)

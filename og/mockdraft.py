@@ -58,7 +58,7 @@ h1 span{{color:#E2500A}}
 </style></head><body><div class="top"></div>
 <div class="hd"><div><div class="k">GAR'S SCOUTING REPORT</div><h1>2027 NBA MOCK DRAFT <span>2 ROUNDS</span></h1></div><div class="dt">UPDATED<b>{e(date.upper())}</b></div></div>
 <div class="cols">{colhtml}</div>
-<div class="ft"><span>@GarsFrontOffice</span><span>Run your own mock: zachigarland.github.io/gsr-draft-lab/mock</span></div></body></html>'''
+<div class="ft"><span>@GarsFrontOffice</span><span>Run your own mock: garsfrontoffice.com/mock</span></div></body></html>'''
 hp = '/tmp/claude-0/og/mock.html'; open(hp, 'w').write(page)
 js = f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1440,height:1800}},deviceScaleFactor:2}});await p.goto('file://{hp}');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);await p.screenshot({{path:'{out}'}});
 const r=await p.evaluate(()=>({{clip:[...document.querySelectorAll('.nm,.sb')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent),bottom:Math.max(...[...document.querySelectorAll('.col')].map(c=>c.getBoundingClientRect().bottom))}}));console.log(JSON.stringify(r));await b.close()}})()"""
