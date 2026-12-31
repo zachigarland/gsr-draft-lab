@@ -1,5 +1,7 @@
 # Short, plain role lines for NBA comps, used in why_comp. Anyone not here gets a line built from his career length.
 ROLE = {
+"Bogdan Bogdanovic": "a 6'6\" European shooter who passes, plays off the ball and became one of the best sixth men in the league",
+"Isaiah Hartenstein": "a 7-footer who passes like a guard, rebounds, protects the rim and starts for a contender without a jumper",
 "Herbert Jones": "a long, athletic 6'7\" wing who became one of the best perimeter defenders in the NBA and a starter",
 "Matisse Thybulle": "a hyper-athletic wing who made All-Defensive teams with steals and blocks while doing little on offense",
 "Josh Okogie": "an explosive, physical defender who bounced around as a bench wing because the shot never came",
