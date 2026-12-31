@@ -13,6 +13,8 @@ def apply(h):
         assert h.count(a) >= 1, a[:80]
         h = h.replace(a, b, n)
     sub(',F:"Drafted / G League",W:"Watchlist"};', ',F:"Drafted / G League"};')
+    # Dec 31: tiers moved up a letter
+    h = h.replace('A:"Starter / rotational piece",B:"Rotational piece",C:"Bench player",D:"End of the roster",F:"Drafted / G League"}', 'A:"Potential / rotational piece",B:"Bench player",C:"End of the roster",D:"Drafted",F:"G League"}')
     sub('.injt{display:inline-block;', TAG_CSS + '\n.injt{display:inline-block;')
     sub('${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}</b>',
         '${p.inj?`<span class="injt" title="${esc(p.inj)}">INJ</span>`:""}' + TAG_JS + '</b>')
