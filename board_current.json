@@ -5130,167 +5130,6 @@
  {
   "rank": 34,
   "tier": "C",
-  "name": "Jalen Haynes",
-  "team": "Southern Illinois",
-  "cls": "So",
-  "pos": "PG",
-  "ht": "6'4\"",
-  "wt": "190",
-  "age": 20.5,
-  "age_est": true,
-  "espn": null,
-  "cbs": null,
-  "note": "6-4 sophomore point guard at Southern Illinois. A big scorer who creates and shoots it great from three.",
-  "swing": "Whether the scoring holds up against high-major size, likely after a transfer.",
-  "boom": "Alec Burks",
-  "proj": "Quentin Grimes",
-  "bust": "AJ Green",
-  "stats": "Sophomore. Stats above are his 2026-27 season.",
-  "outlets": 0,
-  "consensus": null,
-  "delta": null,
-  "depth": "Starting point guard.",
-  "prev": "",
-  "outlook": "Added in the Dec 13 update after KJ Scouting flagged him.",
-  "src": [
-   "https://x.com/KJScouting/status/2132281620690526402",
-   "https://www.espn.com/mens-college-basketball/player/_/id/5313875/jalen-haynes"
-  ],
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 30: 23.1 pts, 3.2 reb, 4.8 ast, 0.2 blk, 47.6 FG%, 43.6% from three (34-78), 63.0 TS% (14 GP, 32.2 min). 34 points and 7-11 from three at Little Rock on Dec 12.",
-  "move": "Up 34 in the Dec 24 update.",
-  "sl": {
-   "g": 14,
-   "pts": 23.1,
-   "reb": 3.2,
-   "ast": 4.8,
-   "blk": 0.2,
-   "stl": 1.4,
-   "fg": 47.6,
-   "ft": 81.0,
-   "tp": 43.6,
-   "lg": "NCAA"
-  },
-  "sv": null,
-  "tpm": null,
-  "ret": true,
-  "adv": {
-   "g": 14,
-   "mp": 32.2,
-   "gsc": 17.3,
-   "tov": 3.1,
-   "ts": 63.0,
-   "efg": 55.8,
-   "tpar": 37.9,
-   "ftr": 56.3,
-   "ato": 1.52,
-   "tpa": 78,
-   "tpm": 34,
-   "fta": 116,
-   "p36pts": 25.9,
-   "p36reb": 3.6,
-   "p36ast": 5.3,
-   "p36stl": 1.5,
-   "p36blk": 0.2,
-   "p36to": 3.5
-  },
-  "sw": {
-   "all": [
-    [
-     "Scoring (pts per 36)",
-     96
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     90
-    ],
-    [
-     "3-point %",
-     87
-    ],
-    [
-     "True shooting %",
-     73
-    ],
-    [
-     "Passing (ast per 36)",
-     63
-    ],
-    [
-     "Free throw %",
-     51
-    ],
-    [
-     "Blocks (per 36)",
-     40
-    ],
-    [
-     "3-point volume (3PA rate)",
-     40
-    ],
-    [
-     "Steals (per 36)",
-     37
-    ],
-    [
-     "Rebounding (per 36)",
-     26
-    ],
-    [
-     "Assist to turnover",
-     21
-    ],
-    [
-     "Turnovers (per 36)",
-     7
-    ]
-   ],
-   "grp": "guards",
-   "n": 71,
-   "str": [
-    [
-     "Scoring (pts per 36)",
-     96
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     90
-    ],
-    [
-     "3-point %",
-     87
-    ],
-    [
-     "True shooting %",
-     73
-    ]
-   ],
-   "weak": [
-    [
-     "Turnovers (per 36)",
-     7
-    ],
-    [
-     "Assist to turnover",
-     21
-    ],
-    [
-     "Rebounding (per 36)",
-     26
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 35,
-  "tier": "C",
   "name": "Asim Djulovic",
   "team": "Butler",
   "cls": "Fr",
@@ -5324,7 +5163,7 @@
   "prev_rank": 35,
   "fs": null,
   "early": "ESPN through Dec 30: 15.1 pts, 4.8 reb, 2.1 ast, 0.7 blk, 51.0 FG%, 53.6% from three (37-69), 65.1 TS% (14 GP, 27.9 min).",
-  "move": "Holds since Nov 18. Down 2 since the Dec 6 board (was No. 35).",
+  "move": "Up 1 since Nov 18. Down 2 since the Dec 6 board (was No. 35).",
   "sl": {
    "g": 14,
    "pts": 15.1,
@@ -5445,7 +5284,7 @@
   }
  },
  {
-  "rank": 36,
+  "rank": 35,
   "tier": "C",
   "name": "Christian Gibson",
   "team": "Utah Tech",
@@ -5599,7 +5438,7 @@
   }
  },
  {
-  "rank": 37,
+  "rank": 36,
   "tier": "C",
   "name": "Christian Gurdak",
   "team": "Rutgers",
@@ -5634,7 +5473,7 @@
   "prev_rank": 74,
   "fs": null,
   "early": "ESPN through Dec 30: 15.8 pts, 6.8 reb, 0.8 ast, 1.2 blk, 60.2 FG%, 57.1% from three (4-7), 67.0 TS% (12 GP, 25.0 min).",
-  "move": "Up 37 since Nov 18. Down 66 since the Dec 6 board (was No. 74). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
+  "move": "Up 38 since Nov 18. Down 66 since the Dec 6 board (was No. 74). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 12,
    "pts": 15.8,
@@ -5755,7 +5594,7 @@
   }
  },
  {
-  "rank": 38,
+  "rank": 37,
   "tier": "C",
   "name": "Braden Frager",
   "team": "Nebraska",
@@ -5908,6 +5747,167 @@
     [
      "Passing (ast per 36)",
      15
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 38,
+  "tier": "C",
+  "name": "Jalen Haynes",
+  "team": "Southern Illinois",
+  "cls": "So",
+  "pos": "PG",
+  "ht": "6'4\"",
+  "wt": "190",
+  "age": 20.5,
+  "age_est": true,
+  "espn": null,
+  "cbs": null,
+  "note": "6-4 sophomore point guard at Southern Illinois. A big scorer who creates and shoots it great from three.",
+  "swing": "Whether the scoring holds up against high-major size, likely after a transfer.",
+  "boom": "Alec Burks",
+  "proj": "Quentin Grimes",
+  "bust": "AJ Green",
+  "stats": "Sophomore. Stats above are his 2026-27 season.",
+  "outlets": 0,
+  "consensus": null,
+  "delta": null,
+  "depth": "Starting point guard.",
+  "prev": "",
+  "outlook": "Added in the Dec 13 update after KJ Scouting flagged him.",
+  "src": [
+   "https://x.com/KJScouting/status/2132281620690526402",
+   "https://www.espn.com/mens-college-basketball/player/_/id/5313875/jalen-haynes"
+  ],
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 30: 23.1 pts, 3.2 reb, 4.8 ast, 0.2 blk, 47.6 FG%, 43.6% from three (34-78), 63.0 TS% (14 GP, 32.2 min). 34 points and 7-11 from three at Little Rock on Dec 12.",
+  "move": "Up 34 in the Dec 24 update.",
+  "sl": {
+   "g": 14,
+   "pts": 23.1,
+   "reb": 3.2,
+   "ast": 4.8,
+   "blk": 0.2,
+   "stl": 1.4,
+   "fg": 47.6,
+   "ft": 81.0,
+   "tp": 43.6,
+   "lg": "NCAA"
+  },
+  "sv": null,
+  "tpm": null,
+  "ret": true,
+  "adv": {
+   "g": 14,
+   "mp": 32.2,
+   "gsc": 17.3,
+   "tov": 3.1,
+   "ts": 63.0,
+   "efg": 55.8,
+   "tpar": 37.9,
+   "ftr": 56.3,
+   "ato": 1.52,
+   "tpa": 78,
+   "tpm": 34,
+   "fta": 116,
+   "p36pts": 25.9,
+   "p36reb": 3.6,
+   "p36ast": 5.3,
+   "p36stl": 1.5,
+   "p36blk": 0.2,
+   "p36to": 3.5
+  },
+  "sw": {
+   "all": [
+    [
+     "Scoring (pts per 36)",
+     96
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     90
+    ],
+    [
+     "3-point %",
+     87
+    ],
+    [
+     "True shooting %",
+     73
+    ],
+    [
+     "Passing (ast per 36)",
+     63
+    ],
+    [
+     "Free throw %",
+     51
+    ],
+    [
+     "Blocks (per 36)",
+     40
+    ],
+    [
+     "3-point volume (3PA rate)",
+     40
+    ],
+    [
+     "Steals (per 36)",
+     37
+    ],
+    [
+     "Rebounding (per 36)",
+     26
+    ],
+    [
+     "Assist to turnover",
+     21
+    ],
+    [
+     "Turnovers (per 36)",
+     7
+    ]
+   ],
+   "grp": "guards",
+   "n": 71,
+   "str": [
+    [
+     "Scoring (pts per 36)",
+     96
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     90
+    ],
+    [
+     "3-point %",
+     87
+    ],
+    [
+     "True shooting %",
+     73
+    ]
+   ],
+   "weak": [
+    [
+     "Turnovers (per 36)",
+     7
+    ],
+    [
+     "Assist to turnover",
+     21
+    ],
+    [
+     "Rebounding (per 36)",
+     26
     ]
    ],
    "small": false
@@ -7580,6 +7580,163 @@
  {
   "rank": 50,
   "tier": "C",
+  "name": "Mercy Miller",
+  "team": "Houston",
+  "cls": "Jr",
+  "pos": "SG",
+  "ht": "6'4\"",
+  "wt": "200",
+  "age": 21.8,
+  "age_est": false,
+  "espn": 55,
+  "cbs": null,
+  "note": "6-4 SG at Houston. A scorer who is shooting it well from three.",
+  "swing": "Whether the jump shot holds up at this volume.",
+  "boom": "Donte DiVincenzo",
+  "proj": "Allen Crabbe",
+  "bust": "Kendrick Nunn",
+  "stats": "Junior. Stats above are his 2026-27 season.",
+  "outlets": 3,
+  "consensus": 34.7,
+  "delta": -6.3,
+  "depth": "Starter.",
+  "prev": "",
+  "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
+  "src": [
+   "https://www.espn.com/mens-college-basketball/"
+  ],
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": null,
+  "fs": null,
+  "early": "ESPN through Dec 30: 14.9 pts, 4.4 reb, 2.6 ast, 0.2 blk, 52.6 FG%, 42.6% from three (23-54), 66.3 TS% (14 GP, 27.2 min).",
+  "move": "New on the board since the Dec 6 board. Down 5 in the Dec 24 update.",
+  "sl": {
+   "g": 14,
+   "pts": 14.9,
+   "reb": 4.4,
+   "ast": 2.6,
+   "blk": 0.2,
+   "stl": 1.8,
+   "fg": 52.6,
+   "ft": 83.3,
+   "tp": 42.6,
+   "lg": "NCAA"
+  },
+  "sv": 27,
+  "tpm": null,
+  "ret": true,
+  "br": 22,
+  "adv": {
+   "g": 14,
+   "mp": 27.2,
+   "gsc": 13.2,
+   "tov": 1.6,
+   "ts": 66.3,
+   "efg": 61.3,
+   "tpar": 40.6,
+   "ftr": 40.6,
+   "ato": 1.64,
+   "tpa": 54,
+   "tpm": 23,
+   "fta": 54,
+   "p36pts": 19.7,
+   "p36reb": 5.9,
+   "p36ast": 3.4,
+   "p36stl": 2.4,
+   "p36blk": 0.3,
+   "p36to": 2.1
+  },
+  "sw": {
+   "all": [
+    [
+     "True shooting %",
+     87
+    ],
+    [
+     "3-point %",
+     83
+    ],
+    [
+     "Rebounding (per 36)",
+     79
+    ],
+    [
+     "Steals (per 36)",
+     77
+    ],
+    [
+     "Scoring (pts per 36)",
+     63
+    ],
+    [
+     "Turnovers (per 36)",
+     63
+    ],
+    [
+     "Free throw %",
+     60
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     57
+    ],
+    [
+     "Blocks (per 36)",
+     51
+    ],
+    [
+     "3-point volume (3PA rate)",
+     50
+    ],
+    [
+     "Passing (ast per 36)",
+     27
+    ],
+    [
+     "Assist to turnover",
+     27
+    ]
+   ],
+   "grp": "guards",
+   "n": 71,
+   "str": [
+    [
+     "True shooting %",
+     87
+    ],
+    [
+     "3-point %",
+     83
+    ],
+    [
+     "Rebounding (per 36)",
+     79
+    ],
+    [
+     "Steals (per 36)",
+     77
+    ]
+   ],
+   "weak": [
+    [
+     "Assist to turnover",
+     27
+    ],
+    [
+     "Passing (ast per 36)",
+     27
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 51,
+  "tier": "D",
   "name": "Darius Ratliff",
   "team": "USC",
   "cls": "Fr",
@@ -7730,7 +7887,7 @@
   }
  },
  {
-  "rank": 51,
+  "rank": 52,
   "tier": "D",
   "name": "Adonis Ratliff",
   "team": "USC",
@@ -7765,7 +7922,7 @@
   "prev_rank": 70,
   "fs": 27,
   "early": "ESPN through Dec 30: 8.7 pts, 4.3 reb, 1.0 ast, 1.1 blk, 41.1 FG%, 35.1% from three (20-57), 57.1 TS% (15 GP, 18.1 min).",
-  "move": "Up 19 since Nov 18. Up 34 since the Dec 6 board (was No. 70).",
+  "move": "Up 18 since Nov 18. Up 34 since the Dec 6 board (was No. 70).",
   "sl": {
    "g": 15,
    "pts": 8.7,
@@ -7879,7 +8036,7 @@
   }
  },
  {
-  "rank": 52,
+  "rank": 53,
   "tier": "D",
   "name": "Pryce Sandfort",
   "team": "Nebraska",
@@ -7915,7 +8072,7 @@
   "prev_rank": 36,
   "fs": 21,
   "early": "ESPN through Dec 30: 18.2 pts, 4.8 reb, 2.8 ast, 0.4 blk, 45.1 FG%, 39.1% from three (50-128), 63.0 TS% (14 GP, 31.1 min).",
-  "move": "Down 16 since Nov 18. Up 2 since the Dec 6 board (was No. 36).",
+  "move": "Down 17 since Nov 18. Up 2 since the Dec 6 board (was No. 36).",
   "sl": {
    "g": 14,
    "pts": 18.2,
@@ -8043,7 +8200,7 @@
   }
  },
  {
-  "rank": 53,
+  "rank": 54,
   "tier": "D",
   "name": "Jake Hall",
   "team": "New Mexico",
@@ -8078,7 +8235,7 @@
   "prev_rank": 57,
   "fs": null,
   "early": "ESPN through Dec 30: 25.0 pts, 3.8 reb, 2.4 ast, 0.1 blk, 48.2 FG%, 35.8% from three (39-109), 64.5 TS% (14 GP, 31.6 min).",
-  "move": "Up 4 since Nov 18. Up 5 since the Dec 6 board (was No. 57).",
+  "move": "Up 3 since Nov 18. Up 5 since the Dec 6 board (was No. 57).",
   "sl": {
    "g": 14,
    "pts": 25.0,
@@ -8203,7 +8360,7 @@
   }
  },
  {
-  "rank": 54,
+  "rank": 55,
   "tier": "D",
   "name": "Larry Johnson",
   "team": "McNeese",
@@ -8359,7 +8516,7 @@
   }
  },
  {
-  "rank": 55,
+  "rank": 56,
   "tier": "D",
   "name": "Tomislav Ivisic",
   "team": "Illinois",
@@ -8396,7 +8553,7 @@
   "prev_rank": 100,
   "fs": null,
   "early": "ESPN through Dec 30: 10.8 pts, 4.1 reb, 3.4 ast, 1.4 blk, 48.2 FG%, 32.3% from three (20-62), 59.2 TS% (13 GP, 22.1 min).",
-  "move": "Up 45 since Nov 18. Up 45 since the Dec 6 board (was No. 100).",
+  "move": "Up 44 since Nov 18. Up 45 since the Dec 6 board (was No. 100).",
   "sl": {
    "g": 13,
    "pts": 10.8,
@@ -8522,7 +8679,7 @@
   }
  },
  {
-  "rank": 56,
+  "rank": 57,
   "tier": "D",
   "name": "Jasiah Jervis",
   "team": "Michigan State",
@@ -8679,163 +8836,6 @@
     [
      "Free throw %",
      15
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 57,
-  "tier": "D",
-  "name": "Mercy Miller",
-  "team": "Houston",
-  "cls": "Jr",
-  "pos": "SG",
-  "ht": "6'4\"",
-  "wt": "200",
-  "age": 21.8,
-  "age_est": false,
-  "espn": 55,
-  "cbs": null,
-  "note": "6-4 SG at Houston. A scorer who is shooting it well from three.",
-  "swing": "Whether the jump shot holds up at this volume.",
-  "boom": "Donte DiVincenzo",
-  "proj": "Allen Crabbe",
-  "bust": "Kendrick Nunn",
-  "stats": "Junior. Stats above are his 2026-27 season.",
-  "outlets": 3,
-  "consensus": 34.7,
-  "delta": -6.3,
-  "depth": "Starter.",
-  "prev": "",
-  "outlook": "Added in the Dec 11 update after showing up on December outlet mocks.",
-  "src": [
-   "https://www.espn.com/mens-college-basketball/"
-  ],
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": null,
-  "fs": null,
-  "early": "ESPN through Dec 30: 14.9 pts, 4.4 reb, 2.6 ast, 0.2 blk, 52.6 FG%, 42.6% from three (23-54), 66.3 TS% (14 GP, 27.2 min).",
-  "move": "New on the board since the Dec 6 board. Down 5 in the Dec 24 update.",
-  "sl": {
-   "g": 14,
-   "pts": 14.9,
-   "reb": 4.4,
-   "ast": 2.6,
-   "blk": 0.2,
-   "stl": 1.8,
-   "fg": 52.6,
-   "ft": 83.3,
-   "tp": 42.6,
-   "lg": "NCAA"
-  },
-  "sv": 27,
-  "tpm": null,
-  "ret": true,
-  "br": 22,
-  "adv": {
-   "g": 14,
-   "mp": 27.2,
-   "gsc": 13.2,
-   "tov": 1.6,
-   "ts": 66.3,
-   "efg": 61.3,
-   "tpar": 40.6,
-   "ftr": 40.6,
-   "ato": 1.64,
-   "tpa": 54,
-   "tpm": 23,
-   "fta": 54,
-   "p36pts": 19.7,
-   "p36reb": 5.9,
-   "p36ast": 3.4,
-   "p36stl": 2.4,
-   "p36blk": 0.3,
-   "p36to": 2.1
-  },
-  "sw": {
-   "all": [
-    [
-     "True shooting %",
-     87
-    ],
-    [
-     "3-point %",
-     83
-    ],
-    [
-     "Rebounding (per 36)",
-     79
-    ],
-    [
-     "Steals (per 36)",
-     77
-    ],
-    [
-     "Scoring (pts per 36)",
-     63
-    ],
-    [
-     "Turnovers (per 36)",
-     63
-    ],
-    [
-     "Free throw %",
-     60
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     57
-    ],
-    [
-     "Blocks (per 36)",
-     51
-    ],
-    [
-     "3-point volume (3PA rate)",
-     50
-    ],
-    [
-     "Passing (ast per 36)",
-     27
-    ],
-    [
-     "Assist to turnover",
-     27
-    ]
-   ],
-   "grp": "guards",
-   "n": 71,
-   "str": [
-    [
-     "True shooting %",
-     87
-    ],
-    [
-     "3-point %",
-     83
-    ],
-    [
-     "Rebounding (per 36)",
-     79
-    ],
-    [
-     "Steals (per 36)",
-     77
-    ]
-   ],
-   "weak": [
-    [
-     "Assist to turnover",
-     27
-    ],
-    [
-     "Passing (ast per 36)",
-     27
     ]
    ],
    "small": false
