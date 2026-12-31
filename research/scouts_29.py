@@ -27,7 +27,7 @@ FIX = {
   "scouts": "Finkelstein says he's plug-and-play on offense for a team that needs a center but has to prove his physicality and defense. Woo sees a best case like Isaiah Hartenstein, and Wasserman compares him to Oso Ighodaro. @drewxnorton points out how much his usage, efficiency and passing jumped from his freshman year, and @mcfNBA calls him one of the smartest bigs in recent memory. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 7.7%."
  },
  "Hugo Yimga-Moukouri": {
-  "why": "Hugo is an explosive athlete who has scored against grown men in France's top league since he was 17. The outlets have him anywhere from 7th to 41st. I have him at the end of Tier C because he went backward this year when a jump was expected. He still hasn't added creation or passing, and his shooting dipped early this season. The athleticism and the catch-and-shoot jumper keep him in Tier C."
+  "why": "Hugo is an explosive athlete who has scored against grown men in France's top league since he was 17. The outlets have him anywhere from 7th to 41st. I moved him into Tier D because he went backward this year when a jump was expected. He still hasn't added creation or passing, and his shooting dipped early this season. The athleticism and the catch-and-shoot jumper keep him near Tier C."
  },
  "Najai Hines": {
   "why": "Hines is an efficient, physical big who protects the rim, and he's been good against strong teams. ESPN has him 42nd. I'm a little lower because he doesn't stretch the floor and teams will want proof of his conditioning. He has a lot of upside for a sophomore center."
@@ -61,7 +61,8 @@ FIX = {
   "scouts": "Wasserman sees a floor general with good decisions and toughness at the rim, plus an inconsistent jumper that still produced five threes against Duke. @Scouting_Col thinks he plays 10 years in the NBA as a better version of Kris Dunn. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 6.3%."
  },
  "Matt Able": {
-  "scouts": "@Scouting_Col says his frame is the biggest concern: he's skinny, gets bumped off his spots and could struggle on defense. @TVC_Scouting's preseason report listed him at 6-5 with a 6-8 wingspan and projected him as a late first-round pick. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 7.5%."
+  "scouts": "@Scouting_Col says his frame is the biggest concern: he's skinny, gets bumped off his spots and could struggle on defense. @TVC_Scouting's preseason report listed him at 6-5 with a 6-8 wingspan and projected him as a late first-round pick. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 7.5%.",
+  "why": "Able is a shooter with guard size who takes care of the ball. ESPN had him 16th in September and has him 70th now, and I'm much closer to the first number. Shooters with his size and volume get drafted. His efficiency drops against good teams, and he hasn't shown much on the ball yet, so I moved him into Tier D."
  },
  "Colben Landrew": {
   "scouts": "Finkelstein calls him a strong, physical wing who broke out against Kansas after a slow start. Kline likes how simple and effective he is and points to the linebacker build of a former football player. Wasserman compares him to Tobias Harris. Woo and Sweeney both say the three decides how high he goes. On X, @Scouting_Col thinks his handle could carry him into the top five. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 7.8%. @mcfNBA says he's already made a killing as a play-finishing wing who rebounds and forces turnovers, and he'd confidently call him a top-10 pick if the shooting comes around."
@@ -116,7 +117,8 @@ FIX = {
   "scouts": "Wasserman has him 33rd in his Dec. 22 mock as a 6-11 forward who broke out in a high-usage role with his handle, post game and touch. KJ Scouting calls him one of the most underrated prospects in the class. CBB Analytics has him among the top scorers in the country against ranked teams."
  },
  "John Mobley Jr.": {
-  "scouts": "Wasserman has him 25th in his Dec. 22 mock and compares him to Jared McCain because of his shotmaking. @drewxnorton says it's past time to talk about him as a real NBA prospect. He scored 32 against Kansas. CBB Analytics has him among the top scorers in the country against ranked teams."
+  "scouts": "Wasserman has him 25th in his Dec. 22 mock and compares him to Jared McCain because of his shotmaking. @drewxnorton says it's past time to talk about him as a real NBA prospect. He scored 32 against Kansas. CBB Analytics has him among the top scorers in the country against ranked teams.",
+  "extra": "He scored 35 at Nebraska with nine threes. He scored 30 with 7 threes against Oregon."
  },
  "Jalen Shelley": {
   "why": "Shelley is a forward who scores, rebounds and spaces the floor, and he's been better against good teams. No outlet has him yet. He rebounds little for a forward, but he's 6-9, so he's in the top 100."
@@ -147,7 +149,7 @@ FIX = {
   "why": "Mirkovic averaged 13 and 8 for a Final Four team as a freshman, and that's most of why he's here. He missed the first month after foot surgery and an emergency appendectomy, and he's working his way back on limited minutes. The outlets have him between 15th and 31st. I'm at the back of that range until I see him back at full strength."
  },
  "Christian Gurdak": {
-  "why": "Gurdak is a productive Big Ten big who scores and rebounds. No outlet has him yet. His efficiency drops against good teams, and he doesn't pass much, so he's at the top of Tier F for now."
+  "why": "Gurdak is a productive Big Ten big who scores and rebounds. No outlet has him yet. His efficiency drops against good teams, and he doesn't pass much, but the production earns him a spot in Tier D."
  },
  "Ivan Juric": {
   "scouts": "@Layup_Scouting has tracked the Croatian 7-footer since his freshman year, and @WCEHoops lists him among the 50 best rebounders in college basketball. The SPYDR draft model rates him as the best rebounder in the class for his position."
@@ -165,12 +167,21 @@ FIX = {
   "why": "Placide is a 6-11 freshman starter who scores, rebounds and creates turnovers, and he's held up against good teams. The outlets have him between 39th and 105th. His free-throw shooting and lack of range keep him in the 60s."
  },
  "Tounde Yessoufou": {
-  "why": "Yessoufou has first-round tools: strength, a 6-10 wingspan and defensive playmaking. The outlets have him between 13th and 37th. I'm toward the back of that range because his efficiency drops against the best teams on St. John's schedule, and his hot shooting start has cooled. His defense gives him a real floor."
+  "why": "Yessoufou has first-round tools: strength, a 6-10 wingspan and defensive playmaking. The outlets have him between 13th and 37th. I'm behind all of them, in Tier D, because his efficiency drops against the best teams on St. John's schedule, and his hot shooting start has cooled. His defense gives him a real floor."
  },
  "Daniel Jacobsen": {
   "why": "Jacobsen is my biggest disagreement with the outlets in the top 35. They average out around 50th, with NBA Draft Room at 18 and Sam Vecenie at 81. I trust what I see: a 7-3 center who scores efficiently against good teams, takes care of the ball and makes his free throws. Size and touch like his don't come around often."
  },
  "Motiejus Krivas": {
   "why": "Krivas is the best big in the country right now, and he's doing it against everyone. His production holds up against the best teams on Arizona's schedule. I'm higher than most outlets because a 7-2 center who scores this efficiently, rebounds and protects the rim is an NBA starter. That's why he's in Tier S. His age and his trouble switching are why he's fourth and not higher."
+ },
+ "Braden Frager": {
+  "extra": "He scored 44 against Fairleigh Dickinson on 12-of-17 from three. He was Big Ten Sixth Man of the Year as a redshirt freshman. He scored 31 on 13 of 19, with 5 threes, against New Haven."
+ },
+ "Rodney Rice": {
+  "extra": "He played at Virginia Tech and Maryland before USC. He scored 42 on 16 of 30, with 6 threes, against Purdue."
+ },
+ "Sayon Keita": {
+  "extra": "He played for FC Barcelona's junior team before UNC. He had 8 blocks and 12 rebounds against Cal."
  }
 }
