@@ -8,10 +8,12 @@ FIX = {
   "why": "Williams is an outstanding defender. He's long and athletic, he guards the ball, and he blocks shots and gets steals for a wing. On offense he finishes at an elite rate, a lot of it on dunks, and his two-man game with Tomislav Ivisic is one of Illinois' best actions. He's made his few threes and crashes the glass. No outlet has him yet. I have him ahead of Ethan Brown because his defense and finishing give him a higher floor. He needs to get stronger."
  },
  "Ethan Brown": {
-  "str": "He's one of the best shooters on the board, on high volume. He moves the ball, rarely turns it over and rebounds well for a guard. His jumper has almost no dip, so he gets it off quickly, something Klay Thompson does at times."
+  "str": "He's one of the best shooters on the board, on high volume. He moves the ball, rarely turns it over and rebounds well for a guard. His jumper has almost no dip, so he gets it off quickly, something Klay Thompson does at times.",
+  "scouts": "Wasserman says he's acing the connector role at Illinois: he shoots it, moves it, rebounds like a forward and gets steals. Owen Jury calls him the hot commodity of Draft Twitter. On X, @Scouting_Col says he's a real two-way player who can flat-out shoot, but not the most physically imposing guy. @CollegeHoopsIG is torn on him: very smart, makes the right read and is an elite spot-up shooter, but the rim pressure is a question."
  },
  "Jalen Haynes": {
-  "why": "Haynes is one of the most efficient high-volume scorers in the country, and KJ Scouting flagged his athleticism. No outlet has him yet, but the scoring and athleticism are enough for me to move him into Tier D. He hasn't played a strong opponent, so I expect him at a bigger school next season."
+  "why": "Haynes is one of the most efficient high-volume scorers in the country, and KJ Scouting flagged his athleticism. No outlet has him yet, but the scoring and athleticism are enough for me to move him into Tier D. He hasn't played a strong opponent, so I expect him at a bigger school next season.",
+  "scouts": "KJ Scouting has called him a potential first-round pick and one of the best underclassmen in college basketball. KJ Scouting has him 6th on his big board and calls him extremely underrated, a taller point guard with three-level scoring, playmaking, athleticism and cutting. KJ's main concern is his defense."
  },
  "Roman Domon": {
   "why": "Domon is a forward-sized ball handler who creates his own shot, and B/R has him 37th. I'm a little below that, at the end of Tier D, because his three-point shooting has dropped off and his efficiency comes and goes against good teams."
@@ -30,13 +32,15 @@ FIX = {
   "why": "Hugo is an explosive athlete who has scored against grown men in France's top league since he was 17. The outlets have him anywhere from 7th to 41st. I moved him into Tier D because he went backward this year when a jump was expected. He still hasn't added creation or passing, and his shooting dipped early this season. The athleticism and the catch-and-shoot jumper keep him near Tier C."
  },
  "Najai Hines": {
-  "why": "Hines is an efficient, physical big who protects the rim, and he's been good against strong teams. ESPN has him 42nd. I'm a little lower because he doesn't stretch the floor and teams will want proof of his conditioning. He has a lot of upside for a sophomore center."
+  "why": "Hines is an efficient, physical big who protects the rim, and he's been good against strong teams. ESPN has him 42nd. I'm a little lower because he doesn't stretch the floor and teams will want proof of his conditioning. He has a lot of upside for a sophomore center.",
+  "scouts": "Wasserman pointed out before the season that he was the only player on record with offensive rebounding and block rates both above 15% over 500 minutes. CBS's Isaac Trotter picked him as one of the breakout bigs of the season. @drewxnorton ranks him 4th among centers in the class, behind Krivas, Moreno and Ngongba."
  },
  "Pryce Sandfort": {
   "why": "Sandfort is one of the best shooters in college basketball, and his shooting holds up against good teams. The outlets have him between 21st and 49th, and I'm at the back of that range. His age and his defense are why he's just outside Tier D."
  },
  "Jeremy Fears Jr.": {
-  "why": "Fears is one of the best point guards in college basketball, and he's on pace for a record assist rate. The outlets have him between 26th and 58th. I have him just outside Tier D because of my translation check: big assist numbers from a 6-2 guard who isn't explosive don't always carry to the NBA."
+  "why": "Fears is one of the best point guards in college basketball, and he's on pace for a record assist rate. The outlets have him between 26th and 58th. I have him just outside Tier D because of my translation check: big assist numbers from a 6-2 guard who isn't explosive don't always carry to the NBA.",
+  "scouts": "Finkelstein calls him a leader and playmaker whose improved three answers the biggest question about him. Wasserman says he's on pace for the highest assist rate on record but still hasn't added three-point volume. Kline sees a senior who controls the tempo. He had a triple-double against Drake. @GothamProspects calls him the most interesting point guard in the class: 6-1 with a 6-5 wingspan, 200 pounds and excellent control and pace."
  },
  "Kam Taylor": {
   "scouts": "KJ Scouting calls him one of the most intriguing prospects in college basketball and said over the summer that he has lottery potential. He had 30 points, 7 rebounds, 2 steals and 2 blocks in a win over Syracuse, and Owen Jury says he's really starting to come into his own.",
@@ -49,7 +53,7 @@ FIX = {
   "scouts": "CBS's Adam Finkelstein calls him a skilled, smart playmaker with defensive numbers to match, and says size is his only real question. ESPN's Jeremy Woo thinks he has the best shooting mechanics of the top group and projects him as a Derrick White-type guard. B/R's Jonathan Wasserman compares him to Tyrese Maxey and flags the 180-pound frame. Owen Jury calls him a potential No. 1 pick. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 4.6%. CBB Analytics has him among the top scorers in the country against ranked teams."
  },
  "Toni Bryant": {
-  "scouts": "Kline calls him a dominant, efficient finisher and an electric weak-side defender who also makes threes and free throws. Wasserman compares him to Christian Wood. Owen Jury says he has kinks to work out, but his skill set and motor almost guarantee him a leash in the NBA. No Ceilings says he went from a raw prospect to one of the biggest risers on boards. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 5.0%."
+  "scouts": "Kline calls him a dominant, efficient finisher and an electric weak-side defender who also makes threes and free throws. Wasserman compares him to Christian Wood. Owen Jury says he has kinks to work out, but his skill set and motor almost guarantee him a leash in the NBA. No Ceilings says he went from a raw prospect to one of the biggest risers on boards. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 5.0%. @JackDAnder defends his low usage, pointing out how much of his time he spends next to bigger scorers."
  },
  "Michael Ruzic": {
   "scouts": "Finkelstein says he has improved since arriving at LSU and rebounds and blocks shots well. Kline and Sweeney like a mobile 7-footer who protects the rim and makes pick-and-pop threes. Wasserman compares him to Nikola Vucevic and points out he played 78 games in Spain's ACB before college. Ben Pfeifer's hand-tracking has one of the lowest negative play rates he's charted for him, at 5.5%."
@@ -91,7 +95,7 @@ FIX = {
   "scouts": "Finkelstein says the jumper now looks like it will translate, and the question is how he plays off the ball. Woo flags his playmaking, defense and rebounding, plus a soft USC schedule. Wasserman compares him to Kevin Martin. Owen Jury says he's making a real push for No. 1, even though Jury wouldn't make that case himself. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 19.9%."
  },
  "Andrej Stojakovic": {
-  "scouts": "Finkelstein calls him one of the best players in college basketball, with strong rim pressure and balance but an inconsistent jumper. Woo sees a strong slasher and defender whose three is weak. Wasserman compares him to Jaime Jaquez Jr. and says scouts want more threes, though a capable shot may be enough. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 19%. CBB Analytics has him leading the country in scoring against ranked teams."
+  "scouts": "Finkelstein calls him one of the best players in college basketball, with strong rim pressure and balance but an inconsistent jumper. Woo sees a strong slasher and defender whose three is weak. Wasserman compares him to Jaime Jaquez Jr. and says scouts want more threes, though a capable shot may be enough. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 19%. CBB Analytics has him leading the country in scoring against ranked teams. @GothamProspects calls it a national player of the year-style season and points to his 6-9 wingspan and 210-pound frame."
  },
  "Matas Vokietaitis": {
   "scouts": "Finkelstein calls him an imposing rebounder with an NBA frame and a good handle for his size. Wasserman likes his finishing, post scoring and offensive rebounding but sees limited upside. Ben Pfeifer's hand-tracking has one of the highest negative play rates he's charted for him, at 17.7%."
@@ -118,7 +122,7 @@ FIX = {
   "scouts": "Wasserman has him 33rd in his Dec. 22 mock as a 6-11 forward who broke out in a high-usage role with his handle, post game and touch. KJ Scouting calls him one of the most underrated prospects in the class. CBB Analytics has him among the top scorers in the country against ranked teams."
  },
  "John Mobley Jr.": {
-  "scouts": "Wasserman has him 25th in his Dec. 22 mock and compares him to Jared McCain because of his shotmaking. @drewxnorton says it's past time to talk about him as a real NBA prospect. He scored 32 against Kansas. CBB Analytics has him among the top scorers in the country against ranked teams.",
+  "scouts": "Wasserman has him 25th in his Dec. 22 mock and compares him to Jared McCain because of his shotmaking. @drewxnorton says it's past time to talk about him as a real NBA prospect. He scored 32 against Kansas. CBB Analytics has him among the top scorers in the country against ranked teams. @michaelknowball calls him one of the best three-point and pull-up shooters in recent college history, with elite playmaking and very few turnovers. Ben Pfeifer and @AmineOHoops have both asked whether he's a first-round talent.",
   "extra": "He scored 35 at Nebraska with nine threes. He scored 30 with 7 threes against Oregon."
  },
  "Jalen Shelley": {
@@ -147,7 +151,8 @@ FIX = {
   "why": "Lewis is a 6-7 wing who shoots it on volume, and B/R has him 44th. I'm at 40 and moved him into Tier D because wings with size who can shoot stay on boards. His efficiency drops against good teams, and he turns it over a lot for his role."
  },
  "David Mirkovic": {
-  "why": "Mirkovic averaged 13 and 8 for a Final Four team as a freshman, and that's most of why he's here. He missed the first month after foot surgery and an emergency appendectomy, and he's working his way back on limited minutes. The outlets have him between 15th and 31st. I'm at the back of that range until I see him back at full strength."
+  "why": "Mirkovic averaged 13 and 8 for a Final Four team as a freshman, and that's most of why he's here. He missed the first month after foot surgery and an emergency appendectomy, and he's working his way back on limited minutes. The outlets have him between 15th and 31st. I'm at the back of that range until I see him back at full strength.",
+  "scouts": "Finkelstein sees a skilled, savvy forward with underrated size and a question mark on defense. Kline calls him a strong, creative post player and passer who has been a negative defender. Wasserman compares him to Danny Wolf and says he's been a versatile scorer since coming back. Illinois fans have noticed he isn't fitting as smoothly this year, giving up touches in a slower post-up role for a team that wins."
  },
  "Christian Gurdak": {
   "why": "Gurdak is a productive Big Ten big who scores and rebounds. No outlet has him yet. His efficiency drops against good teams, and he doesn't pass much, but the production earns him a spot in Tier D."
@@ -177,12 +182,40 @@ FIX = {
   "why": "Krivas is the best big in the country right now, and he's doing it against everyone. His production holds up against the best teams on Arizona's schedule. I'm higher than most outlets because a 7-2 center who scores this efficiently, rebounds and protects the rim is an NBA starter. That's why he's in Tier S. His age and his trouble switching are why he's fourth and not higher."
  },
  "Braden Frager": {
-  "extra": "He scored 44 against Fairleigh Dickinson on 12-of-17 from three. He was Big Ten Sixth Man of the Year as a redshirt freshman. He scored 31 on 13 of 19, with 5 threes, against New Haven."
+  "extra": "He scored 44 against Fairleigh Dickinson on 12-of-17 from three. He was Big Ten Sixth Man of the Year as a redshirt freshman. He scored 31 on 13 of 19, with 5 threes, against New Haven.",
+  "scouts": "He made Nebraska history with 44 points and 12 threes against FDU. Owen Jury called him the biggest prospect standout in Nebraska's wild game with Missouri. On X, @Scouting_Col says there's a real case he's Nebraska's best NBA prospect because of the shot, his movement off the ball and his athleticism. B/R's Jonathan Wasserman called his shotmaking lethal at 6-7 and 220 pounds after he followed a 44-point game with 31. Wasserman notes that wings who rarely create for others have a low NBA hit rate, but he sees specialist potential in how Frager scores off the ball."
  },
  "Rodney Rice": {
   "extra": "He played at Virginia Tech and Maryland before USC. He scored 42 on 16 of 30, with 6 threes, against Purdue."
  },
  "Sayon Keita": {
   "extra": "He played for FC Barcelona's junior team before UNC. He had 8 blocks and 12 rebounds against Cal."
+ },
+ "Tyler Tanner": {
+  "scouts": "Kline calls him the Wooden Award frontrunner, a disruptive defender and a quick-trigger shooter, but worries about the NBA's bias against small guards. Sweeney notes a rough combine sent him back to school. Jon Rothstein listed him as the Wooden Award favorite in early December. @mcfNBA says he plays bigger than any prospect in the class by the numbers, leading all 2027 prospects in statistical height difference."
+ },
+ "Killyan Toure": {
+  "scouts": "@PDTScouting called him one of the most dangerous defensive weapons in college basketball as a freshman, and @realLatifLove watched him give Bennett Stirtz major problems. He was cleared for contact on Dec. 20. He returned from shoulder surgery with 19 points on 8 of 10, 5 rebounds, 5 assists and 6 steals in his season debut."
+ },
+ "Klark Riethauser": {
+  "scouts": "@nbadraftpoint made him his biggest riser this fall and ranked him 11th, citing a real NBA skill set for a 6-8 wing. Owen Jury hears he'll likely end up a top-30 player and is waiting to see more games this season. @AmineOHoops liked that debut, especially his defense, which he said looked easy for him all game. @nbadraftpoint called his first start back a solid outing, with 6 rebounds and 3 steals against ASVEL, and he has also debuted in the FIBA Europe Cup."
+ },
+ "Somto Cyril": {
+  "scouts": "Wasserman has him 60th in his latest mock and points to a 6-11 frame, a 7-7 wingspan and an elite block rate for the third straight season. He led the country in dunks last season. @MeeksKnowsBall asks why he isn't on more mock drafts, calling him a classic second-round rim-running lob threat."
+ },
+ "Julius Price": {
+  "scouts": "Wasserman likes his speed in transition and his pull-up threes and drives out of pick-and-roll. KJ Scouting calls him one of the most underrated prospects in the class. @Jpeezzy31 sees him as a second-round prospect without an above-average NBA point guard trait yet."
+ },
+ "Donovan Dent": {
+  "scouts": "@EDemirNBA calls him the player LSU relies on in big moments. He had 21 points, 9 rebounds and 11 assists in an exhibition against UCF. He and Chris Paul are the only players in the last 30 years to start a season 14-0 with that many assists."
+ },
+ "Stefan Vaaks": {
+  "scouts": "Wasserman compares him to Baylor Scheierman and says he has matched last season's production with better efficiency inside the arc and better rebounding, though his athleticism limits his rim pressure. On X, @Scouting_Col calls him an NBA-level scorer whose shooting is still elite in a different role at Illinois. B/R's Jonathan Wasserman mocked him to the Celtics in his latest mock."
+ },
+ "Coen Carr": {
+  "scouts": "He had 21 points and 10 rebounds to send Michigan State to the Sweet 16 last March. He's one of the most explosive in-game dunkers in college basketball."
+ },
+ "Trent Egbiremolen": {
+  "scouts": "@Scouting_Col says the scouts who came to Siena for Tim Ibukunoluwa should pay attention to him too, and @EDemirNBA sees a clear path to the first round in the 2028 draft. He blocked the shot that sealed Siena's win at Monmouth. Siena fans point to his late-game stretches as the reason he's an NBA prospect."
  }
 }
