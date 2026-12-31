@@ -250,7 +250,7 @@ def player_page(p, ctx):
     s = slug(p['name']); url = f'{SITE}players/{s}/'
     e = E.get(p['name'])
     tier = p.get('tier', 'W')
-    title = f"{p['name']} Scouting Report, 2027 NBA Draft | Gar's Scouting Report"
+    title = f"{p['name']} Scouting Report, 2027 NBA Draft | Gar's Front Office"
     why = r.get('why') or p.get('note', '')
     desc = f"No. {p['rank']} on Gar's 2027 NBA Draft big board. {p['name']} ({p['pos']}, {p['team']}): {why}"[:300]
     ld = {"@context": "https://schema.org", "@graph": [
@@ -354,7 +354,7 @@ def player_page(p, ctx):
 
 def players_index(board, TEAMS, txt, iso):
     url = SITE + 'players/'
-    title = f"2027 NBA Draft Prospects: All {len(board)} Scouting Reports | Gar's Scouting Report"
+    title = f"2027 NBA Draft Prospects: All {len(board)} Scouting Reports | Gar's Front Office"
     desc = "Every prospect on Gar's 2027 NBA Draft big board, with full scouting reports, stats, NBA comps and outlet rankings."
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "dateModified": iso}
     out = [head(title, desc, url, 1, ld).replace('../tools/', '../tools/')]
@@ -401,7 +401,7 @@ STAT_COLS = [('g', 'G', 0), ('mp', 'MIN', 1), ('pts', 'PTS', 1), ('reb', 'REB', 
 
 def stats_page(rows, TEAMS, txt, iso):
     url = SITE + 'stats/'
-    title = "2027 NBA Draft Prospect Stats: Sortable Leaderboard | Gar's Scouting Report"
+    title = "2027 NBA Draft Prospect Stats: Sortable Leaderboard | Gar's Front Office"
     desc = "Sortable 2026-27 stats for every prospect on Gar's 2027 NBA Draft big board. Filter by position, tier and league, and switch between per game and per 36 minutes."
     ld = {"@context": "https://schema.org", "@type": "Dataset", "name": "2027 NBA Draft prospect stats", "url": url, "dateModified": iso,
           "description": desc, "creator": {"@type": "Organization", "name": "Gar's Scouting Report"}}

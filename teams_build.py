@@ -155,7 +155,7 @@ def rule_block(orig, rnd, rule, team, up):
 def team_page(t):
     url = f'{SITE}teams/{t.lower()}/'
     nm = name(t)
-    title = f"{nm} 2027 NBA Draft Picks, Lottery Odds and Needs | Gar's Scouting Report"
+    title = f"{nm} 2027 NBA Draft Picks, Lottery Odds and Needs | Gar's Front Office"
     desc = f"Every 2027 first and second-round pick the {nm} own or owe, with protections and swaps, live lottery odds, team needs and the best fits on Gar's big board."
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": url,
           "about": {"@type": "SportsTeam", "name": nm, "sport": "Basketball", "memberOf": {"@type": "SportsOrganization", "name": "NBA"}}}
@@ -186,7 +186,7 @@ def team_page(t):
 
 def teams_index():
     url = SITE + 'teams/'
-    title = "NBA Teams: 2027 Draft Picks, Lottery Odds and Needs | Gar's Scouting Report"
+    title = "NBA Teams: 2027 Draft Picks, Lottery Odds and Needs | Gar's Front Office"
     desc = "All 30 NBA teams with every 2027 draft pick they own or owe, live lottery odds and team needs."
     out = [head(title, desc, url, 1, {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url})]
     out.append('<div class="hero"><div class="kicker">2027 NBA Draft</div><h1>Teams</h1><p>Every team\'s 2027 picks, with protections and swaps spelled out, plus live lottery odds and team needs. Want every pick in one place? Use the <a href="../draft-picks/">pick tracker</a>. Want every team\'s needs side by side? See <a href="../needs/">Team Needs</a>.</p></div>')
@@ -200,7 +200,7 @@ def teams_index():
 
 def tracker():
     url = SITE + 'draft-picks/'
-    title = "2027 NBA Draft Pick Tracker: Every Pick, Owner and Protection | Gar's Scouting Report"
+    title = "2027 NBA Draft Pick Tracker: Every Pick, Owner and Protection | Gar's Front Office"
     desc = "Who owns every 2027 NBA Draft pick. Projected order under the 3-2-1 lottery, the chance each team ends up with each conditional pick, and every protection and swap."
     out = [head(title, desc, url, 1, {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": url})]
     out.append('''<div class="hero"><div class="kicker">2027 NBA Draft</div><h1>Pick Tracker</h1>
@@ -220,7 +220,7 @@ def tracker():
 
 def needs_page():
     url = SITE + 'needs/'
-    title = "2027 NBA Draft Team Needs for All 30 Teams | Gar's Scouting Report"
+    title = "2027 NBA Draft Team Needs for All 30 Teams | Gar's Front Office"
     desc = "Every NBA team's 2027 draft needs in one place: projected picks, positional needs, the core of each roster and the best fits on Gar's big board."
     out = [head(title, desc, url, 1, {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": url})]
     out.append("""<style>

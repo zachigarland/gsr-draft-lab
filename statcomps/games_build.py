@@ -98,7 +98,7 @@ for day in sorted(rec, reverse=True):
     rec_html.append(f'<h3>{day.strftime("%A, %b %-d")}</h3><div class="tbl"><table class="t"><thead><tr><th class="num">Rk</th><th>Prospect</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th><th class="num">STL</th><th class="num">BLK</th><th class="num">FG</th><th class="num">3P</th><th class="num">FT</th><th class="num">MIN</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
 thru = max(rec) if rec else None
-title = "2027 NBA Draft Prospect Games: Schedule and Box Scores | Gar's Scouting Report"
+title = "2027 NBA Draft Prospect Games: Schedule and Box Scores | Gar's Front Office"
 desc = "Upcoming college games with 2027 NBA Draft prospects from Gar's big board, plus each prospect's box score from the last week."
 page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">

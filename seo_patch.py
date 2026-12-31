@@ -5,7 +5,7 @@ def apply(h, board, date_iso="2026-11-23", date_txt="Nov 23, 2026"):
         assert h.count(a) == 1, a
         return h.replace(a, b)
     h = sub("<title>Gar's Scouting Report Draft Lab</title>",
-            f"<title>2027 NBA Draft Big Board and Rankings ({date_txt}) | Gar's Scouting Report</title>")
+            f"<title>2027 NBA Draft Big Board and Rankings ({date_txt}) | Gar's Front Office</title>")
     h = re.sub(r'<meta name="description" content="[^"]*">',
         f'<meta name="description" content="2027 NBA Draft big board: {n} prospects ranked with 2026-27 stats, heights, international players and NBA comps. Top 5: '
         + ", ".join(p["name"] for p in board[:5]) + f'. Updated {date_txt} by Gar\'s Scouting Report (@GarsFrontOffice).">', h, count=1)
