@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2027 NBA Draft Lottery Simulator (3-2-1 Lottery) | Gar's Front Office</title>
 <meta name="description" content="Simulate the 2027 NBA Draft Lottery under the new 3-2-1 format with live standings, full pick odds and traded-pick ownership. Then take the order into a mock draft.">
-<link rel="canonical" href="https://zachigarland.github.io/gsr-draft-lab/lottery/">
+<link rel="canonical" href="https://garsfrontoffice.com/lottery/">
 <meta property="og:title" content="2027 NBA Draft Lottery Simulator | Gar's Front Office">
 <meta property="og:description" content="3-2-1 lottery odds, live standings and traded picks. Sim it, then mock it.">
-<meta property="og:image" content="https://zachigarland.github.io/gsr-draft-lab/og-board.png?v=20261231">
+<meta property="og:image" content="https://garsfrontoffice.com/og-board.png?v=20261231">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@
 .rules li{margin:4px 0}
 .divider td{background:var(--panel-2);font-family:var(--mono);font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2027 NBA Draft Lottery Simulator", "description": "Simulate the 2027 NBA Draft Lottery under the new 3-2-1 format with live standings and traded picks.", "url": "https://zachigarland.github.io/gsr-draft-lab/lottery/", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"}, "isPartOf": {"@type": "WebSite", "name": "Gar's Scouting Report", "url": "https://zachigarland.github.io/gsr-draft-lab/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2027 NBA Draft Lottery Simulator", "description": "Simulate the 2027 NBA Draft Lottery under the new 3-2-1 format with live standings and traded picks.", "url": "https://garsfrontoffice.com/lottery/", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"}, "isPartOf": {"@type": "WebSite", "name": "Gar's Scouting Report", "url": "https://garsfrontoffice.com/"}}</script>
 </head>
 <body>
 <div class="wrap">
@@ -89,7 +89,7 @@
   <div class="pagenote">Gar's Scouting Report · Standings from ESPN. Traded-pick rules as of <span id="ownasof"></span>. Not affiliated with the NBA.</div>
 </div>
 
-<script src="../tools/shell.js?v=20261231b" defer></script>
+<script src="../tools/shell.js?v=20261231c" defer></script>
 <script src="../tools/tools.js?v=20261219d"></script>
 <script src="../tools/bpi.js?v=20261215c"></script>
 <script>
@@ -160,7 +160,7 @@ $("#tomock").onclick = ()=>{ location.href = "../mock/?src=lottery"; };
 $("#l-east").onchange = $("#l-west").onchange = ()=>{ last=null; renderOdds(); $("#res").innerHTML='<div class="small">Play-in changed. Sim again.</div>'; ["#tomock","#img","#txt"].forEach(s=>$(s).disabled=true); };
 
 $("#txt").onclick = ()=>{
-  const t = "My 2027 NBA Draft Lottery sim (3-2-1 rules):\n" + last.own.slice(0,8).map(p=>`${p.pick}. ${GSR.teamName(p.owner)}${p.owner!==p.orig?` (via ${p.orig})`:""}`).join("\n") + "\n\nSim yours: https://zachigarland.github.io/gsr-draft-lab/lottery/";
+  const t = "My 2027 NBA Draft Lottery sim (3-2-1 rules):\n" + last.own.slice(0,8).map(p=>`${p.pick}. ${GSR.teamName(p.owner)}${p.owner!==p.orig?` (via ${p.orig})`:""}`).join("\n") + "\n\nSim yours: https://garsfrontoffice.com/lottery/";
   GSR.copy(t, "Copied the top 8");
 };
 $("#img").onclick = async ()=>{

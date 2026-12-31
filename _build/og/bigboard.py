@@ -138,7 +138,7 @@ def main():
     # footer
     R(0, H - FOOT, W, H, "#161618" if dark else "#F5F5F6")
     R(0, H - FOOT, W, H - FOOT + 4, C["red"])
-    T(PAD, H - 24, "zachigarland.github.io/gsr-draft-lab", mono(18), C["sub"])
+    T(PAD, H - 24, "garsfrontoffice.com", mono(18), C["sub"])
     T(W - PAD, H - 24, "FULL BOARD, STATS AND REPORTS ON THE SITE", cond_b(22), C["sub"], "rs")
 
     stamp = datetime.strptime(a.date, "%b %d, %Y").strftime("%Y-%m-%d")

@@ -21,7 +21,7 @@
 
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
-  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261231a"; document.head.appendChild(thc);
+  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261231c"; document.head.appendChild(thc);
   const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261231a"; document.head.appendChild(brc);
   if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
@@ -69,6 +69,17 @@
       document.documentElement.style.setProperty("--gsr-hd", hd.offsetHeight+"px"); };
     fit(); addEventListener("resize", fit); document.body.style.paddingBottom = "0";
     initSearch();
+    // one-time notice: saves made on the old zachigarland.github.io address can be brought over
+    try{
+      const tool = /\/(mock|bigboard|nba-gm|cbb-gm)\//.exec(location.pathname);
+      const has = {mock:()=>localStorage.getItem("gsrMock"), bigboard:()=>localStorage.getItem("gsrBoard"), "nba-gm":()=>localStorage.getItem("gfo_nbagm_slots")&&localStorage.getItem("gfo_nbagm_slots")!=="[]", "cbb-gm":()=>localStorage.getItem("gfoMovedCBB")};
+      if(tool && Date.now() < Date.UTC(2027,1,15) && !localStorage.getItem("gfoMoveHide") && !has[tool[1]]()){
+        const bar = document.createElement("div"); bar.className = "gsr-move";
+        bar.innerHTML = `<span>Made saves on the old zachigarland.github.io address? <a href="${BASE}move/">Bring them over</a></span><button type="button" aria-label="Hide this notice">×</button>`;
+        bar.querySelector("button").onclick = () => { try{ localStorage.setItem("gfoMoveHide","1"); }catch(e){} bar.remove(); };
+        hd.insertAdjacentElement("afterend", bar);
+      }
+    }catch(e){}
     // wide tables that scroll sideways need to be reachable by keyboard
     const scrollRegions = () => document.querySelectorAll(".scrollx,.tablewrap").forEach(el=>{ if(el.scrollWidth>el.clientWidth+2 && !el.hasAttribute("tabindex")){ el.tabIndex = 0; el.setAttribute("role","region"); if(!el.getAttribute("aria-label")) el.setAttribute("aria-label","Scrollable table"); } });
     scrollRegions(); setTimeout(scrollRegions, 2500); addEventListener("resize", scrollRegions);

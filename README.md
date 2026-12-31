@@ -2,7 +2,7 @@
 
 Preseason 2027 NBA Draft big board by [@GarsFrontOffice](https://x.com/GarsFrontOffice).
 
-Live site: https://zachigarland.github.io/gsr-draft-lab/
+Live site: https://garsfrontoffice.com/
 
 - 80 prospects in five tiers, each with depth chart role, last season stats, fan-site outlook and a boom / projection / bust comp set
 - Cross-checked against ESPN, Bleacher Report, CBS, NBA Draft Room, Tankathon and HoopObsession

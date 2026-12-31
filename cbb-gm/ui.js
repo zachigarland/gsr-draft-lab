@@ -632,7 +632,7 @@ function drawBracket(){
   // Opening Round along the bottom
   x.textAlign="left"; x.fillStyle="#D71920"; x.font=font(800,22); x.fillText("OPENING ROUND",30,1048);
   N.orGames.forEach((q,i)=>{ const X=30+(i%6)*258+(i>=6?0:0), Y=i<6?1062:1062+56; box(q.h,X,Y,124,q.w===q.h,q.w?q.hs:null); box(q.a,X+128,Y,124,q.w===q.a,q.w?q.as:null); });
-  x.textAlign="center"; x.fillStyle="#8A8D91"; x.font="500 15px 'IBM Plex Mono',monospace"; x.fillText("76-team field · simulated in CBB GM · zachigarland.github.io/gsr-draft-lab/cbb-gm",cx,H-12);
+  x.textAlign="center"; x.fillStyle="#8A8D91"; x.font="500 15px 'IBM Plex Mono',monospace"; x.fillText("76-team field · simulated in CBB GM · garsfrontoffice.com/cbb-gm",cx,H-12);
   return c;
 }
 

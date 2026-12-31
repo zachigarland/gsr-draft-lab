@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Move your saves | Gar's Front Office</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/tools.css?v=20261215c">
+<script src="../tools/shell.js?v=20261231c" defer></script>
+<style>.mv{max-width:700px}.mv p,.mv li{font-size:16px;line-height:1.55}.mv .ok{color:#067647}.mv .err{color:#B42318}</style>
+</head>
+<body>
+<div class="wrap">
+<main id="main" class="mv">
+  <h1>Move your saves</h1>
+  <div id="out">
+    <p>The site moved from zachigarland.github.io to garsfrontoffice.com, and your browser kept your mocks, boards and GM saves under the old address.</p>
+    <p><a class="btn primary" href="https://zachigarland.github.io/move/">Bring my saves over</a></p>
+    <p class="small">That opens a page on the old address that copies your saves here. Nothing is uploaded anywhere, and saves you've already made on garsfrontoffice.com are never replaced.</p>
+  </div>
+</main>
+</div>
+<script>
+(function(){
+const FROM = "https://zachigarland.github.io";
+const out = document.getElementById("out");
+const ls = k => { try{ return localStorage.getItem(k); }catch(e){ return null; } };
+const lsSet = (k,v) => { try{ localStorage.setItem(k,v); return true; }catch(e){ return false; } };
+function idbOpen(name, store){ return new Promise((res,rej)=>{ const r=indexedDB.open(name,1); r.onupgradeneeded=()=>r.result.createObjectStore(store); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); }
+async function idbGet(name, store, k){ try{ const db=await idbOpen(name,store); return await new Promise((res,rej)=>{ const q=db.transaction(store).objectStore(store).get(k); q.onsuccess=()=>res(q.result); q.onerror=()=>rej(q.error); }); }catch(e){ return null; } }
+async function idbPut(name, store, k, v){ const db=await idbOpen(name,store); return new Promise((res,rej)=>{ const t=db.transaction(store,"readwrite"); t.objectStore(store).put(v,k); t.oncomplete=()=>res(); t.onerror=()=>rej(t.error); }); }
+async function apply(p){
+  const moved=[], kept=[];
+  const label = {gsrMock:"Mock draft", gsrBoard:"Board Builder board", gfo_nbagm_save_v1:"Older NBA GM save"};
+  for(const [k,v] of Object.entries(p.ls||{})){
+    if(ls(k)!=null){ if(label[k]) kept.push(label[k]); continue; }
+    if(lsSet(k,v) && label[k]) moved.push(label[k]);
+  }
+  let idx=[]; try{ idx=JSON.parse(ls("gfo_nbagm_slots")||"[]"); }catch(e){}
+  for(const L of p.nbagm||[]){
+    const id=L.meta.id, name="NBA GM league: "+(L.meta.name||"League");
+    if(idx.some(x=>x.id===id) || await idbGet("gfo_nbagm","saves","slot:"+id)){ kept.push(name); continue; }
+    L.state.slotId=id; await idbPut("gfo_nbagm","saves","slot:"+id, L.state); idx=[L.meta, ...idx]; moved.push(name);
+  }
+  lsSet("gfo_nbagm_slots", JSON.stringify(idx));
+  for(const [k,v] of Object.entries(p.cbbgm||{})){
+    const name = k==="cbbgmSave3" ? "CBB GM game" : "CBB GM save slot "+k.slice(-1);
+    if(await idbGet("cbbgm","s",k) || ls(k)){ kept.push(name); continue; }
+    await idbPut("cbbgm","s",k,v); moved.push(name);
+  }
+  return {moved, kept};
+}
+if(window.opener){
+  addEventListener("message", async ev => {
+    if(ev.origin!==FROM || ev.source!==window.opener || !ev.data || ev.data.gfoMove!=="data") return;
+    try{
+      const {moved, kept} = await apply(ev.data.payload||{});
+      out.innerHTML = `<p class="ok"><b>${moved.length ? "Moved:" : "Nothing new to move."}</b></p>${moved.length?`<ul>${moved.map(m=>`<li>${m}</li>`).join("")}</ul>`:""}
+        ${kept.length?`<p class="small">Already here, so I left these alone: ${kept.join(", ")}.</p>`:""}
+        <p><a href="../mock/">Mock Draft</a> · <a href="../bigboard/">Board Builder</a> · <a href="../nba-gm/">NBA GM</a> · <a href="../cbb-gm/">CBB GM</a> · <a href="../account/">Save them to an account</a></p>`;
+      ev.source.postMessage({gfoMove:"done"}, FROM);
+    }catch(e){ out.innerHTML = `<p class="err">Something went wrong copying your saves: ${String(e.message||e).replace(/[<>&]/g,"")}. Your saves on the old address are untouched, so you can try again.</p>`; }
+  });
+  out.innerHTML = "<p>Copying your saves…</p>";
+  window.opener.postMessage({gfoMove:"ready"}, FROM);
+}
+})();
+</script>
+</body>
+</html>

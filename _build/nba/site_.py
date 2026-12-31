@@ -2,7 +2,7 @@
 import json,os,re,html,shutil
 from common import *
 V='20261226d'
-SITE='https://zachigarland.github.io/gsr-draft-lab/'
+SITE='https://garsfrontoffice.com/'
 OUT=ROOT+'/nba/'
 DB=json.load(open(W+'/nba_db.json')); LG=json.load(open(W+'/nba_league.json')); PL=DB['players']; DEAD=DB['dead']; TM=LG['teams']
 esc=lambda s: html.escape(str('' if s is None else s),quote=True)

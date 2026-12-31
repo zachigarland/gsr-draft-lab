@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../tools/tools.css?v=20261215c">
-<script src="../tools/shell.js?v=20261231b" defer></script>
+<script src="../tools/shell.js?v=20261231c" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <style>
 .acct{max-width:760px}
@@ -93,6 +93,7 @@
     </div>
   </div>
 
+  <p class="small">Made saves on the old zachigarland.github.io address? <a href="../move/">Bring them over to this site first</a>, then save them to your account.</p>
   <p id="loading">Loading…</p>
 </main>
 </div>
@@ -179,6 +180,7 @@ $("#delacct").onclick = async () => {
 /* ---------- saves ---------- */
 async function listSaves(){ const {data, error} = await sb.from("saves").select("id,kind,name,size_bytes,updated_at").order("updated_at",{ascending:false}); if(error) throw error; return data; }
 async function render(){
+  const hl=document.querySelector(".gsr-acct"); if(hl) hl.textContent = USER ? "My saves" : "Sign in";
   if(RECOVERY){ show("#reset"); return; }
   if(!USER){ show("#out"); $("#lede").hidden=false; return; }
   show("#in"); $("#who").textContent = USER.email;
