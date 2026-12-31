@@ -32,7 +32,7 @@ h1,h2,h3,.tab,.gsr-nav a,.gsr-logo b,.tierhead h3,.rk,.tierpill,.kicker,.mast .k
 
 /* Square corners */
 .mast,.chip,.btn,.seg,.seg button,.viewtog,.viewtog button,select,input,.retnote,.tierhead,.card,.tcard,.ncard,.tbl,
-.gsr-search input,.gsr-theme,.tierpill,.rett,.injt,.badge,.ph{border-radius:2px!important}
+.gsr-search input,.gsr-theme,.gsr-acct,.tierpill,.rett,.injt,.badge,.ph{border-radius:2px!important}
 
 /* ---------- Header and footer ---------- */
 .gsr-hd{background:var(--brand-black)!important;border-bottom:3px solid var(--brand-red)!important;backdrop-filter:none}
@@ -47,7 +47,7 @@ h1,h2,h3,.tab,.gsr-nav a,.gsr-logo b,.tierhead h3,.rk,.tierpill,.kicker,.mast .k
 .gsr-search input{background:#1C1C1F!important;color:#fff!important;border-color:#333338!important}
 .gsr-search input::placeholder{color:#9A9DA2}
 .gsr-search input:focus{outline-color:var(--brand-red)!important}
-.gsr-hd .gsr-theme{color:#fff;border-color:#3A3A40}
+.gsr-hd .gsr-theme,.gsr-hd .gsr-acct{color:#fff;border-color:#3A3A40}
 .gsr-ft{background:var(--brand-black)!important;border-top:3px solid var(--brand-red)}
 .gsr-ft a:hover{color:var(--brand-red)!important}
 
