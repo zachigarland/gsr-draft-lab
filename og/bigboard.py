@@ -28,23 +28,29 @@ items = []
 for p in b:
     if not items or items[-1][1]['tier'] != p['tier']: items.append(('h', p))
     items.append(('p', p))
-# split into 3 columns by height (header = 0.75 of a row), never ending a column on a header
+# column 1 is tiers S and A, tier B starts column 2, the rest splits by height (header = 0.75 of a row)
 H = lambda it: 0.75 if it[0] == 'h' else 1.0
-tot = sum(map(H, items)); cols = [[], [], []]; c = 0; acc = 0
-for k, it in enumerate(items):
-    if c < 2 and acc + H(it) > tot / 3 + 0.4 and cols[c]:
-        if cols[c][-1][0] == 'h': cols[c + 1].append(cols[c].pop())
-        c += 1; acc = sum(map(H, cols[c]))
-    cols[c].append(it); acc += H(it)
+cols = [[], [], []]
+kb = next((k for k, it in enumerate(items) if it[0] == 'h' and it[1]['tier'] not in ('S', 'A')), len(items))
+cols[0] = items[:kb]; rest = items[kb:]
+half = sum(map(H, rest)) / 2; acc = 0
+for it in rest:
+    if acc + H(it) > half + 0.4 and cols[1]:
+        if cols[2] == [] and cols[1][-1][0] == 'h': cols[2].append(cols[1].pop())
+        cols[2].append(it)
+    else:
+        (cols[2] if cols[2] else cols[1]).append(it)
+    acc += H(it)
 def cell(it):
     k, p = it
     if k == 'h':
         return f'<div class="th" style="--c:{TC[p["tier"]]}"><b>{"Watchlist" if p["tier"]=="W" else "Tier "+p["tier"]}</b><span>{e(TD[p["tier"]])}</span></div>'
     t = TEAMS.get(p['team'])
     chip = f'<span class="chip" style="background:{t[1]};color:{t[2]}">{e(t[0])}</span>' if t else ''
-    return (f'<div class="r"><div class="n" style="color:{TC[p["tier"]]}">{p["rank"]}</div><div class="t"><div class="nm">{e(p["name"])}{'<span class="inj">INJ</span>' if p.get("inj") else ""}{'<span class="inj" style="background:#7B61C9">ANOTHER YR</span>' if p.get("ret") else ""}{mv(p)}</div>'
+    return (f'<div class="r"><div class="n" style="color:{TC[p["tier"]]}">{p["rank"]}</div><div class="t"><div class="nm">{e(p["name"])}{'<span class="inj">INJ</span>' if p.get("inj") else ""}{mv(p)}</div>'
             f'<div class="sb">{chip}<span>{e(short(p["team"]))} · {e(p["pos"])}</span></div></div></div>')
-colhtml = ''.join('<div class="col">' + ''.join(cell(i) for i in col) + '</div>' for col in cols)
+NOTE = '<div class="note"><b>How to read this board</b>Every player is ranked as if he enters the 2027 draft, whether or not he goes back to school.</div>'
+colhtml = ''.join('<div class="col">' + ''.join(cell(i) for i in col) + (NOTE if j == 0 else '') + '</div>' for j, col in enumerate(cols))
 F = FONTS
 page = f'''<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Bebas;src:url({F}/bebas-neue/files/bebas-neue-latin-400-normal.woff2)}}
@@ -64,7 +70,7 @@ h1 span{{color:#E2500A}}
 .th{{display:flex;align-items:baseline;gap:10px;border-top:4px solid var(--c);margin-top:6px;padding:8px 0 4px;height:44px}}
 .th b{{font-family:Bebas;font-weight:400;font-size:28px;color:var(--c);letter-spacing:.5px}}
 .th span{{font-family:Plex;font-weight:500;font-size:13.5px;color:#5A6878;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-.r{{display:flex;align-items:center;height:70px;border-bottom:1px solid #E3E8EE;gap:10px}}
+.r{{display:flex;align-items:center;height:65px;border-bottom:1px solid #E3E8EE;gap:10px}}
 .n{{font-family:Bebas;font-size:40px;width:46px;text-align:center;flex:0 0 46px;padding-top:3px}}
 .t{{min-width:0;flex:1}}
 .nm{{font-weight:700;font-size:23px;white-space:nowrap;line-height:1.1;color:#0B2239;overflow:hidden;text-overflow:ellipsis}}
@@ -73,6 +79,9 @@ h1 span{{color:#E2500A}}
 .chip{{font-family:Plex;font-weight:500;font-size:11px;padding:1px 5px;border-radius:4px;letter-spacing:.3px;flex:0 0 auto}}
 .mv{{font-family:Plex;font-weight:500;font-size:13px;margin-left:7px;vertical-align:2px}}
 .inj{{font-family:Plex;font-weight:500;font-size:12px;background:#C8382E;color:#fff;padding:1px 5px;border-radius:4px;margin-left:7px;vertical-align:3px}}
+
+.note{{margin-top:22px;border-left:4px solid #E2500A;background:#F4F6F9;padding:14px 16px;font-size:17px;line-height:1.4;color:#36424F;font-weight:500}}
+.note b{{display:block;font-family:Bebas;font-weight:400;font-size:24px;letter-spacing:.5px;color:#0B2239;margin-bottom:4px}}
 .mv.up{{color:#1E8E4F}}.mv.dn{{color:#C8382E}}.mv.new{{color:#E2500A}}
 .ft{{position:absolute;left:0;right:0;bottom:0;height:66px;background:#0B2239;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 48px;font-family:Plex;font-weight:500;font-size:20px;letter-spacing:1.5px}}
 .ft span:last-child{{color:#C9D6E3;font-size:17px;letter-spacing:.5px}}
