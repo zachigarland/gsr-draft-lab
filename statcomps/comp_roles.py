@@ -1,5 +1,8 @@
 # Short, plain role lines for NBA comps, used in why_comp. Anyone not here gets a line built from his career length.
 ROLE = {
+"Herbert Jones": "a long, athletic 6'7\" wing who became one of the best perimeter defenders in the NBA and a starter",
+"Matisse Thybulle": "a hyper-athletic wing who made All-Defensive teams with steals and blocks while doing little on offense",
+"Josh Okogie": "an explosive, physical defender who bounced around as a bench wing because the shot never came",
 "Day'Ron Sharpe": "a physical backup center who lives on the offensive glass",
 "Kelly Olynyk": "a skilled 7-footer who passes, handles and spaces the floor",
 "Moritz Wagner": "an energetic backup big who can stretch the floor",
