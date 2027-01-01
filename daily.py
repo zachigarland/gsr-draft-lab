@@ -67,6 +67,7 @@ print((_r.stdout or _r.stderr).strip().splitlines()[-1:] )
 # player pages, players index and sitemap (static HTML for Google)
 import players_build
 players_build.build(W + 'site', today_txt, today_iso)
+import seo_players; seo_players.run(W + "site")
 # prospect games page (schedule + last 7 days of box lines)
 _r = subprocess.run([sys.executable, W + 'statcomps/games_build.py', W + 'site'], capture_output=True, text=True)
 print((_r.stdout or _r.stderr).strip().splitlines()[-1:])

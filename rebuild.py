@@ -11,6 +11,7 @@ outlets_text.run()
 subprocess.run(['python3', W + 'build_site_daily.py'], check=True, env=env)
 sys.path.insert(0, W); import players_build
 players_build.build(W + 'site', txt, iso)
+import seo_players; seo_players.run(W + "site")
 shutil.copy(W + 'site/index.html', MAIN + 'index.html')
 shutil.copytree(W + 'site/data', MAIN + 'data', dirs_exist_ok=True)
 shutil.copytree(W + 'site/players', MAIN + 'players', dirs_exist_ok=True)
