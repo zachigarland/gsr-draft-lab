@@ -84,6 +84,14 @@ table.top .t{font:700 13px var(--display);font-style:italic;color:#fff;padding:2
 .nbag a:hover{border-color:var(--fg)}
 .nbag b{display:block;font:italic 700 20px/1.05 var(--display);text-transform:uppercase;margin-bottom:4px}
 .nbag span{font-size:14px;color:var(--muted);line-height:1.4;display:block}
+.tonight{margin:18px 0}
+.tonight h2{margin:0 0 8px}
+#tn-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.tn-g{display:block;padding:10px 12px;border:1px solid var(--line,#DCE3EB);border-left:4px solid #D71920;text-decoration:none;color:inherit}
+.tn-g:hover{background:var(--soft,#F3F5F8)}
+.tn-t{display:block;font-size:12px;opacity:.7;text-transform:uppercase;letter-spacing:.04em}
+.tn-m{display:block;font-weight:700;margin:2px 0}
+.tn-p{display:block;font-size:14px}
 </style>
 </head>
 <body>
@@ -95,6 +103,28 @@ table.top .t{font:700 13px var(--display);font-style:italic;color:#fff;padding:2
     <p>A free 2027 NBA mock draft simulator with trades. No account needed.</p>
     <div class="cta"><a class="go" href="../mock/">Start a mock draft</a><a href="../">See my big board</a><a href="../nba-gm/">Play NBA GM</a></div>
   </header>
+
+  <section class="tonight" id="tonight" hidden>
+    <h2 id="tn-h">Prospects playing today</h2>
+    <div id="tn-list"></div>
+    <p class="small"><a href="../games/">Full schedule and last week's box lines</a> · <a href="../daily/">Play today's Guess the Prospect</a></p>
+  </section>
+  <script>
+  (async function(){
+    try{
+      const label = new Date().toLocaleDateString("en-US",{timeZone:"America/New_York",weekday:"long",month:"short",day:"numeric"});
+      const html = await fetch("../games/").then(r=>r.text());
+      const doc = new DOMParser().parseFromString(html,"text/html");
+      const h = [...doc.querySelectorAll("h3")].find(x=>x.textContent.trim()===label);
+      const tbl = h && h.nextElementSibling; if(!tbl) return;
+      const rows = [...tbl.querySelectorAll("tbody tr")].map(tr=>{ const td=tr.querySelectorAll("td"); const best=[...td[1].querySelectorAll("a")].map(a=>({t:a.textContent, h:a.getAttribute("href"), r:parseInt(a.textContent)})).sort((a,b)=>a.r-b.r); return {time:td[0].textContent, game:td[1].querySelector("b")?td[1].innerHTML.split("<div")[0]:"", tv:td[2]?td[2].textContent:"", best}; })
+        .filter(r=>r.best.length).sort((a,b)=>a.best[0].r-b.best[0].r).slice(0,6);
+      if(!rows.length) return;
+      document.getElementById("tn-list").innerHTML = rows.map(r=>`<a class="tn-g" href="${r.best[0].h}"><span class="tn-t">${r.time}${r.tv?" · "+r.tv:""}</span><span class="tn-m">${r.game}</span><span class="tn-p">${r.best.slice(0,3).map(b=>b.t).join(", ")}</span></a>`).join("");
+      document.getElementById("tonight").hidden = false;
+    }catch(e){}
+  })();
+  </script>
 
   <section class="stand">
     <h2>I'll defend every pick</h2>
