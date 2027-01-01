@@ -93,7 +93,7 @@ h1 span{{color:#E2500A}}
 .ft{{position:absolute;left:0;right:0;bottom:0;height:66px;background:#0B2239;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 48px;font-family:Plex;font-weight:500;font-size:20px;letter-spacing:1.5px}}
 .ft span:last-child{{color:#C9D6E3;font-size:17px;letter-spacing:.5px}}
 </style></head><body><div class="top"></div>
-<div class="hd"><div><div class="k">GAR'S SCOUTING REPORT</div><h1>2027 BIG BOARD <span>{('TOP ' + str(N)) if START == 1 else f'{START}-{END}'}</span></h1></div><div class="dt">UPDATED<b>{e(date.upper())}</b></div></div>
+<div class="hd"><div><div class="k">GAR'S FRONT OFFICE</div><h1>2027 BIG BOARD <span>{('TOP ' + str(N)) if START == 1 else f'{START}-{END}'}</span></h1></div><div class="dt">UPDATED<b>{e(date.upper())}</b></div></div>
 <div class="cols">{colhtml}</div>
 <div class="ft"><span>@GarsFrontOffice</span><span>Full board: garsfrontoffice.com</span></div></body></html>'''
 hp = '/tmp/claude-0/og/bigboard.html'; open(hp, 'w').write(page)

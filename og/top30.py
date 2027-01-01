@@ -63,7 +63,7 @@ h1 span{{color:#E2500A}}
 .ft{{position:absolute;left:0;right:0;bottom:0;height:64px;background:#0B2239;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 48px;font-family:Plex;font-weight:500;font-size:19px;letter-spacing:1.5px}}
 .ft span:last-child{{color:#C9D6E3;font-size:16px;letter-spacing:.5px}}
 </style></head><body><div class="top"></div>
-<div class="hd"><div><div class="k">GAR'S SCOUTING REPORT</div><h1>2027 BIG BOARD <span>TOP 30</span></h1></div><div class="dt">UPDATED<b>{e(date.upper())}</b></div></div>
+<div class="hd"><div><div class="k">GAR'S FRONT OFFICE</div><h1>2027 BIG BOARD <span>TOP 30</span></h1></div><div class="dt">UPDATED<b>{e(date.upper())}</b></div></div>
 <div class="cols"><div>{col1}</div><div>{col2}</div></div>
 <div class="lg">{legend}</div>
 <div class="ft"><span>@GarsFrontOffice</span><span>garsfrontoffice.com</span></div></body></html>'''

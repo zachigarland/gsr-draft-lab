@@ -36,7 +36,7 @@ p{{font-size:28px;font-weight:600;color:#55575C;line-height:1.3;margin-top:22px}
 .r b{{font-family:Bebas;font-weight:400;font-size:34px;color:#D71920}}.n{{font-weight:700;font-size:23px;line-height:1}}.n small{{display:block;font-weight:600;font-size:14px;color:#55575C;margin-top:3px}}
 em{{font-style:normal;font-family:Plex;font-size:15px;text-align:right}}.up{{color:#1E8E3E}}.dn{{color:#D71920}}.eq{{color:#8F9297}}.new{{color:#111}}
 </style></head><body><div class="top"></div><div class="red"></div>
-<div class="l"><div class="k">GAR'S SCOUTING REPORT</div><h1>2027 NBA Draft<span>Big Board</span></h1>
+<div class="l"><div class="k">GAR'S FRONT OFFICE</div><h1>2027 NBA Draft<span>Big Board</span></h1>
 <p>{len(b)} prospects with live stats, game logs, NBA comps and outlet consensus.</p></div>
 <div class="h">@GarsFrontOffice</div><div class="d">UPDATED {e(DATE.upper())}</div>
 <div class="rt"><div class="lab">TOP 10 · MOVES VS LAST WEEK</div>{rows}</div></body></html>"""

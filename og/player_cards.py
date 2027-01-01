@@ -41,13 +41,13 @@ def card(p):
     why = why if len(why) <= 170 else why[:167].rsplit(' ', 1)[0] + '...'
     meta = ' · '.join(x for x in [p['team'], p.get('pos'), p.get('ht'), p.get('cls')] if x)
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="top"></div>
-<div class="wrap"><div class="rk"><small>GSR RANK</small><span style="color:{TC.get(p['tier'], '#111111')}">{p['rank']}</span><span class="tier" style="background:{TC.get(p['tier'], '#999')}">{'Watchlist' if p['tier']=='W' else 'Tier '+p['tier']}</span></div>
+<div class="wrap"><div class="rk"><small>GAR'S RANK</small><span style="color:{TC.get(p['tier'], '#111111')}">{p['rank']}</span><span class="tier" style="background:{TC.get(p['tier'], '#999')}">{'Watchlist' if p['tier']=='W' else 'Tier '+p['tier']}</span></div>
 <div><div class="nm">{CB.avatar(p, TEAMS).replace('width="64" height="64"', 'width="84" height="84"')}<div><h1>{e(p['name'])}{'<span class="inj">INJ</span>' if p.get('inj') else ''}{'<span class="inj" style="background:#55575C">ANOTHER YEAR</span>' if p.get('ret') else ''}</h1><div class="meta">{e(meta)} · {e(TN.get(p['tier'], ''))}</div></div></div>
 <div class="stats">{stats}</div>{'' if s else ('<div class="why" style="border-color:#C8382E">' + (('Injured: ' + e(p.get('inj')) + '. ') if p.get('inj') else 'No 2026-27 games yet. ') + e((p.get('stats') or '')[:150]) + '</div>')}
 <div class="row2"><div class="comps"><div class="lab">NBA COMPS</div><div><i>CEILING</i>{e(p.get('boom'))}</div><div><i>LIKELY</i>{e(p.get('proj'))}</div><div><i>FLOOR</i>{e(p.get('bust'))}</div></div>
 <div><div class="lab">{('PERCENTILE VS ' + sw.get('grp', '').upper() + ' ON THE BOARD') if strengths else ''}</div>{strengths}</div></div>
 <div class="why">{e(why)}</div></div></div>
-<div class="ft"><span>GAR'S SCOUTING REPORT · @GarsFrontOffice</span><span>2027 BIG BOARD · {e(DATE.upper())}</span></div></body></html>"""
+<div class="ft"><span>GAR'S FRONT OFFICE · GARSFRONTOFFICE.COM</span><span>2027 BIG BOARD · {e(DATE.upper())}</span></div></body></html>"""
 tmp = '/tmp/claude-0/og/cards'; os.makedirs(tmp, exist_ok=True)
 jobs = []
 # --changed: only redo cards whose rank, tier, comps, tags or note changed, plus missing cards (keeps the repo small)
