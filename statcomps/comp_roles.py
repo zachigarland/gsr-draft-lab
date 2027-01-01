@@ -2,6 +2,9 @@
 ROLE = {
 "Bogdan Bogdanovic": "a 6'6\" European shooter who passes, plays off the ball and became one of the best sixth men in the league",
 "Isaiah Hartenstein": "a 7-footer who passes like a guard, rebounds, protects the rim and starts for a contender without a jumper",
+"Miles Bridges": "a strong, athletic 6'7" forward who scores at all three levels, rebounds and became a 20-point NBA starter",
+"Jae Crowder": "a tough combo forward who shoots threes, rebounds, guards bigger players and started for winning teams",
+"Chuma Okeke": "a 6'7" stretch forward who rebounds and blocks shots but doesn't create much, and stuck as a rotation player",
 "Herbert Jones": "a long, athletic 6'7\" wing who became one of the best perimeter defenders in the NBA and a starter",
 "Matisse Thybulle": "a hyper-athletic wing who made All-Defensive teams with steals and blocks while doing little on offense",
 "Josh Okogie": "an explosive, physical defender who bounced around as a bench wing because the shot never came",
