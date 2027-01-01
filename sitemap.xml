@@ -5266,4 +5266,9 @@
     <loc>https://garsfrontoffice.com/nba/calculators/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
+  <url>
+    <loc>https://garsfrontoffice.com/daily/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
 </urlset>

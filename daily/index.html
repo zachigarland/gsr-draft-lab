@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guess the Prospect: Daily NBA Draft Game | Gar's Front Office</title>
+<meta name="description" content="A new 2027 NBA Draft prospect every day. Guess who he is in six tries from his school, position, height, age and Gar's big board rank. Free daily basketball game with streaks.">
+<link rel="canonical" href="https://garsfrontoffice.com/daily/">
+<meta property="og:title" content="Guess the Prospect: Daily NBA Draft Game">
+<meta property="og:description" content="One 2027 NBA Draft prospect a day. Six guesses. Keep your streak alive.">
+<meta property="og:image" content="https://garsfrontoffice.com/og-board.png?v=20270101">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tools/tools.css?v=20261215c">
+<script src="../tools/shell.js?v=20270101d" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Guess the Prospect","url":"https://garsfrontoffice.com/daily/","description":"Daily NBA Draft prospect guessing game.","genre":"Puzzle","gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Gar's Front Office","url":"https://garsfrontoffice.com/"}}</script>
+<style>
+.dg{max-width:820px}
+.dg .lede{font-size:16px;line-height:1.5}
+.dg .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.dg .pill{border:1px solid var(--line,#DCE3EB);padding:6px 10px;font-weight:600;font-size:14px}
+.dg .clue{background:#0E0E0E;color:#fff;padding:14px 16px;margin:10px 0;border-left:5px solid #D71920}
+.dg .clue b{font-family:var(--display,Impact,sans-serif);font-style:italic;font-size:20px;text-transform:uppercase;letter-spacing:.02em}
+.dg .clue div{color:#C9CCD1;margin-top:4px;font-size:15px}
+.dg .ask{position:relative;display:flex;gap:8px;margin:12px 0}
+.dg .ask input{flex:1;font:inherit;font-size:17px;padding:11px 12px;border:2px solid #0E0E0E;background:var(--card,#fff);color:inherit}
+.dg .ask button,.dg .btn2{font:inherit;font-weight:700;padding:10px 16px;border:0;background:#D71920;color:#fff;cursor:pointer}
+.dg .btn2.ghost{background:transparent;color:inherit;border:1px solid var(--line,#DCE3EB)}
+.dg .sug{position:absolute;left:0;right:90px;top:100%;z-index:20;background:var(--card,#fff);border:1px solid var(--line,#DCE3EB);max-height:280px;overflow:auto}
+.dg .sug button{display:block;width:100%;text-align:left;padding:9px 12px;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.dg .sug button:hover,.dg .sug button.on{background:var(--soft,#F3F5F8)}
+.dg table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+.dg th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;text-align:center;padding:6px 4px;opacity:.75}
+.dg th:first-child,.dg td:first-child{text-align:left}
+.dg td{padding:9px 6px;text-align:center;border:2px solid var(--bg,#fff);background:#E6E8EB;color:#111;font-weight:600}
+.dg td.g{background:#1F9D55;color:#fff}.dg td.y{background:#E8B931;color:#111}
+.dg td:first-child{background:transparent;color:inherit}
+.dg .res{margin:14px 0;padding:14px 16px;border:2px solid #0E0E0E}
+.dg .res h2{margin:0 0 6px}
+.dg .stats{display:flex;gap:18px;margin-top:10px;flex-wrap:wrap}
+.dg .stats div{text-align:center}.dg .stats b{display:block;font-size:26px}
+.dg .how{font-size:14px;line-height:1.5;opacity:.85}
+[data-theme=dark] .dg td{background:#2A2C30;color:#EEE}
+[data-theme=dark] .dg .ask input{border-color:#5B5E64}
+[data-theme=dark] .dg .res{border-color:#5B5E64}
+</style>
+</head>
+<body>
+<div class="wrap">
+<main id="main" class="dg">
+  <h1>Guess the Prospect</h1>
+  <p class="lede">One 2027 NBA Draft prospect a day. You get six guesses. Every guess shows how close you are on school, position, height, class, age and where he sits on my board.</p>
+  <div class="bar"><span class="pill" id="day"></span><span class="pill" id="streak"></span><span class="pill" id="left"></span></div>
+  <div class="clue" id="clue"></div>
+  <div class="ask" id="ask"><input id="q" type="text" placeholder="Type a prospect's name" autocomplete="off" aria-label="Guess a prospect"><button id="go" type="button">Guess</button><div class="sug" id="sug" hidden></div></div>
+  <div class="res" id="res" hidden></div>
+  <table id="grid" hidden><thead><tr><th>Player</th><th>School</th><th>Pos</th><th>Height</th><th>Class</th><th>Age</th><th>Gar rank</th></tr></thead><tbody></tbody></table>
+  <p class="how"><b>How it works.</b> Green means exact. Yellow means close: same position group, one class away, height within 2 inches, age within a year, or rank within 10 spots. Arrows point toward the answer: ↑ means he's taller, older, further along in school or has a bigger rank number (lower on my board). A new prospect shows up at midnight Eastern. The answer always comes from my top 100.</p>
+  <p class="how">Want more? <a href="../mock/">Run a mock draft</a> and get a grade, or <a href="../">see the full big board</a>.</p>
+</main>
+</div>
+<script>
+(function(){
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ls = { get:(k,d)=>{ try{ const v=localStorage.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } }, set:(k,v)=>{ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} } };
+const MAX = 6, START = Date.UTC(2027,0,1);
+const params = new URLSearchParams(location.search), practice = params.has("practice");
+function etDay(){ const s = new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"}); const [y,m,d]=s.split("-").map(Number); return Math.round((Date.UTC(y,m-1,d)-START)/864e5); }
+function rng(seed){ let x = (seed*2654435761)>>>0; return ()=>{ x^=x<<13; x>>>=0; x^=x>>17; x^=x<<5; x>>>=0; return x/4294967296; }; }
+const inches = h => { const m=/(\d+)'\s*(\d+)/.exec(h||""); return m ? +m[1]*12+ +m[2] : null; };
+const grp = p => { const s=p||""; return /C/.test(s) && !/PG|SG/.test(s) ? "big" : /PF/.test(s) ? "fwd" : /SF/.test(s) ? "wing" : "guard"; };
+const CLS = ["HS","Fr","So","Jr","Sr","Gr","Intl"];
+
+async function load(){
+  let t = await fetch("../data/board.js",{cache:"no-cache"}).then(r=>r.text());
+  const w = {}; new Function("window", t)(w); return w.GSR_DATA.BOARD;
+}
+load().then(BOARD=>{
+  const pool = BOARD.filter(p=>p.rank<=100);
+  const day = etDay();
+  // shuffle the pool once with a fixed seed, then walk it day by day so no repeat for 100 days
+  const order = pool.slice().sort((a,b)=>a.rank-b.rank); const r = rng(2027); for(let i=order.length-1;i>0;i--){ const j=Math.floor(r()*(i+1)); [order[i],order[j]]=[order[j],order[i]]; }
+  const ans = practice ? order[Math.floor(Math.random()*order.length)] : order[((day%order.length)+order.length)%order.length];
+  const key = practice ? null : "gfoDaily:"+day;
+  let st = key ? ls.get(key, {g:[], done:false, won:false}) : {g:[], done:false, won:false};
+  const stats = ls.get("gfoDailyStats", {played:0, won:0, streak:0, best:0, last:null, dist:[0,0,0,0,0,0]});
+
+  $("#day").textContent = practice ? "Practice round" : "Day "+(day+1);
+  const sl = ans.sl||{};
+  const clueLines = [
+    sl.pts!=null ? `${sl.pts} PPG · ${sl.reb} RPG · ${sl.ast} APG${sl.tp!=null?" · "+sl.tp+"% from three":""}` : "Hasn't played this season",
+    ans.boom ? `His ceiling comp on my board: ${ans.boom}` : "",
+  ];
+  function renderClue(){
+    const n = st.g.length;
+    $("#clue").innerHTML = `<b>Clue 1: his 2026-27 numbers</b><div>${esc(clueLines[0])}</div>` + (n>=3 && clueLines[1] ? `<b style="display:block;margin-top:10px">Clue 2</b><div>${esc(clueLines[1])}</div>` : "") + (n>=5 ? `<b style="display:block;margin-top:10px">Clue 3</b><div>Plays at ${esc(ans.team)}</div>` : "");
+  }
+  function cell(val, state, arrow){ return `<td class="${state}">${esc(val)}${arrow?` ${arrow}`:""}</td>`; }
+  function cmpNum(a, b, near, higherIsUp){ if(a==null||b==null) return ["",""]; if(a===b) return ["g",""]; const s = Math.abs(a-b)<=near ? "y" : ""; return [s, (b>a) === higherIsUp ? "↑" : "↓"]; }
+  function row(p){
+    const hi = inches(p.ht), ha = inches(ans.ht);
+    const [hs,ha2] = cmpNum(hi, ha, 2, true);
+    const [as,aa] = cmpNum(p.age!=null?+(+p.age).toFixed(1):null, ans.age!=null?+(+ans.age).toFixed(1):null, 1, true);
+    const [rs,ra] = cmpNum(p.rank, ans.rank, 10, true);
+    const ci = CLS.indexOf(p.cls), ca = CLS.indexOf(ans.cls);
+    const posS = p.pos===ans.pos ? "g" : grp(p.pos)===grp(ans.pos) ? "y" : "";
+    return `<tr><td><b>${esc(p.name)}</b></td>${cell(p.team, p.team===ans.team?"g":"")}${cell(p.pos, posS)}${cell(p.ht||"?", hs, ha2)}${cell(p.cls||"?", ci===ca?"g":Math.abs(ci-ca)===1?"y":"", ci===ca||ci<0||ca<0?"":(ca>ci?"↑":"↓"))}${cell(p.age!=null?(+p.age).toFixed(1):"?", as, aa)}${cell("No. "+p.rank, rs, ra)}</tr>`;
+  }
+  function emoji(){
+    return st.g.map(n=>{ const p=BOARD.find(x=>x.name===n); if(!p) return ""; const t=document.createElement("tbody"); t.innerHTML=row(p); return [...t.querySelectorAll("td")].slice(1).map(td=>td.classList.contains("g")?"🟩":td.classList.contains("y")?"🟨":"⬜").join(""); }).join("\n");
+  }
+  function render(){
+    renderClue();
+    const guesses = st.g.map(n=>BOARD.find(x=>x.name===n)).filter(Boolean);
+    $("#grid").hidden = !guesses.length;
+    $("#grid tbody").innerHTML = guesses.slice().reverse().map(row).join("");
+    $("#left").textContent = st.done ? (st.won ? "Solved" : "Out of guesses") : `${MAX-st.g.length} guesses left`;
+    $("#streak").textContent = practice ? "Streak not counted" : `Streak: ${stats.streak}`;
+    $("#ask").hidden = st.done;
+    if(st.done){
+      const res = $("#res"); res.hidden = false;
+      const link = `../players/${(ans.name||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}/`;
+      res.innerHTML = `<h2>${st.won ? "Got him in "+st.g.length+"!" : "It was "+esc(ans.name)}</h2>
+        <div>${esc(ans.name)}, ${esc(ans.pos)}, ${esc(ans.team)}. No. ${ans.rank} on my board. <a href="${link}">Read his scouting report</a>.</div>
+        ${practice?"":`<div class="stats"><div><b>${stats.played}</b>Played</div><div><b>${stats.played?Math.round(100*stats.won/stats.played):0}%</b>Won</div><div><b>${stats.streak}</b>Streak</div><div><b>${stats.best}</b>Best</div></div>`}
+        <div class="bar"><button class="btn2" id="sharex">Post my result on X</button><button class="btn2 ghost" id="copy">Copy result</button><a class="btn2 ghost" href="?practice=1">Play a practice round</a></div>
+        ${practice?"":`<div class="how">New prospect at midnight Eastern.</div>`}`;
+      const txt = `Guess the Prospect ${practice?"(practice)":"Day "+(day+1)}: ${st.won?st.g.length:"X"}/${MAX}\n${emoji()}`;
+      $("#sharex").onclick = ()=>window.open("https://x.com/intent/post?text="+encodeURIComponent(txt)+"&url="+encodeURIComponent("https://garsfrontoffice.com/daily/"),"_blank","noopener");
+      $("#copy").onclick = ()=>{ navigator.clipboard && navigator.clipboard.writeText(txt+"\nhttps://garsfrontoffice.com/daily/"); $("#copy").textContent="Copied"; };
+    }
+  }
+  function finish(won){
+    st.done = true; st.won = won;
+    if(!practice){
+      stats.played++; if(won){ stats.won++; stats.dist[st.g.length-1]++; }
+      stats.streak = won ? (stats.last===day-1 ? stats.streak+1 : 1) : 0;
+      stats.best = Math.max(stats.best, stats.streak); stats.last = day; ls.set("gfoDailyStats", stats);
+    }
+  }
+  function guess(name){
+    if(st.done) return;
+    const p = BOARD.find(x=>x.name.toLowerCase()===name.trim().toLowerCase());
+    if(!p){ $("#q").setCustomValidity("Pick a player from the list"); $("#q").reportValidity(); return; }
+    if(st.g.includes(p.name)) return;
+    st.g.push(p.name);
+    if(p.name===ans.name) finish(true); else if(st.g.length>=MAX) finish(false);
+    if(key) ls.set(key, st);
+    $("#q").value=""; $("#sug").hidden=true; render();
+  }
+  // a missed day ends the streak when the page opens
+  if(!practice && stats.last!=null && stats.last<day-1 && !st.done){ stats.streak=0; ls.set("gfoDailyStats", stats); }
+  let hi = -1;
+  $("#q").addEventListener("input", ()=>{
+    $("#q").setCustomValidity("");
+    const v = $("#q").value.trim().toLowerCase(); hi = -1;
+    if(v.length<2){ $("#sug").hidden=true; return; }
+    const m = BOARD.filter(p=>p.name.toLowerCase().includes(v) && !st.g.includes(p.name)).slice(0,8);
+    $("#sug").innerHTML = m.map(p=>`<button type="button" data-n="${esc(p.name)}">${esc(p.name)} <span style="opacity:.6">${esc(p.team)}</span></button>`).join("");
+    $("#sug").hidden = !m.length;
+    $("#sug").querySelectorAll("button").forEach(b=>b.onclick=()=>guess(b.dataset.n));
+  });
+  $("#q").addEventListener("keydown", e=>{
+    const bs = [...$("#sug").querySelectorAll("button")];
+    if(e.key==="ArrowDown"||e.key==="ArrowUp"){ e.preventDefault(); if(!bs.length) return; hi = (hi + (e.key==="ArrowDown"?1:-1) + bs.length) % bs.length; bs.forEach((b,i)=>b.classList.toggle("on",i===hi)); }
+    if(e.key==="Enter"){ e.preventDefault(); if(hi>=0 && bs[hi]) guess(bs[hi].dataset.n); else if(bs.length===1) guess(bs[0].dataset.n); else guess($("#q").value); }
+  });
+  $("#go").onclick = ()=>{ const bs=[...$("#sug").querySelectorAll("button")]; guess(bs.length===1?bs[0].dataset.n:$("#q").value); };
+  render();
+}).catch(()=>{ $("#clue").textContent = "The game couldn't load. Refresh to try again."; });
+})();
+</script>
+</body>
+</html>
