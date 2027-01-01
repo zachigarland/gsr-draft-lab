@@ -65,3 +65,12 @@ html[data-theme="dark"] .gsr-ft{background:#08101A!important}
 .gsr-acctnote{position:fixed;right:16px;bottom:64px;z-index:60;max-width:320px;padding:10px 12px;background:#0E0E0E;color:#fff;font-size:14px;border-left:4px solid #067647;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .gsr-acctnote.bad{border-left-color:#D71920}.gsr-acctnote a{color:#fff;text-decoration:underline}
 @media print{.gsr-acctsave,.gsr-acctnote{display:none}}
+.gsr-nav{overflow:visible}
+.gsr-more{position:relative;display:inline-block}
+.gsr-more summary{list-style:none;cursor:pointer;font-family:var(--display,"GFO Cond",sans-serif);font-size:18px;color:#DADADD;padding:6px 10px;white-space:nowrap;text-transform:uppercase;font-style:italic;font-weight:700;letter-spacing:.3px}
+.gsr-more summary::-webkit-details-marker{display:none}
+.gsr-more summary::after{content:" ▾";font-style:normal}
+.gsr-more summary.cur,.gsr-more summary:hover{color:#fff}
+.gsr-more>div{position:absolute;right:0;top:100%;z-index:70;min-width:190px;background:#0E0E0E;border:1px solid #3A3A40;padding:6px 0;display:flex;flex-direction:column}
+.gsr-more>div a{padding:8px 14px!important}
+@media (max-width:720px){.gsr-nav{overflow-x:auto}.gsr-more>div{position:fixed;left:8px;right:8px;top:auto}}

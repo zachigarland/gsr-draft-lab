@@ -1028,7 +1028,7 @@ function userRoundReached(tid){
 }
 
 /* ---------- NBA Draft: two rounds, 60 picks ----------
-   2027 uses Gar's Scouting Report big board (data/board.js) for the order, with some team-by-team variance.
+   2027 uses Gar's Front Office big board (data/board.js) for the order, with some team-by-team variance.
    Later years rank players by a draft score (rating, potential, age, dev trait), plus a few international picks. */
 const NBA=["ATL","BOS","BKN","CHA","CHI","CLE","DAL","DEN","DET","GSW","HOU","IND","LAC","LAL","MEM","MIA","MIL","MIN","NOP","NYK","OKC","ORL","PHI","PHX","POR","SAC","SAS","TOR","UTA","WAS"];
 const CAGE={FR:19,SO:20,JR:21,SR:22,GR:23};

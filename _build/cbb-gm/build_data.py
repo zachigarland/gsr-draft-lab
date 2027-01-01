@@ -318,7 +318,7 @@ if os.path.exists(ap):
         T["proReal"] = round(sum(min(1, r[5] / 400) for r in rows if r[4] >= 2012), 2)
     print("alumni: teams with NBA players", len(alumni))
 
-# ---- Gar's Scouting Report 2027 big board, used for the NBA Draft order ----
+# ---- Gar's Front Office 2027 big board, used for the NBA Draft order ----
 board = []
 bj = os.path.join(HERE, "..", "..", "data", "board.js")
 if os.path.exists(bj):

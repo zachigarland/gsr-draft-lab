@@ -1,4 +1,4 @@
-# Gar's Scouting Report: 2027 NBA Draft Lab
+# Gar's Front Office: 2027 NBA Draft Lab
 
 Preseason 2027 NBA Draft big board by [@GarsFrontOffice](https://x.com/GarsFrontOffice).
 

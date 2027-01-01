@@ -96,7 +96,7 @@ function renderStartScreen(){
   return `<div class="gm-start">
     <div class="kicker">Gar's Front Office</div>
     <h1>NBA <span style="color:var(--accent)">GM</span></h1>
-    <p class="intro">Take over any NBA team. Real 2026-27 rosters and contracts, the real cap, tax and both aprons, an 82-game season with a trade deadline, the draft on the Gar's Scouting Report big board, and free agency.</p>
+    <p class="intro">Take over any NBA team. Real 2026-27 rosters and contracts, the real cap, tax and both aprons, an 82-game season with a trade deadline, the draft on the Gar's Front Office big board, and free agency.</p>
     <div class="facts">
       <div><b>${fmtM(CBA.CAP)}</b><span>Salary cap</span></div>
       <div><b>${fmtM(CBA.TAX)}</b><span>Luxury tax</span></div>

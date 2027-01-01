@@ -5,7 +5,7 @@ function renderStartScreen(){
   <div class="gm-start">
     <div class="kicker">Gar's Front Office</div>
     <h1>NBA <span style="color:var(--accent)">GM</span></h1>
-    <p class="intro">Take over any NBA team. Real 2026-27 rosters and contracts, the real cap, tax and both aprons, trades, free agency and a full season sim. The 2027 draft runs off the Gar's Scouting Report big board.</p>
+    <p class="intro">Take over any NBA team. Real 2026-27 rosters and contracts, the real cap, tax and both aprons, trades, free agency and a full season sim. The 2027 draft runs off the Gar's Front Office big board.</p>
     <div class="facts">
       <div><b>${fmtM(CBA.CAP)}</b><span>Salary cap</span></div>
       <div><b>${fmtM(CBA.TAX)}</b><span>Luxury tax</span></div>

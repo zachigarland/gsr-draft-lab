@@ -1,4 +1,4 @@
-/* Gar's Scouting Report site shell: one header, nav, prospect search and footer on every page.
+/* Gar's Front Office site shell: one header, nav, prospect search and footer on every page.
    Load with <script src=".../tools/shell.js" defer></script>. Paths work from any folder depth. */
 (function(){
   const CONFIG = {
@@ -9,9 +9,10 @@
   const BASE = me ? me.src.replace(/tools\/shell\.js.*$/,"") : "/";
   const path = location.href.split(/[?#]/)[0];
   // First row: the three main sections, then the NBA section. Draft pages get a second row.
-  const MAIN = [["", "NBA Draft"], ["nba-gm/", "NBA GM"], ["cbb-gm/", "CBB GM"], ["nba/", "NBA"], ["home/", "Home"], ["about/", "About"]];
+  const MAIN = [["", "NBA Draft"], ["nba-gm/", "NBA GM"], ["cbb-gm/", "CBB GM"], ["daily/", "Daily Game"], ["nba/", "NBA"]];
   if(CONFIG.substack) MAIN.push([CONFIG.substack, "Newsletter"]);
-  const DRAFT = [["mock/", "Mock Draft"], ["", "Big Board"], ["2028/", "2028 Board"], ["players/", "Prospects"], ["stats/", "Stats"], ["games/", "Games"], ["compare/", "Compare"], ["teams/", "Teams"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["request/", "Request"]];
+  const DRAFT = [["", "Big Board"], ["mock/", "Mock Draft"], ["players/", "Prospects"], ["teams/", "Teams"], ["lottery/", "Lottery"], ["games/", "Games Tonight"], ["2028/", "2028 Board"], ["stats/", "Stats"], ["compare/", "Compare"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["bigboard/", "Board Builder"], ["request/", "Request"]];
+  const DRAFT_TOP = 6;   // the rest of DRAFT sits under "More"
   const NBAL = [["nba/", "NBA home"], ["nba/cap/", "Salary cap"], ["nba/contracts/", "Contracts"], ["nba/free-agents/", "Free agents"], ["nba/rumors/", "Rumors"], ["nba/trade-machine/", "Trade machine"], ["nba/scores/", "Scores"], ["nba/teams/", "Teams"], ["nba/players/", "Players"]];
   const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const slug = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
@@ -21,8 +22,8 @@
 
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
-  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20270101a"; document.head.appendChild(thc);
-  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261231a"; document.head.appendChild(brc);
+  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20270101d"; document.head.appendChild(thc);
+  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20270101d"; document.head.appendChild(brc);
   if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
   const setTheme = t => { document.documentElement.style.background=""; if(t==="dark") document.documentElement.dataset.theme="dark"; else delete document.documentElement.dataset.theme;
@@ -45,7 +46,7 @@
       <button type="button" class="gsr-theme" aria-label="Dark mode" aria-pressed="false"></button>
       <a class="gsr-acct" href="${BASE}account/">${signedIn()?"My saves":"Sign in"}</a>
       <nav class="gsr-nav gsr-main" aria-label="Site">${MAIN.map(([h,t],i)=>{ const ext=/^https?:/.test(h); return `<a class="${i<3?"m":""}" href="${ext?h:BASE+h}"${mainCurrent(h)?' aria-current="page"':''}${ext?' rel="noopener"':''}>${t}</a>`; }).join("")}</nav>
-      ${onDraft?`<nav class="gsr-nav gsr-sub2" aria-label="Draft pages">${DRAFT.map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)?' aria-current="page"':''}>${t}</a>`).join("")}</nav>`:""}
+      ${onDraft?`<nav class="gsr-nav gsr-sub2" aria-label="Draft pages">${DRAFT.slice(0,DRAFT_TOP).map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)?' aria-current="page"':''}>${t}</a>`).join("")}<details class="gsr-more"><summary${DRAFT.slice(DRAFT_TOP).some(([h])=>isCurrent(h))?' class="cur"':''}>More</summary><div>${DRAFT.slice(DRAFT_TOP).map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)?' aria-current="page"':''}>${t}</a>`).join("")}</div></details></nav>`:""}
     </div>`;
     document.body.insertBefore(hd, document.body.firstChild);
     // skip link for keyboard and screen reader users
@@ -57,9 +58,9 @@
     const ft = document.createElement("footer"); ft.className = "gsr-ft";
     ft.innerHTML = `<div class="gsr-in">
       <div><b>Gar's Front Office</b><p><b>Run the draft. Run the team.</b><br>Free 2027 NBA mock draft simulator, big board, GM games and NBA salary tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
-      <div><b>NBA Draft</b>${DRAFT.slice(0,10).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
+      <div><b>NBA Draft</b>${DRAFT.slice(0,12).map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
       <div><b>NBA</b>${NBAL.map(([h,t])=>`<a href="${BASE+h}">${t}</a>`).join("")}</div>
-      <div><b>Site</b><a href="${BASE}nba-gm/">NBA GM</a><a href="${BASE}cbb-gm/">CBB GM</a><a href="${BASE}about/">About and method</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}privacy/">Privacy</a><a href="${BASE}sitemap.xml">Sitemap</a></div>
+      <div><b>Site</b><a href="${BASE}home/">Home</a><a href="${BASE}daily/">Daily Game</a><a href="${BASE}nba-gm/">NBA GM</a><a href="${BASE}cbb-gm/">CBB GM</a><a href="${BASE}about/">About and method</a><a href="${BASE}account/">Your account</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<a href="${BASE}privacy/">Privacy</a><a href="${BASE}sitemap.xml">Sitemap</a></div>
       ${CONFIG.substack?`<form class="gsr-sub" action="${CONFIG.substack}/subscribe" method="get" target="_blank" rel="noopener"><label for="gsr-sub-e"><b>Newsletter</b><span>Board updates, prospect deep dives and new tools by email. Free.</span></label><div><input type="email" id="gsr-sub-e" name="email" required placeholder="you@email.com" autocomplete="email"><button type="submit">Subscribe</button></div></form>`:""}
       <p class="gsr-fine">Stats and contracts from ESPN, Basketball Reference, RealGM, Spotrac and league sites. Pick rules from the NBA, Hoops Rumors and RealGM. Not affiliated with the NBA or any team.</p>
     </div>`;

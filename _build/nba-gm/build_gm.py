@@ -59,15 +59,15 @@ HEAD = """<!doctype html>
 <script>try{if(localStorage.getItem("gsrTheme")==="dark"){document.documentElement.dataset.theme="dark";document.documentElement.style.background="#0B0B0C"}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>NBA GM: Free Game With Real Rosters and Cap Rules | Gar's Front Office</title>
-<meta name="description" content="Run an NBA team with real 2026-27 rosters and contracts, the salary cap, tax and both aprons, trades, free agency, a full season sim and a draft built on the Gar's Scouting Report 2027 big board.">
+<meta name="description" content="Run an NBA team with real 2026-27 rosters and contracts, the salary cap, tax and both aprons, trades, free agency, a full season sim and a draft built on the Gar's Front Office 2027 big board.">
 <link rel="canonical" href="https://garsfrontoffice.com/nba-gm/">
 <meta property="og:title" content="NBA GM: Free Game With Real Rosters and Cap Rules | Gar's Front Office">
-<meta property="og:description" content="Run any NBA team: real rosters, contracts, cap and aprons, trades, free agency and a draft on the Gar's Scouting Report big board.">
+<meta property="og:description" content="Run any NBA team: real rosters, contracts, cap and aprons, trades, free agency and a draft on the Gar's Front Office big board.">
 <meta property="og:image" content="https://garsfrontoffice.com/tools/gars-logo-1024.png">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="../tools/shell.js?v=20270101c" defer></script>
+<script src="../tools/shell.js?v=20270101d" defer></script>
 <script src="../tools/tools.js?v=20261221a" defer></script>
 <style>"""
 body = "\n".join(L[style_end + 1:])
@@ -180,7 +180,7 @@ exec((HERE / 'edits2.py').read_text())
 # ---------- About the data ----------
 m = re.search(r"\n    <p>Draft classes for 2027-2031 [^\n]*\n", doc); assert m
 doc = doc[:m.start()] + """
-    <p>The 2027 draft class is the live Gar's Scouting Report big board, read from the site when the draft opens (the top 75 prospects). Their game ratings are a model: draft rank sets the overall, and each player's stat line moves his shooting, passing, rebounding and defense up or down. Players I think should go back to school are still in the class, marked ANOTHER YEAR. CPU teams draft close to the board, with the odd reach for a thin position. Later classes (2028-2031) use researched names at the top and generated depth after that.</p>
+    <p>The 2027 draft class is the live Gar's Front Office big board, read from the site when the draft opens (the top 75 prospects). Their game ratings are a model: draft rank sets the overall, and each player's stat line moves his shooting, passing, rebounding and defense up or down. Players I think should go back to school are still in the class, marked ANOTHER YEAR. CPU teams draft close to the board, with the odd reach for a thin position. Later classes (2028-2031) use researched names at the top and generated depth after that.</p>
     <p>The 2027, 2028 and 2029 lotteries use the 3-2-1 system the site's lottery tool runs: all 16 lottery picks are drawn, the three worst teams get 2 balls and can fall no lower than No. 12, and round 2 goes by record. 2027 pick ownership follows the site's pick tracker. First-round picks for 2028-2033 follow RealGM (checked Dec. 18, 2026): straight trades and top-N protections start with the team that really holds them, and swaps and "most favorable of" deals (marked COND.) settle on draft night against the real order. RealGM's biggest multi-team webs in 2028 are simplified so each team still ends up with the right number of picks in the right order. Traded second-round picks for 2028-2033 come from RealGM (Dec. 19). Where a second-rounder goes to the more favorable of several teams' picks, it starts with the first team named. A pick traded inside your game goes to whoever holds it.</p>
 """ + doc[m.end():]
 rep("    <p>Rosters reflect the real 2026-27 season as researched through mid-September 2026,",
@@ -208,7 +208,7 @@ Path(out_path).parent.mkdir(parents=True, exist_ok=True)
 import re as _re
 doc, _n = _re.subn(r"<p>Player ratings \(0-99\) are derived from real 2025-26[^<]*", "<p>Player ratings started from 2025-26 box score rates and advanced metrics, then were re-rated in December 2026 against real 2026-27 production (ESPN per-36 numbers through Dec 19), weighted by minutes played. Young players with small samples lean on draft position. Each player's shot volume, assist rate and rebound rate in the sim are also fit to his real 2026-27 per-36 line, so a high-usage scorer plays like one. Ratings are a model, not an official rating.", doc)
 assert _n == 1, "about ratings text"
-doc = doc.replace("<p>Player ratings started from 2025-26", """<p><b>Season and leagues (Dec. 19, 2026).</b> Each league has a name and a difficulty, and several can be saved in one browser. The season is 82 games in the real NBA format, the trade deadline is Feb. 4 and the sim stops for it, and prompts walk you from the deadline to the playoffs, the draft and free agency. Team strength comes from player overalls like 2K, and in 2026-27 each team also carries how far its real point differential (ESPN, Dec. 19) sits above or below what its ratings predict, for the share of that rotation still together. Trades follow the 2023 CBA salary rules, and CPU teams ask more for their three best players. Free agents can be signed all year with cap space, the mid-level exception or a minimum deal. Head coaches are the real 2026-27 coaches. The 2028 draft class comes from the Gar's Scouting Report 2028 board, 2029 and 2030 from NBA Draft Room's running mocks, and later classes are generated.</p>
+doc = doc.replace("<p>Player ratings started from 2025-26", """<p><b>Season and leagues (Dec. 19, 2026).</b> Each league has a name and a difficulty, and several can be saved in one browser. The season is 82 games in the real NBA format, the trade deadline is Feb. 4 and the sim stops for it, and prompts walk you from the deadline to the playoffs, the draft and free agency. Team strength comes from player overalls like 2K, and in 2026-27 each team also carries how far its real point differential (ESPN, Dec. 19) sits above or below what its ratings predict, for the share of that rotation still together. Trades follow the 2023 CBA salary rules, and CPU teams ask more for their three best players. Free agents can be signed all year with cap space, the mid-level exception or a minimum deal. Head coaches are the real 2026-27 coaches. The 2028 draft class comes from the Gar's Front Office 2028 board, 2029 and 2030 from NBA Draft Room's running mocks, and later classes are generated.</p>
     <p>Player ratings started from 2025-26""", 1)
 # plain text about the game under the start screen, so search engines and AI assistants can read it
 assert doc.count('<div id="root"></div>') == 1

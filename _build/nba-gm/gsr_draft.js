@@ -1,5 +1,5 @@
 /* ============================== GAR'S SCOUTING REPORT LINK ==============================
-   The 2027 draft class is the live Gar's Scouting Report big board (read from the site's main
+   The 2027 draft class is the live Gar's Front Office big board (read from the site's main
    page with GSR.loadBoard() in tools/tools.js). The 2027-2029 lotteries use the site's 3-2-1
    rules (GSR.classify / GSR.drawLottery), and 2027 pick ownership follows the site's pick
    ledger (GSR.resolveOwners / GSR.resolveOwners2). The site uses BKN/CHA/PHX, the game uses
@@ -128,7 +128,7 @@ function applyLedger2027(teams){
       if(!holder || holder.key===to) return;
       const pk = holder.picks.find(x=>x.year===1 && x.round===round && x.from===from);
       holder.picks = holder.picks.filter(x=>x!==pk);
-      pk.note = pk.note || 'Owed under a real trade (Gar\'s Scouting Report pick tracker)';
+      pk.note = pk.note || 'Owed under a real trade (Gar\'s Front Office pick tracker)';
       teams.find(t=>t.key===to).picks.push(pk);
     });
   });
@@ -266,7 +266,7 @@ function prospectReportLink(p){
 function fmtHt(inches){ return inches ? `${Math.floor(inches/12)}'${inches%12}"` : ''; }
 function draftSourceNote(){
   const src = STATE.draftSource || {};
-  if(src.type==='gsr') return `This class is the Gar's Scouting Report 2027 big board${src.date?` (up to date ${src.date})`:''}, top ${(STATE.draftClass||[]).length} prospects. Ratings are a model built from board rank and each player's stat line, not a scouting grade.`;
+  if(src.type==='gsr') return `This class is the Gar's Front Office 2027 big board${src.date?` (up to date ${src.date})`:''}, top ${(STATE.draftClass||[]).length} prospects. Ratings are a model built from board rank and each player's stat line, not a scouting grade.`;
   const year = 2026 + STATE.seasonYear;
   if(year===2027) return `The live big board could not be loaded, so this class uses the backup prospect list. Reload the page before the draft to use the current board.`;
   if(src.type==='cbb') return `This class comes from your CBB GM dynasty: the players it sent to the ${2026+STATE.seasonYear} NBA Draft (saved ${src.date||''}${src.coach?`, coaching ${src.coach}`:''}), in the order they went there. Ratings here are NBA GM's own.`;
@@ -284,7 +284,7 @@ function renderDraftPreview(){
   if(!GSR_BOARD) return `<div class="card"><h3>2027 Draft Class</h3><p class="muted">${GSR_BOARD_STATE==='loading'?'Loading the big board...':'The big board could not be loaded right now.'}</p></div>`;
   const rows = GSR_BOARD.slice(0, 30).map(bp=>`<tr><td class="num">${bp.rank}</td><td><a href="${gsrBase()}players/${bp.id}/" target="_blank" rel="noopener"><b>${esc(bp.name)}</b></a> ${tierTag(bp.tier)}</td><td>${esc(bp.pos||'')}</td><td>${esc(bp.team||'')}</td><td class="num">${bp.age!=null?(+bp.age).toFixed(1):''}</td><td class="small muted">${esc(gsrStatLine(bp))}</td></tr>`).join('');
   return `<div class="card">
-    <h3>2027 Draft Class: Gar's Scouting Report Top 30</h3>
+    <h3>2027 Draft Class: Gar's Front Office Top 30</h3>
     <p class="small muted">The draft opens after the playoffs. The class is the live big board${GSR_BOARD_DATE?` (up to date ${GSR_BOARD_DATE})`:''}, read when the draft starts. <a href="${gsrBase()}" target="_blank" rel="noopener">Full board</a></p>
     <div class="tablewrap"><table><thead><tr><th class="num">Rk</th><th>Prospect</th><th>Pos</th><th>School</th><th class="num">Age</th><th>Stats</th></tr></thead><tbody>${rows}</tbody></table></div>
   </div>`;
@@ -351,7 +351,7 @@ function prospectBlurb(p){
   if(p.gsr){
     const g = p.gsr;
     return `<div class="gm-gsr">
-      <div class="gm-gsr-hd"><b>Gar's Scouting Report</b> <span>No. ${g.rank} on the 2027 board</span> ${tierTag(g.tier)} ${g.ret?'<span class="badge">ANOTHER YEAR</span>':''}</div>
+      <div class="gm-gsr-hd"><b>Gar's Front Office</b> <span>No. ${g.rank} on the 2027 board</span> ${tierTag(g.tier)} ${g.ret?'<span class="badge">ANOTHER YEAR</span>':''}</div>
       <p class="small">${p.college?`<b>${esc(p.college)}</b>${g.cls?` · ${esc(g.cls)}`:''}. `:''}${g.line?esc(g.line):''}</p>
       ${p.scoutNote?`<p class="small muted">${esc(p.scoutNote)}</p>`:''}
       ${g.boom||g.proj||g.bust?`<p class="small"><b>Comps:</b> Boom ${esc(g.boom)} · Projection ${esc(g.proj)} · Bust ${esc(g.bust)}</p>`:''}
