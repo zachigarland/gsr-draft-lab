@@ -60,3 +60,8 @@ html[data-theme="dark"] .gsr-ft{background:#08101A!important}
 
 .gsr-move{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:1180px;margin:10px auto 0;padding:8px 12px;border:1px solid var(--line,#DCE3EB);border-left:4px solid var(--accent,#E2500A);border-radius:4px;font-size:14px}
 .gsr-move button{border:0;background:transparent;color:inherit;font-size:20px;line-height:1;cursor:pointer;padding:0 4px}
+.gsr-acctsave{position:fixed;right:16px;bottom:16px;z-index:60;font:600 14px/1 var(--body,system-ui);padding:11px 16px;border:0;border-radius:2px;background:#D71920;color:#fff;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.gsr-acctsave:disabled{opacity:.6;cursor:default}
+.gsr-acctnote{position:fixed;right:16px;bottom:64px;z-index:60;max-width:320px;padding:10px 12px;background:#0E0E0E;color:#fff;font-size:14px;border-left:4px solid #067647;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.gsr-acctnote.bad{border-left-color:#D71920}.gsr-acctnote a{color:#fff;text-decoration:underline}
+@media print{.gsr-acctsave,.gsr-acctnote{display:none}}

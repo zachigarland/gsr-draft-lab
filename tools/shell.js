@@ -21,7 +21,7 @@
 
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
-  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20261231c"; document.head.appendChild(thc);
+  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20270101a"; document.head.appendChild(thc);
   const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20261231a"; document.head.appendChild(brc);
   if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
@@ -69,6 +69,7 @@
       document.documentElement.style.setProperty("--gsr-hd", hd.offsetHeight+"px"); };
     fit(); addEventListener("resize", fit); document.body.style.paddingBottom = "0";
     initSearch();
+    if(/\/(mock|bigboard|nba-gm|cbb-gm)\//.test(location.pathname)){ const as=document.createElement("script"); as.src=BASE+"tools/acctsave.js?v=20270101a"; document.body.appendChild(as); }
     // one-time notice: saves made on the old zachigarland.github.io address can be brought over
     try{
       const tool = /\/(mock|bigboard|nba-gm|cbb-gm)\//.exec(location.pathname);
