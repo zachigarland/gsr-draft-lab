@@ -154,6 +154,10 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
 .about h3{font-size:18px;line-height:1.2;margin:20px 0 4px}
 .about p{margin:0 0 8px}.about ul{margin:0;padding-left:20px}.about li{margin:0 0 6px}
 .about a{text-decoration:underline;text-underline-offset:2px}
+.mygrade{display:flex;gap:16px;align-items:center;margin:10px 0 6px;color:#fff}
+.mygrade:empty{display:none}
+.mygrade .mg-l{flex:0 0 auto;width:86px;height:86px;display:grid;place-items:center;background:#D71920;color:#fff;font:italic 800 52px/1 var(--display,Impact,sans-serif)}
+.mygrade div div{color:#C9D6E3;font-size:14px;margin-top:3px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2027 NBA Mock Draft Simulator", "description": "Build a 2027 NBA mock draft with the 3-2-1 lottery, traded picks, team needs, pick trades and draft grades.", "url": "https://garsfrontoffice.com/mock/", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Zach Garland", "url": "https://x.com/GarsFrontOffice"}, "isPartOf": {"@type": "WebSite", "name": "Gar's Front Office", "url": "https://garsfrontoffice.com/"}}</script>
 </head>
@@ -224,9 +228,11 @@ dialog.pm::backdrop{background:rgba(11,34,57,.45)}
 
   <section class="done" id="done" hidden>
     <h3>Mock complete</h3>
+    <div class="mygrade" id="mygrade"></div>
     <div class="small" style="color:#C9D6E3" id="donesum"></div>
     <div class="row" style="margin-top:12px">
-      <button class="btn primary" id="share">Copy share link</button>
+      <button class="btn primary" id="gradeimg">Share my grade</button>
+      <button class="btn" id="share">Copy share link</button>
       <button class="btn" id="img">Download image</button>
       <button class="btn" id="imgdark">Dark image</button>
       <button class="btn" id="txt">Copy for X</button>
@@ -400,7 +406,7 @@ function renderDone(){
   bits.push(vals[worst]<=-5 ? `Biggest reach: ${nm(worst)} (my No. ${P(M.picks[worst]).rank}).` : `No big reaches.`);
   $("#donesum").textContent = bits.join(" ");
 }
-function render(){ renderPicks(); renderClock(); renderAvail(); renderTeam(); renderDone(); renderTradeLog(); renderGrades(); }
+function render(){ renderPicks(); renderClock(); renderAvail(); renderTeam(); renderDone(); renderTradeLog(); renderGrades(); renderMyGrade(); }
 
 function draft(id, single, confirmed){
   if(!id || cur()>=total()) return;
@@ -860,6 +866,49 @@ function renderGrades(){
     GSR.copy(t + `\n\nMock your own: ${new URL("./", location.href).href}`, "Grades copied");
   };
 }
+
+/* ---------- your mock grade: headline card and share image ---------- */
+function myGrade(){
+  const G = gradeTeams(), mine = M.team==="ALL" ? G : G.filter(x=>myTeams().includes(x.t));
+  const rows = mine.flatMap(x=>x.rows).filter(r=>!r.p.custom);
+  if(!rows.length) return null;
+  const score = mine.reduce((a,x)=>a+x.score*x.rows.length,0)/Math.max(1,mine.reduce((a,x)=>a+x.rows.length,0));
+  const near = rows.filter(r=>Math.abs((r.k+1)-r.p.rank)<=5).length;
+  const match = Math.round(100*near/rows.length);
+  const steal = rows.slice().sort((a,b)=>((b.k+1)-b.p.rank)-((a.k+1)-a.p.rank))[0];
+  const who = M.team==="ALL" ? "your whole draft" : mine.length===1 ? GSR.teamName(mine[0].t) : mine.length+" teams";
+  const vibe = match>=70 ? "You and I see this class the same way." : match>=45 ? "We agree on a lot, but you took some swings." : "You went your own way. Bold.";
+  return {g:letter(score), score, match, steal, who, vibe, rows, teams:mine.map(x=>x.t)};
+}
+function renderMyGrade(){
+  const el = $("#mygrade"); if(!el) return;
+  const R = cur()>=total() ? myGrade() : null;
+  if(!R){ el.innerHTML = ""; return; }
+  const stealTxt = R.steal && (R.steal.k+1)-R.steal.p.rank>=3 ? `Best value: ${GSR.esc(R.steal.p.name)} at ${R.steal.k+1} (my No. ${R.steal.p.rank}).` : "";
+  el.innerHTML = `<div class="mg-l ${R.g[0]}">${R.g}</div><div><b>Your grade for ${GSR.esc(R.who)}</b><div>${R.match}% of your picks landed within 5 spots of my board. ${R.vibe}</div>${stealTxt?`<div>${stealTxt}</div>`:""}</div>`;
+}
+async function drawGradeImage(){
+  const R = myGrade(); if(!R) return;
+  await GSR.loadGfxFonts();
+  const W=1200, H=675, c=document.createElement("canvas"); c.width=W*2; c.height=H*2; const g=c.getContext("2d"); g.scale(2,2);
+  const C=GSR.gfx(); g.fillStyle=C.bg; g.fillRect(0,0,W,H);
+  GSR.drawHeader(g,W,"MY 2027 MOCK DRAFT GRADE", (M.team==="ALL"?"Every pick":R.teams.map(t=>GSR.teamName(t)).join(", "))+" · graded on Gar's board");
+  const top=150;
+  g.fillStyle="#D71920"; g.fillRect(40,top,300,300);
+  g.fillStyle="#fff"; g.textAlign="center"; g.textBaseline="middle"; g.font="italic 800 190px 'GFO Cond', Impact, sans-serif"; g.fillText(R.g,190,top+160);
+  g.textAlign="left"; g.textBaseline="alphabetic"; g.fillStyle=C.fg;
+  g.font="italic 800 44px 'GFO Cond', Impact, sans-serif"; g.fillText(R.match+"% MATCH WITH GAR'S BOARD",380,top+50);
+  g.font="600 24px Barlow, sans-serif"; g.fillStyle=C.sub; g.fillText(R.vibe,380,top+92);
+  g.fillStyle=C.fg; g.font="600 26px Barlow, sans-serif";
+  R.rows.slice(0,6).forEach((r,i)=>{ const y=top+150+i*38, a=`${r.k+1}. ${r.p.name}`; g.font="600 26px Barlow, sans-serif"; g.fillStyle=C.fg; g.fillText(a,380,y); const w=g.measureText(a).width; g.font="500 20px Barlow, sans-serif"; g.fillStyle=C.sub; g.fillText(`my No. ${r.p.rank}`,380+w+14,y); });
+  if(R.rows.length>6){ g.font="500 20px Barlow, sans-serif"; g.fillStyle=C.sub; g.fillText(`+ ${R.rows.length-6} more picks`,380,top+150+6*38); }
+  g.font="italic 800 30px 'GFO Cond', Impact, sans-serif"; g.fillStyle="#D71920"; g.fillText("CAN YOU BEAT MY GRADE? GARSFRONTOFFICE.COM/MOCK",40,H-70);
+  GSR.drawFooter(g,W,H);
+  GSR.download(c, "my-2027-mock-grade-"+R.g.replace("+","plus").replace("-","minus")+".png");
+  const t = `I got ${/^[AF]/.test(R.g)?"an":"a"} ${R.g} on my 2027 NBA mock draft (${R.match}% match with Gar's board). Beat it:`;
+  window.open("https://x.com/intent/post?text="+encodeURIComponent(t)+"&url="+encodeURIComponent("https://garsfrontoffice.com/mock/"),"_blank","noopener");
+}
+$("#gradeimg").onclick = drawGradeImage;
 
 /* exports */
 function shareURL(){
