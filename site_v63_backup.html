@@ -6,16 +6,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://garsfrontoffice.com/">
-<meta property="og:title" content="Gar's Scouting Report: 2027 Big Board, November Update">
+<meta property="og:title" content="Gar's Front Office: 2027 Big Board, November Update">
 <meta property="og:description" content="85 prospects re-ranked after the first two weeks of college hoops, plus a report card on the 2026 board. @GarsFrontOffice">
 <meta property="og:image" content="https://garsfrontoffice.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@GarsFrontOffice">
-<meta name="twitter:title" content="Gar's Scouting Report: 2027 Big Board, November Update">
+<meta name="twitter:title" content="Gar's Front Office: 2027 Big Board, November Update">
 <meta name="twitter:description" content="85 prospects re-ranked after the first two weeks of college hoops, plus a report card on the 2026 board.">
 <meta name="twitter:image" content="https://garsfrontoffice.com/og.png">
-<title>Gar's Scouting Report Draft Lab</title>
-<meta name="description" content="Gar's Scouting Report 2027 NBA Draft preseason big board, outlet cross-reference, and 2026 class stat-comp engine.">
+<title>Gar's Front Office Draft Lab</title>
+<meta name="description" content="Gar's Front Office 2027 NBA Draft preseason big board, outlet cross-reference, and 2026 class stat-comp engine.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -158,7 +158,7 @@ footer{margin-top:32px;padding-top:12px;border-top:1px solid var(--line);font-si
 <div class="wrap">
   <header class="mast">
     <div class="brand">
-      <div class="kicker">Gar's Scouting Report</div>
+      <div class="kicker">Gar's Front Office</div>
       <h1>2027 Big Board <span>November Update</span></h1>
       <div class="handle">@GarsFrontOffice · Draft Lab v6 · up to date Nov 13, 2026</div>
     </div>
@@ -358,7 +358,7 @@ function deltaCell(p){
 }
 function xPost(p){
   const o=[["ESPN",p.espn],["B/R",p.br],["FanSided",p.fs],["CBS",p.cbs],["NDR",p.ndr],["TK",p.tk],["HO",p.ho]].filter(x=>x[1]).map(x=>`${x[0]} ${x[1]}`).join(" | ");
-  return `Gar's Scouting Report 2027 Big Board (Nov update)\n\n#${p.rank} ${p.name} (${p.team}) ${p.pos}${p.prev_rank?` | was #${p.prev_rank}`:" | new"}\nTier ${p.tier}: ${TIERS[p.tier]}\n\n${p.boom?`Boom: ${p.boom} | Projection: ${p.proj} | Bust: ${p.bust}\n\n`:""}${p.move?`Why: ${p.move}\n\n`:""}Swing factor: ${p.swing}\n\nOutlets: ${o || "unranked"}`;
+  return `Gar's Front Office 2027 Big Board (Nov update)\n\n#${p.rank} ${p.name} (${p.team}) ${p.pos}${p.prev_rank?` | was #${p.prev_rank}`:" | new"}\nTier ${p.tier}: ${TIERS[p.tier]}\n\n${p.boom?`Boom: ${p.boom} | Projection: ${p.proj} | Bust: ${p.bust}\n\n`:""}${p.move?`Why: ${p.move}\n\n`:""}Swing factor: ${p.swing}\n\nOutlets: ${o || "unranked"}`;
 }
 function srcLink(u){
   const href = /^https?:/.test(u) ? u : "https://" + u.split(" ")[0];

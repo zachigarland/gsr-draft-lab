@@ -313,7 +313,7 @@ def player_page(p, ctx):
     rows = ''.join(f'<tr><td>{n}</td><td class="num">{esc(p[k])}</td></tr>' for k, n in OUTLETS if isinstance(p.get(k), (int, float)))
     out.append('<section class="sec"><h2>Where the outlets have him</h2>' + (
         f'<div class="scrollx" style="max-width:420px"><table class="tbl"><tr><th>Outlet</th><th class="num">Rank</th></tr>{rows}'
-        f'<tr><td><b>Gar\'s Scouting Report</b></td><td class="num"><b>{p["rank"]}</b></td></tr></table></div>' if rows else '<p class="small">No outlet rankings yet.</p>'))
+        f'<tr><td><b>Gar\'s Front Office</b></td><td class="num"><b>{p["rank"]}</b></td></tr></table></div>' if rows else '<p class="small">No outlet rankings yet.</p>'))
     if r.get('outlets'): out.append(f'<p>{esc(r["outlets"])}</p>')
     out.append('</section>')
     # role and background
@@ -348,7 +348,7 @@ def player_page(p, ctx):
     mates = [q for q in ctx['board'] if q['team'] == p['team'] and q['name'] != p['name']]
     out.append(plist(f'Also on the board from {esc(p["team"])}', mates))
     out.append('</aside></div>')
-    out.append(f'<div class="pagenote">Report and rank by Gar\'s Scouting Report. Board updated {esc(txt)}. Stats from ESPN and RealGM.</div>')
+    out.append(f'<div class="pagenote">Report and rank by Gar\'s Front Office. Board updated {esc(txt)}. Stats from ESPN and RealGM.</div>')
     out.append(f'</div>\n<script src="../../tools/media.js?v={V}" defer></script>\n</body>\n</html>\n')
     return s, ''.join(out)
 
@@ -404,7 +404,7 @@ def stats_page(rows, TEAMS, txt, iso):
     title = "2027 NBA Draft Prospect Stats: Sortable Leaderboard | Gar's Front Office"
     desc = "Sortable 2026-27 stats for every prospect on Gar's 2027 NBA Draft big board. Filter by position, tier and league, and switch between per game and per 36 minutes."
     ld = {"@context": "https://schema.org", "@type": "Dataset", "name": "2027 NBA Draft prospect stats", "url": url, "dateModified": iso,
-          "description": desc, "creator": {"@type": "Organization", "name": "Gar's Scouting Report"}}
+          "description": desc, "creator": {"@type": "Organization", "name": "Gar's Front Office"}}
     out = [head(title, desc, url, 1, ld)]
     out.append(f"""<style>
 .sb{{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}}

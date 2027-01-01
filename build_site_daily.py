@@ -169,7 +169,7 @@ h = h.replace('$("#posSel").addEventListener("change", e=>{ state.pos=e.target.v
 h = h.replace('const state = {tiers:new Set(Object.keys(TIERS)), pos:"", q:""', 'const state = {tiers:new Set(Object.keys(TIERS)), pos:"", cls:"", q:""')
 # headline and share titles
 h = h.replace('2027 Big Board <span>November Update</span>', '2027 Big Board <span>December Update</span>')
-h = h.replace("Gar's Scouting Report: 2027 Big Board, November Update", "Gar's Scouting Report: 2027 Big Board, December Update")
+h = h.replace("Gar's Front Office: 2027 Big Board, November Update", "Gar's Front Office: 2027 Big Board, December Update")
 h = h.replace('2027 Big Board (Nov update)', '2027 Big Board (Dec update)')
 # summary strip
 import re as _re
@@ -203,6 +203,7 @@ for _id in ('s-hi', 's-hi-sub', 's-split', 's-split-sub', 's-count', 's-top', 's
 import stat_shade_patch; h = stat_shade_patch.apply(h)
 import ret_patch; h = ret_patch.apply(h)
 import gap_patch; h = gap_patch.apply(h)
+import clean_patch; h = clean_patch.patch(h)
 import carry_patch; h = carry_patch.apply(h)
 import style_patch; h = style_patch.apply(h)
 # Sam Vecenie (Game Theory, Dec 11 top 100) as an outlet column
