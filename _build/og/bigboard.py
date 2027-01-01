@@ -98,7 +98,7 @@ def main():
     x0 = PAD + 140
     T(x0, 96, f"2027 NBA DRAFT BIG BOARD", cond_xb(64), "#FFFFFF")
     T(x0, 140, f"TOP {len(rows)} · {a.date.upper()}", cond_b(34), "#C8C9CC")
-    T(W - PAD, 96, "GAR'S SCOUTING REPORT", cond_xb(30), "#FFFFFF", "rs")
+    T(W - PAD, 96, "GAR'S FRONT OFFICE", cond_xb(30), "#FFFFFF", "rs")
     T(W - PAD, 132, "@GarsFrontOffice", mono(18), "#FF3B41", "rs")
 
     # columns
