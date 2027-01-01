@@ -73,12 +73,20 @@
     // one-time notice: saves made on the old zachigarland.github.io address can be brought over
     try{
       const tool = /\/(mock|bigboard|nba-gm|cbb-gm)\//.exec(location.pathname);
-      const has = {mock:()=>localStorage.getItem("gsrMock"), bigboard:()=>localStorage.getItem("gsrBoard"), "nba-gm":()=>localStorage.getItem("gfo_nbagm_slots")&&localStorage.getItem("gfo_nbagm_slots")!=="[]", "cbb-gm":()=>localStorage.getItem("gfoMovedCBB")};
-      if(tool && Date.now() < Date.UTC(2027,1,15) && !localStorage.getItem("gfoMoveHide") && !has[tool[1]]()){
+      const show = () => {
         const bar = document.createElement("div"); bar.className = "gsr-move";
         bar.innerHTML = `<span>Made saves on the old zachigarland.github.io address? <a href="${BASE}move/">Bring them over</a></span><button type="button" aria-label="Hide this notice">×</button>`;
         bar.querySelector("button").onclick = () => { try{ localStorage.setItem("gfoMoveHide","1"); }catch(e){} bar.remove(); };
         hd.insertAdjacentElement("afterend", bar);
+      };
+      if(tool && Date.now() < Date.UTC(2027,1,15) && !localStorage.getItem("gfoMoveHide")){
+        if(tool[1]==="cbb-gm"){   // CBB GM keeps its game in IndexedDB: show the notice only when there is none here
+          const r = indexedDB.open("cbbgm",1); r.onupgradeneeded = () => r.result.createObjectStore("s");
+          r.onsuccess = () => { try{ const q = r.result.transaction("s").objectStore("s").get("cbbgmSave3"); q.onsuccess = () => { if(!q.result && !localStorage.getItem("cbbgmSave3")) show(); }; }catch(e){} };
+        } else {
+          const has = {mock:()=>localStorage.getItem("gsrMock"), bigboard:()=>localStorage.getItem("gsrBoard"), "nba-gm":()=>{ const v=localStorage.getItem("gfo_nbagm_slots"); return v && v!=="[]"; }};
+          if(!has[tool[1]]()) show();
+        }
       }
     }catch(e){}
     // wide tables that scroll sideways need to be reachable by keyboard
