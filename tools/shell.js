@@ -3,7 +3,7 @@
 (function(){
   const CONFIG = {
     goatcounter: "garsfrontoffice",   // GoatCounter code: visit counts at garsfrontoffice.goatcounter.com
-    substack: "https://garsscoutingreport.substack.com"   // shows "Newsletter" in the nav and footer
+    substack: "https://garsfrontoffice.substack.com"   // shows "Newsletter" in the nav and footer
   };
   const me = document.currentScript || [...document.scripts].find(s=>/tools\/shell\.js/.test(s.src));
   const BASE = me ? me.src.replace(/tools\/shell\.js.*$/,"") : "/";
