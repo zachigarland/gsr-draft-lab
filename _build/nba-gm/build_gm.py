@@ -68,6 +68,7 @@ HEAD = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="../tools/shell.js?v=20270101d" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "NBA GM", "url": "https://garsfrontoffice.com/nba-gm/", "description": "Free NBA general manager game with real 2026-27 rosters, contracts and salary cap rules.", "genre": ["Sports", "Simulation"], "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Gar's Front Office", "url": "https://garsfrontoffice.com/"}}</script>
 <script src="../tools/tools.js?v=20261221a" defer></script>
 <style>"""
 body = "\n".join(L[style_end + 1:])
