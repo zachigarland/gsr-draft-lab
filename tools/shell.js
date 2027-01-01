@@ -2,7 +2,7 @@
    Load with <script src=".../tools/shell.js" defer></script>. Paths work from any folder depth. */
 (function(){
   const CONFIG = {
-    goatcounter: "",          // set to the GoatCounter code (e.g. "garsscouting") to turn on visit counting
+    goatcounter: "garsfrontoffice",   // GoatCounter code: visit counts at garsfrontoffice.goatcounter.com
     substack: "https://garsscoutingreport.substack.com"   // shows "Newsletter" in the nav and footer
   };
   const me = document.currentScript || [...document.scripts].find(s=>/tools\/shell\.js/.test(s.src));
