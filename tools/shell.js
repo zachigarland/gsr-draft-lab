@@ -9,21 +9,31 @@
   const BASE = me ? me.src.replace(/tools\/shell\.js.*$/,"") : "/";
   const path = location.href.split(/[?#]/)[0];
   // First row: the three main sections, then the NBA section. Draft pages get a second row.
-  const MAIN = [["", "NBA Draft"], ["nba-gm/", "NBA GM"], ["cbb-gm/", "CBB GM"], ["daily/", "Daily Game"], ["nba/", "NBA"]];
-  if(CONFIG.substack) MAIN.push([CONFIG.substack, "Newsletter"]);
   const DRAFT = [["", "Big Board"], ["mock/", "Mock Draft"], ["players/", "Prospects"], ["teams/", "Teams"], ["lottery/", "Lottery"], ["games/", "Games Tonight"], ["2028/", "2028 Board"], ["stats/", "Stats"], ["compare/", "Compare"], ["needs/", "Team Needs"], ["draft-picks/", "Pick Tracker"], ["bigboard/", "Board Builder"], ["request/", "Request"]];
-  const DRAFT_TOP = 6;   // the rest of DRAFT sits under "More"
   const NBAL = [["nba/", "NBA home"], ["nba/cap/", "Salary cap"], ["nba/contracts/", "Contracts"], ["nba/free-agents/", "Free agents"], ["nba/rumors/", "Rumors"], ["nba/trade-machine/", "Trade machine"], ["nba/scores/", "Scores"], ["nba/teams/", "Teams"], ["nba/players/", "Players"]];
+  // The seven parts of the site, plus league info. Each has its own links for the second row and the phone menu.
+  const SECT = [
+    ["Big Board", "", [["", "2027 Big Board"], ["2028/", "2028 Board"], ["stats/", "Stats"], ["compare/", "Compare"], ["request/", "Request a player"]]],
+    ["Mock Draft", "mock/", [["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["draft-picks/", "Pick Tracker"], ["needs/", "Team Needs"], ["teams/", "Teams"]]],
+    ["Scouting", "players/", [["players/", "All prospects"], ["compare/", "Compare players"], ["teams/", "Team fits"]]],
+    ["Scores", "games/", [["games/", "Prospect games"], ["nba/scores/", "NBA scores"]]],
+    ["NBA GM", "nba-gm/", [["nba-gm/", "NBA GM"]]],
+    ["CBB GM", "cbb-gm/", [["cbb-gm/", "CBB GM"]]],
+    ["Daily Game", "daily/", [["daily/", "Guess the Prospect"]]],
+    ["NBA", "nba/", NBAL]
+  ];
   const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const slug = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   const isCurrent = href => { if(/^https?:/.test(href)) return false; if(href==="") return path===BASE || path===BASE+"index.html"; return path.startsWith(BASE+href); };
   const inNBA = path.startsWith(BASE+"nba/"), onDraft = DRAFT.some(([h])=>isCurrent(h));
-  const mainCurrent = h => h==="" ? onDraft : isCurrent(h);
+  const curSect = (()=>{ let best=-1, len=-1; SECT.forEach(([,,L],si)=>L.forEach(([h])=>{ if(isCurrent(h) && h.length>len){ best=si; len=h.length; } })); return best; })();
+  const ICON_S = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>';
+  const ICON_M = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>';
 
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
-  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20270101e"; document.head.appendChild(thc);
-  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20270101d"; document.head.appendChild(brc);
+  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20270102a"; document.head.appendChild(thc);
+  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20270102a"; document.head.appendChild(brc);
   if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
   const setTheme = t => { document.documentElement.style.background=""; if(t==="dark") document.documentElement.dataset.theme="dark"; else delete document.documentElement.dataset.theme;
@@ -45,16 +55,27 @@
       </div>
       <button type="button" class="gsr-theme" aria-label="Dark mode" aria-pressed="false"></button>
       <a class="gsr-acct" href="${BASE}account/">${signedIn()?"My saves":"Sign in"}</a>
-      <nav class="gsr-nav gsr-main" aria-label="Site">${MAIN.map(([h,t],i)=>{ const ext=/^https?:/.test(h); return `<a class="${i<3?"m":""}" href="${ext?h:BASE+h}"${mainCurrent(h)?' aria-current="page"':''}${ext?' rel="noopener"':''}>${t}</a>`; }).join("")}</nav>
-      ${onDraft?`<nav class="gsr-nav gsr-sub2" aria-label="Draft pages">${DRAFT.slice(0,DRAFT_TOP).map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)?' aria-current="page"':''}>${t}</a>`).join("")}<details class="gsr-more"><summary${DRAFT.slice(DRAFT_TOP).some(([h])=>isCurrent(h))?' class="cur"':''}>More</summary><div>${DRAFT.slice(DRAFT_TOP).map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)?' aria-current="page"':''}>${t}</a>`).join("")}</div></details></nav>`:""}
+      <button type="button" class="gfo-sbtn" aria-label="Search" aria-expanded="false">${ICON_S}</button>
+      <button type="button" class="gfo-mbtn" aria-label="Menu" aria-expanded="false">${ICON_M}</button>
+      <nav class="gsr-nav gsr-main" aria-label="Site">${SECT.map(([t,h],i)=>`<a class="m" href="${BASE+h}"${i===curSect?' aria-current="page"':''}>${t}</a>`).join("")}</nav>
+      ${curSect>=0 && SECT[curSect][2].length>1?`<nav class="gsr-nav gsr-sub2" aria-label="${esc(SECT[curSect][0])} pages">${SECT[curSect][2].map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)&&!SECT[curSect][2].some(([h2])=>h2.length>h.length&&isCurrent(h2))?' aria-current="page"':''}>${t}</a>`).join("")}</nav>`:""}
     </div>`;
+    const dr = document.createElement("div"); dr.className = "gfo-drawer"; dr.hidden = true;
+    dr.innerHTML = SECT.map(([t,h,L],i)=>`<div class="gfo-ds${i===curSect?" cur":""}"><a class="gfo-dt" href="${BASE+h}">${t}</a>${L.length>1?`<div>${L.map(([h2,t2])=>`<a href="${BASE+h2}">${t2}</a>`).join("")}</div>`:""}</div>`).join("")
+      + `<div class="gfo-dx"><a href="${BASE}home/">Home</a><a href="${BASE}account/">${signedIn()?"My saves":"Sign in"}</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<button type="button" class="gsr-theme"></button></div>`;
+    hd.appendChild(dr);
     document.body.insertBefore(hd, document.body.firstChild);
+    const mb = hd.querySelector(".gfo-mbtn"), sb = hd.querySelector(".gfo-sbtn");
+    const shut = () => { dr.hidden = true; mb.setAttribute("aria-expanded","false"); hd.classList.remove("m-open"); };
+    mb.onclick = () => { const o = dr.hidden; hd.classList.remove("s-open"); sb.setAttribute("aria-expanded","false"); dr.hidden = !o; mb.setAttribute("aria-expanded", o); hd.classList.toggle("m-open", o); };
+    sb.onclick = () => { shut(); const o = hd.classList.toggle("s-open"); sb.setAttribute("aria-expanded", o); if(o) setTimeout(()=>{ const q=document.getElementById("gsr-q"); if(q) q.focus(); }, 30); };
+    addEventListener("keydown", e => { if(e.key==="Escape"){ shut(); hd.classList.remove("s-open"); } });
     // skip link for keyboard and screen reader users
     const tgt = document.querySelector("main") || document.querySelector("h1");
     if(tgt){ if(!tgt.id) tgt.id = "main"; if(!/^(MAIN)$/.test(tgt.tagName)) tgt.setAttribute("tabindex","-1");
       const sk = document.createElement("a"); sk.className = "gsr-skip"; sk.href = "#"+tgt.id; sk.textContent = "Skip to content";
       document.body.insertBefore(sk, hd); }
-    const tb = hd.querySelector(".gsr-theme"); tb.onclick = () => setTheme(getTheme()==="dark" ? "light" : "dark"); setTheme(getTheme());
+    hd.querySelectorAll(".gsr-theme").forEach(tb => tb.onclick = () => setTheme(getTheme()==="dark" ? "light" : "dark")); setTheme(getTheme());
     const ft = document.createElement("footer"); ft.className = "gsr-ft";
     ft.innerHTML = `<div class="gsr-in">
       <div><b>Gar's Front Office</b><p><b>Run the draft. Run the team.</b><br>Free 2027 NBA mock draft simulator, big board, GM games and NBA salary tools.</p><p><a href="https://x.com/GarsFrontOffice" rel="noopener">@GarsFrontOffice on X</a></p></div>
