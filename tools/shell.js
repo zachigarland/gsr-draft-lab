@@ -13,8 +13,8 @@
   const NBAL = [["nba/", "NBA home"], ["nba/cap/", "Salary cap"], ["nba/contracts/", "Contracts"], ["nba/free-agents/", "Free agents"], ["nba/rumors/", "Rumors"], ["nba/trade-machine/", "Trade machine"], ["nba/scores/", "Scores"], ["nba/teams/", "Teams"], ["nba/players/", "Players"]];
   // The seven parts of the site, plus league info. Each has its own links for the second row and the phone menu.
   const SECT = [
-    ["Big Board", "", [["", "2027 Big Board"], ["2028/", "2028 Board"], ["stats/", "Stats"], ["compare/", "Compare"], ["request/", "Request a player"]]],
-    ["Mock Draft", "mock/", [["mock/", "Mock Draft"], ["bigboard/", "Board Builder"], ["lottery/", "Lottery"], ["draft-picks/", "Pick Tracker"], ["needs/", "Team Needs"], ["teams/", "Teams"]]],
+    ["Big Board", "", [["", "2027 Big Board"], ["bigboard/", "Board Builder"], ["2028/", "2028 Board"], ["stats/", "Stats"], ["compare/", "Compare"], ["request/", "Request a player"]]],
+    ["Mock Draft", "mock/", [["mock/", "Mock Draft"], ["lottery/", "Lottery"], ["draft-picks/", "Pick Tracker"], ["needs/", "Team Needs"], ["teams/", "Teams"]]],
     ["Scouting", "players/", [["players/", "All prospects"], ["compare/", "Compare players"], ["teams/", "Team fits"]]],
     ["Scores", "games/", [["games/", "Prospect games"], ["nba/scores/", "NBA scores"]]],
     ["NBA GM", "nba-gm/", [["nba-gm/", "NBA GM"]]],
@@ -32,8 +32,8 @@
 
   if(!document.querySelector('link[rel="icon"]')){ const ic=document.createElement("link"); ic.rel="icon"; ic.type="image/svg+xml"; ic.href=BASE+"tools/favicon.svg"; document.head.appendChild(ic); }
   const css = document.createElement("link"); css.rel="stylesheet"; css.href = BASE+"tools/shell.css?v=20261211a"; document.head.appendChild(css);
-  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20270102a"; document.head.appendChild(thc);
-  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20270102a"; document.head.appendChild(brc);
+  const thc = document.createElement("link"); thc.rel="stylesheet"; thc.href = BASE+"tools/theme.css?v=20270102b"; document.head.appendChild(thc);
+  const brc = document.createElement("link"); brc.rel="stylesheet"; brc.href = BASE+"tools/brand.css?v=20270102b"; document.head.appendChild(brc);
   if(!document.querySelector('link[rel="apple-touch-icon"]')){ const at=document.createElement("link"); at.rel="apple-touch-icon"; at.href=BASE+"tools/apple-touch-icon.png"; document.head.appendChild(at); }
   const getTheme = () => { try{ return localStorage.getItem("gsrTheme") || "light"; }catch(e){ return "light"; } };
   const setTheme = t => { document.documentElement.style.background=""; if(t==="dark") document.documentElement.dataset.theme="dark"; else delete document.documentElement.dataset.theme;
@@ -57,7 +57,7 @@
       <a class="gsr-acct" href="${BASE}account/">${signedIn()?"My saves":"Sign in"}</a>
       <button type="button" class="gfo-sbtn" aria-label="Search" aria-expanded="false">${ICON_S}</button>
       <button type="button" class="gfo-mbtn" aria-label="Menu" aria-expanded="false">${ICON_M}</button>
-      <nav class="gsr-nav gsr-main" aria-label="Site">${SECT.map(([t,h],i)=>`<a class="m" href="${BASE+h}"${i===curSect?' aria-current="page"':''}>${t}</a>`).join("")}</nav>
+      <nav class="gsr-nav gsr-main" aria-label="Site">${SECT.map(([t,h,L],i)=>`<div class="gfo-dd"><a class="m" href="${BASE+h}"${i===curSect?' aria-current="page"':''}>${t}</a>${L.length>1?`<div class="gfo-ddm">${L.map(([h2,t2])=>`<a class="d" href="${BASE+h2}">${t2}</a>`).join("")}</div>`:""}</div>`).join("")}</nav>
       ${curSect>=0 && SECT[curSect][2].length>1?`<nav class="gsr-nav gsr-sub2" aria-label="${esc(SECT[curSect][0])} pages">${SECT[curSect][2].map(([h,t])=>`<a href="${BASE+h}"${isCurrent(h)&&!SECT[curSect][2].some(([h2])=>h2.length>h.length&&isCurrent(h2))?' aria-current="page"':''}>${t}</a>`).join("")}</nav>`:""}
     </div>`;
     const dr = document.createElement("div"); dr.className = "gfo-drawer"; dr.hidden = true;
@@ -65,6 +65,9 @@
       + `<div class="gfo-dx"><a href="${BASE}home/">Home</a><a href="${BASE}account/">${signedIn()?"My saves":"Sign in"}</a>${CONFIG.substack?`<a href="${CONFIG.substack}" rel="noopener">Newsletter</a>`:""}<button type="button" class="gsr-theme"></button></div>`;
     hd.appendChild(dr);
     document.body.insertBefore(hd, document.body.firstChild);
+    const sbar = document.createElement("div"); sbar.className = "gfo-sb"; sbar.hidden = true; sbar.setAttribute("aria-label","Scores");
+    document.body.insertBefore(sbar, hd);
+    (window.requestIdleCallback || (f=>setTimeout(f,400)))(()=>scoreBar(sbar));
     const mb = hd.querySelector(".gfo-mbtn"), sb = hd.querySelector(".gfo-sbtn");
     const shut = () => { dr.hidden = true; mb.setAttribute("aria-expanded","false"); hd.classList.remove("m-open"); };
     mb.onclick = () => { const o = dr.hidden; hd.classList.remove("s-open"); sb.setAttribute("aria-expanded","false"); dr.hidden = !o; mb.setAttribute("aria-expanded", o); hd.classList.toggle("m-open", o); };
@@ -121,6 +124,40 @@
     }
     const want = inNBA ? null : new URLSearchParams(location.search).get("p");
     if(want) getList().then(L=>{ const p=L.find(x=>x.id===want); if(p) go(p, true); });
+  }
+
+  // Score bar: today's college games with prospects on the board (live from ESPN), then today's NBA games.
+  async function scoreBar(bar){
+    const ET = {timeZone:"America/New_York"};
+    const ymd = d => d.toLocaleDateString("en-CA", ET).replace(/-/g,"");
+    const get = async (url, ttl) => { const k = "gfoSB:"+url; try{ const c = JSON.parse(sessionStorage.getItem(k)||"null"); if(c && Date.now()-c.t < ttl) return c.d; }catch(e){}
+      const r = await fetch(url); if(!r.ok) throw 0; const j = await r.json();
+      const d = (j.events||[]).map(e=>{ const c=e.competitions[0], st=e.status.type; return {id:e.id, date:e.date, state:st.state, detail:st.shortDetail,
+        t:c.competitors.map(x=>({id:x.team.id, ab:x.team.abbreviation||x.team.shortDisplayName, sc:x.score, w:x.winner, ha:x.homeAway})).sort((a,b)=>a.ha==="away"?-1:1)}; });
+      try{ sessionStorage.setItem(k, JSON.stringify({t:Date.now(), d})); }catch(e){} return d; };
+    let map = null; try{ map = (await fetch(BASE+"data/scorebar.json").then(r=>r.json())).teams; }catch(e){ return; }
+    const CBB = "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=500&dates=";
+    const NBA = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard";
+    const draw = async () => {
+      let col = [], nba = [], day = new Date();
+      try{ const pick = L => L.map(g=>({...g, ps:[].concat(...g.t.map(x=>map[x.id]||[])).sort((a,b)=>a[0]-b[0])})).filter(g=>g.ps.length);
+        col = pick(await get(CBB+ymd(day), 90000));
+        if(!col.length){ day = new Date(Date.now()-864e5); col = pick(await get(CBB+ymd(day), 600000)); } }catch(e){}
+      try{ nba = await get(NBA, 90000); }catch(e){}
+      if(!col.length && !nba.length) return;
+      const ord = g => g.state==="in" ? 0 : g.state==="pre" ? 1 : 2;
+      col.sort((a,b)=>ord(a)-ord(b) || (a.state==="pre" ? a.date.localeCompare(b.date) : a.ps[0][0]-b.ps[0][0]));
+      nba.sort((a,b)=>ord(a)-ord(b) || a.date.localeCompare(b.date));
+      const when = g => g.state==="pre" ? new Date(g.date).toLocaleTimeString("en-US",{...ET,hour:"numeric",minute:"2-digit"}) : g.state==="in" ? g.detail : "Final";
+      const card = (g, href, foot) => `<a class="gfo-g${g.state==="in"?" live":""}" href="${href}"><span class="gfo-st">${esc(when(g))}</span>${g.t.map(x=>`<span class="gfo-tm${g.state==="post"&&x.w?" w":""}"><b>${esc(x.ab)}</b>${g.state==="pre"?"":`<i>${esc(x.sc)}</i>`}</span>`).join("")}${foot?`<span class="gfo-ps">${foot}</span>`:""}</a>`;
+      const last = n => n.split(" ").filter(w=>!/^(Jr\.|Sr\.|II|III|IV)$/.test(w)).slice(-1)[0];
+      const today = ymd(day)===ymd(new Date());
+      bar.innerHTML = (col.length?`<a class="gfo-lab" href="${BASE}games/">Prospects<small>${today?"Today":"Yesterday"}</small></a>`+col.map(g=>card(g, `${BASE}players/${g.ps[0][2]}/`, g.ps.slice(0,2).map(p=>`${p[0]} ${esc(last(p[1]))}`).join(", ")+(g.ps.length>2?` +${g.ps.length-2}`:""))).join(""):"")
+        + (nba.length?`<a class="gfo-lab" href="${BASE}nba/scores/">NBA<small>Today</small></a>`+nba.map(g=>card(g, `${BASE}nba/scores/`, "")).join(""):"");
+      bar.hidden = false;
+      if(col.concat(nba).some(g=>g.state==="in")) setTimeout(draw, 60000);
+    };
+    draw();
   }
 
   let LIST = null;
