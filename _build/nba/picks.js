@@ -3,7 +3,9 @@ const fs=require("fs"),vm=require("vm"),path=require("path");const ROOT=path.res
 const lg=JSON.parse(fs.readFileSync(W+"/nba_league.json")),T=lg.teams;
 const el=()=>new Proxy(function(){},{get:(t,k)=>k===Symbol.toPrimitive?()=>"":el(),apply:()=>el(),set:()=>true});
 const ctx={window:{},document:{currentScript:null,scripts:[],querySelector:()=>null,querySelectorAll:()=>[],addEventListener(){},createElement:()=>({style:{},dataset:{}}),head:{appendChild(){}},body:{appendChild(){}}},location:{href:"http://x/",search:""},localStorage:{getItem:()=>null,setItem(){}},console,addEventListener(){},fetch:()=>Promise.reject(),URLSearchParams,setTimeout,Math,Date};ctx.window=ctx;vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(ROOT+"/tools/tools.js","utf8"),ctx);const GSR=ctx.GSR;
+ctx.URL=URL;ctx.URLSearchParams=URLSearchParams;ctx.Image=function(){return {};};vm.runInContext(fs.readFileSync(ROOT+"/tools/tools.js","utf8"),ctx);const GSR=ctx.GSR;
+// teams_meta.json: {TEAM: {conf: "East"/"West"}}, made from nba/data/tool.json if missing
+if(!fs.existsSync(W+"/teams_meta.json")){const t=JSON.parse(fs.readFileSync(ROOT+"/nba/data/tool.json")).T;const m={};Object.keys(t).forEach(k=>m[k]={conf:t[k].cf});fs.writeFileSync(W+"/teams_meta.json",JSON.stringify(m));}
 const conf=JSON.parse(fs.readFileSync(W+"/teams_meta.json"));
 const teams=Object.keys(T).map(t=>({t,w:T[t].w,l:T[t].l,pct:T[t].pct,conf:conf[t].conf,seed:T[t].seed}));
 const c=GSR.classify(teams);const order=[...c.lottery.map(x=>x.t),...c.playoff.map(x=>x.t)];

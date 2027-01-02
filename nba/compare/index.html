@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../tools/tools.css?v=20261215c">
 <link rel="stylesheet" href="../../nba/nba.css?v=20261226d">
-<script src="../../tools/shell.js?v=20270101d" defer></script>
+<script src="../../tools/shell.js?v=20261226d" defer></script>
 <script src="../../nba/nba.js?v=20261226d" defer></script>
 </head>
 <body class="nbap">
@@ -36,7 +36,7 @@ box.querySelectorAll("input").forEach(x=>x.onchange=()=>{const i=+x.dataset.i,p=
 const Q=sel.map(s=>by[s]);if(!Q.length){out.innerHTML='<p class="empty">Pick two to four players.</p>';return}
 out.innerHTML=`<div class="ntw"><table class="nt nosort"><thead><tr><th></th>${Q.map(p=>`<th class="n"><a class="pn" href="${BASE}players/${p.s}/" style="font-size:15px">${esc(p.n)}</a></th>`).join("")}</tr></thead><tbody>`+R.map(r=>{if(r[0]==="#")return`<tr class="sep"><td colspan="${Q.length+1}">${r[1]}</td></tr>`;let b=null;if(r[3]&&r[2]&&Q.length>1){const v=Q.map(r[3]).map(x=>x==null?-Infinity*r[2]:x);b=r[2]>0?Math.max(...v):Math.min(...v)}return`<tr><td>${r[0]}</td>${Q.map(p=>`<td class="n">${b!=null&&r[3](p)===b?`<b class="pos">${r[1](p)}</b>`:r[1](p)}</td>`).join("")}</tr>`}).join("")+"</tbody></table></div>"};draw()});
 </script>
-<p class="nfoot">Updated Dec 26, 2026. Stats through Dec 23, 2026. Sources: NBA.com, ESPN and Basketball Reference data.</p>
+<p class="nfoot">Updated Jan 2, 2027. Stats through Dec 31, 2026. Sources: NBA.com, ESPN and Basketball Reference data.</p>
 </main>
 </div>
 </body>

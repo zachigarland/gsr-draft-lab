@@ -14,6 +14,6 @@ if not sys.argv[1:]:
         if re.match(r'(players|teams)/.|draft/(history|teams)/.|stats/.*/.|contracts/salaries/.|cap/\d|free-agents/(history|teams)/.|schedule/.',path): continue
         X.append(['Page',title,'NBA section',(path+'/' if path else '')])
     json.dump(X,open(site_.OUT+'data/search.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-    f=ROOT+'/sitemap.xml'; s=open(f,encoding='utf8').read(); s=re.sub(r'  <url>\s*<loc>[^<]*/gsr-draft-lab/nba/[^<]*</loc>.*?</url>\n','',s,flags=re.S)
+    f=ROOT+'/sitemap.xml'; s=open(f,encoding='utf8').read(); s=re.sub(r'  <url>\s*<loc>[^<]*(?:/gsr-draft-lab/nba/|garsfrontoffice\.com/nba/)[^<]*</loc>.*?</url>\n','',s,flags=re.S)
     d=site_.DB['asof']; add=''.join(f'  <url>\n    <loc>{site_.SITE}nba/{p+"/" if p else ""}</loc>\n    <lastmod>{d}</lastmod>\n  </url>\n' for p,_,_ in dict.fromkeys(site_.PATHS))
     open(f,'w',encoding='utf8').write(s.replace('</urlset>',add+'</urlset>')); print('search',len(X),'sitemap',len(site_.PATHS))

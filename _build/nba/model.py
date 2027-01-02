@@ -98,7 +98,8 @@ c['y']=[[2027+i,b+x,'P' if i==3 else ''] for i,x in enumerate(inc)]; c['note']='
 # Towns: extension agreed Dec 24, 2026 (four years, $220M, player option in 2030-31). He gives up the 2027-28 player option.
 c=contracts[K('Karl-Anthony Towns')]; b=220000000/4.48
 c['y']=[[2027,c['y'][0][1],'']]+[[2028+i,round(b*(1+.08*i)),'P' if i==3 else ''] for i in range(4)]; c['note']='Agreed to a four-year, $220 million extension on December 24 that starts in 2027-28. It is not signed yet. The yearly numbers assume 8 percent raises, which matches the $49.1 million starting salary that has been reported.'
-for nm,t in {'Damian Lillard':'Portland pays him $13.4 million this season. Milwaukee still carries $22.5 million a year for waiving him in 2025.','Bradley Beal':'Phoenix still carries $19.4 million a year from his 2025 buyout.','DeMar DeRozan':'Away from the Nuggets since December 24 while the two sides talk about splitting up. Sacramento still carries $3.3 million a year from waiving him in July.','Klay Thompson':'Dallas still carries $7.7 million from his buyout.','Kentavious Caldwell-Pope':'Memphis still carries $17.7 million from his buyout.','Jonathan Isaac':'Waived by Orlando with $8 million guaranteed, then brought back on a minimum deal.','Kevin Porter Jr.':'Milwaukee still carries $5.4 million after waiving him in October.'}.items(): contracts[K(nm)]['note']=t
+for nm,t in {'Damian Lillard':'Portland pays him $13.4 million this season. Milwaukee still carries $22.5 million a year for waiving him in 2025.','Bradley Beal':'Phoenix still carries $19.4 million a year from his 2025 buyout.','DeMar DeRozan':'Away from the Nuggets since December 24 while the two sides talk about splitting up. Sacramento still carries $3.3 million a year from waiving him in July.','Klay Thompson':'Dallas still carries $7.7 million from his buyout.','Kentavious Caldwell-Pope':'Memphis still carries $17.7 million from his buyout.','Jonathan Isaac':'Waived by Orlando with $8 million guaranteed, then brought back on a minimum deal.','Kevin Porter Jr.':'Milwaukee still carries $5.4 million after waiving him in October.'}.items():
+    if K(nm) in contracts: contracts[K(nm)]['note']=t
 # options and declines
 T={'Player option':'P','Team option':'T','Mutual option':'M'}
 fa27={K(x['player']):x for x in facts('free_agents_2027')}; fa28={K(x['player']):x for x in facts('free_agents_2028')}
@@ -299,7 +300,8 @@ for k,c in contracts.items():
     if nx:
         for z in c['y']:
             if z[2] and z[0]<min(nx): z[2]=''
-db={'asof':'2026-12-26','statsThrough':str(gl.game_date.max())[:10],'players':players,'dead':dead}
+import datetime as _dt
+db={'asof':_dt.date.today().isoformat(),'statsThrough':str(gl.game_date.max())[:10],'players':players,'dead':dead}
 json.dump(db,open(W+'/nba_db.json','w'),ensure_ascii=False)
 print('db',len(players),'size',os.path.getsize(W+'/nba_db.json')//1024,'KB; ratings lines',len(rat),'stats through',db['statsThrough'])
 print('rating sample',list(rat.items())[:2])
