@@ -1,5 +1,10 @@
 # Short, plain role lines for NBA comps, used in why_comp. Anyone not here gets a line built from his career length.
 ROLE = {
+"Jordan Clarkson": "a 6'4" scoring guard who creates his own shot and won Sixth Man of the Year",
+"Jaylen Nowell": "a 6'4" scoring guard out of Washington who went 43rd in 2019 and bounced between rotation and end-of-bench roles",
+"Saddiq Bey": "a 6'7" forward who shoots threes, scores in bunches and became a starter",
+"Kevin Knox II": "a 6'9" scoring forward taken ninth in 2018 who could shoot but never stuck in a rotation",
+"Chandler Hutchison": "a 6'7" wing taken 22nd in 2018 whose career was cut short by injuries",
 "Derrick White": "a 6'4" combo guard who shoots, defends, blocks shots for his size and became a starter on a title team",
 "Stephon Castle": "a strong 6'6" guard who defends, rebounds and attacks the rim, and became a starter with his jumper still coming along",
 "Deni Avdija": "a 6'8" forward who drives downhill, passes and rebounds, and became a 20-point starter",
