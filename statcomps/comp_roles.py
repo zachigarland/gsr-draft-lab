@@ -1,5 +1,10 @@
 # Short, plain role lines for NBA comps, used in why_comp. Anyone not here gets a line built from his career length.
 ROLE = {
+"Derrick White": "a 6'4" combo guard who shoots, defends, blocks shots for his size and became a starter on a title team",
+"Stephon Castle": "a strong 6'6" guard who defends, rebounds and attacks the rim, and became a starter with his jumper still coming along",
+"Deni Avdija": "a 6'8" forward who drives downhill, passes and rebounds, and became a 20-point starter",
+"Josh Hart": "a tough wing who rebounds like a big, plays with a nonstop motor and starts for winning teams",
+"Rudy Gobert": "a 7'1" center who protects the rim, rebounds and finishes lobs, and won Defensive Player of the Year four times",
 "Bogdan Bogdanovic": "a 6'6\" European shooter who passes, plays off the ball and became one of the best sixth men in the league",
 "Isaiah Hartenstein": "a 7-footer who passes like a guard, rebounds, protects the rim and starts for a contender without a jumper",
 "Miles Bridges": "a strong, athletic 6'7" forward who scores at all three levels, rebounds and became a 20-point NBA starter",

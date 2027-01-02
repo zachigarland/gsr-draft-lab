@@ -262,7 +262,7 @@ def player_page(p, ctx):
             {"@type": "ListItem", "position": 2, "name": "Players", "item": SITE + 'players/'},
             {"@type": "ListItem", "position": 3, "name": p['name'], "item": url}]}]}
     _card = os.path.exists(f'/home/claude/gsr-draft-lab/players/{s}/card.jpg')
-    out = [head(title, desc, url, 2, ld, og=(f'{SITE}players/{s}/card.jpg?v=20270101' if _card else None))]
+    out = [head(title, desc, url, 2, ld, og=(f'{SITE}players/{s}/card.jpg?v=20270101b' if _card else None))]
     out.append(f'<div class="crumb"><a href="../../">2027 Big Board</a> › <a href="../">Players</a> › {esc(p["name"])}</div>')
     meta = ' · '.join(x for x in [esc(p['pos']), esc(p.get('ht', '')), (esc(p['wt']) + ' lbs') if p.get('wt') else '', esc(p.get('cls', '')),
                                   ('draft-night age ' + age_txt(p)) if age_txt(p) else ''] if x)
@@ -337,7 +337,7 @@ def player_page(p, ctx):
                (f'<a href="../{slug(nxt["name"])}/">No. {nxt["rank"]} {esc(nxt["name"])} ›</a>' if nxt else '') + '</div>')
     out.append('</main><aside class="side">')
     out.append(f'''<div class="card"><h3>Use him in the tools</h3><div class="cta">
-      <a class="btn primary" href="../../mock/">Mock draft</a><a class="btn" href="../../bigboard/">Board builder</a><a class="btn" href="../../?p={s}">See him on the board</a><a class="btn" href="../../compare/?p={s}">Compare him</a>{('<a class="btn" href="card.jpg?v=20270101" download="'+s+'-gsr-card.jpg?v=20270101">Download card</a>') if _card else ""}<a class="btn" href="{esc(xpost(p, url))}" target="_blank" rel="noopener">Post on X</a></div></div>''')
+      <a class="btn primary" href="../../mock/">Mock draft</a><a class="btn" href="../../bigboard/">Board builder</a><a class="btn" href="../../?p={s}">See him on the board</a><a class="btn" href="../../compare/?p={s}">Compare him</a>{('<a class="btn" href="card.jpg?v=20270101b" download="'+s+'-gsr-card.jpg?v=20270101">Download card</a>') if _card else ""}<a class="btn" href="{esc(xpost(p, url))}" target="_blank" rel="noopener">Post on X</a></div></div>''')
     def plist(title, ps):
         if not ps: return ''
         return f'<div class="card"><h3>{title}</h3>' + ''.join(

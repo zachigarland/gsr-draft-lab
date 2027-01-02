@@ -14,7 +14,7 @@
   "note": "Starting-caliber off-ball SG. Knockdown shooter (50.6% from three as a senior), relentless offensive rebounder, and a plus athlete who finishes above the rim. Led Team USA U18 in rebounding. CBS (Sept 2026): 'Coleman has no off switch.' An excellent offensive rebounder who adds takeaways to a defense that usually lacks them.",
   "swing": "Can he keep the high-volume three-point shooting against Big Ten length now that Mirkovic is back and the touches spread out?",
   "boom": "Jamal Murray",
-  "proj": "Collin Sexton",
+  "proj": "Derrick White",
   "bust": "Cason Wallace",
   "stats": "HS senior (Principia): 23.1 PPG, 6.1 RPG, 3.9 APG, 2.7 SPG, 64.9 FG%, 50.6 3P%, 89.7 FT%. Summer 2026 U18 AmeriCup: 11.2 PPG, 11.4 RPG (tournament best), +114 in 5 games. 2025 EYBL (Bradley Beal Elite): 11.9/5.2/2.4, off-ball role. Iverson Classic MVP (31 pts, 12 reb).",
   "outlets": 9,
@@ -43,7 +43,7 @@
   "ws": "",
   "prev_rank": 1,
   "fs": 2,
-  "early": "ESPN through Dec 30: 19.2 pts, 6.9 reb, 3.9 ast, 0.0 blk, 58.7 FG%, 37.7% from three (23-61), 70.3 TS% (12 GP, 27.2 min). 5-6 from three at Texas Tech. Now Illinois' lead guard.",
+  "early": "ESPN through Dec 31: 19.2 pts, 6.9 reb, 3.9 ast, 0.0 blk, 58.7 FG%, 37.7% from three (23-61), 70.3 TS% (12 GP, 27.2 min). 5-6 from three at Texas Tech. Now Illinois' lead guard.",
   "move": "Holds since Nov 18. Same spot as the Dec 6 board.",
   "sl": {
    "g": 12,
@@ -106,20 +106,20 @@
      67
     ],
     [
+     "3-point volume (3PA rate)",
+     61
+    ],
+    [
      "Passing (ast per 36)",
      60
     ],
     [
-     "3-point volume (3PA rate)",
-     60
-    ],
-    [
      "3-point %",
-     54
+     56
     ],
     [
      "Assist to turnover",
-     50
+     51
     ],
     [
      "Turnovers (per 36)",
@@ -182,7 +182,7 @@
   "note": "Physical two-way combo guard. Rebounds, defends multiple spots, fills the box score. Highest floor among freshmen. CBS compares his mature approach to Brayden Burries. Will take tough defensive assignments and rebound hard.",
   "swing": "Jumper. CBS and B/R both say the shot is the question. He can still go top five as a secondary option because of the defense, rebounding and athleticism.",
   "boom": "Dwyane Wade",
-  "proj": "Luguentz Dort",
+  "proj": "Stephon Castle",
   "bust": "Alec Burks",
   "stats": "HS senior (Prolific Prep, 34-4): 16.0 PPG, 8.5 RPG against older competition. 2025 Adidas 3SSB: 19.4 PPG, 7.4 RPG, 2.5 SPG. 2025 FIBA U19 gold: 10.0 PPG, 3.4 RPG, 2.7 SPG. 24 pts at the Nike Hoop Summit, McDonald's co-MVP.",
   "outlets": 9,
@@ -214,7 +214,7 @@
   "ws": "",
   "prev_rank": 3,
   "fs": 3,
-  "early": "ESPN through Dec 30: 20.0 pts, 6.4 reb, 1.4 ast, 0.3 blk, 53.0 FG%, 42.4% from three (25-59), 64.8 TS% (14 GP, 28.9 min). 24 pts, 9 reb, 5 stl and 4-6 from three in the 80-69 win at Auburn.",
+  "early": "ESPN through Dec 31: 20.0 pts, 6.4 reb, 1.4 ast, 0.3 blk, 53.0 FG%, 42.4% from three (25-59), 64.8 TS% (14 GP, 28.9 min). 24 pts, 9 reb, 5 stl and 4-6 from three in the 80-69 win at Auburn.",
   "move": "Up 1 since Nov 18. Up 1 since the Dec 6 board (was No. 3).",
   "sl": {
    "g": 14,
@@ -281,12 +281,12 @@
      70
     ],
     [
-     "Turnovers (per 36)",
+     "Blocks (per 36)",
      63
     ],
     [
-     "Blocks (per 36)",
-     61
+     "Turnovers (per 36)",
+     63
     ],
     [
      "Free throw %",
@@ -384,7 +384,7 @@
   "ws": "",
   "prev_rank": 2,
   "fs": 1,
-  "early": "ESPN through Dec 30: 15.8 pts, 7.8 reb, 2.2 ast, 0.5 blk, 43.9 FG%, 34.9% from three (15-43), 54.2 TS% (11 GP, 26.6 min). 23 pts, 10 reb, 4-8 from three in the 89-69 win over No. 24 Kentucky.",
+  "early": "ESPN through Dec 31: 15.8 pts, 7.8 reb, 2.2 ast, 0.5 blk, 43.9 FG%, 34.9% from three (15-43), 54.2 TS% (11 GP, 26.6 min). 23 pts, 10 reb, 4-8 from three in the 89-69 win over No. 24 Kentucky.",
   "move": "Down 1 since Nov 18. Down 1 since the Dec 6 board (was No. 2).",
   "sl": {
    "g": 11,
@@ -460,7 +460,7 @@
     ],
     [
      "Free throw %",
-     23
+     25
     ],
     [
      "True shooting %",
@@ -506,7 +506,7 @@
     ],
     [
      "Free throw %",
-     23
+     25
     ]
    ],
    "small": false
@@ -526,7 +526,7 @@
   "cbs": 6,
   "note": "Rock solid center. Rebounds, anchors the paint, efficient finisher, good free-throw shooter for a big. Very safe.",
   "swing": "Not a run-and-jump athlete. Ceiling is a starting-caliber backup big.",
-  "boom": "Walker Kessler",
+  "boom": "Rudy Gobert",
   "proj": "Ryan Kalkbrenner",
   "bust": "Alex Len",
   "stats": "2025-26 (Jr.): 10.4 PPG, 8.2 RPG, 1.9 BPG, 56.9 FG%, 78.0 FT%, started all 39. Opponents shot 7% worse and scored 14 fewer points per 100 with him on.",
@@ -549,7 +549,7 @@
   "ws": "",
   "prev_rank": 9,
   "fs": 5,
-  "early": "ESPN through Dec 30: 21.0 pts, 10.5 reb, 2.8 ast, 2.8 blk, 70.3 FG%, 45.5% from three (5-11), 77.8 TS% (14 GP, 28.4 min). Career-high 30 on 10-13 vs Cal Poly. 16, 12 and 3 blocks at Auburn.",
+  "early": "ESPN through Dec 31: 21.0 pts, 10.5 reb, 2.8 ast, 2.8 blk, 70.3 FG%, 45.5% from three (5-11), 77.8 TS% (14 GP, 28.4 min). Career-high 30 on 10-13 vs Cal Poly. 16, 12 and 3 blocks at Auburn.",
   "move": "Up 5 since Nov 18.",
   "sl": {
    "g": 14,
@@ -612,16 +612,16 @@
      87
     ],
     [
+     "Free throw %",
+     85
+    ],
+    [
      "Passing (ast per 36)",
      84
     ],
     [
-     "Free throw %",
-     83
-    ],
-    [
      "Assist to turnover",
-     51
+     52
     ],
     [
      "Steals (per 36)",
@@ -629,7 +629,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     30
+     32
     ],
     [
      "Turnovers (per 36)",
@@ -660,10 +660,6 @@
     [
      "Turnovers (per 36)",
      3
-    ],
-    [
-     "3-point volume (3PA rate)",
-     30
     ]
    ],
    "small": false
@@ -707,7 +703,7 @@
   "ws": "",
   "prev_rank": 6,
   "fs": 6,
-  "early": "ESPN through Dec 30: 19.2 pts, 6.6 reb, 4.9 ast, 0.2 blk, 53.5 FG%, 41.2% from three (14-34), 61.9 TS% (11 GP, 31.7 min). 38 and 10 vs UCLA, 19 and 8 in the win at Auburn.",
+  "early": "ESPN through Dec 31: 19.2 pts, 6.6 reb, 4.9 ast, 0.2 blk, 53.5 FG%, 41.2% from three (14-34), 61.9 TS% (11 GP, 31.7 min). 38 and 10 vs UCLA, 19 and 8 in the win at Auburn.",
   "move": "Up 1 since Nov 18. Up 2 since the Dec 6 board (was No. 6).",
   "sl": {
    "g": 11,
@@ -772,7 +768,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     61
+     59
     ],
     [
      "Rebounding (per 36)",
@@ -872,7 +868,7 @@
   "ws": "",
   "prev_rank": 8,
   "fs": 10,
-  "early": "ESPN through Dec 30: 19.7 pts, 3.6 reb, 2.1 ast, 0.5 blk, 46.2 FG%, 39.7% from three (23-58), 59.4 TS% (14 GP, 31.2 min). Career-high 30 vs Wichita State.",
+  "early": "ESPN through Dec 31: 19.7 pts, 3.6 reb, 2.1 ast, 0.5 blk, 46.2 FG%, 39.7% from three (23-58), 59.4 TS% (14 GP, 31.2 min). Career-high 30 vs Wichita State.",
   "move": "Up 2 since Nov 18. Up 1 since the Dec 6 board (was No. 8).",
   "sl": {
    "g": 14,
@@ -929,7 +925,7 @@
     ],
     [
      "3-point %",
-     66
+     67
     ],
     [
      "Turnovers (per 36)",
@@ -937,11 +933,11 @@
     ],
     [
      "True shooting %",
-     50
+     51
     ],
     [
      "Rebounding (per 36)",
-     37
+     36
     ],
     [
      "Free throw %",
@@ -949,7 +945,7 @@
     ],
     [
      "Steals (per 36)",
-     29
+     27
     ],
     [
      "3-point volume (3PA rate)",
@@ -995,7 +991,7 @@
     ],
     [
      "Steals (per 36)",
-     29
+     27
     ]
    ],
    "small": false
@@ -1040,7 +1036,7 @@
   "ws": "7'1\"",
   "prev_rank": 5,
   "fs": 11,
-  "early": "ESPN through Dec 30: 13.4 pts, 6.1 reb, 2.6 ast, 1.0 blk, 42.2 FG%, 21.5% from three (14-65), 49.3 TS% (14 GP, 26.9 min).",
+  "early": "ESPN through Dec 31: 13.4 pts, 6.1 reb, 2.6 ast, 1.0 blk, 42.2 FG%, 21.5% from three (14-65), 49.3 TS% (14 GP, 26.9 min).",
   "move": "Down 2 since Nov 18. Same spot as the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -1084,7 +1080,7 @@
    "all": [
     [
      "Passing (ast per 36)",
-     81
+     80
     ],
     [
      "Blocks (per 36)",
@@ -1136,7 +1132,7 @@
    "str": [
     [
      "Passing (ast per 36)",
-     81
+     80
     ],
     [
      "Blocks (per 36)",
@@ -1328,7 +1324,7 @@
   "ws": "6'8.25\"",
   "prev_rank": 7,
   "fs": 4,
-  "early": "ESPN through Dec 30: 17.7 pts, 4.4 reb, 3.7 ast, 0.7 blk, 51.3 FG%, 28.0% from three (7-25), 57.2 TS% (12 GP, 31.2 min).",
+  "early": "ESPN through Dec 31: 17.7 pts, 4.4 reb, 3.7 ast, 0.7 blk, 51.3 FG%, 28.0% from three (7-25), 57.2 TS% (12 GP, 31.2 min).",
   "move": "Down 3 since Nov 18. Up 1 since the Dec 6 board (was No. 7).",
   "sl": {
    "g": 12,
@@ -1383,12 +1379,12 @@
      71
     ],
     [
-     "Rebounding (per 36)",
+     "Turnovers (per 36)",
      63
     ],
     [
-     "Turnovers (per 36)",
-     63
+     "Rebounding (per 36)",
+     61
     ],
     [
      "Getting to the line (FTA rate)",
@@ -1489,7 +1485,7 @@
   "ws": "6'8\"",
   "prev_rank": 12,
   "fs": 18,
-  "early": "ESPN through Dec 30: 16.3 pts, 6.2 reb, 5.3 ast, 0.4 blk, 43.5 FG%, 38.1% from three (24-63), 62.3 TS% (13 GP, 30.5 min). Triple-double (16-13-11) vs Arkansas State.",
+  "early": "ESPN through Dec 31: 16.3 pts, 6.2 reb, 5.3 ast, 0.4 blk, 43.5 FG%, 38.1% from three (24-63), 62.3 TS% (13 GP, 30.5 min). Triple-double (16-13-11) vs Arkansas State.",
   "move": "Up 1 since Nov 18. Down 3 since the Dec 6 board (was No. 12).",
   "sl": {
    "g": 13,
@@ -1553,12 +1549,12 @@
      71
     ],
     [
-     "3-point %",
-     65
+     "Scoring (pts per 36)",
+     66
     ],
     [
-     "Scoring (pts per 36)",
-     64
+     "3-point %",
+     65
     ],
     [
      "True shooting %",
@@ -1622,7 +1618,7 @@
   "cbs": 20,
   "note": "Tough shot-maker wing on his third school. Tankathon has him 22nd. Draws fouls and scores at all three levels.",
   "swing": "Age and usage. He took over as the lead scorer while Mirkovic was out. Now he has to stay efficient with Mirkovic back and the touches split.",
-  "boom": "Jimmy Butler",
+  "boom": "Deni Avdija",
   "proj": "Jaime Jaquez Jr.",
   "bust": "Terrence Shannon Jr.",
   "depth": "Starter. CBS (Sept 2026) says Mirkovic's foot injury opened the door for Stojakovic and Vaaks to audition for the keys to the offense.",
@@ -1645,7 +1641,7 @@
   "ws": "",
   "prev_rank": 17,
   "fs": null,
-  "early": "ESPN through Dec 30: 23.4 pts, 5.5 reb, 3.5 ast, 0.7 blk, 53.9 FG%, 31.4% from three (11-35), 64.9 TS% (12 GP, 27.7 min). Career-high 46 on 14-21 shooting and 16-20 at the line in the 99-78 win at No. 5 Duke on Nov 17, the most ever by a visiting player at Cameron Indoor.",
+  "early": "ESPN through Dec 31: 23.4 pts, 5.5 reb, 3.5 ast, 0.7 blk, 53.9 FG%, 31.4% from three (11-35), 64.9 TS% (12 GP, 27.7 min). Career-high 46 on 14-21 shooting and 16-20 at the line in the 99-78 win at No. 5 Duke on Nov 17, the most ever by a visiting player at Cameron Indoor.",
   "move": "Up 5 since Nov 18. Down 2 since the Dec 6 board (was No. 17).",
   "sl": {
    "g": 12,
@@ -1705,7 +1701,7 @@
     ],
     [
      "True shooting %",
-     80
+     81
     ],
     [
      "Free throw %",
@@ -1717,15 +1713,15 @@
     ],
     [
      "Turnovers (per 36)",
-     44
-    ],
-    [
-     "Rebounding (per 36)",
-     37
+     42
     ],
     [
      "3-point %",
      37
+    ],
+    [
+     "Rebounding (per 36)",
+     36
     ],
     [
      "3-point volume (3PA rate)",
@@ -1809,7 +1805,7 @@
   "ws": "",
   "prev_rank": 4,
   "fs": null,
-  "early": "ESPN through Dec 30: 18.6 pts, 3.0 reb, 3.3 ast, 0.2 blk, 42.9 FG%, 34.1% from three (29-85), 56.9 TS% (14 GP, 30.5 min).",
+  "early": "ESPN through Dec 31: 18.6 pts, 3.0 reb, 3.3 ast, 0.2 blk, 42.9 FG%, 34.1% from three (29-85), 56.9 TS% (14 GP, 30.5 min).",
   "move": "Down 9 since Nov 18. Down 5 since the Dec 6 board (was No. 4).",
   "sl": {
    "g": 14,
@@ -1972,7 +1968,7 @@
   "ws": "",
   "prev_rank": 25,
   "fs": 25,
-  "early": "ESPN through Dec 30: 15.0 pts, 5.0 reb, 3.8 ast, 1.2 blk, 56.0 FG%, 35.1% from three (13-37), 62.6 TS% (14 GP, 31.4 min).",
+  "early": "ESPN through Dec 31: 15.0 pts, 5.0 reb, 3.8 ast, 1.2 blk, 56.0 FG%, 35.1% from three (13-37), 62.6 TS% (14 GP, 31.4 min).",
   "move": "Up 11 since Nov 18. Up 4 since the Dec 6 board (was No. 25).",
   "sl": {
    "g": 14,
@@ -2040,7 +2036,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     51
+     49
     ],
     [
      "3-point %",
@@ -2048,7 +2044,7 @@
     ],
     [
      "Turnovers (per 36)",
-     44
+     42
     ],
     [
      "3-point volume (3PA rate)",
@@ -2056,7 +2052,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     22
+     20
     ],
     [
      "Rebounding (per 36)",
@@ -2090,7 +2086,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     22
+     20
     ],
     [
      "3-point volume (3PA rate)",
@@ -2135,7 +2131,7 @@
   "ws": "",
   "prev_rank": 77,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.5 pts, 4.6 reb, 2.7 ast, 0.2 blk, 49.0 FG%, 41.3% from three (38-92), 62.4 TS% (13 GP, 23.5 min).",
+  "early": "ESPN through Dec 31: 15.5 pts, 4.6 reb, 2.7 ast, 0.2 blk, 49.0 FG%, 41.3% from three (38-92), 62.4 TS% (13 GP, 23.5 min).",
   "move": "Up 62 since Nov 18.",
   "sl": {
    "g": 13,
@@ -2214,7 +2210,7 @@
     ],
     [
      "Free throw %",
-     14
+     16
     ],
     [
      "Getting to the line (FTA rate)",
@@ -2256,7 +2252,7 @@
     ],
     [
      "Free throw %",
-     14
+     16
     ],
     [
      "Turnovers (per 36)",
@@ -2302,7 +2298,7 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/team/stats/_/id/2751"
   ],
-  "early": "ESPN through Dec 30: 18.4 pts, 6.4 reb, 4.3 ast, 0.8 blk, 52.7 FG%, 38.2% from three (21-55), 61.2 TS% (14 GP, 31.9 min).",
+  "early": "ESPN through Dec 31: 18.4 pts, 6.4 reb, 4.3 ast, 0.8 blk, 52.7 FG%, 38.2% from three (21-55), 61.2 TS% (14 GP, 31.9 min).",
   "sl": {
    "g": 14,
    "pts": 18.4,
@@ -2346,7 +2342,7 @@
     ],
     [
      "Assist to turnover",
-     80
+     76
     ],
     [
      "Scoring (pts per 36)",
@@ -2369,12 +2365,12 @@
      51
     ],
     [
-     "Rebounding (per 36)",
+     "Steals (per 36)",
      37
     ],
     [
-     "Steals (per 36)",
-     37
+     "Rebounding (per 36)",
+     36
     ],
     [
      "3-point volume (3PA rate)",
@@ -2382,7 +2378,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     27
+     25
     ],
     [
      "Turnovers (per 36)",
@@ -2398,7 +2394,7 @@
     ],
     [
      "Assist to turnover",
-     80
+     76
     ],
     [
      "Scoring (pts per 36)",
@@ -2412,7 +2408,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     27
+     25
     ]
    ],
    "small": false
@@ -2433,7 +2429,7 @@
   "note": "Wing prospect at UNC. Rebounds well for his size and has hit threes.",
   "swing": "Minutes on a new-look UNC roster and efficiency inside the arc.",
   "boom": "Miles Bridges",
-  "proj": "Jae Crowder",
+  "proj": "Josh Hart",
   "bust": "Chuma Okeke",
   "stats": "HS senior (Sierra Canyon, 30-1, CIF Open Division state champs): 16.0 PPG, 7.2 RPG. 2026 CIF Open Division Player of the Year and McDonald's All-American. 26 pts in the regional final vs Harvard-Westlake. 2025 Nike EYBL (Vegas Elite): 20.5 PPG, 11.4 RPG, 52% FG, 42% from three (247Sports).",
   "outlets": 4,
@@ -2459,7 +2455,7 @@
   "ws": "",
   "prev_rank": 53,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.6 pts, 7.5 reb, 0.9 ast, 0.6 blk, 47.5 FG%, 44.4% from three (28-63), 60.1 TS% (14 GP, 24.6 min).",
+  "early": "ESPN through Dec 31: 11.6 pts, 7.5 reb, 0.9 ast, 0.6 blk, 47.5 FG%, 44.4% from three (28-63), 60.1 TS% (14 GP, 24.6 min).",
   "move": "Up 36 since Nov 18.",
   "sl": {
    "g": 14,
@@ -2533,7 +2529,7 @@
     ],
     [
      "Free throw %",
-     14
+     16
     ],
     [
      "Getting to the line (FTA rate)",
@@ -2583,7 +2579,7 @@
     ],
     [
      "Free throw %",
-     14
+     16
     ]
    ],
    "small": false
@@ -2629,18 +2625,18 @@
   "ws": "6'10\"",
   "prev_rank": 14,
   "fs": 14,
-  "early": "ESPN through Dec 30: 12.1 pts, 7.5 reb, 2.1 ast, 0.8 blk, 43.9 FG%, 27.1% from three (13-48), 54.8 TS% (13 GP, 30.8 min).",
+  "early": "ESPN through Dec 31: 12.1 pts, 7.4 reb, 2.1 ast, 0.8 blk, 45.4 FG%, 26.5% from three (13-49), 55.6 TS% (14 GP, 30.6 min).",
   "move": "Down 4 since Nov 18. Up 1 since the Dec 6 board (was No. 14).",
   "sl": {
-   "g": 13,
+   "g": 14,
    "pts": 12.1,
-   "reb": 7.5,
+   "reb": 7.4,
    "ast": 2.1,
    "blk": 0.8,
-   "stl": 1.9,
-   "fg": 43.9,
-   "ft": 78.3,
-   "tp": 27.1,
+   "stl": 1.8,
+   "fg": 45.4,
+   "ft": 76.0,
+   "tp": 26.5,
    "lg": "NCAA"
   },
   "sv": 25,
@@ -2650,74 +2646,74 @@
   "tk": 11,
   "ndr": 11,
   "adv": {
-   "g": 13,
-   "mp": 30.8,
-   "gsc": 11.6,
-   "tov": 1.8,
-   "ts": 54.8,
-   "efg": 49.2,
-   "tpar": 39.0,
-   "ftr": 37.4,
-   "ato": 1.17,
-   "tpa": 48,
+   "g": 14,
+   "mp": 30.6,
+   "gsc": 11.7,
+   "tov": 1.6,
+   "ts": 55.6,
+   "efg": 50.4,
+   "tpar": 37.7,
+   "ftr": 38.5,
+   "ato": 1.3,
+   "tpa": 49,
    "tpm": 13,
-   "fta": 46,
-   "p36pts": 14.1,
-   "p36reb": 8.8,
-   "p36ast": 2.4,
-   "p36stl": 2.2,
-   "p36blk": 1.0,
-   "p36to": 2.1
+   "fta": 50,
+   "p36pts": 14.2,
+   "p36reb": 8.7,
+   "p36ast": 2.5,
+   "p36stl": 2.1,
+   "p36blk": 0.9,
+   "p36to": 1.9
   },
   "sw": {
    "all": [
     [
      "Steals (per 36)",
-     88
+     86
     ],
     [
      "Rebounding (per 36)",
-     83
+     81
     ],
     [
      "Free throw %",
-     70
+     65
     ],
     [
      "Blocks (per 36)",
-     66
+     56
     ],
     [
      "3-point volume (3PA rate)",
      53
     ],
     [
-     "Getting to the line (FTA rate)",
-     46
-    ],
-    [
      "Assist to turnover",
-     42
+     53
     ],
     [
-     "Passing (ast per 36)",
-     41
+     "Getting to the line (FTA rate)",
+     49
     ],
     [
      "Turnovers (per 36)",
-     37
+     47
+    ],
+    [
+     "Passing (ast per 36)",
+     42
+    ],
+    [
+     "True shooting %",
+     29
     ],
     [
      "Scoring (pts per 36)",
      24
     ],
     [
-     "True shooting %",
-     24
-    ],
-    [
      "3-point %",
-     22
+     16
     ]
    ],
    "grp": "wings",
@@ -2725,29 +2721,25 @@
    "str": [
     [
      "Steals (per 36)",
-     88
+     86
     ],
     [
      "Rebounding (per 36)",
-     83
-    ],
-    [
-     "Free throw %",
-     70
+     81
     ]
    ],
    "weak": [
     [
      "3-point %",
-     22
-    ],
-    [
-     "True shooting %",
-     24
+     16
     ],
     [
      "Scoring (pts per 36)",
      24
+    ],
+    [
+     "True shooting %",
+     29
     ]
    ],
    "small": false
@@ -2792,7 +2784,7 @@
   "ws": "7'5.5\"",
   "prev_rank": 13,
   "fs": 16,
-  "early": "ESPN through Dec 30: 13.5 pts, 8.2 reb, 2.2 ast, 2.1 blk, 61.2 FG%, 31.6% from three (6-19), 65.1 TS% (13 GP, 26.8 min).",
+  "early": "ESPN through Dec 31: 13.5 pts, 8.2 reb, 2.2 ast, 2.1 blk, 61.2 FG%, 31.6% from three (6-19), 65.1 TS% (13 GP, 26.8 min).",
   "move": "Down 6 since Nov 18. Up 3 since the Dec 6 board (was No. 13).",
   "sl": {
    "g": 13,
@@ -2848,7 +2840,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     65
+     63
     ],
     [
      "True shooting %",
@@ -2860,7 +2852,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     43
+     44
     ],
     [
      "3-point %",
@@ -2872,7 +2864,7 @@
     ],
     [
      "Steals (per 36)",
-     16
+     17
     ],
     [
      "Turnovers (per 36)",
@@ -2880,7 +2872,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     11
+     13
     ]
    ],
    "grp": "bigs",
@@ -2898,7 +2890,7 @@
    "weak": [
     [
      "Getting to the line (FTA rate)",
-     11
+     13
     ],
     [
      "Turnovers (per 36)",
@@ -2906,7 +2898,7 @@
     ],
     [
      "Steals (per 36)",
-     16
+     17
     ]
    ],
    "small": false
@@ -2951,17 +2943,17 @@
   "ws": "6'7\"",
   "prev_rank": 11,
   "fs": 17,
-  "early": "ESPN through Dec 30: 17.4 pts, 3.2 reb, 2.2 ast, 0.6 blk, 40.9 FG%, 36.4% from three (39-107), 59.2 TS% (13 GP, 29.1 min).",
+  "early": "ESPN through Dec 31: 16.9 pts, 3.3 reb, 2.3 ast, 0.6 blk, 40.7 FG%, 36.4% from three (40-110), 59.1 TS% (14 GP, 29.1 min).",
   "move": "Down 9 since Nov 18. Down 1 since the Dec 6 board (was No. 11).",
   "sl": {
-   "g": 13,
-   "pts": 17.4,
-   "reb": 3.2,
-   "ast": 2.2,
+   "g": 14,
+   "pts": 16.9,
+   "reb": 3.3,
+   "ast": 2.3,
    "blk": 0.6,
-   "stl": 0.9,
-   "fg": 40.9,
-   "ft": 86.9,
+   "stl": 1.1,
+   "fg": 40.7,
+   "ft": 87.7,
    "tp": 36.4,
    "lg": "NCAA"
   },
@@ -2972,24 +2964,24 @@
   "tk": 14,
   "ndr": 29,
   "adv": {
-   "g": 13,
+   "g": 14,
    "mp": 29.1,
-   "gsc": 12.1,
-   "tov": 1.5,
-   "ts": 59.2,
-   "efg": 52.7,
-   "tpar": 65.2,
-   "ftr": 37.2,
-   "ato": 1.45,
-   "tpa": 107,
-   "tpm": 39,
-   "fta": 61,
-   "p36pts": 21.5,
-   "p36reb": 3.9,
+   "gsc": 12.0,
+   "tov": 1.6,
+   "ts": 59.1,
+   "efg": 52.3,
+   "tpar": 64.0,
+   "ftr": 37.8,
+   "ato": 1.39,
+   "tpa": 110,
+   "tpm": 40,
+   "fta": 65,
+   "p36pts": 21.0,
+   "p36reb": 4.1,
    "p36ast": 2.8,
-   "p36stl": 1.1,
+   "p36stl": 1.3,
    "p36blk": 0.8,
-   "p36to": 1.9
+   "p36to": 2.0
   },
   "sw": {
    "all": [
@@ -3003,42 +2995,42 @@
     ],
     [
      "Free throw %",
-     81
+     87
     ],
     [
      "Turnovers (per 36)",
-     79
+     74
     ],
     [
      "Scoring (pts per 36)",
-     77
+     73
     ],
     [
      "Getting to the line (FTA rate)",
-     49
+     50
     ],
     [
      "True shooting %",
-     47
+     49
     ],
     [
      "3-point %",
-     46
+     47
     ],
     [
      "Rebounding (per 36)",
-     30
+     36
     ],
     [
      "Steals (per 36)",
-     21
-    ],
-    [
-     "Assist to turnover",
-     19
+     27
     ],
     [
      "Passing (ast per 36)",
+     17
+    ],
+    [
+     "Assist to turnover",
      17
     ]
    ],
@@ -3055,29 +3047,25 @@
     ],
     [
      "Free throw %",
-     81
+     87
     ],
     [
      "Turnovers (per 36)",
-     79
+     74
     ]
    ],
    "weak": [
+    [
+     "Assist to turnover",
+     17
+    ],
     [
      "Passing (ast per 36)",
      17
     ],
     [
-     "Assist to turnover",
-     19
-    ],
-    [
      "Steals (per 36)",
-     21
-    ],
-    [
-     "Rebounding (per 36)",
-     30
+     27
     ]
    ],
    "small": false
@@ -3123,7 +3111,7 @@
   "ws": "",
   "prev_rank": 20,
   "fs": null,
-  "early": "ESPN through Dec 30: 10.3 pts, 5.2 reb, 1.6 ast, 0.2 blk, 46.1 FG%, 39.1% from three (18-46), 57.9 TS% (13 GP, 23.0 min).",
+  "early": "ESPN through Dec 31: 10.3 pts, 5.2 reb, 1.6 ast, 0.2 blk, 46.1 FG%, 39.1% from three (18-46), 57.9 TS% (13 GP, 23.0 min).",
   "move": "Down 1 since Nov 18. Down 4 since the Dec 6 board (was No. 20).",
   "sl": {
    "g": 13,
@@ -3184,7 +3172,7 @@
     ],
     [
      "Passing (ast per 36)",
-     44
+     42
     ],
     [
      "Scoring (pts per 36)",
@@ -3200,7 +3188,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     29
+     27
     ],
     [
      "Steals (per 36)",
@@ -3234,7 +3222,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     29
+     27
     ]
    ],
    "small": false
@@ -3280,7 +3268,7 @@
   "ws": "",
   "prev_rank": 44,
   "fs": null,
-  "early": "ESPN through Dec 30: 8.0 pts, 3.0 reb, 2.4 ast, 0.6 blk, 47.4 FG%, 18.2% from three (4-22), 50.3 TS% (14 GP, 19.2 min).",
+  "early": "ESPN through Dec 31: 8.0 pts, 3.0 reb, 2.4 ast, 0.6 blk, 47.4 FG%, 18.2% from three (4-22), 50.3 TS% (14 GP, 19.2 min).",
   "move": "Up 22 since Nov 18. Down 14 since the Dec 6 board (was No. 44). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -3326,7 +3314,7 @@
     ],
     [
      "Assist to turnover",
-     83
+     81
     ],
     [
      "Blocks (per 36)",
@@ -3358,7 +3346,7 @@
     ],
     [
      "True shooting %",
-     14
+     12
     ],
     [
      "3-point %",
@@ -3378,7 +3366,7 @@
     ],
     [
      "Assist to turnover",
-     83
+     81
     ],
     [
      "Blocks (per 36)",
@@ -3396,7 +3384,7 @@
     ],
     [
      "True shooting %",
-     14
+     12
     ],
     [
      "Rebounding (per 36)",
@@ -3441,7 +3429,7 @@
   "ws": "",
   "prev_rank": 15,
   "fs": null,
-  "early": "ESPN through Dec 30: 22.0 pts, 10.6 reb, 2.5 ast, 1.4 blk, 55.3 FG%, 39.0% from three (16-41), 64.4 TS% (15 GP, 32.5 min).",
+  "early": "ESPN through Dec 31: 22.0 pts, 10.6 reb, 2.5 ast, 1.4 blk, 55.3 FG%, 39.0% from three (16-41), 64.4 TS% (15 GP, 32.5 min).",
   "move": "Down 8 since Nov 18. Down 2 since the Dec 6 board (was No. 15).",
   "sl": {
    "g": 15,
@@ -3499,7 +3487,7 @@
     ],
     [
      "True shooting %",
-     71
+     75
     ],
     [
      "3-point %",
@@ -3608,7 +3596,7 @@
   "ws": "",
   "prev_rank": 26,
   "fs": null,
-  "early": "ESPN through Dec 30: 19.2 pts, 9.4 reb, 0.9 ast, 0.9 blk, 68.2 FG%, 0.0% from three (0-1), 71.4 TS% (14 GP, 26.2 min). 9-9 shooting in the opener, 26 and 9 vs Grambling.",
+  "early": "ESPN through Dec 31: 19.2 pts, 9.4 reb, 0.9 ast, 0.9 blk, 68.2 FG%, 0.0% from three (0-1), 71.4 TS% (14 GP, 26.2 min). 9-9 shooting in the opener, 26 and 9 vs Grambling.",
   "move": "Up 2 since Nov 18. Same spot as the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -3679,12 +3667,12 @@
      29
     ],
     [
-     "Passing (ast per 36)",
+     "Blocks (per 36)",
      21
     ],
     [
-     "Blocks (per 36)",
-     21
+     "Passing (ast per 36)",
+     19
     ],
     [
      "3-point volume (3PA rate)",
@@ -3725,11 +3713,11 @@
      13
     ],
     [
-     "Blocks (per 36)",
-     21
+     "Passing (ast per 36)",
+     19
     ],
     [
-     "Passing (ast per 36)",
+     "Blocks (per 36)",
      21
     ]
    ],
@@ -3773,7 +3761,7 @@
   "ws": "6'11\"",
   "prev_rank": 22,
   "fs": 19,
-  "early": "ESPN through Dec 30: 14.6 pts, 6.7 reb, 2.4 ast, 0.6 blk, 49.6 FG%, 41.4% from three (24-58), 63.0 TS% (14 GP, 32.6 min). 19, 10 and 0 turnovers vs Miami.",
+  "early": "ESPN through Dec 31: 14.6 pts, 6.7 reb, 2.4 ast, 0.6 blk, 49.6 FG%, 41.4% from three (24-58), 63.0 TS% (14 GP, 32.6 min). 19, 10 and 0 turnovers vs Miami.",
   "move": "Down 3 since Nov 18. Up 2 since the Dec 6 board (was No. 22).",
   "sl": {
    "g": 14,
@@ -3824,11 +3812,11 @@
      71
     ],
     [
-     "Turnovers (per 36)",
-     69
+     "Getting to the line (FTA rate)",
+     68
     ],
     [
-     "Getting to the line (FTA rate)",
+     "Turnovers (per 36)",
      68
     ],
     [
@@ -3845,7 +3833,7 @@
     ],
     [
      "Rebounding (per 36)",
-     49
+     47
     ],
     [
      "Passing (ast per 36)",
@@ -3920,7 +3908,7 @@
   "ws": "",
   "prev_rank": 46,
   "fs": 15,
-  "early": "ESPN through Dec 30: 11.8 pts, 6.9 reb, 1.4 ast, 1.5 blk, 66.7 FG%, 38.1% from three (8-21), 75.1 TS% (14 GP, 22.7 min).",
+  "early": "ESPN through Dec 31: 11.8 pts, 6.9 reb, 1.4 ast, 1.5 blk, 66.7 FG%, 38.1% from three (8-21), 75.1 TS% (14 GP, 22.7 min).",
   "move": "Up 20 since Nov 18. Up 21 since the Dec 6 board (was No. 46).",
   "sl": {
    "g": 14,
@@ -3967,20 +3955,16 @@
      97
     ],
     [
+     "Free throw %",
+     77
+    ],
+    [
      "Rebounding (per 36)",
      76
     ],
     [
      "3-point %",
      76
-    ],
-    [
-     "Free throw %",
-     75
-    ],
-    [
-     "Scoring (pts per 36)",
-     71
     ],
     [
      "Blocks (per 36)",
@@ -3991,8 +3975,12 @@
      71
     ],
     [
+     "Scoring (pts per 36)",
+     70
+    ],
+    [
      "Turnovers (per 36)",
-     67
+     68
     ],
     [
      "Assist to turnover",
@@ -4019,16 +4007,16 @@
      97
     ],
     [
+     "Free throw %",
+     77
+    ],
+    [
      "Rebounding (per 36)",
      76
     ],
     [
      "3-point %",
      76
-    ],
-    [
-     "Free throw %",
-     75
     ]
    ],
    "weak": [
@@ -4073,7 +4061,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 8.0 pts, 3.9 reb, 1.2 ast, 1.0 blk, 72.5 FG%, 44.4% from three (4-9), 75.8 TS% (11 GP, 19.0 min).",
+  "early": "ESPN through Dec 31: 8.0 pts, 3.9 reb, 1.2 ast, 1.0 blk, 72.5 FG%, 44.4% from three (4-9), 75.8 TS% (11 GP, 19.0 min).",
   "move": "New on the board since the Dec 6 board. Up 2 in the Dec 22 update.",
   "sl": {
    "g": 11,
@@ -4127,15 +4115,15 @@
     ],
     [
      "Blocks (per 36)",
-     92
+     93
     ],
     [
      "Steals (per 36)",
-     73
+     75
     ],
     [
      "Rebounding (per 36)",
-     49
+     47
     ],
     [
      "Passing (ast per 36)",
@@ -4151,7 +4139,7 @@
     ],
     [
      "Free throw %",
-     18
+     19
     ],
     [
      "3-point volume (3PA rate)",
@@ -4175,7 +4163,7 @@
     ],
     [
      "Blocks (per 36)",
-     92
+     93
     ]
    ],
    "weak": [
@@ -4185,7 +4173,7 @@
     ],
     [
      "Free throw %",
-     18
+     19
     ]
    ],
    "small": false
@@ -4228,7 +4216,7 @@
   "ws": "",
   "prev_rank": 18,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.2 pts, 4.8 reb, 4.0 ast, 0.0 blk, 54.6 FG%, 50.0% from three (35-70), 73.3 TS% (13 GP, 26.0 min).",
+  "early": "ESPN through Dec 31: 11.2 pts, 4.8 reb, 4.0 ast, 0.0 blk, 54.6 FG%, 50.0% from three (35-70), 73.3 TS% (13 GP, 26.0 min).",
   "move": "Down 10 since Nov 18. Down 10 since the Dec 6 board (was No. 18). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
@@ -4352,7 +4340,7 @@
  },
  {
   "name": "Jordan Scott",
-  "boom": "Danny Green",
+  "boom": "Herbert Jones",
   "proj": "Spencer Jones",
   "bust": "Vic Law",
   "stats": "",
@@ -4382,7 +4370,7 @@
   "outlets": 6,
   "consensus": 24.0,
   "delta": -12.0,
-  "early": "ESPN through Dec 30: 11.2 pts, 5.0 reb, 2.1 ast, 1.4 blk, 51.5 FG%, 43.9% from three (25-57), 65.7 TS% (13 GP, 26.5 min). 6 blocks vs No. 2 Duke.",
+  "early": "ESPN through Dec 31: 11.2 pts, 5.0 reb, 2.1 ast, 1.4 blk, 51.5 FG%, 43.9% from three (25-57), 65.7 TS% (13 GP, 26.5 min). 6 blocks vs No. 2 Duke.",
   "move": "Up 40 since Nov 18.",
   "sl": {
    "g": 13,
@@ -4425,7 +4413,7 @@
    "all": [
     [
      "Blocks (per 36)",
-     92
+     93
     ],
     [
      "3-point %",
@@ -4469,7 +4457,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     8
+     10
     ]
    ],
    "grp": "wings",
@@ -4477,7 +4465,7 @@
    "str": [
     [
      "Blocks (per 36)",
-     92
+     93
     ],
     [
      "3-point %",
@@ -4495,7 +4483,7 @@
    "weak": [
     [
      "Getting to the line (FTA rate)",
-     8
+     10
     ]
    ],
    "small": false
@@ -4540,7 +4528,7 @@
   "ws": "7'1.5\"",
   "prev_rank": 28,
   "fs": 9,
-  "early": "ESPN through Dec 30: 15.9 pts, 10.0 reb, 3.3 ast, 1.8 blk, 66.9 FG%, 0.0% from three (0-1), 69.4 TS% (13 GP, 29.5 min).",
+  "early": "ESPN through Dec 31: 15.9 pts, 10.0 reb, 3.3 ast, 1.8 blk, 66.9 FG%, 0.0% from three (0-1), 69.4 TS% (13 GP, 29.5 min).",
   "move": "Down 2 since Nov 18.",
   "sl": {
    "g": 13,
@@ -4608,11 +4596,11 @@
     ],
     [
      "Blocks (per 36)",
-     62
+     60
     ],
     [
      "Steals (per 36)",
-     56
+     54
     ],
     [
      "Free throw %",
@@ -4691,7 +4679,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 19.0 pts, 7.5 reb, 3.3 ast, 0.4 blk, 44.2 FG%, 39.0% from three (46-118), 61.9 TS% (16 GP, 35.8 min).",
+  "early": "ESPN through Dec 31: 19.0 pts, 7.5 reb, 3.3 ast, 0.4 blk, 44.2 FG%, 39.0% from three (46-118), 61.9 TS% (16 GP, 35.8 min).",
   "move": "New on the board since the Dec 6 board. Up 47 in the Dec 23 update.",
   "sl": {
    "g": 16,
@@ -4736,7 +4724,7 @@
     ],
     [
      "Free throw %",
-     84
+     82
     ],
     [
      "3-point volume (3PA rate)",
@@ -4744,15 +4732,15 @@
     ],
     [
      "True shooting %",
-     69
+     70
+    ],
+    [
+     "Blocks (per 36)",
+     63
     ],
     [
      "Turnovers (per 36)",
      63
-    ],
-    [
-     "Blocks (per 36)",
-     61
     ],
     [
      "3-point %",
@@ -4788,11 +4776,15 @@
     ],
     [
      "Free throw %",
-     84
+     82
     ],
     [
      "3-point volume (3PA rate)",
      81
+    ],
+    [
+     "True shooting %",
+     70
     ]
    ],
    "weak": [
@@ -4851,7 +4843,7 @@
   "ws": "",
   "prev_rank": 47,
   "fs": 22,
-  "early": "ESPN through Dec 30: 10.6 pts, 3.6 reb, 3.2 ast, 0.2 blk, 53.8 FG%, 33.3% from three (6-18), 60.4 TS% (5 GP, 19.8 min).",
+  "early": "ESPN through Dec 31: 10.6 pts, 3.6 reb, 3.2 ast, 0.2 blk, 53.8 FG%, 33.3% from three (6-18), 60.4 TS% (5 GP, 19.8 min).",
   "move": "Up 15 since Nov 18. Up 24 since the Dec 6 board (was No. 47).",
   "sl": {
    "g": 5,
@@ -4923,11 +4915,11 @@
     ],
     [
      "Steals (per 36)",
-     16
+     17
     ],
     [
      "Getting to the line (FTA rate)",
-     16
+     14
     ],
     [
      "Rebounding (per 36)",
@@ -4969,11 +4961,11 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     16
+     14
     ],
     [
      "Steals (per 36)",
-     16
+     17
     ]
    ],
    "small": true
@@ -5014,7 +5006,7 @@
   "ws": "",
   "prev_rank": 51,
   "fs": 29,
-  "early": "ESPN through Dec 30: 14.7 pts, 7.1 reb, 2.4 ast, 1.5 blk, 45.5 FG%, 43.7% from three (31-71), 62.5 TS% (15 GP, 29.8 min).",
+  "early": "ESPN through Dec 31: 14.7 pts, 7.1 reb, 2.4 ast, 1.5 blk, 45.5 FG%, 43.7% from three (31-71), 62.5 TS% (15 GP, 29.8 min).",
   "move": "Up 18 since Nov 18.",
   "sl": {
    "g": 15,
@@ -5077,7 +5069,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     63
+     62
     ],
     [
      "Scoring (pts per 36)",
@@ -5085,7 +5077,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
+     59
     ],
     [
      "Blocks (per 36)",
@@ -5097,7 +5089,7 @@
     ],
     [
      "Steals (per 36)",
-     38
+     40
     ],
     [
      "Rebounding (per 36)",
@@ -5163,42 +5155,42 @@
   "ws": "",
   "prev_rank": 35,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.1 pts, 4.8 reb, 2.1 ast, 0.7 blk, 51.0 FG%, 53.6% from three (37-69), 65.1 TS% (14 GP, 27.9 min).",
+  "early": "ESPN through Dec 31: 14.2 pts, 4.5 reb, 2.1 ast, 0.7 blk, 49.7 FG%, 51.4% from three (37-72), 63.4 TS% (15 GP, 27.8 min).",
   "move": "Up 1 since Nov 18. Down 2 since the Dec 6 board (was No. 35).",
   "sl": {
-   "g": 14,
-   "pts": 15.1,
-   "reb": 4.8,
+   "g": 15,
+   "pts": 14.2,
+   "reb": 4.5,
    "ast": 2.1,
    "blk": 0.7,
-   "stl": 0.4,
-   "fg": 51.0,
+   "stl": 0.3,
+   "fg": 49.7,
    "ft": 70.6,
-   "tp": 53.6,
+   "tp": 51.4,
    "lg": "NCAA"
   },
   "sv": 89,
   "tpm": null,
   "ret": true,
   "adv": {
-   "g": 14,
-   "mp": 27.9,
-   "gsc": 11.8,
-   "tov": 1.2,
-   "ts": 65.1,
-   "efg": 63.6,
-   "tpar": 46.9,
-   "ftr": 23.1,
-   "ato": 1.71,
-   "tpa": 69,
+   "g": 15,
+   "mp": 27.8,
+   "gsc": 11.1,
+   "tov": 1.1,
+   "ts": 63.4,
+   "efg": 61.8,
+   "tpar": 47.1,
+   "ftr": 22.2,
+   "ato": 1.82,
+   "tpa": 72,
    "tpm": 37,
    "fta": 34,
-   "p36pts": 19.4,
-   "p36reb": 6.2,
+   "p36pts": 18.4,
+   "p36reb": 5.9,
    "p36ast": 2.7,
-   "p36stl": 0.5,
+   "p36stl": 0.4,
    "p36blk": 0.9,
-   "p36to": 1.6
+   "p36to": 1.5
   },
   "sw": {
    "all": [
@@ -5207,16 +5199,16 @@
      100
     ],
     [
-     "True shooting %",
-     83
-    ],
-    [
      "Assist to turnover",
-     75
+     76
     ],
     [
      "Turnovers (per 36)",
-     69
+     75
+    ],
+    [
+     "True shooting %",
+     68
     ],
     [
      "3-point volume (3PA rate)",
@@ -5224,7 +5216,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     66
+     61
     ],
     [
      "Passing (ast per 36)",
@@ -5240,15 +5232,15 @@
     ],
     [
      "Rebounding (per 36)",
-     24
+     20
     ],
     [
      "Getting to the line (FTA rate)",
-     12
+     8
     ],
     [
      "Steals (per 36)",
-     3
+     0
     ]
    ],
    "grp": "wings",
@@ -5259,26 +5251,26 @@
      100
     ],
     [
-     "True shooting %",
-     83
+     "Assist to turnover",
+     76
     ],
     [
-     "Assist to turnover",
+     "Turnovers (per 36)",
      75
     ]
    ],
    "weak": [
     [
      "Steals (per 36)",
-     3
+     0
     ],
     [
      "Getting to the line (FTA rate)",
-     12
+     8
     ],
     [
      "Rebounding (per 36)",
-     24
+     20
     ]
    ],
    "small": false
@@ -5317,40 +5309,40 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 17.4 pts, 4.5 reb, 1.8 ast, 0.1 blk, 52.1 FG%, 40.0% from three (30-75), 60.5 TS% (14 GP, 29.4 min).",
+  "early": "ESPN through Dec 31: 17.1 pts, 4.5 reb, 1.7 ast, 0.1 blk, 52.2 FG%, 39.5% from three (30-76), 60.5 TS% (15 GP, 29.4 min).",
   "move": "New on the board since the Dec 6 board. Up 8 in the Dec 22 update.",
   "sl": {
-   "g": 14,
-   "pts": 17.4,
+   "g": 15,
+   "pts": 17.1,
    "reb": 4.5,
-   "ast": 1.8,
+   "ast": 1.7,
    "blk": 0.1,
-   "stl": 0.6,
-   "fg": 52.1,
-   "ft": 63.6,
-   "tp": 40.0,
+   "stl": 0.7,
+   "fg": 52.2,
+   "ft": 65.4,
+   "tp": 39.5,
    "lg": "NCAA"
   },
   "sv": null,
   "tpm": null,
   "ret": true,
   "adv": {
-   "g": 14,
+   "g": 15,
    "mp": 29.4,
-   "gsc": 10.4,
+   "gsc": 10.3,
    "tov": 2.7,
    "ts": 60.5,
-   "efg": 59.9,
-   "tpar": 39.1,
-   "ftr": 11.5,
-   "ato": 0.66,
-   "tpa": 75,
+   "efg": 59.7,
+   "tpar": 37.8,
+   "ftr": 12.9,
+   "ato": 0.63,
+   "tpa": 76,
    "tpm": 30,
-   "fta": 22,
-   "p36pts": 21.4,
+   "fta": 26,
+   "p36pts": 21.0,
    "p36reb": 5.5,
-   "p36ast": 2.2,
-   "p36stl": 0.7,
+   "p36ast": 2.1,
+   "p36stl": 0.8,
    "p36blk": 0.1,
    "p36to": 3.3
   },
@@ -5358,23 +5350,23 @@
    "all": [
     [
      "Scoring (pts per 36)",
-     76
+     73
     ],
     [
      "Rebounding (per 36)",
-     70
-    ],
-    [
-     "3-point %",
      69
     ],
     [
+     "3-point %",
+     66
+    ],
+    [
      "True shooting %",
-     60
+     61
     ],
     [
      "3-point volume (3PA rate)",
-     43
+     39
     ],
     [
      "Blocks (per 36)",
@@ -5390,7 +5382,7 @@
     ],
     [
      "Steals (per 36)",
-     6
+     7
     ],
     [
      "Free throw %",
@@ -5410,11 +5402,7 @@
    "str": [
     [
      "Scoring (pts per 36)",
-     76
-    ],
-    [
-     "Rebounding (per 36)",
-     70
+     73
     ]
    ],
    "weak": [
@@ -5432,7 +5420,7 @@
     ],
     [
      "Steals (per 36)",
-     6
+     7
     ]
    ],
    "small": false
@@ -5473,7 +5461,7 @@
   "ws": "",
   "prev_rank": 74,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.8 pts, 6.8 reb, 0.8 ast, 1.2 blk, 60.2 FG%, 57.1% from three (4-7), 67.0 TS% (12 GP, 25.0 min).",
+  "early": "ESPN through Dec 31: 15.8 pts, 6.8 reb, 0.8 ast, 1.2 blk, 60.2 FG%, 57.1% from three (4-7), 67.0 TS% (12 GP, 25.0 min).",
   "move": "Up 38 since Nov 18. Down 66 since the Dec 6 board (was No. 74). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 12,
@@ -5518,7 +5506,7 @@
     ],
     [
      "Free throw %",
-     82
+     83
     ],
     [
      "Turnovers (per 36)",
@@ -5554,7 +5542,7 @@
     ],
     [
      "Passing (ast per 36)",
-     16
+     14
     ]
    ],
    "grp": "bigs",
@@ -5566,7 +5554,7 @@
     ],
     [
      "Free throw %",
-     82
+     83
     ],
     [
      "Turnovers (per 36)",
@@ -5576,7 +5564,7 @@
    "weak": [
     [
      "Passing (ast per 36)",
-     16
+     14
     ],
     [
      "Assist to turnover",
@@ -5628,7 +5616,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 20.7 pts, 4.1 reb, 1.3 ast, 0.1 blk, 56.1 FG%, 45.1% from three (46-102), 72.6 TS% (14 GP, 29.4 min).",
+  "early": "ESPN through Dec 31: 20.7 pts, 4.1 reb, 1.3 ast, 0.1 blk, 56.1 FG%, 45.1% from three (46-102), 72.6 TS% (14 GP, 29.4 min).",
   "move": "Up 12 in the Dec 24 update.",
   "sl": {
    "g": 14,
@@ -5697,7 +5685,7 @@
     ],
     [
      "Assist to turnover",
-     47
+     46
     ],
     [
      "Getting to the line (FTA rate)",
@@ -5789,7 +5777,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 23.1 pts, 3.2 reb, 4.8 ast, 0.2 blk, 47.6 FG%, 43.6% from three (34-78), 63.0 TS% (14 GP, 32.2 min). 34 points and 7-11 from three at Little Rock on Dec 12.",
+  "early": "ESPN through Dec 31: 23.1 pts, 3.2 reb, 4.8 ast, 0.2 blk, 47.6 FG%, 43.6% from three (34-78), 63.0 TS% (14 GP, 32.2 min). 34 points and 7-11 from three at Little Rock on Dec 12.",
   "move": "Up 34 in the Dec 24 update.",
   "sl": {
    "g": 14,
@@ -5842,7 +5830,7 @@
     ],
     [
      "True shooting %",
-     73
+     74
     ],
     [
      "Passing (ast per 36)",
@@ -5853,11 +5841,11 @@
      51
     ],
     [
-     "Blocks (per 36)",
-     40
+     "3-point volume (3PA rate)",
+     41
     ],
     [
-     "3-point volume (3PA rate)",
+     "Blocks (per 36)",
      40
     ],
     [
@@ -5894,7 +5882,7 @@
     ],
     [
      "True shooting %",
-     73
+     74
     ]
    ],
    "weak": [
@@ -5949,7 +5937,7 @@
   "ws": "",
   "prev_rank": 33,
   "fs": 23,
-  "early": "ESPN through Dec 30: 14.2 pts, 6.3 reb, 2.3 ast, 1.7 blk, 68.5 FG%, 12.5% from three (1-8), 73.7 TS% (15 GP, 29.1 min).",
+  "early": "ESPN through Dec 31: 14.2 pts, 6.3 reb, 2.3 ast, 1.7 blk, 68.5 FG%, 12.5% from three (1-8), 73.7 TS% (15 GP, 29.1 min).",
   "move": "Down 6 since Nov 18. Up 19 since the Dec 6 board (was No. 33).",
   "sl": {
    "g": 15,
@@ -6007,7 +5995,7 @@
     ],
     [
      "Free throw %",
-     77
+     78
     ],
     [
      "Passing (ast per 36)",
@@ -6019,7 +6007,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     56
+     54
     ],
     [
      "3-point volume (3PA rate)",
@@ -6108,7 +6096,7 @@
   "ws": "6'8\"",
   "prev_rank": 32,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.0 pts, 2.3 reb, 2.8 ast, 0.1 blk, 41.9 FG%, 37.5% from three (30-80), 57.8 TS% (14 GP, 27.6 min).",
+  "early": "ESPN through Dec 31: 12.0 pts, 2.3 reb, 2.8 ast, 0.1 blk, 41.9 FG%, 37.5% from three (30-80), 57.8 TS% (14 GP, 27.6 min).",
   "move": "Down 8 since Nov 18. Up 3 since the Dec 6 board (was No. 32).",
   "sl": {
    "g": 14,
@@ -6163,7 +6151,7 @@
     ],
     [
      "3-point %",
-     53
+     54
     ],
     [
      "Free throw %",
@@ -6183,7 +6171,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     27
+     26
     ],
     [
      "Blocks (per 36)",
@@ -6229,7 +6217,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     27
+     26
     ]
    ],
    "small": false
@@ -6271,7 +6259,7 @@
   "ws": "6'9\"",
   "prev_rank": 16,
   "fs": 13,
-  "early": "ESPN through Dec 30: 13.3 pts, 5.6 reb, 1.3 ast, 1.0 blk, 41.8 FG%, 28.2% from three (22-78), 53.1 TS% (15 GP, 26.4 min).",
+  "early": "ESPN through Dec 31: 13.3 pts, 5.6 reb, 1.3 ast, 1.0 blk, 41.8 FG%, 28.2% from three (22-78), 53.1 TS% (15 GP, 26.4 min).",
   "move": "Down 25 since Nov 18. Down 6 since the Dec 6 board (was No. 16).",
   "sl": {
    "g": 15,
@@ -6331,7 +6319,7 @@
     ],
     [
      "Free throw %",
-     67
+     68
     ],
     [
      "Rebounding (per 36)",
@@ -6343,11 +6331,11 @@
     ],
     [
      "Assist to turnover",
-     51
+     49
     ],
     [
      "Getting to the line (FTA rate)",
-     31
+     29
     ],
     [
      "3-point %",
@@ -6390,6 +6378,10 @@
     [
      "3-point %",
      27
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     29
     ]
    ],
    "small": false
@@ -6476,7 +6468,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.2 pts, 2.3 reb, 6.0 ast, 0.1 blk, 49.6 FG%, 43.1% from three (28-65), 63.1 TS% (14 GP, 28.9 min).",
+  "early": "ESPN through Dec 31: 11.2 pts, 2.3 reb, 6.0 ast, 0.1 blk, 49.6 FG%, 43.1% from three (28-65), 63.1 TS% (14 GP, 28.9 min).",
   "sl": {
    "g": 14,
    "pts": 11.2,
@@ -6553,7 +6545,7 @@
     ],
     [
      "True shooting %",
-     74
+     76
     ],
     [
      "Blocks (per 36)",
@@ -6577,7 +6569,7 @@
     ],
     [
      "Free throw %",
-     4
+     3
     ]
    ],
    "grp": "guards",
@@ -6603,7 +6595,7 @@
    "weak": [
     [
      "Free throw %",
-     4
+     3
     ],
     [
      "Rebounding (per 36)",
@@ -6660,7 +6652,7 @@
   "ws": "7'1\"",
   "prev_rank": 41,
   "fs": null,
-  "early": "ESPN through Dec 30: 7.4 pts, 4.2 reb, 1.1 ast, 0.6 blk, 42.9 FG%, 46.4% from three (13-28), 57.4 TS% (12 GP, 20.5 min). Debuted after missing the first games with a foot injury. 12 minutes so far.",
+  "early": "ESPN through Dec 31: 7.4 pts, 4.2 reb, 1.1 ast, 0.6 blk, 42.9 FG%, 46.4% from three (13-28), 57.4 TS% (12 GP, 20.5 min). Debuted after missing the first games with a foot injury. 12 minutes so far.",
   "move": "Down 3 since Nov 18.",
   "sl": {
    "g": 12,
@@ -6712,7 +6704,7 @@
     ],
     [
      "Blocks (per 36)",
-     66
+     68
     ],
     [
      "3-point volume (3PA rate)",
@@ -6724,7 +6716,7 @@
     ],
     [
      "Turnovers (per 36)",
-     44
+     42
     ],
     [
      "True shooting %",
@@ -6735,11 +6727,11 @@
      27
     ],
     [
-     "Passing (ast per 36)",
-     25
+     "Free throw %",
+     26
     ],
     [
-     "Free throw %",
+     "Passing (ast per 36)",
      25
     ],
     [
@@ -6773,12 +6765,12 @@
      20
     ],
     [
-     "Free throw %",
+     "Passing (ast per 36)",
      25
     ],
     [
-     "Passing (ast per 36)",
-     25
+     "Free throw %",
+     26
     ]
    ],
    "small": false
@@ -6819,7 +6811,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 16.5 pts, 4.4 reb, 2.1 ast, 0.5 blk, 47.1 FG%, 41.2% from three (33-80), 63.1 TS% (14 GP, 28.6 min).",
+  "early": "ESPN through Dec 31: 16.5 pts, 4.4 reb, 2.1 ast, 0.5 blk, 47.1 FG%, 41.2% from three (33-80), 63.1 TS% (14 GP, 28.6 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -6885,7 +6877,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     47
+     46
     ],
     [
      "Steals (per 36)",
@@ -6963,7 +6955,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.1 pts, 2.5 reb, 3.1 ast, 0.0 blk, 45.2 FG%, 39.0% from three (23-59), 61.8 TS% (14 GP, 28.4 min).",
+  "early": "ESPN through Dec 31: 14.1 pts, 2.5 reb, 3.1 ast, 0.0 blk, 45.2 FG%, 39.0% from three (23-59), 61.8 TS% (14 GP, 28.4 min).",
   "sl": {
    "g": 14,
    "pts": 14.1,
@@ -7023,11 +7015,11 @@
     ],
     [
      "True shooting %",
-     67
+     69
     ],
     [
      "3-point volume (3PA rate)",
-     64
+     66
     ],
     [
      "3-point %",
@@ -7122,7 +7114,7 @@
   "ws": "",
   "prev_rank": 79,
   "fs": null,
-  "early": "ESPN through Dec 30: 24.9 pts, 5.4 reb, 3.5 ast, 0.3 blk, 44.6 FG%, 29.7% from three (27-91), 60.4 TS% (15 GP, 31.5 min).",
+  "early": "ESPN through Dec 31: 24.9 pts, 5.4 reb, 3.5 ast, 0.3 blk, 44.6 FG%, 29.7% from three (27-91), 60.4 TS% (15 GP, 31.5 min).",
   "move": "Up 32 since Nov 18. Down 42 since the Dec 6 board (was No. 79). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 15,
@@ -7180,7 +7172,7 @@
     ],
     [
      "Assist to turnover",
-     58
+     56
     ],
     [
      "Steals (per 36)",
@@ -7200,7 +7192,7 @@
     ],
     [
      "Rebounding (per 36)",
-     24
+     25
     ],
     [
      "Turnovers (per 36)",
@@ -7242,7 +7234,7 @@
     ],
     [
      "Rebounding (per 36)",
-     24
+     25
     ]
    ],
    "small": false
@@ -7283,7 +7275,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.9 pts, 4.4 reb, 2.6 ast, 0.2 blk, 52.6 FG%, 42.6% from three (23-54), 66.3 TS% (14 GP, 27.2 min).",
+  "early": "ESPN through Dec 31: 14.9 pts, 4.4 reb, 2.6 ast, 0.2 blk, 52.6 FG%, 42.6% from three (23-54), 66.3 TS% (14 GP, 27.2 min).",
   "move": "New on the board since the Dec 6 board. Down 5 in the Dec 24 update.",
   "sl": {
    "g": 14,
@@ -7333,7 +7325,7 @@
     ],
     [
      "Rebounding (per 36)",
-     79
+     77
     ],
     [
      "Steals (per 36)",
@@ -7385,7 +7377,7 @@
     ],
     [
      "Rebounding (per 36)",
-     79
+     77
     ],
     [
      "Steals (per 36)",
@@ -7442,7 +7434,7 @@
   "ws": "",
   "prev_rank": 100,
   "fs": null,
-  "early": "ESPN through Dec 30: 10.8 pts, 4.1 reb, 3.4 ast, 1.4 blk, 48.2 FG%, 32.3% from three (20-62), 59.2 TS% (13 GP, 22.1 min).",
+  "early": "ESPN through Dec 31: 10.8 pts, 4.1 reb, 3.4 ast, 1.4 blk, 48.2 FG%, 32.3% from three (20-62), 59.2 TS% (13 GP, 22.1 min).",
   "move": "Up 51 since Nov 18. Up 45 since the Dec 6 board (was No. 100).",
   "sl": {
    "g": 13,
@@ -7504,7 +7496,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     57
+     56
     ],
     [
      "3-point %",
@@ -7512,7 +7504,7 @@
     ],
     [
      "Steals (per 36)",
-     38
+     40
     ],
     [
      "Turnovers (per 36)",
@@ -7604,7 +7596,7 @@
   "ws": "6'4\"",
   "prev_rank": 76,
   "fs": 28,
-  "early": "ESPN through Dec 30: 16.1 pts, 2.6 reb, 9.9 ast, 0.2 blk, 52.7 FG%, 40.5% from three (15-37), 69.8 TS% (14 GP, 29.6 min). 18, 11 ast, 7 reb in the win over No. 2 Duke.",
+  "early": "ESPN through Dec 31: 16.1 pts, 2.6 reb, 9.9 ast, 0.2 blk, 52.7 FG%, 40.5% from three (15-37), 69.8 TS% (14 GP, 29.6 min). 18, 11 ast, 7 reb in the win over No. 2 Duke.",
   "move": "Up 26 since Nov 18.",
   "sl": {
    "g": 14,
@@ -7768,7 +7760,7 @@
   "ws": "",
   "prev_rank": 61,
   "fs": 20,
-  "early": "ESPN through Dec 30: 10.6 pts, 4.4 reb, 1.1 ast, 2.2 blk, 64.4 FG%, 31.2% from three (10-32), 72.8 TS% (14 GP, 26.1 min).",
+  "early": "ESPN through Dec 31: 10.6 pts, 4.4 reb, 1.1 ast, 2.2 blk, 64.4 FG%, 31.2% from three (10-32), 72.8 TS% (14 GP, 26.1 min).",
   "move": "Up 10 since Nov 18. Up 34 since the Dec 6 board (was No. 61).",
   "sl": {
    "g": 14,
@@ -7814,7 +7806,7 @@
     ],
     [
      "True shooting %",
-     87
+     89
     ],
     [
      "Free throw %",
@@ -7866,7 +7858,7 @@
     ],
     [
      "True shooting %",
-     87
+     89
     ],
     [
      "Free throw %",
@@ -7934,7 +7926,7 @@
   "ws": "",
   "prev_rank": 36,
   "fs": 21,
-  "early": "ESPN through Dec 30: 18.2 pts, 4.8 reb, 2.8 ast, 0.4 blk, 45.1 FG%, 39.1% from three (50-128), 63.0 TS% (14 GP, 31.1 min).",
+  "early": "ESPN through Dec 31: 18.2 pts, 4.8 reb, 2.8 ast, 0.4 blk, 45.1 FG%, 39.1% from three (50-128), 63.0 TS% (14 GP, 31.1 min).",
   "move": "Down 16 since Nov 18. Up 2 since the Dec 6 board (was No. 36).",
   "sl": {
    "g": 14,
@@ -7997,12 +7989,12 @@
      80
     ],
     [
-     "Passing (ast per 36)",
+     "3-point %",
      73
     ],
     [
-     "3-point %",
-     73
+     "Passing (ast per 36)",
+     71
     ],
     [
      "True shooting %",
@@ -8014,7 +8006,7 @@
     ],
     [
      "Blocks (per 36)",
-     22
+     24
     ],
     [
      "Rebounding (per 36)",
@@ -8022,7 +8014,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     8
+     10
     ]
    ],
    "grp": "wings",
@@ -8048,7 +8040,7 @@
    "weak": [
     [
      "Getting to the line (FTA rate)",
-     8
+     10
     ],
     [
      "Rebounding (per 36)",
@@ -8056,7 +8048,7 @@
     ],
     [
      "Blocks (per 36)",
-     22
+     24
     ]
    ],
    "small": false
@@ -8097,7 +8089,7 @@
   "ws": "",
   "prev_rank": 57,
   "fs": null,
-  "early": "ESPN through Dec 30: 25.0 pts, 3.8 reb, 2.4 ast, 0.1 blk, 48.2 FG%, 35.8% from three (39-109), 64.5 TS% (14 GP, 31.6 min).",
+  "early": "ESPN through Dec 31: 25.0 pts, 3.8 reb, 2.4 ast, 0.1 blk, 48.2 FG%, 35.8% from three (39-109), 64.5 TS% (14 GP, 31.6 min).",
   "move": "Up 4 since Nov 18. Up 5 since the Dec 6 board (was No. 57).",
   "sl": {
    "g": 14,
@@ -8162,7 +8154,7 @@
     ],
     [
      "3-point %",
-     44
+     46
     ],
     [
      "Rebounding (per 36)",
@@ -8174,7 +8166,7 @@
     ],
     [
      "Assist to turnover",
-     17
+     19
     ],
     [
      "Passing (ast per 36)",
@@ -8216,7 +8208,7 @@
     ],
     [
      "Assist to turnover",
-     17
+     19
     ]
    ],
    "small": false
@@ -8257,7 +8249,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 26.8 pts, 3.6 reb, 4.1 ast, 0.0 blk, 47.9 FG%, 35.0% from three (21-60), 57.1 TS% (12 GP, 29.8 min).",
+  "early": "ESPN through Dec 31: 26.8 pts, 3.6 reb, 4.1 ast, 0.0 blk, 47.9 FG%, 35.0% from three (21-60), 57.1 TS% (12 GP, 29.8 min).",
   "move": "Up 13 in the Dec 24 update.",
   "sl": {
    "g": 12,
@@ -8326,7 +8318,7 @@
     ],
     [
      "3-point %",
-     37
+     39
     ],
     [
      "True shooting %",
@@ -8413,7 +8405,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 10.0 pts, 3.0 reb, 1.4 ast, 0.4 blk, 41.6 FG%, 41.7% from three (30-72), 57.1 TS% (14 GP, 23.6 min).",
+  "early": "ESPN through Dec 31: 10.0 pts, 3.0 reb, 1.4 ast, 0.4 blk, 41.6 FG%, 41.7% from three (30-72), 57.1 TS% (14 GP, 23.6 min).",
   "move": "New on the board since the Dec 6 board. Up 12 in the Dec 22 update.",
   "sl": {
    "g": 14,
@@ -8465,7 +8457,7 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "Rebounding (per 36)",
@@ -8497,7 +8489,7 @@
     ],
     [
      "Passing (ast per 36)",
-     7
+     9
     ]
    ],
    "grp": "guards",
@@ -8517,13 +8509,13 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ]
    ],
    "weak": [
     [
      "Passing (ast per 36)",
-     7
+     9
     ],
     [
      "Assist to turnover",
@@ -8576,7 +8568,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 16.5 pts, 8.5 reb, 3.5 ast, 1.8 blk, 52.9 FG%, 33.3% from three (8-24), 63.8 TS% (13 GP, 29.6 min).",
+  "early": "ESPN through Dec 31: 16.5 pts, 8.5 reb, 3.5 ast, 1.8 blk, 52.9 FG%, 33.3% from three (8-24), 63.8 TS% (13 GP, 29.6 min).",
   "move": "Up 29 in the Dec 24 update.",
   "sl": {
    "g": 13,
@@ -8644,7 +8636,7 @@
     ],
     [
      "Blocks (per 36)",
-     62
+     60
     ],
     [
      "3-point volume (3PA rate)",
@@ -8652,7 +8644,7 @@
     ],
     [
      "True shooting %",
-     49
+     51
     ],
     [
      "3-point %",
@@ -8729,17 +8721,17 @@
   "ws": "",
   "prev_rank": 52,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.6 pts, 6.3 reb, 1.2 ast, 1.9 blk, 67.9 FG%, no threes attempted, 73.3 TS% (13 GP, 24.4 min).",
+  "early": "ESPN through Dec 31: 12.0 pts, 6.1 reb, 1.3 ast, 2.1 blk, 67.4 FG%, no threes attempted, 72.0 TS% (14 GP, 24.6 min).",
   "move": "Down 5 since Nov 18. Up 22 since the Dec 6 board (was No. 52).",
   "sl": {
-   "g": 13,
-   "pts": 11.6,
-   "reb": 6.3,
-   "ast": 1.2,
-   "blk": 1.9,
+   "g": 14,
+   "pts": 12.0,
+   "reb": 6.1,
+   "ast": 1.3,
+   "blk": 2.1,
    "stl": 0.8,
-   "fg": 67.9,
-   "ft": 82.0,
+   "fg": 67.4,
+   "ft": 78.6,
    "tp": null,
    "lg": "NCAA"
   },
@@ -8748,66 +8740,66 @@
   "ret": true,
   "tk": 38,
   "adv": {
-   "g": 13,
-   "mp": 24.4,
+   "g": 14,
+   "mp": 24.6,
    "gsc": 12.3,
-   "tov": 1.2,
-   "ts": 73.3,
-   "efg": 67.9,
+   "tov": 1.4,
+   "ts": 72.0,
+   "efg": 67.4,
    "tpar": 0.0,
-   "ftr": 61.7,
-   "ato": 1.0,
+   "ftr": 60.9,
+   "ato": 0.9,
    "tpa": 0,
    "tpm": 0,
-   "fta": 50,
-   "p36pts": 17.1,
-   "p36reb": 9.3,
-   "p36ast": 1.8,
-   "p36stl": 1.1,
-   "p36blk": 2.8,
-   "p36to": 1.8
+   "fta": 56,
+   "p36pts": 17.6,
+   "p36reb": 9.0,
+   "p36ast": 1.9,
+   "p36stl": 1.2,
+   "p36blk": 3.0,
+   "p36to": 2.1
   },
   "sw": {
    "all": [
     [
      "True shooting %",
-     89
-    ],
-    [
-     "Free throw %",
-     85
+     86
     ],
     [
      "Blocks (per 36)",
-     78
+     81
+    ],
+    [
+     "Free throw %",
+     75
     ],
     [
      "Getting to the line (FTA rate)",
-     76
-    ],
-    [
-     "Turnovers (per 36)",
-     76
-    ],
-    [
-     "Assist to turnover",
-     51
+     75
     ],
     [
      "Scoring (pts per 36)",
-     49
+     56
     ],
     [
      "Steals (per 36)",
+     54
+    ],
+    [
+     "Turnovers (per 36)",
+     49
+    ],
+    [
+     "Passing (ast per 36)",
+     46
+    ],
+    [
+     "Assist to turnover",
      46
     ],
     [
      "Rebounding (per 36)",
-     44
-    ],
-    [
-     "Passing (ast per 36)",
-     43
+     41
     ],
     [
      "3-point volume (3PA rate)",
@@ -8819,19 +8811,19 @@
    "str": [
     [
      "True shooting %",
-     89
-    ],
-    [
-     "Free throw %",
-     85
+     86
     ],
     [
      "Blocks (per 36)",
-     78
+     81
+    ],
+    [
+     "Free throw %",
+     75
     ],
     [
      "Getting to the line (FTA rate)",
-     76
+     75
     ]
    ],
    "weak": [
@@ -8878,17 +8870,17 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 17.7 pts, 12.2 reb, 0.8 ast, 1.6 blk, 62.1 FG%, 50.0% from three (6-12), 70.6 TS% (10 GP, 26.8 min).",
+  "early": "ESPN through Dec 31: 17.5 pts, 11.4 reb, 0.7 ast, 1.6 blk, 62.0 FG%, 50.0% from three (6-12), 71.0 TS% (11 GP, 26.8 min).",
   "move": "New on the board since the Dec 6 board. Down 1 in the Dec 22 update.",
   "sl": {
-   "g": 10,
-   "pts": 17.7,
-   "reb": 12.2,
-   "ast": 0.8,
+   "g": 11,
+   "pts": 17.5,
+   "reb": 11.4,
+   "ast": 0.7,
    "blk": 1.6,
    "stl": 0.5,
-   "fg": 62.1,
-   "ft": 84.3,
+   "fg": 62.0,
+   "ft": 83.9,
    "tp": 50.0,
    "lg": "NCAA"
   },
@@ -8896,34 +8888,34 @@
   "tpm": null,
   "ret": false,
   "adv": {
-   "g": 10,
+   "g": 11,
    "mp": 26.8,
-   "gsc": 17.5,
-   "tov": 2.1,
-   "ts": 70.6,
-   "efg": 65.0,
-   "tpar": 11.7,
-   "ftr": 49.5,
-   "ato": 0.38,
+   "gsc": 17.2,
+   "tov": 2.0,
+   "ts": 71.0,
+   "efg": 64.8,
+   "tpar": 11.1,
+   "ftr": 57.4,
+   "ato": 0.36,
    "tpa": 12,
    "tpm": 6,
-   "fta": 51,
-   "p36pts": 23.8,
-   "p36reb": 16.4,
-   "p36ast": 1.1,
-   "p36stl": 0.7,
-   "p36blk": 2.1,
-   "p36to": 2.8
+   "fta": 62,
+   "p36pts": 23.4,
+   "p36reb": 15.3,
+   "p36ast": 1.0,
+   "p36stl": 0.6,
+   "p36blk": 2.2,
+   "p36to": 2.7
   },
   "sw": {
    "all": [
     [
      "Rebounding (per 36)",
-     100
+     98
     ],
     [
      "Free throw %",
-     97
+     95
     ],
     [
      "Scoring (pts per 36)",
@@ -8935,23 +8927,23 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     62
+     68
     ],
     [
      "Blocks (per 36)",
-     59
+     60
     ],
     [
      "3-point volume (3PA rate)",
-     37
+     35
     ],
     [
      "Turnovers (per 36)",
-     22
+     29
     ],
     [
      "Steals (per 36)",
-     16
+     13
     ],
     [
      "Passing (ast per 36)",
@@ -8967,11 +8959,11 @@
    "str": [
     [
      "Rebounding (per 36)",
-     100
+     98
     ],
     [
      "Free throw %",
-     97
+     95
     ],
     [
      "Scoring (pts per 36)",
@@ -8993,11 +8985,11 @@
     ],
     [
      "Steals (per 36)",
-     16
+     13
     ],
     [
      "Turnovers (per 36)",
-     22
+     29
     ]
    ],
    "small": false
@@ -9038,7 +9030,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 6.7 pts, 4.5 reb, 0.9 ast, 1.7 blk, 50.0 FG%, 47.6% from three (10-21), 62.9 TS% (15 GP, 18.7 min).",
+  "early": "ESPN through Dec 31: 6.7 pts, 4.5 reb, 0.9 ast, 1.7 blk, 50.0 FG%, 47.6% from three (10-21), 62.9 TS% (15 GP, 18.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -9095,7 +9087,7 @@
     ],
     [
      "Turnovers (per 36)",
-     67
+     68
     ],
     [
      "3-point volume (3PA rate)",
@@ -9103,7 +9095,7 @@
     ],
     [
      "True shooting %",
-     43
+     44
     ],
     [
      "Getting to the line (FTA rate)",
@@ -9192,7 +9184,7 @@
   "ws": "6'4.25\"",
   "prev_rank": 30,
   "fs": 24,
-  "early": "ESPN through Dec 30: 17.9 pts, 4.8 reb, 3.6 ast, 0.1 blk, 52.7 FG%, 34.5% from three (19-55), 63.2 TS% (14 GP, 30.6 min).",
+  "early": "ESPN through Dec 31: 17.9 pts, 4.8 reb, 3.6 ast, 0.1 blk, 52.7 FG%, 34.5% from three (19-55), 63.2 TS% (14 GP, 30.6 min).",
   "move": "Down 30 since Nov 18.",
   "sl": {
    "g": 14,
@@ -9246,7 +9238,7 @@
     ],
     [
      "True shooting %",
-     77
+     79
     ],
     [
      "Scoring (pts per 36)",
@@ -9254,7 +9246,7 @@
     ],
     [
      "Rebounding (per 36)",
-     73
+     71
     ],
     [
      "Getting to the line (FTA rate)",
@@ -9298,7 +9290,7 @@
     ],
     [
      "True shooting %",
-     77
+     79
     ]
    ],
    "weak": [
@@ -9345,7 +9337,7 @@
   "ws": "",
   "prev_rank": 70,
   "fs": 27,
-  "early": "ESPN through Dec 30: 8.7 pts, 4.3 reb, 1.0 ast, 1.1 blk, 41.1 FG%, 35.1% from three (20-57), 57.1 TS% (15 GP, 18.1 min).",
+  "early": "ESPN through Dec 31: 8.7 pts, 4.3 reb, 1.0 ast, 1.1 blk, 41.1 FG%, 35.1% from three (20-57), 57.1 TS% (15 GP, 18.1 min).",
   "move": "Up 9 since Nov 18. Up 34 since the Dec 6 board (was No. 70).",
   "sl": {
    "g": 15,
@@ -9407,11 +9399,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
-    ],
-    [
-     "Scoring (pts per 36)",
-     52
+     59
     ],
     [
      "Getting to the line (FTA rate)",
@@ -9419,6 +9407,10 @@
     ],
     [
      "Assist to turnover",
+     52
+    ],
+    [
+     "Scoring (pts per 36)",
      51
     ],
     [
@@ -9492,17 +9484,17 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.9 pts, 7.4 reb, 1.1 ast, 1.1 blk, 57.6 FG%, 14.3% from three (3-21), 63.8 TS% (14 GP, 31.3 min).",
+  "early": "ESPN through Dec 31: 15.6 pts, 7.3 reb, 1.1 ast, 1.1 blk, 55.7 FG%, 14.3% from three (3-21), 62.8 TS% (15 GP, 30.6 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
-   "g": 14,
-   "pts": 15.9,
-   "reb": 7.4,
+   "g": 15,
+   "pts": 15.6,
+   "reb": 7.3,
    "ast": 1.1,
    "blk": 1.1,
-   "stl": 0.9,
-   "fg": 57.6,
-   "ft": 70.1,
+   "stl": 0.8,
+   "fg": 55.7,
+   "ft": 71.4,
    "tp": 14.3,
    "lg": "NCAA"
   },
@@ -9511,24 +9503,24 @@
   "ret": true,
   "inj": null,
   "adv": {
-   "g": 14,
-   "mp": 31.3,
-   "gsc": 13.0,
-   "tov": 1.9,
-   "ts": 63.8,
-   "efg": 58.7,
-   "tpar": 15.9,
-   "ftr": 73.5,
-   "ato": 0.58,
+   "g": 15,
+   "mp": 30.6,
+   "gsc": 12.4,
+   "tov": 2.0,
+   "ts": 62.8,
+   "efg": 56.8,
+   "tpar": 15.0,
+   "ftr": 75.0,
+   "ato": 0.53,
    "tpa": 21,
    "tpm": 3,
-   "fta": 97,
-   "p36pts": 18.3,
+   "fta": 105,
+   "p36pts": 18.4,
    "p36reb": 8.5,
-   "p36ast": 1.2,
-   "p36stl": 1.0,
+   "p36ast": 1.3,
+   "p36stl": 0.9,
    "p36blk": 1.3,
-   "p36to": 2.1
+   "p36to": 2.4
   },
   "sw": {
    "all": [
@@ -9538,27 +9530,27 @@
     ],
     [
      "Scoring (pts per 36)",
-     70
-    ],
-    [
-     "True shooting %",
-     49
-    ],
-    [
-     "Turnovers (per 36)",
-     49
+     68
     ],
     [
      "Free throw %",
-     45
+     58
+    ],
+    [
+     "True shooting %",
+     43
     ],
     [
      "3-point volume (3PA rate)",
-     44
+     43
+    ],
+    [
+     "Turnovers (per 36)",
+     43
     ],
     [
      "Steals (per 36)",
-     38
+     35
     ],
     [
      "Rebounding (per 36)",
@@ -9569,12 +9561,12 @@
      25
     ],
     [
-     "Assist to turnover",
-     21
+     "Passing (ast per 36)",
+     19
     ],
     [
-     "Passing (ast per 36)",
-     16
+     "Assist to turnover",
+     11
     ],
     [
      "3-point %",
@@ -9587,10 +9579,6 @@
     [
      "Getting to the line (FTA rate)",
      86
-    ],
-    [
-     "Scoring (pts per 36)",
-     70
     ]
    ],
    "weak": [
@@ -9599,12 +9587,12 @@
      0
     ],
     [
-     "Passing (ast per 36)",
-     16
+     "Assist to turnover",
+     11
     ],
     [
-     "Assist to turnover",
-     21
+     "Passing (ast per 36)",
+     19
     ],
     [
      "Blocks (per 36)",
@@ -9652,7 +9640,7 @@
   "ret": false,
   "rank": 63,
   "tier": "F",
-  "early": "ESPN through Dec 30: 14.3 pts, 4.5 reb, 2.0 ast, 0.3 blk, 51.4 FG%, 41.4% from three (24-58), 64.4 TS% (14 GP, 27.4 min).",
+  "early": "ESPN through Dec 31: 14.3 pts, 4.5 reb, 2.0 ast, 0.3 blk, 51.4 FG%, 41.4% from three (24-58), 64.4 TS% (14 GP, 27.4 min).",
   "sl": {
    "g": 14,
    "pts": 14.3,
@@ -9696,20 +9684,20 @@
      86
     ],
     [
+     "True shooting %",
+     75
+    ],
+    [
      "Assist to turnover",
-     76
+     75
     ],
     [
      "Turnovers (per 36)",
      75
     ],
     [
-     "True shooting %",
-     71
-    ],
-    [
      "Scoring (pts per 36)",
-     61
+     63
     ],
     [
      "3-point volume (3PA rate)",
@@ -9721,7 +9709,7 @@
     ],
     [
      "Blocks (per 36)",
-     22
+     24
     ],
     [
      "Rebounding (per 36)",
@@ -9748,11 +9736,11 @@
      86
     ],
     [
-     "Assist to turnover",
-     76
+     "True shooting %",
+     75
     ],
     [
-     "Turnovers (per 36)",
+     "Assist to turnover",
      75
     ]
    ],
@@ -9771,7 +9759,7 @@
     ],
     [
      "Blocks (per 36)",
-     22
+     24
     ]
    ],
    "small": false
@@ -9816,7 +9804,7 @@
   "delta": -5.8,
   "prev_rank": 24,
   "fs": null,
-  "early": "ESPN through Dec 30: 18.6 pts, 2.6 reb, 6.1 ast, 0.0 blk, 42.6 FG%, 24.1% from three (20-83), 54.5 TS% (14 GP, 29.4 min).",
+  "early": "ESPN through Dec 31: 18.6 pts, 2.6 reb, 6.1 ast, 0.0 blk, 42.6 FG%, 24.1% from three (20-83), 54.5 TS% (14 GP, 29.4 min).",
   "move": "Down 40 since Nov 18. Down 14 since the Dec 6 board (was No. 24). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -9870,7 +9858,7 @@
     ],
     [
      "Free throw %",
-     66
+     67
     ],
     [
      "Getting to the line (FTA rate)",
@@ -9977,7 +9965,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.2 pts, 3.6 reb, 6.4 ast, 0.5 blk, 42.7 FG%, 37.0% from three (20-54), 54.9 TS% (12 GP, 32.1 min).",
+  "early": "ESPN through Dec 31: 15.2 pts, 3.6 reb, 6.4 ast, 0.5 blk, 42.7 FG%, 37.0% from three (20-54), 54.9 TS% (12 GP, 32.1 min).",
   "move": "New on the board since the Dec 6 board. Down 3 in the Dec 22 update.",
   "sl": {
    "g": 12,
@@ -10039,11 +10027,11 @@
     ],
     [
      "3-point %",
-     51
+     53
     ],
     [
      "Getting to the line (FTA rate)",
-     51
+     50
     ],
     [
      "Scoring (pts per 36)",
@@ -10055,7 +10043,7 @@
     ],
     [
      "Rebounding (per 36)",
-     36
+     34
     ],
     [
      "Free throw %",
@@ -10134,7 +10122,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.6 pts, 3.9 reb, 3.5 ast, 0.8 blk, 57.3 FG%, 43.2% from three (19-44), 71.5 TS% (14 GP, 23.0 min).",
+  "early": "ESPN through Dec 31: 11.6 pts, 3.9 reb, 3.5 ast, 0.8 blk, 57.3 FG%, 43.2% from three (19-44), 71.5 TS% (14 GP, 23.0 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -10199,11 +10187,11 @@
     ],
     [
      "Scoring (pts per 36)",
-     65
+     63
     ],
     [
      "Steals (per 36)",
-     56
+     54
     ],
     [
      "Getting to the line (FTA rate)",
@@ -10296,18 +10284,18 @@
   "ws": "",
   "prev_rank": 31,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.0 pts, 6.2 reb, 3.3 ast, 0.3 blk, 41.6 FG%, 23.1% from three (12-52), 49.4 TS% (12 GP, 31.8 min).",
+  "early": "ESPN through Dec 31: 15.4 pts, 6.3 reb, 3.4 ast, 0.3 blk, 43.6 FG%, 26.8% from three (15-56), 51.2 TS% (13 GP, 31.5 min).",
   "move": "Down 36 since Nov 18. Down 15 since the Dec 6 board (was No. 31). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
-   "g": 12,
-   "pts": 15.0,
-   "reb": 6.2,
-   "ast": 3.3,
+   "g": 13,
+   "pts": 15.4,
+   "reb": 6.3,
+   "ast": 3.4,
    "blk": 0.3,
-   "stl": 1.7,
-   "fg": 41.6,
-   "ft": 62.5,
-   "tp": 23.1,
+   "stl": 1.6,
+   "fg": 43.6,
+   "ft": 59.4,
+   "tp": 26.8,
    "lg": "NCAA"
   },
   "sv": 34,
@@ -10317,24 +10305,24 @@
   "tk": 26,
   "ndr": 20,
   "adv": {
-   "g": 12,
-   "mp": 31.8,
-   "gsc": 12.4,
-   "tov": 1.1,
-   "ts": 49.4,
-   "efg": 45.5,
-   "tpar": 33.8,
-   "ftr": 41.6,
-   "ato": 3.08,
-   "tpa": 52,
-   "tpm": 12,
-   "fta": 64,
-   "p36pts": 17.0,
-   "p36reb": 7.1,
-   "p36ast": 3.8,
-   "p36stl": 1.9,
+   "g": 13,
+   "mp": 31.5,
+   "gsc": 13.0,
+   "tov": 1.0,
+   "ts": 51.2,
+   "efg": 48.2,
+   "tpar": 33.9,
+   "ftr": 41.8,
+   "ato": 3.38,
+   "tpa": 56,
+   "tpm": 15,
+   "fta": 69,
+   "p36pts": 17.6,
+   "p36reb": 7.2,
+   "p36ast": 3.9,
+   "p36stl": 1.8,
    "p36blk": 0.4,
-   "p36to": 1.2
+   "p36to": 1.1
   },
   "sw": {
    "all": [
@@ -10352,15 +10340,15 @@
     ],
     [
      "Steals (per 36)",
-     73
+     69
     ],
     [
      "Getting to the line (FTA rate)",
-     58
+     61
     ],
     [
      "Scoring (pts per 36)",
-     49
+     53
     ],
     [
      "3-point volume (3PA rate)",
@@ -10368,23 +10356,23 @@
     ],
     [
      "Rebounding (per 36)",
-     32
+     36
     ],
     [
      "Blocks (per 36)",
-     22
+     24
     ],
     [
-     "Free throw %",
+     "3-point %",
      18
     ],
     [
      "True shooting %",
-     10
+     14
     ],
     [
-     "3-point %",
-     10
+     "Free throw %",
+     11
     ]
    ],
    "grp": "wings",
@@ -10401,28 +10389,24 @@
     [
      "Passing (ast per 36)",
      83
-    ],
-    [
-     "Steals (per 36)",
-     73
     ]
    ],
    "weak": [
     [
-     "3-point %",
-     10
+     "Free throw %",
+     11
     ],
     [
      "True shooting %",
-     10
+     14
     ],
     [
-     "Free throw %",
+     "3-point %",
      18
     ],
     [
      "Blocks (per 36)",
-     22
+     24
     ]
    ],
    "small": false
@@ -10463,7 +10447,7 @@
   "ws": "",
   "prev_rank": 55,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.1 pts, 8.1 reb, 1.4 ast, 1.4 blk, 59.4 FG%, 35.7% from three (5-14), 61.6 TS% (14 GP, 30.4 min).",
+  "early": "ESPN through Dec 31: 15.1 pts, 8.1 reb, 1.4 ast, 1.4 blk, 59.4 FG%, 35.7% from three (5-14), 61.6 TS% (14 GP, 30.4 min).",
   "move": "Down 13 since Nov 18. Down 49 since the Dec 6 board (was No. 55). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -10511,11 +10495,11 @@
      60
     ],
     [
-     "Getting to the line (FTA rate)",
-     57
+     "Turnovers (per 36)",
+     59
     ],
     [
-     "Turnovers (per 36)",
+     "Getting to the line (FTA rate)",
      57
     ],
     [
@@ -10528,7 +10512,7 @@
     ],
     [
      "True shooting %",
-     37
+     38
     ],
     [
      "Passing (ast per 36)",
@@ -10599,7 +10583,7 @@
   "ws": "",
   "prev_rank": 64,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.2 pts, 7.3 reb, 2.3 ast, 0.6 blk, 49.3 FG%, 42.6% from three (26-61), 60.9 TS% (14 GP, 28.1 min).",
+  "early": "ESPN through Dec 31: 14.2 pts, 7.3 reb, 2.3 ast, 0.6 blk, 49.3 FG%, 42.6% from three (26-61), 60.9 TS% (14 GP, 28.1 min).",
   "move": "Down 5 since Nov 18. Down 87 since the Dec 6 board (was No. 64). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -10660,19 +10644,19 @@
     ],
     [
      "Turnovers (per 36)",
-     67
+     68
     ],
     [
      "Scoring (pts per 36)",
-     65
-    ],
-    [
-     "Free throw %",
-     47
+     63
     ],
     [
      "Rebounding (per 36)",
-     44
+     46
+    ],
+    [
+     "Free throw %",
+     45
     ],
     [
      "True shooting %",
@@ -10680,11 +10664,11 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     19
+     17
     ],
     [
      "Blocks (per 36)",
-     10
+     8
     ]
    ],
    "grp": "bigs",
@@ -10710,11 +10694,11 @@
    "weak": [
     [
      "Blocks (per 36)",
-     10
+     8
     ],
     [
      "Getting to the line (FTA rate)",
-     19
+     17
     ],
     [
      "True shooting %",
@@ -10759,7 +10743,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.6 pts, 5.1 reb, 3.1 ast, 0.0 blk, 49.3 FG%, 40.0% from three (24-60), 60.8 TS% (14 GP, 29.5 min).",
+  "early": "ESPN through Dec 31: 14.6 pts, 5.1 reb, 3.1 ast, 0.0 blk, 49.3 FG%, 40.0% from three (24-60), 60.8 TS% (14 GP, 29.5 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -10804,11 +10788,11 @@
     ],
     [
      "3-point %",
-     69
+     70
     ],
     [
      "True shooting %",
-     61
+     63
     ],
     [
      "Free throw %",
@@ -10853,6 +10837,10 @@
     [
      "Rebounding (per 36)",
      86
+    ],
+    [
+     "3-point %",
+     70
     ]
    ],
    "weak": [
@@ -10911,7 +10899,7 @@
   "ws": "6'9\"",
   "prev_rank": 62,
   "fs": null,
-  "early": "ESPN through Dec 30: 7.2 pts, 5.1 reb, 4.0 ast, 0.3 blk, 39.5 FG%, 34.8% from three (8-23), 50.7 TS% (14 GP, 27.4 min).",
+  "early": "ESPN through Dec 31: 7.2 pts, 5.1 reb, 4.0 ast, 0.3 blk, 39.5 FG%, 34.8% from three (8-23), 50.7 TS% (14 GP, 27.4 min).",
   "move": "Down 9 since Nov 18.",
   "sl": {
    "g": 14,
@@ -10965,7 +10953,7 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     63
     ],
     [
      "Assist to turnover",
@@ -11063,7 +11051,7 @@
   "ws": "7'4\"",
   "prev_rank": 23,
   "fs": 7,
-  "early": "ESPN through Dec 30: 13.7 pts, 6.8 reb, 3.2 ast, 1.9 blk, 61.5 FG%, 25.0% from three (4-16), 68.8 TS% (11 GP, 25.4 min). About 7 pts, 4 reb and 3 blk in the 99-78 home loss to Illinois (worked out from his averages before and after). 11, 7, 6 ast and 4 blk vs Michigan State.",
+  "early": "ESPN through Dec 31: 13.7 pts, 6.8 reb, 3.2 ast, 1.9 blk, 61.5 FG%, 25.0% from three (4-16), 68.8 TS% (11 GP, 25.4 min). About 7 pts, 4 reb and 3 blk in the 99-78 home loss to Illinois (worked out from his averages before and after). 11, 7, 6 ast and 4 blk vs Michigan State.",
   "move": "Down 49 since Nov 18.",
   "sl": {
    "g": 11,
@@ -11140,7 +11128,7 @@
     ],
     [
      "Free throw %",
-     52
+     48
     ],
     [
      "Steals (per 36)",
@@ -11225,7 +11213,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 16.4 pts, 7.0 reb, 0.8 ast, 0.2 blk, 52.5 FG%, 42.9% from three (21-49), 63.4 TS% (16 GP, 27.7 min).",
+  "early": "ESPN through Dec 31: 16.4 pts, 7.0 reb, 0.8 ast, 0.2 blk, 52.5 FG%, 42.9% from three (21-49), 63.4 TS% (16 GP, 27.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 16,
@@ -11388,7 +11376,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.2 pts, 2.9 reb, 2.8 ast, 0.0 blk, 48.4 FG%, 36.6% from three (15-41), 59.7 TS% (13 GP, 27.3 min).",
+  "early": "ESPN through Dec 31: 14.2 pts, 2.9 reb, 2.8 ast, 0.0 blk, 48.4 FG%, 36.6% from three (15-41), 59.7 TS% (13 GP, 27.3 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
@@ -11446,11 +11434,11 @@
     ],
     [
      "True shooting %",
-     51
+     53
     ],
     [
      "3-point %",
-     50
+     51
     ],
     [
      "Steals (per 36)",
@@ -11549,7 +11537,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 20.5 pts, 2.2 reb, 5.1 ast, 0.1 blk, 51.6 FG%, 45.0% from three (54-120), 71.2 TS% (15 GP, 32.9 min).",
+  "early": "ESPN through Dec 31: 20.5 pts, 2.2 reb, 5.1 ast, 0.1 blk, 51.6 FG%, 45.0% from three (54-120), 71.2 TS% (15 GP, 32.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -11724,7 +11712,7 @@
   },
   "rank": 76,
   "tier": "F",
-  "early": "ESPN through Dec 30: 8.6 pts, 5.1 reb, 1.1 ast, 0.9 blk, 48.6 FG%, 38.1% from three (8-21), 63.2 TS% (14 GP, 21.0 min).",
+  "early": "ESPN through Dec 31: 8.6 pts, 5.1 reb, 1.1 ast, 0.9 blk, 48.6 FG%, 38.1% from three (8-21), 63.2 TS% (14 GP, 21.0 min).",
   "adv": {
    "g": 14,
    "mp": 21.0,
@@ -11875,7 +11863,7 @@
   "ret": false,
   "rank": 77,
   "tier": "F",
-  "early": "ESPN through Dec 30: 25.6 pts, 4.2 reb, 3.2 ast, 0.0 blk, 49.4 FG%, 41.1% from three (30-73), 64.0 TS% (14 GP, 33.0 min).",
+  "early": "ESPN through Dec 31: 25.6 pts, 4.2 reb, 3.2 ast, 0.0 blk, 49.4 FG%, 41.1% from three (30-73), 64.0 TS% (14 GP, 33.0 min).",
   "sl": {
    "g": 14,
    "pts": 25.6,
@@ -11948,7 +11936,7 @@
     ],
     [
      "Steals (per 36)",
-     29
+     27
     ],
     [
      "3-point volume (3PA rate)",
@@ -11990,7 +11978,7 @@
     ],
     [
      "Steals (per 36)",
-     29
+     27
     ],
     [
      "Passing (ast per 36)",
@@ -12035,7 +12023,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.6 pts, 4.4 reb, 2.1 ast, 0.6 blk, 58.7 FG%, 37.8% from three (14-37), 64.7 TS% (14 GP, 24.9 min).",
+  "early": "ESPN through Dec 31: 11.6 pts, 4.4 reb, 2.1 ast, 0.6 blk, 58.7 FG%, 37.8% from three (14-37), 64.7 TS% (14 GP, 24.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -12084,7 +12072,7 @@
     ],
     [
      "True shooting %",
-     78
+     80
     ],
     [
      "Steals (per 36)",
@@ -12100,7 +12088,7 @@
     ],
     [
      "3-point %",
-     61
+     63
     ],
     [
      "Blocks (per 36)",
@@ -12136,7 +12124,7 @@
     ],
     [
      "True shooting %",
-     78
+     80
     ]
    ],
    "weak": [
@@ -12190,7 +12178,7 @@
   "ret": true,
   "rank": 79,
   "tier": "F",
-  "early": "ESPN through Dec 30: 19.0 pts, 4.5 reb, 2.7 ast, 0.1 blk, 46.8 FG%, 39.7% from three (27-68), 64.5 TS% (14 GP, 30.5 min).",
+  "early": "ESPN through Dec 31: 19.0 pts, 4.5 reb, 2.7 ast, 0.1 blk, 46.8 FG%, 39.7% from three (27-68), 64.5 TS% (14 GP, 30.5 min).",
   "sl": {
    "g": 14,
    "pts": 19.0,
@@ -12238,16 +12226,16 @@
      84
     ],
     [
+     "True shooting %",
+     78
+    ],
+    [
      "3-point %",
      78
     ],
     [
-     "True shooting %",
-     76
-    ],
-    [
      "Passing (ast per 36)",
-     73
+     71
     ],
     [
      "Assist to turnover",
@@ -12290,7 +12278,7 @@
      84
     ],
     [
-     "3-point %",
+     "True shooting %",
      78
     ]
    ],
@@ -12345,7 +12333,7 @@
   "ret": true,
   "rank": 80,
   "tier": "F",
-  "early": "ESPN through Dec 30: 6.9 pts, 4.1 reb, 0.6 ast, 0.7 blk, 60.3 FG%, 36.8% from three (7-19), 64.9 TS% (14 GP, 20.1 min).",
+  "early": "ESPN through Dec 31: 6.9 pts, 4.1 reb, 0.6 ast, 0.7 blk, 60.3 FG%, 36.8% from three (7-19), 64.9 TS% (14 GP, 20.1 min).",
   "sl": {
    "g": 14,
    "pts": 6.9,
@@ -12381,28 +12369,28 @@
   "sw": {
    "all": [
     [
-     "Turnovers (per 36)",
-     98
-    ],
-    [
      "Steals (per 36)",
      97
     ],
     [
+     "Turnovers (per 36)",
+     95
+    ],
+    [
      "True shooting %",
-     80
+     81
     ],
     [
      "Blocks (per 36)",
      78
     ],
     [
-     "Getting to the line (FTA rate)",
-     56
+     "3-point %",
+     57
     ],
     [
-     "3-point %",
-     55
+     "Getting to the line (FTA rate)",
+     56
     ],
     [
      "Rebounding (per 36)",
@@ -12433,16 +12421,16 @@
    "n": 60,
    "str": [
     [
-     "Turnovers (per 36)",
-     98
-    ],
-    [
      "Steals (per 36)",
      97
     ],
     [
+     "Turnovers (per 36)",
+     95
+    ],
+    [
      "True shooting %",
-     80
+     81
     ],
     [
      "Blocks (per 36)",
@@ -12505,16 +12493,16 @@
   "ws": "",
   "prev_rank": 72,
   "fs": null,
-  "early": "ESPN through Dec 30: 8.2 pts, 5.8 reb, 0.8 ast, 0.9 blk, 59.2 FG%, 41.7% from three (5-12), 61.7 TS% (12 GP, 23.7 min).",
+  "early": "ESPN through Dec 31: 7.7 pts, 5.8 reb, 0.8 ast, 0.9 blk, 58.9 FG%, 41.7% from three (5-12), 61.5 TS% (13 GP, 23.4 min).",
   "move": "Down 9 since Nov 18. Down 84 since the Dec 6 board (was No. 72). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
-   "g": 12,
-   "pts": 8.2,
+   "g": 13,
+   "pts": 7.7,
    "reb": 5.8,
    "ast": 0.8,
    "blk": 0.9,
-   "stl": 0.6,
-   "fg": 59.2,
+   "stl": 0.5,
+   "fg": 58.9,
    "ft": 47.4,
    "tp": 41.7,
    "lg": "NCAA"
@@ -12524,62 +12512,62 @@
   "ret": true,
   "ndr": 59,
   "adv": {
-   "g": 12,
-   "mp": 23.7,
-   "gsc": 6.7,
-   "tov": 1.4,
-   "ts": 61.7,
-   "efg": 62.7,
-   "tpar": 16.9,
-   "ftr": 26.8,
-   "ato": 0.53,
+   "g": 13,
+   "mp": 23.4,
+   "gsc": 6.6,
+   "tov": 1.3,
+   "ts": 61.5,
+   "efg": 62.3,
+   "tpar": 16.4,
+   "ftr": 26.0,
+   "ato": 0.59,
    "tpa": 12,
    "tpm": 5,
    "fta": 19,
-   "p36pts": 12.4,
-   "p36reb": 8.7,
-   "p36ast": 1.1,
-   "p36stl": 0.9,
+   "p36pts": 11.8,
+   "p36reb": 8.9,
+   "p36ast": 1.2,
+   "p36stl": 0.8,
    "p36blk": 1.4,
-   "p36to": 2.2
+   "p36to": 2.0
   },
   "sw": {
    "all": [
+    [
+     "Turnovers (per 36)",
+     59
+    ],
     [
      "3-point volume (3PA rate)",
      48
     ],
     [
-     "Turnovers (per 36)",
-     44
+     "Rebounding (per 36)",
+     40
     ],
     [
      "True shooting %",
-     38
-    ],
-    [
-     "Rebounding (per 36)",
-     33
-    ],
-    [
-     "Steals (per 36)",
-     33
+     37
     ],
     [
      "Blocks (per 36)",
      32
     ],
     [
-     "Getting to the line (FTA rate)",
-     13
+     "Steals (per 36)",
+     25
     ],
     [
      "Assist to turnover",
-     11
+     21
     ],
     [
      "Passing (ast per 36)",
-     10
+     14
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     11
     ],
     [
      "Scoring (pts per 36)",
@@ -12603,12 +12591,12 @@
      5
     ],
     [
-     "Passing (ast per 36)",
-     10
+     "Getting to the line (FTA rate)",
+     11
     ],
     [
-     "Assist to turnover",
-     11
+     "Passing (ast per 36)",
+     14
     ]
    ],
    "small": false
@@ -12652,7 +12640,7 @@
   "ws": "",
   "prev_rank": 27,
   "fs": null,
-  "early": "ESPN through Dec 30: 4.8 pts, 3.1 reb, 0.1 ast, 0.9 blk, 47.2 FG%, 28.0% from three (7-25), 53.4 TS% (14 GP, 13.7 min). 20 and 13 vs Morehead State.",
+  "early": "ESPN through Dec 31: 4.8 pts, 3.1 reb, 0.1 ast, 0.9 blk, 47.2 FG%, 28.0% from three (7-25), 53.4 TS% (14 GP, 13.7 min). 20 and 13 vs Morehead State.",
   "move": "Down 55 since Nov 18.",
   "sl": {
    "g": 14,
@@ -12706,7 +12694,7 @@
     ],
     [
      "Turnovers (per 36)",
-     41
+     43
     ],
     [
      "3-point %",
@@ -12812,7 +12800,7 @@
   "ret": true,
   "rank": 83,
   "tier": "F",
-  "early": "ESPN through Dec 30: 13.2 pts, 5.8 reb, 1.1 ast, 0.7 blk, 63.5 FG%, 50.0% from three (1-2), 67.2 TS% (13 GP, 22.9 min).",
+  "early": "ESPN through Dec 31: 13.2 pts, 5.8 reb, 1.1 ast, 0.7 blk, 63.5 FG%, 50.0% from three (1-2), 67.2 TS% (13 GP, 22.9 min).",
   "sl": {
    "g": 13,
    "pts": 13.2,
@@ -12873,7 +12861,7 @@
     ],
     [
      "Turnovers (per 36)",
-     51
+     53
     ],
     [
      "Free throw %",
@@ -12964,7 +12952,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 16.0 pts, 4.1 reb, 5.7 ast, 0.2 blk, 44.9 FG%, 42.6% from three (20-47), 58.2 TS% (12 GP, 28.6 min).",
+  "early": "ESPN through Dec 31: 16.0 pts, 4.1 reb, 5.7 ast, 0.2 blk, 44.9 FG%, 42.6% from three (20-47), 58.2 TS% (12 GP, 28.6 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 12,
@@ -13025,7 +13013,7 @@
     ],
     [
      "Rebounding (per 36)",
-     63
+     61
     ],
     [
      "Turnovers (per 36)",
@@ -13044,12 +13032,12 @@
      31
     ],
     [
-     "Steals (per 36)",
+     "Free throw %",
      24
     ],
     [
-     "Free throw %",
-     24
+     "Steals (per 36)",
+     23
     ]
    ],
    "grp": "guards",
@@ -13074,11 +13062,11 @@
    ],
    "weak": [
     [
-     "Free throw %",
-     24
+     "Steals (per 36)",
+     23
     ],
     [
-     "Steals (per 36)",
+     "Free throw %",
      24
     ]
    ],
@@ -13120,7 +13108,7 @@
   "ws": "",
   "prev_rank": 43,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.8 pts, 11.4 reb, 2.0 ast, 0.6 blk, 58.0 FG%, 50.0% from three (7-14), 68.1 TS% (12 GP, 27.2 min).",
+  "early": "ESPN through Dec 31: 14.8 pts, 11.4 reb, 2.0 ast, 0.6 blk, 58.0 FG%, 50.0% from three (7-14), 68.1 TS% (12 GP, 27.2 min).",
   "move": "Down 42 since Nov 18.",
   "sl": {
    "g": 12,
@@ -13181,11 +13169,11 @@
     ],
     [
      "Free throw %",
-     55
+     53
     ],
     [
      "3-point volume (3PA rate)",
-     44
+     46
     ],
     [
      "Assist to turnover",
@@ -13193,7 +13181,7 @@
     ],
     [
      "Steals (per 36)",
-     38
+     40
     ],
     [
      "Turnovers (per 36)",
@@ -13201,7 +13189,7 @@
     ],
     [
      "Blocks (per 36)",
-     13
+     11
     ]
    ],
    "grp": "bigs",
@@ -13227,7 +13215,7 @@
    "weak": [
     [
      "Blocks (per 36)",
-     13
+     11
     ],
     [
      "Turnovers (per 36)",
@@ -13278,7 +13266,7 @@
   "ws": "",
   "prev_rank": 58,
   "fs": null,
-  "early": "ESPN through Dec 30: 5.1 pts, 4.1 reb, 0.4 ast, 1.7 blk, 50.0 FG%, 34.8% from three (8-23), 57.5 TS% (12 GP, 13.6 min).",
+  "early": "ESPN through Dec 31: 5.1 pts, 4.1 reb, 0.4 ast, 1.7 blk, 50.0 FG%, 34.8% from three (8-23), 57.5 TS% (12 GP, 13.6 min).",
   "move": "Down 28 since Nov 18.",
   "sl": {
    "g": 12,
@@ -13356,7 +13344,7 @@
     ],
     [
      "Passing (ast per 36)",
-     10
+     11
     ],
     [
      "Getting to the line (FTA rate)",
@@ -13390,7 +13378,7 @@
     ],
     [
      "Passing (ast per 36)",
-     10
+     11
     ],
     [
      "True shooting %",
@@ -13441,7 +13429,7 @@
   "ws": "",
   "prev_rank": 40,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.5 pts, 10.6 reb, 1.6 ast, 0.7 blk, 71.7 FG%, 100.0% from three (1-1), 73.6 TS% (14 GP, 26.3 min).",
+  "early": "ESPN through Dec 31: 12.5 pts, 10.6 reb, 1.6 ast, 0.7 blk, 71.7 FG%, 100.0% from three (1-1), 73.6 TS% (14 GP, 26.3 min).",
   "move": "Down 47 since Nov 18. Down 2 since the Dec 6 board (was No. 40).",
   "sl": {
    "g": 14,
@@ -13517,7 +13505,7 @@
     ],
     [
      "Steals (per 36)",
-     33
+     35
     ],
     [
      "Blocks (per 36)",
@@ -13589,7 +13577,7 @@
   "outlets": 4,
   "consensus": 74.2,
   "delta": -81.8,
-  "early": "ESPN through Dec 30: 10.7 pts, 3.0 reb, 1.3 ast, 0.3 blk, 61.9 FG%, 54.5% from three (6-11), 76.2 TS% (3 GP, 18.7 min). Has not played since the Nov 9 foot injury.",
+  "early": "ESPN through Dec 31: 10.7 pts, 3.0 reb, 1.3 ast, 0.3 blk, 61.9 FG%, 54.5% from three (6-11), 76.2 TS% (3 GP, 18.7 min). Has not played since the Nov 9 foot injury.",
   "move": "Up 1 since Nov 18. Down 23 since the Dec 6 board (was No. 89). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 3,
@@ -13746,7 +13734,7 @@
   "ws": "",
   "prev_rank": 60,
   "fs": null,
-  "early": "ESPN through Dec 30: 16.6 pts, 4.3 reb, 2.9 ast, 0.0 blk, 41.8 FG%, 35.5% from three (38-107), 56.8 TS% (14 GP, 31.9 min).",
+  "early": "ESPN through Dec 31: 16.6 pts, 4.3 reb, 2.9 ast, 0.0 blk, 41.8 FG%, 35.5% from three (38-107), 56.8 TS% (14 GP, 31.9 min).",
   "move": "Down 29 since Nov 18.",
   "sl": {
    "g": 14,
@@ -13797,7 +13785,7 @@
     ],
     [
      "Free throw %",
-     69
+     70
     ],
     [
      "Scoring (pts per 36)",
@@ -13809,7 +13797,7 @@
     ],
     [
      "3-point %",
-     43
+     44
     ],
     [
      "Assist to turnover",
@@ -13846,6 +13834,10 @@
     [
      "Turnovers (per 36)",
      81
+    ],
+    [
+     "Free throw %",
+     70
     ]
    ],
    "weak": [
@@ -13904,7 +13896,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.9 pts, 3.5 reb, 1.6 ast, 0.0 blk, 41.9 FG%, 39.2% from three (38-97), 65.9 TS% (14 GP, 28.7 min).",
+  "early": "ESPN through Dec 31: 14.9 pts, 3.5 reb, 1.6 ast, 0.0 blk, 41.9 FG%, 39.2% from three (38-97), 65.9 TS% (14 GP, 28.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -13961,7 +13953,7 @@
     ],
     [
      "Free throw %",
-     70
+     72
     ],
     [
      "3-point %",
@@ -14067,7 +14059,7 @@
   "ret": true,
   "rank": 91,
   "tier": "F",
-  "early": "ESPN through Dec 30: 6.0 pts, 2.0 reb, 2.0 ast, 0.0 blk, 33.3 FG%, 40.0% from three (2-5), 51.5 TS% (2 GP, 15.5 min).",
+  "early": "ESPN through Dec 31: 6.0 pts, 2.0 reb, 2.0 ast, 0.0 blk, 33.3 FG%, 40.0% from three (2-5), 51.5 TS% (2 GP, 15.5 min).",
   "sl": {
    "g": 2,
    "pts": 6.0,
@@ -14136,7 +14128,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 21.5 pts, 6.9 reb, 4.9 ast, 0.1 blk, 56.1 FG%, 30.8% from three (16-52), 63.1 TS% (14 GP, 31.4 min).",
+  "early": "ESPN through Dec 31: 21.5 pts, 6.9 reb, 4.9 ast, 0.1 blk, 56.1 FG%, 30.8% from three (16-52), 63.1 TS% (14 GP, 31.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -14186,7 +14178,7 @@
     ],
     [
      "True shooting %",
-     74
+     76
     ],
     [
      "Passing (ast per 36)",
@@ -14205,11 +14197,11 @@
      37
     ],
     [
-     "Getting to the line (FTA rate)",
-     23
+     "3-point %",
+     21
     ],
     [
-     "3-point %",
+     "Getting to the line (FTA rate)",
      21
     ],
     [
@@ -14238,7 +14230,7 @@
     ],
     [
      "True shooting %",
-     74
+     76
     ],
     [
      "Passing (ast per 36)",
@@ -14259,7 +14251,7 @@
      20
     ],
     [
-     "3-point %",
+     "Getting to the line (FTA rate)",
      21
     ]
    ],
@@ -14301,7 +14293,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.4 pts, 5.7 reb, 2.6 ast, 0.9 blk, 52.3 FG%, 37.8% from three (17-45), 61.3 TS% (14 GP, 23.6 min).",
+  "early": "ESPN through Dec 31: 11.4 pts, 5.7 reb, 2.6 ast, 0.9 blk, 52.3 FG%, 37.8% from three (17-45), 61.3 TS% (14 GP, 23.6 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -14362,7 +14354,7 @@
     ],
     [
      "Scoring (pts per 36)",
-     54
+     52
     ],
     [
      "Getting to the line (FTA rate)",
@@ -14459,7 +14451,7 @@
   "ws": "7'1\"",
   "prev_rank": 38,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.5 pts, 8.6 reb, 5.1 ast, 1.4 blk, 49.6 FG%, 39.1% from three (9-23), 56.7 TS% (14 GP, 29.7 min).",
+  "early": "ESPN through Dec 31: 12.5 pts, 8.6 reb, 5.1 ast, 1.4 blk, 49.6 FG%, 39.1% from three (9-23), 56.7 TS% (14 GP, 29.7 min).",
   "move": "Down 56 since Nov 18. Down 6 since the Dec 6 board (was No. 38).",
   "sl": {
    "g": 14,
@@ -14629,7 +14621,7 @@
   "ws": "6'9.25\"",
   "prev_rank": 39,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.2 pts, 4.1 reb, 2.3 ast, 0.4 blk, 41.9 FG%, 37.2% from three (42-113), 58.8 TS% (14 GP, 34.2 min).",
+  "early": "ESPN through Dec 31: 14.2 pts, 4.1 reb, 2.3 ast, 0.4 blk, 41.9 FG%, 37.2% from three (42-113), 58.8 TS% (14 GP, 34.2 min).",
   "move": "Down 56 since Nov 18. Down 10 since the Dec 6 board (was No. 39). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -14796,7 +14788,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 24.9 pts, 9.9 reb, 3.1 ast, 0.6 blk, 48.4 FG%, 25.8% from three (17-66), 61.1 TS% (14 GP, 37.8 min).",
+  "early": "ESPN through Dec 31: 24.9 pts, 9.9 reb, 3.1 ast, 0.6 blk, 48.4 FG%, 25.8% from three (17-66), 61.1 TS% (14 GP, 37.8 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -14838,7 +14830,7 @@
    "all": [
     [
      "Scoring (pts per 36)",
-     94
+     95
     ],
     [
      "Free throw %",
@@ -14846,7 +14838,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     75
+     76
     ],
     [
      "Passing (ast per 36)",
@@ -14890,7 +14882,7 @@
    "str": [
     [
      "Scoring (pts per 36)",
-     94
+     95
     ],
     [
      "Free throw %",
@@ -14898,7 +14890,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     75
+     76
     ]
    ],
    "weak": [
@@ -14958,7 +14950,7 @@
   "ws": "7'4\"",
   "prev_rank": 92,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.5 pts, 6.3 reb, 2.2 ast, 1.6 blk, 50.5 FG%, 42.9% from three (3-7), 55.6 TS% (14 GP, 26.1 min).",
+  "early": "ESPN through Dec 31: 9.5 pts, 6.3 reb, 2.2 ast, 1.6 blk, 50.5 FG%, 42.9% from three (3-7), 55.6 TS% (14 GP, 26.1 min).",
   "move": "Down 5 since Nov 18. Up 41 since the Dec 6 board (was No. 92).",
   "sl": {
    "g": 14,
@@ -15009,7 +15001,7 @@
     ],
     [
      "Passing (ast per 36)",
-     76
+     78
     ],
     [
      "Blocks (per 36)",
@@ -15041,7 +15033,7 @@
     ],
     [
      "True shooting %",
-     11
+     10
     ]
    ],
    "grp": "bigs",
@@ -15057,13 +15049,13 @@
     ],
     [
      "Passing (ast per 36)",
-     76
+     78
     ]
    ],
    "weak": [
     [
      "True shooting %",
-     11
+     10
     ],
     [
      "Scoring (pts per 36)",
@@ -15116,7 +15108,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 19.9 pts, 4.0 reb, 2.8 ast, 0.4 blk, 52.0 FG%, 48.2% from three (27-56), 71.9 TS% (9 GP, 28.2 min).",
+  "early": "ESPN through Dec 31: 19.9 pts, 4.0 reb, 2.8 ast, 0.4 blk, 52.0 FG%, 48.2% from three (27-56), 71.9 TS% (9 GP, 28.2 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 9,
@@ -15192,7 +15184,7 @@
     ],
     [
      "Rebounding (per 36)",
-     63
+     61
     ],
     [
      "Turnovers (per 36)",
@@ -15275,7 +15267,7 @@
   "ws": "",
   "prev_rank": 37,
   "fs": null,
-  "early": "ESPN through Dec 30: 20.6 pts, 4.7 reb, 2.3 ast, 0.3 blk, 45.2 FG%, 45.0% from three (68-151), 67.4 TS% (15 GP, 33.7 min).",
+  "early": "ESPN through Dec 31: 20.6 pts, 4.7 reb, 2.3 ast, 0.3 blk, 45.2 FG%, 45.0% from three (68-151), 67.4 TS% (15 GP, 33.7 min).",
   "move": "Down 62 since Nov 18. Down 29 since the Dec 6 board (was No. 37). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 15,
@@ -15345,11 +15337,11 @@
      80
     ],
     [
-     "Rebounding (per 36)",
+     "Blocks (per 36)",
      63
     ],
     [
-     "Blocks (per 36)",
+     "Rebounding (per 36)",
      61
     ],
     [
@@ -15358,7 +15350,7 @@
     ],
     [
      "Steals (per 36)",
-     24
+     23
     ],
     [
      "Passing (ast per 36)",
@@ -15392,7 +15384,7 @@
     ],
     [
      "Steals (per 36)",
-     24
+     23
     ]
    ],
    "small": false
@@ -15436,7 +15428,7 @@
   "ret": true,
   "rank": 100,
   "tier": "F",
-  "early": "ESPN through Dec 30: 10.7 pts, 8.2 reb, 0.9 ast, 1.9 blk, 73.6 FG%, 0.0% from three (0-1), 73.9 TS% (14 GP, 22.6 min).",
+  "early": "ESPN through Dec 31: 10.7 pts, 8.2 reb, 0.9 ast, 1.9 blk, 73.6 FG%, 0.0% from three (0-1), 73.9 TS% (14 GP, 22.6 min).",
   "sl": {
    "g": 14,
    "pts": 10.7,
@@ -15489,7 +15481,7 @@
     ],
     [
      "Turnovers (per 36)",
-     67
+     68
     ],
     [
      "Scoring (pts per 36)",
@@ -15588,7 +15580,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 16.6 pts, 7.2 reb, 1.3 ast, 0.7 blk, 73.1 FG%, 42.1% from three (8-19), 78.1 TS% (12 GP, 26.6 min).",
+  "early": "ESPN through Dec 31: 16.6 pts, 7.2 reb, 1.3 ast, 0.7 blk, 73.1 FG%, 42.1% from three (8-19), 78.1 TS% (12 GP, 26.6 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 12,
@@ -15807,7 +15799,7 @@
   "ws": "",
   "prev_rank": 68,
   "fs": 30,
-  "early": "ESPN through Dec 30: 16.1 pts, 6.5 reb, 3.2 ast, 0.3 blk, 54.2 FG%, 22.2% from three (4-18), 59.1 TS% (15 GP, 28.5 min).",
+  "early": "ESPN through Dec 31: 16.1 pts, 6.5 reb, 3.2 ast, 0.3 blk, 54.2 FG%, 22.2% from three (4-18), 59.1 TS% (15 GP, 28.5 min).",
   "move": "Down 35 since Nov 18. Up 15 since the Dec 6 board (was No. 68).",
   "sl": {
    "g": 15,
@@ -15862,7 +15854,7 @@
     ],
     [
      "Steals (per 36)",
-     73
+     75
     ],
     [
      "Scoring (pts per 36)",
@@ -15870,7 +15862,7 @@
     ],
     [
      "Turnovers (per 36)",
-     69
+     68
     ],
     [
      "Free throw %",
@@ -15914,7 +15906,7 @@
     ],
     [
      "Steals (per 36)",
-     73
+     75
     ]
    ],
    "weak": [
@@ -16034,7 +16026,7 @@
   "ret": true,
   "rank": 105,
   "tier": "F",
-  "early": "ESPN through Dec 30: 7.5 pts, 8.4 reb, 0.1 ast, 1.1 blk, 64.4 FG%, no threes attempted, 68.8 TS% (15 GP, 19.3 min).",
+  "early": "ESPN through Dec 31: 7.5 pts, 8.4 reb, 0.1 ast, 1.1 blk, 64.4 FG%, no threes attempted, 68.8 TS% (15 GP, 19.3 min).",
   "sl": {
    "g": 15,
    "pts": 7.5,
@@ -16071,7 +16063,7 @@
    "all": [
     [
      "Rebounding (per 36)",
-     98
+     100
     ],
     [
      "Getting to the line (FTA rate)",
@@ -16087,11 +16079,11 @@
     ],
     [
      "Free throw %",
-     48
+     47
     ],
     [
      "Turnovers (per 36)",
-     41
+     43
     ],
     [
      "Scoring (pts per 36)",
@@ -16119,7 +16111,7 @@
    "str": [
     [
      "Rebounding (per 36)",
-     98
+     100
     ],
     [
      "Getting to the line (FTA rate)",
@@ -16191,7 +16183,7 @@
   "ws": "",
   "prev_rank": 29,
   "fs": null,
-  "early": "ESPN through Dec 30: 10.1 pts, 5.7 reb, 3.4 ast, 0.5 blk, 44.4 FG%, 19.0% from three (4-21), 50.6 TS% (13 GP, 24.2 min).",
+  "early": "ESPN through Dec 31: 10.1 pts, 5.7 reb, 3.4 ast, 0.5 blk, 44.4 FG%, 19.0% from three (4-21), 50.6 TS% (13 GP, 24.2 min).",
   "move": "Down 77 since Nov 18. Down 28 since the Dec 6 board (was No. 29). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
@@ -16258,7 +16250,7 @@
     ],
     [
      "Turnovers (per 36)",
-     26
+     27
     ],
     [
      "Scoring (pts per 36)",
@@ -16362,7 +16354,7 @@
   "ws": "",
   "prev_rank": 42,
   "fs": null,
-  "early": "ESPN through Dec 30: 6.3 pts, 3.9 reb, 0.5 ast, 0.3 blk, 40.7 FG%, 30.0% from three (15-50), 52.6 TS% (15 GP, 19.7 min).",
+  "early": "ESPN through Dec 31: 6.3 pts, 3.9 reb, 0.5 ast, 0.3 blk, 40.7 FG%, 30.0% from three (15-50), 52.6 TS% (15 GP, 19.7 min).",
   "move": "Down 65 since Nov 18. Down 8 since the Dec 6 board (was No. 42).",
   "sl": {
    "g": 15,
@@ -16408,7 +16400,7 @@
     ],
     [
      "Turnovers (per 36)",
-     69
+     68
     ],
     [
      "Steals (per 36)",
@@ -16428,7 +16420,7 @@
     ],
     [
      "Free throw %",
-     25
+     26
     ],
     [
      "Getting to the line (FTA rate)",
@@ -16515,7 +16507,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.1 pts, 3.4 reb, 2.5 ast, 0.4 blk, 47.3 FG%, 27.3% from three (12-44), 59.3 TS% (15 GP, 29.7 min).",
+  "early": "ESPN through Dec 31: 14.1 pts, 3.4 reb, 2.5 ast, 0.4 blk, 47.3 FG%, 27.3% from three (12-44), 59.3 TS% (15 GP, 29.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -16564,15 +16556,15 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "Free throw %",
-     70
+     72
     ],
     [
      "True shooting %",
-     49
+     50
     ],
     [
      "Scoring (pts per 36)",
@@ -16580,11 +16572,11 @@
     ],
     [
      "Rebounding (per 36)",
-     37
+     36
     ],
     [
      "Steals (per 36)",
-     29
+     27
     ],
     [
      "Assist to turnover",
@@ -16616,11 +16608,11 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "Free throw %",
-     70
+     72
     ]
    ],
    "weak": [
@@ -16682,7 +16674,7 @@
   "ret": true,
   "rank": 109,
   "tier": "F",
-  "early": "ESPN through Dec 30: 12.2 pts, 7.1 reb, 1.1 ast, 1.1 blk, 50.9 FG%, 41.0% from three (16-39), 63.3 TS% (14 GP, 27.6 min).",
+  "early": "ESPN through Dec 31: 12.2 pts, 7.1 reb, 1.1 ast, 1.1 blk, 50.9 FG%, 41.0% from three (16-39), 63.3 TS% (14 GP, 27.6 min).",
   "sl": {
    "g": 14,
    "pts": 12.2,
@@ -16727,7 +16719,7 @@
     ],
     [
      "Free throw %",
-     80
+     82
     ],
     [
      "3-point volume (3PA rate)",
@@ -16739,19 +16731,19 @@
     ],
     [
      "Steals (per 36)",
-     56
+     54
+    ],
+    [
+     "True shooting %",
+     48
     ],
     [
      "Getting to the line (FTA rate)",
      48
     ],
     [
-     "True shooting %",
-     46
-    ],
-    [
      "Rebounding (per 36)",
-     44
+     46
     ],
     [
      "Scoring (pts per 36)",
@@ -16779,7 +16771,7 @@
     ],
     [
      "Free throw %",
-     80
+     82
     ],
     [
      "3-point volume (3PA rate)",
@@ -16832,7 +16824,7 @@
   "ws": "7'5\"",
   "prev_rank": 78,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.4 pts, 8.0 reb, 1.6 ast, 2.4 blk, 53.2 FG%, 35.0% from three (7-20), 61.2 TS% (10 GP, 24.1 min).",
+  "early": "ESPN through Dec 31: 11.4 pts, 8.0 reb, 1.6 ast, 2.4 blk, 53.2 FG%, 35.0% from three (7-20), 61.2 TS% (10 GP, 24.1 min).",
   "move": "Down 32 since Nov 18. Down 21 since the Dec 6 board (was No. 78). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
@@ -16907,7 +16899,7 @@
     ],
     [
      "Steals (per 36)",
-     33
+     35
     ],
     [
      "Assist to turnover",
@@ -16979,7 +16971,7 @@
   "ws": "",
   "prev_rank": 83,
   "fs": null,
-  "early": "ESPN through Dec 30: 5.6 pts, 3.5 reb, 0.6 ast, 0.9 blk, 71.4 FG%, no threes attempted, 71.0 TS% (14 GP, 15.9 min).",
+  "early": "ESPN through Dec 31: 5.6 pts, 3.5 reb, 0.6 ast, 0.9 blk, 71.4 FG%, no threes attempted, 71.0 TS% (14 GP, 15.9 min).",
   "move": "Down 28 since Nov 18. Up 22 since the Dec 6 board (was No. 83).",
   "sl": {
    "g": 14,
@@ -17020,11 +17012,11 @@
    "all": [
     [
      "True shooting %",
-     81
+     79
     ],
     [
      "Turnovers (per 36)",
-     67
+     68
     ],
     [
      "Blocks (per 36)",
@@ -17040,11 +17032,11 @@
     ],
     [
      "Passing (ast per 36)",
-     21
+     19
     ],
     [
      "Getting to the line (FTA rate)",
-     19
+     17
     ],
     [
      "Free throw %",
@@ -17068,7 +17060,7 @@
    "str": [
     [
      "True shooting %",
-     81
+     79
     ]
    ],
    "weak": [
@@ -17155,7 +17147,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 20.1 pts, 3.5 reb, 5.0 ast, 0.1 blk, 42.7 FG%, 40.2% from three (35-87), 60.9 TS% (12 GP, 34.0 min).",
+  "early": "ESPN through Dec 31: 20.1 pts, 3.5 reb, 5.0 ast, 0.1 blk, 42.7 FG%, 40.2% from three (35-87), 60.9 TS% (12 GP, 34.0 min).",
   "sl": {
    "g": 12,
    "pts": 20.1,
@@ -17211,6 +17203,10 @@
   "sw": {
    "all": [
     [
+     "Scoring (pts per 36)",
+     77
+    ],
+    [
      "3-point volume (3PA rate)",
      77
     ],
@@ -17219,23 +17215,19 @@
      76
     ],
     [
-     "Scoring (pts per 36)",
-     74
-    ],
-    [
      "3-point %",
      73
     ],
     [
      "Free throw %",
-     70
-    ],
-    [
-     "Passing (ast per 36)",
-     63
+     72
     ],
     [
      "True shooting %",
+     64
+    ],
+    [
+     "Passing (ast per 36)",
      63
     ],
     [
@@ -17248,7 +17240,7 @@
     ],
     [
      "Steals (per 36)",
-     24
+     23
     ],
     [
      "Blocks (per 36)",
@@ -17263,16 +17255,16 @@
    "n": 71,
    "str": [
     [
+     "Scoring (pts per 36)",
+     77
+    ],
+    [
      "3-point volume (3PA rate)",
      77
     ],
     [
      "Getting to the line (FTA rate)",
      76
-    ],
-    [
-     "Scoring (pts per 36)",
-     74
     ],
     [
      "3-point %",
@@ -17290,7 +17282,7 @@
     ],
     [
      "Steals (per 36)",
-     24
+     23
     ],
     [
      "Rebounding (per 36)",
@@ -17338,7 +17330,7 @@
   "ret": true,
   "rank": 114,
   "tier": "F",
-  "early": "ESPN through Dec 30: 7.9 pts, 8.1 reb, 0.9 ast, 1.1 blk, 66.7 FG%, no threes attempted, 66.2 TS% (14 GP, 20.1 min).",
+  "early": "ESPN through Dec 31: 7.9 pts, 8.1 reb, 0.9 ast, 1.1 blk, 66.7 FG%, no threes attempted, 66.2 TS% (14 GP, 20.1 min).",
   "sl": {
    "g": 14,
    "pts": 7.9,
@@ -17391,7 +17383,7 @@
     ],
     [
      "Steals (per 36)",
-     56
+     54
     ],
     [
      "Blocks (per 36)",
@@ -17399,7 +17391,7 @@
     ],
     [
      "Assist to turnover",
-     51
+     52
     ],
     [
      "Passing (ast per 36)",
@@ -17486,7 +17478,7 @@
   "ws": "7'5\" to 7'7\" (reported)",
   "prev_rank": 50,
   "fs": null,
-  "early": "ESPN through Dec 30: 5.6 pts, 5.7 reb, 0.6 ast, 2.1 blk, 55.4 FG%, no threes attempted, 54.8 TS% (14 GP, 21.4 min).",
+  "early": "ESPN through Dec 31: 5.6 pts, 5.7 reb, 0.6 ast, 2.1 blk, 55.4 FG%, no threes attempted, 54.8 TS% (14 GP, 21.4 min).",
   "move": "Down 65 since Nov 18. Down 41 since the Dec 6 board (was No. 50). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -17532,7 +17524,7 @@
     ],
     [
      "Turnovers (per 36)",
-     57
+     59
     ],
     [
      "Rebounding (per 36)",
@@ -17540,19 +17532,19 @@
     ],
     [
      "Steals (per 36)",
-     38
+     40
+    ],
+    [
+     "Passing (ast per 36)",
+     11
     ],
     [
      "Assist to turnover",
      11
     ],
     [
-     "Passing (ast per 36)",
-     10
-    ],
-    [
      "True shooting %",
-     10
+     8
     ],
     [
      "Getting to the line (FTA rate)",
@@ -17618,7 +17610,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 17.2 pts, 2.4 reb, 3.6 ast, 0.1 blk, 50.4 FG%, 48.8% from three (40-82), 71.9 TS% (12 GP, 30.9 min).",
+  "early": "ESPN through Dec 31: 17.2 pts, 2.4 reb, 3.6 ast, 0.1 blk, 50.4 FG%, 48.8% from three (40-82), 71.9 TS% (12 GP, 30.9 min).",
   "sl": {
    "g": 12,
    "pts": 17.2,
@@ -17702,7 +17694,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     50
+     49
     ],
     [
      "Passing (ast per 36)",
@@ -17833,7 +17825,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 19.5 pts, 4.7 reb, 3.4 ast, 0.0 blk, 52.4 FG%, 38.1% from three (8-21), 60.0 TS% (11 GP, 27.5 min).",
+  "early": "ESPN through Dec 31: 19.5 pts, 4.7 reb, 3.4 ast, 0.0 blk, 52.4 FG%, 38.1% from three (8-21), 60.0 TS% (11 GP, 27.5 min).",
   "sl": {
    "g": 11,
    "pts": 19.5,
@@ -17905,11 +17897,11 @@
     ],
     [
      "3-point %",
-     57
+     59
     ],
     [
      "True shooting %",
-     56
+     57
     ],
     [
      "Passing (ast per 36)",
@@ -18012,7 +18004,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 17.7 pts, 9.5 reb, 1.3 ast, 1.3 blk, 61.9 FG%, 22.2% from three (4-18), 66.3 TS% (14 GP, 28.9 min).",
+  "early": "ESPN through Dec 31: 17.7 pts, 9.5 reb, 1.3 ast, 1.3 blk, 61.9 FG%, 22.2% from three (4-18), 66.3 TS% (14 GP, 28.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -18073,12 +18065,12 @@
      60
     ],
     [
-     "Free throw %",
-     57
+     "Turnovers (per 36)",
+     59
     ],
     [
-     "Turnovers (per 36)",
-     57
+     "Free throw %",
+     55
     ],
     [
      "Blocks (per 36)",
@@ -18086,7 +18078,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     35
+     37
     ],
     [
      "Passing (ast per 36)",
@@ -18165,7 +18157,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 21.6 pts, 6.4 reb, 2.2 ast, 0.5 blk, 52.6 FG%, 34.5% from three (20-58), 66.5 TS% (14 GP, 31.5 min).",
+  "early": "ESPN through Dec 31: 21.6 pts, 6.4 reb, 2.2 ast, 0.5 blk, 52.6 FG%, 34.5% from three (20-58), 66.5 TS% (14 GP, 31.5 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -18239,11 +18231,11 @@
      29
     ],
     [
-     "Rebounding (per 36)",
-     16
+     "Steals (per 36)",
+     17
     ],
     [
-     "Steals (per 36)",
+     "Rebounding (per 36)",
      16
     ],
     [
@@ -18281,12 +18273,12 @@
      10
     ],
     [
-     "Steals (per 36)",
+     "Rebounding (per 36)",
      16
     ],
     [
-     "Rebounding (per 36)",
-     16
+     "Steals (per 36)",
+     17
     ]
    ],
    "small": false
@@ -18381,7 +18373,7 @@
   "ws": "",
   "prev_rank": 45,
   "fs": null,
-  "early": "ESPN through Dec 30: 7.2 pts, 3.9 reb, 0.9 ast, 0.6 blk, 39.0 FG%, 28.2% from three (11-39), 52.6 TS% (14 GP, 17.0 min).",
+  "early": "ESPN through Dec 31: 7.2 pts, 3.9 reb, 0.9 ast, 0.6 blk, 39.0 FG%, 28.2% from three (11-39), 52.6 TS% (14 GP, 17.0 min).",
   "move": "Down 77 since Nov 18. Down 47 since the Dec 6 board (was No. 45). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -18428,7 +18420,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     67
+     65
     ],
     [
      "Passing (ast per 36)",
@@ -18541,7 +18533,7 @@
   "ws": "",
   "prev_rank": 54,
   "fs": null,
-  "early": "ESPN through Dec 30: 4.9 pts, 4.9 reb, 0.9 ast, 0.4 blk, 41.8 FG%, 33.3% from three (6-18), 53.7 TS% (14 GP, 21.2 min).",
+  "early": "ESPN through Dec 31: 4.9 pts, 4.9 reb, 0.9 ast, 0.4 blk, 41.8 FG%, 33.3% from three (6-18), 53.7 TS% (14 GP, 21.2 min).",
   "move": "Down 69 since Nov 18. Down 22 since the Dec 6 board (was No. 54). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -18599,7 +18591,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     49
+     47
     ],
     [
      "3-point %",
@@ -18703,7 +18695,7 @@
   "fs": null,
   "move": "Added in the Dec 30 update.",
   "ret": false,
-  "early": "ESPN through Dec 30: 14.6 pts, 7.1 reb, 1.1 ast, 1.4 blk, 65.7 FG%, 27.3% from three (3-11), 69.7 TS% (14 GP, 25.0 min).",
+  "early": "ESPN through Dec 31: 14.6 pts, 7.1 reb, 1.1 ast, 1.4 blk, 65.7 FG%, 27.3% from three (3-11), 69.7 TS% (14 GP, 25.0 min).",
   "sl": {
    "g": 14,
    "pts": 14.6,
@@ -18759,16 +18751,16 @@
      78
     ],
     [
+     "Steals (per 36)",
+     75
+    ],
+    [
      "Turnovers (per 36)",
      75
     ],
     [
-     "Steals (per 36)",
-     73
-    ],
-    [
      "Free throw %",
-     28
+     30
     ],
     [
      "Assist to turnover",
@@ -18818,7 +18810,7 @@
     ],
     [
      "Free throw %",
-     28
+     30
     ]
    ],
    "small": false
@@ -18859,7 +18851,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 10.1 pts, 4.5 reb, 0.5 ast, 1.9 blk, 55.6 FG%, 33.3% from three (11-33), 65.7 TS% (14 GP, 19.0 min).",
+  "early": "ESPN through Dec 31: 10.1 pts, 4.5 reb, 0.5 ast, 1.9 blk, 55.6 FG%, 33.3% from three (11-33), 65.7 TS% (14 GP, 19.0 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -18924,7 +18916,7 @@
     ],
     [
      "Steals (per 36)",
-     56
+     54
     ],
     [
      "Getting to the line (FTA rate)",
@@ -19019,7 +19011,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.6 pts, 3.9 reb, 4.8 ast, 0.1 blk, 55.6 FG%, 44.6% from three (25-56), 70.5 TS% (16 GP, 29.7 min).",
+  "early": "ESPN through Dec 31: 15.6 pts, 3.9 reb, 4.8 ast, 0.1 blk, 55.6 FG%, 44.6% from three (25-56), 70.5 TS% (16 GP, 29.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 16,
@@ -19080,7 +19072,7 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "Free throw %",
@@ -19173,7 +19165,7 @@
   "ws": "",
   "prev_rank": 48,
   "fs": null,
-  "early": "ESPN through Dec 30: 5.9 pts, 2.1 reb, 0.8 ast, 0.4 blk, 50.8 FG%, 16.7% from three (3-18), 57.3 TS% (14 GP, 12.9 min).",
+  "early": "ESPN through Dec 31: 5.9 pts, 2.1 reb, 0.8 ast, 0.4 blk, 50.8 FG%, 16.7% from three (3-18), 57.3 TS% (14 GP, 12.9 min).",
   "move": "Down 79 since Nov 18. Down 35 since the Dec 6 board (was No. 48). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -19218,11 +19210,11 @@
     ],
     [
      "Turnovers (per 36)",
-     69
+     68
     ],
     [
      "Assist to turnover",
-     59
+     58
     ],
     [
      "Getting to the line (FTA rate)",
@@ -19250,7 +19242,7 @@
     ],
     [
      "Rebounding (per 36)",
-     22
+     24
     ],
     [
      "Steals (per 36)",
@@ -19280,7 +19272,7 @@
     ],
     [
      "Rebounding (per 36)",
-     22
+     24
     ]
    ],
    "small": true
@@ -19365,17 +19357,17 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.2 pts, 3.1 reb, 1.3 ast, 0.3 blk, 47.5 FG%, 37.9% from three (25-66), 64.4 TS% (13 GP, 30.2 min).",
+  "early": "ESPN through Dec 31: 11.4 pts, 3.4 reb, 1.4 ast, 0.3 blk, 47.3 FG%, 36.1% from three (26-72), 63.6 TS% (14 GP, 30.6 min).",
   "sl": {
-   "g": 13,
-   "pts": 11.2,
-   "reb": 3.1,
-   "ast": 1.3,
+   "g": 14,
+   "pts": 11.4,
+   "reb": 3.4,
+   "ast": 1.4,
    "blk": 0.3,
    "stl": 0.8,
-   "fg": 47.5,
-   "ft": 89.3,
-   "tp": 37.9,
+   "fg": 47.3,
+   "ft": 85.3,
+   "tp": 36.1,
    "lg": "NCAA"
   },
   "sv": null,
@@ -19397,24 +19389,24 @@
   "rank": 129,
   "tier": "F",
   "adv": {
-   "g": 13,
-   "mp": 30.2,
-   "gsc": 8.8,
-   "tov": 1.0,
-   "ts": 64.4,
-   "efg": 59.9,
-   "tpar": 65.3,
-   "ftr": 27.7,
-   "ato": 1.31,
-   "tpa": 66,
-   "tpm": 25,
-   "fta": 28,
+   "g": 14,
+   "mp": 30.6,
+   "gsc": 9.0,
+   "tov": 0.9,
+   "ts": 63.6,
+   "efg": 59.1,
+   "tpar": 65.5,
+   "ftr": 30.9,
+   "ato": 1.46,
+   "tpa": 72,
+   "tpm": 26,
+   "fta": 34,
    "p36pts": 13.4,
-   "p36reb": 3.7,
+   "p36reb": 4.0,
    "p36ast": 1.6,
    "p36stl": 0.9,
-   "p36blk": 0.4,
-   "p36to": 1.2
+   "p36blk": 0.3,
+   "p36to": 1.1
   },
   "sw": {
    "all": [
@@ -19424,7 +19416,7 @@
     ],
     [
      "Free throw %",
-     96
+     95
     ],
     [
      "3-point volume (3PA rate)",
@@ -19435,20 +19427,16 @@
      71
     ],
     [
-     "3-point %",
-     63
+     "Assist to turnover",
+     61
     ],
     [
-     "Assist to turnover",
-     54
+     "3-point %",
+     55
     ],
     [
      "Getting to the line (FTA rate)",
-     25
-    ],
-    [
-     "Blocks (per 36)",
-     22
+     29
     ],
     [
      "Scoring (pts per 36)",
@@ -19460,6 +19448,10 @@
     ],
     [
      "Steals (per 36)",
+     14
+    ],
+    [
+     "Blocks (per 36)",
      14
     ],
     [
@@ -19476,7 +19468,7 @@
     ],
     [
      "Free throw %",
-     96
+     95
     ],
     [
      "3-point volume (3PA rate)",
@@ -19493,16 +19485,16 @@
      0
     ],
     [
+     "Blocks (per 36)",
+     14
+    ],
+    [
      "Steals (per 36)",
      14
     ],
     [
      "Passing (ast per 36)",
      15
-    ],
-    [
-     "Scoring (pts per 36)",
-     19
     ]
    ],
    "small": false
@@ -19546,7 +19538,7 @@
   "ret": false,
   "rank": 130,
   "tier": "F",
-  "early": "ESPN through Dec 30: 17.2 pts, 3.4 reb, 2.5 ast, 0.1 blk, 50.6 FG%, 43.9% from three (50-114), 66.4 TS% (14 GP, 31.6 min).",
+  "early": "ESPN through Dec 31: 17.2 pts, 3.4 reb, 2.5 ast, 0.1 blk, 50.6 FG%, 43.9% from three (50-114), 66.4 TS% (14 GP, 31.6 min).",
   "sl": {
    "g": 14,
    "pts": 17.2,
@@ -19706,7 +19698,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.8 pts, 4.5 reb, 3.8 ast, 0.3 blk, 51.6 FG%, 34.8% from three (16-46), 62.9 TS% (15 GP, 26.9 min).",
+  "early": "ESPN through Dec 31: 11.8 pts, 4.5 reb, 3.8 ast, 0.3 blk, 51.6 FG%, 34.8% from three (16-46), 62.9 TS% (15 GP, 26.9 min).",
   "move": "New on the board since the Dec 6 board. Up 55 in the Dec 23 update.",
   "sl": {
    "g": 15,
@@ -19755,11 +19747,11 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "True shooting %",
-     71
+     73
     ],
     [
      "Assist to turnover",
@@ -19767,7 +19759,7 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     63
     ],
     [
      "Passing (ast per 36)",
@@ -19787,7 +19779,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     33
+     31
     ],
     [
      "Scoring (pts per 36)",
@@ -19807,11 +19799,11 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "True shooting %",
-     71
+     73
     ]
    ],
    "weak": [
@@ -19861,7 +19853,7 @@
   "ws": "7'0\"",
   "prev_rank": 65,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.3 pts, 3.9 reb, 1.8 ast, 0.6 blk, 45.5 FG%, 26.1% from three (12-46), 58.4 TS% (14 GP, 25.8 min).",
+  "early": "ESPN through Dec 31: 9.3 pts, 3.9 reb, 1.8 ast, 0.6 blk, 45.5 FG%, 26.1% from three (12-46), 58.4 TS% (14 GP, 25.8 min).",
   "move": "Down 67 since Nov 18. Down 21 since the Dec 6 board (was No. 65). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -19924,7 +19916,7 @@
     ],
     [
      "Passing (ast per 36)",
-     44
+     42
     ],
     [
      "True shooting %",
@@ -19939,12 +19931,12 @@
      34
     ],
     [
-     "3-point %",
-     16
-    ],
-    [
      "Scoring (pts per 36)",
      15
+    ],
+    [
+     "3-point %",
+     14
     ],
     [
      "Rebounding (per 36)",
@@ -19969,12 +19961,12 @@
      10
     ],
     [
-     "Scoring (pts per 36)",
-     15
+     "3-point %",
+     14
     ],
     [
-     "3-point %",
-     16
+     "Scoring (pts per 36)",
+     15
     ]
    ],
    "small": false
@@ -20016,7 +20008,7 @@
   "ws": "6'9\"",
   "prev_rank": 90,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.0 pts, 3.5 reb, 3.8 ast, 0.2 blk, 40.6 FG%, 20.0% from three (2-10), 46.6 TS% (4 GP, 23.8 min).",
+  "early": "ESPN through Dec 31: 9.0 pts, 3.5 reb, 3.8 ast, 0.2 blk, 40.6 FG%, 20.0% from three (2-10), 46.6 TS% (4 GP, 23.8 min).",
   "move": "Down 43 since Nov 18. Down 34 since the Dec 6 board (was No. 90). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 4,
@@ -20079,7 +20071,7 @@
     ],
     [
      "Blocks (per 36)",
-     22
+     24
     ],
     [
      "Scoring (pts per 36)",
@@ -20166,7 +20158,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.9 pts, 2.4 reb, 5.9 ast, 0.1 blk, 46.4 FG%, 40.9% from three (9-22), 57.2 TS% (14 GP, 31.4 min).",
+  "early": "ESPN through Dec 31: 14.9 pts, 2.4 reb, 5.9 ast, 0.1 blk, 46.4 FG%, 40.9% from three (9-22), 57.2 TS% (14 GP, 31.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -20223,11 +20215,11 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "Free throw %",
-     64
+     66
     ],
     [
      "Scoring (pts per 36)",
@@ -20322,7 +20314,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 17.2 pts, 7.3 reb, 0.5 ast, 0.9 blk, 63.3 FG%, 0.0% from three (0-1), 68.9 TS% (14 GP, 28.4 min).",
+  "early": "ESPN through Dec 31: 17.2 pts, 7.3 reb, 0.5 ast, 0.9 blk, 63.3 FG%, 0.0% from three (0-1), 68.9 TS% (14 GP, 28.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -20375,15 +20367,15 @@
     ],
     [
      "Free throw %",
-     57
+     55
     ],
     [
      "Rebounding (per 36)",
-     43
+     44
     ],
     [
      "Turnovers (per 36)",
-     41
+     43
     ],
     [
      "Blocks (per 36)",
@@ -20479,7 +20471,7 @@
   "src": [
    "https://www.espn.com/mens-college-basketball/team/stats/_/id/2390"
   ],
-  "early": "ESPN through Dec 30: 8.7 pts, 5.5 reb, 0.7 ast, 2.1 blk, 69.7 FG%, no threes attempted, 72.3 TS% (15 GP, 20.3 min).",
+  "early": "ESPN through Dec 31: 8.7 pts, 5.5 reb, 0.7 ast, 2.1 blk, 69.7 FG%, no threes attempted, 72.3 TS% (15 GP, 20.3 min).",
   "sl": {
    "g": 15,
    "pts": 8.7,
@@ -20528,11 +20520,11 @@
     ],
     [
      "True shooting %",
-     86
+     87
     ],
     [
      "Steals (per 36)",
-     67
+     65
     ],
     [
      "Rebounding (per 36)",
@@ -20556,7 +20548,7 @@
     ],
     [
      "Passing (ast per 36)",
-     16
+     14
     ],
     [
      "3-point volume (3PA rate)",
@@ -20576,7 +20568,7 @@
     ],
     [
      "True shooting %",
-     86
+     87
     ]
    ],
    "weak": [
@@ -20586,7 +20578,7 @@
     ],
     [
      "Passing (ast per 36)",
-     16
+     14
     ],
     [
      "Assist to turnover",
@@ -20633,7 +20625,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 20.2 pts, 6.4 reb, 2.7 ast, 0.5 blk, 49.8 FG%, 35.7% from three (25-70), 61.7 TS% (15 GP, 31.0 min). 40 points on 12-20 shooting against Alabama on Dec 12.",
+  "early": "ESPN through Dec 31: 20.2 pts, 6.4 reb, 2.7 ast, 0.5 blk, 49.8 FG%, 35.7% from three (25-70), 61.7 TS% (15 GP, 31.0 min). 40 points on 12-20 shooting against Alabama on Dec 12.",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -20698,14 +20690,14 @@
     ],
     [
      "Rebounding (per 36)",
-     49
-    ],
-    [
-     "Assist to turnover",
-     49
+     47
     ],
     [
      "3-point volume (3PA rate)",
+     47
+    ],
+    [
+     "Assist to turnover",
      47
     ],
     [
@@ -20781,7 +20773,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.7 pts, 7.3 reb, 3.1 ast, 0.4 blk, 45.1 FG%, 33.3% from three (16-48), 58.2 TS% (14 GP, 27.0 min).",
+  "early": "ESPN through Dec 31: 11.7 pts, 7.3 reb, 3.1 ast, 0.4 blk, 45.1 FG%, 33.3% from three (16-48), 58.2 TS% (14 GP, 27.0 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -20940,7 +20932,7 @@
   "ret": true,
   "rank": 139,
   "tier": "F",
-  "early": "ESPN through Dec 30: 13.8 pts, 6.3 reb, 1.3 ast, 2.5 blk, 47.6 FG%, 25.0% from three (2-8), 53.7 TS% (11 GP, 32.1 min).",
+  "early": "ESPN through Dec 31: 13.8 pts, 6.3 reb, 1.3 ast, 2.5 blk, 47.6 FG%, 25.0% from three (2-8), 53.7 TS% (11 GP, 32.1 min).",
   "sl": {
    "g": 11,
    "pts": 13.8,
@@ -20984,11 +20976,11 @@
      87
     ],
     [
-     "Blocks (per 36)",
-     81
+     "Steals (per 36)",
+     79
     ],
     [
-     "Steals (per 36)",
+     "Blocks (per 36)",
      79
     ],
     [
@@ -21032,11 +21024,11 @@
      87
     ],
     [
-     "Blocks (per 36)",
-     81
+     "Steals (per 36)",
+     79
     ],
     [
-     "Steals (per 36)",
+     "Blocks (per 36)",
      79
     ]
    ],
@@ -21077,7 +21069,7 @@
   "note": "6-9 freshman at Pittsburgh. A scoring forward who rebounds but rarely passes.",
   "swing": "Efficiency.",
   "boom": "Bobby Portis",
-  "proj": "JT Thor",
+  "proj": "Taylor Hendricks",
   "bust": "Julian Reese",
   "stats": "Freshman. Stats above are his 2026-27 season.",
   "outlets": 1,
@@ -21096,7 +21088,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.9 pts, 6.7 reb, 0.2 ast, 0.9 blk, 44.9 FG%, 31.4% from three (16-51), 56.5 TS% (14 GP, 29.8 min).",
+  "early": "ESPN through Dec 31: 12.9 pts, 6.7 reb, 0.2 ast, 0.9 blk, 44.9 FG%, 31.4% from three (16-51), 56.5 TS% (14 GP, 29.8 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -21145,7 +21137,7 @@
     ],
     [
      "Free throw %",
-     78
+     80
     ],
     [
      "3-point volume (3PA rate)",
@@ -21197,7 +21189,7 @@
     ],
     [
      "Free throw %",
-     78
+     80
     ],
     [
      "3-point volume (3PA rate)",
@@ -21261,7 +21253,7 @@
   "ws": "7'2\"",
   "prev_rank": 63,
   "fs": null,
-  "early": "ESPN through Dec 30: 13.5 pts, 8.5 reb, 1.7 ast, 1.6 blk, 62.4 FG%, 0.0% from three (0-2), 64.5 TS% (14 GP, 29.6 min).",
+  "early": "ESPN through Dec 31: 13.5 pts, 8.5 reb, 1.7 ast, 1.6 blk, 62.4 FG%, 0.0% from three (0-2), 64.5 TS% (14 GP, 29.6 min).",
   "move": "Down 78 since Nov 18. Down 31 since the Dec 6 board (was No. 63). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -21307,7 +21299,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     68
+     67
     ],
     [
      "Rebounding (per 36)",
@@ -21326,15 +21318,15 @@
      52
     ],
     [
+     "Turnovers (per 36)",
+     44
+    ],
+    [
      "Scoring (pts per 36)",
      43
     ],
     [
      "Assist to turnover",
-     43
-    ],
-    [
-     "Turnovers (per 36)",
      43
     ],
     [
@@ -21399,7 +21391,7 @@
   "outlets": 2,
   "consensus": 58.0,
   "delta": -66.0,
-  "early": "ESPN through Dec 30: 6.8 pts, 4.6 reb, 2.6 ast, 0.2 blk, 45.6 FG%, 40.4% from three (21-52), 61.8 TS% (14 GP, 25.6 min).",
+  "early": "ESPN through Dec 31: 6.8 pts, 4.6 reb, 2.6 ast, 0.2 blk, 45.6 FG%, 40.4% from three (21-52), 61.8 TS% (14 GP, 25.6 min).",
   "move": "Down 69 since Nov 18. Down 23 since the Dec 6 board (was No. 73). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -21459,11 +21451,11 @@
      40
     ],
     [
-     "Getting to the line (FTA rate)",
+     "Steals (per 36)",
      17
     ],
     [
-     "Steals (per 36)",
+     "Getting to the line (FTA rate)",
      16
     ],
     [
@@ -21559,7 +21551,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.6 pts, 4.4 reb, 4.8 ast, 0.1 blk, 44.0 FG%, 34.7% from three (26-75), 53.9 TS% (13 GP, 27.9 min).",
+  "early": "ESPN through Dec 31: 15.6 pts, 4.4 reb, 4.8 ast, 0.1 blk, 44.0 FG%, 34.7% from three (26-75), 53.9 TS% (13 GP, 27.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
@@ -21609,19 +21601,19 @@
     ],
     [
      "Rebounding (per 36)",
-     74
+     73
     ],
     [
      "Scoring (pts per 36)",
      69
     ],
     [
-     "Turnovers (per 36)",
+     "3-point volume (3PA rate)",
      63
     ],
     [
-     "3-point volume (3PA rate)",
-     61
+     "Turnovers (per 36)",
+     63
     ],
     [
      "Steals (per 36)",
@@ -21633,7 +21625,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     20
+     19
     ],
     [
      "Blocks (per 36)",
@@ -21661,7 +21653,7 @@
     ],
     [
      "Rebounding (per 36)",
-     74
+     73
     ]
    ],
    "weak": [
@@ -21679,7 +21671,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     20
+     19
     ]
    ],
    "small": false
@@ -21725,7 +21717,7 @@
   "fs": null,
   "move": "Added in the Dec 30 update.",
   "ret": false,
-  "early": "ESPN through Dec 30: 11.5 pts, 2.0 reb, 1.3 ast, 0.1 blk, 42.5 FG%, 43.7% from three (45-103), 63.4 TS% (14 GP, 23.1 min).",
+  "early": "ESPN through Dec 31: 11.5 pts, 2.0 reb, 1.3 ast, 0.1 blk, 42.5 FG%, 43.7% from three (45-103), 63.4 TS% (14 GP, 23.1 min).",
   "sl": {
    "g": 14,
    "pts": 11.5,
@@ -21774,11 +21766,11 @@
     ],
     [
      "Free throw %",
-     85
+     84
     ],
     [
      "True shooting %",
-     79
+     80
     ],
     [
      "Scoring (pts per 36)",
@@ -21826,7 +21818,7 @@
     ],
     [
      "Free throw %",
-     85
+     84
     ]
    ],
    "weak": [
@@ -21885,7 +21877,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 10.1 pts, 5.5 reb, 7.0 ast, 0.4 blk, 55.1 FG%, 15.4% from three (4-26), 59.9 TS% (15 GP, 33.4 min).",
+  "early": "ESPN through Dec 31: 10.1 pts, 5.5 reb, 7.0 ast, 0.4 blk, 55.1 FG%, 15.4% from three (4-26), 59.9 TS% (15 GP, 33.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -21933,12 +21925,12 @@
      91
     ],
     [
-     "Rebounding (per 36)",
+     "Turnovers (per 36)",
      79
     ],
     [
-     "Turnovers (per 36)",
-     79
+     "Rebounding (per 36)",
+     77
     ],
     [
      "Steals (per 36)",
@@ -21950,11 +21942,11 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     63
     ],
     [
      "True shooting %",
-     54
+     56
     ],
     [
      "3-point volume (3PA rate)",
@@ -21985,12 +21977,12 @@
      91
     ],
     [
-     "Rebounding (per 36)",
+     "Turnovers (per 36)",
      79
     ],
     [
-     "Turnovers (per 36)",
-     79
+     "Rebounding (per 36)",
+     77
     ]
    ],
    "weak": [
@@ -22032,7 +22024,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.5 pts, 3.9 reb, 2.3 ast, 0.6 blk, 44.1 FG%, 37.8% from three (14-37), 57.9 TS% (15 GP, 25.9 min).",
+  "early": "ESPN through Dec 31: 9.5 pts, 3.9 reb, 2.3 ast, 0.6 blk, 44.1 FG%, 37.8% from three (14-37), 57.9 TS% (15 GP, 25.9 min).",
   "sl": {
    "g": 15,
    "pts": 9.5,
@@ -22096,7 +22088,7 @@
     ],
     [
      "Rebounding (per 36)",
-     70
+     69
     ],
     [
      "Steals (per 36)",
@@ -22104,7 +22096,7 @@
     ],
     [
      "3-point %",
-     56
+     57
     ],
     [
      "Free throw %",
@@ -22145,10 +22137,6 @@
     [
      "Getting to the line (FTA rate)",
      80
-    ],
-    [
-     "Rebounding (per 36)",
-     70
     ]
    ],
    "weak": [
@@ -22206,7 +22194,7 @@
   "ret": true,
   "rank": 147,
   "tier": "F",
-  "early": "ESPN through Dec 30: 10.2 pts, 4.6 reb, 1.7 ast, 0.1 blk, 35.9 FG%, 26.9% from three (18-67), 55.4 TS% (14 GP, 20.4 min).",
+  "early": "ESPN through Dec 31: 10.2 pts, 4.6 reb, 1.7 ast, 0.1 blk, 35.9 FG%, 26.9% from three (18-67), 55.4 TS% (14 GP, 20.4 min).",
   "sl": {
    "g": 14,
    "pts": 10.2,
@@ -22243,7 +22231,7 @@
    "all": [
     [
      "Free throw %",
-     95
+     96
     ],
     [
      "3-point volume (3PA rate)",
@@ -22271,7 +22259,7 @@
     ],
     [
      "True shooting %",
-     27
+     25
     ],
     [
      "Assist to turnover",
@@ -22295,7 +22283,7 @@
    "str": [
     [
      "Free throw %",
-     95
+     96
     ],
     [
      "3-point volume (3PA rate)",
@@ -22473,7 +22461,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.7 pts, 7.1 reb, 2.5 ast, 1.1 blk, 61.3 FG%, 26.7% from three (4-15), 63.3 TS% (14 GP, 25.0 min).",
+  "early": "ESPN through Dec 31: 11.7 pts, 7.1 reb, 2.5 ast, 1.1 blk, 61.3 FG%, 26.7% from three (4-15), 63.3 TS% (14 GP, 25.0 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -22526,11 +22514,11 @@
     ],
     [
      "Assist to turnover",
-     51
+     52
     ],
     [
      "True shooting %",
-     46
+     48
     ],
     [
      "Scoring (pts per 36)",
@@ -22629,7 +22617,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 16.4 pts, 6.0 reb, 1.8 ast, 0.8 blk, 60.4 FG%, 33.3% from three (6-18), 64.1 TS% (14 GP, 29.4 min).",
+  "early": "ESPN through Dec 31: 16.4 pts, 6.0 reb, 1.8 ast, 0.8 blk, 60.4 FG%, 33.3% from three (6-18), 64.1 TS% (14 GP, 29.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -22670,11 +22658,11 @@
    "all": [
     [
      "Steals (per 36)",
-     73
+     75
     ],
     [
      "True shooting %",
-     69
+     73
     ],
     [
      "Scoring (pts per 36)",
@@ -22682,7 +22670,7 @@
     ],
     [
      "Blocks (per 36)",
-     66
+     68
     ],
     [
      "Getting to the line (FTA rate)",
@@ -22690,7 +22678,7 @@
     ],
     [
      "Rebounding (per 36)",
-     49
+     47
     ],
     [
      "3-point %",
@@ -22722,6 +22710,10 @@
    "str": [
     [
      "Steals (per 36)",
+     75
+    ],
+    [
+     "True shooting %",
      73
     ]
    ],
@@ -22781,7 +22773,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.4 pts, 4.2 reb, 4.6 ast, 0.1 blk, 44.3 FG%, 25.9% from three (14-54), 54.9 TS% (12 GP, 34.3 min).",
+  "early": "ESPN through Dec 31: 12.4 pts, 4.2 reb, 4.6 ast, 0.1 blk, 44.3 FG%, 25.9% from three (14-54), 54.9 TS% (12 GP, 34.3 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 12,
@@ -22827,7 +22819,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     66
+     67
     ],
     [
      "Getting to the line (FTA rate)",
@@ -22934,7 +22926,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 20.1 pts, 2.7 reb, 5.3 ast, 0.1 blk, 46.9 FG%, 26.9% from three (14-52), 55.1 TS% (10 GP, 30.0 min).",
+  "early": "ESPN through Dec 31: 20.1 pts, 2.7 reb, 5.3 ast, 0.1 blk, 46.9 FG%, 26.9% from three (14-52), 55.1 TS% (10 GP, 30.0 min).",
   "move": "New on the board since the Dec 6 board. Up 23 in the Dec 23 update.",
   "sl": {
    "g": 10,
@@ -22991,7 +22983,7 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "Free throw %",
@@ -22999,7 +22991,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     26
+     24
     ],
     [
      "True shooting %",
@@ -23101,7 +23093,7 @@
   "ret": true,
   "rank": 154,
   "tier": "F",
-  "early": "ESPN through Dec 30: 8.4 pts, 5.6 reb, 0.4 ast, 1.1 blk, 64.0 FG%, 33.3% from three (1-3), 67.0 TS% (14 GP, 19.1 min).",
+  "early": "ESPN through Dec 31: 8.4 pts, 5.6 reb, 0.4 ast, 1.1 blk, 64.0 FG%, 33.3% from three (1-3), 67.0 TS% (14 GP, 19.1 min).",
   "sl": {
    "g": 14,
    "pts": 8.4,
@@ -23154,7 +23146,7 @@
     ],
     [
      "Free throw %",
-     60
+     58
     ],
     [
      "Blocks (per 36)",
@@ -23247,18 +23239,18 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.8 pts, 6.0 reb, 2.6 ast, 1.6 blk, 50.6 FG%, 26.4% from three (14-53), 57.2 TS% (14 GP, 29.7 min).",
+  "early": "ESPN through Dec 31: 14.5 pts, 6.2 reb, 2.9 ast, 1.5 blk, 50.0 FG%, 28.1% from three (16-57), 56.8 TS% (15 GP, 30.0 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
-   "g": 14,
-   "pts": 14.8,
-   "reb": 6.0,
-   "ast": 2.6,
-   "blk": 1.6,
-   "stl": 2.5,
-   "fg": 50.6,
-   "ft": 67.4,
-   "tp": 26.4,
+   "g": 15,
+   "pts": 14.5,
+   "reb": 6.2,
+   "ast": 2.9,
+   "blk": 1.5,
+   "stl": 2.3,
+   "fg": 50.0,
+   "ft": 64.6,
+   "tp": 28.1,
    "lg": "NCAA"
   },
   "sv": null,
@@ -23266,24 +23258,24 @@
   "ret": false,
   "inj": null,
   "adv": {
-   "g": 14,
-   "mp": 29.7,
-   "gsc": 14.2,
-   "tov": 1.4,
-   "ts": 57.2,
-   "efg": 54.9,
-   "tpar": 32.7,
-   "ftr": 26.5,
-   "ato": 1.8,
-   "tpa": 53,
-   "tpm": 14,
-   "fta": 43,
-   "p36pts": 17.9,
-   "p36reb": 7.3,
-   "p36ast": 3.1,
-   "p36stl": 3.0,
-   "p36blk": 1.9,
-   "p36to": 1.7
+   "g": 15,
+   "mp": 30.0,
+   "gsc": 13.9,
+   "tov": 1.5,
+   "ts": 56.8,
+   "efg": 54.7,
+   "tpar": 33.5,
+   "ftr": 28.2,
+   "ato": 1.95,
+   "tpa": 57,
+   "tpm": 16,
+   "fta": 48,
+   "p36pts": 17.4,
+   "p36reb": 7.4,
+   "p36ast": 3.4,
+   "p36stl": 2.8,
+   "p36blk": 1.8,
+   "p36to": 1.8
   },
   "sw": {
    "all": [
@@ -23297,43 +23289,43 @@
     ],
     [
      "Assist to turnover",
-     78
+     85
     ],
     [
      "Passing (ast per 36)",
-     68
+     80
     ],
     [
      "Turnovers (per 36)",
-     58
+     53
     ],
     [
      "Scoring (pts per 36)",
-     54
+     51
     ],
     [
      "Rebounding (per 36)",
-     42
+     47
     ],
     [
      "3-point volume (3PA rate)",
-     41
+     44
     ],
     [
      "True shooting %",
-     34
-    ],
-    [
-     "Free throw %",
-     30
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     20
+     32
     ],
     [
      "3-point %",
-     18
+     24
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     24
+    ],
+    [
+     "Free throw %",
+     23
     ]
    ],
    "grp": "wings",
@@ -23349,21 +23341,25 @@
     ],
     [
      "Assist to turnover",
-     78
+     85
+    ],
+    [
+     "Passing (ast per 36)",
+     80
     ]
    ],
    "weak": [
     [
-     "3-point %",
-     18
+     "Free throw %",
+     23
     ],
     [
      "Getting to the line (FTA rate)",
-     20
+     24
     ],
     [
-     "Free throw %",
-     30
+     "3-point %",
+     24
     ]
    ],
    "small": false
@@ -23407,7 +23403,7 @@
   "ret": false,
   "rank": 156,
   "tier": "F",
-  "early": "ESPN through Dec 30: 13.3 pts, 5.8 reb, 2.0 ast, 0.1 blk, 72.6 FG%, 22.2% from three (2-9), 72.4 TS% (15 GP, 22.1 min).",
+  "early": "ESPN through Dec 31: 13.3 pts, 5.8 reb, 2.0 ast, 0.1 blk, 72.6 FG%, 22.2% from three (2-9), 72.4 TS% (15 GP, 22.1 min).",
   "sl": {
    "g": 15,
    "pts": 13.3,
@@ -23461,11 +23457,11 @@
     ],
     [
      "Assist to turnover",
-     81
+     80
     ],
     [
      "Passing (ast per 36)",
-     76
+     75
     ],
     [
      "Getting to the line (FTA rate)",
@@ -23477,7 +23473,7 @@
     ],
     [
      "Free throw %",
-     12
+     14
     ],
     [
      "3-point volume (3PA rate)",
@@ -23519,7 +23515,7 @@
     ],
     [
      "Free throw %",
-     12
+     14
     ]
    ],
    "small": false
@@ -23560,7 +23556,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 17.9 pts, 6.3 reb, 2.2 ast, 0.7 blk, 45.1 FG%, 26.7% from three (16-60), 58.6 TS% (15 GP, 32.9 min).",
+  "early": "ESPN through Dec 31: 17.9 pts, 6.3 reb, 2.2 ast, 0.7 blk, 45.1 FG%, 26.7% from three (16-60), 58.6 TS% (15 GP, 32.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -23633,7 +23629,7 @@
     ],
     [
      "Turnovers (per 36)",
-     26
+     27
     ],
     [
      "Passing (ast per 36)",
@@ -23679,7 +23675,7 @@
     ],
     [
      "Turnovers (per 36)",
-     26
+     27
     ]
    ],
    "small": false
@@ -23720,7 +23716,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.0 pts, 7.7 reb, 2.1 ast, 1.5 blk, 54.3 FG%, 26.1% from three (6-23), 60.6 TS% (14 GP, 24.1 min).",
+  "early": "ESPN through Dec 31: 14.0 pts, 7.7 reb, 2.1 ast, 1.5 blk, 54.3 FG%, 26.1% from three (6-23), 60.6 TS% (14 GP, 24.1 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -23781,7 +23777,7 @@
     ],
     [
      "Blocks (per 36)",
-     62
+     60
     ],
     [
      "3-point volume (3PA rate)",
@@ -23789,7 +23785,7 @@
     ],
     [
      "Assist to turnover",
-     49
+     51
     ],
     [
      "Free throw %",
@@ -23931,7 +23927,7 @@
   "ws": "",
   "prev_rank": 88,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.4 pts, 4.1 reb, 4.4 ast, 0.0 blk, 50.0 FG%, 36.4% from three (8-22), 60.0 TS% (14 GP, 24.9 min).",
+  "early": "ESPN through Dec 31: 9.4 pts, 4.1 reb, 4.4 ast, 0.0 blk, 50.0 FG%, 36.4% from three (8-22), 60.0 TS% (14 GP, 24.9 min).",
   "move": "Down 72 since Nov 18. Down 20 since the Dec 6 board (was No. 88). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -23973,7 +23969,7 @@
    "all": [
     [
      "Free throw %",
-     85
+     84
     ],
     [
      "Passing (ast per 36)",
@@ -23981,7 +23977,7 @@
     ],
     [
      "Rebounding (per 36)",
-     79
+     77
     ],
     [
      "Assist to turnover",
@@ -23989,11 +23985,11 @@
     ],
     [
      "True shooting %",
-     56
+     57
     ],
     [
      "3-point %",
-     46
+     47
     ],
     [
      "Steals (per 36)",
@@ -24025,7 +24021,7 @@
    "str": [
     [
      "Free throw %",
-     85
+     84
     ],
     [
      "Passing (ast per 36)",
@@ -24033,7 +24029,7 @@
     ],
     [
      "Rebounding (per 36)",
-     79
+     77
     ],
     [
      "Assist to turnover",
@@ -24095,7 +24091,7 @@
   "ret": true,
   "rank": 161,
   "tier": "F",
-  "early": "ESPN through Dec 30: 14.2 pts, 4.5 reb, 2.8 ast, 0.1 blk, 45.7 FG%, 43.8% from three (32-73), 61.0 TS% (13 GP, 30.6 min).",
+  "early": "ESPN through Dec 31: 14.2 pts, 4.5 reb, 2.8 ast, 0.1 blk, 45.7 FG%, 43.8% from three (32-73), 61.0 TS% (13 GP, 30.6 min).",
   "sl": {
    "g": 13,
    "pts": 14.2,
@@ -24152,11 +24148,11 @@
     ],
     [
      "Rebounding (per 36)",
-     69
+     67
     ],
     [
      "True shooting %",
-     64
+     66
     ],
     [
      "Scoring (pts per 36)",
@@ -24164,7 +24160,7 @@
     ],
     [
      "Steals (per 36)",
-     29
+     27
     ],
     [
      "Passing (ast per 36)",
@@ -24214,7 +24210,7 @@
     ],
     [
      "Steals (per 36)",
-     29
+     27
     ]
    ],
    "small": false
@@ -24258,7 +24254,7 @@
   "ret": false,
   "rank": 162,
   "tier": "F",
-  "early": "ESPN through Dec 30: 14.7 pts, 2.4 reb, 8.5 ast, 1.0 blk, 41.6 FG%, 26.7% from three (8-30), 49.0 TS% (14 GP, 34.6 min).",
+  "early": "ESPN through Dec 31: 14.7 pts, 2.4 reb, 8.5 ast, 1.0 blk, 41.6 FG%, 26.7% from three (8-30), 49.0 TS% (14 GP, 34.6 min).",
   "sl": {
    "g": 14,
    "pts": 14.7,
@@ -24415,7 +24411,7 @@
   "outlets": 4,
   "consensus": 63.0,
   "delta": -100.0,
-  "early": "ESPN through Dec 30: 16.4 pts, 5.3 reb, 1.5 ast, 0.8 blk, 57.0 FG%, 28.0% from three (14-50), 63.2 TS% (15 GP, 31.6 min).",
+  "early": "ESPN through Dec 31: 16.4 pts, 5.3 reb, 1.5 ast, 0.8 blk, 57.0 FG%, 28.0% from three (14-50), 63.2 TS% (15 GP, 31.6 min).",
   "move": "Down 92 since Nov 18. Down 45 since the Dec 6 board (was No. 71). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 15,
@@ -24457,11 +24453,11 @@
    "all": [
     [
      "Scoring (pts per 36)",
-     71
+     70
     ],
     [
      "Turnovers (per 36)",
-     67
+     68
     ],
     [
      "3-point volume (3PA rate)",
@@ -24469,7 +24465,7 @@
     ],
     [
      "True shooting %",
-     44
+     46
     ],
     [
      "Getting to the line (FTA rate)",
@@ -24509,7 +24505,7 @@
    "str": [
     [
      "Scoring (pts per 36)",
-     71
+     70
     ]
    ],
    "weak": [
@@ -24568,7 +24564,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 7.7 pts, 4.6 reb, 0.9 ast, 2.4 blk, 74.6 FG%, no threes attempted, 73.9 TS% (14 GP, 22.2 min).",
+  "early": "ESPN through Dec 31: 7.7 pts, 4.6 reb, 0.9 ast, 2.4 blk, 74.6 FG%, no threes attempted, 73.9 TS% (14 GP, 22.2 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -24621,11 +24617,11 @@
     ],
     [
      "Steals (per 36)",
-     67
+     65
     ],
     [
      "Assist to turnover",
-     48
+     49
     ],
     [
      "Getting to the line (FTA rate)",
@@ -24722,7 +24718,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.2 pts, 4.1 reb, 3.9 ast, 0.4 blk, 41.8 FG%, 33.8% from three (23-68), 54.5 TS% (14 GP, 32.4 min).",
+  "early": "ESPN through Dec 31: 15.2 pts, 4.1 reb, 3.9 ast, 0.4 blk, 41.8 FG%, 33.8% from three (23-68), 54.5 TS% (14 GP, 32.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -24771,12 +24767,12 @@
      77
     ],
     [
-     "Getting to the line (FTA rate)",
+     "Blocks (per 36)",
      63
     ],
     [
-     "Blocks (per 36)",
-     61
+     "Getting to the line (FTA rate)",
+     63
     ],
     [
      "Assist to turnover",
@@ -24875,7 +24871,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.6 pts, 9.2 reb, 2.2 ast, 0.9 blk, 38.8 FG%, 31.7% from three (26-82), 49.4 TS% (14 GP, 35.5 min).",
+  "early": "ESPN through Dec 31: 12.6 pts, 9.2 reb, 2.2 ast, 0.9 blk, 38.8 FG%, 31.7% from three (26-82), 49.4 TS% (14 GP, 35.5 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -25038,7 +25034,7 @@
   "ret": true,
   "rank": 167,
   "tier": "F",
-  "early": "ESPN through Dec 30: 9.9 pts, 1.4 reb, 2.5 ast, 0.1 blk, 45.1 FG%, 36.5% from three (19-52), 56.7 TS% (14 GP, 24.0 min).",
+  "early": "ESPN through Dec 31: 9.9 pts, 1.4 reb, 2.5 ast, 0.1 blk, 45.1 FG%, 36.5% from three (19-52), 56.7 TS% (14 GP, 24.0 min).",
   "sl": {
    "g": 14,
    "pts": 9.9,
@@ -25075,15 +25071,15 @@
    "all": [
     [
      "Free throw %",
-     67
+     69
     ],
     [
      "3-point volume (3PA rate)",
-     63
+     64
     ],
     [
      "3-point %",
-     49
+     50
     ],
     [
      "Steals (per 36)",
@@ -25181,7 +25177,7 @@
   "ws": "6'10\"",
   "prev_rank": 96,
   "fs": null,
-  "early": "ESPN through Dec 30: 7.5 pts, 4.1 reb, 2.0 ast, 1.3 blk, 32.8 FG%, 25.3% from three (20-79), 45.0 TS% (15 GP, 27.4 min). 4.8 steals a game.",
+  "early": "ESPN through Dec 31: 7.5 pts, 4.1 reb, 2.0 ast, 1.3 blk, 32.8 FG%, 25.3% from three (20-79), 45.0 TS% (15 GP, 27.4 min). 4.8 steals a game.",
   "move": "Down 72 since Nov 18. Down 15 since the Dec 6 board (was No. 96). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 15,
@@ -25250,7 +25246,7 @@
     ],
     [
      "3-point %",
-     14
+     12
     ],
     [
      "Rebounding (per 36)",
@@ -25347,7 +25343,7 @@
   "ws": "",
   "prev_rank": 86,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.6 pts, 4.8 reb, 1.4 ast, 0.2 blk, 39.0 FG%, 29.8% from three (17-57), 49.1 TS% (14 GP, 24.0 min).",
+  "early": "ESPN through Dec 31: 9.6 pts, 4.8 reb, 1.4 ast, 0.2 blk, 39.0 FG%, 29.8% from three (17-57), 49.1 TS% (14 GP, 24.0 min).",
   "move": "Down 83 since Nov 18. Down 27 since the Dec 6 board (was No. 86). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -25394,19 +25390,19 @@
     ],
     [
      "Turnovers (per 36)",
-     51
-    ],
-    [
-     "Assist to turnover",
-     44
+     53
     ],
     [
      "Getting to the line (FTA rate)",
      42
     ],
     [
+     "Assist to turnover",
+     42
+    ],
+    [
      "Rebounding (per 36)",
-     37
+     36
     ],
     [
      "3-point %",
@@ -25430,7 +25426,7 @@
     ],
     [
      "Free throw %",
-     11
+     12
     ],
     [
      "True shooting %",
@@ -25452,7 +25448,7 @@
     ],
     [
      "Free throw %",
-     11
+     12
     ],
     [
      "Blocks (per 36)",
@@ -25504,7 +25500,7 @@
   "ret": true,
   "rank": 170,
   "tier": "F",
-  "early": "ESPN through Dec 30: 12.1 pts, 4.1 reb, 1.1 ast, 0.6 blk, 59.6 FG%, 35.3% from three (6-17), 71.5 TS% (8 GP, 22.9 min).",
+  "early": "ESPN through Dec 31: 12.1 pts, 4.1 reb, 1.1 ast, 0.6 blk, 59.6 FG%, 35.3% from three (6-17), 71.5 TS% (8 GP, 22.9 min).",
   "sl": {
    "g": 8,
    "pts": 12.1,
@@ -25561,18 +25557,18 @@
     ],
     [
      "Blocks (per 36)",
-     66
+     68
     ],
     [
      "Scoring (pts per 36)",
-     63
-    ],
-    [
-     "Assist to turnover",
-     53
+     64
     ],
     [
      "3-point %",
+     51
+    ],
+    [
+     "Assist to turnover",
      51
     ],
     [
@@ -25656,7 +25652,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.7 pts, 4.3 reb, 3.8 ast, 0.3 blk, 41.3 FG%, 25.7% from three (9-35), 55.9 TS% (11 GP, 26.4 min).",
+  "early": "ESPN through Dec 31: 11.7 pts, 4.3 reb, 3.8 ast, 0.3 blk, 41.3 FG%, 25.7% from three (9-35), 55.9 TS% (11 GP, 26.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 11,
@@ -25701,7 +25697,7 @@
     ],
     [
      "Rebounding (per 36)",
-     76
+     74
     ],
     [
      "Steals (per 36)",
@@ -25709,7 +25705,7 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     63
     ],
     [
      "Passing (ast per 36)",
@@ -25721,7 +25717,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     41
+     43
     ],
     [
      "Assist to turnover",
@@ -25753,7 +25749,7 @@
     ],
     [
      "Rebounding (per 36)",
-     76
+     74
     ]
    ],
    "weak": [
@@ -25811,7 +25807,7 @@
   "ret": true,
   "rank": 172,
   "tier": "F",
-  "early": "ESPN through Dec 30: 5.9 pts, 4.1 reb, 0.6 ast, 0.4 blk, 39.6 FG%, 21.4% from three (3-14), 55.6 TS% (14 GP, 16.8 min).",
+  "early": "ESPN through Dec 31: 5.9 pts, 4.1 reb, 0.6 ast, 0.4 blk, 39.6 FG%, 21.4% from three (3-14), 55.6 TS% (14 GP, 16.8 min).",
   "sl": {
    "g": 14,
    "pts": 5.9,
@@ -25852,7 +25848,7 @@
     ],
     [
      "Turnovers (per 36)",
-     98
+     95
     ],
     [
      "Rebounding (per 36)",
@@ -25872,7 +25868,7 @@
     ],
     [
      "True shooting %",
-     31
+     29
     ],
     [
      "Assist to turnover",
@@ -25900,7 +25896,7 @@
     ],
     [
      "Turnovers (per 36)",
-     98
+     95
     ],
     [
      "Rebounding (per 36)",
@@ -25967,7 +25963,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.0 pts, 4.1 reb, 7.3 ast, 0.3 blk, 40.3 FG%, 27.3% from three (21-77), 53.8 TS% (14 GP, 30.3 min).",
+  "early": "ESPN through Dec 31: 15.0 pts, 4.1 reb, 7.3 ast, 0.3 blk, 40.3 FG%, 27.3% from three (21-77), 53.8 TS% (14 GP, 30.3 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -26129,7 +26125,7 @@
   "delta": -88.0,
   "prev_rank": 95,
   "fs": null,
-  "early": "ESPN through Dec 30: 10.7 pts, 7.1 reb, 1.4 ast, 1.1 blk, 45.5 FG%, 26.5% from three (13-49), 53.5 TS% (14 GP, 26.6 min).",
+  "early": "ESPN through Dec 31: 10.7 pts, 7.1 reb, 1.4 ast, 1.1 blk, 45.5 FG%, 26.5% from three (13-49), 53.5 TS% (14 GP, 26.6 min).",
   "move": "Down 79 since Nov 18. Down 30 since the Dec 6 board (was No. 95). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -26290,7 +26286,7 @@
   "ws": "",
   "prev_rank": 85,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.4 pts, 3.6 reb, 1.2 ast, 0.1 blk, 38.2 FG%, 35.2% from three (32-91), 54.7 TS% (14 GP, 28.3 min).",
+  "early": "ESPN through Dec 31: 12.4 pts, 3.6 reb, 1.2 ast, 0.1 blk, 38.2 FG%, 35.2% from three (32-91), 54.7 TS% (14 GP, 28.3 min).",
   "move": "Down 90 since Nov 18. Down 33 since the Dec 6 board (was No. 85). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -26347,11 +26343,11 @@
      46
     ],
     [
-     "Blocks (per 36)",
-     40
+     "3-point %",
+     41
     ],
     [
-     "3-point %",
+     "Blocks (per 36)",
      40
     ],
     [
@@ -26447,7 +26443,7 @@
   "ws": "",
   "prev_rank": 84,
   "fs": null,
-  "early": "ESPN through Dec 30: 3.4 pts, 2.9 reb, 0.6 ast, 0.6 blk, 60.7 FG%, 18.2% from three (2-11), 60.4 TS% (11 GP, 14.0 min).",
+  "early": "ESPN through Dec 31: 3.4 pts, 2.9 reb, 0.6 ast, 0.6 blk, 60.7 FG%, 18.2% from three (2-11), 60.4 TS% (11 GP, 14.0 min).",
   "move": "Down 92 since Nov 18. Down 35 since the Dec 6 board (was No. 84). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 11,
@@ -26492,11 +26488,11 @@
     ],
     [
      "Steals (per 36)",
-     73
+     75
     ],
     [
      "Turnovers (per 36)",
-     69
+     68
     ],
     [
      "Rebounding (per 36)",
@@ -26536,7 +26532,7 @@
     ],
     [
      "Steals (per 36)",
-     73
+     75
     ]
    ],
    "weak": [
@@ -26595,7 +26591,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.0 pts, 4.8 reb, 1.5 ast, 1.5 blk, 47.8 FG%, 36.8% from three (7-19), 55.4 TS% (13 GP, 23.8 min).",
+  "early": "ESPN through Dec 31: 9.0 pts, 4.8 reb, 1.5 ast, 1.5 blk, 47.8 FG%, 36.8% from three (7-19), 55.4 TS% (13 GP, 23.8 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
@@ -26641,15 +26637,15 @@
     ],
     [
      "Turnovers (per 36)",
-     69
+     68
     ],
     [
      "Assist to turnover",
-     61
+     59
     ],
     [
      "3-point %",
-     55
+     57
     ],
     [
      "Rebounding (per 36)",
@@ -26673,7 +26669,7 @@
     ],
     [
      "True shooting %",
-     27
+     25
     ],
     [
      "Scoring (pts per 36)",
@@ -26703,7 +26699,7 @@
     ],
     [
      "True shooting %",
-     27
+     25
     ],
     [
      "Steals (per 36)",
@@ -26748,17 +26744,17 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.8 pts, 5.8 reb, 2.5 ast, 0.5 blk, 50.7 FG%, 8.3% from three (1-12), 54.3 TS% (12 GP, 29.7 min).",
+  "early": "ESPN through Dec 31: 15.3 pts, 5.8 reb, 2.4 ast, 0.7 blk, 52.2 FG%, 8.3% from three (1-12), 55.9 TS% (13 GP, 29.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
-   "g": 12,
-   "pts": 14.8,
+   "g": 13,
+   "pts": 15.3,
    "reb": 5.8,
-   "ast": 2.5,
-   "blk": 0.5,
-   "stl": 1.0,
-   "fg": 50.7,
-   "ft": 70.7,
+   "ast": 2.4,
+   "blk": 0.7,
+   "stl": 1.1,
+   "fg": 52.2,
+   "ft": 70.8,
    "tp": 8.3,
    "lg": "NCAA"
   },
@@ -26766,104 +26762,104 @@
   "tpm": null,
   "ret": false,
   "adv": {
-   "g": 12,
-   "mp": 29.7,
-   "gsc": 12.6,
-   "tov": 0.8,
-   "ts": 54.3,
-   "efg": 51.0,
-   "tpar": 8.2,
-   "ftr": 28.1,
-   "ato": 3.33,
+   "g": 13,
+   "mp": 29.4,
+   "gsc": 13.4,
+   "tov": 0.7,
+   "ts": 55.9,
+   "efg": 52.5,
+   "tpar": 7.6,
+   "ftr": 30.6,
+   "ato": 3.44,
    "tpa": 12,
    "tpm": 1,
-   "fta": 41,
-   "p36pts": 18.0,
-   "p36reb": 7.0,
-   "p36ast": 3.0,
-   "p36stl": 1.2,
-   "p36blk": 0.6,
-   "p36to": 0.9
+   "fta": 48,
+   "p36pts": 18.8,
+   "p36reb": 7.2,
+   "p36ast": 2.9,
+   "p36stl": 1.3,
+   "p36blk": 0.8,
+   "p36to": 0.8
   },
   "sw": {
    "all": [
+    [
+     "Turnovers (per 36)",
+     100
+    ],
     [
      "Assist to turnover",
      98
     ],
     [
-     "Turnovers (per 36)",
-     98
+     "Scoring (pts per 36)",
+     73
     ],
     [
      "Passing (ast per 36)",
-     76
-    ],
-    [
-     "Scoring (pts per 36)",
-     60
+     68
     ],
     [
      "Steals (per 36)",
-     56
+     65
     ],
     [
      "Free throw %",
-     50
+     48
     ],
     [
      "3-point volume (3PA rate)",
-     32
+     29
     ],
     [
      "Getting to the line (FTA rate)",
-     14
+     17
     ],
     [
      "Rebounding (per 36)",
-     13
-    ],
-    [
-     "True shooting %",
-     8
+     14
     ],
     [
      "Blocks (per 36)",
-     5
+     11
+    ],
+    [
+     "True shooting %",
+     11
     ]
    ],
    "grp": "bigs",
    "n": 64,
    "str": [
     [
+     "Turnovers (per 36)",
+     100
+    ],
+    [
      "Assist to turnover",
      98
     ],
     [
-     "Turnovers (per 36)",
-     98
-    ],
-    [
-     "Passing (ast per 36)",
-     76
+     "Scoring (pts per 36)",
+     73
     ]
    ],
    "weak": [
     [
-     "Blocks (per 36)",
-     5
+     "True shooting %",
+     11
     ],
     [
-     "True shooting %",
-     8
+     "Blocks (per 36)",
+     11
     ],
     [
      "Rebounding (per 36)",
-     13
+     14
     ],
     [
      "Getting to the line (FTA rate)",
-     14
+     17
     ]
    ],
    "small": false
@@ -26907,7 +26903,7 @@
   "ret": true,
   "rank": 179,
   "tier": "F",
-  "early": "ESPN through Dec 30: 17.2 pts, 2.5 reb, 6.6 ast, 0.1 blk, 45.3 FG%, 33.3% from three (21-63), 57.6 TS% (12 GP, 35.5 min).",
+  "early": "ESPN through Dec 31: 17.2 pts, 2.5 reb, 6.6 ast, 0.1 blk, 45.3 FG%, 33.3% from three (21-63), 57.6 TS% (12 GP, 35.5 min).",
   "sl": {
    "g": 12,
    "pts": 17.2,
@@ -26976,7 +26972,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     23
+     21
     ],
     [
      "Blocks (per 36)",
@@ -26984,7 +26980,7 @@
     ],
     [
      "Steals (per 36)",
-     9
+     7
     ],
     [
      "Rebounding (per 36)",
@@ -27014,7 +27010,7 @@
     ],
     [
      "Steals (per 36)",
-     9
+     7
     ],
     [
      "Blocks (per 36)",
@@ -27022,7 +27018,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     23
+     21
     ]
    ],
    "small": false
@@ -27102,7 +27098,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.9 pts, 4.6 reb, 3.9 ast, 0.4 blk, 38.4 FG%, 25.0% from three (13-52), 52.5 TS% (11 GP, 34.7 min).",
+  "early": "ESPN through Dec 31: 15.9 pts, 4.6 reb, 3.9 ast, 0.4 blk, 38.4 FG%, 25.0% from three (13-52), 52.5 TS% (11 GP, 34.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 11,
@@ -27147,11 +27143,11 @@
     ],
     [
      "Free throw %",
-     75
+     76
     ],
     [
      "Blocks (per 36)",
-     61
+     63
     ],
     [
      "Rebounding (per 36)",
@@ -27199,7 +27195,7 @@
     ],
     [
      "Free throw %",
-     75
+     76
     ]
    ],
    "weak": [
@@ -27250,7 +27246,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.9 pts, 5.3 reb, 2.7 ast, 0.5 blk, 44.8 FG%, 37.5% from three (18-48), 53.5 TS% (15 GP, 28.9 min).",
+  "early": "ESPN through Dec 31: 11.9 pts, 5.3 reb, 2.7 ast, 0.5 blk, 44.8 FG%, 37.5% from three (18-48), 53.5 TS% (15 GP, 28.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -27331,7 +27327,7 @@
     ],
     [
      "Blocks (per 36)",
-     10
+     8
     ],
     [
      "True shooting %",
@@ -27365,7 +27361,7 @@
     ],
     [
      "Blocks (per 36)",
-     10
+     8
     ],
     [
      "Rebounding (per 36)",
@@ -27414,7 +27410,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.4 pts, 3.3 reb, 3.8 ast, 0.2 blk, 48.9 FG%, 39.1% from three (18-46), 60.0 TS% (16 GP, 26.8 min).",
+  "early": "ESPN through Dec 31: 11.4 pts, 3.3 reb, 3.8 ast, 0.2 blk, 48.9 FG%, 39.1% from three (18-46), 60.0 TS% (16 GP, 26.8 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 16,
@@ -27471,7 +27467,7 @@
     ],
     [
      "True shooting %",
-     56
+     57
     ],
     [
      "Free throw %",
@@ -27490,11 +27486,11 @@
      43
     ],
     [
-     "Getting to the line (FTA rate)",
-     31
+     "3-point volume (3PA rate)",
+     30
     ],
     [
-     "3-point volume (3PA rate)",
+     "Getting to the line (FTA rate)",
      30
     ],
     [
@@ -27522,6 +27518,10 @@
     [
      "Scoring (pts per 36)",
      21
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     30
     ],
     [
      "3-point volume (3PA rate)",
@@ -27566,7 +27566,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 6.1 pts, 7.3 reb, 1.4 ast, 0.9 blk, 52.4 FG%, 50.0% from three (12-24), 61.4 TS% (14 GP, 24.4 min).",
+  "early": "ESPN through Dec 31: 6.1 pts, 7.3 reb, 1.4 ast, 0.9 blk, 52.4 FG%, 50.0% from three (12-24), 61.4 TS% (14 GP, 24.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -27627,7 +27627,7 @@
     ],
     [
      "Steals (per 36)",
-     56
+     54
     ],
     [
      "Passing (ast per 36)",
@@ -27730,7 +27730,7 @@
   "ws": "",
   "prev_rank": 49,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.0 pts, 6.4 reb, 1.9 ast, 0.4 blk, 62.6 FG%, 33.3% from three (1-3), 66.5 TS% (14 GP, 25.6 min).",
+  "early": "ESPN through Dec 31: 12.0 pts, 6.4 reb, 1.9 ast, 0.4 blk, 62.6 FG%, 33.3% from three (1-3), 66.5 TS% (14 GP, 25.6 min).",
   "move": "Down 136 since Nov 18. Down 86 since the Dec 6 board (was No. 49). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -27882,7 +27882,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.8 pts, 7.5 reb, 2.3 ast, 0.9 blk, 61.3 FG%, 26.3% from three (5-19), 69.5 TS% (15 GP, 26.1 min).",
+  "early": "ESPN through Dec 31: 15.8 pts, 7.5 reb, 2.3 ast, 0.9 blk, 61.3 FG%, 26.3% from three (5-19), 69.5 TS% (15 GP, 26.1 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -27923,7 +27923,7 @@
    "all": [
     [
      "Free throw %",
-     95
+     97
     ],
     [
      "Scoring (pts per 36)",
@@ -27947,11 +27947,11 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     65
+     63
     ],
     [
      "Assist to turnover",
-     51
+     52
     ],
     [
      "3-point volume (3PA rate)",
@@ -27975,7 +27975,7 @@
    "str": [
     [
      "Free throw %",
-     95
+     97
     ],
     [
      "Scoring (pts per 36)",
@@ -28099,7 +28099,7 @@
   "ws": "",
   "prev_rank": 67,
   "fs": null,
-  "early": "ESPN through Dec 30: 12.7 pts, 6.3 reb, 2.4 ast, 0.2 blk, 57.3 FG%, 37.5% from three (12-32), 67.0 TS% (15 GP, 29.0 min).",
+  "early": "ESPN through Dec 31: 12.7 pts, 6.3 reb, 2.4 ast, 0.2 blk, 57.3 FG%, 37.5% from three (12-32), 67.0 TS% (15 GP, 29.0 min).",
   "move": "Down 121 since Nov 18. Down 78 since the Dec 6 board (was No. 67). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 15,
@@ -28155,11 +28155,11 @@
      64
     ],
     [
-     "Steals (per 36)",
-     59
+     "3-point %",
+     61
     ],
     [
-     "3-point %",
+     "Steals (per 36)",
      59
     ],
     [
@@ -28258,7 +28258,7 @@
   "ret": true,
   "rank": 189,
   "tier": "F",
-  "early": "ESPN through Dec 30: 16.4 pts, 3.1 reb, 4.3 ast, 0.1 blk, 43.6 FG%, 39.8% from three (37-93), 59.8 TS% (15 GP, 29.5 min).",
+  "early": "ESPN through Dec 31: 16.4 pts, 3.1 reb, 4.3 ast, 0.1 blk, 43.6 FG%, 39.8% from three (37-93), 59.8 TS% (15 GP, 29.5 min).",
   "sl": {
    "g": 15,
    "pts": 16.4,
@@ -28307,7 +28307,7 @@
     ],
     [
      "3-point %",
-     67
+     69
     ],
     [
      "Scoring (pts per 36)",
@@ -28323,7 +28323,7 @@
     ],
     [
      "True shooting %",
-     53
+     54
     ],
     [
      "Getting to the line (FTA rate)",
@@ -28404,7 +28404,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 5.6 pts, 2.4 reb, 7.2 ast, 0.3 blk, 34.9 FG%, 31.4% from three (11-35), 42.2 TS% (13 GP, 28.9 min).",
+  "early": "ESPN through Dec 31: 5.6 pts, 2.4 reb, 7.2 ast, 0.3 blk, 34.9 FG%, 31.4% from three (11-35), 42.2 TS% (13 GP, 28.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
@@ -28458,7 +28458,7 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     63
     ],
     [
      "3-point volume (3PA rate)",
@@ -28561,7 +28561,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.2 pts, 4.8 reb, 4.7 ast, 0.1 blk, 46.2 FG%, 40.9% from three (27-66), 61.4 TS% (13 GP, 29.4 min).",
+  "early": "ESPN through Dec 31: 14.2 pts, 4.8 reb, 4.7 ast, 0.1 blk, 46.2 FG%, 40.9% from three (27-66), 61.4 TS% (13 GP, 29.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 13,
@@ -28600,12 +28600,12 @@
   "sw": {
    "all": [
     [
-     "Rebounding (per 36)",
+     "3-point %",
      76
     ],
     [
-     "3-point %",
-     76
+     "Rebounding (per 36)",
+     74
     ],
     [
      "3-point volume (3PA rate)",
@@ -28621,7 +28621,7 @@
     ],
     [
      "True shooting %",
-     66
+     67
     ],
     [
      "Free throw %",
@@ -28652,12 +28652,12 @@
    "n": 71,
    "str": [
     [
-     "Rebounding (per 36)",
+     "3-point %",
      76
     ],
     [
-     "3-point %",
-     76
+     "Rebounding (per 36)",
+     74
     ],
     [
      "3-point volume (3PA rate)",
@@ -28716,7 +28716,7 @@
   "ws": "",
   "prev_rank": 82,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.1 pts, 7.5 reb, 2.0 ast, 3.1 blk, 52.6 FG%, 17.6% from three (6-34), 57.5 TS% (14 GP, 30.1 min).",
+  "early": "ESPN through Dec 31: 11.1 pts, 7.5 reb, 2.0 ast, 3.1 blk, 52.6 FG%, 17.6% from three (6-34), 57.5 TS% (14 GP, 30.1 min).",
   "move": "Down 110 since Nov 18. Down 62 since the Dec 6 board (was No. 82). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -28788,15 +28788,15 @@
      23
     ],
     [
+     "Steals (per 36)",
+     17
+    ],
+    [
      "True shooting %",
      17
     ],
     [
      "Scoring (pts per 36)",
-     16
-    ],
-    [
-     "Steals (per 36)",
      16
     ],
     [
@@ -28826,15 +28826,15 @@
      3
     ],
     [
-     "Steals (per 36)",
-     16
-    ],
-    [
      "Scoring (pts per 36)",
      16
     ],
     [
      "True shooting %",
+     17
+    ],
+    [
+     "Steals (per 36)",
      17
     ]
    ],
@@ -28876,7 +28876,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 11.9 pts, 6.6 reb, 1.8 ast, 1.1 blk, 62.6 FG%, 30.8% from three (4-13), 66.4 TS% (14 GP, 27.3 min).",
+  "early": "ESPN through Dec 31: 11.9 pts, 6.6 reb, 1.8 ast, 1.1 blk, 62.6 FG%, 30.8% from three (4-13), 66.4 TS% (14 GP, 27.3 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -29029,7 +29029,7 @@
   "ws": "",
   "prev_rank": 81,
   "fs": null,
-  "early": "ESPN through Dec 30: 6.1 pts, 2.9 reb, 0.4 ast, 0.3 blk, 36.8 FG%, 23.1% from three (9-39), 48.3 TS% (10 GP, 14.0 min).",
+  "early": "ESPN through Dec 31: 6.1 pts, 2.9 reb, 0.4 ast, 0.3 blk, 36.8 FG%, 23.1% from three (9-39), 48.3 TS% (10 GP, 14.0 min).",
   "move": "Down 113 since Nov 18. Down 67 since the Dec 6 board (was No. 81). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 10,
@@ -29187,114 +29187,110 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 8.4 pts, 2.6 reb, 2.8 ast, 0.2 blk, 50.6 FG%, 38.5% from three (15-39), 63.7 TS% (14 GP, 19.6 min). 19 points on 7-10 shooting against Mississippi State on Dec 12.",
+  "early": "ESPN through Dec 31: 8.9 pts, 3.4 reb, 2.9 ast, 0.2 blk, 46.5 FG%, 34.9% from three (15-43), 59.0 TS% (15 GP, 20.6 min). 19 points on 7-10 shooting against Mississippi State on Dec 12.",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
-   "g": 14,
-   "pts": 8.4,
-   "reb": 2.6,
-   "ast": 2.8,
+   "g": 15,
+   "pts": 8.9,
+   "reb": 3.4,
+   "ast": 2.9,
    "blk": 0.2,
    "stl": 1.1,
-   "fg": 50.6,
-   "ft": 86.4,
-   "tp": 38.5,
+   "fg": 46.5,
+   "ft": 83.9,
+   "tp": 34.9,
    "lg": "NCAA"
   },
   "sv": null,
   "tpm": null,
   "ret": true,
   "adv": {
-   "g": 14,
-   "mp": 19.6,
-   "gsc": 7.6,
-   "tov": 1.4,
-   "ts": 63.7,
-   "efg": 59.6,
-   "tpar": 47.0,
-   "ftr": 26.5,
-   "ato": 2.05,
-   "tpa": 39,
+   "g": 15,
+   "mp": 20.6,
+   "gsc": 7.8,
+   "tov": 1.5,
+   "ts": 59.0,
+   "efg": 54.0,
+   "tpar": 43.4,
+   "ftr": 31.3,
+   "ato": 2.0,
+   "tpa": 43,
    "tpm": 15,
-   "fta": 22,
+   "fta": 31,
    "p36pts": 15.5,
-   "p36reb": 4.9,
+   "p36reb": 5.9,
    "p36ast": 5.1,
-   "p36stl": 2.0,
-   "p36blk": 0.4,
-   "p36to": 2.5
+   "p36stl": 1.9,
+   "p36blk": 0.3,
+   "p36to": 2.6
   },
   "sw": {
    "all": [
     [
-     "True shooting %",
-     80
+     "Rebounding (per 36)",
+     77
     ],
     [
      "Free throw %",
-     76
+     64
     ],
     [
      "3-point volume (3PA rate)",
-     66
+     59
     ],
     [
      "Steals (per 36)",
-     61
-    ],
-    [
-     "Blocks (per 36)",
-     61
-    ],
-    [
-     "Rebounding (per 36)",
-     60
-    ],
-    [
-     "3-point %",
-     59
+     57
     ],
     [
      "Passing (ast per 36)",
      54
     ],
     [
+     "Blocks (per 36)",
+     51
+    ],
+    [
+     "True shooting %",
+     47
+    ],
+    [
      "Assist to turnover",
-     53
+     46
+    ],
+    [
+     "3-point %",
+     37
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     33
     ],
     [
      "Turnovers (per 36)",
-     34
+     27
     ],
     [
      "Scoring (pts per 36)",
      23
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     17
     ]
    ],
    "grp": "guards",
    "n": 71,
    "str": [
     [
-     "True shooting %",
-     80
-    ],
-    [
-     "Free throw %",
-     76
+     "Rebounding (per 36)",
+     77
     ]
    ],
    "weak": [
     [
-     "Getting to the line (FTA rate)",
-     17
-    ],
-    [
      "Scoring (pts per 36)",
      23
+    ],
+    [
+     "Turnovers (per 36)",
+     27
     ]
    ],
    "small": false
@@ -29374,7 +29370,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 13.4 pts, 7.4 reb, 1.1 ast, 2.0 blk, 49.3 FG%, 33.3% from three (14-42), 59.4 TS% (14 GP, 26.8 min).",
+  "early": "ESPN through Dec 31: 13.4 pts, 7.4 reb, 1.1 ast, 2.0 blk, 49.3 FG%, 33.3% from three (14-42), 59.4 TS% (14 GP, 26.8 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -29513,7 +29509,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 5.5 pts, 4.0 reb, 0.5 ast, 1.7 blk, 53.5 FG%, 25.0% from three (6-24), 63.8 TS% (11 GP, 13.0 min).",
+  "early": "ESPN through Dec 31: 5.5 pts, 4.0 reb, 0.5 ast, 1.7 blk, 53.5 FG%, 25.0% from three (6-24), 63.8 TS% (11 GP, 13.0 min).",
   "sl": {
    "g": 11,
    "pts": 5.5,
@@ -29585,7 +29581,7 @@
     ],
     [
      "True shooting %",
-     49
+     51
     ],
     [
      "Assist to turnover",
@@ -29688,7 +29684,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 10.1 pts, 9.6 reb, 2.0 ast, 1.1 blk, 63.8 FG%, no threes attempted, 66.0 TS% (14 GP, 28.1 min).",
+  "early": "ESPN through Dec 31: 10.1 pts, 9.6 reb, 2.0 ast, 1.1 blk, 63.8 FG%, no threes attempted, 66.0 TS% (14 GP, 28.1 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -29741,7 +29737,7 @@
     ],
     [
      "Free throw %",
-     53
+     52
     ],
     [
      "Assist to turnover",
@@ -29836,7 +29832,7 @@
   "ws": "",
   "prev_rank": 93,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.8 pts, 2.8 reb, 5.8 ast, 0.2 blk, 38.3 FG%, 27.5% from three (11-40), 44.6 TS% (13 GP, 25.8 min).",
+  "early": "ESPN through Dec 31: 9.8 pts, 2.8 reb, 5.8 ast, 0.2 blk, 38.3 FG%, 27.5% from three (11-40), 44.6 TS% (13 GP, 25.8 min).",
   "move": "Down 107 since Nov 18. Down 64 since the Dec 6 board (was No. 93). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
@@ -29995,7 +29991,7 @@
   "ws": "",
   "prev_rank": 99,
   "fs": null,
-  "early": "ESPN through Dec 30: 19.0 pts, 5.0 reb, 5.0 ast, 0.0 blk, 80.0 FG%, 100.0% from three (2-2), 87.3 TS% (1 GP, 25.0 min).",
+  "early": "ESPN through Dec 31: 19.0 pts, 5.0 reb, 5.0 ast, 0.0 blk, 80.0 FG%, 100.0% from three (2-2), 87.3 TS% (1 GP, 25.0 min).",
   "move": "Down 102 since Nov 18. Down 59 since the Dec 6 board (was No. 99). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 1,
@@ -30069,7 +30065,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.3 pts, 3.1 reb, 2.3 ast, 0.3 blk, 45.8 FG%, 33.3% from three (23-69), 58.4 TS% (15 GP, 32.7 min).",
+  "early": "ESPN through Dec 31: 15.3 pts, 3.1 reb, 2.3 ast, 0.3 blk, 45.8 FG%, 33.3% from three (23-69), 58.4 TS% (15 GP, 32.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -30110,7 +30106,7 @@
    "all": [
     [
      "Blocks (per 36)",
-     61
+     63
     ],
     [
      "Getting to the line (FTA rate)",
@@ -30216,7 +30212,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 15.8 pts, 4.8 reb, 6.9 ast, 0.3 blk, 45.6 FG%, 35.3% from three (30-85), 58.4 TS% (15 GP, 35.1 min).",
+  "early": "ESPN through Dec 31: 15.8 pts, 4.8 reb, 6.9 ast, 0.3 blk, 45.6 FG%, 35.3% from three (30-85), 58.4 TS% (15 GP, 35.1 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 15,
@@ -30289,7 +30285,7 @@
     ],
     [
      "3-point %",
-     41
+     43
     ],
     [
      "Scoring (pts per 36)",
@@ -30297,7 +30293,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     29
+     27
     ],
     [
      "Turnovers (per 36)",
@@ -30319,7 +30315,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     29
+     27
     ]
    ],
    "small": false
@@ -30360,7 +30356,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 6.8 pts, 4.6 reb, 1.3 ast, 1.1 blk, 57.4 FG%, 18.8% from three (3-16), 62.6 TS% (14 GP, 24.8 min).",
+  "early": "ESPN through Dec 31: 6.8 pts, 4.6 reb, 1.3 ast, 1.1 blk, 57.4 FG%, 18.8% from three (3-16), 62.6 TS% (14 GP, 24.8 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -30408,11 +30404,11 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "True shooting %",
-     70
+     71
     ],
     [
      "Steals (per 36)",
@@ -30460,11 +30456,11 @@
     ],
     [
      "Turnovers (per 36)",
-     73
+     74
     ],
     [
      "True shooting %",
-     70
+     71
     ]
    ],
    "weak": [
@@ -30523,7 +30519,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 16.4 pts, 5.9 reb, 1.9 ast, 0.1 blk, 43.1 FG%, 32.2% from three (28-87), 55.0 TS% (14 GP, 27.7 min).",
+  "early": "ESPN through Dec 31: 16.4 pts, 5.9 reb, 1.9 ast, 0.1 blk, 43.1 FG%, 32.2% from three (28-87), 55.0 TS% (14 GP, 27.7 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -30584,11 +30580,11 @@
     ],
     [
      "Assist to turnover",
-     44
+     42
     ],
     [
      "Turnovers (per 36)",
-     44
+     42
     ],
     [
      "Passing (ast per 36)",
@@ -30604,7 +30600,7 @@
     ],
     [
      "True shooting %",
-     25
+     24
     ],
     [
      "Blocks (per 36)",
@@ -30634,7 +30630,7 @@
     ],
     [
      "True shooting %",
-     25
+     24
     ]
    ],
    "small": false
@@ -30677,7 +30673,7 @@
   "delta": -143.0,
   "prev_rank": 87,
   "fs": null,
-  "early": "ESPN through Dec 30: 3.4 pts, 0.9 reb, 1.8 ast, 0.2 blk, 41.7 FG%, 40.0% from three (8-20), 54.5 TS% (13 GP, 12.4 min).",
+  "early": "ESPN through Dec 31: 3.4 pts, 0.9 reb, 1.8 ast, 0.2 blk, 41.7 FG%, 40.0% from three (8-20), 54.5 TS% (13 GP, 12.4 min).",
   "move": "Down 119 since Nov 18. Down 77 since the Dec 6 board (was No. 87). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 13,
@@ -30722,7 +30718,7 @@
     ],
     [
      "3-point %",
-     69
+     70
     ],
     [
      "Steals (per 36)",
@@ -30730,7 +30726,7 @@
     ],
     [
      "Blocks (per 36)",
-     61
+     63
     ],
     [
      "Passing (ast per 36)",
@@ -30742,7 +30738,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     21
+     20
     ],
     [
      "True shooting %",
@@ -30767,6 +30763,10 @@
     [
      "3-point volume (3PA rate)",
      80
+    ],
+    [
+     "3-point %",
+     70
     ]
    ],
    "weak": [
@@ -30825,7 +30825,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 6.9 pts, 2.3 reb, 4.6 ast, 0.4 blk, 32.9 FG%, 29.7% from three (11-37), 47.4 TS% (14 GP, 26.4 min).",
+  "early": "ESPN through Dec 31: 6.9 pts, 2.3 reb, 4.6 ast, 0.4 blk, 32.9 FG%, 29.7% from three (11-37), 47.4 TS% (14 GP, 26.4 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -30881,7 +30881,7 @@
     ],
     [
      "3-point volume (3PA rate)",
-     59
+     60
     ],
     [
      "Turnovers (per 36)",
@@ -30901,7 +30901,7 @@
     ],
     [
      "Steals (per 36)",
-     9
+     7
     ],
     [
      "True shooting %",
@@ -30939,7 +30939,7 @@
     ],
     [
      "Steals (per 36)",
-     9
+     7
     ],
     [
      "Rebounding (per 36)",
@@ -30984,7 +30984,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 9.2 pts, 4.4 reb, 1.9 ast, 0.4 blk, 52.1 FG%, no threes attempted, 58.2 TS% (12 GP, 20.9 min).",
+  "early": "ESPN through Dec 31: 9.2 pts, 4.4 reb, 1.9 ast, 0.4 blk, 52.1 FG%, no threes attempted, 58.2 TS% (12 GP, 20.9 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 12,
@@ -31029,7 +31029,7 @@
     ],
     [
      "Passing (ast per 36)",
-     76
+     75
     ],
     [
      "Rebounding (per 36)",
@@ -31041,7 +31041,7 @@
     ],
     [
      "Assist to turnover",
-     56
+     54
     ],
     [
      "Blocks (per 36)",
@@ -31077,7 +31077,7 @@
     ],
     [
      "Passing (ast per 36)",
-     76
+     75
     ]
    ],
    "weak": [
@@ -31124,7 +31124,7 @@
   "ws": "",
   "prev_rank": 94,
   "fs": null,
-  "early": "ESPN through Dec 30: 6.3 pts, 5.0 reb, 2.1 ast, 1.7 blk, 48.1 FG%, 21.7% from three (5-23), 52.9 TS% (15 GP, 22.8 min).",
+  "early": "ESPN through Dec 31: 6.3 pts, 5.0 reb, 2.1 ast, 1.7 blk, 48.1 FG%, 21.7% from three (5-23), 52.9 TS% (15 GP, 22.8 min).",
   "move": "Down 115 since Nov 18. Down 74 since the Dec 6 board (was No. 94). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 15,
@@ -31169,11 +31169,11 @@
     ],
     [
      "Assist to turnover",
-     85
+     83
     ],
     [
      "Passing (ast per 36)",
-     76
+     75
     ],
     [
      "Rebounding (per 36)",
@@ -31221,11 +31221,11 @@
     ],
     [
      "Assist to turnover",
-     85
+     83
     ],
     [
      "Passing (ast per 36)",
-     76
+     75
     ]
    ],
    "weak": [
@@ -31284,7 +31284,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "ESPN through Dec 30: 14.1 pts, 2.9 reb, 3.9 ast, 0.4 blk, 42.9 FG%, 35.1% from three (20-57), 53.5 TS% (14 GP, 23.0 min).",
+  "early": "ESPN through Dec 31: 14.1 pts, 2.9 reb, 3.9 ast, 0.4 blk, 42.9 FG%, 35.1% from three (20-57), 53.5 TS% (14 GP, 23.0 min).",
   "move": "New on the board since the Dec 6 board.",
   "sl": {
    "g": 14,
@@ -31337,7 +31337,7 @@
     ],
     [
      "Assist to turnover",
-     50
+     51
     ],
     [
      "Rebounding (per 36)",
@@ -31349,7 +31349,7 @@
     ],
     [
      "3-point %",
-     39
+     40
     ],
     [
      "3-point volume (3PA rate)",
@@ -31361,7 +31361,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     30
+     29
     ],
     [
      "Turnovers (per 36)",
@@ -31399,7 +31399,7 @@
     ],
     [
      "Getting to the line (FTA rate)",
-     30
+     29
     ]
    ],
    "small": false
@@ -31440,7 +31440,7 @@
   "ws": "6'10\"",
   "prev_rank": 75,
   "fs": null,
-  "early": "ESPN through Dec 30: 13.1 pts, 6.1 reb, 1.4 ast, 0.5 blk, 46.0 FG%, 28.8% from three (17-59), 57.0 TS% (14 GP, 26.7 min).",
+  "early": "ESPN through Dec 31: 13.1 pts, 6.1 reb, 1.4 ast, 0.5 blk, 46.0 FG%, 28.8% from three (17-59), 57.0 TS% (14 GP, 26.7 min).",
   "move": "Down 136 since Nov 18. Down 100 since the Dec 6 board (was No. 75). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -31485,7 +31485,7 @@
     ],
     [
      "Free throw %",
-     68
+     70
     ],
     [
      "3-point volume (3PA rate)",
@@ -31504,12 +31504,12 @@
      37
     ],
     [
-     "Turnovers (per 36)",
+     "True shooting %",
      34
     ],
     [
-     "True shooting %",
-     32
+     "Turnovers (per 36)",
+     34
     ],
     [
      "3-point %",
@@ -31534,6 +31534,10 @@
     [
      "Rebounding (per 36)",
      73
+    ],
+    [
+     "Free throw %",
+     70
     ]
    ],
    "weak": [
@@ -31589,7 +31593,7 @@
   "outlets": 1,
   "consensus": 114.0,
   "delta": -96.0,
-  "early": "ESPN through Dec 30: 5.6 pts, 2.1 reb, 0.4 ast, 0.4 blk, 30.3 FG%, 27.6% from three (16-58), 45.8 TS% (14 GP, 17.7 min).",
+  "early": "ESPN through Dec 31: 5.6 pts, 2.1 reb, 0.4 ast, 0.4 blk, 30.3 FG%, 27.6% from three (16-58), 45.8 TS% (14 GP, 17.7 min).",
   "move": "Down 121 since Nov 18. Down 85 since the Dec 6 board (was No. 91). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 14,
@@ -31638,7 +31642,7 @@
     ],
     [
      "Free throw %",
-     65
+     67
     ],
     [
      "Blocks (per 36)",
@@ -31646,11 +31650,11 @@
     ],
     [
      "3-point %",
-     24
+     22
     ],
     [
      "Getting to the line (FTA rate)",
-     24
+     22
     ],
     [
      "Scoring (pts per 36)",
