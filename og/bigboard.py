@@ -24,7 +24,7 @@ def short(t): return t.replace(' (Spain)', '').replace(' (France)', '').replace(
 def mv(p):
     if not last or START > 1: return ''
     o = last.get(p['name'])
-    if o is None: return '<span class="mv new">NEW</span>'
+    if o is None: return ''
     d = o - p['rank']
     return f'<span class="mv up">▲{d}</span>' if d > 0 else f'<span class="mv dn">▼{-d}</span>' if d < 0 else ''
 items = []

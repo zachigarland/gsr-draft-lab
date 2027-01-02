@@ -1000,6 +1000,177 @@
  {
   "rank": 7,
   "tier": "A",
+  "name": "Maximo Adams",
+  "team": "North Carolina",
+  "cls": "Fr",
+  "pos": "SG/SF",
+  "ht": "6'7\"",
+  "wt": "220",
+  "age": 19.4,
+  "espn": 36,
+  "cbs": null,
+  "note": "Wing prospect at UNC. Rebounds well for his size and has hit threes.",
+  "swing": "Minutes on a new-look UNC roster and efficiency inside the arc.",
+  "boom": "Miles Bridges",
+  "proj": "Josh Hart",
+  "bust": "Chuma Okeke",
+  "stats": "HS senior (Sierra Canyon, 30-1, CIF Open Division state champs): 16.0 PPG, 7.2 RPG. 2026 CIF Open Division Player of the Year and McDonald's All-American. 26 pts in the regional final vs Harvard-Westlake. 2025 Nike EYBL (Vegas Elite): 20.5 PPG, 11.4 RPG, 52% FG, 42% from three (247Sports).",
+  "outlets": 4,
+  "consensus": 40.8,
+  "delta": -8.2,
+  "depth": "Top reserve at F (CBS, Sept 2026).",
+  "prev": "HS senior (Sierra Canyon, 30-1, CIF Open Division state champs): 16.0 PPG, 7.2 RPG. 2026 CIF Open Division Player of the Year and McDonald's All-American. 26 pts in the regional final vs Harvard-Westlake. 2025 Nike EYBL (Vegas Elite): 20.5 PPG, 11.4 RPG, 52% FG, 42% from three (247Sports).",
+  "outlook": "Yahoo: one of three UNC bench players to watch.",
+  "src": [
+   "https://www.cbssports.com/college-basketball/news/north-carolina-2026-27-roster-starting-lineup-michael-malone-unc",
+   "https://sports.yahoo.com/articles/3-unc-basketball-bench-players-103001311.html",
+   "noceilingsnba.com",
+   "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
+   "247sports.com/player/maximo-adams-46136627",
+   "espn.com (Adams commit)",
+   "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
+   "goheels.com/sports/mens-basketball/roster/maximo-adams/28594"
+  ],
+  "ts": null,
+  "usg": null,
+  "bpm": null,
+  "ho": null,
+  "ws": "",
+  "prev_rank": 53,
+  "fs": null,
+  "early": "ESPN through Dec 31: 11.6 pts, 7.5 reb, 0.9 ast, 0.6 blk, 47.5 FG%, 44.4% from three (28-63), 60.1 TS% (14 GP, 24.6 min).",
+  "move": "Up 46 since Nov 18. Up 10 in the Jan 2 update.",
+  "sl": {
+   "g": 14,
+   "pts": 11.6,
+   "reb": 7.5,
+   "ast": 0.9,
+   "blk": 0.6,
+   "stl": 0.5,
+   "fg": 47.5,
+   "ft": 62.1,
+   "tp": 44.4,
+   "lg": "NCAA"
+  },
+  "sv": 45,
+  "tpm": 42,
+  "ret": false,
+  "ndr": 33,
+  "adv": {
+   "g": 14,
+   "mp": 24.6,
+   "gsc": 10.2,
+   "tov": 0.9,
+   "ts": 60.1,
+   "efg": 59.0,
+   "tpar": 51.6,
+   "ftr": 23.8,
+   "ato": 1.0,
+   "tpa": 63,
+   "tpm": 28,
+   "fta": 29,
+   "p36pts": 16.9,
+   "p36reb": 11.0,
+   "p36ast": 1.4,
+   "p36stl": 0.7,
+   "p36blk": 0.9,
+   "p36to": 1.4
+  },
+  "sw": {
+   "all": [
+    [
+     "Rebounding (per 36)",
+     98
+    ],
+    [
+     "3-point %",
+     94
+    ],
+    [
+     "Turnovers (per 36)",
+     81
+    ],
+    [
+     "3-point volume (3PA rate)",
+     80
+    ],
+    [
+     "Blocks (per 36)",
+     56
+    ],
+    [
+     "Scoring (pts per 36)",
+     46
+    ],
+    [
+     "True shooting %",
+     46
+    ],
+    [
+     "Assist to turnover",
+     25
+    ],
+    [
+     "Free throw %",
+     16
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     14
+    ],
+    [
+     "Passing (ast per 36)",
+     10
+    ],
+    [
+     "Steals (per 36)",
+     7
+    ]
+   ],
+   "grp": "wings",
+   "n": 60,
+   "str": [
+    [
+     "Rebounding (per 36)",
+     98
+    ],
+    [
+     "3-point %",
+     94
+    ],
+    [
+     "Turnovers (per 36)",
+     81
+    ],
+    [
+     "3-point volume (3PA rate)",
+     80
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     7
+    ],
+    [
+     "Passing (ast per 36)",
+     10
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     14
+    ],
+    [
+     "Free throw %",
+     16
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 8,
+  "tier": "A",
   "name": "Bruce Branch III",
   "team": "BYU",
   "cls": "Fr",
@@ -1037,7 +1208,7 @@
   "prev_rank": 5,
   "fs": 11,
   "early": "ESPN through Dec 31: 13.4 pts, 6.1 reb, 2.6 ast, 1.0 blk, 42.2 FG%, 21.5% from three (14-65), 49.3 TS% (14 GP, 26.9 min).",
-  "move": "Down 2 since Nov 18. Same spot as the Dec 6 board.",
+  "move": "Down 3 since Nov 18. Same spot as the Dec 6 board.",
   "sl": {
    "g": 14,
    "pts": 13.4,
@@ -1165,7 +1336,7 @@
   }
  },
  {
-  "rank": 8,
+  "rank": 9,
   "tier": "A",
   "name": "Stefan Joksimovic",
   "team": "Baskonia (Spain)",
@@ -1207,8 +1378,8 @@
   "ws": "",
   "prev_rank": 10,
   "fs": 8,
-  "early": "Through Dec 10 (Basketball-Reference): 6.4 pts, 1.9 reb, 1.7 ast in 14.6 min across 25 games, 39.6 FG%, 30.0% from three (18-60), 69.8 FT%. EuroLeague: 6.6 pts in 14 games. ACB: 6.2 pts in 11 games. 14 points as a starter in Baskonia's 89-64 EuroLeague win over Maccabi on Dec 3.",
-  "move": "Up 2 since Nov 18. Down 1 since the Dec 6 board (was No. 10).",
+  "early": "Basketball Reference through Jan 1: 6.8 pts, 2.2 reb, 1.7 ast in 15.5 min across 32 games (18 EuroLeague, 14 Liga ACB), 39.3 FG%, 0.7 threes a game on 2.5 tries, 69.4 FT%.",
+  "move": "Up 1 since Nov 18. Down 1 since the Dec 6 board (was No. 10).",
   "sl": {
    "g": 25,
    "pts": 6.4,
@@ -1229,7 +1400,7 @@
   "ndr": 4
  },
  {
-  "rank": 9,
+  "rank": 10,
   "tier": "A",
   "name": "Brandon McCoy",
   "team": "Michigan",
@@ -1272,7 +1443,7 @@
   "prev_rank": 21,
   "fs": null,
   "early": "Torn right ACL. Out for the season per ESPN and B/R.",
-  "move": "Up 12 since Nov 18. Up 3 since the Dec 6 board (was No. 21).",
+  "move": "Up 11 since Nov 18. Up 3 since the Dec 6 board (was No. 21).",
   "sl": null,
   "inj": "Torn ACL, out for the season",
   "sv": 20,
@@ -1281,7 +1452,7 @@
   "br": 21
  },
  {
-  "rank": 10,
+  "rank": 11,
   "tier": "A",
   "name": "Jordan Smith Jr.",
   "team": "Arkansas",
@@ -1325,7 +1496,7 @@
   "prev_rank": 7,
   "fs": 4,
   "early": "ESPN through Dec 31: 17.7 pts, 4.4 reb, 3.7 ast, 0.7 blk, 51.3 FG%, 28.0% from three (7-25), 57.2 TS% (12 GP, 31.2 min).",
-  "move": "Down 3 since Nov 18. Up 1 since the Dec 6 board (was No. 7).",
+  "move": "Down 4 since Nov 18. Up 1 since the Dec 6 board (was No. 7).",
   "sl": {
    "g": 12,
    "pts": 17.7,
@@ -1449,7 +1620,7 @@
   }
  },
  {
-  "rank": 11,
+  "rank": 12,
   "tier": "A",
   "name": "Amari Allen",
   "team": "Alabama",
@@ -1486,7 +1657,7 @@
   "prev_rank": 12,
   "fs": 18,
   "early": "ESPN through Dec 31: 16.3 pts, 6.2 reb, 5.3 ast, 0.4 blk, 43.5 FG%, 38.1% from three (24-63), 62.3 TS% (13 GP, 30.5 min). Triple-double (16-13-11) vs Arkansas State.",
-  "move": "Up 1 since Nov 18. Down 3 since the Dec 6 board (was No. 12).",
+  "move": "Holds since Nov 18. Down 3 since the Dec 6 board (was No. 12).",
   "sl": {
    "g": 13,
    "pts": 16.3,
@@ -1628,7 +1799,7 @@
    "tankathon.com/2027/mock_draft",
    "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups"
   ],
-  "rank": 12,
+  "rank": 13,
   "tier": "A",
   "ts": 0.578,
   "usg": 25.0,
@@ -1642,7 +1813,7 @@
   "prev_rank": 17,
   "fs": null,
   "early": "ESPN through Dec 31: 23.4 pts, 5.5 reb, 3.5 ast, 0.7 blk, 53.9 FG%, 31.4% from three (11-35), 64.9 TS% (12 GP, 27.7 min). Career-high 46 on 14-21 shooting and 16-20 at the line in the 99-78 win at No. 5 Duke on Nov 17, the most ever by a visiting player at Cameron Indoor.",
-  "move": "Up 5 since Nov 18. Down 2 since the Dec 6 board (was No. 17).",
+  "move": "Up 4 since Nov 18. Down 2 since the Dec 6 board (was No. 17).",
   "sl": {
    "g": 12,
    "pts": 23.4,
@@ -1766,7 +1937,7 @@
   }
  },
  {
-  "rank": 13,
+  "rank": 14,
   "tier": "A",
   "name": "Jason Crowe Jr.",
   "team": "Missouri",
@@ -1806,7 +1977,7 @@
   "prev_rank": 4,
   "fs": null,
   "early": "ESPN through Dec 31: 18.6 pts, 3.0 reb, 3.3 ast, 0.2 blk, 42.9 FG%, 34.1% from three (29-85), 56.9 TS% (14 GP, 30.5 min).",
-  "move": "Down 9 since Nov 18. Down 5 since the Dec 6 board (was No. 4).",
+  "move": "Down 10 since Nov 18. Down 5 since the Dec 6 board (was No. 4).",
   "sl": {
    "g": 14,
    "pts": 18.6,
@@ -1930,7 +2101,7 @@
   }
  },
  {
-  "rank": 14,
+  "rank": 15,
   "tier": "A",
   "name": "Billy Richmond III",
   "team": "Arkansas",
@@ -1969,7 +2140,7 @@
   "prev_rank": 25,
   "fs": 25,
   "early": "ESPN through Dec 31: 15.0 pts, 5.0 reb, 3.8 ast, 1.2 blk, 56.0 FG%, 35.1% from three (13-37), 62.6 TS% (14 GP, 31.4 min).",
-  "move": "Up 11 since Nov 18. Up 4 since the Dec 6 board (was No. 25).",
+  "move": "Up 10 since Nov 18. Up 4 since the Dec 6 board (was No. 25).",
   "sl": {
    "g": 14,
    "pts": 15.0,
@@ -2097,7 +2268,7 @@
   }
  },
  {
-  "rank": 15,
+  "rank": 16,
   "tier": "A",
   "name": "Stefan Vaaks",
   "team": "Illinois",
@@ -2132,7 +2303,7 @@
   "prev_rank": 77,
   "fs": null,
   "early": "ESPN through Dec 31: 15.5 pts, 4.6 reb, 2.7 ast, 0.2 blk, 49.0 FG%, 41.3% from three (38-92), 62.4 TS% (13 GP, 23.5 min).",
-  "move": "Up 62 since Nov 18.",
+  "move": "Up 61 since Nov 18.",
   "sl": {
    "g": 13,
    "pts": 15.5,
@@ -2263,7 +2434,7 @@
   }
  },
  {
-  "rank": 16,
+  "rank": 17,
   "tier": "A",
   "espn": null,
   "cbs": null,
@@ -2313,7 +2484,7 @@
   },
   "sv": 61,
   "tpm": null,
-  "ret": true,
+  "ret": false,
   "adv": {
    "g": 14,
    "mp": 31.9,
@@ -2409,177 +2580,6 @@
     [
      "Getting to the line (FTA rate)",
      25
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 17,
-  "tier": "A",
-  "name": "Maximo Adams",
-  "team": "North Carolina",
-  "cls": "Fr",
-  "pos": "SG/SF",
-  "ht": "6'7\"",
-  "wt": "220",
-  "age": 19.4,
-  "espn": 36,
-  "cbs": null,
-  "note": "Wing prospect at UNC. Rebounds well for his size and has hit threes.",
-  "swing": "Minutes on a new-look UNC roster and efficiency inside the arc.",
-  "boom": "Miles Bridges",
-  "proj": "Josh Hart",
-  "bust": "Chuma Okeke",
-  "stats": "HS senior (Sierra Canyon, 30-1, CIF Open Division state champs): 16.0 PPG, 7.2 RPG. 2026 CIF Open Division Player of the Year and McDonald's All-American. 26 pts in the regional final vs Harvard-Westlake. 2025 Nike EYBL (Vegas Elite): 20.5 PPG, 11.4 RPG, 52% FG, 42% from three (247Sports).",
-  "outlets": 4,
-  "consensus": 40.8,
-  "delta": -8.2,
-  "depth": "Top reserve at F (CBS, Sept 2026).",
-  "prev": "HS senior (Sierra Canyon, 30-1, CIF Open Division state champs): 16.0 PPG, 7.2 RPG. 2026 CIF Open Division Player of the Year and McDonald's All-American. 26 pts in the regional final vs Harvard-Westlake. 2025 Nike EYBL (Vegas Elite): 20.5 PPG, 11.4 RPG, 52% FG, 42% from three (247Sports).",
-  "outlook": "Yahoo: one of three UNC bench players to watch.",
-  "src": [
-   "https://www.cbssports.com/college-basketball/news/north-carolina-2026-27-roster-starting-lineup-michael-malone-unc",
-   "https://sports.yahoo.com/articles/3-unc-basketball-bench-players-103001311.html",
-   "noceilingsnba.com",
-   "cbssports.com/college-basketball/news/2026-27-college-basketball-starting-lineups",
-   "247sports.com/player/maximo-adams-46136627",
-   "espn.com (Adams commit)",
-   "bleacherreport.com/articles/25497625-top-2027-nba-draft-prospects-know-every-position",
-   "goheels.com/sports/mens-basketball/roster/maximo-adams/28594"
-  ],
-  "ts": null,
-  "usg": null,
-  "bpm": null,
-  "ho": null,
-  "ws": "",
-  "prev_rank": 53,
-  "fs": null,
-  "early": "ESPN through Dec 31: 11.6 pts, 7.5 reb, 0.9 ast, 0.6 blk, 47.5 FG%, 44.4% from three (28-63), 60.1 TS% (14 GP, 24.6 min).",
-  "move": "Up 36 since Nov 18.",
-  "sl": {
-   "g": 14,
-   "pts": 11.6,
-   "reb": 7.5,
-   "ast": 0.9,
-   "blk": 0.6,
-   "stl": 0.5,
-   "fg": 47.5,
-   "ft": 62.1,
-   "tp": 44.4,
-   "lg": "NCAA"
-  },
-  "sv": 45,
-  "tpm": 42,
-  "ret": true,
-  "ndr": 33,
-  "adv": {
-   "g": 14,
-   "mp": 24.6,
-   "gsc": 10.2,
-   "tov": 0.9,
-   "ts": 60.1,
-   "efg": 59.0,
-   "tpar": 51.6,
-   "ftr": 23.8,
-   "ato": 1.0,
-   "tpa": 63,
-   "tpm": 28,
-   "fta": 29,
-   "p36pts": 16.9,
-   "p36reb": 11.0,
-   "p36ast": 1.4,
-   "p36stl": 0.7,
-   "p36blk": 0.9,
-   "p36to": 1.4
-  },
-  "sw": {
-   "all": [
-    [
-     "Rebounding (per 36)",
-     98
-    ],
-    [
-     "3-point %",
-     94
-    ],
-    [
-     "Turnovers (per 36)",
-     81
-    ],
-    [
-     "3-point volume (3PA rate)",
-     80
-    ],
-    [
-     "Blocks (per 36)",
-     56
-    ],
-    [
-     "Scoring (pts per 36)",
-     46
-    ],
-    [
-     "True shooting %",
-     46
-    ],
-    [
-     "Assist to turnover",
-     25
-    ],
-    [
-     "Free throw %",
-     16
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     14
-    ],
-    [
-     "Passing (ast per 36)",
-     10
-    ],
-    [
-     "Steals (per 36)",
-     7
-    ]
-   ],
-   "grp": "wings",
-   "n": 60,
-   "str": [
-    [
-     "Rebounding (per 36)",
-     98
-    ],
-    [
-     "3-point %",
-     94
-    ],
-    [
-     "Turnovers (per 36)",
-     81
-    ],
-    [
-     "3-point volume (3PA rate)",
-     80
-    ]
-   ],
-   "weak": [
-    [
-     "Steals (per 36)",
-     7
-    ],
-    [
-     "Passing (ast per 36)",
-     10
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     14
-    ],
-    [
-     "Free throw %",
-     16
     ]
    ],
    "small": false
@@ -3727,155 +3727,6 @@
  {
   "rank": 25,
   "tier": "B",
-  "name": "Thomas Haugh",
-  "team": "Florida",
-  "cls": "Sr",
-  "pos": "SF/PF",
-  "ht": "6'9\"",
-  "wt": "215",
-  "age": 24.0,
-  "espn": 11,
-  "cbs": 11,
-  "note": "Ready-made rotation forward. Motor, size, versatility. 58 threes and 41 dunks last year with a low turnover rate.",
-  "swing": "Age (24 on draft night) and an average three. Floor is high, ceiling is capped.",
-  "boom": "Chandler Parsons",
-  "proj": "Sandro Mamukelashvili",
-  "bust": "Micah Potter",
-  "stats": "2025-26 (Jr.): 17.1 PPG, 6.1 RPG, 2.1 APG, 46.0 FG%, 32.6 3P%. Third-team AP All-American.",
-  "outlets": 9,
-  "consensus": 14.4,
-  "delta": -3.6,
-  "depth": "Starting SF in Florida's returning frontcourt with Condon and Chinyelu. Boogie Fland at guard. Florida is a preseason title favorite.",
-  "prev": "2025-26 (Jr.): 17.1 PPG, 6.1 RPG, 2.1 APG, 46.0 FG%, 32.6 3P%. Third-team AP All-American.",
-  "outlook": "Gators Wire / Salerno: No. 1 retention in the country, 'the ultimate Swiss Army knife', would have been a top-20 pick.",
-  "src": [
-   "https://gatorswire.usatoday.com/story/sports/college/gators/mens-basketball/2026/06/12/florida-basketball-thomas-haugh-alex-condon-rueben-chinyelu-top-retentions/90529765007",
-   "https://www.on3.com/teams/florida-gators/news/rueben-chinyelu-returning-to-florida-gators-for-his-senior-season",
-   "tankathon.com/2027/mock_draft",
-   "hoopobsession.com/2027NBADraft.html"
-  ],
-  "ts": 0.586,
-  "usg": 22.0,
-  "bpm": 11.0,
-  "ho": 22,
-  "ws": "6'11\"",
-  "prev_rank": 22,
-  "fs": 19,
-  "early": "ESPN through Dec 31: 14.6 pts, 6.7 reb, 2.4 ast, 0.6 blk, 49.6 FG%, 41.4% from three (24-58), 63.0 TS% (14 GP, 32.6 min). 19, 10 and 0 turnovers vs Miami.",
-  "move": "Down 3 since Nov 18. Up 2 since the Dec 6 board (was No. 22).",
-  "sl": {
-   "g": 14,
-   "pts": 14.6,
-   "reb": 6.7,
-   "ast": 2.4,
-   "blk": 0.6,
-   "stl": 0.9,
-   "fg": 49.6,
-   "ft": 74.6,
-   "tp": 41.4,
-   "lg": "NCAA"
-  },
-  "sv": 12,
-  "tpm": 18,
-  "ret": false,
-  "br": 17,
-  "tk": 13,
-  "ndr": 10,
-  "adv": {
-   "g": 14,
-   "mp": 32.6,
-   "gsc": 13.4,
-   "tov": 1.4,
-   "ts": 63.0,
-   "efg": 58.5,
-   "tpar": 43.0,
-   "ftr": 46.7,
-   "ato": 1.65,
-   "tpa": 58,
-   "tpm": 24,
-   "fta": 63,
-   "p36pts": 16.1,
-   "p36reb": 7.4,
-   "p36ast": 2.6,
-   "p36stl": 0.9,
-   "p36blk": 0.7,
-   "p36to": 1.6
-  },
-  "sw": {
-   "all": [
-    [
-     "3-point %",
-     86
-    ],
-    [
-     "Assist to turnover",
-     71
-    ],
-    [
-     "Getting to the line (FTA rate)",
-     68
-    ],
-    [
-     "Turnovers (per 36)",
-     68
-    ],
-    [
-     "True shooting %",
-     61
-    ],
-    [
-     "Free throw %",
-     61
-    ],
-    [
-     "3-point volume (3PA rate)",
-     61
-    ],
-    [
-     "Rebounding (per 36)",
-     47
-    ],
-    [
-     "Passing (ast per 36)",
-     47
-    ],
-    [
-     "Blocks (per 36)",
-     42
-    ],
-    [
-     "Scoring (pts per 36)",
-     39
-    ],
-    [
-     "Steals (per 36)",
-     14
-    ]
-   ],
-   "grp": "wings",
-   "n": 60,
-   "str": [
-    [
-     "3-point %",
-     86
-    ],
-    [
-     "Assist to turnover",
-     71
-    ]
-   ],
-   "weak": [
-    [
-     "Steals (per 36)",
-     14
-    ]
-   ],
-   "small": false
-  }
- },
- {
-  "rank": 26,
-  "tier": "B",
   "name": "Michael Ruzic",
   "team": "LSU",
   "cls": "Fr",
@@ -3909,7 +3760,7 @@
   "prev_rank": 46,
   "fs": 15,
   "early": "ESPN through Dec 31: 11.8 pts, 6.9 reb, 1.4 ast, 1.5 blk, 66.7 FG%, 38.1% from three (8-21), 75.1 TS% (14 GP, 22.7 min).",
-  "move": "Up 20 since Nov 18. Up 21 since the Dec 6 board (was No. 46).",
+  "move": "Up 21 since Nov 18. Up 21 since the Dec 6 board (was No. 46). Up 1 in the Jan 2 update.",
   "sl": {
    "g": 14,
    "pts": 11.8,
@@ -4023,6 +3874,155 @@
     [
      "Steals (per 36)",
      3
+    ]
+   ],
+   "small": false
+  }
+ },
+ {
+  "rank": 26,
+  "tier": "B",
+  "name": "Thomas Haugh",
+  "team": "Florida",
+  "cls": "Sr",
+  "pos": "SF/PF",
+  "ht": "6'9\"",
+  "wt": "215",
+  "age": 24.0,
+  "espn": 11,
+  "cbs": 11,
+  "note": "Ready-made rotation forward. Motor, size, versatility. 58 threes and 41 dunks last year with a low turnover rate.",
+  "swing": "Age (24 on draft night) and an average three. Floor is high, ceiling is capped.",
+  "boom": "Chandler Parsons",
+  "proj": "Sandro Mamukelashvili",
+  "bust": "Micah Potter",
+  "stats": "2025-26 (Jr.): 17.1 PPG, 6.1 RPG, 2.1 APG, 46.0 FG%, 32.6 3P%. Third-team AP All-American.",
+  "outlets": 9,
+  "consensus": 14.4,
+  "delta": -3.6,
+  "depth": "Starting SF in Florida's returning frontcourt with Condon and Chinyelu. Boogie Fland at guard. Florida is a preseason title favorite.",
+  "prev": "2025-26 (Jr.): 17.1 PPG, 6.1 RPG, 2.1 APG, 46.0 FG%, 32.6 3P%. Third-team AP All-American.",
+  "outlook": "Gators Wire / Salerno: No. 1 retention in the country, 'the ultimate Swiss Army knife', would have been a top-20 pick.",
+  "src": [
+   "https://gatorswire.usatoday.com/story/sports/college/gators/mens-basketball/2026/06/12/florida-basketball-thomas-haugh-alex-condon-rueben-chinyelu-top-retentions/90529765007",
+   "https://www.on3.com/teams/florida-gators/news/rueben-chinyelu-returning-to-florida-gators-for-his-senior-season",
+   "tankathon.com/2027/mock_draft",
+   "hoopobsession.com/2027NBADraft.html"
+  ],
+  "ts": 0.586,
+  "usg": 22.0,
+  "bpm": 11.0,
+  "ho": 22,
+  "ws": "6'11\"",
+  "prev_rank": 22,
+  "fs": 19,
+  "early": "ESPN through Dec 31: 14.6 pts, 6.7 reb, 2.4 ast, 0.6 blk, 49.6 FG%, 41.4% from three (24-58), 63.0 TS% (14 GP, 32.6 min). 19, 10 and 0 turnovers vs Miami.",
+  "move": "Down 4 since Nov 18. Up 2 since the Dec 6 board (was No. 22).",
+  "sl": {
+   "g": 14,
+   "pts": 14.6,
+   "reb": 6.7,
+   "ast": 2.4,
+   "blk": 0.6,
+   "stl": 0.9,
+   "fg": 49.6,
+   "ft": 74.6,
+   "tp": 41.4,
+   "lg": "NCAA"
+  },
+  "sv": 12,
+  "tpm": 18,
+  "ret": false,
+  "br": 17,
+  "tk": 13,
+  "ndr": 10,
+  "adv": {
+   "g": 14,
+   "mp": 32.6,
+   "gsc": 13.4,
+   "tov": 1.4,
+   "ts": 63.0,
+   "efg": 58.5,
+   "tpar": 43.0,
+   "ftr": 46.7,
+   "ato": 1.65,
+   "tpa": 58,
+   "tpm": 24,
+   "fta": 63,
+   "p36pts": 16.1,
+   "p36reb": 7.4,
+   "p36ast": 2.6,
+   "p36stl": 0.9,
+   "p36blk": 0.7,
+   "p36to": 1.6
+  },
+  "sw": {
+   "all": [
+    [
+     "3-point %",
+     86
+    ],
+    [
+     "Assist to turnover",
+     71
+    ],
+    [
+     "Getting to the line (FTA rate)",
+     68
+    ],
+    [
+     "Turnovers (per 36)",
+     68
+    ],
+    [
+     "True shooting %",
+     61
+    ],
+    [
+     "Free throw %",
+     61
+    ],
+    [
+     "3-point volume (3PA rate)",
+     61
+    ],
+    [
+     "Rebounding (per 36)",
+     47
+    ],
+    [
+     "Passing (ast per 36)",
+     47
+    ],
+    [
+     "Blocks (per 36)",
+     42
+    ],
+    [
+     "Scoring (pts per 36)",
+     39
+    ],
+    [
+     "Steals (per 36)",
+     14
+    ]
+   ],
+   "grp": "wings",
+   "n": 60,
+   "str": [
+    [
+     "3-point %",
+     86
+    ],
+    [
+     "Assist to turnover",
+     71
+    ]
+   ],
+   "weak": [
+    [
+     "Steals (per 36)",
+     14
     ]
    ],
    "small": false
@@ -6429,7 +6429,7 @@
   "ws": "6'11\"",
   "prev_rank": 19,
   "fs": null,
-  "early": "RealGM through Dec 9: 10.9 pts, 5.0 reb, 44.7 FG%, 33.3% from three, 76.0 FT% in 22.4 min (17 GP, Betclic ELITE, Basketball Champions League and cups). Betclic ELITE alone: 12.1 pts and 5.8 reb with 38.9% from three in 10 games. France senior team debut in the late-November World Cup qualifiers: started both games, 4 points vs Estonia, then 17 points and 5 rebounds on 6-13 in a team-high 55 minutes in the triple-overtime win over Sweden on Nov 30.",
+  "early": "Basketball Reference through Jan 1: 11.9 pts, 5.6 reb, 49.4 FG%, 36.8% from three (1.4 of 3.8 a game), 72.7 FT% in 23.1 min (14 GP, Betclic ELITE). Nanterre is 10-4.",
   "move": "Down 23 since Nov 18.",
   "sl": {
    "g": 17,
@@ -17787,7 +17787,7 @@
   "ws": "",
   "prev_rank": 80,
   "fs": 26,
-  "early": "RealGM through Dec 9: 7.8 pts, 2.6 reb, 0.8 ast, 45.5 FG%, 31.4% from three in 18.3 min (19 GP, Serie A and EuroCup). 8 points, 4 rebounds, 3 assists and 2 steals against Slask Wroclaw on Dec 9.",
+  "early": "Basketball Reference through Jan 1: 8.3 pts, 2.6 reb, 0.9 ast, 45.8 FG%, 0.9 threes a game on 2.9 tries, 70.5 FT% in 19.4 min (25 GP: 13 Serie A, 12 EuroCup).",
   "move": "Down 37 since Nov 18. Up 12 since the Dec 6 board (was No. 80).",
   "sl": {
    "g": 19,
@@ -18324,7 +18324,7 @@
   "ws": "",
   "prev_rank": 56,
   "fs": null,
-  "early": "No 2026-27 games. Hurt his thigh in a preseason game at Ludwigsburg in September and has not played since. On Nov 24 Chalon kept his medical replacement, Jacob Grandison, through the end of the season. Swiss outlet Watson had pointed to a return around the end of 2026. No return date announced.",
+  "early": "Basketball Reference now lists him in two games for Chalon, so he appears to be back from the thigh injury he suffered in September. Too few minutes to judge yet.",
   "move": "Down 65 since Nov 18. Down 33 since the Dec 6 board (was No. 56). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": null,
   "sv": null,
@@ -19319,7 +19319,7 @@
   "ws": "",
   "prev_rank": 66,
   "fs": null,
-  "early": "RealGM through Dec 9: 4.9 pts, 2.5 reb, 0.9 blk, 50.0 FG% in 13.5 min (8 GP, EuroCup and ABA). 10 points, 2 rebounds and a block against Hapoel Jerusalem in EuroCup on Dec 9.",
+  "early": "Basketball Reference through Dec 19: 5.7 pts, 2.9 reb, 0.8 blk, 47.1 FG% in 14.4 min (9 GP: 5 EuroCup at 8.6 pts, 4 ABA League).",
   "move": "Down 62 since Nov 18. Down 18 since the Dec 6 board (was No. 66). The board grew from 100 to 176 players since then, so many drops come from new players added above him.",
   "sl": {
    "g": 8,
@@ -22354,7 +22354,7 @@
   "src": [
    "https://basketball.realgm.com/player/Marc-Owen-Fodzo-Dada/Summary/221366"
   ],
-  "early": "RealGM through Dec 10: 8.0 pts, 1.7 reb, 2.3 ast, 0.7 stl, 50.7 FG%, 27.3% from three, 67.0 FT% in 16.4 min (27 GP). EuroLeague: 6.7 pts in 15 games.",
+  "early": "RealGM through Dec 10: 8.0 pts, 1.7 reb, 2.3 ast, 0.7 stl, 50.7 FG%, 27.3% from three, 67.0 FT% in 16.4 min (27 GP). EuroLeague: 6.7 pts in 15 games. Career-best game on Dec 20 in Betclic ELITE: 15 pts on 6-of-10, 6 reb, 4 ast, 2 stl. French press calls him one of the few bright spots on a struggling ASVEL team.",
   "sl": {
    "g": 27,
    "pts": 8.0,
@@ -22408,7 +22408,7 @@
   "src": [
    "https://basketball.realgm.com/player/Mouhamed-Faye/Summary/202184"
   ],
-  "early": "RealGM through Dec 10: 6.3 pts, 5.3 reb, 1.5 blk, 78.4 FG%, 45.9 FT% in 17.3 min (28 GP). Last three: 4/8/3 blk vs Real Madrid, 8/7/5 blk vs Pau, 6/9/4 blk vs Bayern.",
+  "early": "EuroLeague through Jan 1: 5.6 pts, 5.7 reb, 60.3 FG%, 54.2 FT% in 17.9 min (18 GP, 16 starts) for a Paris team near the top of the EuroLeague. 14 pts and 7 reb at ASVEL on Dec 13, and 8 pts, 7 reb and 4 blocks against Olympiacos.",
   "sl": {
    "g": 28,
    "pts": 6.3,
@@ -23859,7 +23859,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "Betclic ELITE 2026-27 per bebasket.fr: 9.1 pts, 2.3 reb, 2.6 ast a game.",
+  "early": "Basketball Reference through Dec 30: 8.3 pts, 2.2 reb, 2.2 ast, 46.3 FG%, 1.0 threes a game on 3.0 tries, 67.9 FT% in 18.3 min (24 GP: 13 Betclic ELITE, 11 EuroCup).",
   "sl": {
    "g": null,
    "pts": 9.1,
@@ -29314,7 +29314,7 @@
   "ws": "",
   "prev_rank": null,
   "fs": null,
-  "early": "",
+  "early": "Basketball Reference through Dec 30: 5.6 pts, 3.3 reb, 1.0 ast, 45.2 FG%, 50.0 FT% in 15.6 min (23 GP: 13 Betclic ELITE, 10 EuroCup).",
   "sl": null,
   "sv": null,
   "tpm": null,

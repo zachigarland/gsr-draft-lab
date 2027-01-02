@@ -23,7 +23,7 @@ def team(t):
     return chip, short
 def mv(p):
     o = last.get(p['name'])
-    if o is None: return '<span class="mv new">NEW</span>' if last else ''
+    if o is None: return ''
     d = o - p['rank']
     return f'<span class="mv up">▲{d}</span>' if d > 0 else f'<span class="mv dn">▼{-d}</span>' if d < 0 else ''
 def row(p):
