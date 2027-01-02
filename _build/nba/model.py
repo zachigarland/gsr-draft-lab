@@ -54,11 +54,19 @@ for nm in ['AK Okereke','Kevin McCullar Jr.','Drake Allen','Lawson Lovering','Dr
 players[K('Gary Trent Jr.')]['team']='POR'
 players[K('Chucky Hepburn')]={'k':K('Chucky Hepburn'),'name':'Chucky Hepburn','espn':'4712876','nba':'1642977','team':'UTA','pos':'G','ht':'6-0','wt':190,'dob':None,'num':None,'exp':1,'school':'Louisville','acq':'Signed on 12/25/26','two':1}
 players[K('Quenton Jackson')].setdefault('exp',3)
+# Anthony Davis trade, official Dec 31, 2026: Davis to GSW for Green, Porzingis, Moody and GSW's 2032 first. WAS waived Gill and Vukcevic to finish it.
+for nm in ['Anthony Gill','Tristan Vukcevic']: players.pop(K(nm),None)
+TRADED={'anthonydavis':('WAS','GSW'),'draymondgreen':('GSW','WAS'),'kristapsporzingis':('GSW','WAS'),'mosesmoody':('GSW','WAS')}
+for p_ in players.values(): p_['pos']={'PG':'G','SG':'G','SF':'F','PF':'F'}.get(p_.get('pos'),p_.get('pos'))
+for k,(a,b) in TRADED.items():
+    if k in players: players[k]['team']=b
+    for c in bbc.get(k,[]):
+        if c['team']==a: c['team']=b
 # ---------- contracts ----------
 SPLIT={('damianlillard','POR'):[(13398800,''),(14104000,'P')],('damianlillard','MIL'):[(22516603,'')]*4,('bradleybeal','LAC'):[(6424800,''),(6746040,'P')],('bradleybeal','PHX'):[(19383010,'')]*4,
 ('kentaviouscaldwellpope','MEM'):[(17744971,'')],('kentaviouscaldwellpope','PHI'):[(2449421,'')],('klaythompson','DAL'):[(7660317,'')],('klaythompson','MIA'):[(5600000,''),(5880000,'P')],
 ('kevinporter','MIL'):[(5390700,'')],('kevinporter','ORL'):[(2431769,''),(3450720,'T')],('oliviermaxenceprosper','MEM'):[(2497812,'')],('oliviermaxenceprosper','DAL'):[(1002360,'')]*2}
-ADD={('quentonjackson','IND'):[(2584539,''),(2934742,'')],('dylancardwell','SAC'):[(2150917,''),(2525901,''),(2735698,'T')],('tristanvukcevic','WAS'):[(3000000,''),(3142857,'T')]}
+ADD={('quentonjackson','IND'):[(2584539,''),(2934742,'')],('dylancardwell','SAC'):[(2150917,''),(2525901,''),(2735698,'T')]}
 DEADONLY={('jonathanisaac','ORL'):(2449421,8000000)}
 contracts={}; dead=[]
 seen=set()
@@ -88,6 +96,9 @@ for r in csv.reader(open(BBD+'g_nba_dead_money.csv')):
 for d in dead: # stretched money has no options
     if d['player']=='Gary Trent Jr.': d['y']=[[2027,15200000],[2028,16400000],[2029,16400000],[2030,16000000]]; d['why']='League ruled the 2026 deal broke cap rules. Milwaukee still carries it.'
 WHY={'damianlillard':'Waived and stretched, July 2025','bradleybeal':'Bought out and stretched, July 2025','nassirlittle':'Waived and stretched, 2024','demarderozan':'Waived July 2026, partial guarantee stretched','jonasvalanciunas':'Waived July 2026, partial guarantee stretched','camwhitmore':'Waived and stretched','javalemcgee':'Waived and stretched, 2023','johnkonchar':'Waived and stretched','didilouzada':'Waived and stretched, 2022','vasilijemicic':'Bought out and stretched','coleanthony':'Bought out and stretched','oliviermaxenceprosper':'Waived and stretched','mamadidiakite':'Waived and stretched','ejliddell':'Waived and stretched','rickyrubio':'Bought out and stretched','klaythompson':'Bought out in 2026','kentaviouscaldwellpope':'Bought out in 2026','jonathanisaac':'Waived with $8M guaranteed, then re-signed'}
+for d in dead:
+    if K(d['player'])=='anthonygill' and d['team']=='WAS': d['y']=[[2027,1339235]]; d['why']='Waived Dec 31, 2026 to complete the Anthony Davis trade. His minimum deal was not guaranteed, so Washington carries only what he earned.'
+    if K(d['player'])=='tristanvukcevic' and d['team']=='WAS': d['y']=[[2027,3000000]]; d['why']='Waived Dec 31, 2026 to complete the Anthony Davis trade. Owed $3 million this season; his 2027-28 team option is voided.'
 for d in dead: d.setdefault('why',WHY.get(K(d['player']),'Waived')); d['k']=K(d['player'])
 # Trent: rest-of-season minimum with Portland (3+ years, so the cap charge is the prorated two-year minimum)
 days=174; left=(dt.date(2027,4,11)-dt.date(2026,12,25)).days+1
