@@ -121,3 +121,16 @@ page = f'''<!doctype html>
 os.makedirs(OUT + '/games', exist_ok=True)
 open(OUT + '/games/index.html', 'w').write(page)
 print('games page:', sum(len(v) for v in days.values()), 'upcoming games,', sum(len(v) for v in rec.values()), 'recent lines')
+
+# score bar data: ESPN team id -> prospects on that team (rank, name, slug), read by tools/shell.js
+ids = {}
+for side in ('home', 'away'):
+    for _, r in d[[f'{side}_id', f'{side}_location', f'{side}_short_display_name', f'{side}_display_name']].drop_duplicates().iterrows():
+        for col in (f'{side}_location', f'{side}_short_display_name', f'{side}_display_name'):
+            k = key(r[col])
+            if k in by_team and str(r[f'{side}_id']) not in ids:
+                ids[str(r[f'{side}_id'])] = [[p['rank'], p['name'], slug(p['name'])] for p in sorted(by_team[k], key=lambda p: p['rank'])]
+                break
+os.makedirs(OUT + '/data', exist_ok=True)
+json.dump({'asof': today.isoformat(), 'teams': ids}, open(OUT + '/data/scorebar.json', 'w'), separators=(',', ':'), ensure_ascii=False)
+print('scorebar teams', len(ids))
